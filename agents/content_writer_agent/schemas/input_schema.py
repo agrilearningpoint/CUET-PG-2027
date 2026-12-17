@@ -1,6 +1,7 @@
-from pydantic import BaseModel, Field, validator
+from pydantic import BaseModel, Field, field_validator
 from typing import Optional, Literal, List
 from core.schemas.common import TopicMapping
+
 
 class ContentWriterInput(BaseModel):
     topic: str = Field(..., min_length=1, description="Agriculture topic name")
@@ -16,8 +17,9 @@ class ContentWriterInput(BaseModel):
     include_revision_notes: bool = True
     syllabus_mapping: TopicMapping = Field(default_factory=TopicMapping)
 
-    @validator("topic")
-    def topic_not_empty(cls, v):
+    @field_validator("topic")
+    @classmethod
+    def topic_not_empty(cls, v: str) -> str:
         if not v or not v.strip():
             raise ValueError("Topic must be non-empty.")
         return v.strip()

@@ -1,0 +1,19 @@
+{
+  "standard_id": "UNS-CUET-AGRI-2027-V1.0",
+  "title": "Universal Notes Standard — CUET PG Agriculture 2027",
+  "brand": "Agri Quiz World — By Satyam Sir & Team",
+  "exam": "CUET PG Agriculture 2027",
+  "series": "PREMIUM SHORT NOTES",
+  "version": "V1.0",
+  "effective_date": "2026-12-16",
+  "pages_target": "10-14 dense",
+  "color_system": {"primary":"#14512F","accent":"#C89F2A","cream":"#FFFDF6"},
+  "fonts": {"hindi":"Noto Serif Devanagari / Mukta","english":"Inter","headings":"Caveat"},
+  "branding_text": {"top":"CUET PG AGRICULTURE 2027 | PREMIUM SHORT NOTES SERIES | AGRI QUIZ WORLD | By Satyam Sir & Team","footer":"AGRI QUIZ WORLD | CUET PG AGRICULTURE 2027"},
+  "content_panels": ["Concept Clear","Exam Focus","Remember This","Difference Table","Formula Box","Flow of Process","Common Exam Trap","Agriculture in India","Quick Revision"],
+  "mcq_rules": {"options":4,"single_correct":true,"explanations_required":true,"source_status":["VERIFIED","PARTIALLY_VERIFIED","UNVERIFIED","PRACTICE"]},
+  "quality_gate": {"content_qa":"PASS","design_qa":"PASS","technical_qa":"PASS","approval_required":"YES"},
+  "agent_usage": {"content_writer":"Agent 01","test_maker":"Agent 02","quality_auditor":"Agent 09 (audit layer)"},
+  "live_provider_status": "Requires GEMINI_API_KEY and GROQ_API_KEY environment variables for smoke",
+  "no_unauthorized_publication": true
+}
