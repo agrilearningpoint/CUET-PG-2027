@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agri-quiz-world-cuet-pg-2027"
+version = "0.1.0"
+description = "CUET PG Agriculture 2027 — Agri Quiz World Content Production & Governance Engine"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0,<3.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0,<9.0",
+    "PyYAML>=6.0,<7.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["agents*", "core*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v"
+filterwarnings = [
+    "error::pydantic.PydanticDeprecatedSince20",
+]
