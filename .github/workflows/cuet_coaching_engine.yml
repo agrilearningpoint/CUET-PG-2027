@@ -1,0 +1,34 @@
+name: CUET PG 2027 — Coaching Engine Sync & Cloudflare Deploy
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "cloudflare_worker/**"
+      - "schedule/**"
+      - "content/**"
+      - "coaching_engine/**"
+  workflow_dispatch:
+
+jobs:
+  validate-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validate 58-day schedule JSON
+        run: |
+          python3 -c "import json; d=json.load(open('schedule/58_day_master_schedule.json')); assert len(d['days'])==58; print('Schedule OK: 58 days')"
+
+      - name: Deploy Cloudflare Worker
+        if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          workingDirectory: cloudflare_worker

@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 2 · Test 2A: N03 Weed Classification & Integrated Weed Management | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 2 · Test 2A: N03 Weed Classification & Integrated Weed Management", "nA": 20, "nB": 0, "dur": 1200, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "Which parasitic weed is strictly classified as a TOTAL ROOT PARASITE (holoparasite) predominantly infesting Solanaceous crops and tobacco?", "qh": "कौन सा परजीवी खरपतवार सख्ती से 'पूर्ण जड़ परजीवी' (Total Root Parasite) की श्रेणी में आता है जो मुख्यतः सोलेनेसी फसलों और तंबाकू को प्रभावित करता है?", "oe": ["Orobanche cernua", "Cuscuta reflexa", "Striga asiatica", "Loranthus longiflorus"], "oh": ["ओरोबैंकी (Orobanche cernua)", "अमरबेल (Cuscuta reflexa)", "स्ट्राइगा (Striga asiatica)", "लोरैंथस (Loranthus longiflorus)"], "a": 0, "ee": "CL-OS mnemonic: Cuscuta = Total Stem, Loranthus = Partial Stem, Orobanche = Total Root (tobacco/mustard/solanaceous), Striga = Partial Root (sorghum/maize/sugarcane).", "eh": "CL-OS नियम: अमरबेल (पूर्ण तना), लोरैंथस (आंशिक तना), ओरोबैंकी (पूर्ण जड़ - तंबाकू/सरसों), स्ट्राइगा (आंशिक जड़ - ज्वार/गन्ना)।"}, {"s": "A", "qe": "The classic bio-control agent Zygogramma bicolorata (Mexican beetle), introduced in India in 1983, is host-specific against which invasive weed?", "qh": "भारत में 1983 में लाया गया जैविक नियंत्रण कीट 'ज़ाइगोग्रामा बाइकोलोराटा' (मेक्सिकन बीटल) किस आक्रामक खरपतवार के विरुद्ध विशिष्ट रूप से प्रभावी है?", "oe": ["Lantana camara", "Parthenium hysterophorus", "Eichhornia crassipes", "Opuntia dillenii"], "oh": ["लैंटाना कैमरा", "पार्थेनियम हिस्टेरोफोरस", "आइकॉर्निया क्रेसिपेस", "ओपंशिया डिलेनी"], "a": 1, "ee": "Zygogramma bicolorata defoliates Parthenium (carrot grass); Neochetina spp. targets Eichhornia; Crocidosema/Teleonemia targets Lantana; Dactylopius targets Opuntia.", "eh": "ज़ाइगोग्रामा बाइकोलोराटा गाजर घास (Parthenium) का जैविक शत्रु है; नियोचेटिना जलकुंभी और डैक्टाइलोपियस नागफनी का नियंत्रण करते हैं।"}, {"s": "A", "qe": "Which of the following is a classic 'Mimicry Weed' of transplanted rice during early vegetative stages due to near-identical leaf morphology?", "qh": "प्रारंभिक वानस्पतिक अवस्था में लगभग समान पत्ती आकारिकी के कारण रोपाई वाले धान का प्रमुख 'नकलची खरपतवार' (Mimicry Weed) कौन सा है?", "oe": ["Phalaris minor", "Avena fatua", "Echinochloa crus-galli", "Cynodon dactylon"], "oh": ["फैलारिस माइनर", "एवेना फैटुआ", "इकाइनोक्लोआ क्रस-गैली", "साइनोडॉन डैक्टाइलोन"], "a": 2, "ee": "Echinochloa crus-galli (barnyard grass) mimics rice seedlings; Phalaris minor and Avena fatua are mimicry weeds of wheat.", "eh": "सावां घास (Echinochloa crus-galli) धान का नकलची खरपतवार है, जबकि गेहूँसा और जंगली जई गेहूँ के नकलची खरपतवार हैं।"}, {"s": "A", "qe": "A weed growing in a cultivated crop field where another crop species was previously grown (e.g., wheat plants emerging in a succeeding chickpea field) is termed:", "qh": "जब किसी बोई गई फसल के खेत में पिछली फसल के पौधे अनचाहे रूप से उग आएँ (जैसे चने के खेत में गेहूँ के पौधे), तो उन्हें क्या कहा जाता है?", "oe": ["Rogue weed", "Obligate weed", "Absolute weed", "Relative weed"], "oh": ["रोग खरपतवार", "अविकल्पी खरपतवार", "निरपेक्ष खरपतवार", "सापेक्ष खरपतवार"], "a": 3, "ee": "Relative weeds are other crop species growing out of place (e.g., wheat in chickpea); rogues are off-type plants of the SAME crop species.", "eh": "दूसरे फसल के पौधे सापेक्ष खरपतवार (Relative weed) कहलाते हैं, जबकि उसी फसल की अन्य किस्म के पौधे रोग (Rogue) कहलाते हैं।"}, {"s": "A", "qe": "Which herbicide must strictly be applied as Pre-Plant Incorporation (PPI) due to its high volatility and rapid photodecomposition on the soil surface?", "qh": "उच्च वाष्पशीलता और सूर्य के प्रकाश में तीव्र अपघटन (Photodecomposition) के कारण किस शाकनाशी को सख्ती से बुवाई-पूर्व मृदा मिलावट (PPI) के रूप में देना आवश्यक है?", "oe": ["Fluchloralin", "Pendimethalin", "Atrazine", "Sulfosulfuron"], "oh": ["फ्लूक्लोरालिन", "पेंडीमेथालिन", "एट्राज़ीन", "सल्फोसल्फ्यूरॉन"], "a": 0, "ee": "Fluchloralin (Basalin) and Trifluralin are dinitroaniline herbicides highly prone to volatilization and photodegradation, requiring immediate soil incorporation (PPI).", "eh": "फ्लूक्लोरालिन अत्यधिक वाष्पशील व प्रकाश-संवेदनशील है, इसलिए इसे बुवाई से पहले मिट्टी में मिलाना (PPI) आवश्यक होता है।"}, {"s": "A", "qe": "The critical period of crop–weed competition for most short-duration Kharif field crops (such as maize, soybean, and pulses) generally spans:", "qh": "अधिकांश कम अवधि की खरीफ फसलों (जैसे मक्का, सोयाबीन और दलहन) के लिए फसल–खरपतवार प्रतिस्पर्धा की क्रांतिक अवधि (Critical Period) सामान्यतः कितनी होती है?", "oe": ["0–15 DAS", "15–45 DAS", "45–75 DAS", "60–90 DAS"], "oh": ["0–15 बुवाई के दिन", "15–45 बुवाई के दिन", "45–75 बुवाई के दिन", "60–90 बुवाई के दिन"], "a": 1, "ee": "Keeping the field weed-free during the first 1/4th to 1/3rd of crop duration (typically 15–45 DAS) prevents the bulk of economic yield loss.", "eh": "फसल अवधि के शुरुआती एक-तिहाई हिस्से (15–45 दिन) में खेत को खरपतवार-मुक्त रखने से मुख्य उपज हानि रोकी जा सकती है।"}, {"s": "A", "qe": "In the HRAC mode-of-action classification, 2,4-D selectively controls broad-leaved weeds in cereal crops primarily by acting as a:", "qh": "HRAC क्रिया-विधि वर्गीकरण में, 2,4-D अनाज की फसलों में चौड़ी पत्ती वाले खरपतवारों को मुख्यतः किस रूप में कार्य करके नियंत्रित करता है?", "oe": ["Photosystem II inhibitor", "ALS enzyme inhibitor", "Synthetic auxin mimic", "EPSPS pathway blocker"], "oh": ["फोटोसिस्टम II अवरोधक", "ALS एंजाइम अवरोधक", "कृत्रिम ऑक्सिन अनुकारी", "EPSPS मार्ग अवरोधक"], "a": 2, "ee": "2,4-D is a phenoxy synthetic auxin causing uncontrolled meristematic growth in dicots; Atrazine inhibits PS-II, Sulfosulfuron inhibits ALS, and Glyphosate blocks EPSPS.", "eh": "2,4-D कृत्रिम ऑक्सिन है जो द्विबीजपत्री में अनियंत्रित वृद्धि से मृत्यु करता है; एट्राज़ीन PS-II और ग्लाइफोसेट EPSPS को रोकता है।"}, {"s": "A", "qe": "Which bio-herbicide (mycoherbicide) consisting of spores of Colletotrichum gloeosporioides f. sp. aeschynomene is commercially used to control northern jointvetch in rice?", "qh": "धान में नॉर्दर्न जॉइंटवेच के नियंत्रण हेतु प्रयुक्त 'कोलेटोट्राइकम ग्लोइओस्पोरियोइड्स' बीजाणुओं पर आधारित व्यावसायिक बायो-हर्बिसाइड कौन सा है?", "oe": ["DeVine", "Casst", "Biomal", "Collego"], "oh": ["डीवाइन (DeVine)", "कास्ट (Casst)", "बायोमाल (Biomal)", "कॉलेगो (Collego)"], "a": 3, "ee": "Collego (Colletotrichum gloeosporioides) controls Aeschynomene in rice/soybean; DeVine (Phytophthora palmivora) controls strangler vine in citrus.", "eh": "कॉलेगो (Collego) धान में जॉइंटवेच नियंत्रित करता है, जबकि डीवाइन (DeVine) नींबू वर्गीय बागों में स्ट्रैंगलर वाइन के लिए प्रयुक्त होता है।"}, {"s": "A", "qe": "Which herbicide is recommended as a selective post-emergence spray against isoproturon-resistant Phalaris minor in wheat?", "qh": "गेहूँ में आइसोप्रोट्यूरॉन-प्रतिरोधी गेहूँसा (Phalaris minor) के प्रभावी नियंत्रण के लिए कौन सा चयनात्मक अंकुरणोत्तर (Post-emergence) शाकनाशी अनुशंसित है?", "oe": ["Sulfosulfuron", "2,4-D sodium salt", "Alachlor", "Butachlor"], "oh": ["सल्फोसल्फ्यूरॉन", "2,4-डी सोडियम लवण", "एलाक्लोर", "ब्यूटाक्लोर"], "a": 0, "ee": "Sulfosulfuron (25 g a.i./ha) and Clodinafop-propargyl (60 g a.i./ha) at 30–35 DAS effectively control isoproturon-resistant Phalaris minor in wheat.", "eh": "सल्फोसल्फ्यूरॉन (25 ग्राम/हे) और क्लोडिनाफॉप प्रतिरोधी गेहूँसा के नियंत्रण हेतु 30–35 दिन पर छिड़के जाते हैं।"}, {"s": "A", "qe": "The world's first documented case of herbicide resistance in India (1992–93) was reported in Phalaris minor against which herbicide?", "qh": "भारत में शाकनाशी प्रतिरोध (Herbicide Resistance) का पहला प्रलेखित मामला (1992–93) गेहूँसा (Phalaris minor) में किस शाकनाशी के विरुद्ध दर्ज हुआ था?", "oe": ["Atrazine", "Isoproturon", "Pendimethalin", "Metribuzin"], "oh": ["एट्राज़ीन", "आइसोप्रोट्यूरॉन", "पेंडीमेथालिन", "मेट्रीब्यूज़िन"], "a": 1, "ee": "R.K. Malik and S. Singh (HAU, Hisar) documented isoproturon resistance in Phalaris minor in 1992–93 across Haryana and Punjab.", "eh": "1992–93 में हरियाणा व पंजाब में गेहूँसा (Phalaris minor) में आइसोप्रोट्यूरॉन के विरुद्ध भारत का पहला शाकनाशी प्रतिरोध दर्ज हुआ।"}, {"s": "A", "qe": "What is the exact commercial quantity of Pendimethalin 30% EC required to apply 1.0 kg active ingredient (a.i.) per hectare over 1.0 hectare?", "qh": "1.0 हेक्टेयर क्षेत्र में पेंडीमेथालिन की 1.0 किग्रा सक्रिय तत्व (a.i.) मात्रा देने हेतु 30% EC व्यावसायिक उत्पाद की सटीक मात्रा कितनी लगेगी?", "oe": ["2.50 litres", "3.00 litres", "3.33 litres", "4.00 litres"], "oh": ["2.50 लीटर", "3.00 लीटर", "3.33 लीटर", "4.00 लीटर"], "a": 2, "ee": "Commercial dose = (Recommended a.i. × 100) / % a.i. = (1.0 × 100) / 30 = 3.33 litres/ha.", "eh": "व्यावसायिक मात्रा = (अनुशंसित सक्रिय तत्व × 100) / % सक्रिय तत्व = (1.0 × 100) / 30 = 3.33 लीटर/हेक्टेयर।"}, {"s": "A", "qe": "ICAR–Directorate of Weed Research (DWR), the premier national institute for weed science in India, is headquartered at:", "qh": "भारत में खरपतवार विज्ञान का प्रमुख राष्ट्रीय संस्थान 'ICAR–खरपतवार अनुसंधान निदेशालय (DWR)' कहाँ स्थित है?", "oe": ["Karnal, Haryana", "Bhopal, Madhya Pradesh", "Hyderabad, Telangana", "Jabalpur, Madhya Pradesh"], "oh": ["करनाल, हरियाणा", "भोपाल, मध्य प्रदेश", "हैदराबाद, तेलंगाना", "जबलपुर, मध्य प्रदेश"], "a": 3, "ee": "ICAR–DWR is located at Jabalpur (MP); CIAE is at Bhopal (MP), CRIDA at Hyderabad, and CSSRI/IIWBR at Karnal.", "eh": "ICAR–DWR जबलपुर (मध्य प्रदेश) में स्थित है; CIAE भोपाल में, CRIDA हैदराबाद में और CSSRI करनाल में स्थित है।"}, {"s": "A", "qe": "Which aquatic weed is notorious as the 'Terror of Bengal' and is biologically managed using the weevils Neochetina eichhorniae and N. bruchi?", "qh": "किस जलीय खरपतवार को 'बंगाल का आतंक' (Terror of Bengal) कहा जाता है और जिसका जैविक नियंत्रण नियोचेटिना घुन द्वारा किया जाता है?", "oe": ["Eichhornia crassipes", "Salvinia molesta", "Hydrilla verticillata", "Typha angustata"], "oh": ["आइकॉर्निया क्रेसिपेस", "साल्विनिया मोलेस्टा", "हाइड्रिला वर्टिसिलाटा", "टाइफा एंगस्टाटा"], "a": 0, "ee": "Eichhornia crassipes (water hyacinth) is controlled by Neochetina weevils; Salvinia molesta (water fern) is controlled by Cyrtobagous salviniae.", "eh": "जलकुंभी (Eichhornia crassipes) को बंगाल का आतंक कहते हैं और इसे नियोचेटिना घुन से नियंत्रित किया जाता है।"}, {"s": "A", "qe": "Given below are two statements on Allelopathy:\nStatement I: Parthenium hysterophorus releases sesquiterpene lactone 'parthenin', inhibiting germination of adjacent crops.\nStatement II: Sunflower residues exhibit zero allelopathic effect on succeeding weed flora.\nChoose the correct option:", "qh": "एलीलोपैथी (Allelopathy) के संदर्भ में दो कथन दिए गए हैं:\nकथन I: पार्थेनियम हिस्टेरोफोरस 'पार्थेनिन' नामक रसायन छोड़ता है जो निकटवर्ती फसलों का अंकुरण रोकता है।\nकथन II: सूरजमुखी के अवशेषों का आगामी खरपतवारों पर कोई एलीलोपैथिक प्रभाव नहीं होता।\nसही विकल्प चुनें:", "oe": ["Both Statement I and II are true", "Statement I is true, Statement II is false", "Both Statement I and II are false", "Statement I is false, Statement II is true"], "oh": ["कथन I और II दोनों सत्य हैं", "कथन I सत्य है, कथन II असत्य है", "कथन I और II दोनों असत्य हैं", "कथन I असत्य है, कथन II सत्य है"], "a": 1, "ee": "Parthenium produces parthenin (true), whereas sunflower is strongly allelopathic and suppresses many broadleaf weeds (so Statement II is false).", "eh": "पार्थेनियम से पार्थेनिन निकलता है (सत्य), जबकि सूरजमुखी में तीव्र एलीलोपैथिक प्रभाव होता है (अतः कथन II असत्य है)।"}, {"s": "A", "qe": "Which herbicide is uniquely termed a 'Zero-persistence / Non-residual' foliar herbicide because it gets strongly adsorbed and inactivated upon contact with soil clay?", "qh": "मृदा क्ले के संपर्क में आते ही तुरंत अधिशोषित व निष्क्रिय हो जाने के कारण किस शाकनाशी को 'शून्य-अवशेष' (Non-residual) पर्ण शाकनाशी कहा जाता है?", "oe": ["Atrazine", "Diuron", "Paraquat", "Simazine"], "oh": ["एट्राज़ीन", "डाइयूरॉन", "पैराक्वाट", "सिमाज़ीन"], "a": 2, "ee": "Paraquat (bipyridylium cation) binds tightly to negatively charged soil clay colloids, leaving zero biological residual activity in soil.", "eh": "पैराक्वाट धनावेशित होने के कारण मिट्टी के ऋणावेशित क्ले कणों से तुरंत चिपककर निष्क्रिय हो जाता है।"}, {"s": "A", "qe": "The Weed Control Efficiency (WCE %) of a treatment where weed dry matter in unweeded control is 200 g/m² and in treated plot is 40 g/m² equals:", "qh": "यदि अनियंत्रित प्लॉट में खरपतवार का शुष्क भार 200 ग्रा/वर्ग मी और उपचारित प्लॉट में 40 ग्रा/वर्ग मी हो, तो खरपतवार नियंत्रण दक्षता (WCE %) कितनी होगी?", "oe": ["60%", "75%", "85%", "80%"], "oh": ["60%", "75%", "85%", "80%"], "a": 3, "ee": "WCE (%) = [(DMC - DMT) / DMC] × 100 = [(200 - 40) / 200] × 100 = 80%.", "eh": "WCE (%) = [(200 - 40) / 200] × 100 = 80%।"}, {"s": "A", "qe": "Which spray nozzle produces a uniform flat fan-shaped spray pattern and is universally recommended for pre-emergence herbicide application?", "qh": "कौन सा स्प्रे नोज़ल एकसमान चपटा पंखाकार छिड़काव बनाता है और अंकुरण-पूर्व शाकनाशी छिड़काव के लिए सर्वोत्तम माना जाता है?", "oe": ["Flat fan nozzle", "Hollow cone nozzle", "Solid cone nozzle", "Ultra-low volume disc"], "oh": ["फ्लैट फैन नोज़ल", "हॉलो कोन नोज़ल", "सॉलिड कोन नोज़ल", "अल्ट्रा-लो वॉल्यूम डिस्क"], "a": 0, "ee": "Flat fan and flood jet nozzles deliver large uniform droplets with minimal drift, ideal for soil-applied herbicides; hollow cone nozzles are for insecticides/fungicides.", "eh": "फ्लैट फैन व फ्लड जेट नोज़ल शाकनाशी हेतु सर्वोत्तम हैं, जबकि हॉलो कोन नोज़ल कीटनाशी व कवकनाशी छिड़काव के लिए उपयुक्त हैं।"}, {"s": "A", "qe": "Soil solarization controls annual weed seeds and soil-borne pathogens most effectively when moist soil is mulched during peak summer with:", "qh": "ग्रीष्म ऋतु के चरम पर नम मिट्टी को किस शीट से ढकने पर मृदा सौरीकरण (Soil Solarization) द्वारा वार्षिक खरपतवार बीज सर्वाधिक प्रभावी ढंग से नष्ट होते हैं?", "oe": ["Black polyethylene (100 µm)", "Transparent polyethylene (25–50 µm)", "White opaque PVC (150 µm)", "Biodegradable jute mat (200 µm)"], "oh": ["काली पॉलीथीन (100 माइक्रोन)", "पारदर्शी पॉलीथीन (25–50 माइक्रोन)", "सफेद अपारदर्शी PVC (150 माइक्रोन)", "जूट मैट (200 माइक्रोन)"], "a": 1, "ee": "Thin transparent (clear) LDPE film (25–50 µm) transmits maximum short-wave solar radiation and traps long-wave heat via the greenhouse effect, raising topsoil temperature by 8–12 °C.", "eh": "पतली पारदर्शी पॉलीथीन (25–50 माइक्रोन) अधिकतम सौर विकिरण अंदर जाने देती है और ऊष्मा रोककर मिट्टी का तापमान 8–12 °C बढ़ा देती है।"}, {"s": "A", "qe": "Cyperus rotundus (purple nutsedge), ranked among the world's worst weeds, belongs to which botanical family?", "qh": "विश्व के सबसे हानिकारक खरपतवारों में शामिल मोथा (Cyperus rotundus) किस वानस्पतिक कुल (Family) से संबंधित है?", "oe": ["Poaceae", "Asteraceae", "Cyperaceae", "Amaranthaceae"], "oh": ["पोएसी", "एस्टेरेसी", "साइपेरेसी", "अमरैंथेसी"], "a": 2, "ee": "Cyperus rotundus is a perennial sedge (solid triangular stem) of family Cyperaceae; grasses belong to Poaceae (hollow cylindrical stem).", "eh": "मोथा (Cyperus rotundus) साइपेरेसी कुल का बहुवर्षीय सेज है जिसका तना ठोस व त्रिभुजाकार होता है।"}, {"s": "A", "qe": "Which herbicide is widely used in maize as a pre-emergence spray (0.5–1.0 kg a.i./ha) because maize rapidly detoxifies it via glutathione conjugation and benzoxazinones?", "qh": "मक्का में किस अंकुरण-पूर्व शाकनाशी का व्यापक उपयोग होता है क्योंकि मक्का के पौधे इसे ग्लूटाथियोन संयुग्मन द्वारा तेजी से निष्क्रिय (Detoxify) कर देते हैं?", "oe": ["Butachlor", "Quizalofop", "Oxyfluorfen", "Atrazine"], "oh": ["ब्यूटाक्लोर", "क्विज़ालोफॉप", "ऑक्सीफ्लुओरफेन", "एट्राज़ीन"], "a": 3, "ee": "Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes that rapidly metabolize Atrazine into non-toxic hydroxy-atrazine.", "eh": "मक्का में उपस्थित एंजाइम एट्राज़ीन को अविषैले रूप में बदल देते हैं, जिससे यह मक्का के लिए पूर्णतः सुरक्षित चयनात्मक शाकनाशी बनता है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

@@ -1,0 +1,428 @@
+{
+  "slug": "day01_test2",
+  "title": "Day 1 · Test 1B: N02 Cropping Systems, Patterns & Crop Rotation",
+  "day": 1,
+  "duration_seconds": 1200,
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "A farm has a Net Sown Area (NSA) of 4.0 hectares. During one agricultural year, the farmer cultivates 4.0 ha in Kharif, 3.0 ha in Rabi, and 1.0 ha in Zaid. What is the Cropping Intensity (CI)?",
+      "qh": "एक फार्म का शुद्ध बोया गया क्षेत्र (NSA) 4.0 हेक्टेयर है। एक कृषि वर्ष में किसान खरीफ में 4.0 हेक्टेयर, रबी में 3.0 हेक्टेयर और जायद में 1.0 हेक्टेयर खेती करता है। फसल सघनता (CI) क्या होगी?",
+      "oe": [
+        "200%",
+        "175%",
+        "150%",
+        "225%"
+      ],
+      "oh": [
+        "200%",
+        "175%",
+        "150%",
+        "225%"
+      ],
+      "a": 0,
+      "ee": "Gross Cropped Area (GCA) = 4.0 + 3.0 + 1.0 = 8.0 ha. CI = (GCA / NSA) × 100 = (8.0 / 4.0) × 100 = 200%.",
+      "eh": "सकल बोया गया क्षेत्र (GCA) = 4 + 3 + 1 = 8 हेक्टेयर। फसल सघनता = (8 / 4) × 100 = 200%।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In a Maize + Soybean intercropping trial, sole maize yields 40 q/ha and sole soybean yields 20 q/ha. In intercropping, maize yields 30 q/ha and soybean yields 10 q/ha. What is the Land Equivalent Ratio (LER)?",
+      "qh": "मक्का + सोयाबीन अंतरफसल परीक्षण में एकल मक्का 40 क्विं/हे और एकल सोयाबीन 20 क्विं/हे उपज देती है। अंतरफसल में मक्का 30 क्विं/हे और सोयाबीन 10 क्विं/हे मिलती है। LER कितना होगा?",
+      "oe": [
+        "1.00",
+        "1.25",
+        "1.15",
+        "1.50"
+      ],
+      "oh": [
+        "1.00",
+        "1.25",
+        "1.15",
+        "1.50"
+      ],
+      "a": 1,
+      "ee": "LER = (30/40) + (10/20) = 0.75 + 0.50 = 1.25, indicating a 25% land-use efficiency advantage over sole cropping.",
+      "eh": "LER = (30/40) + (10/20) = 0.75 + 0.50 = 1.25, जो एकल फसल पर 25% भूमि बचत दर्शाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which cropping index was specifically proposed by Hiebsch (1978) to overcome the inability of LER to account for differences in crop maturity durations?",
+      "qh": "फसलों की पकने की अवधि में अंतर को शामिल न कर पाने की LER की सीमा को दूर करने के लिए हिब्सच (1978) ने कौन सा सूचकांक प्रस्तावित किया था?",
+      "oe": [
+        "Relative Crowding Coefficient (RCC)",
+        "Multiple Cropping Index (MCI)",
+        "Area Time Equivalency Ratio (ATER)",
+        "Competitive Ratio (CR)"
+      ],
+      "oh": [
+        "रिलेटिव क्राउडिंग गुणांक (RCC)",
+        "मल्टीपल क्रॉपिंग इंडेक्स (MCI)",
+        "एरिया टाइम इक्विवैलेंसी रेशियो (ATER)",
+        "कम्पेटिटिव रेशियो (CR)"
+      ],
+      "a": 2,
+      "ee": "ATER incorporates both land area and crop duration (t_i / T), giving a more realistic evaluation when component crops have unequal durations.",
+      "eh": "ATER भूमि क्षेत्र और फसल अवधि दोनों को शामिल करता है, जिससे अलग-अलग अवधि वाली फसलों का सही मूल्यांकन होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Match the Indian agro-regional classification frameworks with their respective number of delineated units:\nA. Planning Commission Agro-Climatic Zones — 1. 127\nB. NBSS&LUP Agro-Ecological Regions — 2. 15\nC. NARP (ICAR) Agro-Climatic Zones — 3. 20\nD. NBSS&LUP Agro-Ecological Sub-Regions — 4. 60",
+      "qh": "भारतीय कृषि-क्षेत्रीय वर्गीकरण प्रणालियों को उनकी इकाइयों की संख्या से सुमेलित करें:\nA. योजना आयोग कृषि-जलवायु क्षेत्र — 1. 127\nB. NBSS&LUP कृषि-पारिस्थितिक क्षेत्र — 2. 15\nC. NARP (ICAR) कृषि-जलवायु क्षेत्र — 3. 20\nD. NBSS&LUP कृषि-पारिस्थितिक उप-क्षेत्र — 4. 60",
+      "oe": [
+        "A-4, B-3, C-2, D-1",
+        "A-3, B-2, C-1, D-4",
+        "A-2, B-1, C-3, D-4",
+        "A-2, B-3, C-1, D-4"
+      ],
+      "oh": [
+        "A-4, B-3, C-2, D-1",
+        "A-3, B-2, C-1, D-4",
+        "A-2, B-1, C-3, D-4",
+        "A-2, B-3, C-1, D-4"
+      ],
+      "a": 3,
+      "ee": "Planning Commission = 15 ACZs; NBSS&LUP = 20 AERs and 60 AESRs; NARP (ICAR) = 127 Agro-Climatic Zones.",
+      "eh": "योजना आयोग = 15, NBSS&LUP = 20 AER व 60 AESR, तथा NARP (ICAR) = 127 कृषि-जलवायु क्षेत्र।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the standard Indian rainfall classification, 'Dryland Farming' is distinguished from 'Dry Farming' and 'Rainfed Farming' by an annual rainfall range of:",
+      "qh": "मानक भारतीय वर्षा वर्गीकरण में 'शुष्क भूमि खेती' (Dryland Farming) को 'शुष्क खेती' और 'वर्षा आधारित खेती' से किस वार्षिक वर्षा सीमा द्वारा अलग किया जाता है?",
+      "oe": [
+        "750–1150 mm",
+        "500–750 mm",
+        "Less than 500 mm",
+        "1150–1500 mm"
+      ],
+      "oh": [
+        "750–1150 मिमी",
+        "500–750 मिमी",
+        "500 मिमी से कम",
+        "1150–1500 मिमी"
+      ],
+      "a": 0,
+      "ee": "Dry farming: <750 mm (LGP <75 days); Dryland farming: 750–1150 mm (LGP 75–120 days); Rainfed farming: >1150 mm (LGP >120 days).",
+      "eh": "शुष्क खेती: <750 मिमी; शुष्क भूमि खेती: 750–1150 मिमी; वर्षा आधारित खेती: >1150 मिमी।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Cultivating Blackgram (Urdbean) between rows of Maize represents which type of intercropping interaction, owing to completely non-overlapping peak nutrient demand periods?",
+      "qh": "मक्का की पंक्तियों के बीच उड़द की खेती, पोषक तत्व माँग के चरम समय के अलग-अलग होने के कारण, किस प्रकार की अंतरफसल प्रणाली का उदाहरण है?",
+      "oe": [
+        "Companion cropping",
+        "Parallel cropping",
+        "Synergistic cropping",
+        "Multi-storeyed cropping"
+      ],
+      "oh": [
+        "सहचर फसल (Companion)",
+        "समानांतर फसल (Parallel)",
+        "सहक्रियात्मक फसल (Synergistic)",
+        "बहु-मंजिला फसल (Multi-storeyed)"
+      ],
+      "a": 1,
+      "ee": "In parallel cropping (e.g., Maize + Urdbean/Moongbean), two crops of dissimilar growth habits have zero mutual competition because their peak demand periods do not coincide.",
+      "eh": "समानांतर फसल (मक्का + उड़द/मूँग) में दोनों फसलों की चरम पोषक माँग का समय अलग होने से प्रतिस्पर्धा शून्य रहती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "What is the fundamental agronomic distinction between 'Mixed Cropping' and 'Intercropping'?",
+      "qh": "'मिश्रित फसल' (Mixed Cropping) और 'अंतरफसल' (Intercropping) के बीच मौलिक सस्य वैज्ञानिक अंतर क्या है?",
+      "oe": [
+        "Number of crops grown per year",
+        "Use of irrigation versus rainfed moisture",
+        "Presence of a definite row geometry",
+        "Inclusion of legumes versus cereals"
+      ],
+      "oh": [
+        "प्रति वर्ष उगाई गई फसलों की संख्या",
+        "सिंचित बनाम वर्षा आधारित नमी का उपयोग",
+        "निश्चित पंक्ति व्यवस्था की उपस्थिति",
+        "दलहन बनाम अनाज का समावेश"
+      ],
+      "a": 2,
+      "ee": "Intercropping follows a definite geometric row ratio (e.g., 2:1 or 4:2), whereas mixed cropping involves broadcasting mixed seeds without any distinct row arrangement.",
+      "eh": "अंतरफसल में निश्चित पंक्ति अनुपात होता है, जबकि मिश्रित फसल में बिना किसी पंक्ति व्यवस्था के बीज मिलाकर छिड़के जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Broadcasting lathyrus or lentil seeds into a standing paddy crop 10–15 days prior to rice harvest to utilize residual soil moisture is a classic example of:",
+      "qh": "शेष मृदा नमी का उपयोग करने के लिए धान की कटाई से 10–15 दिन पहले खड़ी फसल में खेसारी या मसूर के बीज छिड़कना किसका उत्कृष्ट उदाहरण है?",
+      "oe": [
+        "Sequential cropping",
+        "Ratoon cropping",
+        "Alley cropping",
+        "Relay cropping"
+      ],
+      "oh": [
+        "अनुक्रमिक फसल",
+        "पेड़ी फसल (Ratoon)",
+        "एले क्रॉपिंग (Alley)",
+        "रिले क्रॉपिंग (Relay)"
+      ],
+      "a": 3,
+      "ee": "Relay cropping (locally called Utera in MP/Chhattisgarh and Paira in Bihar/WB) overlaps the end of the first crop with the start of the succeeding crop.",
+      "eh": "रिले क्रॉपिंग (उतेरा/पैरा) में पहली फसल कटने से पहले दूसरी फसल बोकर अवशिष्ट नमी का लाभ उठाया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which of the following violates the core agronomic principles of a sustainable crop rotation?",
+      "qh": "निम्नलिखित में से कौन सा अभ्यास टिकाऊ फसल चक्र (Crop Rotation) के मूल सस्य वैज्ञानिक सिद्धांतों का उल्लंघन करता है?",
+      "oe": [
+        "Repeating crops of the same botanical family",
+        "Following exhaustive cereals with N-fixing legumes",
+        "Alternating tap-rooted with fibrous-rooted crops",
+        "Rotating high-water crops with low-water crops"
+      ],
+      "oh": [
+        "एक ही वानस्पतिक कुल की फसलें बार-बार दोहराना",
+        "अनाज के बाद नाइट्रोजन स्थिरीकरण दलहन लेना",
+        "गहरी जड़ के बाद उथली जड़ वाली फसल लेना",
+        "अधिक जल वाली फसल के बाद कम जल वाली फसल लेना"
+      ],
+      "a": 0,
+      "ee": "Repeating crops from the same botanical family builds up host-specific pathogens, nematodes, and weeds, violating crop rotation principles.",
+      "eh": "एक ही वानस्पतिक कुल की फसलें बार-बार उगाने से विशिष्ट रोग, सूत्रकृमि और खरपतवार बढ़ जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Calculate the Cropping Intensity of a 2-year crop rotation: Maize – Potato – Onion – Sugarcane (1 year) on the same plot.",
+      "qh": "एक ही खेत में 2-वर्षीय फसल चक्र: मक्का – आलू – प्याज – गन्ना (1 वर्ष) की फसल सघनता (Cropping Intensity) कितनी होगी?",
+      "oe": [
+        "150%",
+        "200%",
+        "250%",
+        "300%"
+      ],
+      "oh": [
+        "150%",
+        "200%",
+        "250%",
+        "300%"
+      ],
+      "a": 1,
+      "ee": "Total crops = 4 (Maize, Potato, Onion, Sugarcane) grown over 2 years. Rotation Intensity = (4 / 2) × 100 = 200%.",
+      "eh": "2 वर्षों में कुल 4 फसलें उगाई गईं। फसल चक्र सघनता = (4 / 2) × 100 = 200%।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In a Sugarcane + Potato intercropping system where the individual yield of both crops exceeds their respective pure-stand yields per unit area, the interaction is classified as:",
+      "qh": "गन्ना + आलू अंतरफसल प्रणाली में जब दोनों फसलों की उपज प्रति इकाई क्षेत्र उनकी शुद्ध फसल की तुलना में अधिक हो जाती है, तो इस अंतःक्रिया को क्या कहा जाता है?",
+      "oe": [
+        "Parallel cropping",
+        "Companion cropping",
+        "Synergistic cropping",
+        "Augmenting cropping"
+      ],
+      "oh": [
+        "समानांतर फसल",
+        "सहचर फसल (Companion)",
+        "सहक्रियात्मक फसल (Synergistic)",
+        "संवर्धक फसल (Augmenting)"
+      ],
+      "a": 2,
+      "ee": "Synergistic cropping occurs when both component crops yield higher together than in sole stands (e.g., Sugarcane + Potato); in companion cropping, yields equal sole stands.",
+      "eh": "सहक्रियात्मक फसल (गन्ना + आलू) में दोनों फसलों की उपज शुद्ध फसल से अधिक होती है, जबकि सहचर फसल में बराबर रहती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Cultivating arable food crops in the spaces between hedgerows of pruned leguminous trees such as Leucaena leucocephala or Gliricidia sepium is termed:",
+      "qh": "सुबबूल (Leucaena leucocephala) या ग्लिरिसिडिया जैसे दलहनी वृक्षों की कतारों के बीच के गलियारों में खाद्यान्न फसलें उगाना क्या कहलाता है?",
+      "oe": [
+        "Ley farming",
+        "Taungya system",
+        "Strip cropping",
+        "Alley cropping"
+      ],
+      "oh": [
+        "ले फार्मिंग",
+        "टॉन्ग्या प्रणाली",
+        "पट्टीदार खेती",
+        "एले क्रॉपिंग"
+      ],
+      "a": 3,
+      "ee": "Alley cropping (hedgerow intercropping) pairs pruned N-fixing tree rows with arable alleys; Ley farming rotates grain crops with grass/legume pastures.",
+      "eh": "एले क्रॉपिंग में दलहनी पेड़ों की कतारों के बीच फसल उगाई जाती है, जबकि ले फार्मिंग में अनाज के साथ चारा घास का चक्रण होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In the Replacement Series of intercropping, if the calculated Aggressivity value (A_ab) equals ZERO, what does it signify about the two component crops?",
+      "qh": "अंतरफसल की प्रतिस्थापन श्रृंखला (Replacement Series) में यदि आक्रामकता मान (Aggressivity, A_ab) शून्य (0) हो, तो यह दोनों घटक फसलों के बारे में क्या दर्शाता है?",
+      "oe": [
+        "Both crops are equally competitive",
+        "Crop B strongly dominates Crop A",
+        "Crop A strongly dominates Crop B",
+        "Both crops show mutual synergism"
+      ],
+      "oh": [
+        "दोनों फसलें समान रूप से प्रतिस्पर्धी हैं",
+        "फसल B, फसल A पर हावी है",
+        "फसल A, फसल B पर हावी है",
+        "दोनों फसलों में परस्पर सहक्रिया है"
+      ],
+      "a": 0,
+      "ee": "Aggressivity (McGilchrist, 1965) = 0 indicates equal competitive ability; A_ab > 0 means A dominates B, and A_ab < 0 means B dominates A.",
+      "eh": "A_ab = 0 का अर्थ है दोनों फसलें बराबर प्रतिस्पर्धी हैं; धनात्मक मान A का और ऋणात्मक मान B का प्रभुत्व दिखाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which vertical cropping system combines Coconut + Black Pepper + Cocoa + Pineapple to maximize interception of solar radiation and root-zone stratification?",
+      "qh": "सौर विकिरण के अधिकतम उपयोग और जड़-क्षेत्र स्तरीकरण के लिए नारियल + काली मिर्च + कोको + अनानास को एक साथ उगाने वाली प्रणाली कौन सी है?",
+      "oe": [
+        "Sequential cropping",
+        "Multi-storeyed cropping",
+        "Alley cropping",
+        "Strip intercropping"
+      ],
+      "oh": [
+        "अनुक्रमिक फसल",
+        "बहु-मंजिला फसल",
+        "एले क्रॉपिंग",
+        "पट्टीदार अंतरफसल"
+      ],
+      "a": 1,
+      "ee": "Multi-storeyed (multi-tier) cropping utilizes different canopy heights and rooting depths simultaneously, widely practiced in Kerala plantation belts.",
+      "eh": "बहु-मंजिला फसल प्रणाली में अलग-अलग ऊँचाई और जड़ गहराई की फसलें प्रकाश व मृदा संसाधनों का सर्वाधिक दोहन करती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The age-old shifting cultivation practice known as 'Jhum' in North-East India is regionally referred to as 'Dahiya' and 'Bewar' in which Indian state?",
+      "qh": "उत्तर-पूर्व भारत में 'झूम' के नाम से प्रसिद्ध स्थानांतरण कृषि को भारत के किस राज्य में क्षेत्रीय रूप से 'दहिया' और 'बेवर' कहा जाता है?",
+      "oe": [
+        "Odisha",
+        "Jharkhand",
+        "Madhya Pradesh",
+        "Rajasthan"
+      ],
+      "oh": [
+        "ओडिशा",
+        "झारखंड",
+        "मध्य प्रदेश",
+        "राजस्थान"
+      ],
+      "a": 2,
+      "ee": "Shifting cultivation is called Bewar/Dahiya in Madhya Pradesh, Podu/Penda in Andhra Pradesh/Odisha, and Kumari in Western Ghats.",
+      "eh": "स्थानांतरण कृषि को मध्य प्रदेश में बेवर/दहिया, आंध्र प्रदेश/ओडिशा में पोडू और पश्चिमी घाट में कुमारी कहा जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Rotating arable grain crops with temporary grass or legume pastures for 2–4 years specifically to restore soil organic matter and structure is known as:",
+      "qh": "मृदा जैविक पदार्थ और संरचना को पुनर्स्थापित करने के लिए अनाज फसलों के साथ 2–4 वर्षों तक अस्थायी घास/दलहनी चरागाह का चक्रण क्या कहलाता है?",
+      "oe": [
+        "Ranching system",
+        "Catch cropping",
+        "Organic farming",
+        "Ley farming"
+      ],
+      "oh": [
+        "रैंचिंग प्रणाली",
+        "कैच क्रॉपिंग",
+        "जैविक खेती",
+        "ले फार्मिंग"
+      ],
+      "a": 3,
+      "ee": "Ley farming alternates arable crops with temporary grass/legume leys; catch crops are short-duration crops grown to utilize residual moisture or escape a failed season.",
+      "eh": "ले फार्मिंग में अनाज फसलों के साथ अस्थायी चारा घास/दलहन का चक्रण किया जाता है ताकि मृदा स्वास्थ्य सुधरे।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Planting a border of Marigold around Tomato (against Helicoverpa) or Okra around Cotton (against spotted bollworm) is an IPM-aligned example of:",
+      "qh": "टमाटर के चारों ओर गेंदा (हेलिकोवर्पा हेतु) या कपास के चारों ओर भिंडी (चित्तीदार सुंडी हेतु) लगाना IPM से जुड़ी किस फसल प्रणाली का उदाहरण है?",
+      "oe": [
+        "Trap cropping",
+        "Guard cropping",
+        "Nurse cropping",
+        "Catch cropping"
+      ],
+      "oh": [
+        "जाल फसल (Trap)",
+        "रक्षक फसल (Guard)",
+        "नर्स फसल (Nurse)",
+        "कैच फसल (Catch)"
+      ],
+      "a": 0,
+      "ee": "Trap crops attract insect pests away from the main cash crop; guard crops (e.g., safflower around chickpea) protect mechanically against stray cattle/wind.",
+      "eh": "जाल फसलें (Trap Crops) कीटों को मुख्य फसल से दूर आकर्षित करती हैं, जबकि रक्षक फसलें पशुओं या हवा से सुरक्षा देती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which cropping system occupies the single largest cultivated area (~10.5 million hectares) across India?",
+      "qh": "भारत में सर्वाधिक कृषि क्षेत्रफल (~10.5 मिलियन हेक्टेयर) में फैली सबसे प्रमुख फसल प्रणाली कौन सी है?",
+      "oe": [
+        "Rice–Rice",
+        "Rice–Wheat",
+        "Soybean–Wheat",
+        "Cotton–Wheat"
+      ],
+      "oh": [
+        "धान–धान",
+        "धान–गेहूँ",
+        "सोयाबीन–गेहूँ",
+        "कपास–गेहूँ"
+      ],
+      "a": 1,
+      "ee": "Rice–Wheat is India's dominant cropping system (~10.5 Mha), concentrated in Punjab, Haryana, Uttar Pradesh, Bihar, and West Bengal.",
+      "eh": "धान–गेहूँ भारत की सबसे बड़ी फसल प्रणाली (~10.5 मिलियन हेक्टेयर) है जो मुख्यतः सिंधु-गंगा के मैदानों में प्रचलित है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In Dry Farming zones receiving less than 750 mm annual rainfall, the typical Length of Growing Period (LGP) is:",
+      "qh": "750 मिमी से कम वार्षिक वर्षा वाले शुष्क खेती (Dry Farming) क्षेत्रों में सामान्य फसल वृद्धि अवधि (LGP) कितनी होती है?",
+      "oe": [
+        "120 to 150 days",
+        "75 to 120 days",
+        "Less than 75 days",
+        "More than 150 days"
+      ],
+      "oh": [
+        "120 से 150 दिन",
+        "75 से 120 दिन",
+        "75 दिन से कम",
+        "150 दिन से अधिक"
+      ],
+      "a": 2,
+      "ee": "Dry farming (<750 mm) has LGP <75 days; Dryland farming (750–1150 mm) has LGP 75–120 days; Rainfed farming (>1150 mm) has LGP >120 days.",
+      "eh": "शुष्क खेती में LGP 75 दिन से कम, शुष्क भूमि खेती में 75–120 दिन और वर्षा आधारित खेती में 120 दिन से अधिक होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Sowing a fast-growing short-duration crop like Toria or Moongbean immediately after the failure of the main Kharif crop to salvage farm income is called:",
+      "qh": "मुख्य खरीफ फसल के विफल होने पर तुरंत तोरिया या मूँग जैसी कम अवधि की फसल बोकर आय बचाने को क्या कहते हैं?",
+      "oe": [
+        "Relay cropping",
+        "Alley cropping",
+        "Ratoon cropping",
+        "Catch cropping"
+      ],
+      "oh": [
+        "रिले क्रॉपिंग",
+        "एले क्रॉपिंग",
+        "पेड़ी फसल",
+        "कैच क्रॉपिंग"
+      ],
+      "a": 3,
+      "ee": "Catch (emergency/contingent) crops are quick-maturing crops sown to catch the remaining season after a main crop fails or between two main seasons.",
+      "eh": "कैच क्रॉप (आकस्मिक फसल) मुख्य फसल खराब होने पर या दो मौसमों के बीच बचे समय का लाभ उठाने के लिए बोई जाती है।"
+    }
+  ]
+}

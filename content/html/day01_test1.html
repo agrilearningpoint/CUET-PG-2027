@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 1 · Test 1A: N01 Principles of Agronomy, Tillage & Seedbed Preparation | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 1 · Test 1A: N01 Principles of Agronomy, Tillage & Seedbed Preparation", "nA": 20, "nB": 0, "dur": 1200, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "The seminal treatise 'Horse Hoeing Husbandry' (1731), which laid the scientific foundation of inter-row cultivation and coined the term 'weed', was authored by:", "qh": "प्रसिद्ध ग्रंथ 'हॉर्स होइंग हसबैंड्री' (1731), जिसने अंतर-पंक्ति जुताई की वैज्ञानिक नींव रखी और 'खरपतवार' (Weed) शब्द दिया, के लेखक कौन थे?", "oe": ["Jethro Tull", "Pietro de' Crescenzi", "Justus von Liebig", "Arthur Young"], "oh": ["जेथ्रो टुल", "पिएत्रो डी' क्रेसेंज़ी", "जस्टस वॉन लिबिग", "आर्थर यंग"], "a": 0, "ee": "Jethro Tull authored 'Horse Hoeing Husbandry' and is the Father of Tillage; Pietro de' Crescenzi is the Father of Agronomy; Liebig is the Father of Agricultural Chemistry.", "eh": "जेथ्रो टुल ने 'हॉर्स होइंग हसबैंड्री' लिखी और उन्हें जुताई का जनक कहा जाता है; पिएत्रो डी' क्रेसेंज़ी को सस्य विज्ञान का जनक माना जाता है।"}, {"s": "A", "qe": "According to the CRIDA classification of tillage depth in Indian dryland soils, deep ploughing is specifically defined within which depth range?", "qh": "भारतीय शुष्क भूमि मृदाओं के लिए CRIDA द्वारा जुताई की गहराई के वर्गीकरण के अनुसार, गहरी जुताई (Deep Ploughing) की सटीक सीमा क्या है?", "oe": ["5–6 cm", "25–30 cm", "15–20 cm", "35–45 cm"], "oh": ["5–6 सेमी", "25–30 सेमी", "15–20 सेमी", "35–45 सेमी"], "a": 1, "ee": "CRIDA classifies tillage depth as Shallow (5–6 cm), Medium (15–20 cm), and Deep (25–30 cm); depths beyond 35–45 cm correspond to sub-soiling.", "eh": "CRIDA वर्गीकरण: उथली (5–6 सेमी), मध्यम (15–20 सेमी) और गहरी जुताई (25–30 सेमी); 35–45 सेमी से अधिक गहराई सब-सॉइलिंग कहलाती है।"}, {"s": "A", "qe": "Consider the following implements used in seedbed preparation:\n1. Mouldboard plough  2. Disc harrow  3. Chisel plough  4. Spike-tooth harrow\nWhich of the above are strictly classified as PRIMARY tillage implements?", "qh": "बीज शैय्या तैयारी में प्रयुक्त निम्नलिखित उपकरणों पर विचार करें:\n1. मोल्डबोर्ड हल  2. डिस्क हैरो  3. चिसेल हल  4. स्पाइक-टूथ हैरो\nइनमें से कौन से उपकरण सख्ती से प्राथमिक जुताई (Primary Tillage) की श्रेणी में आते हैं?", "oe": ["1 and 2 only", "2 and 4 only", "1 and 3 only", "1, 2 and 3 only"], "oh": ["केवल 1 और 2", "केवल 2 और 4", "केवल 1 और 3", "केवल 1, 2 और 3"], "a": 2, "ee": "Mouldboard plough and chisel plough are primary tillage implements; disc harrow and spike-tooth harrow are secondary tillage implements used for clod crushing and levelling.", "eh": "मोल्डबोर्ड हल और चिसेल हल प्राथमिक जुताई उपकरण हैं, जबकि डिस्क हैरो और स्पाइक-टूथ हैरो द्वितीयक जुताई उपकरण हैं।"}, {"s": "A", "qe": "In transplanted lowland rice cultivation, puddling is performed in standing water primarily to induce which soil physical change?", "qh": "रोपाई वाले निचले धान की खेती में खड़े पानी में पडलिंग (कद्दू करना) मुख्य रूप से किस मृदा भौतिक परिवर्तन को प्रेरित करने के लिए की जाती है?", "oe": ["Macropore expansion and deep leaching", "Aggregate stabilization and faster drainage", "Bulk density reduction and higher aeration", "Aggregate breakdown and reduced percolation"], "oh": ["स्थूल रंध्र विस्तार और गहरा निक्षालन", "मृदा समुच्चय स्थिरीकरण और तेज जल निकास", "स्थूल घनत्व घटना और उच्च वायु संचार", "मृदा समुच्चय टूटना और कम रिसाव"], "a": 3, "ee": "Puddling destroys soil aggregates under saturated conditions, lowering hydraulic conductivity and creating an impervious plough pan that cuts percolation losses.", "eh": "पडलिंग संतृप्त अवस्था में मृदा समुच्चय तोड़कर नीचे एक अभेद्य परत बनाती है, जिससे जल रिसाव (Percolation) कम होता है।"}, {"s": "A", "qe": "Under the FAO framework of Conservation Agriculture (CA), what is the minimum permanent organic soil cover required on the soil surface after planting?", "qh": "FAO के संरक्षण कृषि (Conservation Agriculture) ढांचे के अंतर्गत बुवाई के बाद मृदा सतह पर न्यूनतम स्थायी जैविक आवरण कितना होना आवश्यक है?", "oe": ["At least 30%", "At least 20%", "At least 15%", "At least 50%"], "oh": ["कम से कम 30%", "कम से कम 20%", "कम से कम 15%", "कम से कम 50%"], "a": 0, "ee": "FAO defines Conservation Agriculture by three linked principles: minimal soil disturbance, >=30% permanent organic surface cover, and diversified crop rotations.", "eh": "FAO के अनुसार संरक्षण कृषि के 3 स्तंभ हैं: न्यूनतम जुताई, कम से कम 30% स्थायी फसल अवशेष आवरण और फसल विविधीकरण।"}, {"s": "A", "qe": "Which tillage system completely eliminates primary tillage while restricting secondary tillage exclusively to the narrow seed-placement zone?", "qh": "किस जुताई प्रणाली में प्राथमिक जुताई पूरी तरह समाप्त कर दी जाती है और द्वितीयक जुताई केवल संकीर्ण बीज-स्थापना क्षेत्र तक सीमित रहती है?", "oe": ["Minimum tillage", "Zero tillage", "Stubble mulch tillage", "Strip tillage"], "oh": ["न्यूनतम जुताई", "शून्य जुताई", "स्टबल मल्च जुताई", "पट्टीदार जुताई"], "a": 1, "ee": "Zero tillage (No-till) avoids all primary tillage and opens only a narrow slit for seed placement; minimum tillage reduces passes but does not eliminate primary tillage completely.", "eh": "शून्य जुताई में प्राथमिक जुताई पूरी तरह बंद रहती है और केवल बीज डालने हेतु संकीर्ण खाँचा बनाया जाता है।"}, {"s": "A", "qe": "In the rice–wheat belt of the Indo-Gangetic Plains, zero-tillage sowing of wheat immediately after rice harvest is most effective in suppressing which obnoxious weed?", "qh": "सिंधु-गंगा के मैदानी क्षेत्रों की धान–गेहूँ प्रणाली में धान कटाई के तुरंत बाद शून्य जुताई से गेहूँ बोने पर किस प्रमुख खरपतवार का प्रकोप सर्वाधिक घटता है?", "oe": ["Chenopodium album", "Cyperus rotundus", "Phalaris minor", "Convolvulus arvensis"], "oh": ["बथुआ (Chenopodium album)", "मोथा (Cyperus rotundus)", "गेहूँसा (Phalaris minor)", "हिरनखुरी (Convolvulus arvensis)"], "a": 2, "ee": "Leaving the soil undisturbed in zero-till wheat prevents buried Phalaris minor seeds from being brought to the top germination zone and advances sowing by 10–15 days.", "eh": "शून्य जुताई में मिट्टी न पलटने से गेहूँसा (Phalaris minor) के बीज ऊपरी अंकुरण परत में नहीं आ पाते और बुवाई 10–15 दिन पहले हो जाती है।"}, {"s": "A", "qe": "A farmer prepares the field, applies a light pre-sowing irrigation 12 days before sowing, waits for the first flush of weeds to emerge, and destroys them with a shallow pass before seeding. This technique is known as:", "qh": "एक किसान खेत तैयार कर बुवाई से 12 दिन पहले हल्की सिंचाई करता है, खरपतवारों के पहले अंकुरण की प्रतीक्षा करता है और फिर बुवाई से पहले उथली जुताई से उन्हें नष्ट कर देता है। इस तकनीक को क्या कहते हैं?", "oe": ["Blind tillage", "Conservation tillage", "Summer fallowing", "Stale seedbed"], "oh": ["अंधी जुताई", "संरक्षण जुताई", "ग्रीष्मकालीन परती", "स्टेल सीडबेड"], "a": 3, "ee": "Stale seedbed flushes and kills early weeds prior to sowing; blind tillage is performed after sowing but before crop emergence.", "eh": "स्टेल सीडबेड में बुवाई से पहले खरपतवार उगाकर नष्ट किए जाते हैं, जबकि अंधी जुताई बुवाई के बाद लेकिन अंकुरण से पहले की जाती है।"}, {"s": "A", "qe": "Which of the following statements regarding 'Soil Tilth' is INCORRECT?", "qh": "'मृदा टिल्ट' (Soil Tilth) के संदर्भ में निम्नलिखित में से कौन सा कथन असत्य (INCORRECT) है?", "oe": ["It permanently alters the sand-silt-clay percentage", "It is a dynamic property altered by implements", "It has nearly 1:1 capillary to non-capillary pores", "It reflects the physical condition of soil after tillage"], "oh": ["यह बालू-सिल्ट-क्ले प्रतिशत को स्थायी रूप से बदलता है", "यह उपकरणों द्वारा बदला जाने वाला गतिशील गुण है", "इसमें सूक्ष्म व स्थूल रंध्र लगभग 1:1 होते हैं", "यह जुताई के बाद मृदा की भौतिक अवस्था दर्शाता है"], "a": 0, "ee": "Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately describe soil tilth.", "eh": "बालू-सिल्ट-क्ले का प्रतिशत मृदा बनावट (Texture) है जो जुताई से कभी नहीं बदलती; अन्य सभी कथन टिल्ट के लिए सत्य हैं।"}, {"s": "A", "qe": "Given below are two statements regarding summer ploughing in rainfed regions:\nStatement I: Deep summer ploughing exposes soil-borne pupae, fungal spores, and perennial weed rhizomes to intense solar radiation.\nStatement II: Summer ploughing across the slope reduces rainwater infiltration during pre-monsoon showers.\nChoose the correct option:", "qh": "वर्षा आधारित क्षेत्रों में ग्रीष्मकालीन जुताई के संदर्भ में दो कथन दिए गए हैं:\nकथन I: गहरी ग्रीष्मकालीन जुताई से मिट्टी में छिपे प्यूपा, कवक बीजाणु और बहुवर्षीय खरपतवारों के प्रकंद तेज धूप में नष्ट हो जाते हैं।\nकथन II: ढलान के आर-पार ग्रीष्मकालीन जुताई से प्री-मानसून वर्षा जल का अंतःस्रवण (Infiltration) घटता है।\nसही विकल्प चुनें:", "oe": ["Both Statement I and II are true", "Statement I is true, Statement II is false", "Both Statement I and II are false", "Statement I is false, Statement II is true"], "oh": ["कथन I और II दोनों सत्य हैं", "कथन I सत्य है, कथन II असत्य है", "कथन I और II दोनों असत्य हैं", "कथन I असत्य है, कथन II सत्य है"], "a": 1, "ee": "Summer ploughing across the slope INCREASES rainwater infiltration and minimizes runoff; Statement I is true while Statement II is false.", "eh": "ढलान के आर-पार ग्रीष्मकालीन जुताई वर्षा जल के अंतःस्रवण को बढ़ाती है, घटाती नहीं; अतः कथन I सत्य और कथन II असत्य है।"}, {"s": "A", "qe": "Which farm implement features two mouldboards attached back-to-back on a common share to throw soil simultaneously to both sides for making ridges and furrows?", "qh": "किस कृषि उपकरण में एक साझा फाल पर पीठ से पीठ सटाकर दो मोल्डबोर्ड लगे होते हैं, जो मेड़ और नाली (Ridges & Furrows) बनाने हेतु दोनों ओर मिट्टी फेंकते हैं?", "oe": ["Turn-wrest plough", "Chisel plough", "Ridger plough", "Rotary plough"], "oh": ["टर्न-रेस्ट हल", "चिसेल हल", "रिजर हल", "रोटरी हल"], "a": 2, "ee": "A ridger (double mouldboard) plough throws soil equally to both left and right sides to form ridges and furrows; turn-wrest plough is a one-way reversible plough.", "eh": "रिजर हल (डबल मोल्डबोर्ड) दोनों ओर मिट्टी फेंककर मेड़ और नालियाँ बनाता है; टर्न-रेस्ट हल एक-तरफा पलट हल है।"}, {"s": "A", "qe": "Who is globally credited as the 'Father of Zero Tillage' for pioneering long-term no-till crop production research in the United States?", "qh": "संयुक्त राज्य अमेरिका में दीर्घकालिक शून्य जुताई (No-Till) अनुसंधान की शुरुआत करने के लिए किसे विश्व स्तर पर 'शून्य जुताई का जनक' माना जाता है?", "oe": ["Rattan Lal", "Jethro Tull", "Edward Faulkner", "Glubler B. Triplett"], "oh": ["रतन लाल", "जेथ्रो टुल", "एडवर्ड फॉल्कनर", "ग्लबलर बी. ट्रिपलेट"], "a": 3, "ee": "Glubler B. Triplett (along with D.M. Van Doren) pioneered modern zero-tillage research; Edward Faulkner authored 'Plowman's Folly' (1943).", "eh": "ग्लबलर बी. ट्रिपलेट को आधुनिक शून्य जुताई का जनक माना जाता है, जबकि एडवर्ड फॉल्कनर ने 'प्लोमैन्स फॉली' लिखी थी।"}, {"s": "A", "qe": "To shatter a compacted sub-surface plough pan located at 35–45 cm depth without inverting the fertile topsoil, an agronomist should recommend:", "qh": "उपजाऊ ऊपरी मिट्टी को पलटे बिना 35–45 सेमी गहराई पर बनी सख्त जुताई परत (Plough Pan) को तोड़ने के लिए सस्य वैज्ञानिक किस उपकरण की अनुशंसा करेगा?", "oe": ["Sub-soiler plough", "Heavy disc plough", "Tractor-drawn rotavator", "Disc harrow"], "oh": ["सब-सॉइलर हल", "भारी डिस्क हल", "ट्रैक्टर चालित रोटावेटर", "डिस्क हैरो"], "a": 0, "ee": "A sub-soiler shatters deep compacted hardpans (35–60 cm) without bringing infertile subsoil to the surface; disc ploughs invert soil at shallower depths.", "eh": "सब-सॉइलर ऊपरी उपजाऊ मिट्टी को पलटे बिना 35–60 सेमी गहराई तक कठोर परत को तोड़ देता है।"}, {"s": "A", "qe": "Which combination of non-selective burn-down herbicides is most widely recommended prior to direct seeding in a Zero-Tillage field?", "qh": "शून्य जुताई (Zero Tillage) वाले खेत में सीधी बुवाई से पहले खड़े खरपतवारों को साफ करने (Burn-down) हेतु किन नॉन-सेलेक्टिव शाकनाशियों का सर्वाधिक उपयोग होता है?", "oe": ["Pendimethalin or Atrazine", "Paraquat or Glyphosate", "Isoproturon or Sulfosulfuron", "Metribuzin or Clodinafop"], "oh": ["पेंडीमेथालिन या एट्राज़ीन", "पैराक्वाट या ग्लाइफोसेट", "आइसोप्रोट्यूरॉन या सल्फोसल्फ्यूरॉन", "मेट्रीब्यूज़िन या क्लोडिनाफॉप"], "a": 1, "ee": "Paraquat (contact) and Glyphosate (systemic) are non-selective burn-down herbicides with negligible soil residual activity, ideal before zero-till drilling.", "eh": "पैराक्वाट (संपर्क) और ग्लाइफोसेट (प्रणालीगत) नॉन-सेलेक्टिव शाकनाशी हैं जिनका मिट्टी में अवशेष प्रभाव नगण्य होता है।"}, {"s": "A", "qe": "Blind hoeing / blind tillage is a specialized intercultural practice most commonly adopted in which pair of crops?", "qh": "अंधी जुताई (Blind Hoeing / Blind Tillage) एक विशिष्ट अंतःसस्य क्रिया है, जो मुख्यतः किस फसल युग्म में अपनाई जाती है?", "oe": ["Rice and Wheat", "Mustard and Chickpea", "Sugarcane and Potato", "Soybean and Groundnut"], "oh": ["धान और गेहूँ", "सरसों और चना", "गन्ना और आलू", "सोयाबीन और मूँगफली"], "a": 2, "ee": "Slow-emerging crops like sugarcane and potato benefit from blind hoeing after planting but before emergence to break surface crust and uproot early weeds.", "eh": "गन्ना और आलू जैसी देर से अंकुरित होने वाली फसलों में बुवाई के बाद व अंकुरण से पहले पपड़ी तोड़ने हेतु अंधी जुताई की जाती है।"}, {"s": "A", "qe": "In the Indo-Gangetic rice–wheat system, what is the exact operational advantage of the 'Happy Seeder' over a conventional zero-till seed drill?", "qh": "सिंधु-गंगा की धान–गेहूँ प्रणाली में पारंपरिक ज़ीरो-टिल सीड ड्रिल की तुलना में 'हैप्पी सीडर' का सटीक परिचालन लाभ क्या है?", "oe": ["Performs deep sub-soiling during wheat sowing", "Applies liquid urea and herbicide simultaneously", "Incorporates standing straw by full inversion", "Drills wheat directly into heavy loose paddy straw"], "oh": ["गेहूँ बुवाई के दौरान गहरी सब-सॉइलिंग करना", "तरल यूरिया और शाकनाशी एक साथ डालना", "खड़ी पराली को पूरी तरह मिट्टी में पलटना", "भारी ढीली धान की पराली में सीधे गेहूँ बोना"], "a": 3, "ee": "Conventional zero-till drills choke in heavy loose combine-harvested paddy straw; Happy Seeder uses flail blades to clear the furrow strip and lay straw as surface mulch.", "eh": "पारंपरिक ज़ीरो-टिल ड्रिल भारी पराली में फँस जाती है, जबकि हैप्पी सीडर पराली हटाकर सीधे गेहूँ बोता है और उसे मल्च की तरह बिछा देता है।"}, {"s": "A", "qe": "Which tillage operation is specifically designed to retain standing crop stubbles on the soil surface using V-shaped sweep blades to check wind erosion in arid plains?", "qh": "शुष्क मैदानों में वायु अपरदन रोकने हेतु V-आकार के स्वीप ब्लेड से फसल के ठूंठों को सतह पर बनाए रखने वाली जुताई कौन सी है?", "oe": ["Stubble mulch tillage", "Clean tillage", "Rotational tillage", "Wet puddling tillage"], "oh": ["स्टबल मल्च टिलेज", "क्लीन टिलेज", "रोटेशनल टिलेज", "वेट पडलिंग टिलेज"], "a": 0, "ee": "Stubble mulch tillage undercuts weed roots with sweep/blade implements while keeping crop residues upright on the surface to reduce wind velocity and evaporation.", "eh": "स्टबल मल्च टिलेज में स्वीप ब्लेड से खरपतवार काटकर फसल अवशेष सतह पर छोड़े जाते हैं जिससे वायु अपरदन व वाष्पीकरण घटता है।"}, {"s": "A", "qe": "Match List I (Tillage Term) with List II (Key Feature):\nA. Primary tillage — 1. Clod crushing & levelling\nB. Secondary tillage — 2. Opening compact soil\nC. Off-season tillage — 3. Conditioning soil during fallow\nD. Sub-soiling — 4. Breaking hardpan >35 cm\nChoose the correct match:", "qh": "सूची I (जुताई शब्द) को सूची II (प्रमुख विशेषता) से सुमेलित करें:\nA. प्राथमिक जुताई — 1. ढेले तोड़ना व समतलीकरण\nB. द्वितीयक जुताई — 2. सख्त मिट्टी को खोलना\nC. ऑफ-सीजन जुताई — 3. परती अवधि में मिट्टी तैयार करना\nD. सब-सॉइलिंग — 4. >35 सेमी कठोर परत तोड़ना\nसही मिलान चुनें:", "oe": ["A-1, B-2, C-3, D-4", "A-2, B-1, C-3, D-4", "A-2, B-3, C-1, D-4", "A-3, B-1, C-4, D-2"], "oh": ["A-1, B-2, C-3, D-4", "A-2, B-1, C-3, D-4", "A-2, B-3, C-1, D-4", "A-3, B-1, C-4, D-2"], "a": 1, "ee": "Primary tillage opens compact soil (2), secondary tillage crushes clods and levels (1), off-season tillage conditions fallow soil (3), and sub-soiling shatters deep hardpans (4).", "eh": "प्राथमिक जुताई मिट्टी खोलती है (2), द्वितीयक जुताई ढेले तोड़कर समतल करती है (1), ऑफ-सीजन जुताई परती में होती है (3) और सब-सॉइलिंग कठोर परत तोड़ती है (4)।"}, {"s": "A", "qe": "In Precision Agriculture, the technology that adjusts seed, fertilizer, or pesticide application rates automatically across sub-field zones using GPS prescription maps is:", "qh": "परिशुद्ध कृषि (Precision Agriculture) में GPS मैप के आधार पर खेत के विभिन्न हिस्सों में बीज, उर्वरक या कीटनाशी की मात्रा स्वचालित रूप से बदलने वाली तकनीक कौन सी है?", "oe": ["Remote Sensing Index (RSI)", "Global Navigation Telemetry (GNT)", "Variable Rate Technology (VRT)", "Automated Drip Fertigation (ADF)"], "oh": ["रिमोट सेंसिंग इंडेक्स (RSI)", "ग्लोबल नेविगेशन टेलीमेट्री (GNT)", "वेरिएबल रेट टेक्नोलॉजी (VRT)", "ऑटोमेटेड ड्रिप फर्टिगेशन (ADF)"], "a": 2, "ee": "Variable Rate Technology (VRT) links GPS/GIS prescription maps with smart applicators to vary input doses according to spatial soil/crop variability.", "eh": "वेरिएबल रेट टेक्नोलॉजी (VRT) GPS/GIS मैप के अनुसार खेत की स्थानिक विविधता के अनुरूप सटीक मात्रा में इनपुट देती है।"}, {"s": "A", "qe": "At which soil moisture consistency stage is tillage of heavy clay (Vertisol) soils considered optimal with minimum draft and maximum friability?", "qh": "भारी चिकनी (वर्टिसोल) मृदाओं में न्यूनतम खिंचाव (Draft) और अधिकतम भुरभुरेपन के लिए किस मृदा नमी अवस्था पर जुताई सर्वोत्तम मानी जाती है?", "oe": ["Plastic limit", "Sticky point", "Liquid limit", "Friable consistency"], "oh": ["सुघट्य सीमा (Plastic Limit)", "चिपचिपा बिंदु (Sticky Point)", "द्रव सीमा (Liquid Limit)", "भुरभुरी अवस्था (Friable Consistency)"], "a": 3, "ee": "Tilling clay soils in the friable consistency range (below the lower plastic limit) yields crumbly aggregates without clod formation or smearing.", "eh": "चिकनी मिट्टी की जुताई भुरभुरी अवस्था (प्लास्टिक सीमा से नीचे) में करने पर बड़े ढेले नहीं बनते और सर्वोत्तम टिल्ट प्राप्त होती है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

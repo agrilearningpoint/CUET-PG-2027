@@ -1,0 +1,533 @@
+{
+  "slug": "day02_test3",
+  "title": "Day 2 · Test 2C: Combined Revision (N03 + N04)",
+  "day": 2,
+  "duration_seconds": 1500,
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "Which parasitic weed is strictly classified as a TOTAL ROOT PARASITE (holoparasite) predominantly infesting Solanaceous crops and tobacco?",
+      "qh": "कौन सा परजीवी खरपतवार सख्ती से 'पूर्ण जड़ परजीवी' (Total Root Parasite) की श्रेणी में आता है जो मुख्यतः सोलेनेसी फसलों और तंबाकू को प्रभावित करता है?",
+      "oe": [
+        "Orobanche cernua",
+        "Cuscuta reflexa",
+        "Striga asiatica",
+        "Loranthus longiflorus"
+      ],
+      "oh": [
+        "ओरोबैंकी (Orobanche cernua)",
+        "अमरबेल (Cuscuta reflexa)",
+        "स्ट्राइगा (Striga asiatica)",
+        "लोरैंथस (Loranthus longiflorus)"
+      ],
+      "a": 0,
+      "ee": "CL-OS mnemonic: Cuscuta = Total Stem, Loranthus = Partial Stem, Orobanche = Total Root (tobacco/mustard/solanaceous), Striga = Partial Root (sorghum/maize/sugarcane).",
+      "eh": "CL-OS नियम: अमरबेल (पूर्ण तना), लोरैंथस (आंशिक तना), ओरोबैंकी (पूर्ण जड़ - तंबाकू/सरसों), स्ट्राइगा (आंशिक जड़ - ज्वार/गन्ना)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "The classic bio-control agent Zygogramma bicolorata (Mexican beetle), introduced in India in 1983, is host-specific against which invasive weed?",
+      "qh": "भारत में 1983 में लाया गया जैविक नियंत्रण कीट 'ज़ाइगोग्रामा बाइकोलोराटा' (मेक्सिकन बीटल) किस आक्रामक खरपतवार के विरुद्ध विशिष्ट रूप से प्रभावी है?",
+      "oe": [
+        "Lantana camara",
+        "Parthenium hysterophorus",
+        "Eichhornia crassipes",
+        "Opuntia dillenii"
+      ],
+      "oh": [
+        "लैंटाना कैमरा",
+        "पार्थेनियम हिस्टेरोफोरस",
+        "आइकॉर्निया क्रेसिपेस",
+        "ओपंशिया डिलेनी"
+      ],
+      "a": 1,
+      "ee": "Zygogramma bicolorata defoliates Parthenium (carrot grass); Neochetina spp. targets Eichhornia; Crocidosema/Teleonemia targets Lantana; Dactylopius targets Opuntia.",
+      "eh": "ज़ाइगोग्रामा बाइकोलोराटा गाजर घास (Parthenium) का जैविक शत्रु है; नियोचेटिना जलकुंभी और डैक्टाइलोपियस नागफनी का नियंत्रण करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "Which of the following is a classic 'Mimicry Weed' of transplanted rice during early vegetative stages due to near-identical leaf morphology?",
+      "qh": "प्रारंभिक वानस्पतिक अवस्था में लगभग समान पत्ती आकारिकी के कारण रोपाई वाले धान का प्रमुख 'नकलची खरपतवार' (Mimicry Weed) कौन सा है?",
+      "oe": [
+        "Phalaris minor",
+        "Avena fatua",
+        "Echinochloa crus-galli",
+        "Cynodon dactylon"
+      ],
+      "oh": [
+        "फैलारिस माइनर",
+        "एवेना फैटुआ",
+        "इकाइनोक्लोआ क्रस-गैली",
+        "साइनोडॉन डैक्टाइलोन"
+      ],
+      "a": 2,
+      "ee": "Echinochloa crus-galli (barnyard grass) mimics rice seedlings; Phalaris minor and Avena fatua are mimicry weeds of wheat.",
+      "eh": "सावां घास (Echinochloa crus-galli) धान का नकलची खरपतवार है, जबकि गेहूँसा और जंगली जई गेहूँ के नकलची खरपतवार हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "A weed growing in a cultivated crop field where another crop species was previously grown (e.g., wheat plants emerging in a succeeding chickpea field) is termed:",
+      "qh": "जब किसी बोई गई फसल के खेत में पिछली फसल के पौधे अनचाहे रूप से उग आएँ (जैसे चने के खेत में गेहूँ के पौधे), तो उन्हें क्या कहा जाता है?",
+      "oe": [
+        "Rogue weed",
+        "Obligate weed",
+        "Absolute weed",
+        "Relative weed"
+      ],
+      "oh": [
+        "रोग खरपतवार",
+        "अविकल्पी खरपतवार",
+        "निरपेक्ष खरपतवार",
+        "सापेक्ष खरपतवार"
+      ],
+      "a": 3,
+      "ee": "Relative weeds are other crop species growing out of place (e.g., wheat in chickpea); rogues are off-type plants of the SAME crop species.",
+      "eh": "दूसरे फसल के पौधे सापेक्ष खरपतवार (Relative weed) कहलाते हैं, जबकि उसी फसल की अन्य किस्म के पौधे रोग (Rogue) कहलाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "Which herbicide must strictly be applied as Pre-Plant Incorporation (PPI) due to its high volatility and rapid photodecomposition on the soil surface?",
+      "qh": "उच्च वाष्पशीलता और सूर्य के प्रकाश में तीव्र अपघटन (Photodecomposition) के कारण किस शाकनाशी को सख्ती से बुवाई-पूर्व मृदा मिलावट (PPI) के रूप में देना आवश्यक है?",
+      "oe": [
+        "Fluchloralin",
+        "Pendimethalin",
+        "Atrazine",
+        "Sulfosulfuron"
+      ],
+      "oh": [
+        "फ्लूक्लोरालिन",
+        "पेंडीमेथालिन",
+        "एट्राज़ीन",
+        "सल्फोसल्फ्यूरॉन"
+      ],
+      "a": 0,
+      "ee": "Fluchloralin (Basalin) and Trifluralin are dinitroaniline herbicides highly prone to volatilization and photodegradation, requiring immediate soil incorporation (PPI).",
+      "eh": "फ्लूक्लोरालिन अत्यधिक वाष्पशील व प्रकाश-संवेदनशील है, इसलिए इसे बुवाई से पहले मिट्टी में मिलाना (PPI) आवश्यक होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "The critical period of crop–weed competition for most short-duration Kharif field crops (such as maize, soybean, and pulses) generally spans:",
+      "qh": "अधिकांश कम अवधि की खरीफ फसलों (जैसे मक्का, सोयाबीन और दलहन) के लिए फसल–खरपतवार प्रतिस्पर्धा की क्रांतिक अवधि (Critical Period) सामान्यतः कितनी होती है?",
+      "oe": [
+        "0–15 DAS",
+        "15–45 DAS",
+        "45–75 DAS",
+        "60–90 DAS"
+      ],
+      "oh": [
+        "0–15 बुवाई के दिन",
+        "15–45 बुवाई के दिन",
+        "45–75 बुवाई के दिन",
+        "60–90 बुवाई के दिन"
+      ],
+      "a": 1,
+      "ee": "Keeping the field weed-free during the first 1/4th to 1/3rd of crop duration (typically 15–45 DAS) prevents the bulk of economic yield loss.",
+      "eh": "फसल अवधि के शुरुआती एक-तिहाई हिस्से (15–45 दिन) में खेत को खरपतवार-मुक्त रखने से मुख्य उपज हानि रोकी जा सकती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "In the HRAC mode-of-action classification, 2,4-D selectively controls broad-leaved weeds in cereal crops primarily by acting as a:",
+      "qh": "HRAC क्रिया-विधि वर्गीकरण में, 2,4-D अनाज की फसलों में चौड़ी पत्ती वाले खरपतवारों को मुख्यतः किस रूप में कार्य करके नियंत्रित करता है?",
+      "oe": [
+        "Photosystem II inhibitor",
+        "ALS enzyme inhibitor",
+        "Synthetic auxin mimic",
+        "EPSPS pathway blocker"
+      ],
+      "oh": [
+        "फोटोसिस्टम II अवरोधक",
+        "ALS एंजाइम अवरोधक",
+        "कृत्रिम ऑक्सिन अनुकारी",
+        "EPSPS मार्ग अवरोधक"
+      ],
+      "a": 2,
+      "ee": "2,4-D is a phenoxy synthetic auxin causing uncontrolled meristematic growth in dicots; Atrazine inhibits PS-II, Sulfosulfuron inhibits ALS, and Glyphosate blocks EPSPS.",
+      "eh": "2,4-D कृत्रिम ऑक्सिन है जो द्विबीजपत्री में अनियंत्रित वृद्धि से मृत्यु करता है; एट्राज़ीन PS-II और ग्लाइफोसेट EPSPS को रोकता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "Which bio-herbicide (mycoherbicide) consisting of spores of Colletotrichum gloeosporioides f. sp. aeschynomene is commercially used to control northern jointvetch in rice?",
+      "qh": "धान में नॉर्दर्न जॉइंटवेच के नियंत्रण हेतु प्रयुक्त 'कोलेटोट्राइकम ग्लोइओस्पोरियोइड्स' बीजाणुओं पर आधारित व्यावसायिक बायो-हर्बिसाइड कौन सा है?",
+      "oe": [
+        "DeVine",
+        "Casst",
+        "Biomal",
+        "Collego"
+      ],
+      "oh": [
+        "डीवाइन (DeVine)",
+        "कास्ट (Casst)",
+        "बायोमाल (Biomal)",
+        "कॉलेगो (Collego)"
+      ],
+      "a": 3,
+      "ee": "Collego (Colletotrichum gloeosporioides) controls Aeschynomene in rice/soybean; DeVine (Phytophthora palmivora) controls strangler vine in citrus.",
+      "eh": "कॉलेगो (Collego) धान में जॉइंटवेच नियंत्रित करता है, जबकि डीवाइन (DeVine) नींबू वर्गीय बागों में स्ट्रैंगलर वाइन के लिए प्रयुक्त होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "Which herbicide is recommended as a selective post-emergence spray against isoproturon-resistant Phalaris minor in wheat?",
+      "qh": "गेहूँ में आइसोप्रोट्यूरॉन-प्रतिरोधी गेहूँसा (Phalaris minor) के प्रभावी नियंत्रण के लिए कौन सा चयनात्मक अंकुरणोत्तर (Post-emergence) शाकनाशी अनुशंसित है?",
+      "oe": [
+        "Sulfosulfuron",
+        "2,4-D sodium salt",
+        "Alachlor",
+        "Butachlor"
+      ],
+      "oh": [
+        "सल्फोसल्फ्यूरॉन",
+        "2,4-डी सोडियम लवण",
+        "एलाक्लोर",
+        "ब्यूटाक्लोर"
+      ],
+      "a": 0,
+      "ee": "Sulfosulfuron (25 g a.i./ha) and Clodinafop-propargyl (60 g a.i./ha) at 30–35 DAS effectively control isoproturon-resistant Phalaris minor in wheat.",
+      "eh": "सल्फोसल्फ्यूरॉन (25 ग्राम/हे) और क्लोडिनाफॉप प्रतिरोधी गेहूँसा के नियंत्रण हेतु 30–35 दिन पर छिड़के जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "The world's first documented case of herbicide resistance in India (1992–93) was reported in Phalaris minor against which herbicide?",
+      "qh": "भारत में शाकनाशी प्रतिरोध (Herbicide Resistance) का पहला प्रलेखित मामला (1992–93) गेहूँसा (Phalaris minor) में किस शाकनाशी के विरुद्ध दर्ज हुआ था?",
+      "oe": [
+        "Atrazine",
+        "Isoproturon",
+        "Pendimethalin",
+        "Metribuzin"
+      ],
+      "oh": [
+        "एट्राज़ीन",
+        "आइसोप्रोट्यूरॉन",
+        "पेंडीमेथालिन",
+        "मेट्रीब्यूज़िन"
+      ],
+      "a": 1,
+      "ee": "R.K. Malik and S. Singh (HAU, Hisar) documented isoproturon resistance in Phalaris minor in 1992–93 across Haryana and Punjab.",
+      "eh": "1992–93 में हरियाणा व पंजाब में गेहूँसा (Phalaris minor) में आइसोप्रोट्यूरॉन के विरुद्ध भारत का पहला शाकनाशी प्रतिरोध दर्ज हुआ।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "What is the exact commercial quantity of Pendimethalin 30% EC required to apply 1.0 kg active ingredient (a.i.) per hectare over 1.0 hectare?",
+      "qh": "1.0 हेक्टेयर क्षेत्र में पेंडीमेथालिन की 1.0 किग्रा सक्रिय तत्व (a.i.) मात्रा देने हेतु 30% EC व्यावसायिक उत्पाद की सटीक मात्रा कितनी लगेगी?",
+      "oe": [
+        "2.50 litres",
+        "3.00 litres",
+        "3.33 litres",
+        "4.00 litres"
+      ],
+      "oh": [
+        "2.50 लीटर",
+        "3.00 लीटर",
+        "3.33 लीटर",
+        "4.00 लीटर"
+      ],
+      "a": 2,
+      "ee": "Commercial dose = (Recommended a.i. × 100) / % a.i. = (1.0 × 100) / 30 = 3.33 litres/ha.",
+      "eh": "व्यावसायिक मात्रा = (अनुशंसित सक्रिय तत्व × 100) / % सक्रिय तत्व = (1.0 × 100) / 30 = 3.33 लीटर/हेक्टेयर।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "ICAR–Directorate of Weed Research (DWR), the premier national institute for weed science in India, is headquartered at:",
+      "qh": "भारत में खरपतवार विज्ञान का प्रमुख राष्ट्रीय संस्थान 'ICAR–खरपतवार अनुसंधान निदेशालय (DWR)' कहाँ स्थित है?",
+      "oe": [
+        "Karnal, Haryana",
+        "Bhopal, Madhya Pradesh",
+        "Hyderabad, Telangana",
+        "Jabalpur, Madhya Pradesh"
+      ],
+      "oh": [
+        "करनाल, हरियाणा",
+        "भोपाल, मध्य प्रदेश",
+        "हैदराबाद, तेलंगाना",
+        "जबलपुर, मध्य प्रदेश"
+      ],
+      "a": 3,
+      "ee": "ICAR–DWR is located at Jabalpur (MP); CIAE is at Bhopal (MP), CRIDA at Hyderabad, and CSSRI/IIWBR at Karnal.",
+      "eh": "ICAR–DWR जबलपुर (मध्य प्रदेश) में स्थित है; CIAE भोपाल में, CRIDA हैदराबाद में और CSSRI करनाल में स्थित है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "At which soil moisture constant is water held at a matric tension of −0.33 bar (−1/3 atm) in medium-textured soils after excess gravitational water has drained?",
+      "qh": "अतिरिक्त गुरुत्वीय जल के निकल जाने के बाद मध्यम बनावट वाली मृदाओं में −0.33 बार (−1/3 atm) तनाव पर धारित जल किस मृदा नमी स्थिरांक को दर्शाता है?",
+      "oe": [
+        "Field capacity",
+        "Saturation capacity",
+        "Permanent wilting point",
+        "Hygroscopic coefficient"
+      ],
+      "oh": [
+        "क्षेत्र क्षमता (Field Capacity)",
+        "संतृप्ति क्षमता",
+        "स्थायी म्लानि बिंदु",
+        "आर्द्रताग्राही गुणांक"
+      ],
+      "a": 0,
+      "ee": "Field Capacity = −0.33 bar (upper limit of available water); Permanent Wilting Point = −15 bar (lower limit); Hygroscopic Coefficient = −31 bar.",
+      "eh": "क्षेत्र क्षमता −0.33 बार पर, स्थायी म्लानि बिंदु −15 बार पर और आर्द्रताग्राही गुणांक −31 बार पर होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "In Wheat, if a farmer has water available for ONLY ONE irrigation during the entire crop season, which growth stage is the most critical for scheduling it?",
+      "qh": "गेहूँ की फसल में यदि किसान के पास पूरे मौसम में केवल एक सिंचाई के लिए पानी उपलब्ध हो, तो सबसे क्रांतिक अवस्था कौन सी है?",
+      "oe": [
+        "Late tillering stage",
+        "Crown Root Initiation (CRI)",
+        "Booting / Flowering stage",
+        "Dough maturity stage"
+      ],
+      "oh": [
+        "अंतिम कल्ले निकलना",
+        "शीर्ष जड़ बनना (CRI)",
+        "बाली निकलना / पुष्पन",
+        "दूधिया / आटा अवस्था"
+      ],
+      "a": 1,
+      "ee": "Crown Root Initiation (CRI, 20–25 DAS) is the single most critical irrigation stage in wheat; missing it causes the steepest grain yield drop.",
+      "eh": "शीर्ष जड़ अवस्था (CRI, बुवाई के 20–25 दिन बाद) गेहूँ की सबसे महत्वपूर्ण सिंचाई अवस्था है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "Which pressurized irrigation method achieves the highest water application efficiency (~90–95%) and is best suited for wide-spaced orchards, sugarcane, and saline water?",
+      "qh": "कौन सी दाबयुक्त सिंचाई विधि सर्वाधिक जल उपयोग दक्षता (~90–95%) प्रदान करती है और बागानों, गन्ने व लवणीय जल हेतु सर्वोत्तम है?",
+      "oe": [
+        "Check basin irrigation",
+        "Furrow irrigation",
+        "Drip (Trickle) irrigation",
+        "Sprinkler irrigation"
+      ],
+      "oh": [
+        "क्यारी विधि सिंचाई",
+        "कूंड (Furrow) सिंचाई",
+        "टपक (Drip) सिंचाई",
+        "फव्वारा (Sprinkler) सिंचाई"
+      ],
+      "a": 2,
+      "ee": "Drip irrigation delivers water directly to the root zone at low pressure (1–2.5 kg/cm²), saving 40–70% water with 90–95% application efficiency.",
+      "eh": "टपक (ड्रिप) सिंचाई सीधे जड़ क्षेत्र में बूंद-बूंद जल देती है जिससे 90–95% दक्षता व 40–70% पानी की बचत होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "The Tensiometer (Irrometer) reliably measures soil matric potential only up to which upper tension limit before air entry breaks the water column?",
+      "qh": "टेंसियोमीटर (इरोमीटर) जल स्तंभ टूटने से पहले किस अधिकतम तनाव सीमा तक मृदा मैट्रिक विभव को विश्वसनीय रूप से मापता है?",
+      "oe": [
+        "0.33 bar",
+        "15.0 bar",
+        "5.00 bar",
+        "0.85 bar"
+      ],
+      "oh": [
+        "0.33 बार",
+        "15.0 बार",
+        "5.00 बार",
+        "0.85 बार"
+      ],
+      "a": 3,
+      "ee": "Tensiometers work effectively from 0 to 0.85 bar (85 kPa), making them ideal for sandy soils and frequent-irrigation vegetable crops.",
+      "eh": "टेंसियोमीटर केवल 0 से 0.85 बार तक सटीक कार्य करता है, अतः यह बलुई मिट्टी व सब्जियों की सिंचाई निर्धारण हेतु उपयुक्त है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "In the climatological approach of irrigation scheduling (IW/CPE ratio), if Irrigation Water (IW) depth is 60 mm and the recommended IW/CPE ratio is 0.75, at what Cumulative Pan Evaporation (CPE) should irrigation be applied?",
+      "qh": "सिंचाई निर्धारण के जलवायु दृष्टिकोण (IW/CPE अनुपात) में यदि सिंचाई जल गहराई (IW) 60 मिमी और अनुशंसित IW/CPE अनुपात 0.75 हो, तो कितने संचयी पैन वाष्पीकरण (CPE) पर सिंचाई करनी चाहिए?",
+      "oe": [
+        "80 mm",
+        "60 mm",
+        "45 mm",
+        "90 mm"
+      ],
+      "oh": [
+        "80 मिमी",
+        "60 मिमी",
+        "45 मिमी",
+        "90 मिमी"
+      ],
+      "a": 0,
+      "ee": "CPE = IW / Ratio = 60 / 0.75 = 80 mm. When cumulative USWB Class A pan evaporation reaches 80 mm, 60 mm irrigation is applied.",
+      "eh": "CPE = IW / अनुपात = 60 / 0.75 = 80 मिमी संचयी वाष्पीकरण होने पर अगली सिंचाई दी जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "Which type of anti-transpirant reduces transpirational water loss by reflecting incident solar radiation and lowering leaf temperature (e.g., Kaolin 5%)?",
+      "qh": "कौन सा वाष्पोत्सर्जन-रोधी (Anti-transpirant) आपतित सौर विकिरण को परावर्तित कर पत्ती का तापमान घटाकर जल हानि कम करता है (जैसे काओलिन 5%)?",
+      "oe": [
+        "Stomatal closing type",
+        "Reflectant type",
+        "Film-forming type",
+        "Growth retardant type"
+      ],
+      "oh": [
+        "रंध्र बंद करने वाला",
+        "परावर्तक प्रकार (Reflectant)",
+        "फिल्म बनाने वाला",
+        "वृद्धि अवरोधक प्रकार"
+      ],
+      "a": 1,
+      "ee": "Kaolin (5%) is a reflectant; PMA and Atrazine are stomatal closing; Mobil leaf/hexadecanol are film-forming; Cycocel (CCC) is a growth retardant.",
+      "eh": "काओलिन परावर्तक (Reflectant) है; PMA/एट्राज़ीन रंध्र बंद करने वाले, हेक्साडेकेनॉल फिल्म बनाने वाले और CCC वृद्धि अवरोधक हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "Under the IW/CPE ratio method, which crop generally requires the HIGHEST IW/CPE ratio (1.20) due to its shallow root system and high moisture sensitivity?",
+      "qh": "IW/CPE अनुपात विधि में उथली जड़ प्रणाली और उच्च नमी संवेदनशीलता के कारण किस फसल को सर्वाधिक IW/CPE अनुपात (1.20) की आवश्यकता होती है?",
+      "oe": [
+        "Safflower",
+        "Chickpea",
+        "Rice",
+        "Sorghum"
+      ],
+      "oh": [
+        "कुसुम",
+        "चना",
+        "धान",
+        "ज्वार"
+      ],
+      "a": 2,
+      "ee": "Rice requires the highest IW/CPE ratio (1.20), wheat/maize ~0.8–0.9, chickpea ~0.4–0.6, and safflower the lowest (~0.4).",
+      "eh": "धान को सर्वाधिक IW/CPE अनुपात (1.20) चाहिए, गेहूँ को ~0.9 और कुसुम को सबसे कम (~0.4) की आवश्यकता होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "Water Use Efficiency (WUE) of a crop expressed as Crop Water Use Efficiency (CWUE) is mathematically defined as:",
+      "qh": "किसी फसल की 'फसल जल उपयोग दक्षता' (Crop Water Use Efficiency, CWUE) को गणितीय रूप से कैसे परिभाषित किया जाता है?",
+      "oe": [
+        "Total Biomass / Rainfall Received (B / R)",
+        "Economic Yield / Total Water Applied (Y / WR)",
+        "Evapotranspiration / Economic Yield (ET / Y)",
+        "Economic Yield / Evapotranspiration (Y / ET)"
+      ],
+      "oh": [
+        "कुल जैवभार / प्राप्त वर्षा (B / R)",
+        "आर्थिक उपज / कुल प्रयुक्त जल (Y / WR)",
+        "वाष्पोत्सर्जन / आर्थिक उपज (ET / Y)",
+        "आर्थिक उपज / वाष्पोत्सर्जन (Y / ET)"
+      ],
+      "a": 3,
+      "ee": "Crop WUE = Y / ET (kg/ha-mm), whereas Field WUE = Y / WR (where WR = ET + deep percolation + seepage losses).",
+      "eh": "फसल WUE = Y / ET होती है, जबकि क्षेत्र (Field) WUE = Y / WR (कुल प्रयुक्त जल) होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "Which crop exhibits the HIGHEST total water requirement (mm) among major Indian field crops, while which has the highest Water Use Efficiency (kg/ha-mm)?",
+      "qh": "भारत की प्रमुख फसलों में किसकी कुल जल माँग (mm) सर्वाधिक है और किसकी जल उपयोग दक्षता (WUE) सर्वाधिक होती है?",
+      "oe": [
+        "Sugarcane; Finger millet",
+        "Rice; Finger millet",
+        "Sugarcane; Rice",
+        "Banana; Wheat"
+      ],
+      "oh": [
+        "गन्ना; रागी (Finger millet)",
+        "धान; रागी (Finger millet)",
+        "गन्ना; धान",
+        "केला; गेहूँ"
+      ],
+      "a": 0,
+      "ee": "Sugarcane has the highest total water requirement (1500–2500 mm), while Finger millet (Ragi, ~13.4 kg/ha-mm) has the highest WUE and Rice (~3.7) the lowest.",
+      "eh": "गन्ने की कुल जल माँग सर्वाधिक (1500–2500 मिमी) है, जबकि रागी (Finger millet) की जल उपयोग दक्षता सर्वाधिक (~13.4) होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "To determine the actual evapotranspiration and water requirement of lowland rice under field conditions, which specialized method is employed?",
+      "qh": "खेत की परिस्थितियों में निचले धान के वास्तविक वाष्पोत्सर्जन और जल माँग को मापने के लिए किस विशिष्ट तकनीक का उपयोग किया जाता है?",
+      "oe": [
+        "Parshall flume method",
+        "Drum culture technique",
+        "Gypsum block method",
+        "Neutron probe method"
+      ],
+      "oh": [
+        "पार्शल फ्लूम विधि",
+        "ड्रम कल्चर तकनीक",
+        "जिप्सम ब्लॉक विधि",
+        "न्यूट्रॉन प्रोब विधि"
+      ],
+      "a": 1,
+      "ee": "The Drum Culture Technique (Dastane et al., 1966) uses three embedded metallic drums in paddy fields to partition ET, percolation, and effective rainfall.",
+      "eh": "ड्रम कल्चर तकनीक (दस्ताने, 1966) द्वारा धान के खेत में वाष्पोत्सर्जन, रिसाव और प्रभावी वर्षा का सटीक मापन किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "Which surface irrigation method is most suitable for undulating topography and light sandy soils where surface flooding causes excessive deep percolation?",
+      "qh": "ऊबड़-खाबड़ स्थलाकृति और हल्की बलुई मृदाओं में, जहाँ सतही सिंचाई से अत्यधिक रिसाव हानि होती है, कौन सी सिंचाई विधि सर्वाधिक उपयुक्त है?",
+      "oe": [
+        "Border strip method",
+        "Check basin method",
+        "Sprinkler irrigation",
+        "Surge flow irrigation"
+      ],
+      "oh": [
+        "बॉर्डर स्ट्रिप विधि",
+        "क्यारी (Check Basin) विधि",
+        "फव्वारा (Sprinkler) सिंचाई",
+        "सर्ज फ्लो सिंचाई"
+      ],
+      "a": 2,
+      "ee": "Sprinkler irrigation suits undulating terrain and high-infiltration sandy soils without requiring costly land levelling, saving 30–50% water.",
+      "eh": "फव्वारा (स्प्रिंकलर) सिंचाई ऊबड़-खाबड़ भूमि और बलुई मिट्टी में बिना समतलीकरण के 30–50% पानी बचाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "In furrow-irrigated crops, one hectare-centimetre (1 ha-cm) of irrigation water is exactly equivalent to what volume of water?",
+      "qh": "सिंचाई मापन में एक हेक्टेयर-सेंटीमीटर (1 ha-cm) जल की मात्रा कितने लीटर के ठीक बराबर होती है?",
+      "oe": [
+        "10,000 litres",
+        "28,300 litres",
+        "10,00,000 litres",
+        "1,00,000 litres"
+      ],
+      "oh": [
+        "10,000 लीटर",
+        "28,300 लीटर",
+        "10,00,000 लीटर",
+        "1,00,000 लीटर"
+      ],
+      "a": 3,
+      "ee": "1 ha = 10,000 m²; 1 cm = 0.01 m; Volume = 10,000 × 0.01 = 100 m³ = 1,00,000 litres (1 ha-mm = 10,000 L; 1 ha-m = 10^7 L).",
+      "eh": "1 हेक्टेयर-सेमी = 100 घन मीटर = 1,00,000 लीटर (1 हेक्टेयर-मिमी = 10,000 लीटर)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N03_N04",
+      "qe": "Which of the following is a 'Stomatal Closing' type anti-transpirant commonly tested in dryland stress physiology?",
+      "qh": "शुष्क भूमि तनाव कार्यिकी में सामान्यतः परीक्षित 'रंध्र बंद करने वाला' (Stomatal Closing) वाष्पोत्सर्जन-रोधी कौन सा है?",
+      "oe": [
+        "PMA (10⁻⁴ M)",
+        "Kaolin (5%)",
+        "Hexadecanol",
+        "Cycocel (CCC)"
+      ],
+      "oh": [
+        "PMA (10⁻⁴ M)",
+        "काओलिन (5%)",
+        "हेक्साडेकेनॉल",
+        "साइकोसेल (CCC)"
+      ],
+      "a": 0,
+      "ee": "PMA (10^-4 M), ABA, and low-dose Atrazine induce partial stomatal closure; Kaolin is a reflectant, Hexadecanol is film-forming, and CCC is a growth retardant.",
+      "eh": "PMA और ABA रंध्र बंद करने वाले वाष्पोत्सर्जन-रोधी हैं; काओलिन परावर्तक, हेक्साडेकेनॉल फिल्म-निर्माता और CCC वृद्धि अवरोधक है।"
+    }
+  ]
+}
