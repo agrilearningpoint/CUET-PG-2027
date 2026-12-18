@@ -1,0 +1,75 @@
+name: CUET PG 2027 — 58-Day Daily Auto-Poster (IST)
+
+on:
+  schedule:
+    # Exact IST coaching bells converted to UTC (IST = UTC + 5:30):
+    # 08:00 AM IST -> 02:30 UTC (Morning Plan)
+    - cron: "30 2 * * *"
+    # 09:00 AM IST -> 03:30 UTC (Note 1 PDF / Phase 2 Mega 1 / Phase 4 Mock 1)
+    - cron: "30 3 * * *"
+    # 10:00 AM IST -> 04:30 UTC (Test 1A / Phase 3 Subj 1)
+    - cron: "30 4 * * *"
+    # 02:00 PM IST -> 08:30 UTC (Note 2 PDF / Phase 2 Mega 2 / Phase 4 Mock 2)
+    - cron: "30 8 * * *"
+    # 03:00 PM IST -> 09:30 UTC (Test 1B / Phase 3 Subj 2)
+    - cron: "30 9 * * *"
+    # 05:00 PM IST -> 11:30 UTC (Test 1C Combined / Phase 3 Subj 3)
+    - cron: "30 11 * * *"
+
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "Slot to run (0800, 0900, 1000, 1400, 1500, 1700)"
+        required: true
+        type: choice
+        options:
+          - "0800"
+          - "0900"
+          - "1000"
+          - "1400"
+          - "1500"
+          - "1700"
+      day:
+        description: "Day number override (1-58, or 0 for auto IST date)"
+        required: false
+        default: "0"
+        type: string
+      dry_run:
+        description: "Dry run only (do not post to Telegram)"
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: cuet-pg-coaching-${{ github.event.schedule || inputs.slot }}
+  cancel-in-progress: false
+
+jobs:
+  post-coaching-slot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run scheduled coaching slot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GITHUB_EVENT_SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.slot }}" ]; then
+            ARGS="$ARGS --slot ${{ inputs.slot }}"
+          fi
+          if [ -n "${{ inputs.day }}" ] && [ "${{ inputs.day }}" != "0" ]; then
+            ARGS="$ARGS --day ${{ inputs.day }}"
+          fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          python3 coaching_engine/run_scheduled_slot.py $ARGS
