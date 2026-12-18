@@ -100,12 +100,21 @@ async function runSlot(env, dayNum, slot) {
       `🕔 <b>05:00 PM:</b> ${dayObj.slot_1700}\n\n` +
       `🎯 <b>Daily Target:</b> ${dayObj.daily_qs} Exam-Oriented Questions (+4 / -1)\n` +
       `🌾 <b>AGRI QUIZ WORLD · By Satyam Sir &amp; Team</b>`;
-    return tgCall(env, "sendMessage", {
+    const res = await tgCall(env, "sendMessage", {
       chat_id: env.TELEGRAM_CHAT_ID,
       text,
       parse_mode: "HTML",
       disable_web_page_preview: true,
     });
+    const msgId = res && res.result && res.result.message_id;
+    if (msgId) {
+      await tgCall(env, "pinChatMessage", {
+        chat_id: env.TELEGRAM_CHAT_ID,
+        message_id: msgId,
+        disable_notification: true,
+      });
+    }
+    return res;
   }
 
   // Phase 1 Note PDF slots (Days 1–30: 09:00 AM -> Note 1, 02:00 PM -> Note 2)

@@ -165,13 +165,25 @@ def run_slot(
             f"🌾 <b>AGRI QUIZ WORLD · By Satyam Sir &amp; Team</b>"
         )
         if dry_run:
-            print(f"[DRY-RUN] Day {day_num} {slot}: Morning Plan ({len(text)} chars)")
+            print(f"[DRY-RUN] Day {day_num} {slot}: Morning Plan ({len(text)} chars) + auto-pin (silent)")
             return {"ok": True, "dry_run": True}
-        return tg_call(
+        res = tg_call(
             bot_token,
             "sendMessage",
             {"chat_id": chat_id, "text": text, "parse_mode": "HTML", "disable_web_page_preview": True},
         )
+        msg_id = res.get("result", {}).get("message_id")
+        if msg_id:
+            try:
+                tg_call(
+                    bot_token,
+                    "pinChatMessage",
+                    {"chat_id": chat_id, "message_id": msg_id, "disable_notification": True},
+                )
+                print(f"Pinned Day {day_num} Morning Plan (message_id={msg_id})")
+            except Exception as pin_err:
+                print(f"Warning: could not pin Morning Plan: {pin_err}")
+        return res
 
     # Phase 1 Study Note PDF slots (Days 1–30: 09:00 AM -> Note 1, 02:00 PM -> Note 2)
     if day_num <= 30 and slot in ("0900", "1400"):
