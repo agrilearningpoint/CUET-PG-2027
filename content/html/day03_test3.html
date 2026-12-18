@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 3 · Test 3C: Combined Revision (N05 + N06) | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 3 · Test 3C: Combined Revision (N05 + N06)", "nA": 25, "nB": 0, "dur": 1500, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "Who authored 'An Agricultural Testament' (1940) and pioneered the Indore method of aerobic composting in India?", "qh": "'एन एग्रीकल्चरल टेस्टामेंट' (1940) के लेखक और भारत में इंदौर वायवीय कंपोस्टिंग विधि के प्रवर्तक कौन थे?", "oe": ["Sir Albert Howard", "Rudolf Steiner", "Masanobu Fukuoka", "Palekar Subhash"], "oh": ["सर अल्बर्ट हॉवर्ड", "रुडोल्फ स्टाइनर", "मसानोबू फुकुओका", "सुभाष पालेकर"], "a": 0, "ee": "Sir Albert Howard pioneered the Indore composting method; Rudolf Steiner founded Biodynamic farming; Masanobu Fukuoka pioneered Natural Farming.", "eh": "सर अल्बर्ट हॉवर्ड ने इंदौर विधि दी; रुडोल्फ स्टाइनर ने बायोडायनामिक और मसानोबू फुकुओका ने प्राकृतिक खेती की शुरुआत की।"}, {"s": "A", "qe": "Which Indian state became the world's first 100% certified organic state in January 2016?", "qh": "जनवरी 2016 में भारत का कौन सा राज्य विश्व का पहला 100% प्रमाणित जैविक राज्य बना?", "oe": ["Uttarakhand", "Sikkim", "Meghalaya", "Himachal Pradesh"], "oh": ["उत्तराखंड", "सिक्किम", "मेघालय", "हिमाचल प्रदेश"], "a": 1, "ee": "Sikkim was officially declared India's and the world's first 100% organic state in January 2016, covering ~75,000 ha of farmland.", "eh": "सिक्किम जनवरी 2016 में विश्व का पहला 100% प्रमाणित जैविक राज्य घोषित हुआ था।"}, {"s": "A", "qe": "Under the National Programme for Organic Production (NPOP), which nodal agency administers organic accreditation and certification standards in India?", "qh": "राष्ट्रीय जैविक उत्पादन कार्यक्रम (NPOP) के तहत भारत में जैविक प्रमाणीकरण मानकों का संचालन कौन सी नोडल एजेंसी करती है?", "oe": ["NABARD", "FSSAI", "APEDA", "ICAR"], "oh": ["नाबार्ड (NABARD)", "एफएसएसएआई (FSSAI)", "एपीडा (APEDA)", "आईसीएआर (ICAR)"], "a": 2, "ee": "APEDA (Ministry of Commerce & Industry) implements NPOP (launched 2001) and regulates the 'India Organic' trademark.", "eh": "एपीडा (APEDA) राष्ट्रीय जैविक उत्पादन कार्यक्रम (NPOP, 2001) का क्रियान्वयन और 'इंडिया ऑर्गेनिक' लोगो का नियमन करता है।"}, {"s": "A", "qe": "Which central government scheme launched in 2015 promotes cluster-based organic farming using Participatory Guarantee System (PGS-India) certification?", "qh": "2015 में शुरू की गई कौन सी केंद्र सरकार की योजना PGS-India प्रमाणीकरण के साथ क्लस्टर-आधारित जैविक खेती को बढ़ावा देती है?", "oe": ["RKVY", "PMFBY", "PMKSY", "PKVY"], "oh": ["आरकेवीवाई (RKVY)", "पीएमएफबीवाई (PMFBY)", "पीएमकेएसवाई (PMKSY)", "पीकेवीवाई (PKVY)"], "a": 3, "ee": "Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.", "eh": "परंपरागत कृषि विकास योजना (PKVY) क्लस्टर आधारित जैविक खेती और PGS-India प्रमाणीकरण को बढ़ावा देती है।"}, {"s": "A", "qe": "In Zero Budget Natural Farming (ZBNF), which indigenous microbial formulation is used specifically as a seed treatment to prevent seed-borne diseases?", "qh": "शून्य बजट प्राकृतिक खेती (ZBNF) में बीज जनित रोगों की रोकथाम हेतु बीजोपचार के लिए किस देसी सूक्ष्मजीवी घोल का उपयोग होता है?", "oe": ["Beejamrit", "Jeevamrit", "Neemastra", "Agniastra"], "oh": ["बीजामृत", "जीवामृत", "नीमास्त्र", "अग्नियास्त्र"], "a": 0, "ee": "ZBNF has four pillars: Beejamrit (seed treatment), Jeevamrit (soil microbial culture), Acchadana (mulching), and Whapasa (moisture-air balance).", "eh": "ZBNF में बीजामृत बीजोपचार के लिए, जीवामृत मिट्टी संवर्धन के लिए और नीमास्त्र/अग्नियास्त्र कीट नियंत्रण के लिए प्रयुक्त होते हैं।"}, {"s": "A", "qe": "The standard conversion period required for an annual crop field to obtain full organic certification under NPOP is generally:", "qh": "NPOP के अंतर्गत किसी वार्षिक फसल खेत को पूर्ण जैविक प्रमाणीकरण प्राप्त करने हेतु सामान्य रूपांतरण अवधि (Conversion Period) कितनी होती है?", "oe": ["6 months", "24 months", "12 months", "36 months"], "oh": ["6 माह", "24 माह", "12 माह", "36 माह"], "a": 1, "ee": "Under NPOP, annual crops require a 24-month (2-year) conversion period prior to sowing, while perennial crops require 36 months (3 years).", "eh": "NPOP के अनुसार वार्षिक फसलों हेतु 2 वर्ष (24 माह) और बहुवर्षीय फसलों हेतु 3 वर्ष (36 माह) की रूपांतरण अवधि आवश्यक है।"}, {"s": "A", "qe": "In Precision Farming, the Normalized Difference Vegetation Index (NDVI) is mathematically calculated using which two spectral bands?", "qh": "परिशुद्ध खेती में सामान्यीकृत अंतर वनस्पति सूचकांक (NDVI) की गणना किन दो स्पेक्ट्रल बैंड से की जाती है?", "oe": ["(Green − Red) / (Green + Red)", "(Red − NIR) / (Red + NIR)", "(NIR − Red) / (NIR + Red)", "(Blue − NIR) / (Blue + NIR)"], "oh": ["(Green − Red) / (Green + Red)", "(Red − NIR) / (Red + NIR)", "(NIR − Red) / (NIR + Red)", "(Blue − NIR) / (Blue + NIR)"], "a": 2, "ee": "NDVI = (NIR − Red) / (NIR + Red). Healthy green vegetation strongly reflects NIR and absorbs Red, giving values closer to +1.", "eh": "NDVI = (NIR − Red) / (NIR + Red) होता है; स्वस्थ हरित वनस्पति का मान +1 के निकट होता है।"}, {"s": "A", "qe": "Which handheld optical sensor tool compares crop leaf greenness against a calibrated palette to guide real-time top-dressing of nitrogen in rice and wheat?", "qh": "धान व गेहूँ में नाइट्रोजन की वास्तविक समय टॉप-ड्रेसिंग हेतु पत्ती के हरेपन की तुलना मानक रंग पट्टिका से करने वाला उपकरण कौन सा है?", "oe": ["SPAD Meter", "Tensiometer", "Ceptometer", "Leaf Colour Chart"], "oh": ["स्पैड मीटर", "टेंसियोमीटर", "सेप्टोमीटर", "लीफ कलर चार्ट"], "a": 3, "ee": "Leaf Colour Chart (LCC, developed by IRRI) matches leaf greenness visually (4-panel/6-panel); SPAD meter measures chlorophyll digitally.", "eh": "लीफ कलर चार्ट (LCC) पत्ती के हरेपन की रंग पट्टिका से तुलना करता है, जबकि स्पैड मीटर डिजिटल क्लोरोफिल रीडिंग देता है।"}, {"s": "A", "qe": "Which statement accurately differentiates 'Biodynamic Farming' from conventional organic farming?", "qh": "निम्नलिखित में से कौन सा कथन 'बायोडायनामिक खेती' को सामान्य जैविक खेती से सटीक रूप से अलग करता है?", "oe": ["Integrates lunar calendar & preparations", "Uses synthetic urea sparingly", "Avoids all animal manures", "Relies strictly on hydroponics"], "oh": ["चंद्र कैलेंडर व विशिष्ट तैयारियाँ जोड़ती है", "यूरिया का सीमित उपयोग करती है", "सभी पशु खादों से बचती है", "केवल हाइड्रोपोनिक्स पर आधारित है"], "a": 0, "ee": "Biodynamic farming (Rudolf Steiner, 1924) incorporates cosmic/lunar planting rhythms and numbered preparations (BD-500 to BD-508).", "eh": "बायोडायनामिक खेती (रुडोल्फ स्टाइनर) में चंद्र चक्र एवं BD-500 से BD-508 तक की विशिष्ट तैयारियाँ शामिल होती हैं।"}, {"s": "A", "qe": "Given two statements on Conservation Agriculture (CA):\nStatement I: Permanent soil cover minimizes raindrop impact and thermal fluctuations.\nStatement II: Continuous deep inversion ploughing is mandatory in CA to suppress perennial weeds.\nChoose the correct option:", "qh": "संरक्षण कृषि (CA) पर दो कथन दिए गए हैं:\nकथन I: स्थायी मृदा आवरण वर्षा की बूंदों के आघात और तापमान उतार-चढ़ाव को कम करता है।\nकथन II: बहुवर्षीय खरपतवार रोकने के लिए CA में लगातार गहरी पलट जुताई अनिवार्य है।\nसही विकल्प चुनें:", "oe": ["Both Statement I and II are true", "Statement I is true, Statement II is false", "Both Statement I and II are false", "Statement I is false, Statement II is true"], "oh": ["कथन I और II दोनों सत्य हैं", "कथन I सत्य है, कथन II असत्य है", "कथन I और II दोनों असत्य हैं", "कथन I असत्य है, कथन II सत्य है"], "a": 1, "ee": "CA strictly mandates minimal mechanical soil disturbance (zero/no-till), NOT deep inversion ploughing.", "eh": "संरक्षण कृषि में न्यूनतम जुताई अनिवार्य होती है, न कि गहरी पलट जुताई; अतः कथन I सत्य और कथन II असत्य है।"}, {"s": "A", "qe": "In the 'One Straw Revolution' philosophy of Natural Farming, Masanobu Fukuoka advocated four 'Do-Nothing' principles. Which of the following is NOT one of them?", "qh": "मसानोबू फुकुओका के 'वन स्ट्रॉ रेवोल्यूशन' में प्राकृतिक खेती के चार सिद्धांतों में निम्नलिखित में से कौन सा शामिल नहीं है?", "oe": ["No cultivation", "No chemical fertilizer", "No crop residue", "No weeding"], "oh": ["कोई जुताई नहीं", "कोई रासायनिक खाद नहीं", "कोई फसल अवशेष नहीं", "कोई निराई नहीं"], "a": 2, "ee": "Fukuoka's four principles are: no cultivation, no chemical fertilizer/compost, no weeding, and no pesticides—crop residue mulching IS essential.", "eh": "फुकुओका के 4 सिद्धांत हैं: न जुताई, न रासायनिक उर्वरक, न निराई और न कीटनाशी; फसल अवशेष मल्चिंग आवश्यक है।"}, {"s": "A", "qe": "What is the recommended threshold reading on an IRRI 4-panel Leaf Colour Chart (LCC) below which nitrogen top-dressing is advised in transplanted rice?", "qh": "रोपाई वाले धान में IRRI के 4-पैनल लीफ कलर चार्ट (LCC) पर किस मान से कम रीडिंग आने पर नाइट्रोजन टॉप-ड्रेसिंग की सलाह दी जाती है?", "oe": ["Below shade 2", "Below shade 3", "Below shade 5", "Below shade 4"], "oh": ["शेड 2 से कम", "शेड 3 से कम", "शेड 5 से कम", "शेड 4 से कम"], "a": 3, "ee": "For transplanted rice (high-yielding inbreds/hybrids), N is top-dressed when median LCC reading falls below 4 (below 3 for basmati/direct-seeded rice).", "eh": "रोपाई वाले धान में LCC रीडिंग 4 से कम होने पर (बासमती में 3 से कम पर) नाइट्रोजन की टॉप-ड्रेसिंग की जाती है।"}, {"s": "A", "qe": "Which semi-dwarfing gene was introduced into high-yielding tropical Indica rice cultivars (e.g., IR-8, Jaya) from the Taiwanese line Dee-Geo-Woo-Gen?", "qh": "ताइवानी वंशक्रम डी-जियो-वू-जेन (Dee-Geo-Woo-Gen) से उच्च उपज वाली धान किस्मों (जैसे IR-8, जया) में कौन सा बौनापन जीन डाला गया था?", "oe": ["sd-1 (DGWG)", "Norin-10", "Rht-B1", "O2 (Opaque-2)"], "oh": ["sd-1 (DGWG)", "नोरिन-10", "Rht-B1", "ओपेक-2 (O2)"], "a": 0, "ee": "The sd-1 gene from Dee-Geo-Woo-Gen gave semi-dwarf stature to rice; Norin-10 (Rht-B1/Rht-D1) gave semi-dwarfing in wheat.", "eh": "धान में बौनापन जीन sd-1 (डी-जियो-वू-जेन) से और गेहूँ में नोरिन-10 (Rht-B1/Rht-D1) से आया था।"}, {"s": "A", "qe": "What is the optimum seed rate required per hectare for transplanting rice using the Dapog nursery method?", "qh": "डैपोग (Dapog) नर्सरी विधि से धान की रोपाई करने के लिए प्रति हेक्टेयर आदर्श बीज दर कितनी होती है?", "oe": ["20–25 kg/ha", "40–45 kg/ha", "60–75 kg/ha", "90–100 kg/ha"], "oh": ["20–25 किग्रा/हे", "40–45 किग्रा/हे", "60–75 किग्रा/हे", "90–100 किग्रा/हे"], "a": 1, "ee": "Dapog uses ~3 kg/m² over 25–30 m² (roughly 75–90 kg/ha total; standard wet bed 20–25 kg/ha for hybrids/SRI 5–8 kg/ha). Note: standard raised wet-bed is 40–45 kg/ha for inbreds.", "eh": "सामान्य वेट-बेड विधि में इनब्रेड धान की बीज दर 40–45 किग्रा/हे (संकर 15–20, SRI 5–8 किग्रा/हे) होती है।"}, {"s": "A", "qe": "In the System of Rice Intensification (SRI), seedlings are transplanted at which exact age and hill spacing?", "qh": "धान की गहन प्रणाली (SRI) में पौध की रोपाई किस सटीक आयु और दूरी पर की जाती है?", "oe": ["30–35 days; 15×15 cm", "21–25 days; 20×10 cm", "8–12 days; 25×25 cm", "40–45 days; 30×15 cm"], "oh": ["30–35 दिन; 15×15 सेमी", "21–25 दिन; 20×10 सेमी", "8–12 दिन; 25×25 सेमी", "40–45 दिन; 30×15 सेमी"], "a": 2, "ee": "SRI uses young single seedlings (8–12 days old, 2-leaf stage) planted widely at 25×25 cm in moist (non-flooded) aerobic soil.", "eh": "SRI में 8–12 दिन की एकल पौध को 25×25 सेमी की दूरी पर नम (बिना जलभराव) मिट्टी में रोपा जाता है।"}, {"s": "A", "qe": "Khaira disease of lowland rice, characterized by rusty-brown spots on older leaves and stunted growth, is caused by deficiency of:", "qh": "धान का खैरा रोग, जिसमें पुरानी पत्तियों पर कत्थई-भूरे धब्बे और बौनी वृद्धि दिखती है, किस पोषक तत्व की कमी से होता है?", "oe": ["Iron", "Boron", "Manganese", "Zinc"], "oh": ["लौह (Fe)", "बोरॉन (B)", "मैंगनीज (Mn)", "जस्ता (Zn)"], "a": 3, "ee": "Khaira disease (discovered by Y.L. Nene at Pantnagar, 1966) is caused by Zinc deficiency; managed by 0.5% ZnSO4 + 0.25% lime spray.", "eh": "खैरा रोग (वाई.एल. नेने, 1966) जस्ता (Zn) की कमी से होता है; उपचार हेतु 0.5% ZnSO4 का छिड़काव किया जाता है।"}, {"s": "A", "qe": "In the Indo-Gangetic Plains, what is the standard botanical name and family of bread wheat (covering ~87% of India's wheat area)?", "qh": "सिंधु-गंगा के मैदानों में उगाए जाने वाले रोटी गेहूँ (भारत के ~87% गेहूँ क्षेत्र) का सही वानस्पतिक नाम व गुणसूत्र संख्या क्या है?", "oe": ["Triticum aestivum (2n=42)", "Triticum durum (2n=28)", "Triticum dicoccum (2n=28)", "Triticum monococcum (2n=14)"], "oh": ["ट्रिटिकम एस्टिवम (2n=42)", "ट्रिटिकम ड्यूरम (2n=28)", "ट्रिटिकम डाइकोकम (2n=28)", "ट्रिटिकम मोनोकोकम (2n=14)"], "a": 0, "ee": "Triticum aestivum (2n=6x=42, hexaploid bread wheat) occupies ~87%; T. durum (2n=28, macaroni wheat) ~12%; T. dicoccum (emmer) ~1%.", "eh": "ट्रिटिकम एस्टिवम (षट्गुणित, 2n=42) भारत के ~87% गेहूँ क्षेत्र पर उगाया जाता है; ड्यूरम ~12% क्षेत्र पर होता है।"}, {"s": "A", "qe": "In dwarf Mexican wheat varieties, which sowing depth is strictly recommended so that the coleoptile emerges cleanly and crown roots form properly?", "qh": "बौनी मेक्सिकन गेहूँ किस्मों में कोलियोप्टाइल के सही अंकुरण और शीर्ष जड़ विकास हेतु बुवाई की आदर्श गहराई कितनी रखी जाती है?", "oe": ["2–3 cm", "4–5 cm", "7–8 cm", "10–12 cm"], "oh": ["2–3 सेमी", "4–5 सेमी", "7–8 सेमी", "10–12 सेमी"], "a": 1, "ee": "Dwarf wheat has a short coleoptile (~5 cm), so sowing deeper than 5 cm causes poor emergence; optimal depth is 4–5 cm.", "eh": "बौने गेहूँ का कोलियोप्टाइल छोटा (~5 सेमी) होता है, इसलिए 4–5 सेमी से अधिक गहराई पर बुवाई से अंकुरण गिर जाता है।"}, {"s": "A", "qe": "The classic high-yielding rice variety 'Jaya', hailed as India's 'Miracle Rice', was developed by Dr. S.V.S. Shastry from which cross?", "qh": "भारत का 'चमत्कारी धान' (Miracle Rice) कहलाने वाली किस्म 'जया' डॉ. एस.वी.एस. शास्त्री द्वारा किस संकरण से विकसित की गई थी?", "oe": ["Peta × DGWG", "IR-8 × Basmati-370", "TN-1 × T-141", "TN-1 × Mahsuri"], "oh": ["पेटा × DGWG", "IR-8 × बासमती-370", "TN-1 × T-141", "TN-1 × महसूरी"], "a": 2, "ee": "Jaya = TN-1 × T-141 (outyielded IR-8); IR-8 = Peta × DGWG (world's miracle rice developed at IRRI, 1966).", "eh": "जया = TN-1 × T-141 (भारत का चमत्कारी धान), जबकि IR-8 = पेटा × DGWG (विश्व का चमत्कारी धान)।"}, {"s": "A", "qe": "What is the optimum temperature range during grain-filling in wheat to avoid forced maturity and shrivelled grains (terminal heat stress)?", "qh": "गेहूँ में दाना भरते समय समय-पूर्व पकाव और सिकुड़े दानों (टर्मिनल हीट स्ट्रेस) से बचने के लिए आदर्श तापमान सीमा क्या है?", "oe": ["10–14 °C", "16–20 °C", "30–34 °C", "23–25 °C"], "oh": ["10–14 °C", "16–20 °C", "30–34 °C", "23–25 °C"], "a": 3, "ee": "Ideal wheat temperatures: germination 20–25 °C, tillering 16–20 °C, and grain filling 23–25 °C; above 30 °C causes terminal heat stress.", "eh": "गेहूँ में अंकुरण 20–25 °C, कल्ले निकलना 16–20 °C और दाना भराव 23–25 °C पर सर्वोत्तम होता है।"}, {"s": "A", "qe": "In the rice nitrogen-use efficiency practice called 'Deep Placement', which slow-release form is inserted 7–10 cm into the reduced zone of puddled soil?", "qh": "धान में नाइट्रोजन उपयोग दक्षता बढ़ाने हेतु पडल मिट्टी के अपचयित क्षेत्र (7–10 सेमी) में कौन सा उर्वरक रूप गहराई में रखा जाता है?", "oe": ["Urea supergranules", "Ammonium nitrate", "Calcium ammonium nitrate", "Sodium nitrate"], "oh": ["यूरिया सुपरग्रेन्यूल्स", "अमोनियम नाइट्रेट", "कैल्शियम अमोनियम नाइट्रेट", "सोडियम नाइट्रेट"], "a": 0, "ee": "Placing Urea Supergranules (USG) or using ammoniacal fertilizers in the anaerobic reduced zone stops nitrification-denitrification loss.", "eh": "यूरिया सुपरग्रेन्यूल्स (USG) को अपचयित क्षेत्र में रखने से नाइट्रीकरण व विनाइट्रीकरण द्वारा होने वाली N हानि रुक जाती है।"}, {"s": "A", "qe": "Which test is used to confirm the protein quality and baking strength of bread wheat flour based on gluten elasticity?", "qh": "रोटी गेहूँ के आटे में ग्लूटेन लोच के आधार पर प्रोटीन गुणवत्ता व बेकिंग शक्ति की जाँच के लिए कौन सा परीक्षण प्रयुक्त होता है?", "oe": ["Tetrazolium test", "Pelshenke test", "Brix reading", "Iodine test"], "oh": ["टेट्राज़ोलियम परीक्षण", "पेलशेंके परीक्षण", "ब्रिक्स रीडिंग", "आयोडीन परीक्षण"], "a": 1, "ee": "Pelshenke (fermentation time) test and Sedimentation value evaluate wheat gluten strength and bread-making quality.", "eh": "पेलशेंके परीक्षण गेहूँ के आटे में ग्लूटेन की शक्ति और रोटी बनाने की गुणवत्ता निर्धारित करता है।"}, {"s": "A", "qe": "Which Indian rice species is predominantly cultivated in West Africa and serves as a donor for biotic/abiotic stress tolerance in NERICA hybrids?", "qh": "पश्चिम अफ्रीका में मुख्यतः उगाई जाने वाली कौन सी धान प्रजाति नेरिका (NERICA) संकरों में तनाव सहिष्णुता दाता के रूप में प्रयुक्त हुई?", "oe": ["Oryza sativa", "Oryza rufipogon", "Oryza glaberrima", "Oryza nivara"], "oh": ["ओराइजा सैटाइवा", "ओराइजा रूफीपोगोन", "ओराइजा ग्लैबेरिमा", "ओराइजा निवारा"], "a": 2, "ee": "NERICA (New Rice for Africa) combines high yield of Asian O. sativa with stress/weed resilience of African O. glaberrima.", "eh": "नेरिका (NERICA) एशियाई ओराइजा सैटाइवा और अफ्रीकी ओराइजा ग्लैबेरिमा के संकरण से विकसित की गई है।"}, {"s": "A", "qe": "In the world's first high-yielding wheat variety 'HD-2967' and 'HD-3086' (Pusa Gautami), which ICAR institute played the lead breeding role?", "qh": "उच्च उपज वाली प्रसिद्ध गेहूँ किस्मों 'HD-2967' और 'HD-3086' (पूसा गौतमी) के विकास में किस ICAR संस्थान की प्रमुख भूमिका थी?", "oe": ["ICAR-IIWBR, Karnal", "ICAR-NRRI, Cuttack", "ICAR-IIRR, Hyderabad", "ICAR-IARI, New Delhi"], "oh": ["ICAR-IIWBR, करनाल", "ICAR-NRRI, कटक", "ICAR-IIRR, हैदराबाद", "ICAR-IARI, नई दिल्ली"], "a": 3, "ee": "The 'HD' (Hybrid Delhi / Pusa) series of wheat varieties are bred by ICAR-IARI, New Delhi.", "eh": "गेहूँ की सभी 'HD' (हाइब्रिड दिल्ली) श्रृंखला की किस्में ICAR-IARI, नई दिल्ली द्वारा विकसित की जाती हैं।"}, {"s": "A", "qe": "What is the optimum seed rate per hectare for normal-sown irrigated bread wheat (November 1–20) using a seed drill?", "qh": "सामान्य समय (1–20 नवंबर) पर सीड ड्रिल से बोए जाने वाले सिंचित रोटी गेहूँ की प्रति हेक्टेयर आदर्श बीज दर क्या है?", "oe": ["100 kg/ha", "60–75 kg/ha", "125–150 kg/ha", "160–175 kg/ha"], "oh": ["100 किग्रा/हे", "60–75 किग्रा/हे", "125–150 किग्रा/हे", "160–175 किग्रा/हे"], "a": 0, "ee": "Normal timely-sown irrigated wheat needs 100 kg/ha; late-sown or zero-till/broadcast wheat needs 125 kg/ha; dibbling needs 25–30 kg/ha.", "eh": "सामान्य बुवाई वाले सिंचित गेहूँ में 100 किग्रा/हे, देर से बुवाई में 125 किग्रा/हे और डिबलिंग में 25–30 किग्रा/हे बीज लगता है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

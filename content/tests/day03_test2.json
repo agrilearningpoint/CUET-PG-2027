@@ -1,0 +1,431 @@
+{
+  "slug": "day03_test2",
+  "title": "Day 3 · Test 3B: N06 Package of Practices: Rice & Wheat",
+  "day": 3,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N06",
+  "duration_seconds": 1200,
+  "contents_summary": "N06 Rice & Wheat Agronomy (10 PDF + 10 New)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which semi-dwarfing gene was introduced into high-yielding tropical Indica rice cultivars (e.g., IR-8, Jaya) from the Taiwanese line Dee-Geo-Woo-Gen?",
+      "qh": "ताइवानी वंशक्रम डी-जियो-वू-जेन (Dee-Geo-Woo-Gen) से उच्च उपज वाली धान किस्मों (जैसे IR-8, जया) में कौन सा बौनापन जीन डाला गया था?",
+      "oe": [
+        "sd-1 (DGWG)",
+        "Norin-10",
+        "Rht-B1",
+        "O2 (Opaque-2)"
+      ],
+      "oh": [
+        "sd-1 (DGWG)",
+        "नोरिन-10",
+        "Rht-B1",
+        "ओपेक-2 (O2)"
+      ],
+      "a": 0,
+      "ee": "The sd-1 gene from Dee-Geo-Woo-Gen gave semi-dwarf stature to rice; Norin-10 (Rht-B1/Rht-D1) gave semi-dwarfing in wheat.",
+      "eh": "धान में बौनापन जीन sd-1 (डी-जियो-वू-जेन) से और गेहूँ में नोरिन-10 (Rht-B1/Rht-D1) से आया था।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "What is the optimum seed rate required per hectare for transplanting rice using the Dapog nursery method?",
+      "qh": "डैपोग (Dapog) नर्सरी विधि से धान की रोपाई करने के लिए प्रति हेक्टेयर आदर्श बीज दर कितनी होती है?",
+      "oe": [
+        "20–25 kg/ha",
+        "40–45 kg/ha",
+        "60–75 kg/ha",
+        "90–100 kg/ha"
+      ],
+      "oh": [
+        "20–25 किग्रा/हे",
+        "40–45 किग्रा/हे",
+        "60–75 किग्रा/हे",
+        "90–100 किग्रा/हे"
+      ],
+      "a": 1,
+      "ee": "Dapog uses ~3 kg/m² over 25–30 m² (roughly 75–90 kg/ha total; standard wet bed 20–25 kg/ha for hybrids/SRI 5–8 kg/ha). Note: standard raised wet-bed is 40–45 kg/ha for inbreds.",
+      "eh": "सामान्य वेट-बेड विधि में इनब्रेड धान की बीज दर 40–45 किग्रा/हे (संकर 15–20, SRI 5–8 किग्रा/हे) होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the System of Rice Intensification (SRI), seedlings are transplanted at which exact age and hill spacing?",
+      "qh": "धान की गहन प्रणाली (SRI) में पौध की रोपाई किस सटीक आयु और दूरी पर की जाती है?",
+      "oe": [
+        "30–35 days; 15×15 cm",
+        "21–25 days; 20×10 cm",
+        "8–12 days; 25×25 cm",
+        "40–45 days; 30×15 cm"
+      ],
+      "oh": [
+        "30–35 दिन; 15×15 सेमी",
+        "21–25 दिन; 20×10 सेमी",
+        "8–12 दिन; 25×25 सेमी",
+        "40–45 दिन; 30×15 सेमी"
+      ],
+      "a": 2,
+      "ee": "SRI uses young single seedlings (8–12 days old, 2-leaf stage) planted widely at 25×25 cm in moist (non-flooded) aerobic soil.",
+      "eh": "SRI में 8–12 दिन की एकल पौध को 25×25 सेमी की दूरी पर नम (बिना जलभराव) मिट्टी में रोपा जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Khaira disease of lowland rice, characterized by rusty-brown spots on older leaves and stunted growth, is caused by deficiency of:",
+      "qh": "धान का खैरा रोग, जिसमें पुरानी पत्तियों पर कत्थई-भूरे धब्बे और बौनी वृद्धि दिखती है, किस पोषक तत्व की कमी से होता है?",
+      "oe": [
+        "Iron",
+        "Boron",
+        "Manganese",
+        "Zinc"
+      ],
+      "oh": [
+        "लौह (Fe)",
+        "बोरॉन (B)",
+        "मैंगनीज (Mn)",
+        "जस्ता (Zn)"
+      ],
+      "a": 3,
+      "ee": "Khaira disease (discovered by Y.L. Nene at Pantnagar, 1966) is caused by Zinc deficiency; managed by 0.5% ZnSO4 + 0.25% lime spray.",
+      "eh": "खैरा रोग (वाई.एल. नेने, 1966) जस्ता (Zn) की कमी से होता है; उपचार हेतु 0.5% ZnSO4 का छिड़काव किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the Indo-Gangetic Plains, what is the standard botanical name and family of bread wheat (covering ~87% of India's wheat area)?",
+      "qh": "सिंधु-गंगा के मैदानों में उगाए जाने वाले रोटी गेहूँ (भारत के ~87% गेहूँ क्षेत्र) का सही वानस्पतिक नाम व गुणसूत्र संख्या क्या है?",
+      "oe": [
+        "Triticum aestivum (2n=42)",
+        "Triticum durum (2n=28)",
+        "Triticum dicoccum (2n=28)",
+        "Triticum monococcum (2n=14)"
+      ],
+      "oh": [
+        "ट्रिटिकम एस्टिवम (2n=42)",
+        "ट्रिटिकम ड्यूरम (2n=28)",
+        "ट्रिटिकम डाइकोकम (2n=28)",
+        "ट्रिटिकम मोनोकोकम (2n=14)"
+      ],
+      "a": 0,
+      "ee": "Triticum aestivum (2n=6x=42, hexaploid bread wheat) occupies ~87%; T. durum (2n=28, macaroni wheat) ~12%; T. dicoccum (emmer) ~1%.",
+      "eh": "ट्रिटिकम एस्टिवम (षट्गुणित, 2n=42) भारत के ~87% गेहूँ क्षेत्र पर उगाया जाता है; ड्यूरम ~12% क्षेत्र पर होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In dwarf Mexican wheat varieties, which sowing depth is strictly recommended so that the coleoptile emerges cleanly and crown roots form properly?",
+      "qh": "बौनी मेक्सिकन गेहूँ किस्मों में कोलियोप्टाइल के सही अंकुरण और शीर्ष जड़ विकास हेतु बुवाई की आदर्श गहराई कितनी रखी जाती है?",
+      "oe": [
+        "2–3 cm",
+        "4–5 cm",
+        "7–8 cm",
+        "10–12 cm"
+      ],
+      "oh": [
+        "2–3 सेमी",
+        "4–5 सेमी",
+        "7–8 सेमी",
+        "10–12 सेमी"
+      ],
+      "a": 1,
+      "ee": "Dwarf wheat has a short coleoptile (~5 cm), so sowing deeper than 5 cm causes poor emergence; optimal depth is 4–5 cm.",
+      "eh": "बौने गेहूँ का कोलियोप्टाइल छोटा (~5 सेमी) होता है, इसलिए 4–5 सेमी से अधिक गहराई पर बुवाई से अंकुरण गिर जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The classic high-yielding rice variety 'Jaya', hailed as India's 'Miracle Rice', was developed by Dr. S.V.S. Shastry from which cross?",
+      "qh": "भारत का 'चमत्कारी धान' (Miracle Rice) कहलाने वाली किस्म 'जया' डॉ. एस.वी.एस. शास्त्री द्वारा किस संकरण से विकसित की गई थी?",
+      "oe": [
+        "Peta × DGWG",
+        "IR-8 × Basmati-370",
+        "TN-1 × T-141",
+        "TN-1 × Mahsuri"
+      ],
+      "oh": [
+        "पेटा × DGWG",
+        "IR-8 × बासमती-370",
+        "TN-1 × T-141",
+        "TN-1 × महसूरी"
+      ],
+      "a": 2,
+      "ee": "Jaya = TN-1 × T-141 (outyielded IR-8); IR-8 = Peta × DGWG (world's miracle rice developed at IRRI, 1966).",
+      "eh": "जया = TN-1 × T-141 (भारत का चमत्कारी धान), जबकि IR-8 = पेटा × DGWG (विश्व का चमत्कारी धान)।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "What is the optimum temperature range during grain-filling in wheat to avoid forced maturity and shrivelled grains (terminal heat stress)?",
+      "qh": "गेहूँ में दाना भरते समय समय-पूर्व पकाव और सिकुड़े दानों (टर्मिनल हीट स्ट्रेस) से बचने के लिए आदर्श तापमान सीमा क्या है?",
+      "oe": [
+        "10–14 °C",
+        "16–20 °C",
+        "30–34 °C",
+        "23–25 °C"
+      ],
+      "oh": [
+        "10–14 °C",
+        "16–20 °C",
+        "30–34 °C",
+        "23–25 °C"
+      ],
+      "a": 3,
+      "ee": "Ideal wheat temperatures: germination 20–25 °C, tillering 16–20 °C, and grain filling 23–25 °C; above 30 °C causes terminal heat stress.",
+      "eh": "गेहूँ में अंकुरण 20–25 °C, कल्ले निकलना 16–20 °C और दाना भराव 23–25 °C पर सर्वोत्तम होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the rice nitrogen-use efficiency practice called 'Deep Placement', which slow-release form is inserted 7–10 cm into the reduced zone of puddled soil?",
+      "qh": "धान में नाइट्रोजन उपयोग दक्षता बढ़ाने हेतु पडल मिट्टी के अपचयित क्षेत्र (7–10 सेमी) में कौन सा उर्वरक रूप गहराई में रखा जाता है?",
+      "oe": [
+        "Urea supergranules",
+        "Ammonium nitrate",
+        "Calcium ammonium nitrate",
+        "Sodium nitrate"
+      ],
+      "oh": [
+        "यूरिया सुपरग्रेन्यूल्स",
+        "अमोनियम नाइट्रेट",
+        "कैल्शियम अमोनियम नाइट्रेट",
+        "सोडियम नाइट्रेट"
+      ],
+      "a": 0,
+      "ee": "Placing Urea Supergranules (USG) or using ammoniacal fertilizers in the anaerobic reduced zone stops nitrification-denitrification loss.",
+      "eh": "यूरिया सुपरग्रेन्यूल्स (USG) को अपचयित क्षेत्र में रखने से नाइट्रीकरण व विनाइट्रीकरण द्वारा होने वाली N हानि रुक जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which test is used to confirm the protein quality and baking strength of bread wheat flour based on gluten elasticity?",
+      "qh": "रोटी गेहूँ के आटे में ग्लूटेन लोच के आधार पर प्रोटीन गुणवत्ता व बेकिंग शक्ति की जाँच के लिए कौन सा परीक्षण प्रयुक्त होता है?",
+      "oe": [
+        "Tetrazolium test",
+        "Pelshenke test",
+        "Brix reading",
+        "Iodine test"
+      ],
+      "oh": [
+        "टेट्राज़ोलियम परीक्षण",
+        "पेलशेंके परीक्षण",
+        "ब्रिक्स रीडिंग",
+        "आयोडीन परीक्षण"
+      ],
+      "a": 1,
+      "ee": "Pelshenke (fermentation time) test and Sedimentation value evaluate wheat gluten strength and bread-making quality.",
+      "eh": "पेलशेंके परीक्षण गेहूँ के आटे में ग्लूटेन की शक्ति और रोटी बनाने की गुणवत्ता निर्धारित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which Indian rice species is predominantly cultivated in West Africa and serves as a donor for biotic/abiotic stress tolerance in NERICA hybrids?",
+      "qh": "पश्चिम अफ्रीका में मुख्यतः उगाई जाने वाली कौन सी धान प्रजाति नेरिका (NERICA) संकरों में तनाव सहिष्णुता दाता के रूप में प्रयुक्त हुई?",
+      "oe": [
+        "Oryza sativa",
+        "Oryza rufipogon",
+        "Oryza glaberrima",
+        "Oryza nivara"
+      ],
+      "oh": [
+        "ओराइजा सैटाइवा",
+        "ओराइजा रूफीपोगोन",
+        "ओराइजा ग्लैबेरिमा",
+        "ओराइजा निवारा"
+      ],
+      "a": 2,
+      "ee": "NERICA (New Rice for Africa) combines high yield of Asian O. sativa with stress/weed resilience of African O. glaberrima.",
+      "eh": "नेरिका (NERICA) एशियाई ओराइजा सैटाइवा और अफ्रीकी ओराइजा ग्लैबेरिमा के संकरण से विकसित की गई है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In the world's first high-yielding wheat variety 'HD-2967' and 'HD-3086' (Pusa Gautami), which ICAR institute played the lead breeding role?",
+      "qh": "उच्च उपज वाली प्रसिद्ध गेहूँ किस्मों 'HD-2967' और 'HD-3086' (पूसा गौतमी) के विकास में किस ICAR संस्थान की प्रमुख भूमिका थी?",
+      "oe": [
+        "ICAR-IIWBR, Karnal",
+        "ICAR-NRRI, Cuttack",
+        "ICAR-IIRR, Hyderabad",
+        "ICAR-IARI, New Delhi"
+      ],
+      "oh": [
+        "ICAR-IIWBR, करनाल",
+        "ICAR-NRRI, कटक",
+        "ICAR-IIRR, हैदराबाद",
+        "ICAR-IARI, नई दिल्ली"
+      ],
+      "a": 3,
+      "ee": "The 'HD' (Hybrid Delhi / Pusa) series of wheat varieties are bred by ICAR-IARI, New Delhi.",
+      "eh": "गेहूँ की सभी 'HD' (हाइब्रिड दिल्ली) श्रृंखला की किस्में ICAR-IARI, नई दिल्ली द्वारा विकसित की जाती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "What is the optimum seed rate per hectare for normal-sown irrigated bread wheat (November 1–20) using a seed drill?",
+      "qh": "सामान्य समय (1–20 नवंबर) पर सीड ड्रिल से बोए जाने वाले सिंचित रोटी गेहूँ की प्रति हेक्टेयर आदर्श बीज दर क्या है?",
+      "oe": [
+        "100 kg/ha",
+        "60–75 kg/ha",
+        "125–150 kg/ha",
+        "160–175 kg/ha"
+      ],
+      "oh": [
+        "100 किग्रा/हे",
+        "60–75 किग्रा/हे",
+        "125–150 किग्रा/हे",
+        "160–175 किग्रा/हे"
+      ],
+      "a": 0,
+      "ee": "Normal timely-sown irrigated wheat needs 100 kg/ha; late-sown or zero-till/broadcast wheat needs 125 kg/ha; dibbling needs 25–30 kg/ha.",
+      "eh": "सामान्य बुवाई वाले सिंचित गेहूँ में 100 किग्रा/हे, देर से बुवाई में 125 किग्रा/हे और डिबलिंग में 25–30 किग्रा/हे बीज लगता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Akiochi disease in lowland rice grown on degraded sandy soils low in iron is primarily caused by toxicity of:",
+      "qh": "कम लौह वाली अपक्षयित बलुई मृदाओं में उगे धान का 'अकियोची' (Akiochi) रोग मुख्यतः किस की विषाक्तता से होता है?",
+      "oe": [
+        "Excess nitrogen",
+        "Hydrogen sulphide",
+        "Manganese oxide",
+        "Sodium chloride"
+      ],
+      "oh": [
+        "अधिक नाइट्रोजन",
+        "हाइड्रोजन सल्फाइड",
+        "मैंगनीज ऑक्साइड",
+        "सोडियम क्लोराइड"
+      ],
+      "a": 1,
+      "ee": "Under flooded anaerobic conditions lacking free iron, sulphate reduces to toxic H2S (hydrogen sulphide), causing root rot (Akiochi).",
+      "eh": "लौह की कमी वाली जलभराव मिट्टी में सल्फेट H2S (हाइड्रोजन सल्फाइड) में बदल जाता है जिससे जड़ें सड़ जाती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which fragrant rice variety from India holds the distinction of being the world's longest-grain high-yielding aromatic basmati hybrid/cultivar released by IARI (2003)?",
+      "qh": "IARI द्वारा जारी (2003) भारत की कौन सी सुगंधित बासमती किस्म विश्व में सबसे लंबे दाने वाली उच्च उपज बासमती के रूप में प्रसिद्ध है?",
+      "oe": [
+        "Basmati-370",
+        "Taraori Basmati",
+        "Pusa Basmati-1121",
+        "Ranbir Basmati"
+      ],
+      "oh": [
+        "बासमती-370",
+        "तराई बासमती",
+        "पूसा बासमती-1121",
+        "रणबीर बासमती"
+      ],
+      "a": 2,
+      "ee": "Pusa Basmati-1121 (kernel length ~8.3–9.0 mm, elongates >2.5x on cooking) revolutionized India's basmati exports.",
+      "eh": "पूसा बासमती-1121 विश्व के सबसे लंबे बासमती दाने और पकाने पर सर्वाधिक फैलाव के लिए प्रसिद्ध है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In the 'FIRB' (Furrow Irrigated Raised Bed) system of wheat cultivation, approximately what percentage of irrigation water is saved compared to flat sowing?",
+      "qh": "गेहूँ की 'FIRB' (कूंड सिंचित उठी क्यारी) प्रणाली में समतल बुवाई की तुलना में लगभग कितने प्रतिशत सिंचाई जल की बचत होती है?",
+      "oe": [
+        "5–10%",
+        "75–80%",
+        "55–60%",
+        "25–30%"
+      ],
+      "oh": [
+        "5–10%",
+        "75–80%",
+        "55–60%",
+        "25–30%"
+      ],
+      "a": 3,
+      "ee": "FIRB saves 25–30% irrigation water, 25% seed rate, and reduces crop lodging under windy conditions.",
+      "eh": "FIRB विधि से 25–30% सिंचाई जल और 25% बीज की बचत होती है तथा फसल गिरने की समस्या घटती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The ratio of grain yield (economic) to total above-ground biomass (biological yield) is termed Harvest Index (HI). For modern semi-dwarf rice and wheat it is typically:",
+      "qh": "आर्थिक उपज (दाना) और कुल जैविक उपज (भूसा + दाना) के अनुपात को हार्वेस्ट इंडेक्स (HI) कहते हैं। आधुनिक बौने धान व गेहूँ में यह सामान्यतः कितना होता है?",
+      "oe": [
+        "0.40–0.45",
+        "0.20–0.25",
+        "0.60–0.65",
+        "0.75–0.80"
+      ],
+      "oh": [
+        "0.40–0.45",
+        "0.20–0.25",
+        "0.60–0.65",
+        "0.75–0.80"
+      ],
+      "a": 0,
+      "ee": "Modern semi-dwarf wheat and rice achieve HI of ~0.40–0.45 (40–45%), whereas traditional tall cultivars had HI of 0.25–0.30.",
+      "eh": "आधुनिक बौनी गेहूँ व धान किस्मों का हार्वेस्ट इंडेक्स ~0.40–0.45 (40–45%) होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Given two statements on Rice ecosystems:\nStatement I: Aus, Aman, and Boro are the three rice-growing seasons of West Bengal and Assam.\nStatement II: Aman rice is sown in winter (November–December) and harvested in summer (March–April).\nChoose the correct option:",
+      "qh": "धान पारिस्थितिकी पर दो कथन दिए गए हैं:\nकथन I: औस (Aus), अमन (Aman) और बोरो (Boro) पश्चिम बंगाल व असम के तीन धान मौसम हैं।\nकथन II: अमन धान सर्दियों (नवंबर–दिसंबर) में बोया जाता है और गर्मियों (मार्च–अप्रैल) में काटा जाता है।\nसही विकल्प चुनें:",
+      "oe": [
+        "Both Statement I and II are true",
+        "Statement I is true, Statement II is false",
+        "Both Statement I and II are false",
+        "Statement I is false, Statement II is true"
+      ],
+      "oh": [
+        "कथन I और II दोनों सत्य हैं",
+        "कथन I सत्य है, कथन II असत्य है",
+        "कथन I और II दोनों असत्य हैं",
+        "कथन I असत्य है, कथन II सत्य है"
+      ],
+      "a": 1,
+      "ee": "Aman is Kharif/winter rice (sown June–July, harvested Nov–Dec); BORO is spring/summer rice (sown Nov–Dec, harvested March–April).",
+      "eh": "अमन खरीफ (जून–जुलाई बुवाई) है जबकि बोरो (Nov–Dec बुवाई, March–April कटाई) होता है; अतः कथन I सत्य और II असत्य है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In hybrid rice seed production using the three-line (CGMS) system, which line is the 'Maintainer Line' used to keep the male-sterile A-line fertile?",
+      "qh": "तीन-लाइन (CGMS) संकर धान बीज उत्पादन में नर-बंध्य A-लाइन को बनाए रखने वाली 'मेंटेनर लाइन' कौन सी होती है?",
+      "oe": [
+        "A-line",
+        "R-line",
+        "B-line",
+        "F1-line"
+      ],
+      "oh": [
+        "A-लाइन",
+        "R-लाइन",
+        "B-लाइन",
+        "F1-लाइन"
+      ],
+      "a": 2,
+      "ee": "A-line is cytoplasmic male sterile (CMS), B-line is the maintainer (isogenic fertile counterpart), and R-line is the fertility restorer.",
+      "eh": "A-लाइन नर-बंध्य होती है, B-लाइन मेंटेनर होती है और R-लाइन उर्वरता पुनर्संस्थापक (Restorer) होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "What is the hulling percentage (brown rice recovery from rough paddy) typically obtained in standard Indian paddy cultivars?",
+      "qh": "मानक भारतीय धान किस्मों में धान (Paddy) से भूरा चावल प्राप्त होने की हॉलिंग प्रतिशतता (Hulling %) सामान्यतः कितनी होती है?",
+      "oe": [
+        "50–55%",
+        "60–62%",
+        "85–88%",
+        "70–75%"
+      ],
+      "oh": [
+        "50–55%",
+        "60–62%",
+        "85–88%",
+        "70–75%"
+      ],
+      "a": 3,
+      "ee": "Hulling % in rice is ~70–75% (brown rice = 70–75% of paddy; milling % for white polished rice is ~60–66%).",
+      "eh": "धान में हॉलिंग % (भूरा चावल) ~70–75% और मिलिंग % (सफेद पॉलिश चावल) ~60–66% होता है।"
+    }
+  ]
+}

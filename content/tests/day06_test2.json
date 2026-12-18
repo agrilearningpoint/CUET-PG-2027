@@ -1,0 +1,431 @@
+{
+  "slug": "day06_test2",
+  "title": "Day 6 · Test 6B: N12 Linkage, Crossing Over & Chromosome Mapping",
+  "day": 6,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N12",
+  "duration_seconds": 1200,
+  "contents_summary": "N12 Linkage, Recombination & Mapping (10 PDF + 10 New)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The first experimental evidence of genetic linkage (originally called 'Coupling and Repulsion') was reported in 1906 in Sweet Pea (Lathyrus odoratus) by:",
+      "qh": "1906 में मीठी मटर (Lathyrus odoratus) में आनुवंशिक सहलग्नता ('कपलिंग एवं रिपल्शन') का प्रथम प्रायोगिक प्रमाण किसने प्रस्तुत किया था?",
+      "oe": [
+        "Bateson and Punnett",
+        "T.H. Morgan",
+        "A.H. Sturtevant",
+        "C.B. Bridges"
+      ],
+      "oh": [
+        "बेटसन और पनेट",
+        "टी.एच. मॉर्गन",
+        "ए.एच. स्टर्टेवेंट",
+        "सी.बी. ब्रिजेस"
+      ],
+      "a": 0,
+      "ee": "Bateson & Punnett (1906) discovered coupling/repulsion (7:1:1:7 ratio) in sweet pea; T.H. Morgan (1910) coined 'Linkage' and explained it on chromosomes.",
+      "eh": "बेटसन व पनेट (1906) ने मीठी मटर में सहलग्नता की खोज की, जबकि टी.एच. मॉर्गन (1910) ने इसे 'लिंकेज' नाम दिया।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The first genetic linkage map (of the Drosophila X-chromosome) using recombination frequencies was constructed in 1913 by:",
+      "qh": "पुनर्संयोजन आवृत्ति (Recombination Frequency) का उपयोग करके 1913 में ड्रोसोफिला का पहला आनुवंशिक मानचित्र किसने बनाया था?",
+      "oe": [
+        "T.H. Morgan",
+        "A.H. Sturtevant",
+        "H.J. Muller",
+        "Barbara McClintock"
+      ],
+      "oh": [
+        "टी.एच. मॉर्गन",
+        "ए.एच. स्टर्टेवेंट",
+        "एच.जे. मुलर",
+        "बारबरा मैकक्लिंटॉक"
+      ],
+      "a": 1,
+      "ee": "Alfred H. Sturtevant (Morgan's undergraduate student) built the first linkage map in 1913, defining 1% recombination = 1 map unit (1 cM).",
+      "eh": "ए.एच. स्टर्टेवेंट ने 1913 में पहला लिंकेज मैप बनाया और 1% पुनर्संयोजन = 1 सेंटीमॉर्गन (cM) निर्धारित किया।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "What is the theoretical MAXIMUM recombination frequency observable between any two linked genes on the same chromosome in a two-point test cross?",
+      "qh": "एक ही गुणसूत्र पर स्थित किन्हीं दो जीनों के बीच द्वि-बिंदु परीक्षण क्रॉस में अधिकतम सैद्धांतिक पुनर्संयोजन आवृत्ति कितनी हो सकती है?",
+      "oe": [
+        "25%",
+        "75%",
+        "50%",
+        "100%"
+      ],
+      "oh": [
+        "25%",
+        "75%",
+        "50%",
+        "100%"
+      ],
+      "a": 2,
+      "ee": "Recombination frequency never exceeds 50% (even if a crossover occurs in 100% of meioses, only 2 of 4 chromatids recombine = 50%).",
+      "eh": "पुनर्संयोजन आवृत्ति कभी 50% से अधिक नहीं हो सकती क्योंकि 1 क्रॉसओवर में 4 में से केवल 2 क्रोमैटिड ही भाग लेते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In a diploid crop species with somatic chromosome number 2n = 20 (such as Maize), what is the maximum number of linkage groups?",
+      "qh": "2n = 20 गुणसूत्र संख्या वाली द्विगुणित फसल (जैसे मक्का) में सहलग्नता समूहों (Linkage Groups) की अधिकतम संख्या कितनी होगी?",
+      "oe": [
+        "5",
+        "40",
+        "20",
+        "10"
+      ],
+      "oh": [
+        "5",
+        "40",
+        "20",
+        "10"
+      ],
+      "a": 3,
+      "ee": "Number of linkage groups equals the haploid chromosome number (n). For Maize (2n=20), n = 10 linkage groups (in XY males, n+1).",
+      "eh": "सहलग्नता समूहों की संख्या अगुणित गुणसूत्र संख्या (n) के बराबर होती है; मक्का (2n=20) में 10 सहलग्नता समूह होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In a two-point test cross producing 1,000 progeny (420 AB, 430 ab, 75 Ab, 75 aB), what is the map distance between loci A and B?",
+      "qh": "द्वि-बिंदु परीक्षण क्रॉस की 1,000 संततियों (420 AB, 430 ab, 75 Ab, 75 aB) में जीन A और B के बीच मानचित्र दूरी कितनी होगी?",
+      "oe": [
+        "15.0 cM",
+        "7.5 cM",
+        "30.0 cM",
+        "42.5 cM"
+      ],
+      "oh": [
+        "15.0 cM",
+        "7.5 cM",
+        "30.0 cM",
+        "42.5 cM"
+      ],
+      "a": 0,
+      "ee": "Recombinants = 75 + 75 = 150 out of 1,000 -> RF = (150 / 1000) × 100 = 15.0% = 15.0 centiMorgans (cM).",
+      "eh": "पुनर्संयोजक = 75 + 75 = 150; मानचित्र दूरी = (150 / 1000) × 100 = 15.0 सेंटीमॉर्गन (cM)।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "When two dominant alleles reside on one homologous chromosome and both recessive alleles on the other (AB / ab), this linkage phase is termed:",
+      "qh": "जब दोनों प्रभावी एलील एक समजात गुणसूत्र पर और दोनों अप्रभावी एलील दूसरे पर हों (AB / ab), तो इस अवस्था को क्या कहते हैं?",
+      "oe": [
+        "Repulsion (Trans)",
+        "Coupling (Cis)",
+        "Complete linkage",
+        "Balanced lethal"
+      ],
+      "oh": [
+        "प्रतिकर्षण (Trans)",
+        "युग्मन (Cis)",
+        "पूर्ण सहलग्नता",
+        "संतुलित घातक"
+      ],
+      "a": 1,
+      "ee": "AB/ab = Coupling (Cis) phase; Ab/aB = Repulsion (Trans) phase.",
+      "eh": "AB/ab अवस्था को कपलिंग (Cis) और Ab/aB अवस्था को रिपल्शन (Trans) कहा जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Complete linkage (0% crossing over across all chromosomes) is naturally observed in which well-known model organism?",
+      "qh": "पूर्ण सहलग्नता (सभी गुणसूत्रों पर 0% क्रॉसिंग ओवर) प्राकृतिक रूप से किस प्रसिद्ध मॉडल जीव में देखी जाती है?",
+      "oe": [
+        "Female Drosophila",
+        "Female silkworm",
+        "Male Drosophila",
+        "Garden pea"
+      ],
+      "oh": [
+        "मादा ड्रोसोफिला",
+        "मादा रेशमकीट",
+        "नर ड्रोसोफिला",
+        "उद्यान मटर"
+      ],
+      "a": 2,
+      "ee": "Crossing over is completely absent in Male Drosophila (and Female silkworm, Bombyx mori), resulting in complete linkage.",
+      "eh": "नर ड्रोसोफिला (तथा मादा रेशमकीट) में क्रॉसिंग ओवर पूर्णतः अनुपस्थित होता है जिससे पूर्ण सहलग्नता दिखती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In a three-point test cross, if Expected Double Crossovers (DCO) = 20 and Observed DCO = 12, what is the Interference (I)?",
+      "qh": "त्रि-बिंदु परीक्षण क्रॉस में यदि अपेक्षित दोहरे क्रॉसओवर (Expected DCO) = 20 और प्रेक्षित (Observed DCO) = 12 हों, तो हस्तक्षेप (Interference) कितना होगा?",
+      "oe": [
+        "1.66",
+        "0.60",
+        "0.80",
+        "0.40"
+      ],
+      "oh": [
+        "1.66",
+        "0.60",
+        "0.80",
+        "0.40"
+      ],
+      "a": 3,
+      "ee": "Coefficient of Coincidence (CoC) = Observed DCO / Expected DCO = 12 / 20 = 0.60; Interference (I) = 1 − CoC = 1 − 0.60 = 0.40.",
+      "eh": "CoC = 12 / 20 = 0.60; अतः हस्तक्षेप (I) = 1 − 0.60 = 0.40 (40%) होगा।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Cytological proof that genetic crossing over is accompanied by physical exchange of homologous chromosome segments in Maize (1931) was provided by:",
+      "qh": "मक्का में (1931) यह कोशिकीय प्रमाण किसने दिया कि आनुवंशिक क्रॉसिंग ओवर के साथ समजात गुणसूत्र खंडों का भौतिक विनिमय होता है?",
+      "oe": [
+        "Creighton and McClintock",
+        "Stern and Bridges",
+        "Sutton and Boveri",
+        "Beadle and Tatum"
+      ],
+      "oh": [
+        "क्रेइटन और मैकक्लिंटॉक",
+        "स्टर्न और ब्रिजेस",
+        "सटन और बोवेरी",
+        "बीडल और टैटम"
+      ],
+      "a": 0,
+      "ee": "Harriet Creighton & Barbara McClintock (1931) proved cytological crossing over in Maize (using knobbed chromosome 9); Curt Stern proved it in Drosophila the same year.",
+      "eh": "क्रेइटन व मैकक्लिंटॉक (1931) ने मक्का में और कर्ट स्टर्न ने ड्रोसोफिला में क्रॉसिंग ओवर का कोशिकीय प्रमाण दिया।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "During crossing over at the four-strand Pachytene stage, physical exchange occurs strictly between:",
+      "qh": "चार-तंतु पैकीटीन अवस्था में क्रॉसिंग ओवर के दौरान भौतिक विनिमय सख्ती से किनके बीच होता है?",
+      "oe": [
+        "Sister chromatids of same chromosome",
+        "Non-sister chromatids of homologues",
+        "Non-homologous chromosomes",
+        "Centromeres of bivalents"
+      ],
+      "oh": [
+        "एक ही गुणसूत्र के सिस्टर क्रोमैटिड",
+        "समजात के नॉन-सिस्टर क्रोमैटिड",
+        "असमजात गुणसूत्रों के बीच",
+        "बाइवैलेंट के सेंट्रोमियर"
+      ],
+      "a": 1,
+      "ee": "Genetic crossing over occurs exclusively between non-sister chromatids of homologous chromosomes; sister-chromatid exchange produces no new allele combinations.",
+      "eh": "क्रॉसिंग ओवर केवल समजात गुणसूत्रों के नॉन-सिस्टर क्रोमैटिड्स के बीच होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In a three-point test cross involving genes A, B, and C, which progeny class is ALWAYS the LEAST frequent and used to identify the middle gene?",
+      "qh": "जीन A, B और C के त्रि-बिंदु परीक्षण क्रॉस में कौन सा संतति वर्ग सदैव सबसे कम संख्या में होता है और मध्य जीन पहचानने में सहायक होता है?",
+      "oe": [
+        "Parental class",
+        "Single crossover I",
+        "Double crossover",
+        "Single crossover II"
+      ],
+      "oh": [
+        "पैतृक वर्ग",
+        "एकल क्रॉसओवर I",
+        "दोहरा क्रॉसओवर",
+        "एकल क्रॉसओवर II"
+      ],
+      "a": 2,
+      "ee": "Double crossover (DCO) progeny are always the rarest class; comparing DCO genotypes against parental genotypes immediately reveals which gene sits in the middle.",
+      "eh": "दोहरे क्रॉसओवर (DCO) संतति सदैव सबसे कम होती है और पैतृक वर्ग से तुलना करके मध्य जीन का पता चलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The classic 'Chiasmatype Theory', proposing that chiasmata are the cytological consequence of prior genetic crossing over, was put forward by:",
+      "qh": "'कायाज़्माटाइप सिद्धांत', जिसके अनुसार कायाज़्मेटा पूर्ववर्ती क्रॉसिंग ओवर का कोशिकीय परिणाम हैं, किसने प्रस्तावित किया था?",
+      "oe": [
+        "T.H. Morgan",
+        "C.D. Darlington",
+        "J. Belling",
+        "F.A. Janssens"
+      ],
+      "oh": [
+        "टी.एच. मॉर्गन",
+        "सी.डी. डार्लिंगटन",
+        "जे. बेलिंग",
+        "एफ.ए. जैनसेन्स"
+      ],
+      "a": 3,
+      "ee": "F.A. Janssens (1909) proposed the Chiasmatype theory; C.D. Darlington later elaborated it into the partial chiasmatype theory.",
+      "eh": "एफ.ए. जैनसेन्स (1909) ने कायाज़्माटाइप सिद्धांत प्रस्तावित किया था।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which mapping function corrects for undetected multiple crossovers between distant loci assuming zero interference?",
+      "qh": "शून्य हस्तक्षेप (Zero Interference) मानते हुए दूरस्थ जीनों के बीच अनदेखे बहु-क्रॉसओवरों का सुधार कौन सा मैपिंग फ़ंक्शन करता है?",
+      "oe": [
+        "Haldane's function",
+        "Kosambi's function",
+        "Hardy-Weinberg law",
+        "Wright's F-statistic"
+      ],
+      "oh": [
+        "हल्डेन फ़ंक्शन",
+        "कोसांबी फ़ंक्शन",
+        "हार्डी-वाइनबर्ग नियम",
+        "राइट का F-सांख्यिकी"
+      ],
+      "a": 0,
+      "ee": "Haldane's mapping function assumes zero interference; Kosambi's mapping function incorporates positive interference (more realistic in crops).",
+      "eh": "हल्डेन मैपिंग फ़ंक्शन शून्य हस्तक्षेप मानता है, जबकि कोसांबी फ़ंक्शन धनात्मक हस्तक्षेप को शामिल करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "When Interference (I) is NEGATIVE (CoC > 1), it indicates that the occurrence of one crossover:",
+      "qh": "जब हस्तक्षेप (Interference, I) ऋणात्मक हो (CoC > 1), तो इसका अर्थ है कि एक क्रॉसओवर के होने से:",
+      "oe": [
+        "Prevents nearby crossovers",
+        "Increases nearby crossovers",
+        "Has zero effect nearby",
+        "Stops meiosis completely"
+      ],
+      "oh": [
+        "निकटवर्ती क्रॉसओवर रुकता है",
+        "निकटवर्ती क्रॉसओवर बढ़ता है",
+        "निकट कोई प्रभाव नहीं पड़ता",
+        "अर्धसूत्री विभाजन रुक जाता है"
+      ],
+      "a": 1,
+      "ee": "Positive interference (CoC < 1) suppresses adjacent crossovers (most eukaryotes); negative interference (CoC > 1, seen in phages/fungi) increases adjacent crossovers.",
+      "eh": "ऋणात्मक हस्तक्षेप (CoC > 1) में एक क्रॉसओवर दूसरे निकटवर्ती क्रॉसओवर की संभावना बढ़ाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which factor generally DECREASES the frequency of crossing over near its vicinity along a chromosome?",
+      "qh": "निम्नलिखित में से कौन सा कारक गुणसूत्र पर अपने निकट क्रॉसिंग ओवर की आवृत्ति को सामान्यतः कम कर देता है?",
+      "oe": [
+        "Low X-ray irradiation",
+        "Moderate heat shock",
+        "Proximity to centromere",
+        "Distal euchromatic arms"
+      ],
+      "oh": [
+        "निम्न X-किरण विकिरण",
+        "मध्यम ऊष्मा आघात",
+        "सेंट्रोमियर की निकटता",
+        "दूरस्थ यूक्रोमैटिन भुजाएँ"
+      ],
+      "a": 2,
+      "ee": "Heterochromatin around the centromere and telomeres strongly suppresses crossing over (centromere effect), whereas heat shock and X-rays can increase it.",
+      "eh": "सेंट्रोमियर और हेटरोक्रोमैटिन के निकट क्रॉसिंग ओवर की दर बहुत कम हो जाती है (सेंट्रोमियर प्रभाव)।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In plant breeding, the undesirable persistence of linked detrimental alleles alongside a desired target gene during backcross introgression is known as:",
+      "qh": "पादप प्रजनन में बैकक्रॉस के दौरान वांछित जीन के साथ जुड़े हुए अवांछनीय एलील के लगातार बने रहने को क्या कहते हैं?",
+      "oe": [
+        "Genetic drift",
+        "Pleiotropic load",
+        "Inbreeding depression",
+        "Linkage drag"
+      ],
+      "oh": [
+        "आनुवंशिक विचलन",
+        "प्लियोट्रॉपिक भार",
+        "अंतःप्रजनन अवनमन",
+        "लिंकेज ड्रैग"
+      ],
+      "a": 3,
+      "ee": "Linkage drag is the co-transfer of unwanted genes tightly linked to a donor trait; Marker-Assisted Backcrossing (MABC) rapidly breaks linkage drag.",
+      "eh": "वांछित जीन के साथ जुड़े अवांछनीय जीनों का साथ आना 'लिंकेज ड्रैग' कहलाता है, जिसे मार्कर-सहायता प्राप्त बैकक्रॉस से तोड़ा जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which enzyme catalyzes DNA double-strand break formation to initiate meiotic recombination during Prophase I?",
+      "qh": "प्रोफेज़-I के दौरान अर्धसूत्री पुनर्संयोजन शुरू करने हेतु DNA में द्वि-तंतु विच्छेदन (DSB) कौन सा एंजाइम उत्प्रेरित करता है?",
+      "oe": [
+        "Spo11 endonuclease",
+        "DNA Ligase",
+        "RNA Polymerase II",
+        "Telomerase"
+      ],
+      "oh": [
+        "Spo11 एंडोन्यूक्लिएज",
+        "DNA लाइगेज",
+        "RNA पॉलीमरेज II",
+        "टीलोमरेज"
+      ],
+      "a": 0,
+      "ee": "Spo11 (a topoisomerase-like endonuclease) creates programmed double-strand breaks that initiate homologous recombination in meiosis.",
+      "eh": "Spo11 एंडोन्यूक्लिएज अर्धसूत्री विभाजन में क्रॉसिंग ओवर शुरू करने हेतु DNA में नियंत्रित द्वि-तंतु कट लगाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "If two loci A and B are separated by 20 cM in a Coupling heterozygote (AB/ab), what percentage of gametes will be of genotype 'Ab'?",
+      "qh": "यदि कपलिंग विषमयुग्मजी (AB/ab) में जीन A और B के बीच 20 cM की दूरी है, तो 'Ab' जीनप्ररूप वाले युग्मकों का प्रतिशत कितना होगा?",
+      "oe": [
+        "20%",
+        "10%",
+        "40%",
+        "80%"
+      ],
+      "oh": [
+        "20%",
+        "10%",
+        "40%",
+        "80%"
+      ],
+      "a": 1,
+      "ee": "Total recombinants = 20%, split equally between Ab (10%) and aB (10%); parentals AB (40%) and ab (40%) total 80%.",
+      "eh": "कुल पुनर्संयोजक 20% होंगे जो Ab (10%) और aB (10%) में बराबर बँटेंगे; पैतृक AB व ab 40%-40% होंगे।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In Neurospora crassa (ordered octad tetrad analysis), if a gene shows 20% Second-Division Segregation (SDS) asci, its map distance from the centromere is:",
+      "qh": "न्यूरोस्पोरा क्रासा में यदि किसी जीन में 20% द्वितीय-विभाजन पृथक्करण (SDS) एस्काई मिलते हैं, तो सेंट्रोमियर से उसकी मानचित्र दूरी कितनी होगी?",
+      "oe": [
+        "5 cM",
+        "20 cM",
+        "10 cM",
+        "40 cM"
+      ],
+      "oh": [
+        "5 cM",
+        "20 cM",
+        "10 cM",
+        "40 cM"
+      ],
+      "a": 2,
+      "ee": "Gene-to-centromere distance = (% SDS asci) / 2 = 20 / 2 = 10 cM (because only half the chromatids in an SDS ascus are recombinant).",
+      "eh": "सेंट्रोमियर से दूरी = (% SDS एस्काई) / 2 = 20 / 2 = 10 cM होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In the Holliday Model of homologous recombination, branch migration followed by symmetrical resolution produces either:",
+      "qh": "समजात पुनर्संयोजन के हॉलिडे मॉडल में ब्रांच माइग्रेशन के बाद सममित विभेदन से कौन से दो उत्पाद बन सकते हैं?",
+      "oe": [
+        "Aneuploid or Polyploid",
+        "Deletion or Inversion",
+        "Duplication or Ring",
+        "Splice or Patch products"
+      ],
+      "oh": [
+        "असुगुणिता या बहुगुणिता",
+        "विलोपन या प्रतिलोमन",
+        "द्विगुणन या रिंग",
+        "स्प्लाइस या पैच उत्पाद"
+      ],
+      "a": 3,
+      "ee": "Depending on the plane of Holliday junction cleavage, resolution yields either crossover (Splice) or non-crossover heteroduplex (Patch) products.",
+      "eh": "हॉलिडे जंक्शन कटने के तल के आधार पर क्रॉसओवर (Splice) या नॉन-क्रॉसओवर (Patch) उत्पाद प्राप्त होते हैं।"
+    }
+  ]
+}

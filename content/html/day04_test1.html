@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 4 · Test 4A: N07 Maize, Sorghum, Pearl Millet & Millets | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 4 · Test 4A: N07 Maize, Sorghum, Pearl Millet & Millets", "nA": 20, "nB": 0, "dur": 1200, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "Which specialized type of maize (Zea mays) is predominantly cultivated in India for commercial grain production and has hard starch surrounding a soft starchy core?", "qh": "भारत में व्यावसायिक अनाज उत्पादन हेतु प्रमुख रूप से उगाई जाने वाली मक्का (Zea mays) की किस श्रेणी में नरम स्टार्च के चारों ओर कठोर स्टार्च की परत होती है?", "oe": ["Zea mays indurata", "Zea mays indentata", "Zea mays everta", "Zea mays saccharata"], "oh": ["ज़िया मेज़ इंडुराटा", "ज़िया मेज़ इंडेंटाटा", "ज़िया मेज़ एवर्टा", "ज़िया मेज़ सैकेराटा"], "a": 0, "ee": "Zea mays indurata (Flint corn) dominates India; indentata is Dent corn (USA); everta is Popcorn; saccharata is Sweet corn.", "eh": "ज़िया मेज़ इंडुराटा (फ्लिंट कॉर्न) भारत में प्रमुख है; इंडेंटाटा (डेंट कॉर्न, USA), एवर्टा (पॉपकॉर्न) और सैकेराटा (स्वीट कॉर्न) हैं।"}, {"s": "A", "qe": "Quality Protein Maize (QPM) cultivars such as HQPM-1 and Shaktiman-1 carry which mutant gene that nearly doubles lysine and tryptophan content?", "qh": "HQPM-1 और शक्तिमान-1 जैसी क्वालिटी प्रोटीन मक्का (QPM) किस्मों में कौन सा उत्परिवर्ती जीन लाइसिन व ट्रिप्टोफैन की मात्रा लगभग दोगुनी करता है?", "oe": ["Norin-10 gene", "Opaque-2 gene", "Dee-Geo-Woo-Gen", "Tift-23A gene"], "oh": ["नोरिन-10 जीन", "ओपेक-2 जीन", "डी-जियो-वू-जेन", "टिफ्ट-23A जीन"], "a": 1, "ee": "The recessive Opaque-2 (o2) gene (with endosperm modifiers developed by S.K. Vasal & E. Villegas) boosts lysine and tryptophan in QPM.", "eh": "ओपेक-2 (o2) जीन मक्का के प्रोटीन में लाइसिन और ट्रिप्टोफैन अमीनो अम्लों की मात्रा को लगभग दोगुना कर देता है।"}, {"s": "A", "qe": "In Maize, which two growth stages are the most critical for irrigation where moisture stress causes severe pollen desiccation and poor cob filling?", "qh": "मक्का में सिंचाई की कौन सी दो अवस्थाएँ सर्वाधिक क्रांतिक हैं, जहाँ नमी की कमी से पराग सूखने और भुट्टे में दाने न भरने की समस्या होती है?", "oe": ["Emergence and knee-high", "Knee-high and milk stage", "Tasseling and silking", "Dough and maturity"], "oh": ["अंकुरण व घुटना अवस्था", "घुटना व दूधिया अवस्था", "टैसलिंग व सिल्किंग", "आटा व पकाव अवस्था"], "a": 2, "ee": "Tasseling (male flowering) and silking (female emergence) are the most moisture-sensitive stages in maize.", "eh": "टैसलिंग (नर पुष्प) और सिल्किंग (मादा रेशे निकलना) मक्का में सिंचाई की सबसे संवेदनशील अवस्थाएँ हैं।"}, {"s": "A", "qe": "Young drought-stressed sorghum (Sorghum bicolor) plants become toxic to grazing livestock due to accumulation of which cyanogenic glucoside?", "qh": "सूखे से प्रभावित छोटी ज्वार (Sorghum bicolor) की फसल चरने वाले पशुओं के लिए किस सायनोजेनिक ग्लूकोसाइड के संचय के कारण विषाक्त हो जाती है?", "oe": ["Gossypol", "Oxalic acid", "Erucic acid", "Dhurrin"], "oh": ["गॉसिपॉल", "ऑक्सैलिक अम्ल", "इरूसिक अम्ल", "धुर्रिन (Dhurrin)"], "a": 3, "ee": "Young sorghum leaves (<45 DAS) accumulate Dhurrin, which hydrolyzes to toxic HCN (prussic acid) in the rumen; danger declines after flowering.", "eh": "छोटी ज्वार (<45 दिन) में धुर्रिन संचित होता है जो पशु के पेट में विषाक्त HCN (प्रूसिक अम्ल) बनाता है।"}, {"s": "A", "qe": "Sorghum is known to cause 'Sorghum Sickness' (temporary nitrogen immobilization) in the succeeding crop primarily because of its:", "qh": "ज्वार की कटाई के बाद अगली फसल में 'ज्वार प्रभाव' (अस्थायी नाइट्रोजन स्थिरीकरण) मुख्यतः किस कारण से होता है?", "oe": ["High C:N ratio stubbles", "Low C:N ratio stubbles", "High root exudate acidity", "Deep taproot compaction"], "oh": ["उच्च C:N अनुपात ठूंठ", "कम C:N अनुपात ठूंठ", "अम्लीय जड़ स्राव", "गहरी मूसला जड़ जमाव"], "a": 0, "ee": "Sorghum stubbles have a wide C:N ratio (~60–80:1), causing soil microbes to immobilize available N during decomposition (needs +25% extra N for next crop).", "eh": "ज्वार के ठूंठों का C:N अनुपात उच्च होता है, जिससे अपघटन के समय सूक्ष्मजीव मिट्टी का उपलब्ध N बाँध लेते हैं।"}, {"s": "A", "qe": "The world's first commercial hybrid of Pearl Millet (Bajra), 'HB-1' (1965), was developed at PAU Ludhiana by Dr. D.S. Athwal using which CMS source?", "qh": "विश्व का पहला व्यावसायिक बाजरा संकर 'HB-1' (1965) पीएयू लुधियाना में डॉ. डी.एस. अथवाल द्वारा किस CMS स्रोत से विकसित किया गया था?", "oe": ["Combine Kafir-60", "Tift-23A", "Wild Abortive (WA)", "Texas (T) cytoplasm"], "oh": ["कंबाइन काफिर-60", "टिफ्ट-23A", "वाइल्ड एबॉर्टिव (WA)", "टेक्सास (T) साइटोप्लाज्म"], "a": 1, "ee": "HB-1 = Tift-23A × BIL-3B; Combine Kafir-60 is the CMS source in Sorghum (CSH-1); WA is used in Rice; T-cytoplasm in Maize.", "eh": "बाजरा HB-1 में टिफ्ट-23A, ज्वार CSH-1 में कंबाइन काफिर-60 और धान में WA साइटोप्लाज्म का उपयोग हुआ।"}, {"s": "A", "qe": "White bud disease in maize seedlings, marked by pale yellow-to-white interveinal striping on newly emerging leaves, is caused by deficiency of:", "qh": "मक्का के पौधों में 'सफेद कली रोग' (White Bud), जिसमें नई पत्तियों पर हल्की पीली-सफेद धारियाँ बनती हैं, किसकी कमी से होता है?", "oe": ["Iron", "Boron", "Zinc", "Copper"], "oh": ["लौह (Fe)", "बोरॉन (B)", "जस्ता (Zn)", "ताँबा (Cu)"], "a": 2, "ee": "Zinc deficiency causes White Bud in maize and Khaira in rice; controlled by 25 kg/ha ZnSO4 soil application or 0.5% foliar spray.", "eh": "जस्ता (Zn) की कमी से मक्का में सफेद कली (White Bud) और धान में खैरा रोग होता है।"}, {"s": "A", "qe": "Which minor millet is uniquely renowned for the highest calcium content (~344 mg/100 g grain) among all cereals and millets?", "qh": "सभी अनाजों और मोटे अनाजों (Millets) में सर्वाधिक कैल्शियम (~344 मिग्रा/100 ग्रा) की मात्रा के लिए कौन सा लघु धान्य प्रसिद्ध है?", "oe": ["Foxtail millet", "Barnyard millet", "Kodo millet", "Finger millet"], "oh": ["कंगनी (Foxtail)", "सावां (Barnyard)", "कोदो (Kodo)", "रागी (Finger millet)"], "a": 3, "ee": "Finger millet (Eleusine coracana / Ragi) contains ~344 mg Ca per 100 g grain—nearly 10 times higher than wheat or rice.", "eh": "रागी (Finger millet / Eleusine coracana) में लगभग 344 मिग्रा/100 ग्रा कैल्शियम पाया जाता है जो सभी अनाजों में सर्वाधिक है।"}, {"s": "A", "qe": "What is the recommended seed rate and spacing for hybrid/composite Kharif grain maize under normal irrigated conditions?", "qh": "सामान्य सिंचित खरीफ दाने वाली संकर/संकुल मक्का के लिए अनुशंसित बीज दर और पंक्ति-पौध दूरी क्या है?", "oe": ["18–20 kg/ha; 60×20 cm", "10–12 kg/ha; 45×15 cm", "30–35 kg/ha; 30×10 cm", "45–50 kg/ha; 22×10 cm"], "oh": ["18–20 किग्रा/हे; 60×20 सेमी", "10–12 किग्रा/हे; 45×15 सेमी", "30–35 किग्रा/हे; 30×10 सेमी", "45–50 किग्रा/हे; 22×10 सेमी"], "a": 0, "ee": "Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha.", "eh": "दाने वाली मक्का हेतु 18–20 किग्रा/हे बीज व 60×20 सेमी दूरी (लगभग 83,333 पौधे/हे) और चारे हेतु 40–50 किग्रा/हे बीज लगता है।"}, {"s": "A", "qe": "India's first commercial grain sorghum hybrid 'CSH-1' was released in 1964 using which male-sterile female parent?", "qh": "भारत का पहला व्यावसायिक ज्वार संकर 'CSH-1' (1964) किस नर-बंध्य मादा जनक (CMS line) का उपयोग करके जारी किया गया था?", "oe": ["Tift-23A", "CK-60A", "MS-5141A", "IR-58025A"], "oh": ["टिफ्ट-23A", "CK-60A", "MS-5141A", "IR-58025A"], "a": 1, "ee": "CSH-1 = CK-60A (Combine Kafir-60A) × IS-84; released in 1964 as India's first sorghum hybrid.", "eh": "CSH-1 का संकरण CK-60A × IS-84 से 1964 में विकसित किया गया था।"}, {"s": "A", "qe": "In Pearl Millet (Pennisetum glaucum), what is the optimum seed rate per hectare for direct line sowing under rainfed conditions?", "qh": "वर्षा आधारित परिस्थितियों में बाजरा (Pennisetum glaucum) की सीधी कतार बुवाई हेतु प्रति हेक्टेयर आदर्श बीज दर क्या है?", "oe": ["1–2 kg/ha", "10–12 kg/ha", "4–5 kg/ha", "18–20 kg/ha"], "oh": ["1–2 किग्रा/हे", "10–12 किग्रा/हे", "4–5 किग्रा/हे", "18–20 किग्रा/हे"], "a": 2, "ee": "Direct-sown bajra needs 4–5 kg/ha seed (transplanted nursery needs only 2 kg/ha) at 45×12–15 cm spacing.", "eh": "सीधी बुवाई वाले बाजरे की बीज दर 4–5 किग्रा/हे (और रोपाई हेतु नर्सरी में 2 किग्रा/हे) होती है।"}, {"s": "A", "qe": "Which cereal/millet is classified as a 'Camel Crop' due to its exceptional drought tolerance, waxy leaf cuticle, and ability to go dormant during dry spells?", "qh": "असाधारण सूखा सहिष्णुता, मोमी पत्ती आवरण और सूखे में सुषुप्त अवस्था में जाने की क्षमता के कारण किस फसल को 'ऊँट फसल' (Camel Crop) कहा जाता है?", "oe": ["Pearl millet", "Proso millet", "Finger millet", "Sorghum"], "oh": ["बाजरा", "चीना (Proso)", "रागी", "ज्वार"], "a": 3, "ee": "Sorghum (Jowar) is universally called the 'Camel Crop' of dryland agriculture because of its motor cells (bulliform cells) that roll leaves during drought.", "eh": "ज्वार (Sorghum) को सूखा सहने की अद्भुत क्षमता के कारण शुष्क कृषि की 'ऊँट फसल' (Camel Crop) कहा जाता है।"}, {"s": "A", "qe": "The first four double-cross maize hybrids released in India in 1961 under the AICMIP programme included:", "qh": "1961 में AICMIP के अंतर्गत भारत में जारी प्रथम चार डबल-क्रॉस मक्का संकरों में निम्नलिखित में से कौन सा समूह शामिल था?", "oe": ["Ganga-1, Ganga-101, Ranjit, Deccan", "Amber, Jawahar, Kisan, Vikram", "HQPM-1, Vivek-9, Prakash, Buland", "Pusa Composite-3, Vijay, Sona, Navjot"], "oh": ["गंगा-1, गंगा-101, रंजीत, डेक्कन", "अंबर, जवाहर, किसान, विक्रम", "HQPM-1, विवेक-9, प्रकाश, बुलंद", "पूसा कंपोजिट-3, विजय, सोना, नवजोत"], "a": 0, "ee": "Ganga-1, Ganga-101, Ranjit, and Deccan (1961) were India's first four maize hybrids; Amber, Jawahar, Kisan, Vikram, Sona, Vijay (1967) were composites.", "eh": "गंगा-1, गंगा-101, रंजीत और डेक्कन (1961) भारत के प्रथम 4 मक्का संकर थे; अंबर, जवाहर, किसान, विक्रम (1967) संकुल किस्में थीं।"}, {"s": "A", "qe": "Which parasitic root weed specifically infests Sorghum, Pearl Millet, and Maize in rainfed red soils and is termed 'Witchweed'?", "qh": "वर्षा आधारित लाल मृदाओं में ज्वार, बाजरा और मक्का को विशेष रूप से प्रभावित करने वाला कौन सा आंशिक जड़ परजीवी खरपतवार 'विचवीड' कहलाता है?", "oe": ["Orobanche", "Striga", "Cuscuta", "Loranthus"], "oh": ["ओरोबैंकी", "स्ट्राइगा", "अमरबेल", "लोरैंथस"], "a": 1, "ee": "Striga asiatica / S. hermonthica (Witchweed) is a partial root parasite of sorghum, bajra, maize, and sugarcane.", "eh": "स्ट्राइगा (Witchweed) ज्वार, बाजरा, मक्का और गन्ने का आंशिक जड़ परजीवी खरपतवार है।"}, {"s": "A", "qe": "The United Nations declared which year as the 'International Year of Millets' following India's proposal?", "qh": "भारत के प्रस्ताव पर संयुक्त राष्ट्र ने किस वर्ष को 'अंतर्राष्ट्रीय मोटा अनाज वर्ष' (International Year of Millets) घोषित किया था?", "oe": ["2021", "2022", "2023", "2024"], "oh": ["2021", "2022", "2023", "2024"], "a": 2, "ee": "2023 was celebrated globally as the International Year of Millets (IYM 2023); India branded millets as 'Shree Anna'.", "eh": "वर्ष 2023 को संयुक्त राष्ट्र द्वारा अंतर्राष्ट्रीय मिलेट्स वर्ष घोषित किया गया था; भारत में इन्हें 'श्री अन्न' कहा गया।"}, {"s": "A", "qe": "Match the minor millet with its correct botanical name:\nA. Foxtail millet — 1. Panicum miliaceum\nB. Proso millet — 2. Setaria italica\nC. Little millet — 3. Paspalum scrobiculatum\nD. Kodo millet — 4. Panicum sumatrense", "qh": "लघु धान्यों को उनके सही वानस्पतिक नाम से सुमेलित करें:\nA. कंगनी (Foxtail) — 1. Panicum miliaceum\nB. चीना (Proso) — 2. Setaria italica\nC. कुटकी (Little) — 3. Paspalum scrobiculatum\nD. कोदो (Kodo) — 4. Panicum sumatrense", "oe": ["A-3, B-1, C-2, D-4", "A-1, B-2, C-4, D-3", "A-2, B-4, C-1, D-3", "A-2, B-1, C-4, D-3"], "oh": ["A-3, B-1, C-2, D-4", "A-1, B-2, C-4, D-3", "A-2, B-4, C-1, D-3", "A-2, B-1, C-4, D-3"], "a": 3, "ee": "Foxtail = Setaria italica; Proso = Panicum miliaceum; Little = Panicum sumatrense; Kodo = Paspalum scrobiculatum.", "eh": "कंगनी = Setaria italica, चीना = Panicum miliaceum, कुटकी = Panicum sumatrense, कोदो = Paspalum scrobiculatum।"}, {"s": "A", "qe": "Which major disease of Pearl Millet (Bajra) transforms the floral earhead into leafy green twisted structures ('Green Ear Disease')?", "qh": "बाजरे का कौन सा प्रमुख रोग बाली के फूलों को हरे पत्तीदार मुड़े हुए ढाँचों ('हरित बाली रोग') में बदल देता है?", "oe": ["Downy mildew (Sclerospora)", "Ergot (Claviceps)", "Smut (Tolyposporium)", "Rust (Puccinia)"], "oh": ["मृदुरोमिल आसिता (Sclerospora)", "अर्गट (Claviceps)", "कंडुआ (Tolyposporium)", "रतुआ (Puccinia)"], "a": 0, "ee": "Downy mildew caused by Sclerospora graminicola produces the characteristic 'Green Ear' symptom in pearl millet.", "eh": "स्क्लेरोस्पोरा ग्रैमिनिकोला द्वारा होने वाला मृदुरोमिल आसिता रोग बाजरे में 'हरित बाली' (Green Ear) लक्षण उत्पन्न करता है।"}, {"s": "A", "qe": "In Maize, which floral characteristic makes it naturally cross-pollinated despite being monoecious (bearing both male and female flowers on the same plant)?", "qh": "एकलिंगाश्रयी (Monoecious) होने के बावजूद मक्का में किस पुष्पीय विशेषता के कारण प्राकृतिक रूप से पर-परागण (Cross-pollination) होता है?", "oe": ["Protogyny", "Protandry", "Cleistogamy", "Self-incompatibility"], "oh": ["प्रोटोगैनी", "प्रोटैंड्री", "क्लिस्टोगैमी", "स्व-अनिषेच्यता"], "a": 1, "ee": "Maize is protandrous (male tassel sheds pollen 2–3 days before female silk emerges); Pearl millet is protogynous (stigma emerges first).", "eh": "मक्का प्रोटैंड्रस है (नर पुष्प पहले परिपक्व होते हैं), जबकि बाजरा प्रोटोगैनस है (मादा वर्तिकाग्र पहले निकलता है)।"}, {"s": "A", "qe": "ICAR–Indian Institute of Millets Research (IIMR), designated as the Global Centre of Excellence on Shree Anna, is located at:", "qh": "ICAR–भारतीय कदन्न अनुसंधान संस्थान (IIMR), जिसे 'श्री अन्न' के वैश्विक उत्कृष्टता केंद्र के रूप में नामित किया गया है, कहाँ स्थित है?", "oe": ["Jodhpur, Rajasthan", "Ludhiana, Punjab", "Hyderabad, Telangana", "Bengaluru, Karnataka"], "oh": ["जोधपुर, राजस्थान", "लुधियाना, पंजाब", "हैदराबाद, तेलंगाना", "बेंगलुरु, कर्नाटक"], "a": 2, "ee": "ICAR–IIMR is headquartered at Rajendranagar, Hyderabad (Telangana); ICAR–IIMR (Maize Research) is at Ludhiana (Punjab).", "eh": "ICAR–IIMR (मिलेट्स) हैदराबाद में स्थित है, जबकि ICAR–IIMR (मक्का अनुसंधान) लुधियाना (पंजाब) में स्थित है।"}, {"s": "A", "qe": "Which crop among cereals/millets is termed the 'Queen of Cereals' because it possesses the highest genetic yield potential among all grain crops?", "qh": "सभी अनाज फसलों में सर्वाधिक आनुवंशिक उपज क्षमता होने के कारण किस फसल को 'अनाजों की रानी' (Queen of Cereals) कहा जाता है?", "oe": ["Wheat", "Sorghum", "Rice", "Maize"], "oh": ["गेहूँ", "ज्वार", "धान", "मक्का"], "a": 3, "ee": "Maize (C4 crop with high photosynthetic efficiency) is called the Queen of Cereals; Wheat is called the King of Cereals.", "eh": "मक्का (C4 फसल) को 'अनाजों की रानी' और गेहूँ को 'अनाजों का राजा' कहा जाता है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

@@ -1,0 +1,431 @@
+{
+  "slug": "day07_test1",
+  "title": "Day 7 · Test 7A: N13 Sex Determination, Mutation & Polyploidy",
+  "day": 7,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N13",
+  "duration_seconds": 1200,
+  "contents_summary": "N13 Sex Determination, Mutation & Polyploidy (10 PDF + 10 New)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the Genic Balance Theory of sex determination in Drosophila (C.B. Bridges, 1921), an individual with an X/A ratio of 0.50 (e.g., XY + 2A) develops as a:",
+      "qh": "ड्रोसोफिला में लिंग निर्धारण के जीनिक संतुलन सिद्धांत (ब्रिजेस, 1921) के अनुसार, 0.50 के X/A अनुपात वाला जीव क्या विकसित होता है?",
+      "oe": [
+        "Normal male",
+        "Normal female",
+        "Intersex",
+        "Metafemale"
+      ],
+      "oh": [
+        "सामान्य नर",
+        "सामान्य मादा",
+        "इंटरसेक्स",
+        "मेटामेल / सुपरमादा"
+      ],
+      "a": 0,
+      "ee": "Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale.",
+      "eh": "ब्रिजेस अनुपात: 1.0 = सामान्य मादा, 0.5–1.0 = इंटरसेक्स, 0.5 = सामान्य नर, <0.5 = मेटामेल।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which sex-determination mechanism operates in birds, butterflies, moths, and silkworms (Bombyx mori) where the FEMALE is heterogametic?",
+      "qh": "पक्षियों, तितलियों और रेशमकीट (Bombyx mori) में कौन सी लिंग निर्धारण प्रणाली पाई जाती है जहाँ मादा विषमयुग्मकी होती है?",
+      "oe": [
+        "XX–XY system",
+        "ZW–ZZ system",
+        "XX–XO system",
+        "Haplodiploidy"
+      ],
+      "oh": [
+        "XX–XY प्रणाली",
+        "ZW–ZZ प्रणाली",
+        "XX–XO प्रणाली",
+        "हैप्लोडिप्लॉइडी"
+      ],
+      "a": 1,
+      "ee": "In ZW–ZZ (birds, butterflies, silkworms), females are ZW (heterogametic) and males are ZZ (homogametic); honeybees follow haplodiploidy.",
+      "eh": "ZW–ZZ प्रणाली में मादा ZW (विषमयुग्मकी) और नर ZZ (समयुग्मकी) होते हैं; मधुमक्खी में हैप्लोडिप्लॉइडी होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "A point mutation in which a purine base (A or G) is replaced by another purine, or a pyrimidine (C or T) by another pyrimidine, is called:",
+      "qh": "ऐसा बिंदु उत्परिवर्तन जिसमें एक प्यूरीन (A/G) दूसरे प्यूरीन से या एक पाइरीमिडीन (C/T) दूसरे पाइरीमिडीन से प्रतिस्थापित हो, क्या कहलाता है?",
+      "oe": [
+        "Transversion",
+        "Frameshift",
+        "Transition",
+        "Nonsense"
+      ],
+      "oh": [
+        "ट्रांसवर्ज़न",
+        "फ्रेमशिफ्ट",
+        "ट्रांज़िशन",
+        "नॉनसेंस"
+      ],
+      "a": 2,
+      "ee": "Transition = Purine <-> Purine or Pyrimidine <-> Pyrimidine; Transversion = Purine <-> Pyrimidine.",
+      "eh": "ट्रांज़िशन में प्यूरीन से प्यूरीन (या पाइरीमिडीन से पाइरीमिडीन) और ट्रांसवर्ज़न में प्यूरीन से पाइरीमिडीन बदलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Who first demonstrated artificial induction of mutations using X-rays in Drosophila (1927), winning the 1946 Nobel Prize?",
+      "qh": "1927 में ड्रोसोफिला में X-किरणों द्वारा कृत्रिम उत्परिवर्तन का प्रथम प्रदर्शन किसने किया था (1946 नोबेल पुरस्कार)?",
+      "oe": [
+        "L.J. Stadler",
+        "C. Auerbach",
+        "Hugo de Vries",
+        "H.J. Muller"
+      ],
+      "oh": [
+        "एल.जे. स्टैडलर",
+        "सी. ऑएरबैक",
+        "ह्यूगो डी व्रीज़",
+        "एच.जे. मुलर"
+      ],
+      "a": 3,
+      "ee": "H.J. Muller (1927) induced X-ray mutations in Drosophila; L.J. Stadler (1928) did the same in barley & maize; Auerbach discovered chemical mutagenesis (mustard gas).",
+      "eh": "एच.जे. मुलर (1927) ने ड्रोसोफिला में, स्टैडलर (1928) ने जौ/मक्का में X-किरण उत्परिवर्तन और ऑएरबैक ने रासायनिक उत्परिवर्तन खोजा।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In aneuploidy classification, an organism missing ONE chromosome from a single homologous pair (genomic formula 2n − 1) is strictly termed:",
+      "qh": "असुगुणिता (Aneuploidy) वर्गीकरण में जब किसी एक समजात जोड़े से एक गुणसूत्र कम हो (2n − 1), तो उसे क्या कहा जाता है?",
+      "oe": [
+        "Monosomic",
+        "Nullisomic",
+        "Trisomic",
+        "Tetrasomic"
+      ],
+      "oh": [
+        "मोनोसोमिक",
+        "नलीसोमिक",
+        "ट्राइसोमिक",
+        "टेट्रासोमिक"
+      ],
+      "a": 0,
+      "ee": "2n−2 = Nullisomic; 2n−1 = Monosomic; 2n+1 = Trisomic (e.g., Datura / Down syndrome); 2n+2 = Tetrasomic; 2n−1−1 = Double monosomic.",
+      "eh": "2n−2 नलीसोमिक, 2n−1 मोनोसोमिक, 2n+1 ट्राइसोमिक और 2n+2 टेट्रासोमिक कहलाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Triticale (× Triticosecale), the first man-made cereal crop, is an amphidiploid synthesized by crossing:",
+      "qh": "प्रथम मानव-निर्मित अनाज फसल 'ट्रिटिकेल' (Triticale) किस संकरण से बना एम्फीडिप्लॉइड है?",
+      "oe": [
+        "Wheat × Barley",
+        "Wheat × Rye",
+        "Wheat × Oats",
+        "Rye × Barley"
+      ],
+      "oh": [
+        "गेहूँ × जौ",
+        "गेहूँ × राई",
+        "गेहूँ × जई",
+        "राई × जौ"
+      ],
+      "a": 1,
+      "ee": "Triticale = Triticum (Wheat) × Secale cereale (Rye), first crossed by Rimpu (1890); Raphanobrassica = Radish × Cabbage (Karpechenko, 1927).",
+      "eh": "ट्रिटिकेल = गेहूँ × राई (रिम्पू, 1890); रैफेनोब्रैसिका = मूली × पत्तागोभी (कार्पेचेंको, 1927)।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Bread wheat (Triticum aestivum, 2n = 6x = 42, genome AABBDD) is a classic example of:",
+      "qh": "रोटी गेहूँ (Triticum aestivum, 2n = 6x = 42, जीनोम AABBDD) किस बहुगुणिता का प्रमुख उदाहरण है?",
+      "oe": [
+        "Autotetraploid",
+        "Autohexaploid",
+        "Allohexaploid",
+        "Allotetraploid"
+      ],
+      "oh": [
+        "स्व-चतुर्गुणित",
+        "स्व-षट्गुणित",
+        "पर-षट्गुणित",
+        "पर-चतुर्गुणित"
+      ],
+      "a": 2,
+      "ee": "Bread wheat (AABBDD) is an allohexaploid combining A (T. urartu), B (Ae. speltoides-like), and D (Ae. tauschii) genomes; Potato is an autotetraploid.",
+      "eh": "रोटी गेहूँ (AABBDD) तीन भिन्न जीनोम से बना पर-षट्गुणित (Allohexaploid) है, जबकि आलू स्व-चतुर्गुणित है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which chemical mutagen is an alkylating agent most widely used in Indian crop mutation breeding (e.g., rice, pulses, oilseeds)?",
+      "qh": "भारतीय फसल उत्परिवर्तन प्रजनन में सर्वाधिक प्रयुक्त एल्काइलेटिंग रासायनिक उत्परिवर्तक (Chemical Mutagen) कौन सा है?",
+      "oe": [
+        "5-Bromouracil",
+        "Nitrous acid",
+        "Acridine orange",
+        "Ethyl Methane Sulphonate"
+      ],
+      "oh": [
+        "5-ब्रोमोयूरेसिल",
+        "नाइट्रस अम्ल",
+        "एक्रिडीन ऑरेंज",
+        "एथिल मीथेन सल्फोनेट"
+      ],
+      "a": 3,
+      "ee": "EMS (Ethyl Methane Sulphonate) is an alkylating agent inducing GC -> AT transitions; 5-BU is a base analogue; Acridine orange induces frameshift mutations.",
+      "eh": "EMS (एथिल मीथेन सल्फोनेट) सर्वाधिक प्रयुक्त एल्काइलेटिंग म्यूटाजेन है; 5-BU बेस एनालॉग और एक्रिडीन ऑरेंज फ्रेमशिफ्ट कारक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In commercial seedless watermelon (3x) and cultivated banana (AAA, 3x), sterility and seedlessness arise directly from:",
+      "qh": "व्यावसायिक बीज-रहित तरबूज (3x) और कृषि केला (AAA, 3x) में बंध्यता और बीज-रहितता सीधे किस कारण उत्पन्न होती है?",
+      "oe": [
+        "Autotriploidy",
+        "Allotetraploidy",
+        "Monosomy",
+        "Nullisomy"
+      ],
+      "oh": [
+        "स्व-त्रिगुणिता",
+        "पर-चतुर्गुणिता",
+        "मोनोसोमी",
+        "नलीसोमी"
+      ],
+      "a": 0,
+      "ee": "Autotriploids (3x) form irregular trivalents/univalents during meiosis, producing unbalanced sterile gametes and seedless fruits.",
+      "eh": "स्व-त्रिगुणित (3x) पौधों में अर्धसूत्री विभाजन अनियमित होने से युग्मक बंध्य होते हैं और बीज-रहित फल बनते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which structural chromosomal aberration involves exchange of segments between two NON-HOMOLOGOUS chromosomes (leading to semi-sterility and ring/chain configurations at meiosis)?",
+      "qh": "किस गुणसूत्रीय संरचनात्मक परिवर्तन में दो असमजात (Non-homologous) गुणसूत्रों के बीच खंडों का आदान-प्रदान होता है?",
+      "oe": [
+        "Deletion",
+        "Translocation",
+        "Inversion",
+        "Duplication"
+      ],
+      "oh": [
+        "विलोपन",
+        "स्थानांतरण",
+        "प्रतिलोमन",
+        "द्विगुणन"
+      ],
+      "a": 1,
+      "ee": "Reciprocal translocation exchanges segments between non-homologues (forming quadrivalent rings/chains at metaphase I); Inversion rotates a segment 180° within one chromosome.",
+      "eh": "स्थानांतरण में दो असमजात गुणसूत्रों के खंड बदलते हैं, जबकि प्रतिलोमन (Inversion) में एक ही गुणसूत्र का खंड 180° घूमता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In U's Triangle of Brassica (Nagaharu U, 1935), Indian Mustard (Brassica juncea, 2n = 36, AABB) is a natural amphidiploid derived from:",
+      "qh": "नागाहारू यू के ब्रैसिका त्रिकोण (1935) के अनुसार, भारतीय सरसों (Brassica juncea, 2n = 36, AABB) किन दो द्विगुणित प्रजातियों का प्राकृतिक एम्फीडिप्लॉइड है?",
+      "oe": [
+        "B. rapa × B. oleracea",
+        "B. nigra × B. oleracea",
+        "B. rapa × B. nigra",
+        "B. napus × B. nigra"
+      ],
+      "oh": [
+        "B. रापा × B. ओलेरेसिया",
+        "B. नाइग्रा × B. ओलेरेसिया",
+        "B. रापा × B. नाइग्रा",
+        "B. नैपस × B. नाइग्रा"
+      ],
+      "a": 2,
+      "ee": "U's Triangle: B. juncea (AABB, 36) = B. rapa (AA, 20) × B. nigra (BB, 16); B. napus (AACC, 38) = B. rapa × B. oleracea; B. carinata (BBCC, 34) = B. nigra × B. oleracea.",
+      "eh": "B. जंसिया (AABB, 36) = B. रापा (AA, 20) × B. नाइग्रा (BB, 16); B. नैपस = रापा × ओलेरेसिया।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In the CIB technique devised by H.J. Muller to detect sex-linked recessive lethal mutations in Drosophila, the letter 'I' stands for:",
+      "qh": "ड्रोसोफिला में लिंग-सहलग्न अप्रभावी घातक उत्परिवर्तन का पता लगाने हेतु मुलर की CIB तकनीक में अक्षर 'I' का क्या अर्थ है?",
+      "oe": [
+        "Inducer gene",
+        "Incomplete dominance",
+        "Insertion sequence",
+        "Inversion"
+      ],
+      "oh": [
+        "इंड्यूसर जीन",
+        "अपूर्ण प्रभाविता",
+        "इन्सर्शन अनुक्रम",
+        "इनवर्ज़न"
+      ],
+      "a": 3,
+      "ee": "In ClB: C = Crossover suppressor (an Inversion), l = recessive lethal, B = dominant Bar-eye marker.",
+      "eh": "ClB तकनीक में C = क्रॉसओवर रोधक (इनवर्ज़न), l = अप्रभावी घातक जीन, और B = प्रभावी बार-आई मार्कर है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which Indian mutant wheat variety was developed by gamma irradiation of Sonora-64 to convert its red grain colour into amber (white) colour?",
+      "qh": "सोनोरा-64 के लाल दानों को एम्बर (सफेद) रंग में बदलने हेतु गामा विकिरण द्वारा कौन सी भारतीय उत्परिवर्ती गेहूँ किस्म विकसित की गई थी?",
+      "oe": [
+        "Sharbati Sonora",
+        "Kalyan Sona",
+        "Pusa Lerma",
+        "Sonalika"
+      ],
+      "oh": [
+        "शरबती सोनोरा",
+        "कल्याण सोना",
+        "पूसा लर्मा",
+        "सोनालिका"
+      ],
+      "a": 0,
+      "ee": "Sharbati Sonora (developed by M.S. Swaminathan at IARI) was an amber-grained gamma-ray mutant of Sonora-64; Pusa Lerma was a mutant of Lerma Rojo-64A.",
+      "eh": "शरबती सोनोरा (सोनोरा-64 से) और पूसा लर्मा (लर्मा रोजो-64A से) IARI में गामा किरणों द्वारा विकसित उत्परिवर्ती गेहूँ किस्में हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "A point mutation that converts a sense (amino-acid coding) codon into a premature termination codon (UAA, UAG, or UGA) is termed:",
+      "qh": "वह बिंदु उत्परिवर्तन जो किसी अमीनो अम्ल कोडॉन को समय-पूर्व समापन कोडॉन (UAA, UAG, या UGA) में बदल दे, क्या कहलाता है?",
+      "oe": [
+        "Silent mutation",
+        "Nonsense mutation",
+        "Missense mutation",
+        "Neutral mutation"
+      ],
+      "oh": [
+        "साइलेंट उत्परिवर्तन",
+        "नॉनसेंस उत्परिवर्तन",
+        "मिससेंस उत्परिवर्तन",
+        "न्यूट्रल उत्परिवर्तन"
+      ],
+      "a": 1,
+      "ee": "Nonsense mutation creates a stop codon (truncating the polypeptide); Missense substitutes a different amino acid; Silent codes for the same amino acid.",
+      "eh": "नॉनसेंस उत्परिवर्तन स्टॉप कोडॉन बनाता है, मिससेंस अलग अमीनो अम्ल बनाता है और साइलेंट वही अमीनो अम्ल बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which enzyme-controlled genetic system in Bread Wheat (chromosome 5B) prevents homoeologous pairing so that hexaploid wheat behaves meiotically like a diploid?",
+      "qh": "रोटी गेहूँ (गुणसूत्र 5B) में कौन सा जीन तंत्र होमियोलॉगस युग्मन को रोकता है जिससे षट्गुणित गेहूँ द्विगुणित जैसा व्यवहार करता है?",
+      "oe": [
+        "Rht-1 locus",
+        "Norin-10 locus",
+        "Ph1 locus",
+        "Vrn-1 locus"
+      ],
+      "oh": [
+        "Rht-1 स्थल",
+        "नोरिन-10 स्थल",
+        "Ph1 स्थल",
+        "Vrn-1 स्थल"
+      ],
+      "a": 2,
+      "ee": "The Ph1 (Pairing homoeologous 1) locus on chromosome 5BL suppresses homoeologous pairing, ensuring strict bivalent formation and high fertility in bread wheat.",
+      "eh": "गुणसूत्र 5B पर स्थित Ph1 जीन होमियोलॉगस युग्मन रोककर षट्गुणित गेहूँ में केवल बाइवैलेंट युग्मन और उच्च उर्वरता सुनिश्चित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In Honeybees (Apis mellifera), sex is determined by Haplodiploidy, wherein unfertilized haploid eggs (n = 16) invariably develop into:",
+      "qh": "मधुमक्खी (Apis mellifera) में हैप्लोडिप्लॉइडी द्वारा लिंग निर्धारण होता है, जहाँ अनिषेचित अगुणित अंडे (n = 16) सदैव क्या बनते हैं?",
+      "oe": [
+        "Queen bees",
+        "Worker females",
+        "Sterile intersex",
+        "Male drones"
+      ],
+      "oh": [
+        "रानी मक्खी",
+        "श्रमिक मादा",
+        "बंध्य इंटरसेक्स",
+        "नर ड्रोन"
+      ],
+      "a": 3,
+      "ee": "Unfertilized eggs develop parthenogenetically into haploid males (drones, n=16); fertilized diploid eggs (2n=32) become females (queen or workers depending on royal jelly).",
+      "eh": "अनिषेचित अगुणित अंडे अनिषेकजनन से नर (ड्रोन, n=16) बनते हैं, जबकि निषेचित अंडे मादा (रानी या श्रमिक) बनते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which non-ionizing physical mutagen induces primarily pyrimidine (thymine) dimers in DNA and has very low tissue penetration?",
+      "qh": "कौन सा गैर-आयनकारी भौतिक उत्परिवर्तक मुख्यतः DNA में पाइरीमिडीन (थायमीन) डाइमर बनाता है और जिसकी ऊतक भेदन क्षमता बहुत कम होती है?",
+      "oe": [
+        "UV rays",
+        "Gamma rays",
+        "Fast neutrons",
+        "X-rays"
+      ],
+      "oh": [
+        "पराबैंगनी (UV) किरणें",
+        "गामा किरणें",
+        "तीव्र न्यूट्रॉन",
+        "X-किरणें"
+      ],
+      "a": 0,
+      "ee": "UV radiation (non-ionizing, 260 nm) forms thymine dimers and is used mainly on pollen/microbes; Gamma rays (Co-60) and X-rays are ionizing.",
+      "eh": "UV किरणें गैर-आयनकारी हैं जो थायमीन डाइमर बनाती हैं; गामा किरणें (Co-60), X-किरणें और न्यूट्रॉन आयनकारी हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In crop plants, 'Inversion' that includes the centromere within the inverted chromosomal segment is specifically called:",
+      "qh": "फसल पौधों में ऐसा प्रतिलोमन (Inversion) जिसमें उलटे हुए गुणसूत्र खंड के भीतर सेंट्रोमियर भी शामिल हो, क्या कहलाता है?",
+      "oe": [
+        "Paracentric inversion",
+        "Pericentric inversion",
+        "Terminal deletion",
+        "Tandem duplication"
+      ],
+      "oh": [
+        "पैरासेंट्रिक प्रतिलोमन",
+        "पेरिसेंट्रिक प्रतिलोमन",
+        "टर्मिनल विलोपन",
+        "टैंडम द्विगुणन"
+      ],
+      "a": 1,
+      "ee": "Pericentric inversion includes the centromere (can change chromosome arm ratio/shape); Paracentric inversion lies entirely within one arm without the centromere.",
+      "eh": "पेरिसेंट्रिक प्रतिलोमन में सेंट्रोमियर शामिल होता है, जबकि पैरासेंट्रिक प्रतिलोमन एक ही भुजा के भीतर (बिना सेंट्रोमियर) होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which crop species was used by Hugo de Vries (1901) when he formulated the Mutation Theory?",
+      "qh": "1901 में उत्परिवर्तन सिद्धांत (Mutation Theory) प्रतिपादित करते समय ह्यूगो डी व्रीज़ ने किस पौधे पर अध्ययन किया था?",
+      "oe": [
+        "Pisum sativum",
+        "Zea mays",
+        "Oenothera lamarckiana",
+        "Datura stramonium"
+      ],
+      "oh": [
+        "पाइसम सैटाइवम",
+        "ज़िया मेज़",
+        "ओइनोथेरा लैमार्कियाना",
+        "धतूरा स्ट्रामोनियम"
+      ],
+      "a": 2,
+      "ee": "Hugo de Vries studied Evening Primrose (Oenothera lamarckiana); Datura stramonium was used by Blakeslee to discover all 12 primary trisomics.",
+      "eh": "ह्यूगो डी व्रीज़ ने इवनिंग प्रिमरोज़ (Oenothera lamarckiana) पर अध्ययन कर उत्परिवर्तन सिद्धांत दिया था।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The classic 'Bar-eye' phenotype in Drosophila melanogaster is a textbook cytogenetic example of:",
+      "qh": "ड्रोसोफिला मेलानोगास्टर में प्रसिद्ध 'बार-आई' (Bar-eye) लक्षण किस गुणसूत्रीय परिवर्तन का शास्त्रीय उदाहरण है?",
+      "oe": [
+        "Terminal deletion",
+        "Pericentric inversion",
+        "Reciprocal translocation",
+        "Tandem duplication"
+      ],
+      "oh": [
+        "टर्मिनल विलोपन",
+        "पेरिसेंट्रिक प्रतिलोमन",
+        "पारस्परिक स्थानांतरण",
+        "टैंडम द्विगुणन"
+      ],
+      "a": 3,
+      "ee": "Bar-eye in Drosophila results from tandem duplication of the 16A region on the X-chromosome (position effect).",
+      "eh": "ड्रोसोफिला में बार-आई लक्षण X-गुणसूत्र के 16A खंड के टैंडम द्विगुणन (Tandem Duplication) का परिणाम है।"
+    }
+  ]
+}

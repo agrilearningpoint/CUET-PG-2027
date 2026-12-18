@@ -1,0 +1,536 @@
+{
+  "slug": "day06_test3",
+  "title": "Day 6 · Test 6C: Combined Revision (N11 + N12)",
+  "day": 6,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N11+N12",
+  "duration_seconds": 1500,
+  "contents_summary": "Combined Revision of N11 & N12 (25 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "Which of Mendel's principles is universally valid with ZERO exceptions across all sexually reproducing diploid eukaryotes?",
+      "qh": "मेंडल का कौन सा नियम सभी लैंगिक प्रजनन करने वाले द्विगुणित यूकैरियोट्स में बिना किसी अपवाद के सार्वभौमिक रूप से सत्य है?",
+      "oe": [
+        "Law of Segregation",
+        "Law of Dominance",
+        "Independent Assortment",
+        "Unit Character Law"
+      ],
+      "oh": [
+        "पृथक्करण का नियम",
+        "प्रभाविता का नियम",
+        "स्वतंत्र अपव्यूहन नियम",
+        "इकाई लक्षण नियम"
+      ],
+      "a": 0,
+      "ee": "Law of Segregation (Purity of Gametes) has no exceptions; Dominance fails in incomplete/co-dominance, and Independent Assortment fails in linkage.",
+      "eh": "पृथक्करण का नियम (युग्मकों की शुद्धता) का कोई अपवाद नहीं है; प्रभाविता व स्वतंत्र अपव्यूहन के अपवाद होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "In a dihybrid cross, which modified F2 phenotypic ratio is strictly diagnostic of COMPLEMENTARY GENE INTERACTION (as in Lathyrus odoratus flower colour)?",
+      "qh": "द्विसंकर क्रॉस में कौन सा संशोधित F2 लक्षणप्ररूप अनुपात सख्ती से 'पूरक जीन अंतःक्रिया' (Complementary Gene Interaction) की पहचान है?",
+      "oe": [
+        "9 : 3 : 4",
+        "9 : 7",
+        "12 : 3 : 1",
+        "15 : 1"
+      ],
+      "oh": [
+        "9 : 3 : 4",
+        "9 : 7",
+        "12 : 3 : 1",
+        "15 : 1"
+      ],
+      "a": 1,
+      "ee": "9:7 = Complementary; 9:3:4 = Recessive epistasis (Supplementary); 12:3:1 = Dominant epistasis; 15:1 = Duplicate dominant genes.",
+      "eh": "9:7 पूरक जीन, 9:3:4 अप्रभावी एपिस्टैसिस, 12:3:1 प्रभावी एपिस्टैसिस और 15:1 डुप्लीकेट जीन अनुपात है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "In Shepherd's purse (Capsella bursa-pastoris) capsule shape, the F2 dihybrid ratio of 15 triangular : 1 top-shaped exemplifies:",
+      "qh": "शेफर्ड्स पर्स (Capsella) के फल के आकार में 15 तिकोने : 1 लट्टू-आकार का F2 अनुपात किस जीन अंतःक्रिया को दर्शाता है?",
+      "oe": [
+        "Polymerism (Additive)",
+        "Inhibitory epistasis",
+        "Duplicate dominant",
+        "Recessive epistasis"
+      ],
+      "oh": [
+        "पॉलीमेरिज़्म (योगात्मक)",
+        "अवरोधक एपिस्टैसिस",
+        "डुप्लीकेट प्रभावी",
+        "अप्रभावी एपिस्टैसिस"
+      ],
+      "a": 2,
+      "ee": "15:1 = Duplicate dominant epistasis; 13:3 = Inhibitory epistasis; 9:6:1 = Polymeric/additive gene action; 9:3:4 = Recessive epistasis.",
+      "eh": "15:1 डुप्लीकेट प्रभावी, 13:3 अवरोधक, 9:6:1 पॉलीमेरिक और 9:3:4 अप्रभावी एपिस्टैसिस दर्शाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "Crossing a phenotypically dominant F1 hybrid (AaBb) with its double-recessive parent (aabb) yields a 1:1:1:1 ratio and is specifically termed a:",
+      "qh": "लक्षणप्ररूप से प्रभावी F1 संकर (AaBb) का उसके द्वैध-अप्रभावी जनक (aabb) के साथ संकरण करने पर 1:1:1:1 अनुपात मिलता है; इसे क्या कहते हैं?",
+      "oe": [
+        "Reciprocal cross",
+        "Polycross",
+        "Top cross",
+        "Test cross"
+      ],
+      "oh": [
+        "व्युत्क्रम क्रॉस",
+        "पॉलीक्रॉस",
+        "टॉप क्रॉस",
+        "परीक्षण क्रॉस"
+      ],
+      "a": 3,
+      "ee": "Test cross (F1 × homozygous recessive) verifies heterozygosity and linkage; Backcross is F1 × either parent.",
+      "eh": "परीक्षण क्रॉस (F1 × समयुग्मजी अप्रभावी) विषमयुग्मजता और सहलग्नता की जाँच हेतु किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "In Mirabilis jalapa (Four-o'clock plant), crossing red (RR) and white (rr) flowers yields pink F1 plants and a 1:2:1 F2 phenotypic and genotypic ratio due to:",
+      "qh": "मिराबिलिस जलापा में लाल (RR) व सफेद (rr) फूलों के संकरण से गुलाबी F1 और 1:2:1 F2 अनुपात किस घटना के कारण प्राप्त होता है?",
+      "oe": [
+        "Incomplete dominance",
+        "Co-dominance",
+        "Over-dominance",
+        "Pseudo-dominance"
+      ],
+      "oh": [
+        "अपूर्ण प्रभाविता",
+        "सह-प्रभाविता",
+        "अति-प्रभाविता",
+        "छद्म-प्रभाविता"
+      ],
+      "a": 0,
+      "ee": "Incomplete dominance (Carl Correns) produces an intermediate phenotype (pink) with identical 1:2:1 phenotypic and genotypic ratios.",
+      "eh": "अपूर्ण प्रभाविता (कार्ल कॉरेंस) में मध्यवर्ती लक्षण (गुलाबी) बनता है और F2 में लक्षणप्ररूप व जीनप्ररूप दोनों 1:2:1 होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "The phenomenon where a single gene simultaneously influences two or more seemingly unrelated phenotypic traits (e.g., sickle-cell allele or pea flower/seed coat colour) is:",
+      "qh": "वह घटना जिसमें एक ही जीन एक साथ दो या अधिक असंबद्ध लक्षणप्ररूप गुणों को प्रभावित करता है, क्या कहलाती है?",
+      "oe": [
+        "Epistasis",
+        "Pleiotropy",
+        "Polygeny",
+        "Penetrance"
+      ],
+      "oh": [
+        "एपिस्टैसिस",
+        "प्लियोट्रॉपी",
+        "पॉलीजेनी",
+        "पेनेट्रेंस"
+      ],
+      "a": 1,
+      "ee": "Pleiotropy = 1 gene controlling multiple traits; Polygeny = multiple genes controlling 1 quantitative trait; Epistasis = non-allelic gene masking.",
+      "eh": "प्लियोट्रॉपी में 1 जीन अनेक लक्षण नियंत्रित करता है, जबकि पॉलीजेनी में अनेक जीन 1 मात्रात्मक लक्षण नियंत्रित करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "In ABO blood groups in humans and coat colour in Shorthorn cattle (Roan), both alleles express fully and independently in the heterozygote. This is:",
+      "qh": "मानव ABO रक्त समूह और शॉर्टहॉर्न मवेशियों के रोआन रंग में विषमयुग्मजी अवस्था में दोनों एलील पूर्ण रूप से अभिव्यक्त होते हैं। यह है:",
+      "oe": [
+        "Incomplete dominance",
+        "Recessive lethality",
+        "Co-dominance",
+        "Complementary action"
+      ],
+      "oh": [
+        "अपूर्ण प्रभाविता",
+        "अप्रभावी घातकता",
+        "सह-प्रभाविता",
+        "पूरक क्रिया"
+      ],
+      "a": 2,
+      "ee": "In Co-dominance (e.g., I^A I^B blood group), neither allele is recessive and both gene products appear simultaneously.",
+      "eh": "सह-प्रभाविता (Co-dominance) में दोनों एलील स्वतंत्र व पूर्ण रूप से एक साथ अभिव्यक्त होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "How many distinct types of gametes and F2 genotypes are produced by a self-pollinating trihybrid heterozygous at 3 independent loci (AaBbCc)?",
+      "qh": "3 स्वतंत्र जीन स्थलों पर विषमयुग्मजी त्रिसंकर (AaBbCc) के स्व-परागण से कितने प्रकार के युग्मक और F2 जीनप्ररूप बनेंगे?",
+      "oe": [
+        "6 gametes; 18 genotypes",
+        "16 gametes; 27 genotypes",
+        "8 gametes; 64 genotypes",
+        "8 gametes; 27 genotypes"
+      ],
+      "oh": [
+        "6 युग्मक; 18 जीनप्ररूप",
+        "16 युग्मक; 27 जीनप्ररूप",
+        "8 युग्मक; 64 जीनप्ररूप",
+        "8 युग्मक; 27 जीनप्ररूप"
+      ],
+      "a": 3,
+      "ee": "For n heterozygous pairs: Gametes = 2^n = 2^3 = 8; F2 genotypes = 3^n = 3^3 = 27; Total F2 combinations = 4^n = 64.",
+      "eh": "n विषमयुग्मजी जोड़ों हेतु: युग्मक = 2^n = 8, जीनप्ररूप = 3^n = 27 और कुल संयोजन = 4^n = 64 होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "In mouse coat colour (Cuénot, 1905), crossing two yellow heterozygous mice (Yy × Yy) yields a modified 2 yellow : 1 agouti ratio because of:",
+      "qh": "चूहों के रंग (क्यूएनो, 1905) में दो पीले विषमयुग्मजी चूहों (Yy × Yy) के क्रॉस से 2 पीला : 1 अगौटी अनुपात किस कारण मिलता है?",
+      "oe": [
+        "Recessive lethality",
+        "Dominant epistasis",
+        "Incomplete penetrance",
+        "Cytoplasmic sterility"
+      ],
+      "oh": [
+        "अप्रभावी घातकता",
+        "प्रभावी एपिस्टैसिस",
+        "अपूर्ण पेनेट्रेंस",
+        "कोशिकाद्रव्यी बंध्यता"
+      ],
+      "a": 0,
+      "ee": "The Y allele is dominant for yellow coat but acts as a recessive lethal in homozygous YY embryos, converting 1:2:1 into 2:1.",
+      "eh": "समयुग्मजी YY भ्रूण अवस्था में घातक होता है, जिससे सामान्य 1:2:1 अनुपात बदलकर 2:1 रह जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "In 1900, Mendel's forgotten laws of inheritance were independently rediscovered by which trio of European botanists?",
+      "qh": "1900 में मेंडल के वंशागति नियमों की स्वतंत्र रूप से पुनः खोज किन तीन यूरोपीय वनस्पति वैज्ञानिकों ने की थी?",
+      "oe": [
+        "Bateson, Punnett, Morgan",
+        "De Vries, Correns, Tschermak",
+        "Sutton, Boveri, Bridges",
+        "Watson, Crick, Wilkins"
+      ],
+      "oh": [
+        "बेटसन, पनेट, मॉर्गन",
+        "डी व्रीज़, कॉरेंस, शेरमाक",
+        "सटन, बोवेरी, ब्रिजेस",
+        "वाटसन, क्रिक, विल्किंस"
+      ],
+      "a": 1,
+      "ee": "Hugo de Vries (Holland), Carl Correns (Germany), and Erich von Tschermak (Austria) independently rediscovered Mendel's work in 1900.",
+      "eh": "ह्यूगो डी व्रीज़, कार्ल कॉरेंस और एरिक वॉन शेरमाक ने 1900 में स्वतंत्र रूप से मेंडल के नियमों की पुनः खोज की।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "The 13 : 3 F2 dihybrid ratio observed in White Leghorn × White Wyandotte poultry feather colour and rice anthocyanin pigmentation represents:",
+      "qh": "व्हाइट लेगहॉर्न × व्हाइट वायनडॉट मुर्गी के पंख रंग और धान के एंथोसायनिन में प्राप्त 13 : 3 F2 अनुपात किसे दर्शाता है?",
+      "oe": [
+        "Duplicate dominant",
+        "Masking epistasis",
+        "Inhibitory epistasis",
+        "Complementary action"
+      ],
+      "oh": [
+        "डुप्लीकेट प्रभावी",
+        "मास्किंग एपिस्टैसिस",
+        "अवरोधक एपिस्टैसिस",
+        "पूरक क्रिया"
+      ],
+      "a": 2,
+      "ee": "13:3 = Inhibitory gene interaction (dominant inhibitor 'I' suppresses colour gene 'C'); 12:3:1 = Masking (dominant) epistasis.",
+      "eh": "13:3 अवरोधक (Inhibitory) जीन अंतःक्रिया है जहाँ प्रभावी अवरोधक जीन I रंग जीन C की अभिव्यक्ति रोकता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "Who coined the terms 'Genetics', 'Allele', 'Homozygous', 'Heterozygous', and 'Epistasis' in the early 20th century?",
+      "qh": "20वीं सदी के प्रारंभ में 'जेनेटिक्स', 'एलील', 'समयुग्मजी', 'विषमयुग्मजी' और 'एपिस्टैसिस' शब्द किसने दिए थे?",
+      "oe": [
+        "W. Johannsen",
+        "R.A. Fisher",
+        "T.H. Morgan",
+        "W. Bateson"
+      ],
+      "oh": [
+        "डब्ल्यू. जोहान्सन",
+        "आर.ए. फिशर",
+        "टी.एच. मॉर्गन",
+        "डब्ल्यू. बेटसन"
+      ],
+      "a": 3,
+      "ee": "William Bateson coined Genetics (1905), Allele, Homozygous, Heterozygous, and Epistasis; W. Johannsen coined Gene, Genotype, and Phenotype (1909).",
+      "eh": "विलियम बेटसन ने जेनेटिक्स, एलील व एपिस्टैसिस शब्द दिए, जबकि जोहान्सन ने जीन, जीनोटाइप व फीनोटाइप शब्द दिए।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "The first experimental evidence of genetic linkage (originally called 'Coupling and Repulsion') was reported in 1906 in Sweet Pea (Lathyrus odoratus) by:",
+      "qh": "1906 में मीठी मटर (Lathyrus odoratus) में आनुवंशिक सहलग्नता ('कपलिंग एवं रिपल्शन') का प्रथम प्रायोगिक प्रमाण किसने प्रस्तुत किया था?",
+      "oe": [
+        "Bateson and Punnett",
+        "T.H. Morgan",
+        "A.H. Sturtevant",
+        "C.B. Bridges"
+      ],
+      "oh": [
+        "बेटसन और पनेट",
+        "टी.एच. मॉर्गन",
+        "ए.एच. स्टर्टेवेंट",
+        "सी.बी. ब्रिजेस"
+      ],
+      "a": 0,
+      "ee": "Bateson & Punnett (1906) discovered coupling/repulsion (7:1:1:7 ratio) in sweet pea; T.H. Morgan (1910) coined 'Linkage' and explained it on chromosomes.",
+      "eh": "बेटसन व पनेट (1906) ने मीठी मटर में सहलग्नता की खोज की, जबकि टी.एच. मॉर्गन (1910) ने इसे 'लिंकेज' नाम दिया।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "The first genetic linkage map (of the Drosophila X-chromosome) using recombination frequencies was constructed in 1913 by:",
+      "qh": "पुनर्संयोजन आवृत्ति (Recombination Frequency) का उपयोग करके 1913 में ड्रोसोफिला का पहला आनुवंशिक मानचित्र किसने बनाया था?",
+      "oe": [
+        "T.H. Morgan",
+        "A.H. Sturtevant",
+        "H.J. Muller",
+        "Barbara McClintock"
+      ],
+      "oh": [
+        "टी.एच. मॉर्गन",
+        "ए.एच. स्टर्टेवेंट",
+        "एच.जे. मुलर",
+        "बारबरा मैकक्लिंटॉक"
+      ],
+      "a": 1,
+      "ee": "Alfred H. Sturtevant (Morgan's undergraduate student) built the first linkage map in 1913, defining 1% recombination = 1 map unit (1 cM).",
+      "eh": "ए.एच. स्टर्टेवेंट ने 1913 में पहला लिंकेज मैप बनाया और 1% पुनर्संयोजन = 1 सेंटीमॉर्गन (cM) निर्धारित किया।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "What is the theoretical MAXIMUM recombination frequency observable between any two linked genes on the same chromosome in a two-point test cross?",
+      "qh": "एक ही गुणसूत्र पर स्थित किन्हीं दो जीनों के बीच द्वि-बिंदु परीक्षण क्रॉस में अधिकतम सैद्धांतिक पुनर्संयोजन आवृत्ति कितनी हो सकती है?",
+      "oe": [
+        "25%",
+        "75%",
+        "50%",
+        "100%"
+      ],
+      "oh": [
+        "25%",
+        "75%",
+        "50%",
+        "100%"
+      ],
+      "a": 2,
+      "ee": "Recombination frequency never exceeds 50% (even if a crossover occurs in 100% of meioses, only 2 of 4 chromatids recombine = 50%).",
+      "eh": "पुनर्संयोजन आवृत्ति कभी 50% से अधिक नहीं हो सकती क्योंकि 1 क्रॉसओवर में 4 में से केवल 2 क्रोमैटिड ही भाग लेते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "In a diploid crop species with somatic chromosome number 2n = 20 (such as Maize), what is the maximum number of linkage groups?",
+      "qh": "2n = 20 गुणसूत्र संख्या वाली द्विगुणित फसल (जैसे मक्का) में सहलग्नता समूहों (Linkage Groups) की अधिकतम संख्या कितनी होगी?",
+      "oe": [
+        "5",
+        "40",
+        "20",
+        "10"
+      ],
+      "oh": [
+        "5",
+        "40",
+        "20",
+        "10"
+      ],
+      "a": 3,
+      "ee": "Number of linkage groups equals the haploid chromosome number (n). For Maize (2n=20), n = 10 linkage groups (in XY males, n+1).",
+      "eh": "सहलग्नता समूहों की संख्या अगुणित गुणसूत्र संख्या (n) के बराबर होती है; मक्का (2n=20) में 10 सहलग्नता समूह होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "In a two-point test cross producing 1,000 progeny (420 AB, 430 ab, 75 Ab, 75 aB), what is the map distance between loci A and B?",
+      "qh": "द्वि-बिंदु परीक्षण क्रॉस की 1,000 संततियों (420 AB, 430 ab, 75 Ab, 75 aB) में जीन A और B के बीच मानचित्र दूरी कितनी होगी?",
+      "oe": [
+        "15.0 cM",
+        "7.5 cM",
+        "30.0 cM",
+        "42.5 cM"
+      ],
+      "oh": [
+        "15.0 cM",
+        "7.5 cM",
+        "30.0 cM",
+        "42.5 cM"
+      ],
+      "a": 0,
+      "ee": "Recombinants = 75 + 75 = 150 out of 1,000 -> RF = (150 / 1000) × 100 = 15.0% = 15.0 centiMorgans (cM).",
+      "eh": "पुनर्संयोजक = 75 + 75 = 150; मानचित्र दूरी = (150 / 1000) × 100 = 15.0 सेंटीमॉर्गन (cM)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "When two dominant alleles reside on one homologous chromosome and both recessive alleles on the other (AB / ab), this linkage phase is termed:",
+      "qh": "जब दोनों प्रभावी एलील एक समजात गुणसूत्र पर और दोनों अप्रभावी एलील दूसरे पर हों (AB / ab), तो इस अवस्था को क्या कहते हैं?",
+      "oe": [
+        "Repulsion (Trans)",
+        "Coupling (Cis)",
+        "Complete linkage",
+        "Balanced lethal"
+      ],
+      "oh": [
+        "प्रतिकर्षण (Trans)",
+        "युग्मन (Cis)",
+        "पूर्ण सहलग्नता",
+        "संतुलित घातक"
+      ],
+      "a": 1,
+      "ee": "AB/ab = Coupling (Cis) phase; Ab/aB = Repulsion (Trans) phase.",
+      "eh": "AB/ab अवस्था को कपलिंग (Cis) और Ab/aB अवस्था को रिपल्शन (Trans) कहा जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "Complete linkage (0% crossing over across all chromosomes) is naturally observed in which well-known model organism?",
+      "qh": "पूर्ण सहलग्नता (सभी गुणसूत्रों पर 0% क्रॉसिंग ओवर) प्राकृतिक रूप से किस प्रसिद्ध मॉडल जीव में देखी जाती है?",
+      "oe": [
+        "Female Drosophila",
+        "Female silkworm",
+        "Male Drosophila",
+        "Garden pea"
+      ],
+      "oh": [
+        "मादा ड्रोसोफिला",
+        "मादा रेशमकीट",
+        "नर ड्रोसोफिला",
+        "उद्यान मटर"
+      ],
+      "a": 2,
+      "ee": "Crossing over is completely absent in Male Drosophila (and Female silkworm, Bombyx mori), resulting in complete linkage.",
+      "eh": "नर ड्रोसोफिला (तथा मादा रेशमकीट) में क्रॉसिंग ओवर पूर्णतः अनुपस्थित होता है जिससे पूर्ण सहलग्नता दिखती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "In a three-point test cross, if Expected Double Crossovers (DCO) = 20 and Observed DCO = 12, what is the Interference (I)?",
+      "qh": "त्रि-बिंदु परीक्षण क्रॉस में यदि अपेक्षित दोहरे क्रॉसओवर (Expected DCO) = 20 और प्रेक्षित (Observed DCO) = 12 हों, तो हस्तक्षेप (Interference) कितना होगा?",
+      "oe": [
+        "1.66",
+        "0.60",
+        "0.80",
+        "0.40"
+      ],
+      "oh": [
+        "1.66",
+        "0.60",
+        "0.80",
+        "0.40"
+      ],
+      "a": 3,
+      "ee": "Coefficient of Coincidence (CoC) = Observed DCO / Expected DCO = 12 / 20 = 0.60; Interference (I) = 1 − CoC = 1 − 0.60 = 0.40.",
+      "eh": "CoC = 12 / 20 = 0.60; अतः हस्तक्षेप (I) = 1 − 0.60 = 0.40 (40%) होगा।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "Cytological proof that genetic crossing over is accompanied by physical exchange of homologous chromosome segments in Maize (1931) was provided by:",
+      "qh": "मक्का में (1931) यह कोशिकीय प्रमाण किसने दिया कि आनुवंशिक क्रॉसिंग ओवर के साथ समजात गुणसूत्र खंडों का भौतिक विनिमय होता है?",
+      "oe": [
+        "Creighton and McClintock",
+        "Stern and Bridges",
+        "Sutton and Boveri",
+        "Beadle and Tatum"
+      ],
+      "oh": [
+        "क्रेइटन और मैकक्लिंटॉक",
+        "स्टर्न और ब्रिजेस",
+        "सटन और बोवेरी",
+        "बीडल और टैटम"
+      ],
+      "a": 0,
+      "ee": "Harriet Creighton & Barbara McClintock (1931) proved cytological crossing over in Maize (using knobbed chromosome 9); Curt Stern proved it in Drosophila the same year.",
+      "eh": "क्रेइटन व मैकक्लिंटॉक (1931) ने मक्का में और कर्ट स्टर्न ने ड्रोसोफिला में क्रॉसिंग ओवर का कोशिकीय प्रमाण दिया।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "During crossing over at the four-strand Pachytene stage, physical exchange occurs strictly between:",
+      "qh": "चार-तंतु पैकीटीन अवस्था में क्रॉसिंग ओवर के दौरान भौतिक विनिमय सख्ती से किनके बीच होता है?",
+      "oe": [
+        "Sister chromatids of same chromosome",
+        "Non-sister chromatids of homologues",
+        "Non-homologous chromosomes",
+        "Centromeres of bivalents"
+      ],
+      "oh": [
+        "एक ही गुणसूत्र के सिस्टर क्रोमैटिड",
+        "समजात के नॉन-सिस्टर क्रोमैटिड",
+        "असमजात गुणसूत्रों के बीच",
+        "बाइवैलेंट के सेंट्रोमियर"
+      ],
+      "a": 1,
+      "ee": "Genetic crossing over occurs exclusively between non-sister chromatids of homologous chromosomes; sister-chromatid exchange produces no new allele combinations.",
+      "eh": "क्रॉसिंग ओवर केवल समजात गुणसूत्रों के नॉन-सिस्टर क्रोमैटिड्स के बीच होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "In a three-point test cross involving genes A, B, and C, which progeny class is ALWAYS the LEAST frequent and used to identify the middle gene?",
+      "qh": "जीन A, B और C के त्रि-बिंदु परीक्षण क्रॉस में कौन सा संतति वर्ग सदैव सबसे कम संख्या में होता है और मध्य जीन पहचानने में सहायक होता है?",
+      "oe": [
+        "Parental class",
+        "Single crossover I",
+        "Double crossover",
+        "Single crossover II"
+      ],
+      "oh": [
+        "पैतृक वर्ग",
+        "एकल क्रॉसओवर I",
+        "दोहरा क्रॉसओवर",
+        "एकल क्रॉसओवर II"
+      ],
+      "a": 2,
+      "ee": "Double crossover (DCO) progeny are always the rarest class; comparing DCO genotypes against parental genotypes immediately reveals which gene sits in the middle.",
+      "eh": "दोहरे क्रॉसओवर (DCO) संतति सदैव सबसे कम होती है और पैतृक वर्ग से तुलना करके मध्य जीन का पता चलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "The classic 'Chiasmatype Theory', proposing that chiasmata are the cytological consequence of prior genetic crossing over, was put forward by:",
+      "qh": "'कायाज़्माटाइप सिद्धांत', जिसके अनुसार कायाज़्मेटा पूर्ववर्ती क्रॉसिंग ओवर का कोशिकीय परिणाम हैं, किसने प्रस्तावित किया था?",
+      "oe": [
+        "T.H. Morgan",
+        "C.D. Darlington",
+        "J. Belling",
+        "F.A. Janssens"
+      ],
+      "oh": [
+        "टी.एच. मॉर्गन",
+        "सी.डी. डार्लिंगटन",
+        "जे. बेलिंग",
+        "एफ.ए. जैनसेन्स"
+      ],
+      "a": 3,
+      "ee": "F.A. Janssens (1909) proposed the Chiasmatype theory; C.D. Darlington later elaborated it into the partial chiasmatype theory.",
+      "eh": "एफ.ए. जैनसेन्स (1909) ने कायाज़्माटाइप सिद्धांत प्रस्तावित किया था।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N11_N12",
+      "qe": "Which mapping function corrects for undetected multiple crossovers between distant loci assuming zero interference?",
+      "qh": "शून्य हस्तक्षेप (Zero Interference) मानते हुए दूरस्थ जीनों के बीच अनदेखे बहु-क्रॉसओवरों का सुधार कौन सा मैपिंग फ़ंक्शन करता है?",
+      "oe": [
+        "Haldane's function",
+        "Kosambi's function",
+        "Hardy-Weinberg law",
+        "Wright's F-statistic"
+      ],
+      "oh": [
+        "हल्डेन फ़ंक्शन",
+        "कोसांबी फ़ंक्शन",
+        "हार्डी-वाइनबर्ग नियम",
+        "राइट का F-सांख्यिकी"
+      ],
+      "a": 0,
+      "ee": "Haldane's mapping function assumes zero interference; Kosambi's mapping function incorporates positive interference (more realistic in crops).",
+      "eh": "हल्डेन मैपिंग फ़ंक्शन शून्य हस्तक्षेप मानता है, जबकि कोसांबी फ़ंक्शन धनात्मक हस्तक्षेप को शामिल करता है।"
+    }
+  ]
+}

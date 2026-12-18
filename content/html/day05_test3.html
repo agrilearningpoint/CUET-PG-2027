@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 5 · Test 5C: Combined Revision (N09 + N10) | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 5 · Test 5C: Combined Revision (N09 + N10)", "nA": 25, "nB": 0, "dur": 1500, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "In Maharashtra and Karnataka, sugarcane planted during July–August with a long duration of 15–18 months is specifically known as:", "qh": "महाराष्ट्र और कर्नाटक में जुलाई–अगस्त में बोए जाने वाले 15–18 माह अवधि के गन्ने को विशेष रूप से क्या कहा जाता है?", "oe": ["Adsali", "Eksali", "Pre-seasonal", "Ratoon"], "oh": ["अड़साली", "एकसाली", "प्री-सीज़नल", "पेड़ी (Ratoon)"], "a": 0, "ee": "Adsali (July–Aug, 15–18 months) gives the highest yield; Pre-seasonal is Oct–Nov (14–15 months); Eksali/Suru is Jan–Feb (12 months).", "eh": "अड़साली (जुलाई–अगस्त, 15–18 माह) सर्वाधिक उपज देता है; प्री-सीज़नल अक्टूबर–नवंबर और एकसाली/सुरु जनवरी–फरवरी में बोया जाता है।"}, {"s": "A", "qe": "A hand refractometer Brix reading of what minimum percentage in sugarcane juice indicates physiological maturity ready for harvesting?", "qh": "गन्ने के रस में हैंड रिफ्रैक्टोमीटर द्वारा कम से कम कितनी ब्रिक्स (Brix) रीडिंग फसल के कटाई हेतु परिपक्व होने का संकेत देती है?", "oe": ["12–14%", "16–18%", "24–26%", "28–30%"], "oh": ["12–14%", "16–18%", "24–26%", "28–30%"], "a": 1, "ee": "A Brix reading of 16–18% (with top-to-bottom Brix ratio near 1.0) and Fehling's test glucose <0.5% confirms cane maturity.", "eh": "16–18% ब्रिक्स रीडिंग (तथा ऊपर-नीचे के हिस्से का ब्रिक्स अनुपात ~1.0) गन्ने की परिपक्वता दर्शाती है।"}, {"s": "A", "qe": "Which part of the sugarcane stalk is preferred for planting setts because it contains high reducing sugars (glucose) and active buds for rapid germination?", "qh": "उच्च अपचायक शर्करा (ग्लूकोज़) और सक्रिय कलिकाओं के कारण गन्ने के तने का कौन सा भाग बुवाई हेतु सर्वोत्तम माना जाता है?", "oe": ["Bottom one-third", "Middle one-third", "Top one-third", "Rooted underground stump"], "oh": ["निचला एक-तिहाई भाग", "मध्य एक-तिहाई भाग", "ऊपरी एक-तिहाई भाग", "भूमिगत जड़ ठूंठ"], "a": 2, "ee": "The top one-third (35–40%) portion has younger buds, higher moisture, and high glucose (reducing sugars), ensuring fast sprouting.", "eh": "गन्ने के ऊपरी एक-तिहाई भाग में नमी और ग्लूकोज़ अधिक होने से अंकुरण सबसे तेज व एकसमान होता है।"}, {"s": "A", "qe": "The classic 'Nobelization of Sugarcane' (crossing noble Saccharum officinarum with wild S. spontaneum for disease resistance and adaptability) was pioneered by:", "qh": "नोबल गन्ने (S. officinarum) का जंगली गन्ने (S. spontaneum) से संकरण कर 'गन्ने का नोबिलाइजेशन' किस वैज्ञानिक ने किया था?", "oe": ["B.P. Pal", "M.S. Swaminathan", "C.T. Patel", "T.S. Venkatraman"], "oh": ["बी.पी. पाल", "एम.एस. स्वामीनाथन", "सी.टी. पटेल", "टी.एस. वेंकटरमण"], "a": 3, "ee": "Sir T.S. Venkatraman (Sugarcane Wizard) & C.A. Barber at SBI Coimbatore bred Co-205, pioneering nobelization; C.T. Patel bred Hybrid-4 cotton.", "eh": "टी.एस. वेंकटरमण (SBI कोयंबटूर) ने गन्ने का नोबिलाइजेशन किया, जबकि सी.टी. पटेल ने कपास का पहला संकर H-4 विकसित किया।"}, {"s": "A", "qe": "In Cotton (Gossypium spp.), which cultivated species is an allotetraploid (2n = 52) covering over 90% of India's current cotton area (especially Bt hybrids)?", "qh": "कपास (Gossypium spp.) की कौन सी कृषि प्रजाति चतुर्गुणित (2n = 52) है जो वर्तमान में भारत के 90% से अधिक कपास क्षेत्र पर उगाई जाती है?", "oe": ["Gossypium hirsutum", "Gossypium arboreum", "Gossypium herbaceum", "Gossypium anomalum"], "oh": ["गॉसिपियम हिर्सुटम", "गॉसिपियम आर्बोरियम", "गॉसिपियम हर्बेसियम", "गॉसिपियम एनोमलम"], "a": 0, "ee": "G. hirsutum (American/Upland cotton, 2n=52) and G. barbadense (Egyptian, 2n=52) are New World tetraploids; G. arboreum and G. herbaceum (2n=26) are Old World diploids.", "eh": "G. हिर्सुटम (अमेरिकन कपास, 2n=52) भारत के 90%+ क्षेत्र पर उगाई जाती है; आर्बोरियम व हर्बेसियम द्विगुणित (2n=26) हैं।"}, {"s": "A", "qe": "The world's first commercial intraspecific cotton hybrid 'Hybrid-4 (H-4)' was developed in 1970 at GAU Surat by:", "qh": "विश्व का पहला व्यावसायिक कपास संकर 'हाइब्रिड-4 (H-4)' 1970 में सूरत में किस वैज्ञानिक द्वारा विकसित किया गया था?", "oe": ["T.S. Venkatraman", "C.T. Patel", "D.S. Athwal", "V. Santhanam"], "oh": ["टी.एस. वेंकटरमण", "सी.टी. पटेल", "डी.एस. अथवाल", "वी. संथानम"], "a": 1, "ee": "Dr. C.T. Patel (Father of Hybrid Cotton) developed H-4 (G-67 × American Nectariless) in 1970; Varalaxmi (1972) was the first interspecific hybrid (G. hirsutum × G. barbadense).", "eh": "डॉ. सी.टी. पटेल ने 1970 में H-4 (प्रथम अंतरा-प्रजातीय संकर) और बी.एच. कटारकी ने 1972 में वरालक्ष्मी विकसित किया।"}, {"s": "A", "qe": "The ginning percentage (ratio of lint weight to seed-cotton weight × 100) in standard Indian Upland cotton cultivars typically ranges between:", "qh": "मानक भारतीय अमेरिकन कपास किस्मों में ओटाई प्रतिशत (Ginning Percentage) सामान्यतः किस सीमा के बीच होता है?", "oe": ["15–20%", "50–55%", "30–35%", "65–70%"], "oh": ["15–20%", "50–55%", "30–35%", "65–70%"], "a": 2, "ee": "Ginning % = (Weight of lint / Weight of seed cotton) × 100, typically 30–35% in G. hirsutum (up to 38–42% in some desi types).", "eh": "ओटाई प्रतिशत = (रुई का भार / बिनौला कपास का भार) × 100, जो सामान्यतः 30–35% होता है।"}, {"s": "A", "qe": "In Jute (Corchorus spp.), the microbial process of submerging harvested stalks in slow-moving water (at ~34 °C) to loosen bast fibres from the woody core is called:", "qh": "जूट के कटे तनों को धीमे बहते पानी (~34 °C) में डुबोकर सूक्ष्मजीवों द्वारा रेशा अलग करने की प्रक्रिया क्या कहलाती है?", "oe": ["Ginning", "Stripping", "Curing", "Retting"], "oh": ["ओटाई (Ginning)", "स्ट्रिपिंग (Stripping)", "क्योरिंग (Curing)", "सड़ाना (Retting)"], "a": 3, "ee": "Retting (microbial decomposition of pectin by Clostridium/Bacillus spp. at 34 °C for 8–20 days) separates bast fibres cleanly from jute stems.", "eh": "रेटिंग (सड़ाना) में 34 °C पानी में सूक्ष्मजीव पेक्टिन को गलाकर जूट के रेशे को तने से अलग करते हैं।"}, {"s": "A", "qe": "Which forage crop is universally known as the 'King of Fodder Crops' in North India during Rabi season?", "qh": "उत्तर भारत में रबी मौसम की किस चारा फसल को सार्वभौमिक रूप से 'चारा फसलों का राजा' (King of Fodder Crops) कहा जाता है?", "oe": ["Berseem (Egyptian clover)", "Lucerne (Alfalfa)", "Oat (Javi)", "Cowpea (Lobia)"], "oh": ["बरसीम (Berseem)", "रिजका (Lucerne)", "जई (Oat)", "लोबिया (Cowpea)"], "a": 0, "ee": "Berseem (Trifolium alexandrinum) is the King of Fodder Crops; Lucerne (Medicago sativa) is the Queen of Fodder Crops.", "eh": "बरसीम को 'चारा फसलों का राजा' और रिजका (Lucerne) को 'चारा फसलों की रानी' कहा जाता है।"}, {"s": "A", "qe": "What is the standard weight of one commercial bale of Cotton versus one commercial bale of Jute in Indian agricultural trade?", "qh": "भारतीय कृषि व्यापार में कपास की एक मानक गांठ (Bale) बनाम जूट की एक मानक गांठ का भार कितना होता है?", "oe": ["150 kg vs 170 kg", "170 kg vs 180 kg", "180 kg vs 170 kg", "200 kg vs 180 kg"], "oh": ["150 किग्रा बनाम 170 किग्रा", "170 किग्रा बनाम 180 किग्रा", "180 किग्रा बनाम 170 किग्रा", "200 किग्रा बनाम 180 किग्रा"], "a": 1, "ee": "In India, 1 bale of Cotton = 170 kg lint, while 1 bale of Jute/Mesta = 180 kg fibre.", "eh": "भारत में कपास की 1 गांठ = 170 किग्रा और जूट/मेस्टा की 1 गांठ = 180 किग्रा होती है।"}, {"s": "A", "qe": "In Sugarcane, the agronomic operation of tying together adjacent cane clumps using dried lower leaves to prevent lodging during strong monsoon winds is called:", "qh": "तेज मानसूनी हवाओं में गन्ने को गिरने से बचाने हेतु सूखी निचली पत्तियों से साथ वाले थानों को बाँधने की क्रिया क्या कहलाती है?", "oe": ["Earthing up", "Trash mulching", "Propping (Wrapping)", "Blind hoeing"], "oh": ["मिट्टी चढ़ाना", "ट्रैश मल्चिंग", "बंधाई (Propping)", "अंधी जुताई"], "a": 2, "ee": "Propping/wrapping ties adjacent sugarcane clumps together at 6–7 months age to prevent lodging and preserve sucrose content.", "eh": "प्रॉपिंग/बंधाई में गन्ने के थानों को आपस में बाँध दिया जाता है जिससे फसल गिरती नहीं और सुक्रोज़ की हानि रुकती है।"}, {"s": "A", "qe": "The seed rate of 3-budded sugarcane setts required per hectare for standard furrow planting is approximately:", "qh": "सामान्य कूंड बुवाई में प्रति हेक्टेयर तीन-आँख वाले (3-budded) गन्ने के टुकड़ों की अनुशंसित संख्या लगभग कितनी होती है?", "oe": ["15,000–20,000 setts", "85,000–95,000 setts", "60,000–70,000 setts", "35,000–40,000 setts"], "oh": ["15,000–20,000 टुकड़े", "85,000–95,000 टुकड़े", "60,000–70,000 टुकड़े", "35,000–40,000 टुकड़े"], "a": 3, "ee": "Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,000/ha.", "eh": "तीन-आँख वाले 35,000–40,000 टुकड़े/हे (लगभग 7–8 टन) और दो-आँख वाले 50,000–60,000 टुकड़े/हे लगते हैं।"}, {"s": "A", "qe": "Which cell organelle is bounded by a SINGLE membrane and contains hydrolytic enzymes active at acidic pH (~5.0), earning it the name 'Suicidal Bag'?", "qh": "कौन सा कोशिकांग एकल झिल्ली (Single Membrane) से घिरा होता है और अम्लीय pH (~5.0) पर सक्रिय जल-अपघटनी एंजाइम रखने के कारण 'आत्मघाती थैली' कहलाता है?", "oe": ["Lysosome", "Peroxisome", "Mitochondrion", "Chloroplast"], "oh": ["लाइसोसोम", "परऑक्सीसोम", "माइटोकॉन्ड्रिया", "क्लोरोप्लास्ट"], "a": 0, "ee": "Lysosomes (discovered by Christian de Duve, 1955) are single-membrane vesicles rich in acid hydrolases; mitochondria and chloroplasts are double-membrane.", "eh": "लाइसोसोम (क्रिश्चियन डी ड्यूवे, 1955) एकल झिल्ली युक्त अंगक हैं जिनमें अम्लीय हाइड्रोलेज एंजाइम होते हैं।"}, {"s": "A", "qe": "During which specific sub-phase of Meiosis Prophase I does genetic Crossing Over (reciprocal exchange of chromatid segments) take place?", "qh": "अर्धसूत्री विभाजन (Meiosis) के प्रोफेज़-I की किस विशिष्ट उप-अवस्था में जीन विनिमय (Crossing Over) संपन्न होता है?", "oe": ["Zygotene", "Pachytene", "Diplotene", "Diakinesis"], "oh": ["ज़ाइगोटीन", "पैकीटीन", "डिप्लोटीन", "डायकाइनेसिस"], "a": 1, "ee": "Zygotene = synapsis (bivalent/synaptonemal complex); Pachytene = crossing over (recombination nodules); Diplotene = chiasmata visible; Diakinesis = terminalization.", "eh": "ज़ाइगोटीन में सिनैप्सिस, पैकीटीन में क्रॉसिंग ओवर, डिप्लोटीन में कायाज़्मेटा और डायकाइनेसिस में टर्मिनलाइज़ेशन होता है।"}, {"s": "A", "qe": "Which stage of Mitosis is universally preferred by cytogeneticists for counting chromosome number and studying karyotype morphology?", "qh": "गुणसूत्रों की संख्या गिनने और कैरियोटाइप आकारिकी का अध्ययन करने हेतु कोशिका वैज्ञानिकों द्वारा समसूत्री विभाजन की कौन सी अवस्था सर्वोत्तम मानी जाती है?", "oe": ["Prophase", "Anaphase", "Metaphase", "Telophase"], "oh": ["प्रोफेज़", "एनाफेज़", "मेटाफेज़", "टीलोफेज़"], "a": 2, "ee": "At Metaphase, chromosomes reach maximum condensation and align distinctly along the equatorial plate; Anaphase is best for studying chromosome shapes (V, L, J, I).", "eh": "मेटाफेज़ में गुणसूत्र अधिकतम संघनित होकर मध्य रेखा पर व्यवस्थित होते हैं, जबकि एनाफेज़ में उनके आकार (V, L, J, I) दिखते हैं।"}, {"s": "A", "qe": "In the Eukaryotic Cell Cycle, during which exact phase of Interphase does DNA replication (doubling of DNA content from 2C to 4C) occur?", "qh": "यूकैरियोटिक कोशिका चक्र में इंटरफेज़ की किस सटीक अवस्था में DNA प्रतिकृति (DNA की मात्रा 2C से 4C होना) संपन्न होती है?", "oe": ["G1 phase", "G0 phase", "G2 phase", "S phase"], "oh": ["G1 अवस्था", "G0 अवस्था", "G2 अवस्था", "S अवस्था"], "a": 3, "ee": "DNA synthesis and histone replication occur strictly in the S (Synthesis) phase; chromosome number (2n) remains unchanged while DNA doubles (2C -> 4C).", "eh": "DNA संश्लेषण केवल S अवस्था में होता है; इसमें DNA की मात्रा 2C से 4C हो जाती है पर गुणसूत्र संख्या (2n) समान रहती है।"}, {"s": "A", "qe": "Which two eukaryotic cell organelles are classified as 'Semi-autonomous' because they possess their own circular DNA and 70S ribosomes?", "qh": "अपना स्वयं का वृत्ताकार DNA और 70S राइबोसोम रखने के कारण किन दो यूकैरियोटिक कोशिकांगों को 'अर्ध-स्वायत्त' (Semi-autonomous) कहा जाता है?", "oe": ["Mitochondria and Plastids", "Ribosome and Golgi", "Lysosome and Vacuole", "ER and Peroxisome"], "oh": ["माइटोकॉन्ड्रिया व लवक", "राइबोसोम व गॉल्जीकाय", "लाइसोसोम व रिक्तिका", "ER व परऑक्सीसोम"], "a": 0, "ee": "Mitochondria and plastids (chloroplasts) contain circular prokaryotic-like DNA and 70S ribosomes (Endosymbiotic theory).", "eh": "माइटोकॉन्ड्रिया और क्लोरोप्लास्ट (लवक) में अपना वृत्ताकार DNA और 70S राइबोसोम होने से वे अर्ध-स्वायत्त कहलाते हैं।"}, {"s": "A", "qe": "Colchicine, an alkaloid extracted from Colchicum autumnale, arrests cell division at Metaphase and induces polyploidy specifically by:", "qh": "कोल्चिकम ऑटमनेल से प्राप्त 'कोल्चिसिन' एल्केलॉइड कोशिका विभाजन को मेटाफेज़ पर रोककर बहुगुणिता किस क्रिया द्वारा प्रेरित करता है?", "oe": ["Breaking DNA strands", "Inhibiting spindle formation", "Dissolving cell wall", "Blocking RNA splicing"], "oh": ["DNA तंतु तोड़कर", "तर्कु तंतु निर्माण रोककर", "कोशिका भित्ति गलाकर", "RNA स्प्लाइसिंग रोककर"], "a": 1, "ee": "Colchicine binds to tubulin dimers and prevents microtubule polymerization, inhibiting mitotic spindle formation so sister chromatids fail to separate.", "eh": "कोल्चिसिन ट्यूबुलिन से जुड़कर तर्कु तंतु (Spindle) निर्माण रोक देता है, जिससे गुणसूत्र अलग नहीं होते और बहुगुणिता (Polyploidy) बनती है।"}, {"s": "A", "qe": "The 'Fluid Mosaic Model' of plasma membrane structure (phospholipid bilayer with integral and peripheral proteins) was proposed in 1972 by:", "qh": "प्लाज्मा झिल्ली की संरचना का 'तरल मोज़ेक मॉडल' (Fluid Mosaic Model) 1972 में किन वैज्ञानिकों द्वारा प्रस्तावित किया गया था?", "oe": ["Danielli and Davson", "Robertson and Porter", "Singer and Nicolson", "Schleiden and Schwann"], "oh": ["डेनिएली व डेवसन", "रॉबर्टसन व पोर्टर", "सिंगर व निकोलसन", "श्लाइडेन व श्वान"], "a": 2, "ee": "S.J. Singer and G.L. Nicolson (1972) proposed the Fluid Mosaic Model; Danielli–Davson proposed the Sandwich model; Robertson proposed the Unit Membrane model.", "eh": "सिंगर व निकोलसन (1972) ने तरल मोज़ेक मॉडल दिया; डेनिएली-डेवसन ने सैंडविच मॉडल और रॉबर्टसन ने यूनिट मेम्ब्रेन मॉडल दिया।"}, {"s": "A", "qe": "In plant cells, cytokinesis proceeds centrifugally (from center to periphery) by forming a cell plate derived from vesicles of which organelle?", "qh": "पादप कोशिकाओं में कोशिकाद्रव्य विभाजन (Cytokinesis) केंद्र से परिधि की ओर किस कोशिकांग की पुटिकाओं से बनी कोशिका पट्टिका (Cell Plate) द्वारा होता है?", "oe": ["Mitochondria", "Chloroplast", "Lysosome", "Golgi apparatus"], "oh": ["माइटोकॉन्ड्रिया", "क्लोरोप्लास्ट", "लाइसोसोम", "गॉल्जीकाय (Golgi)"], "a": 3, "ee": "In plants, Golgi-derived vesicles coalesce at the phragmoplast to build the cell plate centrifugally (animal cells divide centripetally by cleavage furrow).", "eh": "पौधों में गॉल्जीकाय की पुटिकाएँ फ्रैग्मोप्लास्ट पर जुड़कर केंद्र से बाहर की ओर कोशिका पट्टिका बनाती हैं।"}, {"s": "A", "qe": "How many meiotic divisions are minimally required to produce 100 functional pollen grains versus 100 functional egg cells in an angiosperm?", "qh": "एक आवृतबीजी पौधे में 100 कार्यशील परागकण बनाम 100 कार्यशील अंडकोशिकाएँ बनाने हेतु न्यूनतम कितने अर्धसूत्री विभाजन आवश्यक होते हैं?", "oe": ["25 and 100", "50 and 100", "100 and 25", "100 and 100"], "oh": ["25 और 100", "50 और 100", "100 और 25", "100 और 100"], "a": 0, "ee": "1 meiosis in microsporogenesis yields 4 functional pollen grains (100/4 = 25), whereas in megasporogenesis 3 megaspores degenerate leaving 1 functional egg (100 meioses).", "eh": "1 अर्धसूत्री विभाजन से 4 परागकण (25 विभाजन = 100 परागकण) पर केवल 1 कार्यशील अंडकोशिका (100 विभाजन = 100 अंड) बनती है।"}, {"s": "A", "qe": "Which structural feature is found in Plant cells but is strictly ABSENT in higher Animal cells?", "qh": "निम्नलिखित में से कौन सी संरचना पादप कोशिकाओं में पाई जाती है लेकिन उच्च जंतु कोशिकाओं में सख्ती से अनुपस्थित होती है?", "oe": ["80S Ribosomes", "Plasmodesmata", "Mitochondria", "Golgi complex"], "oh": ["80S राइबोसोम", "प्लाज्मोडेसमेटा", "माइटोकॉन्ड्रिया", "गॉल्जीकाय"], "a": 1, "ee": "Plasmodesmata (cytoplasmic bridges traversing cell walls), plastids, and cellulosic cell walls are unique to plant cells.", "eh": "प्लाज्मोडेसमेटा (कोशिका भित्ति से गुजरने वाले कोशिकाद्रव्य सेतु), लवक और कोशिका भित्ति केवल पादप कोशिकाओं में होते हैं।"}, {"s": "A", "qe": "The cementing middle lamella that binds adjacent plant cell walls together is chemically composed primarily of:", "qh": "निकटवर्ती पादप कोशिका भित्तियों को आपस में जोड़ने वाली मध्य पटलिका (Middle Lamella) रासायनिक रूप से मुख्यतः किसकी बनी होती है?", "oe": ["Cellulose microfibrils", "Lignin polymers", "Calcium pectate", "Suberin wax"], "oh": ["सेल्यूलोज़ तंतु", "लिग्निन बहुलक", "कैल्शियम पेक्टेट", "सुबेरिन मोम"], "a": 2, "ee": "Middle lamella is composed mainly of Calcium and Magnesium pectate; fruit ripening softens tissues as pectinase dissolves this layer.", "eh": "मध्य पटलिका मुख्यतः कैल्शियम एवं मैग्नीशियम पेक्टेट की बनी होती है; फल पकने पर यह परत घुलने से फल मुलायम हो जाते हैं।"}, {"s": "A", "qe": "Which organelle is exclusively responsible for the Glyoxylate Cycle (converting stored seed lipids into carbohydrates during germination of oilseeds like castor and groundnut)?", "qh": "अरंडी व मूँगफली जैसे तिलहनी बीजों के अंकुरण के समय संचित वसा को कार्बोहाइड्रेट में बदलने वाला 'ग्लाइऑक्सीलेट चक्र' किस कोशिकांग में होता है?", "oe": ["Peroxisome", "Ribosome", "Spherosome", "Glyoxysome"], "oh": ["परऑक्सीसोम", "राइबोसोम", "स्फेरोसोम", "ग्लाइऑक्सीसोम"], "a": 3, "ee": "Glyoxysomes (specialized plant peroxisomes in germinating oilseeds) carry out beta-oxidation and the glyoxylate cycle; Peroxisomes handle photorespiration.", "eh": "ग्लाइऑक्सीसोम अंकुरित तिलहनी बीजों में वसा को शर्करा में बदलते हैं, जबकि परऑक्सीसोम प्रकाश-श्वसन में भाग लेते हैं।"}, {"s": "A", "qe": "In a chromosome whose centromere is situated near one end, producing one very short arm and one very long arm (J-shaped at anaphase), the chromosome is termed:", "qh": "जिस गुणसूत्र में सेंट्रोमियर एक सिरे के निकट स्थित हो जिससे एक भुजा बहुत छोटी व एक लंबी (एनाफेज़ में J-आकार) बने, वह कहलाता है:", "oe": ["Acrocentric", "Sub-metacentric", "Metacentric", "Telocentric"], "oh": ["एक्रोसेंट्रिक", "सब-मेटासेंट्रिक", "मेटासेंट्रिक", "टीलोगेंट्रिक"], "a": 0, "ee": "Anaphase shapes: Metacentric = V-shaped, Sub-metacentric = L-shaped, Acrocentric = J-shaped, Telocentric = I-shaped.", "eh": "एनाफेज़ आकार: मेटासेंट्रिक (V), सब-मेटासेंट्रिक (L), एक्रोसेंट्रिक (J), और टीलोसेंट्रिक (I)।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

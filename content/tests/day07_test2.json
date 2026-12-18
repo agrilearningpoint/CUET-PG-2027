@@ -1,0 +1,431 @@
+{
+  "slug": "day07_test2",
+  "title": "Day 7 · Test 7B: N14 Quantitative Inheritance & Population Genetics",
+  "day": 7,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N14",
+  "duration_seconds": 1200,
+  "contents_summary": "N14 Quantitative Genetics & Hardy-Weinberg (10 PDF + 10 New)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The Multiple Factor Hypothesis explaining continuous variation in quantitative traits (using wheat kernel colour) was proposed in 1909 by:",
+      "qh": "गेहूँ के दाने के रंग के अध्ययन द्वारा मात्रात्मक लक्षणों में सतत विभिन्नता की व्याख्या करने वाली 'बहु-कारक परिकल्पना' (1909) किसने दी थी?",
+      "oe": [
+        "H. Nilsson-Ehle",
+        "W. Johannsen",
+        "R.A. Fisher",
+        "K. Mather"
+      ],
+      "oh": [
+        "एच. निल्सन-एहले",
+        "डब्ल्यू. जोहान्सन",
+        "आर.ए. फिशर",
+        "के. मैथर"
+      ],
+      "a": 0,
+      "ee": "H. Nilsson-Ehle (1909) proved polygenic inheritance in wheat kernel colour (1:4:6:4:1 for 2 genes; 1:6:15:20:15:6:1 for 3 genes); Johannsen gave the Pure-Line theory (1903).",
+      "eh": "एच. निल्सन-एहले (1909) ने गेहूँ के दाने के रंग में बहु-कारक परिकल्पना दी, जबकि जोहान्सन ने शुद्ध वंशक्रम सिद्धांत दिया।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Under Hardy–Weinberg equilibrium (p² + 2pq + q² = 1), if the frequency of homozygous recessive individuals (aa) in a large random-mating population is 0.16, what is the frequency of HETEROZYGOTES (Aa)?",
+      "qh": "हार्डी–वाइनबर्ग संतुलन के तहत यदि किसी बड़ी यादृच्छिक समष्टि में समयुग्मजी अप्रभावी (aa) की आवृत्ति 0.16 हो, तो विषमयुग्मजी (Aa) की आवृत्ति क्या होगी?",
+      "oe": [
+        "0.24",
+        "0.48",
+        "0.36",
+        "0.60"
+      ],
+      "oh": [
+        "0.24",
+        "0.48",
+        "0.36",
+        "0.60"
+      ],
+      "a": 1,
+      "ee": "q² = 0.16 -> q = 0.4 -> p = 1 − 0.4 = 0.6 -> Heterozygotes (2pq) = 2 × 0.6 × 0.4 = 0.48.",
+      "eh": "q² = 0.16 => q = 0.4, p = 0.6; अतः विषमयुग्मजी (2pq) = 2 × 0.6 × 0.4 = 0.48 (48%) होंगे।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Broad-sense heritability (H²_bs) and Narrow-sense heritability (h²_ns) are mathematically defined respectively as:",
+      "qh": "व्यापक-अर्थ वंशागतित्व (H²_bs) और संकीर्ण-अर्थ वंशागतित्व (h²_ns) को क्रमशः गणितीय रूप से कैसे परिभाषित किया जाता है?",
+      "oe": [
+        "Vd/Vp and Vg/Vp",
+        "Va/Vp and Vg/Vp",
+        "Vg/Vp and Va/Vp",
+        "Vg/Ve and Va/Ve"
+      ],
+      "oh": [
+        "Vd/Vp और Vg/Vp",
+        "Va/Vp और Vg/Vp",
+        "Vg/Vp और Va/Vp",
+        "Vg/Ve और Va/Ve"
+      ],
+      "a": 2,
+      "ee": "H²_bs = Vg / Vp (total genetic / phenotypic variance); h²_ns = Va / Vp (additive genetic / phenotypic variance, predicting selection response).",
+      "eh": "व्यापक वंशागतित्व = Vg/Vp और संकीर्ण वंशागतित्व = Va/Vp (जो चयन प्रतिक्रिया का सही अनुमान लगाता है)।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which component of total genetic variance (Vg = Va + Vd + Vi) is strictly fixable in homozygous lines and directly drives response to selection in self-pollinated crops?",
+      "qh": "कुल आनुवंशिक प्रसरण (Vg = Va + Vd + Vi) का कौन सा घटक समयुग्मजी वंशक्रमों में स्थायी (Fixable) होता है और चयन प्रतिक्रिया को संचालित करता है?",
+      "oe": [
+        "Environmental variance (Ve)",
+        "Dominance variance (Vd)",
+        "Epistatic variance (Vi)",
+        "Additive variance (Va)"
+      ],
+      "oh": [
+        "पर्यावरणीय प्रसरण (Ve)",
+        "प्रभाविता प्रसरण (Vd)",
+        "एपिस्टैटिक प्रसरण (Vi)",
+        "योगात्मक प्रसरण (Va)"
+      ],
+      "a": 3,
+      "ee": "Additive variance (Va) is fixable and responds to simple selection; Dominance variance (Vd) is non-fixable and is exploited through F1 hybrids.",
+      "eh": "योगात्मक प्रसरण (Va) स्थायी (Fixable) होता है, जबकि प्रभाविता प्रसरण (Vd) का उपयोग F1 संकर किस्मों में किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the Breeder's Equation for Genetic Advance (R = h²_ns × S), if Narrow-sense heritability is 0.40 and Selection Differential (S) is 10 g, what is the expected Genetic Advance?",
+      "qh": "आनुवंशिक उन्नति के प्रजनक समीकरण (R = h²_ns × S) में यदि संकीर्ण वंशागतित्व 0.40 और चयन अंतर (S) 10 ग्राम हो, तो अपेक्षित आनुवंशिक उन्नति क्या होगी?",
+      "oe": [
+        "4.0 g",
+        "2.5 g",
+        "6.0 g",
+        "14.0 g"
+      ],
+      "oh": [
+        "4.0 ग्राम",
+        "2.5 ग्राम",
+        "6.0 ग्राम",
+        "14.0 ग्राम"
+      ],
+      "a": 0,
+      "ee": "Response to selection (Genetic Advance) R = h²_ns × S = 0.40 × 10 = 4.0 g.",
+      "eh": "आनुवंशिक उन्नति (R) = h²_ns × S = 0.40 × 10 = 4.0 ग्राम।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which of the following forces does NOT alter allele frequencies (p and q) in a population, though it alters genotype frequencies by increasing homozygosity?",
+      "qh": "निम्नलिखित में से कौन सा कारक किसी समष्टि में एलील आवृत्तियों (p व q) को नहीं बदलता, हालांकि समयुग्मजता बढ़ाकर जीनप्ररूप आवृत्ति बदल देता है?",
+      "oe": [
+        "Natural selection",
+        "Inbreeding",
+        "Random genetic drift",
+        "Gene migration"
+      ],
+      "oh": [
+        "प्राकृतिक चयन",
+        "अंतःप्रजनन (Inbreeding)",
+        "आनुवंशिक विचलन",
+        "जीन प्रवासन"
+      ],
+      "a": 1,
+      "ee": "Inbreeding (non-random mating) increases homozygotes and decreases heterozygotes WITHOUT changing allele frequencies p and q; selection, mutation, migration, and drift alter p and q.",
+      "eh": "अंतःप्रजनन (Inbreeding) एलील आवृत्ति (p, q) नहीं बदलता बल्कि केवल समयुग्मजता बढ़ाकर जीनप्ररूप अनुपात बदलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Random fluctuations in allele frequencies occurring purely by sampling error in SMALL populations (potentially leading to fixation or loss of alleles) is termed:",
+      "qh": "छोटी समष्टियों में केवल प्रतिचयन त्रुटि के कारण एलील आवृत्तियों में होने वाले यादृच्छिक उतार-चढ़ाव को क्या कहा जाता है?",
+      "oe": [
+        "Gene flow",
+        "Assortative mating",
+        "Genetic drift",
+        "Stabilizing selection"
+      ],
+      "oh": [
+        "जीन प्रवाह",
+        "समरूपी संभोग",
+        "आनुवंशिक विचलन",
+        "स्थिरीकरण चयन"
+      ],
+      "a": 2,
+      "ee": "Genetic drift (Sewall Wright effect) causes random allele frequency changes in small populations (e.g., bottleneck and founder effects).",
+      "eh": "छोटी समष्टियों में यादृच्छिक एलील परिवर्तन को आनुवंशिक विचलन (Genetic Drift / सीवेल राइट प्रभाव) कहते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "W. Johannsen (1903) established the 'Pure-Line Theory'—proving that variation within a pure line is purely environmental and non-heritable—using which crop?",
+      "qh": "डब्ल्यू. जोहान्सन (1903) ने किस फसल पर प्रयोग करके 'शुद्ध वंशक्रम सिद्धांत' सिद्ध किया कि शुद्ध वंशक्रम के भीतर विविधता केवल पर्यावरणीय होती है?",
+      "oe": [
+        "Garden pea",
+        "Barley",
+        "Bread wheat",
+        "Princess French bean"
+      ],
+      "oh": [
+        "उद्यान मटर",
+        "जौ",
+        "रोटी गेहूँ",
+        "प्रिंसेस फ्रेंच बीन"
+      ],
+      "a": 3,
+      "ee": "Johannsen worked on seed weight in 'Princess' variety of French bean (Phaseolus vulgaris) and coined gene, genotype, and phenotype.",
+      "eh": "जोहान्सन ने फ्रेंच बीन (Phaseolus vulgaris) की 'प्रिंसेस' किस्म के बीज भार पर प्रयोग कर शुद्ध वंशक्रम सिद्धांत दिया।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In Quantitative Genetics, the classic partitioning of continuous genetic variance into Additive (Va), Dominance (Vd), and Epistatic (Vi) components was first derived in 1918 by:",
+      "qh": "मात्रात्मक आनुवंशिकी में आनुवंशिक प्रसरण को योगात्मक (Va), प्रभाविता (Vd) और एपिस्टैटिक (Vi) घटकों में 1918 में सबसे पहले किसने विभाजित किया?",
+      "oe": [
+        "R.A. Fisher",
+        "Sewall Wright",
+        "J.B.S. Haldane",
+        "K. Mather"
+      ],
+      "oh": [
+        "आर.ए. फिशर",
+        "सीवेल राइट",
+        "जे.बी.एस. हल्डेन",
+        "के. मैथर"
+      ],
+      "a": 0,
+      "ee": "Sir Ronald A. Fisher (1918) partitioned genetic variance into Va, Vd, and Vi, founding modern biometrical genetics.",
+      "eh": "आर.ए. फिशर (1918) ने आनुवंशिक प्रसरण को Va, Vd और Vi में विभाजित कर बायोमेट्रिकल जेनेटिक्स की नींव रखी।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which biometrical mating design is specifically used to estimate both General Combining Ability (GCA) and Specific Combining Ability (SCA) among a set of p inbred lines?",
+      "qh": "p अंतःप्रजात वंशक्रमों के बीच सामान्य संयोजन क्षमता (GCA) और विशिष्ट संयोजन क्षमता (SCA) दोनों का आकलन करने हेतु कौन सा संकरण डिज़ाइन प्रयुक्त होता है?",
+      "oe": [
+        "Mass selection",
+        "Diallel cross",
+        "Pedigree method",
+        "Backcross design"
+      ],
+      "oh": [
+        "समूह चयन",
+        "डायएलील क्रॉस",
+        "वंशावली विधि",
+        "बैकक्रॉस डिज़ाइन"
+      ],
+      "a": 1,
+      "ee": "Diallel mating design (Griffing, 1956) and Line × Tester (Kempthorne, 1957) estimate GCA (additive) and SCA (dominance/non-additive).",
+      "eh": "डायएलील क्रॉस (ग्रिफिंग, 1956) और लाइन × टेस्टर डिज़ाइन GCA और SCA दोनों का आकलन करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "According to Sprague and Tatum (1942), General Combining Ability (GCA) is predominantly governed by which type of gene action?",
+      "qh": "स्प्रेग और टैटम (1942) के अनुसार, सामान्य संयोजन क्षमता (GCA) मुख्यतः किस प्रकार की जीन क्रिया द्वारा नियंत्रित होती है?",
+      "oe": [
+        "Over-dominance action",
+        "Dominance gene action",
+        "Additive gene action",
+        "Cytoplasmic action"
+      ],
+      "oh": [
+        "अति-प्रभाविता क्रिया",
+        "प्रभाविता जीन क्रिया",
+        "योगात्मक जीन क्रिया",
+        "कोशिकाद्रव्यी क्रिया"
+      ],
+      "a": 2,
+      "ee": "GCA reflects additive and additive×additive variance; SCA reflects dominance and non-additive epistasis.",
+      "eh": "GCA योगात्मक जीन क्रिया दर्शाती है, जबकि SCA प्रभाविता व गैर-योगात्मक जीन क्रिया को दर्शाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In a Hardy–Weinberg population, the proportion of heterozygotes (2pq) attains its MAXIMUM possible value of 0.50 when:",
+      "qh": "हार्डी–वाइनबर्ग समष्टि में विषमयुग्मजियों (2pq) का अनुपात अपने अधिकतम संभव मान 0.50 पर कब पहुँचता है?",
+      "oe": [
+        "p = 0.25, q = 0.75",
+        "p = 1.00, q = 0.00",
+        "p = 0.80, q = 0.20",
+        "p = 0.50, q = 0.50"
+      ],
+      "oh": [
+        "p = 0.25, q = 0.75",
+        "p = 1.00, q = 0.00",
+        "p = 0.80, q = 0.20",
+        "p = 0.50, q = 0.50"
+      ],
+      "a": 3,
+      "ee": "2pq = 2p(1−p) is maximized at p = q = 0.50, giving 2(0.5)(0.5) = 0.50 (50% heterozygotes).",
+      "eh": "p = q = 0.50 होने पर 2pq = 2 × 0.5 × 0.5 = 0.50 (अधिकतम 50% विषमयुग्मजी) प्राप्त होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Under complete self-pollination starting from an F1 heterozygote (Aa), what percentage of the population remains heterozygous in the F4 generation?",
+      "qh": "F1 विषमयुग्मजी (Aa) से पूर्ण स्व-परागण प्रारंभ करने पर F4 पीढ़ी में समष्टि का कितना प्रतिशत विषमयुग्मजी शेष रहता है?",
+      "oe": [
+        "12.5%",
+        "25.0%",
+        "50.0%",
+        "6.25%"
+      ],
+      "oh": [
+        "12.5%",
+        "25.0%",
+        "50.0%",
+        "6.25%"
+      ],
+      "a": 0,
+      "ee": "Heterozygosity halves each selfing generation: F1=100%, F2=50%, F3=25%, F4=12.5% [formula = (1/2)^(n−1) = (1/2)^3 = 1/8 = 12.5%].",
+      "eh": "प्रत्येक स्व-परागण पीढ़ी में विषमयुग्मजता आधी होती है: F2=50%, F3=25%, F4=12.5%।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In North Carolina Mating Designs (Comstock & Robinson), which design uses F2 plants as males crossed to both original parents (P1 and P2) to detect over-dominance?",
+      "qh": "नॉर्थ कैरोलिना संकरण डिज़ाइन (कॉमस्टॉक व रॉबिन्सन) में कौन सा डिज़ाइन F2 पौधों को दोनों जनकों (P1 व P2) से क्रॉस कर अति-प्रभाविता का पता लगाता है?",
+      "oe": [
+        "NCD-I",
+        "NCD-III",
+        "NCD-II",
+        "Triple Test Cross"
+      ],
+      "oh": [
+        "NCD-I",
+        "NCD-III",
+        "NCD-II",
+        "ट्रिपल टेस्ट क्रॉस"
+      ],
+      "a": 1,
+      "ee": "NCD-III backcrosses F2 males to both P1 and P2 to estimate average degree of dominance; Triple Test Cross (Kearsey & Jinks) adds F1 as a 3rd tester to detect epistasis.",
+      "eh": "NCD-III में F2 नर को P1 और P2 जनकों से क्रॉस किया जाता है; ट्रिपल टेस्ट क्रॉस में F1 को तीसरे टेस्टर के रूप में जोड़ा जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which type of natural selection favors intermediate phenotypes and eliminates extreme variants, thereby reducing phenotypic variance without shifting the population mean?",
+      "qh": "कौन सा प्राकृतिक चयन मध्यवर्ती लक्षणों को बढ़ावा देकर चरम रूपों को हटाता है, जिससे माध्य बदले बिना प्रसरण घटता है?",
+      "oe": [
+        "Directional selection",
+        "Disruptive selection",
+        "Stabilizing selection",
+        "Balancing selection"
+      ],
+      "oh": [
+        "दिशात्मक चयन",
+        "विघटनकारी चयन",
+        "स्थिरीकरण चयन",
+        "संतुलनकारी चयन"
+      ],
+      "a": 2,
+      "ee": "Stabilizing selection narrows variance around the mean; Directional selection shifts the mean; Disruptive selection favors both extremes (bimodal).",
+      "eh": "स्थिरीकरण चयन मध्यवर्ती लक्षण चुनकर प्रसरण घटाता है, जबकि दिशात्मक चयन माध्य को एक ओर खिसकाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "If a quantitative trait is controlled by 3 independent additive gene pairs (n = 3) with no dominance, what fraction of F2 progeny will match either extreme parental phenotype?",
+      "qh": "यदि कोई मात्रात्मक लक्षण बिना प्रभाविता के 3 स्वतंत्र योगात्मक जीन जोड़ों (n = 3) से नियंत्रित हो, तो F2 संतति का कितना अंश प्रत्येक चरम जनक जैसा होगा?",
+      "oe": [
+        "1 / 16",
+        "1 / 4",
+        "1 / 256",
+        "1 / 64"
+      ],
+      "oh": [
+        "1 / 16",
+        "1 / 4",
+        "1 / 256",
+        "1 / 64"
+      ],
+      "a": 3,
+      "ee": "Proportion of each extreme parent in F2 = (1/4)^n. For n = 3, (1/4)^3 = 1/64 (for n = 2 -> 1/16; n = 4 -> 1/256).",
+      "eh": "F2 में प्रत्येक चरम जनक का अंश = (1/4)^n होता है; n = 3 के लिए (1/4)^3 = 1/64।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The statistical index combining heritability and genetic variation to express expected gain as a percentage of the population mean is called:",
+      "qh": "वंशागतित्व और आनुवंशिक प्रसरण को मिलाकर समष्टि माध्य के प्रतिशत के रूप में अपेक्षित लाभ व्यक्त करने वाले सूचकांक को क्या कहते हैं?",
+      "oe": [
+        "Genetic advance (% mean)",
+        "Selection intensity",
+        "Coefficient of variation",
+        "Repeatability index"
+      ],
+      "oh": [
+        "आनुवंशिक उन्नति (% माध्य)",
+        "चयन तीव्रता",
+        "विचरण गुणांक",
+        "पुनरावृत्ति सूचकांक"
+      ],
+      "a": 0,
+      "ee": "Genetic Advance as % of Mean (GAM) combined with high heritability (Johnson et al., 1955) is the most reliable indicator of additive gene action.",
+      "eh": "उच्च वंशागतित्व के साथ उच्च आनुवंशिक उन्नति (% माध्य) योगात्मक जीन क्रिया और प्रभावी चयन का सर्वोत्तम सूचक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In the Eberhart and Russell (1966) stability model, an ideal widely adapted crop variety across diverse environments should possess:",
+      "qh": "एबरहार्ट और रसेल (1966) के स्थिरता मॉडल के अनुसार, विभिन्न वातावरणों में व्यापक रूप से अनुकूलित आदर्श किस्म में क्या होना चाहिए?",
+      "oe": [
+        "High mean, bi > 1, S²di > 0",
+        "High mean, bi = 1, S²di = 0",
+        "High mean, bi < 1, S²di = 0",
+        "Low mean, bi = 1, S²di = 0"
+      ],
+      "oh": [
+        "उच्च माध्य, bi > 1, S²di > 0",
+        "उच्च माध्य, bi = 1, S²di = 0",
+        "उच्च माध्य, bi < 1, S²di = 0",
+        "निम्न माध्य, bi = 1, S²di = 0"
+      ],
+      "a": 1,
+      "ee": "Eberhart & Russell ideal stable variety: High mean yield, regression slope bi = 1 (average stability), and deviation from regression S²di = 0.",
+      "eh": "आदर्श स्थिर किस्म: उच्च माध्य उपज, bi = 1 (औसत प्रतिक्रिया) और S²di = 0 (न्यूनतम विचलन)।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The phenomenon wherein F2 or later-generation segregants exceed BOTH parental limits for a quantitative trait is specifically termed:",
+      "qh": "वह घटना जिसमें F2 या बाद की पीढ़ियों के पौधे किसी मात्रात्मक लक्षण के लिए दोनों जनकों की सीमाओं से आगे निकल जाते हैं, क्या कहलाती है?",
+      "oe": [
+        "Heterosis",
+        "Over-dominance",
+        "Transgressive segregation",
+        "Pseudo-heterosis"
+      ],
+      "oh": [
+        "संकर ओज",
+        "अति-प्रभाविता",
+        "ट्रांसग्रेसिव सेग्रीगेशन",
+        "छद्म संकर ओज"
+      ],
+      "a": 2,
+      "ee": "Transgressive segregation arises from accumulation of complementary plus (or minus) polygenes from both parents into a single recombinant line.",
+      "eh": "दोनों जनकों के पूरक धनात्मक पॉलीजीन एक साथ आने पर संतति दोनों जनकों से श्रेष्ठ हो जाती है, जिसे ट्रांसग्रेसिव सेग्रीगेशन कहते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which biometrical analysis estimates the direct and indirect effects of yield-component traits on final grain yield?",
+      "qh": "कौन सा बायोमेट्रिकल विश्लेषण उपज-घटक लक्षणों के अंतिम दाना उपज पर प्रत्यक्ष (Direct) और अप्रत्यक्ष (Indirect) प्रभावों का आकलन करता है?",
+      "oe": [
+        "Correlation analysis",
+        "Factor analysis",
+        "Cluster D² analysis",
+        "Path coefficient analysis"
+      ],
+      "oh": [
+        "सहसंबंध विश्लेषण",
+        "कारक विश्लेषण",
+        "क्लस्टर D² विश्लेषण",
+        "पाथ गुणांक विश्लेषण"
+      ],
+      "a": 3,
+      "ee": "Path Coefficient Analysis (Sewall Wright, 1921; applied to crops by Dewey & Lu, 1959) partitions correlation into direct and indirect causal effects.",
+      "eh": "पाथ गुणांक विश्लेषण (सीवेल राइट, 1921) सहसंबंध को प्रत्यक्ष और अप्रत्यक्ष प्रभावों में विभाजित करता है।"
+    }
+  ]
+}

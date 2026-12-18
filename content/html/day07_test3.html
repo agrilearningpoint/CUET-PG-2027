@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 7 · Test 7C: Combined Revision (N13 + N14) | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 7 · Test 7C: Combined Revision (N13 + N14)", "nA": 25, "nB": 0, "dur": 1500, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "In the Genic Balance Theory of sex determination in Drosophila (C.B. Bridges, 1921), an individual with an X/A ratio of 0.50 (e.g., XY + 2A) develops as a:", "qh": "ड्रोसोफिला में लिंग निर्धारण के जीनिक संतुलन सिद्धांत (ब्रिजेस, 1921) के अनुसार, 0.50 के X/A अनुपात वाला जीव क्या विकसित होता है?", "oe": ["Normal male", "Normal female", "Intersex", "Metafemale"], "oh": ["सामान्य नर", "सामान्य मादा", "इंटरसेक्स", "मेटामेल / सुपरमादा"], "a": 0, "ee": "Bridges X/A ratios: >=1.0 = Female (>1.0 metafemale), 0.5–1.0 = Intersex, 0.5 = Normal male, <0.5 = Metamale.", "eh": "ब्रिजेस अनुपात: 1.0 = सामान्य मादा, 0.5–1.0 = इंटरसेक्स, 0.5 = सामान्य नर, <0.5 = मेटामेल।"}, {"s": "A", "qe": "Which sex-determination mechanism operates in birds, butterflies, moths, and silkworms (Bombyx mori) where the FEMALE is heterogametic?", "qh": "पक्षियों, तितलियों और रेशमकीट (Bombyx mori) में कौन सी लिंग निर्धारण प्रणाली पाई जाती है जहाँ मादा विषमयुग्मकी होती है?", "oe": ["XX–XY system", "ZW–ZZ system", "XX–XO system", "Haplodiploidy"], "oh": ["XX–XY प्रणाली", "ZW–ZZ प्रणाली", "XX–XO प्रणाली", "हैप्लोडिप्लॉइडी"], "a": 1, "ee": "In ZW–ZZ (birds, butterflies, silkworms), females are ZW (heterogametic) and males are ZZ (homogametic); honeybees follow haplodiploidy.", "eh": "ZW–ZZ प्रणाली में मादा ZW (विषमयुग्मकी) और नर ZZ (समयुग्मकी) होते हैं; मधुमक्खी में हैप्लोडिप्लॉइडी होती है।"}, {"s": "A", "qe": "A point mutation in which a purine base (A or G) is replaced by another purine, or a pyrimidine (C or T) by another pyrimidine, is called:", "qh": "ऐसा बिंदु उत्परिवर्तन जिसमें एक प्यूरीन (A/G) दूसरे प्यूरीन से या एक पाइरीमिडीन (C/T) दूसरे पाइरीमिडीन से प्रतिस्थापित हो, क्या कहलाता है?", "oe": ["Transversion", "Frameshift", "Transition", "Nonsense"], "oh": ["ट्रांसवर्ज़न", "फ्रेमशिफ्ट", "ट्रांज़िशन", "नॉनसेंस"], "a": 2, "ee": "Transition = Purine <-> Purine or Pyrimidine <-> Pyrimidine; Transversion = Purine <-> Pyrimidine.", "eh": "ट्रांज़िशन में प्यूरीन से प्यूरीन (या पाइरीमिडीन से पाइरीमिडीन) और ट्रांसवर्ज़न में प्यूरीन से पाइरीमिडीन बदलता है।"}, {"s": "A", "qe": "Who first demonstrated artificial induction of mutations using X-rays in Drosophila (1927), winning the 1946 Nobel Prize?", "qh": "1927 में ड्रोसोफिला में X-किरणों द्वारा कृत्रिम उत्परिवर्तन का प्रथम प्रदर्शन किसने किया था (1946 नोबेल पुरस्कार)?", "oe": ["L.J. Stadler", "C. Auerbach", "Hugo de Vries", "H.J. Muller"], "oh": ["एल.जे. स्टैडलर", "सी. ऑएरबैक", "ह्यूगो डी व्रीज़", "एच.जे. मुलर"], "a": 3, "ee": "H.J. Muller (1927) induced X-ray mutations in Drosophila; L.J. Stadler (1928) did the same in barley & maize; Auerbach discovered chemical mutagenesis (mustard gas).", "eh": "एच.जे. मुलर (1927) ने ड्रोसोफिला में, स्टैडलर (1928) ने जौ/मक्का में X-किरण उत्परिवर्तन और ऑएरबैक ने रासायनिक उत्परिवर्तन खोजा।"}, {"s": "A", "qe": "In aneuploidy classification, an organism missing ONE chromosome from a single homologous pair (genomic formula 2n − 1) is strictly termed:", "qh": "असुगुणिता (Aneuploidy) वर्गीकरण में जब किसी एक समजात जोड़े से एक गुणसूत्र कम हो (2n − 1), तो उसे क्या कहा जाता है?", "oe": ["Monosomic", "Nullisomic", "Trisomic", "Tetrasomic"], "oh": ["मोनोसोमिक", "नलीसोमिक", "ट्राइसोमिक", "टेट्रासोमिक"], "a": 0, "ee": "2n−2 = Nullisomic; 2n−1 = Monosomic; 2n+1 = Trisomic (e.g., Datura / Down syndrome); 2n+2 = Tetrasomic; 2n−1−1 = Double monosomic.", "eh": "2n−2 नलीसोमिक, 2n−1 मोनोसोमिक, 2n+1 ट्राइसोमिक और 2n+2 टेट्रासोमिक कहलाता है।"}, {"s": "A", "qe": "Triticale (× Triticosecale), the first man-made cereal crop, is an amphidiploid synthesized by crossing:", "qh": "प्रथम मानव-निर्मित अनाज फसल 'ट्रिटिकेल' (Triticale) किस संकरण से बना एम्फीडिप्लॉइड है?", "oe": ["Wheat × Barley", "Wheat × Rye", "Wheat × Oats", "Rye × Barley"], "oh": ["गेहूँ × जौ", "गेहूँ × राई", "गेहूँ × जई", "राई × जौ"], "a": 1, "ee": "Triticale = Triticum (Wheat) × Secale cereale (Rye), first crossed by Rimpu (1890); Raphanobrassica = Radish × Cabbage (Karpechenko, 1927).", "eh": "ट्रिटिकेल = गेहूँ × राई (रिम्पू, 1890); रैफेनोब्रैसिका = मूली × पत्तागोभी (कार्पेचेंको, 1927)।"}, {"s": "A", "qe": "Bread wheat (Triticum aestivum, 2n = 6x = 42, genome AABBDD) is a classic example of:", "qh": "रोटी गेहूँ (Triticum aestivum, 2n = 6x = 42, जीनोम AABBDD) किस बहुगुणिता का प्रमुख उदाहरण है?", "oe": ["Autotetraploid", "Autohexaploid", "Allohexaploid", "Allotetraploid"], "oh": ["स्व-चतुर्गुणित", "स्व-षट्गुणित", "पर-षट्गुणित", "पर-चतुर्गुणित"], "a": 2, "ee": "Bread wheat (AABBDD) is an allohexaploid combining A (T. urartu), B (Ae. speltoides-like), and D (Ae. tauschii) genomes; Potato is an autotetraploid.", "eh": "रोटी गेहूँ (AABBDD) तीन भिन्न जीनोम से बना पर-षट्गुणित (Allohexaploid) है, जबकि आलू स्व-चतुर्गुणित है।"}, {"s": "A", "qe": "Which chemical mutagen is an alkylating agent most widely used in Indian crop mutation breeding (e.g., rice, pulses, oilseeds)?", "qh": "भारतीय फसल उत्परिवर्तन प्रजनन में सर्वाधिक प्रयुक्त एल्काइलेटिंग रासायनिक उत्परिवर्तक (Chemical Mutagen) कौन सा है?", "oe": ["5-Bromouracil", "Nitrous acid", "Acridine orange", "Ethyl Methane Sulphonate"], "oh": ["5-ब्रोमोयूरेसिल", "नाइट्रस अम्ल", "एक्रिडीन ऑरेंज", "एथिल मीथेन सल्फोनेट"], "a": 3, "ee": "EMS (Ethyl Methane Sulphonate) is an alkylating agent inducing GC -> AT transitions; 5-BU is a base analogue; Acridine orange induces frameshift mutations.", "eh": "EMS (एथिल मीथेन सल्फोनेट) सर्वाधिक प्रयुक्त एल्काइलेटिंग म्यूटाजेन है; 5-BU बेस एनालॉग और एक्रिडीन ऑरेंज फ्रेमशिफ्ट कारक है।"}, {"s": "A", "qe": "In commercial seedless watermelon (3x) and cultivated banana (AAA, 3x), sterility and seedlessness arise directly from:", "qh": "व्यावसायिक बीज-रहित तरबूज (3x) और कृषि केला (AAA, 3x) में बंध्यता और बीज-रहितता सीधे किस कारण उत्पन्न होती है?", "oe": ["Autotriploidy", "Allotetraploidy", "Monosomy", "Nullisomy"], "oh": ["स्व-त्रिगुणिता", "पर-चतुर्गुणिता", "मोनोसोमी", "नलीसोमी"], "a": 0, "ee": "Autotriploids (3x) form irregular trivalents/univalents during meiosis, producing unbalanced sterile gametes and seedless fruits.", "eh": "स्व-त्रिगुणित (3x) पौधों में अर्धसूत्री विभाजन अनियमित होने से युग्मक बंध्य होते हैं और बीज-रहित फल बनते हैं।"}, {"s": "A", "qe": "Which structural chromosomal aberration involves exchange of segments between two NON-HOMOLOGOUS chromosomes (leading to semi-sterility and ring/chain configurations at meiosis)?", "qh": "किस गुणसूत्रीय संरचनात्मक परिवर्तन में दो असमजात (Non-homologous) गुणसूत्रों के बीच खंडों का आदान-प्रदान होता है?", "oe": ["Deletion", "Translocation", "Inversion", "Duplication"], "oh": ["विलोपन", "स्थानांतरण", "प्रतिलोमन", "द्विगुणन"], "a": 1, "ee": "Reciprocal translocation exchanges segments between non-homologues (forming quadrivalent rings/chains at metaphase I); Inversion rotates a segment 180° within one chromosome.", "eh": "स्थानांतरण में दो असमजात गुणसूत्रों के खंड बदलते हैं, जबकि प्रतिलोमन (Inversion) में एक ही गुणसूत्र का खंड 180° घूमता है।"}, {"s": "A", "qe": "In U's Triangle of Brassica (Nagaharu U, 1935), Indian Mustard (Brassica juncea, 2n = 36, AABB) is a natural amphidiploid derived from:", "qh": "नागाहारू यू के ब्रैसिका त्रिकोण (1935) के अनुसार, भारतीय सरसों (Brassica juncea, 2n = 36, AABB) किन दो द्विगुणित प्रजातियों का प्राकृतिक एम्फीडिप्लॉइड है?", "oe": ["B. rapa × B. oleracea", "B. nigra × B. oleracea", "B. rapa × B. nigra", "B. napus × B. nigra"], "oh": ["B. रापा × B. ओलेरेसिया", "B. नाइग्रा × B. ओलेरेसिया", "B. रापा × B. नाइग्रा", "B. नैपस × B. नाइग्रा"], "a": 2, "ee": "U's Triangle: B. juncea (AABB, 36) = B. rapa (AA, 20) × B. nigra (BB, 16); B. napus (AACC, 38) = B. rapa × B. oleracea; B. carinata (BBCC, 34) = B. nigra × B. oleracea.", "eh": "B. जंसिया (AABB, 36) = B. रापा (AA, 20) × B. नाइग्रा (BB, 16); B. नैपस = रापा × ओलेरेसिया।"}, {"s": "A", "qe": "In the CIB technique devised by H.J. Muller to detect sex-linked recessive lethal mutations in Drosophila, the letter 'I' stands for:", "qh": "ड्रोसोफिला में लिंग-सहलग्न अप्रभावी घातक उत्परिवर्तन का पता लगाने हेतु मुलर की CIB तकनीक में अक्षर 'I' का क्या अर्थ है?", "oe": ["Inducer gene", "Incomplete dominance", "Insertion sequence", "Inversion"], "oh": ["इंड्यूसर जीन", "अपूर्ण प्रभाविता", "इन्सर्शन अनुक्रम", "इनवर्ज़न"], "a": 3, "ee": "In ClB: C = Crossover suppressor (an Inversion), l = recessive lethal, B = dominant Bar-eye marker.", "eh": "ClB तकनीक में C = क्रॉसओवर रोधक (इनवर्ज़न), l = अप्रभावी घातक जीन, और B = प्रभावी बार-आई मार्कर है।"}, {"s": "A", "qe": "The Multiple Factor Hypothesis explaining continuous variation in quantitative traits (using wheat kernel colour) was proposed in 1909 by:", "qh": "गेहूँ के दाने के रंग के अध्ययन द्वारा मात्रात्मक लक्षणों में सतत विभिन्नता की व्याख्या करने वाली 'बहु-कारक परिकल्पना' (1909) किसने दी थी?", "oe": ["H. Nilsson-Ehle", "W. Johannsen", "R.A. Fisher", "K. Mather"], "oh": ["एच. निल्सन-एहले", "डब्ल्यू. जोहान्सन", "आर.ए. फिशर", "के. मैथर"], "a": 0, "ee": "H. Nilsson-Ehle (1909) proved polygenic inheritance in wheat kernel colour (1:4:6:4:1 for 2 genes; 1:6:15:20:15:6:1 for 3 genes); Johannsen gave the Pure-Line theory (1903).", "eh": "एच. निल्सन-एहले (1909) ने गेहूँ के दाने के रंग में बहु-कारक परिकल्पना दी, जबकि जोहान्सन ने शुद्ध वंशक्रम सिद्धांत दिया।"}, {"s": "A", "qe": "Under Hardy–Weinberg equilibrium (p² + 2pq + q² = 1), if the frequency of homozygous recessive individuals (aa) in a large random-mating population is 0.16, what is the frequency of HETEROZYGOTES (Aa)?", "qh": "हार्डी–वाइनबर्ग संतुलन के तहत यदि किसी बड़ी यादृच्छिक समष्टि में समयुग्मजी अप्रभावी (aa) की आवृत्ति 0.16 हो, तो विषमयुग्मजी (Aa) की आवृत्ति क्या होगी?", "oe": ["0.24", "0.48", "0.36", "0.60"], "oh": ["0.24", "0.48", "0.36", "0.60"], "a": 1, "ee": "q² = 0.16 -> q = 0.4 -> p = 1 − 0.4 = 0.6 -> Heterozygotes (2pq) = 2 × 0.6 × 0.4 = 0.48.", "eh": "q² = 0.16 => q = 0.4, p = 0.6; अतः विषमयुग्मजी (2pq) = 2 × 0.6 × 0.4 = 0.48 (48%) होंगे।"}, {"s": "A", "qe": "Broad-sense heritability (H²_bs) and Narrow-sense heritability (h²_ns) are mathematically defined respectively as:", "qh": "व्यापक-अर्थ वंशागतित्व (H²_bs) और संकीर्ण-अर्थ वंशागतित्व (h²_ns) को क्रमशः गणितीय रूप से कैसे परिभाषित किया जाता है?", "oe": ["Vd/Vp and Vg/Vp", "Va/Vp and Vg/Vp", "Vg/Vp and Va/Vp", "Vg/Ve and Va/Ve"], "oh": ["Vd/Vp और Vg/Vp", "Va/Vp और Vg/Vp", "Vg/Vp और Va/Vp", "Vg/Ve और Va/Ve"], "a": 2, "ee": "H²_bs = Vg / Vp (total genetic / phenotypic variance); h²_ns = Va / Vp (additive genetic / phenotypic variance, predicting selection response).", "eh": "व्यापक वंशागतित्व = Vg/Vp और संकीर्ण वंशागतित्व = Va/Vp (जो चयन प्रतिक्रिया का सही अनुमान लगाता है)।"}, {"s": "A", "qe": "Which component of total genetic variance (Vg = Va + Vd + Vi) is strictly fixable in homozygous lines and directly drives response to selection in self-pollinated crops?", "qh": "कुल आनुवंशिक प्रसरण (Vg = Va + Vd + Vi) का कौन सा घटक समयुग्मजी वंशक्रमों में स्थायी (Fixable) होता है और चयन प्रतिक्रिया को संचालित करता है?", "oe": ["Environmental variance (Ve)", "Dominance variance (Vd)", "Epistatic variance (Vi)", "Additive variance (Va)"], "oh": ["पर्यावरणीय प्रसरण (Ve)", "प्रभाविता प्रसरण (Vd)", "एपिस्टैटिक प्रसरण (Vi)", "योगात्मक प्रसरण (Va)"], "a": 3, "ee": "Additive variance (Va) is fixable and responds to simple selection; Dominance variance (Vd) is non-fixable and is exploited through F1 hybrids.", "eh": "योगात्मक प्रसरण (Va) स्थायी (Fixable) होता है, जबकि प्रभाविता प्रसरण (Vd) का उपयोग F1 संकर किस्मों में किया जाता है।"}, {"s": "A", "qe": "In the Breeder's Equation for Genetic Advance (R = h²_ns × S), if Narrow-sense heritability is 0.40 and Selection Differential (S) is 10 g, what is the expected Genetic Advance?", "qh": "आनुवंशिक उन्नति के प्रजनक समीकरण (R = h²_ns × S) में यदि संकीर्ण वंशागतित्व 0.40 और चयन अंतर (S) 10 ग्राम हो, तो अपेक्षित आनुवंशिक उन्नति क्या होगी?", "oe": ["4.0 g", "2.5 g", "6.0 g", "14.0 g"], "oh": ["4.0 ग्राम", "2.5 ग्राम", "6.0 ग्राम", "14.0 ग्राम"], "a": 0, "ee": "Response to selection (Genetic Advance) R = h²_ns × S = 0.40 × 10 = 4.0 g.", "eh": "आनुवंशिक उन्नति (R) = h²_ns × S = 0.40 × 10 = 4.0 ग्राम।"}, {"s": "A", "qe": "Which of the following forces does NOT alter allele frequencies (p and q) in a population, though it alters genotype frequencies by increasing homozygosity?", "qh": "निम्नलिखित में से कौन सा कारक किसी समष्टि में एलील आवृत्तियों (p व q) को नहीं बदलता, हालांकि समयुग्मजता बढ़ाकर जीनप्ररूप आवृत्ति बदल देता है?", "oe": ["Natural selection", "Inbreeding", "Random genetic drift", "Gene migration"], "oh": ["प्राकृतिक चयन", "अंतःप्रजनन (Inbreeding)", "आनुवंशिक विचलन", "जीन प्रवासन"], "a": 1, "ee": "Inbreeding (non-random mating) increases homozygotes and decreases heterozygotes WITHOUT changing allele frequencies p and q; selection, mutation, migration, and drift alter p and q.", "eh": "अंतःप्रजनन (Inbreeding) एलील आवृत्ति (p, q) नहीं बदलता बल्कि केवल समयुग्मजता बढ़ाकर जीनप्ररूप अनुपात बदलता है।"}, {"s": "A", "qe": "Random fluctuations in allele frequencies occurring purely by sampling error in SMALL populations (potentially leading to fixation or loss of alleles) is termed:", "qh": "छोटी समष्टियों में केवल प्रतिचयन त्रुटि के कारण एलील आवृत्तियों में होने वाले यादृच्छिक उतार-चढ़ाव को क्या कहा जाता है?", "oe": ["Gene flow", "Assortative mating", "Genetic drift", "Stabilizing selection"], "oh": ["जीन प्रवाह", "समरूपी संभोग", "आनुवंशिक विचलन", "स्थिरीकरण चयन"], "a": 2, "ee": "Genetic drift (Sewall Wright effect) causes random allele frequency changes in small populations (e.g., bottleneck and founder effects).", "eh": "छोटी समष्टियों में यादृच्छिक एलील परिवर्तन को आनुवंशिक विचलन (Genetic Drift / सीवेल राइट प्रभाव) कहते हैं।"}, {"s": "A", "qe": "W. Johannsen (1903) established the 'Pure-Line Theory'—proving that variation within a pure line is purely environmental and non-heritable—using which crop?", "qh": "डब्ल्यू. जोहान्सन (1903) ने किस फसल पर प्रयोग करके 'शुद्ध वंशक्रम सिद्धांत' सिद्ध किया कि शुद्ध वंशक्रम के भीतर विविधता केवल पर्यावरणीय होती है?", "oe": ["Garden pea", "Barley", "Bread wheat", "Princess French bean"], "oh": ["उद्यान मटर", "जौ", "रोटी गेहूँ", "प्रिंसेस फ्रेंच बीन"], "a": 3, "ee": "Johannsen worked on seed weight in 'Princess' variety of French bean (Phaseolus vulgaris) and coined gene, genotype, and phenotype.", "eh": "जोहान्सन ने फ्रेंच बीन (Phaseolus vulgaris) की 'प्रिंसेस' किस्म के बीज भार पर प्रयोग कर शुद्ध वंशक्रम सिद्धांत दिया।"}, {"s": "A", "qe": "In Quantitative Genetics, the classic partitioning of continuous genetic variance into Additive (Va), Dominance (Vd), and Epistatic (Vi) components was first derived in 1918 by:", "qh": "मात्रात्मक आनुवंशिकी में आनुवंशिक प्रसरण को योगात्मक (Va), प्रभाविता (Vd) और एपिस्टैटिक (Vi) घटकों में 1918 में सबसे पहले किसने विभाजित किया?", "oe": ["R.A. Fisher", "Sewall Wright", "J.B.S. Haldane", "K. Mather"], "oh": ["आर.ए. फिशर", "सीवेल राइट", "जे.बी.एस. हल्डेन", "के. मैथर"], "a": 0, "ee": "Sir Ronald A. Fisher (1918) partitioned genetic variance into Va, Vd, and Vi, founding modern biometrical genetics.", "eh": "आर.ए. फिशर (1918) ने आनुवंशिक प्रसरण को Va, Vd और Vi में विभाजित कर बायोमेट्रिकल जेनेटिक्स की नींव रखी।"}, {"s": "A", "qe": "Which biometrical mating design is specifically used to estimate both General Combining Ability (GCA) and Specific Combining Ability (SCA) among a set of p inbred lines?", "qh": "p अंतःप्रजात वंशक्रमों के बीच सामान्य संयोजन क्षमता (GCA) और विशिष्ट संयोजन क्षमता (SCA) दोनों का आकलन करने हेतु कौन सा संकरण डिज़ाइन प्रयुक्त होता है?", "oe": ["Mass selection", "Diallel cross", "Pedigree method", "Backcross design"], "oh": ["समूह चयन", "डायएलील क्रॉस", "वंशावली विधि", "बैकक्रॉस डिज़ाइन"], "a": 1, "ee": "Diallel mating design (Griffing, 1956) and Line × Tester (Kempthorne, 1957) estimate GCA (additive) and SCA (dominance/non-additive).", "eh": "डायएलील क्रॉस (ग्रिफिंग, 1956) और लाइन × टेस्टर डिज़ाइन GCA और SCA दोनों का आकलन करते हैं।"}, {"s": "A", "qe": "According to Sprague and Tatum (1942), General Combining Ability (GCA) is predominantly governed by which type of gene action?", "qh": "स्प्रेग और टैटम (1942) के अनुसार, सामान्य संयोजन क्षमता (GCA) मुख्यतः किस प्रकार की जीन क्रिया द्वारा नियंत्रित होती है?", "oe": ["Over-dominance action", "Dominance gene action", "Additive gene action", "Cytoplasmic action"], "oh": ["अति-प्रभाविता क्रिया", "प्रभाविता जीन क्रिया", "योगात्मक जीन क्रिया", "कोशिकाद्रव्यी क्रिया"], "a": 2, "ee": "GCA reflects additive and additive×additive variance; SCA reflects dominance and non-additive epistasis.", "eh": "GCA योगात्मक जीन क्रिया दर्शाती है, जबकि SCA प्रभाविता व गैर-योगात्मक जीन क्रिया को दर्शाती है।"}, {"s": "A", "qe": "In a Hardy–Weinberg population, the proportion of heterozygotes (2pq) attains its MAXIMUM possible value of 0.50 when:", "qh": "हार्डी–वाइनबर्ग समष्टि में विषमयुग्मजियों (2pq) का अनुपात अपने अधिकतम संभव मान 0.50 पर कब पहुँचता है?", "oe": ["p = 0.25, q = 0.75", "p = 1.00, q = 0.00", "p = 0.80, q = 0.20", "p = 0.50, q = 0.50"], "oh": ["p = 0.25, q = 0.75", "p = 1.00, q = 0.00", "p = 0.80, q = 0.20", "p = 0.50, q = 0.50"], "a": 3, "ee": "2pq = 2p(1−p) is maximized at p = q = 0.50, giving 2(0.5)(0.5) = 0.50 (50% heterozygotes).", "eh": "p = q = 0.50 होने पर 2pq = 2 × 0.5 × 0.5 = 0.50 (अधिकतम 50% विषमयुग्मजी) प्राप्त होता है।"}, {"s": "A", "qe": "Under complete self-pollination starting from an F1 heterozygote (Aa), what percentage of the population remains heterozygous in the F4 generation?", "qh": "F1 विषमयुग्मजी (Aa) से पूर्ण स्व-परागण प्रारंभ करने पर F4 पीढ़ी में समष्टि का कितना प्रतिशत विषमयुग्मजी शेष रहता है?", "oe": ["12.5%", "25.0%", "50.0%", "6.25%"], "oh": ["12.5%", "25.0%", "50.0%", "6.25%"], "a": 0, "ee": "Heterozygosity halves each selfing generation: F1=100%, F2=50%, F3=25%, F4=12.5% [formula = (1/2)^(n−1) = (1/2)^3 = 1/8 = 12.5%].", "eh": "प्रत्येक स्व-परागण पीढ़ी में विषमयुग्मजता आधी होती है: F2=50%, F3=25%, F4=12.5%।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

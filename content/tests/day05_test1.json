@@ -1,0 +1,431 @@
+{
+  "slug": "day05_test1",
+  "title": "Day 5 · Test 5A: N09 Sugarcane, Cotton & Fibre/Forage Crops",
+  "day": 5,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N09",
+  "duration_seconds": 1200,
+  "contents_summary": "N09 Sugarcane, Cotton, Jute & Forage Crops (10 PDF + 10 New)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In Maharashtra and Karnataka, sugarcane planted during July–August with a long duration of 15–18 months is specifically known as:",
+      "qh": "महाराष्ट्र और कर्नाटक में जुलाई–अगस्त में बोए जाने वाले 15–18 माह अवधि के गन्ने को विशेष रूप से क्या कहा जाता है?",
+      "oe": [
+        "Adsali",
+        "Eksali",
+        "Pre-seasonal",
+        "Ratoon"
+      ],
+      "oh": [
+        "अड़साली",
+        "एकसाली",
+        "प्री-सीज़नल",
+        "पेड़ी (Ratoon)"
+      ],
+      "a": 0,
+      "ee": "Adsali (July–Aug, 15–18 months) gives the highest yield; Pre-seasonal is Oct–Nov (14–15 months); Eksali/Suru is Jan–Feb (12 months).",
+      "eh": "अड़साली (जुलाई–अगस्त, 15–18 माह) सर्वाधिक उपज देता है; प्री-सीज़नल अक्टूबर–नवंबर और एकसाली/सुरु जनवरी–फरवरी में बोया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "A hand refractometer Brix reading of what minimum percentage in sugarcane juice indicates physiological maturity ready for harvesting?",
+      "qh": "गन्ने के रस में हैंड रिफ्रैक्टोमीटर द्वारा कम से कम कितनी ब्रिक्स (Brix) रीडिंग फसल के कटाई हेतु परिपक्व होने का संकेत देती है?",
+      "oe": [
+        "12–14%",
+        "16–18%",
+        "24–26%",
+        "28–30%"
+      ],
+      "oh": [
+        "12–14%",
+        "16–18%",
+        "24–26%",
+        "28–30%"
+      ],
+      "a": 1,
+      "ee": "A Brix reading of 16–18% (with top-to-bottom Brix ratio near 1.0) and Fehling's test glucose <0.5% confirms cane maturity.",
+      "eh": "16–18% ब्रिक्स रीडिंग (तथा ऊपर-नीचे के हिस्से का ब्रिक्स अनुपात ~1.0) गन्ने की परिपक्वता दर्शाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which part of the sugarcane stalk is preferred for planting setts because it contains high reducing sugars (glucose) and active buds for rapid germination?",
+      "qh": "उच्च अपचायक शर्करा (ग्लूकोज़) और सक्रिय कलिकाओं के कारण गन्ने के तने का कौन सा भाग बुवाई हेतु सर्वोत्तम माना जाता है?",
+      "oe": [
+        "Bottom one-third",
+        "Middle one-third",
+        "Top one-third",
+        "Rooted underground stump"
+      ],
+      "oh": [
+        "निचला एक-तिहाई भाग",
+        "मध्य एक-तिहाई भाग",
+        "ऊपरी एक-तिहाई भाग",
+        "भूमिगत जड़ ठूंठ"
+      ],
+      "a": 2,
+      "ee": "The top one-third (35–40%) portion has younger buds, higher moisture, and high glucose (reducing sugars), ensuring fast sprouting.",
+      "eh": "गन्ने के ऊपरी एक-तिहाई भाग में नमी और ग्लूकोज़ अधिक होने से अंकुरण सबसे तेज व एकसमान होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The classic 'Nobelization of Sugarcane' (crossing noble Saccharum officinarum with wild S. spontaneum for disease resistance and adaptability) was pioneered by:",
+      "qh": "नोबल गन्ने (S. officinarum) का जंगली गन्ने (S. spontaneum) से संकरण कर 'गन्ने का नोबिलाइजेशन' किस वैज्ञानिक ने किया था?",
+      "oe": [
+        "B.P. Pal",
+        "M.S. Swaminathan",
+        "C.T. Patel",
+        "T.S. Venkatraman"
+      ],
+      "oh": [
+        "बी.पी. पाल",
+        "एम.एस. स्वामीनाथन",
+        "सी.टी. पटेल",
+        "टी.एस. वेंकटरमण"
+      ],
+      "a": 3,
+      "ee": "Sir T.S. Venkatraman (Sugarcane Wizard) & C.A. Barber at SBI Coimbatore bred Co-205, pioneering nobelization; C.T. Patel bred Hybrid-4 cotton.",
+      "eh": "टी.एस. वेंकटरमण (SBI कोयंबटूर) ने गन्ने का नोबिलाइजेशन किया, जबकि सी.टी. पटेल ने कपास का पहला संकर H-4 विकसित किया।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In Cotton (Gossypium spp.), which cultivated species is an allotetraploid (2n = 52) covering over 90% of India's current cotton area (especially Bt hybrids)?",
+      "qh": "कपास (Gossypium spp.) की कौन सी कृषि प्रजाति चतुर्गुणित (2n = 52) है जो वर्तमान में भारत के 90% से अधिक कपास क्षेत्र पर उगाई जाती है?",
+      "oe": [
+        "Gossypium hirsutum",
+        "Gossypium arboreum",
+        "Gossypium herbaceum",
+        "Gossypium anomalum"
+      ],
+      "oh": [
+        "गॉसिपियम हिर्सुटम",
+        "गॉसिपियम आर्बोरियम",
+        "गॉसिपियम हर्बेसियम",
+        "गॉसिपियम एनोमलम"
+      ],
+      "a": 0,
+      "ee": "G. hirsutum (American/Upland cotton, 2n=52) and G. barbadense (Egyptian, 2n=52) are New World tetraploids; G. arboreum and G. herbaceum (2n=26) are Old World diploids.",
+      "eh": "G. हिर्सुटम (अमेरिकन कपास, 2n=52) भारत के 90%+ क्षेत्र पर उगाई जाती है; आर्बोरियम व हर्बेसियम द्विगुणित (2n=26) हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The world's first commercial intraspecific cotton hybrid 'Hybrid-4 (H-4)' was developed in 1970 at GAU Surat by:",
+      "qh": "विश्व का पहला व्यावसायिक कपास संकर 'हाइब्रिड-4 (H-4)' 1970 में सूरत में किस वैज्ञानिक द्वारा विकसित किया गया था?",
+      "oe": [
+        "T.S. Venkatraman",
+        "C.T. Patel",
+        "D.S. Athwal",
+        "V. Santhanam"
+      ],
+      "oh": [
+        "टी.एस. वेंकटरमण",
+        "सी.टी. पटेल",
+        "डी.एस. अथवाल",
+        "वी. संथानम"
+      ],
+      "a": 1,
+      "ee": "Dr. C.T. Patel (Father of Hybrid Cotton) developed H-4 (G-67 × American Nectariless) in 1970; Varalaxmi (1972) was the first interspecific hybrid (G. hirsutum × G. barbadense).",
+      "eh": "डॉ. सी.टी. पटेल ने 1970 में H-4 (प्रथम अंतरा-प्रजातीय संकर) और बी.एच. कटारकी ने 1972 में वरालक्ष्मी विकसित किया।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The ginning percentage (ratio of lint weight to seed-cotton weight × 100) in standard Indian Upland cotton cultivars typically ranges between:",
+      "qh": "मानक भारतीय अमेरिकन कपास किस्मों में ओटाई प्रतिशत (Ginning Percentage) सामान्यतः किस सीमा के बीच होता है?",
+      "oe": [
+        "15–20%",
+        "50–55%",
+        "30–35%",
+        "65–70%"
+      ],
+      "oh": [
+        "15–20%",
+        "50–55%",
+        "30–35%",
+        "65–70%"
+      ],
+      "a": 2,
+      "ee": "Ginning % = (Weight of lint / Weight of seed cotton) × 100, typically 30–35% in G. hirsutum (up to 38–42% in some desi types).",
+      "eh": "ओटाई प्रतिशत = (रुई का भार / बिनौला कपास का भार) × 100, जो सामान्यतः 30–35% होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In Jute (Corchorus spp.), the microbial process of submerging harvested stalks in slow-moving water (at ~34 °C) to loosen bast fibres from the woody core is called:",
+      "qh": "जूट के कटे तनों को धीमे बहते पानी (~34 °C) में डुबोकर सूक्ष्मजीवों द्वारा रेशा अलग करने की प्रक्रिया क्या कहलाती है?",
+      "oe": [
+        "Ginning",
+        "Stripping",
+        "Curing",
+        "Retting"
+      ],
+      "oh": [
+        "ओटाई (Ginning)",
+        "स्ट्रिपिंग (Stripping)",
+        "क्योरिंग (Curing)",
+        "सड़ाना (Retting)"
+      ],
+      "a": 3,
+      "ee": "Retting (microbial decomposition of pectin by Clostridium/Bacillus spp. at 34 °C for 8–20 days) separates bast fibres cleanly from jute stems.",
+      "eh": "रेटिंग (सड़ाना) में 34 °C पानी में सूक्ष्मजीव पेक्टिन को गलाकर जूट के रेशे को तने से अलग करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which forage crop is universally known as the 'King of Fodder Crops' in North India during Rabi season?",
+      "qh": "उत्तर भारत में रबी मौसम की किस चारा फसल को सार्वभौमिक रूप से 'चारा फसलों का राजा' (King of Fodder Crops) कहा जाता है?",
+      "oe": [
+        "Berseem (Egyptian clover)",
+        "Lucerne (Alfalfa)",
+        "Oat (Javi)",
+        "Cowpea (Lobia)"
+      ],
+      "oh": [
+        "बरसीम (Berseem)",
+        "रिजका (Lucerne)",
+        "जई (Oat)",
+        "लोबिया (Cowpea)"
+      ],
+      "a": 0,
+      "ee": "Berseem (Trifolium alexandrinum) is the King of Fodder Crops; Lucerne (Medicago sativa) is the Queen of Fodder Crops.",
+      "eh": "बरसीम को 'चारा फसलों का राजा' और रिजका (Lucerne) को 'चारा फसलों की रानी' कहा जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "What is the standard weight of one commercial bale of Cotton versus one commercial bale of Jute in Indian agricultural trade?",
+      "qh": "भारतीय कृषि व्यापार में कपास की एक मानक गांठ (Bale) बनाम जूट की एक मानक गांठ का भार कितना होता है?",
+      "oe": [
+        "150 kg vs 170 kg",
+        "170 kg vs 180 kg",
+        "180 kg vs 170 kg",
+        "200 kg vs 180 kg"
+      ],
+      "oh": [
+        "150 किग्रा बनाम 170 किग्रा",
+        "170 किग्रा बनाम 180 किग्रा",
+        "180 किग्रा बनाम 170 किग्रा",
+        "200 किग्रा बनाम 180 किग्रा"
+      ],
+      "a": 1,
+      "ee": "In India, 1 bale of Cotton = 170 kg lint, while 1 bale of Jute/Mesta = 180 kg fibre.",
+      "eh": "भारत में कपास की 1 गांठ = 170 किग्रा और जूट/मेस्टा की 1 गांठ = 180 किग्रा होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In Sugarcane, the agronomic operation of tying together adjacent cane clumps using dried lower leaves to prevent lodging during strong monsoon winds is called:",
+      "qh": "तेज मानसूनी हवाओं में गन्ने को गिरने से बचाने हेतु सूखी निचली पत्तियों से साथ वाले थानों को बाँधने की क्रिया क्या कहलाती है?",
+      "oe": [
+        "Earthing up",
+        "Trash mulching",
+        "Propping (Wrapping)",
+        "Blind hoeing"
+      ],
+      "oh": [
+        "मिट्टी चढ़ाना",
+        "ट्रैश मल्चिंग",
+        "बंधाई (Propping)",
+        "अंधी जुताई"
+      ],
+      "a": 2,
+      "ee": "Propping/wrapping ties adjacent sugarcane clumps together at 6–7 months age to prevent lodging and preserve sucrose content.",
+      "eh": "प्रॉपिंग/बंधाई में गन्ने के थानों को आपस में बाँध दिया जाता है जिससे फसल गिरती नहीं और सुक्रोज़ की हानि रुकती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The seed rate of 3-budded sugarcane setts required per hectare for standard furrow planting is approximately:",
+      "qh": "सामान्य कूंड बुवाई में प्रति हेक्टेयर तीन-आँख वाले (3-budded) गन्ने के टुकड़ों की अनुशंसित संख्या लगभग कितनी होती है?",
+      "oe": [
+        "15,000–20,000 setts",
+        "85,000–95,000 setts",
+        "60,000–70,000 setts",
+        "35,000–40,000 setts"
+      ],
+      "oh": [
+        "15,000–20,000 टुकड़े",
+        "85,000–95,000 टुकड़े",
+        "60,000–70,000 टुकड़े",
+        "35,000–40,000 टुकड़े"
+      ],
+      "a": 3,
+      "ee": "Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,000/ha.",
+      "eh": "तीन-आँख वाले 35,000–40,000 टुकड़े/हे (लगभग 7–8 टन) और दो-आँख वाले 50,000–60,000 टुकड़े/हे लगते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Cotton fibre fineness (linear density) is universally measured in micrograms per inch using which unit and instrument?",
+      "qh": "कपास के रेशे की बारीकी (Fineness) को माइक्रोग्राम प्रति इंच में किस इकाई द्वारा मापा जाता है?",
+      "oe": [
+        "Micronaire value",
+        "Denier value",
+        "Brix reading",
+        "Staple index"
+      ],
+      "oh": [
+        "माइक्रोनेयर मान",
+        "डेनियर मान",
+        "ब्रिक्स रीडिंग",
+        "स्टेपल इंडेक्स"
+      ],
+      "a": 0,
+      "ee": "Micronaire value (measured by air-flow Micronaire instrument) expresses cotton fibre fineness and maturity (ideal range 3.5–4.9 µg/inch).",
+      "eh": "माइक्रोनेयर मान (माइक्रोग्राम/इंच) कपास के रेशे की बारीकी व परिपक्वता को दर्शाता है (आदर्श मान 3.5–4.9)।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Delinting of fuzzy cotton seeds prior to mechanical sowing is performed using which chemical treatment to dissolve fuzz and improve germination?",
+      "qh": "यांत्रिक बुवाई से पहले रोएंदार कपास के बीजों से रुआँ हटाने (Delinting) हेतु किस रसायन का उपयोग किया जाता है?",
+      "oe": [
+        "Dilute nitric acid",
+        "Commercial H2SO4",
+        "Sodium hydroxide",
+        "Potassium permanganate"
+      ],
+      "oh": [
+        "तनु नाइट्रिक अम्ल",
+        "व्यावसायिक H2SO4",
+        "सोडियम हाइड्रॉक्साइड",
+        "पोटेशियम परमैंगनेट"
+      ],
+      "a": 1,
+      "ee": "Commercial sulphuric acid (H2SO4 @ 100 ml/kg seed for 2–3 minutes followed by thorough washing & lime neutralization) delints cotton seed cleanly.",
+      "eh": "कपास के बीजों की डिलिंटिंग व्यावसायिक सल्फ्यूरिक अम्ल (H2SO4 @ 100 मिली/किग्रा) से की जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which two cultivated jute species are commonly known as 'White Jute' and 'Tossa Jute' respectively?",
+      "qh": "जूट की किन दो कृषि प्रजातियों को क्रमशः 'सफेद जूट' (White Jute) और 'टोसा जूट' (Tossa Jute) कहा जाता है?",
+      "oe": [
+        "C. olitorius and C. capsularis",
+        "H. cannabinus and H. sabdariffa",
+        "C. capsularis and C. olitorius",
+        "C. juncea and C. capsularis"
+      ],
+      "oh": [
+        "C. ओलिटोरियस व C. कैप्सुलरिस",
+        "H. कैनाबिनस व H. सबदारिफा",
+        "C. कैप्सुलरिस व C. ओलिटोरियस",
+        "C. जंसिया व C. कैप्सुलरिस"
+      ],
+      "a": 2,
+      "ee": "Corchorus capsularis = White jute (bitter leaves, tolerates waterlogging); Corchorus olitorius = Tossa jute (sweet leaves, finer stronger fibre, upland).",
+      "eh": "Corchorus capsularis सफेद जूट है (जलभराव सहिष्णु) और C. olitorius टोसा जूट है (उच्च गुणवत्ता वाला रेशा)।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which physiological disorder in Cotton manifests as reddening of leaves (anthocyanin accumulation) under nitrogen/magnesium deficiency and sudden cold nights?",
+      "qh": "कपास में नाइट्रोजन/मैग्नीशियम की कमी और अचानक ठंडी रातों के कारण पत्तियों के लाल होने का दैहिक विकार क्या कहलाता है?",
+      "oe": [
+        "Tirak (Bad boll opening)",
+        "Little leaf",
+        "Crinkle leaf",
+        "Red leaf (Lal Patti)"
+      ],
+      "oh": [
+        "तिराक (अधूरी गूलर खुलना)",
+        "लिटिल लीफ",
+        "क्रिंकल लीफ",
+        "लाल पत्ती (Red Leaf)"
+      ],
+      "a": 3,
+      "ee": "Red Leaf (Lal Patti) is caused by N/Mg deficiency & low night temp (corrected by 2% urea + 1% MgSO4); Tirak is premature bad boll opening in sandy/saline soils.",
+      "eh": "लाल पत्ती (Red Leaf) N/Mg की कमी से होती है, जबकि तिराक (Tirak) लवणीय/बलुई मिट्टी में गूलर का अधूरा खुलना है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which persistent toxic compound found in cottonseed cake restricts its feeding to non-ruminants (poultry and swine)?",
+      "qh": "बिनौले की खली (Cottonseed cake) में पाया जाने वाला कौन सा विषाक्त यौगिक इसे मुर्गी व सूअर (गैर-जुगाली पशुओं) को खिलाने से रोकता है?",
+      "oe": [
+        "Gossypol",
+        "Dhurrin",
+        "Mimosine",
+        "Saponin"
+      ],
+      "oh": [
+        "गॉसिपॉल",
+        "धुर्रिन",
+        "मिमोसिन",
+        "सैपोनिन"
+      ],
+      "a": 0,
+      "ee": "Gossypol (polyphenolic pigment in cottonseed glands) is toxic to monogastrics; Mimosine is in Subabul; Saponin is in Lucerne.",
+      "eh": "बिनौले में गॉसिपॉल होता है; सुबबूल में मिमोसिन और रिजका में सैपोनिन पाया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which objectionable weed is strictly associated with Berseem (Trifolium alexandrinum) seed lots and is separated using a 5% common salt solution?",
+      "qh": "बरसीम (Trifolium alexandrinum) के बीज के साथ जुड़ा कौन सा आपत्तिजनक खरपतवार 5% नमक के घोल द्वारा अलग किया जाता है?",
+      "oe": [
+        "Cuscuta reflexa",
+        "Cichorium intybus",
+        "Argemone mexicana",
+        "Avena fatua"
+      ],
+      "oh": [
+        "अमरबेल",
+        "कासनी",
+        "सत्यानाशी",
+        "जंगली जई"
+      ],
+      "a": 1,
+      "ee": "Chicory / Kasni (Cichorium intybus) seeds float in 5% NaCl brine while heavier berseem seeds sink; Cuscuta is the objectionable weed of Lucerne.",
+      "eh": "कासनी (Cichorium intybus) बरसीम का आपत्तिजनक खरपतवार है जिसे 5% नमक के घोल में तैराकर अलग करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Excessive grazing of young lush Lucerne (Medicago sativa) by cattle can cause fatal frothy bloat (Tympanites) primarily due to:",
+      "qh": "पशुओं द्वारा कोमल रिजका (Lucerne) अधिक चर लेने पर जानलेवा अफारा (Bloat/Tympanites) मुख्यतः किस तत्व के कारण होता है?",
+      "oe": [
+        "Dhurrin",
+        "Oxalates",
+        "Saponins",
+        "Tannins"
+      ],
+      "oh": [
+        "धुर्रिन",
+        "ऑक्सैलेट",
+        "सैपोनिन",
+        "टैनिन"
+      ],
+      "a": 2,
+      "ee": "Soluble proteins and saponins in lush young lucerne create stable foam trapping rumen gases (frothy bloat).",
+      "eh": "कोमल रिजका में उपस्थित सैपोनिन व घुलनशील प्रोटीन पशु के रूमेन में झागदार अफारा (Bloat) पैदा करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "ICAR–Central Institute for Cotton Research (CICR) is headquartered at:",
+      "qh": "ICAR–केंद्रीय कपास अनुसंधान संस्थान (CICR) का मुख्यालय कहाँ स्थित है?",
+      "oe": [
+        "Coimbatore, Tamil Nadu",
+        "Barrackpore, West Bengal",
+        "Lucknow, Uttar Pradesh",
+        "Nagpur, Maharashtra"
+      ],
+      "oh": [
+        "कोयंबटूर, तमिलनाडु",
+        "बैरकपुर, पश्चिम बंगाल",
+        "लखनऊ, उत्तर प्रदेश",
+        "नागपुर, महाराष्ट्र"
+      ],
+      "a": 3,
+      "ee": "CICR is at Nagpur; SBI (Sugarcane Breeding) is at Coimbatore; IISR (Sugarcane Research) is at Lucknow; CRIJAF (Jute) is at Barrackpore.",
+      "eh": "CICR नागपुर में, SBI कोयंबटूर में, IISR लखनऊ में और CRIJAF (जूट) बैरकपुर में स्थित है।"
+    }
+  ]
+}
