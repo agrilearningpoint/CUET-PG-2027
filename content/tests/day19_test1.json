@@ -1,0 +1,431 @@
+{
+  "slug": "day19_test1",
+  "title": "Day 19 · Test 19A: N37 Protected Cultivation & Greenhouse Management",
+  "day": 19,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N37",
+  "duration_seconds": 1200,
+  "contents_summary": "N37 Protected Cultivation & Greenhouse Management (10 PDF + 10 New)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "What is the standard thickness of UV-stabilized Low-Density Polyethylene (LDPE) cladding film recommended by NHB/MIDH for commercial polyhouses in India?",
+      "qh": "भारत में व्यावसायिक पॉलीहाउस हेतु NHB/MIDH द्वारा अनुशंसित UV-स्थिरीकृत लो-डेंसिटी पॉलीएथिलीन (LDPE) आवरण फिल्म की मानक मोटाई कितनी होती है?",
+      "oe": [
+        "200 microns (800 gauge)",
+        "50 microns (200 gauge)",
+        "500 microns (2000 gauge)",
+        "25 microns (100 gauge)"
+      ],
+      "oh": [
+        "200 माइक्रोन (800 गेज)",
+        "50 माइक्रोन (200 गेज)",
+        "500 माइक्रोन (2000 गेज)",
+        "25 माइक्रोन (100 गेज)"
+      ],
+      "a": 0,
+      "ee": "Standard greenhouse cladding is 200-micron (0.2 mm / 800 gauge) UV-stabilized, diffused, anti-drip LDPE film with a service life of 3–5 years.",
+      "eh": "व्यावसायिक पॉलीहाउस में 200 माइक्रोन (800 गेज) की UV-स्थिरीकृत LDPE फिल्म प्रयुक्त होती है, जिसकी आयु 3–5 वर्ष होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In a Fan-and-Pad (evaporatively cooled) high-tech greenhouse, air temperature is lowered during hot dry summers primarily by:",
+      "qh": "फैन-एंड-पैड (वाष्पीकरण शीतलित) उच्च-तकनीकी ग्रीनहाउस में गर्म शुष्क ग्रीष्मकाल के दौरान वायु का तापमान मुख्यतः किस प्रक्रिया से घटाया जाता है?",
+      "oe": [
+        "Circulating liquid ammonia inside roof pipes",
+        "Pulling dry air through wet cellulose pads",
+        "Pumping cold groundwater through leaf nozzles",
+        "Blocking 95% of sunlight using black sheets"
+      ],
+      "oh": [
+        "छत के पाइपों में द्रव अमोनिया घुमाकर",
+        "गीले सेलुलोज पैड से शुष्क हवा खींचकर",
+        "पत्ती नोजल से ठंडा भूजल छिड़ककर",
+        "काली चादर से 95% धूप रोककर"
+      ],
+      "a": 1,
+      "ee": "Exhaust fans create negative pressure, drawing outside air through water-soaked corrugated cellulose pads; latent heat of evaporation cools the air by 8–12°C (works best at low ambient RH).",
+      "eh": "एग्जॉस्ट फैन गीले सेलुलोज पैड से हवा खींचते हैं, जिससे जल वाष्पीकरण की गुप्त ऊष्मा द्वारा भीतर का ताप 8–12°C तक घट जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Why are Naturally Ventilated Polyhouses (NVPH) with side roll-up curtains and top ridge vents preferred over Fan-and-Pad greenhouses by most Indian farmers?",
+      "qh": "अधिकांश भारतीय किसानों द्वारा फैन-एंड-पैड ग्रीनहाउस की तुलना में प्राकृतिक संवातन पॉलीहाउस (NVPH) को क्यों प्राथमिकता दी जाती है?",
+      "oe": [
+        "Higher structural weight for snow loads",
+        "Ability to freeze crops during peak summer",
+        "Lower capital cost and zero power dependence",
+        "Complete elimination of irrigation needs"
+      ],
+      "oh": [
+        "बर्फ भार हेतु अधिक संरचनात्मक वजन",
+        "भीषण गर्मी में फसल जमाने की क्षमता",
+        "कम पूँजी लागत और बिजली पर शून्य निर्भरता",
+        "सिंचाई आवश्यकता का पूर्ण उन्मूलन"
+      ],
+      "a": 2,
+      "ee": "NVPH costs ~3–4 times less than fan-and-pad structures, requires no continuous electricity for cooling, and uses passive chimney effect (top vent + side insect-net curtains).",
+      "eh": "NVPH की लागत फैन-एंड-पैड से बहुत कम होती है और इसमें शीतलन हेतु निरंतर बिजली की आवश्यकता नहीं पड़ती।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "What is the ideal orientation of the ridge line of a single-span freestanding greenhouse in India (Northern Hemisphere) to ensure uniform sunlight distribution and wind resistance?",
+      "qh": "उत्तरी गोलार्ध (भारत) में एकल-स्पैन ग्रीनहाउस की रिज रेखा का आदर्श अभिविन्यास (Orientation) एकसमान धूप व पवन प्रतिरोध हेतु क्या होना चाहिए?",
+      "oe": [
+        "Strictly facing South-East",
+        "East–West orientation",
+        "North-East to South-West",
+        "North–South orientation"
+      ],
+      "oh": [
+        "केवल दक्षिण-पूर्व की ओर",
+        "पूर्व–पश्चिम दिशा",
+        "उत्तर-पूर्व से दक्षिण-पश्चिम",
+        "उत्तर–दक्षिण दिशा"
+      ],
+      "a": 3,
+      "ee": "North–South ridge orientation allows the sun's shadow from structural gutters/trusses to sweep uniformly across crops from morning to evening, preventing fixed shade bands (except very high latitudes >40°N where E–W is used).",
+      "eh": "उत्तर–दक्षिण अभिविन्यास से सूर्य के साथ छाया दिनभर घूमती रहती है, जिससे सभी पौधों को एकसमान प्रकाश मिलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "For greenhouse vegetables (capsicum, tomato, cucumber) and cut flowers (gerbera, rose), what are the optimal pH and Electrical Conductivity (EC) ranges of the fertigation nutrient solution?",
+      "qh": "ग्रीनहाउस सब्जियों (शिमला मिर्च, टमाटर, खीरा) और कटे फूलों (जरबेरा, गुलाब) हेतु फर्टिगेशन पोषक घोल का आदर्श pH और विद्युत चालकता (EC) परिसर क्या है?",
+      "oe": [
+        "pH 5.5–6.5 and EC 1.5–2.5 dS/m",
+        "pH 8.0–9.0 and EC 6.0–8.0 dS/m",
+        "pH 3.0–4.0 and EC 0.1–0.2 dS/m",
+        "pH 7.5–8.5 and EC 4.5–5.5 dS/m"
+      ],
+      "oh": [
+        "pH 5.5–6.5 एवं EC 1.5–2.5 dS/m",
+        "pH 8.0–9.0 एवं EC 6.0–8.0 dS/m",
+        "pH 3.0–4.0 एवं EC 0.1–0.2 dS/m",
+        "pH 7.5–8.5 एवं EC 4.5–5.5 dS/m"
+      ],
+      "a": 0,
+      "ee": "Slightly acidic pH (5.5–6.5) ensures peak availability of micronutrients (Fe, Mn, Zn, B) and P; EC of 1.5–2.5 dS/m supplies balanced nutrition without osmotic root burn.",
+      "eh": "हल्का अम्लीय pH (5.5–6.5) सूक्ष्म पोषक तत्वों की उपलब्धता सुनिश्चित करता है और EC 1.5–2.5 dS/m लवण क्षति के बिना संतुलित पोषण देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Why are parthenocarpic (gynoecious) cucumber hybrids exclusively recommended for cultivation inside insect-proof polyhouses rather than conventional monoecious varieties?",
+      "qh": "कीट-रोधी पॉलीहाउस के भीतर पारंपरिक उभयलिंगाश्रयी किस्मों के बजाय विशेष रूप से अनिषेकफलनीय (पार्थेनोकार्पिक / गाइनोसियस) खीरा संकर क्यों अनुशंसित किए जाते हैं?",
+      "oe": [
+        "They require honeybee hives for every single node",
+        "They set seedless fruits without insect pollination",
+        "They grow without drip irrigation or trellising",
+        "They tolerate sub-zero frost inside polyhouses"
+      ],
+      "oh": [
+        "इन्हें प्रत्येक गांठ पर मधुमक्खी छत्ते चाहिए",
+        "ये कीट परागण के बिना बीज-रहित फल बनाते हैं",
+        "ये ड्रिप सिंचाई या सहारे के बिना उगते हैं",
+        "ये पॉलीहाउस में शून्य से नीचे पाला सहते हैं"
+      ],
+      "a": 1,
+      "ee": "Insect-proof netting (40–50 mesh) excludes pollinators like bees; gynoecious parthenocarpic cucumbers bear 100% female flowers and set uniform seedless fruits without pollination.",
+      "eh": "40–50 मेश कीट-रोधी जाली परागणकर्ताओं को बाहर रखती है; अनिषेकफलनीय खीरा बिना परागण के ही एकसमान बीज-रहित फल देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In soilless protected cultivation, Aeroponics differs from Nutrient Film Technique (NFT) hydroponics primarily because in aeroponics:",
+      "qh": "मृदारहित संरक्षित खेती में एयरोपोनिक्स, न्यूट्रिएंट फिल्म तकनीक (NFT) हाइड्रोपोनिक्स से मुख्यतः किस प्रकार भिन्न है?",
+      "oe": [
+        "Plants grow in cocopeat and perlite troughs",
+        "Roots sit submerged in deep stagnant tanks",
+        "Suspended roots are misted with nutrient fog",
+        "Nutrient film flows over gravel-filled channels"
+      ],
+      "oh": [
+        "पौधे कोकोपीट व पर्लाइट की क्यारी में उगते हैं",
+        "जड़ें गहरे स्थिर टैंक में डूबी रहती हैं",
+        "लटकती जड़ों पर पोषक धुंध का छिड़काव होता है",
+        "बजरी भरी नालियों में पोषक परत बहती है"
+      ],
+      "a": 2,
+      "ee": "In aeroponics (widely used by CPRI for virus-free potato minitubers), bare roots hang in air inside dark chambers and are intermittently misted with nutrient aerosol, giving maximum O2.",
+      "eh": "एयरोपोनिक्स में हवा में लटकती जड़ों पर पोषक घोल की बारीक धुंध छिड़की जाती है (CPRI आलू बीज मिनीट्यूबर में प्रयुक्त), जिससे अधिकतम ऑक्सीजन मिलती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Cocopeat (coir pith) used as a soilless nursery/greenhouse growing medium must be thoroughly washed and buffered before use primarily to reduce excess:",
+      "qh": "नर्सरी या ग्रीनहाउस में मृदारहित माध्यम के रूप में प्रयुक्त कोकोपीट को उपयोग से पहले अच्छी तरह धोने व बफरिंग करने का मुख्य उद्देश्य किसकी अधिकता घटाना है?",
+      "oe": [
+        "Atmospheric nitrogen and oxygen gas",
+        "Calcium carbonate and boron toxicity",
+        "Heavy clay particles and earthworms",
+        "Sodium, potassium, and high EC salts"
+      ],
+      "oh": [
+        "वायुमंडलीय नाइट्रोजन और ऑक्सीजन गैस",
+        "कैल्शियम कार्बोनेट और बोरॉन विषाक्तता",
+        "भारी चिकनी मिट्टी और केंचुए",
+        "सोडियम, पोटैशियम और उच्च EC लवण"
+      ],
+      "a": 3,
+      "ee": "Raw coastal cocopeat contains high Na⁺, K⁺, and Cl⁻ (EC > 3–5 dS/m); washing and Ca(NO3)2 buffering lowers EC below 0.5 dS/m and displaces Na⁺/K⁺ from exchange sites.",
+      "eh": "कच्चे कोकोपीट में अतिरिक्त सोडियम, पोटैशियम व उच्च EC लवण होते हैं; धुलाई व कैल्शियम नाइट्रेट बफरिंग से EC <0.5 dS/m किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "CO₂ enrichment inside closed greenhouses during bright morning hours typically elevates indoor CO₂ concentration from ambient (~400 ppm) up to:",
+      "qh": "चमकीली सुबह के समय बंद ग्रीनहाउस में CO₂ संवर्धन द्वारा आंतरिक CO₂ सांद्रता को सामान्य (~400 ppm) से बढ़ाकर सामान्यतः कितना रखा जाता है?",
+      "oe": [
+        "800 to 1,000 ppm",
+        "5,000 to 8,000 ppm",
+        "100 to 200 ppm",
+        "15,000 to 20,000 ppm"
+      ],
+      "oh": [
+        "800 से 1,000 ppm",
+        "5,000 से 8,000 ppm",
+        "100 से 200 ppm",
+        "15,000 से 20,000 ppm"
+      ],
+      "a": 0,
+      "ee": "Raising CO₂ to 800–1,000 ppm boosts C3 crop photosynthesis (tomato, cucumber, rose, gerbera) by 20–30% while remaining safe for workers (levels >5,000 ppm are toxic).",
+      "eh": "CO₂ को 800–1,000 ppm रखने से टमाटर, खीरा व गुलाब जैसी C3 फसलों में प्रकाश-संश्लेषण 20–30% बढ़ता है और यह श्रमिकों हेतु सुरक्षित है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which shade-net factor (percentage of light cut-off) is most widely used in shade-net houses for growing leafy greens, foliage ornamentals, and hardening tissue-cultured plants?",
+      "qh": "पत्तेदार सब्जियों, शोभाकारी पर्ण पौधों और ऊतक-संवर्धित पौधों के कठोरीकरण हेतु शेड-नेट हाउस में सामान्यतः किस प्रतिशत का शेड नेट प्रयुक्त होता है?",
+      "oe": [
+        "5% shade net",
+        "50% shade net",
+        "95% shade net",
+        "10% shade net"
+      ],
+      "oh": [
+        "5% शेड नेट",
+        "50% शेड नेट",
+        "95% शेड नेट",
+        "10% शेड नेट"
+      ],
+      "a": 1,
+      "ee": "50% shade net (green or white/black) is the general-purpose standard for vegetables, nurseries, and foliage plants; 75% is used for anthurium/orchids/ferns; 35% for high-light crops.",
+      "eh": "50% शेड नेट सब्जियों, नर्सरी व कठोरीकरण हेतु सर्वाधिक प्रयुक्त है; एंथूरियम/ऑर्किड हेतु 75% और अधिक प्रकाश वाली फसलों हेतु 35%।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "What mesh size of UV-stabilized insect-proof net is recommended on polyhouse vents to physically exclude tiny virus vectors like whiteflies (Bemisia tabaci) and aphids?",
+      "qh": "सफेद मक्खी (Bemisia tabaci) और माहूँ जैसे सूक्ष्म विषाणु वाहकों को रोकने हेतु पॉलीहाउस संवातन पर कितने मेश की UV-स्थिरीकृत कीट-रोधी जाली लगाई जाती है?",
+      "oe": [
+        "100 to 120 mesh",
+        "5 to 10 mesh",
+        "40 to 50 mesh",
+        "15 to 20 mesh"
+      ],
+      "oh": [
+        "100 से 120 मेश",
+        "5 से 10 मेश",
+        "40 से 50 मेश",
+        "15 से 20 मेश"
+      ],
+      "a": 2,
+      "ee": "40–50 mesh insect-proof net blocks whiteflies, aphids, and leafminers while still allowing adequate natural airflow; 100+ mesh severely restricts ventilation and overheats polyhouses.",
+      "eh": "40–50 मेश जाली सफेद मक्खी व माहूँ को बाहर रखती है और पर्याप्त वायु प्रवाह बनाए रखती है; 100+ मेश हवा का प्रवाह अवरुद्ध कर देती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In greenhouse fertigation, why must Calcium Nitrate [Ca(NO₃)₂] NEVER be mixed in the same concentrated stock tank with Potassium Sulphate or Mono-Ammonium Phosphate (MAP)?",
+      "qh": "ग्रीनहाउस फर्टिगेशन में कैल्शियम नाइट्रेट को पोटैशियम सल्फेट या मोनो-अमोनियम फॉस्फेट (MAP) के साथ एक ही सांद्र स्टॉक टैंक में क्यों नहीं मिलाना चाहिए?",
+      "oe": [
+        "Potassium turns toxic to greenhouse roots",
+        "Violent exothermic gas explodes the stock tank",
+        "Nitrogen volatilizes instantly as free ammonia",
+        "Insoluble calcium precipitates clog drip emitters"
+      ],
+      "oh": [
+        "पोटैशियम ग्रीनहाउस जड़ों हेतु विषाक्त हो जाता है",
+        "तीव्र ऊष्माक्षेपी गैस से टैंक फट जाता है",
+        "नाइट्रोजन तुरंत मुक्त अमोनिया बन उड़ जाती है",
+        "अघुलनशील कैल्शियम अवक्षेप ड्रिप एमिटर जाम करते हैं"
+      ],
+      "a": 3,
+      "ee": "Ca²⁺ reacts with SO₄²⁻ (forming gypsum, CaSO₄) and PO₄³⁻ (forming calcium phosphate), precipitating out and clogging drippers; hence separate Tank A (Ca) and Tank B (P/S) are mandatory.",
+      "eh": "Ca²⁺ सल्फेट व फॉस्फेट से अभिक्रिया कर अघुलनशील जिप्सम/कैल्शियम फॉस्फेट अवक्षेप बनाता है जो ड्रिपर जाम कर देता है, अतः अलग टैंक A व B रखे जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In commercial protected cultivation of indeterminate greenhouse tomatoes and colored capsicum, pruning excess side shoots (suckers) and training vines vertically on twine is done to:",
+      "qh": "संरक्षित खेती में अनिश्चित वृद्धि वाले टमाटर व रंगीन शिमला मिर्च में अतिरिक्त बगल की शाखाएँ (सकर्स) हटाकर सुतली पर ऊर्ध्वाधर सधाई क्यों की जाती है?",
+      "oe": [
+        "Direct assimilates to uniform large fruits",
+        "Keep stems creeping along damp mulch",
+        "Delay flowering until late winter months",
+        "Increase fungal blight humidity in foliage"
+      ],
+      "oh": [
+        "पोषक तत्वों को एकसमान बड़े फलों की ओर मोड़ने",
+        "तनों को नम मल्च के सहारे फैलाए रखने",
+        "पुष्पन को देर शीतकाल तक टालने",
+        "पर्णसमूह में फफूँद नमी बढ़ाने"
+      ],
+      "a": 0,
+      "ee": "Single-stem (tomato) or 2-to-4-stem (capsicum) pruning with vertical trellising optimizes light, air circulation, fruit size, and vertical space utilization inside polyhouses.",
+      "eh": "एकल-तना (टमाटर) या 2–4 तना (शिमला मिर्च) सधाई से प्रकाश, वायु संचार और एकसमान बड़े उच्च-गुणवत्ता फलों का उत्पादन होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which greenhouse cut-flower crop requires raised cocopeat/soil beds (pH 5.5–6.5), strict root-zone drainage against Phytophthora crown rot, and is harvested when two outer whorls of stamens show pollen?",
+      "qh": "किस ग्रीनहाउस कट-फ्लावर फसल को उठी हुई क्यारी (pH 5.5–6.5), फाइटोफ्थोरा से बचाव हेतु उत्तम जल-निकासी चाहिए और दो बाहरी पुंकेसर चक्रों में पराग दिखने पर तोड़ा जाता है?",
+      "oe": [
+        "Carnation (Dianthus caryophyllus)",
+        "Gerbera (Gerbera jamesonii)",
+        "Chrysanthemum (Dendranthema)",
+        "Gladiolus (Gladiolus grandiflorus)"
+      ],
+      "oh": [
+        "कार्नेशन (Dianthus caryophyllus)",
+        "जरबेरा (Gerbera jamesonii)",
+        "गुलदाउदी (Dendranthema)",
+        "ग्लैडियोलस (Gladiolus grandiflorus)"
+      ],
+      "a": 1,
+      "ee": "Gerbera is harvested by pulling (not cutting) stems when 2 outer whorls of disc florets show pollen; its crown must sit 1–2 cm above soil level to prevent Phytophthora rot.",
+      "eh": "जरबेरा में क्राउन मिट्टी से 1–2 सेमी ऊपर रखा जाता है और बाहरी 2 चक्रों में पराग दिखने पर डंठल को खींचकर तोड़ा जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "What is the primary optical function of the 'greenhouse effect' inside a polyhouse or glasshouse during winter?",
+      "qh": "शीतकाल के दौरान पॉलीहाउस या ग्लासहाउस के भीतर 'ग्रीनहाउस प्रभाव' का प्राथमिक प्रकाशीय कार्य क्या है?",
+      "oe": [
+        "Converts infrared rays into ultraviolet light",
+        "Blocks short-wave sunlight; admits long-wave heat",
+        "Transmits short-wave sunlight; traps long-wave heat",
+        "Reflects all visible PAR rays back outdoors"
+      ],
+      "oh": [
+        "अवरक्त किरणों को पराबैंगनी प्रकाश में बदलता है",
+        "लघु-तरंग धूप रोकता है; दीर्घ-तरंग ऊष्मा आने देता है",
+        "लघु-तरंग धूप अंदर आने देता है; दीर्घ-तरंग ऊष्मा रोकता है",
+        "सभी दृश्य PAR किरणों को बाहर परावर्तित करता है"
+      ],
+      "a": 2,
+      "ee": "Glazing (glass/IR-LDPE) is transparent to incoming short-wave solar radiation (400–700 nm PAR) but opaque to outgoing long-wave terrestrial thermal radiation (>3,000 nm), warming the interior.",
+      "eh": "आवरण लघु-तरंग सौर विकिरण (PAR) को भीतर आने देता है किंतु मृदा व पौधों से निकलने वाले दीर्घ-तरंग तापीय विकिरण को बाहर जाने से रोकता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which soil sterilization method is most eco-friendly and widely adopted inside Indian polyhouses during peak May–June summers to control root-knot nematodes (Meloidogyne spp.)?",
+      "qh": "जड़-गांठ सूत्रकृमि (Meloidogyne spp.) के नियंत्रण हेतु भारतीय पॉलीहाउस में मई–जून की भीषण गर्मी में कौन सी मृदा निर्जमीकरण विधि सर्वाधिक पर्यावरण-अनुकूल है?",
+      "oe": [
+        "Applying high-dose methyl bromide gas",
+        "Flooding with concentrated sulphuric acid",
+        "Burning crude kerosene over raised beds",
+        "Soil solarization with transparent polythene"
+      ],
+      "oh": [
+        "अधिक मात्रा में मेथिल ब्रोमाइड गैस डालना",
+        "सांद्र सल्फ्यूरिक अम्ल से क्यारी भरना",
+        "उठी क्यारियों पर कच्चा केरोसिन जलाना",
+        "पारदर्शी पॉलीथीन द्वारा मृदा सौरीकरण"
+      ],
+      "a": 3,
+      "ee": "Moistening beds and covering tightly with 25–50 micron transparent LDPE for 4–6 weeks raises soil temperature to 50–55°C, killing nematodes, fungal propagules, and weed seeds safely; methyl bromide is banned.",
+      "eh": "नम क्यारियों को पारदर्शी पॉलीथीन से 4–6 सप्ताह ढकने (सौरीकरण) से मृदा ताप 50–55°C पहुँचकर सूत्रकृमि व रोगजनक नष्ट कर देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In greenhouse environmental control, 'Fogging' (high-pressure misting with droplets <20 microns) is preferred over coarse overhead sprinklers because fog droplets:",
+      "qh": "ग्रीनहाउस पर्यावरण नियंत्रण में मोटे स्प्रिंकलर की तुलना में 'फॉगिंग' (<20 माइक्रोन बूंदें) को क्यों प्राथमिकता दी जाती है?",
+      "oe": [
+        "Evaporate mid-air without wetting leaf foliage",
+        "Wash away soluble fertilizers from plant roots",
+        "Form thick ice crusts on polyhouse roofs",
+        "Increase leaf wetness to aid fungal spores"
+      ],
+      "oh": [
+        "पत्तियों को गीला किए बिना हवा में वाष्पित हो जाती हैं",
+        "पौधों की जड़ों से घुलनशील उर्वरक बहा देती हैं",
+        "पॉलीहाउस की छत पर मोटी बर्फ परत बनाती हैं",
+        "फफूँद बीजाणुओं हेतु पत्ती नमी बढ़ाती हैं"
+      ],
+      "a": 0,
+      "ee": "High-pressure fogging (<20 µm droplets) cools air and raises humidity rapidly via flash evaporation in mid-air without wetting leaves, minimizing foliar diseases like Botrytis and mildew.",
+      "eh": "फॉगिंग की अति-सूक्ष्म बूंदें पत्तियों को गीला किए बिना हवा में वाष्पित होकर ठंडक व आर्द्रता देती हैं, जिससे फफूँद रोग नहीं बढ़ते।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which combination of structural shape is characteristic of a 'Sawtooth' naturally ventilated polyhouse commonly built in tropical Indian regions?",
+      "qh": "भारत के उष्णकटिबंधीय क्षेत्रों में सामान्यतः बनाए जाने वाले 'सॉटूथ' (Sawtooth) प्राकृतिक संवातन पॉलीहाउस की छत की मुख्य संरचनात्मक विशेषता क्या है?",
+      "oe": [
+        "Completely sealed hemispherical glass dome",
+        "Vertical continuous ridge vents along roof spans",
+        "Underground concrete bunker with LED lamps",
+        "Flat horizontal concrete roof without vents"
+      ],
+      "oh": [
+        "पूर्णतः सीलबंद अर्धगोलाकार काँच गुंबद",
+        "छत स्पैन के साथ ऊर्ध्वाधर सतत रिज वेंट",
+        "LED लैंप वाला भूमिगत कंक्रीट बंकर",
+        "बिना वेंट वाली सपाट क्षैतिज कंक्रीट छत"
+      ],
+      "a": 1,
+      "ee": "Sawtooth polyhouses feature vertical roof openings along each span ridge, allowing rising hot air to escape rapidly by natural buoyancy (stack effect).",
+      "eh": "सॉटूथ पॉलीहाउस की छत पर प्रत्येक स्पैन में ऊर्ध्वाधर रिज वेंट होते हैं, जिनसे गर्म हवा प्राकृतिक रूप से ऊपर से तेजी से बाहर निकलती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In commercial greenhouse rose cultivation (Dutch roses), the specialized pruning technique of 'Bending' weak, blind, or non-commercial stems downward is performed to:",
+      "qh": "व्यावसायिक ग्रीनहाउस गुलाब (डच रोज़) की खेती में कमजोर या अनुपयोगी शाखाओं को नीचे झुकाने ('बेंडिंग') की तकनीक क्यों की जाती है?",
+      "oe": [
+        "Force flowers to open downward toward soil",
+        "Stop all root respiration during summer months",
+        "Maintain photosynthetic canopy (lung) for basal breaks",
+        "Reduce vase life of harvested rose stems"
+      ],
+      "oh": [
+        "फूलों को मिट्टी की ओर नीचे खिलने देने हेतु",
+        "ग्रीष्मकाल में सभी जड़ श्वसन रोकने हेतु",
+        "आधारीय नई शाखाओं हेतु प्रकाश-संश्लेषण छत्र बनाए रखने",
+        "कटे गुलाब डंठलों की वेस लाइफ घटाने हेतु"
+      ],
+      "a": 2,
+      "ee": "Bending non-productive shoots creates a horizontal 'photosynthetic lung' that feeds the root system and stimulates thick, long-stemmed export-grade basal shoots.",
+      "eh": "कमजोर शाखाओं को नीचे झुकाने से वे 'प्रकाश-संश्लेषण फेफड़े' का काम कर जड़ों को पोषण देती हैं और निर्यात-योग्य लंबी मुख्य शाखाएँ निकलती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which inert volcanic mineral expands when heated to ~900°C to form lightweight, white, sterile granules widely mixed with cocopeat (1:1 or 3:1) to improve aeration in plug-tray nurseries?",
+      "qh": "कौन सा अक्रिय ज्वालामुखीय खनिज ~900°C पर गर्म करने से हल्के सफेद रोगाणुमुक्त दानों में फैल जाता है और प्लग-ट्रे नर्सरी में वातन सुधारने हेतु कोकोपीट में मिलाया जाता है?",
+      "oe": [
+        "Dolomite",
+        "Gypsum",
+        "Bentonite",
+        "Perlite"
+      ],
+      "oh": [
+        "डोलोमाइट",
+        "जिप्सम",
+        "बेंटोनाइट",
+        "पर्लाइट"
+      ],
+      "a": 3,
+      "ee": "Perlite (expanded volcanic glass) provides high aeration and drainage with neutral pH (6.5–7.5) and near-zero CEC; Vermiculite (expanded mica) has higher water-holding capacity and CEC.",
+      "eh": "पर्लाइट (फैला हुआ ज्वालामुखीय काँच) कोकोपीट के साथ मिलकर बेहतरीन वातन व जल निकासी देता है, जबकि वर्मीक्यूलाइट जल धारण व CEC बढ़ाता है।"
+    }
+  ]
+}

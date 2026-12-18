@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 30 · Test 30A: N59 Farm Power, Machinery & Statistics Basics | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 30 · Test 30A: N59 Farm Power, Machinery & Statistics Basics", "nA": 20, "nB": 0, "dur": 1200, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "In a 4-stroke cycle diesel tractor engine, how many crankshaft revolutions and piston strokes are required to complete ONE power stroke?", "qh": "4-स्ट्रोक चक्र वाले डीजल ट्रैक्टर इंजन में एक शक्ति स्ट्रोक (Power Stroke) पूरा करने हेतु कितने क्रैंकशाफ्ट चक्कर व पिस्टन स्ट्रोक लगते हैं?", "oe": ["2 revolutions and 4 strokes", "1 revolution and 2 strokes", "4 revolutions and 4 strokes", "2 revolutions and 2 strokes"], "oh": ["2 चक्कर और 4 स्ट्रोक", "1 चक्कर और 2 स्ट्रोक", "4 चक्कर और 4 स्ट्रोक", "2 चक्कर और 2 स्ट्रोक"], "a": 0, "ee": "A 4-stroke engine completes suction, compression, power, and exhaust in 4 piston strokes = 2 crankshaft revolutions (720°), whereas a 2-stroke engine delivers 1 power stroke per revolution (360°).", "eh": "4-स्ट्रोक इंजन में 4 पिस्टन स्ट्रोक (2 क्रैंकशाफ्ट चक्कर, 720°) में एक पावर स्ट्रोक होता है, जबकि 2-स्ट्रोक में हर चक्कर में एक।"}, {"s": "A", "qe": "Which standard firing order is universally adopted in 4-cylinder inline agricultural tractor engines to maintain dynamic balance and reduce vibration?", "qh": "गतिशील संतुलन बनाए रखने और कंपन कम करने हेतु 4-सिलेंडर कृषि ट्रैक्टर इंजनों में कौन सा मानक फायरिंग क्रम अपनाया जाता है?", "oe": ["1 – 2 – 3 – 4", "1 – 3 – 4 – 2", "1 – 4 – 2 – 3", "4 – 3 – 2 – 1"], "oh": ["1 – 2 – 3 – 4", "1 – 3 – 4 – 2", "1 – 4 – 2 – 3", "4 – 3 – 2 – 1"], "a": 1, "ee": "The standard firing order for 4-cylinder inline tractor engines is 1–3–4–2 (or 1–2–4–3), ensuring even 180° firing intervals and balanced crankshaft torque.", "eh": "4-सिलेंडर ट्रैक्टर इंजन का मानक फायरिंग क्रम 1–3–4–2 (या 1–2–4–3) होता है जिससे क्रैंकशाफ्ट पर संतुलित बल लगता है।"}, {"s": "A", "qe": "In tractor power measurement, the ratio of Brake Horsepower (BHP) available at the flywheel to Indicated Horsepower (IHP) developed inside cylinders is:", "qh": "ट्रैक्टर शक्ति मापन में, फ्लाईव्हील पर उपलब्ध ब्रेक अश्वशक्ति (BHP) और सिलेंडर के भीतर उत्पन्न सूचित अश्वशक्ति (IHP) का अनुपात क्या कहलाता है?", "oe": ["Volumetric efficiency", "Thermal efficiency", "Mechanical efficiency", "Tractive efficiency"], "oh": ["आयतनिक दक्षता", "तापीय दक्षता", "यांत्रिक दक्षता", "कर्षण दक्षता"], "a": 2, "ee": "Mechanical efficiency = (BHP / IHP) × 100 (typically 75–85%), accounting for frictional losses inside the engine; standard PTO shaft speeds are 540 rpm and 1000 rpm.", "eh": "यांत्रिक दक्षता = (BHP / IHP) × 100 होती है जो इंजन के भीतर घर्षण हानि को दर्शाती है; मानक PTO गति 540 व 1000 rpm है।"}, {"s": "A", "qe": "In a mouldboard (MB) plough, which component cuts the furrow slice horizontally at the bottom while the curved mouldboard lifts and inverts it?", "qh": "मोल्डबोर्ड (MB) हल में कौन सा भाग कूँड़ की पट्टी को नीचे से क्षैतिज रूप से काटता है, जबकि वक्र मोल्डबोर्ड उसे उठाकर पलटता है?", "oe": ["Coulter", "Landside", "Frog", "Share"], "oh": ["कौल्टर", "लैंडसाइड", "फ्रॉग", "फार"], "a": 3, "ee": "The share cuts the furrow slice horizontally, the mouldboard turns/inverts it, the landside absorbs side thrust, and the frog is the central frame joining all three.", "eh": "फार (Share) मिट्टी की पट्टी को नीचे से काटता है, मोल्डबोर्ड पलटता है, लैंडसाइड पार्श्व दबाव सहता है और फ्रॉग तीनों को जोड़ता है।"}, {"s": "A", "qe": "Under sticky, stony, root-infested, or hard dry soil conditions where a mouldboard plough scours poorly, which primary tillage implement is preferred?", "qh": "चिपचिपी, पथरीली, जड़-युक्त या कठोर शुष्क मिट्टी में जहाँ मोल्डबोर्ड हल ठीक से नहीं चलता, वहाँ कौन सा प्राथमिक जुताई यंत्र उपयुक्त है?", "oe": ["Disc plough", "Cultivator", "Planker leveller", "Peg-tooth harrow"], "oh": ["डिस्क हल", "कल्टीवेटर", "पाटा समतलक", "खूँटीदार हैरो"], "a": 0, "ee": "A disc plough rolls over stones/roots without clogging; its standard disc angle is 42–45° (controls width of cut) and tilt angle is 15–25° (controls penetration).", "eh": "डिस्क हल पत्थरों व जड़ों के ऊपर से बिना फँसे चल जाता है; इसका मानक डिस्क कोण 42–45° और झुकाव कोण 15–25° होता है।"}, {"s": "A", "qe": "Which tractor PTO-driven implement combines primary and secondary tillage in a single pass using revolving L-shaped blades to prepare a fine seedbed?", "qh": "ट्रैक्टर के PTO से चलने वाला कौन सा यंत्र घूमते L-आकार ब्लेडों द्वारा एक ही चक्कर में प्राथमिक व द्वितीयक जुताई कर भुरभुरी क्यारी बनाता है?", "oe": ["Subsoiler", "Rotavator", "Bund former", "Ridge plough"], "oh": ["सबसॉइलर", "रोटावेटर", "मेड़ निर्माता", "रिज हल"], "a": 1, "ee": "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed in 1–2 passes.", "eh": "रोटावेटर (रोटरी टिलर) PTO चालित यंत्र है जो एक ही बार में ढेले तोड़कर फसल अवशेष मिलाता है और बुवाई योग्य क्यारी तैयार करता है।"}, {"s": "A", "qe": "Which seed-metering mechanism is most widely fitted in tractor-drawn seed-cum-fertilizer drills for uniform sowing of wheat and barley?", "qh": "गेहूँ व जौ की एकसमान बुवाई हेतु ट्रैक्टर-चालित सीड-कम-फर्टिलाइजर ड्रिल में सर्वाधिक प्रयुक्त बीज-मापन तंत्र कौन सा है?", "oe": ["Pneumatic vacuum disc", "Inclined plate mechanism", "Fluted roller mechanism", "Centrifugal spinner"], "oh": ["वायवीय वैक्यूम डिस्क", "झुकी हुई प्लेट तंत्र", "फ्लूटेड रोलर तंत्र", "अपकेंद्री स्पिनर"], "a": 2, "ee": "Fluted feed rollers provide accurate, positive metering of free-flowing cereal seeds (wheat, barley, oats) by adjusting the exposed flute length.", "eh": "फ्लूटेड रोलर तंत्र में खाँचों की खुली लंबाई समायोजित करके गेहूँ व जौ जैसे अनाज बीजों की सटीक मात्रा गिराई जाती है।"}, {"s": "A", "qe": "For a moderately asymmetrical (skewed) frequency distribution, Karl Pearson's empirical relationship connecting Mean, Median, and Mode is:", "qh": "मध्यम विषम (Skewed) बारंबारता बंटन के लिए माध्य (Mean), माध्यिका (Median) और बहुलक (Mode) को जोड़ने वाला कार्ल पियर्सन का अनुभवजन्य संबंध है:", "oe": ["Median = 3 Mode − 2 Mean", "Mode = 2 Median − 3 Mean", "Mean = 3 Median − 2 Mode", "Mode = 3 Median − 2 Mean"], "oh": ["माध्यिका = 3 बहुलक − 2 माध्य", "बहुलक = 2 माध्यिका − 3 माध्य", "माध्य = 3 माध्यिका − 2 बहुलक", "बहुलक = 3 माध्यिका − 2 माध्य"], "a": 3, "ee": "In a moderately skewed distribution, Mean − Mode = 3(Mean − Median), which rearranges to Mode = 3 Median − 2 Mean.", "eh": "मध्यम विषम बंटन में माध्य − बहुलक = 3(माध्य − माध्यिका) होता है, जिससे बहुलक = 3 माध्यिका − 2 माध्य प्राप्त होता है।"}, {"s": "A", "qe": "To compare the relative variability of two datasets measured in different units (e.g., plant height in cm vs grain yield in kg/ha), a statistician uses:", "qh": "भिन्न इकाइयों में मापे गए दो आँकड़ों (जैसे पौधे की ऊँचाई सेमी में बनाम उपज किग्रा/हे. में) की सापेक्ष परिवर्तनशीलता की तुलना किससे की जाती है?", "oe": ["Coefficient of Variation (CV)", "Standard Deviation (SD)", "Arithmetic Mean Deviation", "Interquartile Range (IQR)"], "oh": ["विचरण गुणांक (CV)", "मानक विचलन (SD)", "समांतर माध्य विचलन", "अंतर-चतुर्थक परास (IQR)"], "a": 0, "ee": "Coefficient of Variation, CV (%) = (SD / Mean) × 100, is a pure dimensionless percentage allowing valid dispersion comparison across different units or scales.", "eh": "विचरण गुणांक (CV = SD / माध्य × 100) इकाई-रहित प्रतिशत है, जिससे विभिन्न इकाइयों वाले आँकड़ों की सटीक तुलना हो सकती है।"}, {"s": "A", "qe": "In probability theory, which discrete distribution specifically models rare events (e.g., insect counts per trap) and has the unique property that Mean = Variance?", "qh": "प्रायिकता सिद्धांत में कौन सा असतत बंटन दुर्लभ घटनाओं (जैसे प्रति ट्रैप कीट संख्या) को दर्शाता है और जिसमें माध्य = प्रसरण होता है?", "oe": ["Binomial distribution", "Poisson distribution", "Normal distribution", "Student's t-distribution"], "oh": ["द्विपद (Binomial) बंटन", "प्वासों (Poisson) बंटन", "सामान्य (Normal) बंटन", "स्टूडेंट t-बंटन"], "a": 1, "ee": "Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).", "eh": "प्वासों बंटन में माध्य = प्रसरण = λ होता है, जबकि द्विपद (Binomial) बंटन में माध्य हमेशा प्रसरण से बड़ा (np > npq) होता है।"}, {"s": "A", "qe": "Which deep-tillage implement shatters compact subsurface plough-pans at 45–75 cm depth to improve infiltration without inverting the subsoil to the surface?", "qh": "कौन सा गहरी जुताई यंत्र अवमृदा को ऊपर पलटे बिना 45–75 सेमी गहराई की कठोर परत (Hardpan) तोड़कर जल अंतःस्रवण बढ़ाता है?", "oe": ["Offset disc harrow", "Mouldboard plough", "Subsoiler", "Power rotavator"], "oh": ["ऑफसेट डिस्क हैरो", "मोल्डबोर्ड हल", "सबसॉइलर", "पावर रोटावेटर"], "a": 2, "ee": "Subsoilers and chisel ploughs break deep impervious hardpans through vertical shattering without bringing infertile subsoil to the seedbed surface.", "eh": "सबसॉइलर और चिजल हल अनुपजाऊ निचली मिट्टी को ऊपर लाए बिना गहरी कठोर परत को तोड़ देते हैं।"}, {"s": "A", "qe": "When applying pre-emergence soil herbicides uniformly across a field, which sprayer nozzle type is preferred over hollow-cone nozzles to minimize drift?", "qh": "खेत में अंकुरण-पूर्व शाकनाशियों के एकसमान छिड़काव व बहाव (Drift) कम करने हेतु खोखले शंकु नोजल की जगह कौन सा नोजल उपयुक्त है?", "oe": ["Fogging thermal nozzle", "Solid stream nozzle", "Mist blower nozzle", "Flat fan nozzle"], "oh": ["थर्मल फॉगिंग नोजल", "सॉलिड स्ट्रीम नोजल", "मिस्ट ब्लोअर नोजल", "फ्लैट फैन नोजल"], "a": 3, "ee": "Flat fan and flood jet nozzles produce coarser droplets in a uniform fan pattern ideal for herbicides, whereas hollow cone nozzles give fine mist for insecticides/fungicides.", "eh": "फ्लैट फैन और फ्लड जेट नोजल मोटी बूँदों से शाकनाशी का समान छिड़काव करते हैं, जबकि खोखला शंकु नोजल कीटनाशी/कवकनाशी हेतु है।"}, {"s": "A", "qe": "A 2.0 m wide seed drill operates at a forward speed of 5.0 km/h with 80% field efficiency. What is its Effective Field Capacity (EFC)?", "qh": "2.0 मीटर चौड़ी सीड ड्रिल 5.0 किमी/घंटा की गति और 80% क्षेत्र दक्षता पर चलती है। इसकी प्रभावी क्षेत्र क्षमता (EFC) कितनी होगी?", "oe": ["0.80 ha/h", "1.00 ha/h", "1.25 ha/h", "0.40 ha/h"], "oh": ["0.80 हेक्टेयर/घंटा", "1.00 हेक्टेयर/घंटा", "1.25 हेक्टेयर/घंटा", "0.40 हेक्टेयर/घंटा"], "a": 0, "ee": "Theoretical Field Capacity TFC = (W × S) / 10 = (2.0 × 5.0) / 10 = 1.00 ha/h; Effective Field Capacity EFC = TFC × 0.80 = 0.80 ha/h.", "eh": "सैद्धांतिक क्षमता TFC = (2.0 × 5.0) / 10 = 1.00 हे./घं.; प्रभावी क्षमता EFC = 1.00 × 0.80 = 0.80 हेक्टेयर/घंटा।"}, {"s": "A", "qe": "In a standard Normal distribution curve, approximately what percentage of total observations lie within the interval Mean ± 2 Standard Deviations (±2σ)?", "qh": "मानक सामान्य बंटन (Normal Distribution) वक्र में कुल प्रेक्षणों का लगभग कितना प्रतिशत माध्य ± 2 मानक विचलन (±2σ) के भीतर आता है?", "oe": ["68.26%", "95.44%", "99.73%", "50.00%"], "oh": ["68.26%", "95.44%", "99.73%", "50.00%"], "a": 1, "ee": "Normal distribution empirical rule: ±1σ covers 68.26%, ±2σ covers 95.44%, and ±3σ covers 99.73% of observations; skewness = 0 and kurtosis β2 = 3.", "eh": "सामान्य बंटन में ±1σ के भीतर 68.26%, ±2σ में 95.44% और ±3σ के भीतर 99.73% प्रेक्षण आते हैं।"}, {"s": "A", "qe": "To test whether an observed F2 plant breeding progeny ratio (e.g., 290 tall : 110 dwarf) conforms to the expected Mendelian 3:1 ratio, which test is applied?", "qh": "यह जाँचने हेतु कि प्रेक्षित F2 संतति अनुपात (जैसे 290 लंबे : 110 बौने) अपेक्षित मेंडेलियन 3:1 अनुपात के अनुरूप है या नहीं, कौन सा परीक्षण लगता है?", "oe": ["One-way ANOVA F-test", "Student's paired t-test", "Chi-square goodness test", "Tukey's HSD range test"], "oh": ["एक-मार्गीय ANOVA F-टेस्ट", "स्टूडेंट पेयर्ड t-टेस्ट", "काई-स्क्वायर गुडनेस ऑफ फिट टेस्ट", "टकी का HSD रेंज टेस्ट"], "a": 2, "ee": "Karl Pearson's Chi-square (χ²) test evaluates goodness of fit between observed (O) and expected (E) frequencies: χ² = Σ(O − E)² / E.", "eh": "कार्ल पियर्सन का काई-स्क्वायर (χ²) परीक्षण प्रेक्षित और अपेक्षित आवृत्तियों के बीच अनुरूपता (Goodness of Fit) की जाँच करता है।"}, {"s": "A", "qe": "Which parametric test is specifically used to compare two sample means when sample sizes are small (n < 30) and the population standard deviation is unknown?", "qh": "जब प्रतिदर्श आकार छोटा (n < 30) हो और समष्टि का मानक विचलन अज्ञात हो, तो दो प्रतिदर्श माध्यों की तुलना हेतु कौन सा प्राचलिक परीक्षण उपयोग होता है?", "oe": ["Kruskal-Wallis test", "Large-sample Z-test", "Chi-square test", "Student's t-test"], "oh": ["क्रस्कल-वॉलिस टेस्ट", "बृहत्-प्रतिदर्श Z-टेस्ट", "काई-स्क्वायर टेस्ट", "स्टूडेंट t-टेस्ट"], "a": 3, "ee": "Student's t-test (W.S. Gosset, 1908) applies to small samples (n < 30) with unknown population σ; Z-test applies when n >= 30 or σ is known.", "eh": "स्टूडेंट t-टेस्ट (डब्ल्यू.एस. गोसेट) छोटे प्रतिदर्श (n < 30) व अज्ञात σ के लिए है, जबकि Z-टेस्ट बड़े प्रतिदर्श (n >= 30) के लिए है।"}, {"s": "A", "qe": "In Fisher's Analysis of Variance (ANOVA), the F-statistic computed to test simultaneous equality of three or more treatment means is defined as:", "qh": "फिशर के प्रसरण विश्लेषण (ANOVA) में तीन या अधिक उपचार माध्यों की एक साथ समानता जाँचने हेतु परिकलित F-सांख्यिकी किसके बराबर होती है?", "oe": ["Treatment Mean Square / Error Mean Square", "Error Mean Square / Treatment Mean Square", "Total Sum of Squares / Replication df", "Treatment Sum of Squares / Total Mean"], "oh": ["उपचार माध्य वर्ग / त्रुटि माध्य वर्ग", "त्रुटि माध्य वर्ग / उपचार माध्य वर्ग", "कुल वर्ग योग / पुनरावृत्ति df", "उपचार वर्ग योग / कुल माध्य"], "a": 0, "ee": "F-ratio = Treatment Mean Square (MST) / Error Mean Square (MSE); if F_calculated exceeds F_table, at least one treatment mean differs significantly.", "eh": "F-अनुपात = उपचार माध्य वर्ग (MST) / त्रुटि माध्य वर्ग (MSE) होता है; F मान सारणी मान से अधिक होने पर उपचार सार्थक माने जाते हैं।"}, {"s": "A", "qe": "Which experimental design utilizes ONLY Replication and Randomization—omitting Local Control—and is therefore restricted to homogeneous lab or pot studies?", "qh": "कौन सा प्रयोगात्मक अभिकल्प स्थानीय नियंत्रण (Local Control) को छोड़कर केवल पुनरावृत्ति व यादृच्छिकीकरण का उपयोग करता है और समरूप प्रयोगशाला/गमला प्रयोगों तक सीमित है?", "oe": ["Randomized Complete Block Design", "Completely Randomized Design", "Latin Square Experimental Design", "Split-Plot Experimental Design"], "oh": ["यादृच्छिक ब्लॉक अभिकल्प (RBD)", "पूर्णतः यादृच्छिक अभिकल्प (CRD)", "लैटिन वर्ग अभिकल्प (LSD)", "स्प्लिट-प्लॉट अभिकल्प (SPD)"], "a": 1, "ee": "CRD omits local control (blocking), maximizing error degrees of freedom when experimental units are completely uniform; RBD adds 1-way blocking.", "eh": "CRD में स्थानीय नियंत्रण नहीं होता, अतः यह केवल पूर्णतः समरूप प्रयोगशाला या गमला प्रयोगों में ही उपयुक्त होता है।"}, {"s": "A", "qe": "When an agricultural field exhibits fertility gradients in TWO perpendicular directions simultaneously, which experimental design controls both gradients?", "qh": "जब किसी कृषि खेत में एक साथ दो लंबवत दिशाओं में उर्वरता प्रवणता (Fertility Gradient) मौजूद हो, तो कौन सा अभिकल्प दोनों को नियंत्रित करता है?", "oe": ["Completely Randomized Design", "Randomized Block Design (RBD)", "Latin Square Design (LSD)", "Augmented Block Design"], "oh": ["पूर्णतः यादृच्छिक अभिकल्प", "यादृच्छिक ब्लॉक अभिकल्प (RBD)", "लैटिन वर्ग अभिकल्प (LSD)", "ऑगमेंटेड ब्लॉक अभिकल्प"], "a": 2, "ee": "Latin Square Design (LSD) uses two-way local control (rows and columns), requiring number of rows = columns = treatments (practically ideal for 5 to 12 treatments).", "eh": "लैटिन वर्ग अभिकल्प (LSD) पंक्तियों व स्तंभों द्वारा द्वि-दिशात्मक स्थानीय नियंत्रण करता है (पंक्ति = स्तंभ = उपचार, आदर्श 5–12 उपचार)।"}, {"s": "A", "qe": "In a Split-Plot Design comparing irrigation schedules (main-plot) and crop varieties (sub-plot), which effects are estimated with GREATER statistical precision?", "qh": "सिंचाई (मुख्य-खंड) और फसल किस्मों (उप-खंड) की तुलना करने वाले स्प्लिट-प्लॉट अभिकल्प में किन प्रभावों का आकलन अधिक सांख्यिकीय परिशुद्धता से होता है?", "oe": ["Grand mean effects only", "Main-plot factor effects only", "Replication block effects only", "Sub-plot and interaction effects"], "oh": ["केवल महा-माध्य प्रभाव", "केवल मुख्य-खंड कारक प्रभाव", "केवल पुनरावृत्ति ब्लॉक प्रभाव", "उप-खंड और अंतःक्रिया प्रभाव"], "a": 3, "ee": "In Split-Plot Design, sub-plot treatments and Main × Sub interactions are tested against a smaller Error (b) with higher df, giving higher precision than main-plot factors.", "eh": "स्प्लिट-प्लॉट में उप-खंड और मुख्य × उप अंतःक्रिया का परीक्षण छोटी त्रुटि (Error b) से होता है, अतः इनकी परिशुद्धता अधिक होती है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

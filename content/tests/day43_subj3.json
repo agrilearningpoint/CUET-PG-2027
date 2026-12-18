@@ -1,0 +1,641 @@
+{
+  "slug": "day43_subj3",
+  "title": "Day 43 · Subject Grand Test — Complete Soil Science & Ag Chemistry",
+  "day": 43,
+  "phase": "Phase 3: Subject-Wise Tests",
+  "note_id": "N19-N26",
+  "duration_seconds": 1800,
+  "contents_summary": "Complete Soil Science & Ag Chemistry Subject Grand Test (30 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "A soil sample has an exchangeable Na+ content of 4.5 cmol(+)/kg and a total Cation Exchange Capacity (CEC) of 25.0 cmol(+)/kg. Its Exchangeable Sodium Percentage (ESP) is:",
+      "qh": "किसी मृदा नमूने में विनिमेय Na+ की मात्रा 4.5 cmol(+)/kg और कुल धनायन विनिमय क्षमता (CEC) 25.0 cmol(+)/kg है। इसका विनिमेय सोडियम प्रतिशत (ESP) क्या होगा?",
+      "oe": [
+        "18 percent",
+        "15 percent",
+        "12 percent",
+        "22 percent"
+      ],
+      "oh": [
+        "18 प्रतिशत",
+        "15 प्रतिशत",
+        "12 प्रतिशत",
+        "22 प्रतिशत"
+      ],
+      "a": 0,
+      "ee": "ESP = (Exchangeable Na+ / CEC) × 100 = (4.5 / 25.0) × 100 = 18%, exceeding the 15% sodicity threshold.",
+      "eh": "ESP = (4.5 / 25.0) × 100 = 18%, जो 15% की क्षारीयता सीमा से अधिक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the Lyotropic Series governing the relative strength of cation adsorption onto negatively charged clay colloids, which descending order is strictly correct?",
+      "qh": "ऋणावेशित क्ले कोलाइड्स पर धनायनों के अधिशोषण की सापेक्ष शक्ति दर्शाने वाली लायोट्रॉपिक श्रेणी का सही अवरोही क्रम कौन सा है?",
+      "oe": [
+        "Na+ > K+ > Mg2+ > Ca2+ > Al3+",
+        "Al3+ > Ca2+ > Mg2+ > K+ > Na+",
+        "Ca2+ > Al3+ > Na+ > K+ > Mg2+",
+        "K+ > Na+ > Ca2+ > Mg2+ > Al3+"
+      ],
+      "oh": [
+        "Na+ > K+ > Mg2+ > Ca2+ > Al3+",
+        "Al3+ > Ca2+ > Mg2+ > K+ > Na+",
+        "Ca2+ > Al3+ > Na+ > K+ > Mg2+",
+        "K+ > Na+ > Ca2+ > Mg2+ > Al3+"
+      ],
+      "a": 1,
+      "ee": "Higher valence and smaller hydrated radius increase adsorption strength: Al3+ > H+ > Ca2+ > Mg2+ > K+ = NH4+ > Na+.",
+      "eh": "अधिक संयोजकता और छोटे जलयोजित आकार के कारण अधिशोषण शक्ति का क्रम Al3+ > Ca2+ > Mg2+ > K+ > Na+ होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which micronutrient is the ONLY essential element whose plant availability INCREASES as soil pH rises from acidic (5.0) to alkaline (8.0)?",
+      "qh": "कौन सा सूक्ष्म पोषक तत्व एकमात्र ऐसा आवश्यक तत्व है जिसकी पादप प्राप्यता मृदा pH के अम्लीय (5.0) से क्षारीय (8.0) होने पर बढ़ती है?",
+      "oe": [
+        "Zinc",
+        "Iron",
+        "Molybdenum",
+        "Manganese"
+      ],
+      "oh": [
+        "जस्ता (जिंक)",
+        "लोहा (आयरन)",
+        "मोलिब्डेनम",
+        "मैंगनीज"
+      ],
+      "a": 2,
+      "ee": "Mo exists as the molybdate anion (MoO4^2-) which is fixed by Fe/Al oxides in acid soils and released at higher pH; Fe, Zn, Mn, Cu all decrease in availability as pH rises.",
+      "eh": "मोलिब्डेनम (MoO4^2-) एकमात्र सूक्ष्म तत्व है जिसकी प्राप्यता pH बढ़ने (चूना डालने) पर बढ़ती है, जबकि Fe, Zn, Mn, Cu की घटती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In calculating the weight of one hectare-furrow slice (15 cm depth) of a normal arable soil (BD = 1.48 g/cm³), the standard accepted weight used in soil chemistry is:",
+      "qh": "सामान्य कृषि मृदा की एक हेक्टेयर-कूड़ परत (15 सेमी गहराई, BD ≈ 1.48 ग्राम/सेमी³) का मृदा रसायन में मान्य मानक भार कितना होता है?",
+      "oe": [
+        "1.0 × 10^6 kg",
+        "1.50 × 10^5 kg",
+        "4.50 × 10^6 kg",
+        "2.24 × 10^6 kg"
+      ],
+      "oh": [
+        "1.0 × 10^6 किग्रा",
+        "1.50 × 10^5 किग्रा",
+        "4.50 × 10^6 किग्रा",
+        "2.24 × 10^6 किग्रा"
+      ],
+      "a": 3,
+      "ee": "1 hectare furrow slice (10,000 m² × 0.15 m = 1,500 m³) weighs approximately 2.24 × 10^6 kg (2.24 million kg, or 2 million lbs/acre).",
+      "eh": "1 हेक्टेयर-कूड़ परत (15 सेमी गहराई) का मानक भार 2.24 × 10^6 किग्रा (22.4 लाख किग्रा) माना जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the nutrient uptake mechanism of roots, which process delivers >90% of mobile Nitrate (NO3-) and Sulphate (SO4^2-) ions to the root surface along with transpiration water?",
+      "qh": "जड़ों द्वारा पोषक तत्व अवशोषण में कौन सी प्रक्रिया वाष्पोत्सर्जन जल के साथ 90% से अधिक गतिशील नाइट्रेट (NO3-) व सल्फेट आयनों को जड़ सतह तक पहुँचाती है?",
+      "oe": [
+        "Mass flow",
+        "Diffusion",
+        "Root interception",
+        "Active efflux"
+      ],
+      "oh": [
+        "द्रव्यमान प्रवाह (मास फ्लो)",
+        "विसरण (डिफ्यूजन)",
+        "जड़ अवरोधन",
+        "सक्रिय बहिःस्राव"
+      ],
+      "a": 0,
+      "ee": "Mass flow delivers NO3-, SO4^2-, Ca2+, Mg2+; Diffusion delivers immobile P (H2PO4-) and K+ along concentration gradients; Root interception accounts for <5%.",
+      "eh": "द्रव्यमान प्रवाह (Mass flow) द्वारा NO3-, SO4^2-, Ca2+ तथा विसरण (Diffusion) द्वारा अचल फॉस्फोरस व पोटैशियम जड़ों तक पहुँचते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which clay mineral possesses a 1:1 crystal lattice structure with strong hydrogen bonding between adjacent layers, resulting in zero swelling and a low CEC of 3–15 cmol(+)/kg?",
+      "qh": "किस क्ले खनिज में आसन्न परतों के बीच प्रबल हाइड्रोजन बंध के साथ 1:1 क्रिस्टल संरचना होती है, जिससे यह बिल्कुल नहीं फूलता और CEC कम (3–15) होती है?",
+      "oe": [
+        "Montmorillonite",
+        "Kaolinite",
+        "Vermiculite",
+        "Illite"
+      ],
+      "oh": [
+        "मॉन्टमोरिलोनाइट",
+        "काओलिनाइट",
+        "वर्मिक्युलाइट",
+        "इलाइट"
+      ],
+      "a": 1,
+      "ee": "Kaolinite (1:1 non-expanding) dominates weathered Red and Laterite soils; Vermiculite (2:1 limited expanding) has the highest mineral CEC (100–150 cmol/kg).",
+      "eh": "काओलिनाइट 1:1 न फैलने वाला खनिज है जिसमें हाइड्रोजन बंध होते हैं और यह लाल व लैटेराइट मृदाओं में प्रमुखता से मिलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Indian soil fertility rating (Muhr et al.), a soil testing 18 kg P2O5/ha (or 8 kg P/ha) by Olsen's method is categorized into which fertility class?",
+      "qh": "भारतीय मृदा उर्वरता वर्गीकरण में ओल्सन विधि से 18 किग्रा P2O5/हेक्टेयर (या 8 किग्रा P/हेक्टेयर) मान वाली मृदा किस उर्वरता श्रेणी में आती है?",
+      "oe": [
+        "High fertility",
+        "Medium fertility",
+        "Low fertility",
+        "Excessive fertility"
+      ],
+      "oh": [
+        "उच्च उर्वरता",
+        "मध्यम उर्वरता",
+        "निम्न उर्वरता",
+        "अत्यधिक उर्वरता"
+      ],
+      "a": 2,
+      "ee": "Olsen P (elemental P): Low <10 kg/ha, Medium 10–25 kg/ha, High >25 kg/ha (in P2O5: Low <22.5, Medium 22.5–56, High >56 kg/ha).",
+      "eh": "ओल्सन प्राप्य P (<10 किग्रा P/हेक्टेयर या <22.5 किग्रा P2O5/हेक्टेयर) 'निम्न' उर्वरता श्रेणी में आता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which soil order in USDA Soil Taxonomy represents organic soils (peat and muck) containing >20–30% organic matter to a depth of at least 40 cm?",
+      "qh": "USDA मृदा वर्गीकरण में कौन सा मृदा गण कम से कम 40 सेमी गहराई तक >20–30% जैविक पदार्थ वाली कार्बनिक मृदाओं (पीट व मक) को दर्शाता है?",
+      "oe": [
+        "Mollisols",
+        "Oxisols",
+        "Spodosols",
+        "Histosols"
+      ],
+      "oh": [
+        "मोलिसोल",
+        "ऑक्सिसोल",
+        "स्पोडोसोल",
+        "हिस्टोसोल"
+      ],
+      "a": 3,
+      "ee": "Histosols = organic soils; Oxisols = highly weathered tropical soils; Spodosols = acidic forest podzols; Mollisols = fertile dark prairie grassland soils.",
+      "eh": "हिस्टोसोल जैविक मृदाएँ (पीट/मक), ऑक्सिसोल अत्यधिक अपक्षयित उष्णकटिबंधीय मृदाएँ और मोलिसोल उपजाऊ घासभूमि मृदाएँ हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "When Urea [CO(NH2)2] is broadcast onto a moist calcareous soil surface (pH > 8.0) under warm dry winds without incorporation, major nitrogen loss occurs rapidly via:",
+      "qh": "जब यूरिया को गर्म शुष्क हवाओं में नम चूनायुक्त क्षारीय मृदा (pH > 8.0) की सतह पर बिना मिलाए छिड़का जाता है, तो नाइट्रोजन की भारी हानि किस प्रक्रिया से होती है?",
+      "oe": [
+        "Ammonia volatilization",
+        "Anaerobic denitrification",
+        "Nitrate leaching",
+        "Clay fixation"
+      ],
+      "oh": [
+        "अमोनिया वाष्पीकरण",
+        "अवायवीय विनाइट्रीकरण",
+        "नाइट्रेट निक्षालन",
+        "क्ले स्थिरीकरण"
+      ],
+      "a": 0,
+      "ee": "Urease hydrolyzes urea to (NH4)2CO3, raising micro-site pH; in alkaline calcareous soils, NH4+ converts to NH3 gas and escapes via volatilization.",
+      "eh": "यूरिएज द्वारा जल-अपघटन के बाद क्षारीय चूनायुक्त मृदा की सतह से NH4+ अमोनिया गैस (NH3) बनकर वाष्पीकृत हो जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which slow-release / nano-scale nitrogen product launched by IFFCO in 2021 is applied as a foliar spray (2–4 mL/L) at active tillering and pre-flowering to cut conventional urea usage?",
+      "qh": "IFFCO द्वारा 2021 में लॉन्च किया गया कौन सा नैनो-स्तरीय नाइट्रोजन उत्पाद सक्रिय कल्ले व पुष्पन-पूर्व पर्णीय छिड़काव (2–4 मिली/लीटर) से पारंपरिक यूरिया खपत घटाता है?",
+      "oe": [
+        "Urea Super Granule",
+        "Nano Urea Liquid",
+        "Sulphur Coated Urea",
+        "Isobutylidene Diurea"
+      ],
+      "oh": [
+        "यूरिया सुपर ग्रेन्यूल",
+        "नैनो यूरिया लिक्विड",
+        "सल्फर लेपित यूरिया",
+        "आइसोब्यूटिलीडील डाइयूरिया"
+      ],
+      "a": 1,
+      "ee": "IFFCO Nano Urea (Liquid) contains 4% nanoscale nitrogen particles (20–50 nm) designed for stomatal foliar uptake to supplement basal soil N.",
+      "eh": "IFFCO नैनो यूरिया लिक्विड में 20–50 नैनोमीटर आकार के 4% नाइट्रोजन कण होते हैं जो पत्तियों के रंध्रों से अवशोषित होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the 'Cation Exchange Capacity' comparison of soil colloids, which natural soil constituent exhibits the HIGHEST CEC (150–300 cmol(+)/kg)?",
+      "qh": "मृदा कोलाइड्स की धनायन विनिमय क्षमता (CEC) की तुलना में किस प्राकृतिक मृदा घटक की CEC सर्वाधिक (150–300 cmol(+)/kg) होती है?",
+      "oe": [
+        "Illite",
+        "Montmorillonite",
+        "Humus",
+        "Kaolinite"
+      ],
+      "oh": [
+        "इलाइट",
+        "मॉन्टमोरिलोनाइट",
+        "ह्यूमस",
+        "काओलिनाइट"
+      ],
+      "a": 2,
+      "ee": "CEC ranking: Humus (150–300) > Vermiculite (100–150) > Montmorillonite (80–120) > Illite/Chlorite (15–40) > Kaolinite (3–15 cmol(+)/kg).",
+      "eh": "CEC क्रम: ह्यूमस (150–300) > वर्मिक्युलाइट (100–150) > मॉन्टमोरिलोनाइट (80–120) > इलाइट (15–40) > काओलिनाइट (3–15)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which micronutrient deficiency in maize produces broad white-to-yellow bands on either side of the midrib in young emerging leaves, known as 'White Bud of Maize'?",
+      "qh": "मक्का की नई निकलती पत्तियों की मध्यशिरा के दोनों ओर चौड़ी सफेद-पीली पट्टियाँ ('मक्का की सफेद कली') किस सूक्ष्म पोषक तत्व की कमी से बनती हैं?",
+      "oe": [
+        "Copper",
+        "Iron",
+        "Boron",
+        "Zinc"
+      ],
+      "oh": [
+        "ताँबा (कॉपर)",
+        "लोहा (आयरन)",
+        "बोरॉन",
+        "जस्ता (जिंक)"
+      ],
+      "a": 3,
+      "ee": "Zinc deficiency causes White Bud of Maize, Khaira of Rice, Little Leaf of Citrus/Cotton, and Rosette of Apple because Zn is needed for tryptophan/auxin (IAA) synthesis.",
+      "eh": "जिंक की कमी से मक्का में व्हाइट बड, धान में खैरा तथा नींबू में लिटिल लीफ विकार होता है क्योंकि Zn ऑक्सिन संश्लेषण हेतु आवश्यक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Rock Phosphate is an insoluble tricalcium phosphate fertilizer (20–30% P2O5) that gives satisfactory crop response ONLY when applied directly to:",
+      "qh": "रॉक फॉस्फेट एक अघुलनशील ट्राइकैल्शियम फॉस्फेट उर्वरक (20–30% P2O5) है जो केवल किस प्रकार की मृदा में सीधे प्रयोग करने पर संतोषजनक परिणाम देता है?",
+      "oe": [
+        "Strongly acid soils",
+        "Calcareous alkaline soils",
+        "Coastal saline soils",
+        "Sodic black soils"
+      ],
+      "oh": [
+        "अत्यधिक अम्लीय मृदा",
+        "चूनायुक्त क्षारीय मृदा",
+        "तटीय लवणीय मृदा",
+        "क्षारीय काली मृदा"
+      ],
+      "a": 0,
+      "ee": "Acidic soils (pH < 5.5) gradually dissolve tricalcium phosphate in rock phosphate into plant-available H2PO4-; in neutral/alkaline soils it remains insoluble.",
+      "eh": "अम्लीय मृदाओं (pH < 5.5) में अम्लता के कारण रॉक फॉस्फेट धीरे-धीरे घुलकर प्राप्य हो जाता है, जबकि क्षारीय मृदा में यह अघुलनशील रहता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the 'Mitscherlich Law of Diminishing Returns' applied to fertilizer response, each successive equal increment of a limiting nutrient produces:",
+      "qh": "उर्वरक प्रतिक्रिया पर लागू मित्शरलिक के 'ह्रासमान प्रतिफल नियम' के अनुसार सीमित पोषक तत्व की प्रत्येक क्रमिक समान वृद्धि से उपज में वृद्धि:",
+      "oe": [
+        "Identical linear gains",
+        "Progressively smaller gains",
+        "Exponentially higher gains",
+        "Immediate yield decline"
+      ],
+      "oh": [
+        "एकसमान रेखीय रहती है",
+        "क्रमशः कम होती जाती है",
+        "चरघातांकी रूप से बढ़ती है",
+        "तुरंत उपज घटाती है"
+      ],
+      "a": 1,
+      "ee": "Mitscherlich's law (dy/dx = c(A − y)) states that yield increases are proportional to the decrement from maximum yield (A), yielding diminishing marginal returns.",
+      "eh": "मित्शरलिक नियम के अनुसार प्रत्येक अतिरिक्त उर्वरक इकाई से मिलने वाली उपज वृद्धि क्रमशः घटती जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which diagnostic term describes the phenomenon where adding excessive phosphorus fertilizer induces severe Zinc deficiency in crops grown on calcareous soils?",
+      "qh": "चूनायुक्त मृदाओं में अत्यधिक फॉस्फोरस उर्वरक डालने से फसलों में गंभीर जिंक की कमी उत्पन्न होने की घटना को पोषक तत्व अन्योन्यक्रिया में क्या कहते हैं?",
+      "oe": [
+        "Amensalism",
+        "Synergism",
+        "Antagonism",
+        "Chelation"
+      ],
+      "oh": [
+        "असहभोजिता",
+        "सहक्रिया (सिनर्जिज़्म)",
+        "विरोध (एंटागोनिज़्म)",
+        "कीलेशन"
+      ],
+      "a": 2,
+      "ee": "Antagonism occurs when excess of one nutrient inhibits uptake/translocation of another (e.g., high P induces Zn/Fe deficiency; high K induces Mg deficiency).",
+      "eh": "जब एक पोषक तत्व की अधिकता दूसरे तत्व के अवशोषण को अवरुद्ध करे (जैसे P से Zn की कमी), तो उसे विरोध (Antagonism) कहते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The 'pH' of a soil suspension is defined as the negative base-10 logarithm of H+ ion activity. A drop in soil pH from 6.5 to 4.5 represents an increase in acidity by:",
+      "qh": "मृदा pH हाइड्रोजन आयन सक्रियता का ऋणात्मक लघुगणक है। मृदा pH का 6.5 से घटकर 4.5 हो जाना अम्लता में कितने गुना वृद्धि को दर्शाता है?",
+      "oe": [
+        "2 times",
+        "20 times",
+        "1000 times",
+        "100 times"
+      ],
+      "oh": [
+        "2 गुना",
+        "20 गुना",
+        "1000 गुना",
+        "100 गुना"
+      ],
+      "a": 3,
+      "ee": "Because pH is logarithmic (base 10), each 1-unit drop increases [H+] 10-fold; a 2-unit drop (6.5 -> 4.5) increases acidity 10^2 = 100 times.",
+      "eh": "pH पैमाना लघुगणकीय होने से 2 इकाई की गिरावट (6.5 से 4.5) अम्लता में 10² = 100 गुना वृद्धि दर्शाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which specialized potassium-bearing primary mineral in alluvial soils of the Indo-Gangetic Plains weathers to Illite and naturally supplies high reserves of non-exchangeable K?",
+      "qh": "सिंधु-गंगा मैदानों की जलोढ़ मृदाओं में कौन सा पोटैशियम-युक्त प्राथमिक खनिज अपक्षयित होकर इलाइट बनाता है और प्राकृतिक रूप से उच्च पोटैशियम भंडार देता है?",
+      "oe": [
+        "Muscovite mica",
+        "Olivine mineral",
+        "Calcite mineral",
+        "Dolomite mineral"
+      ],
+      "oh": [
+        "मस्कोवाइट अभ्रक",
+        "ओलिवाइन खनिज",
+        "कैल्साइट खनिज",
+        "डोलोमाइट खनिज"
+      ],
+      "a": 0,
+      "ee": "Micas (muscovite and biotite) and orthoclase feldspar are the primary K-bearing minerals; micas weather directly into 2:1 illite (hydrous mica).",
+      "eh": "मस्कोवाइट व बायोटाइट अभ्रक (Mica) तथा ऑर्थोक्लेज़ फेल्डस्पार जलोढ़ मृदाओं में पोटैशियम के मुख्य खनिज स्रोत हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the 'Integrated Nutrient Management (INM)' framework, combining 75% recommended NPK with 25% N through FYM or green manure primarily improves long-term soil health by:",
+      "qh": "एकीकृत पोषक तत्व प्रबंधन (INM) में 75% रासायनिक NPK के साथ 25% N गोबर खाद/हरी खाद से देने पर दीर्घकालिक मृदा स्वास्थ्य मुख्यतः कैसे सुधरता है?",
+      "oe": [
+        "Raising soil bulk density",
+        "Building soil organic carbon",
+        "Eliminating earthworms",
+        "Reducing cation capacity"
+      ],
+      "oh": [
+        "मृदा स्थूल घनत्व बढ़ाकर",
+        "मृदा जैविक कार्बन बढ़ाकर",
+        "केंचुओं को समाप्त करके",
+        "धनायन क्षमता घटाकर"
+      ],
+      "a": 1,
+      "ee": "INM sustains soil organic carbon (SOC), improves aggregate stability, lowers bulk density, boosts microbial biomass, and supplies secondary/micronutrients alongside NPK.",
+      "eh": "INM से मृदा जैविक कार्बन (SOC), सूक्ष्मजीवी सक्रियता, जल धारण क्षमता और सूक्ष्म पोषक तत्वों की दीर्घकालिक उपलब्धता बढ़ती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which gas accounts for the highest percentage of soil air by volume (~79%), remaining nearly identical to atmospheric air while CO2 rises 8–10 fold in soil air?",
+      "qh": "मृदा वायु में आयतन के अनुसार कौन सी गैस सर्वाधिक (~79%) होती है जो वायुमंडलीय वायु के लगभग समान रहती है, जबकि CO2 8–10 गुना बढ़ जाती है?",
+      "oe": [
+        "Carbon dioxide",
+        "Oxygen (O2)",
+        "Nitrogen (N2)",
+        "Methane (CH4)"
+      ],
+      "oh": [
+        "कार्बन डाइऑक्साइड",
+        "ऑक्सीजन (O2)",
+        "नाइट्रोजन (N2)",
+        "मीथेन (CH4)"
+      ],
+      "a": 2,
+      "ee": "Soil air contains ~79% N2, ~20.3% O2, and ~0.25–0.30% CO2 (nearly 8–10 times higher than atmospheric 0.03–0.04% CO2 due to root and microbial respiration).",
+      "eh": "मृदा वायु में नाइट्रोजन ~79% स्थिर रहती है, जबकि जड़ व सूक्ष्मजीवी श्वसन के कारण CO2 (~0.25–0.3%) वायुमंडल से 8–10 गुना अधिक होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which iron-oxide mineral imparts the characteristic bright RED colour to well-drained tropical Red Soils (Alfisols) of peninsular India?",
+      "qh": "प्रायद्वीपीय भारत की अच्छी जल-निकास वाली उष्णकटिबंधीय लाल मृदाओं (एल्फिसोल) को विशिष्ट चमकीला लाल रंग किस लौह-ऑक्साइड खनिज से मिलता है?",
+      "oe": [
+        "Magnetite (Fe3O4)",
+        "Goethite (FeOOH)",
+        "Pyrite (FeS2)",
+        "Haematite (Fe2O3)"
+      ],
+      "oh": [
+        "मैग्नेटाइट (Fe3O4)",
+        "गोएथाइट (FeOOH)",
+        "पाइराइट (FeS2)",
+        "हेमेटाइट (Fe2O3)"
+      ],
+      "a": 3,
+      "ee": "Unhydrated Haematite (Fe2O3) gives bright red colour in well-drained warm soils; hydrated Goethite (FeOOH) imparts yellow-brown colour under moister conditions.",
+      "eh": "निर्जल हेमेटाइट (Fe2O3) लाल रंग तथा जलयोजित गोएथाइट (FeOOH) पीला-भूरा रंग प्रदान करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the 'Soil Moisture Characteristic Curve' (pF curve), why does a soil hold MORE water at the same matric suction during drying (desorption) than during wetting (sorption)?",
+      "qh": "मृदा नमी अभिलक्षण वक्र (pF वक्र) में एक ही मैट्रिक तनाव पर गीला होने (अवशोषण) की तुलना में सूखने (विशोषण) के समय मृदा अधिक जल क्यों धारण करती है?",
+      "oe": [
+        "Hysteresis effect",
+        "Osmotic effect",
+        "Flocculation effect",
+        "Capillary rise"
+      ],
+      "oh": [
+        "हिस्टैरिसीस प्रभाव",
+        "परासरण प्रभाव",
+        "ऊर्णन प्रभाव",
+        "केशिकीय आरोहण"
+      ],
+      "a": 0,
+      "ee": "Hysteresis arises from the ink-bottle effect of non-uniform pore necks, contact-angle differences, and entrapped air during rewetting.",
+      "eh": "हिस्टैरिसीस (शैथिल्य) प्रभाव असमान रंध्र आकार (इंक-बॉटल प्रभाव) व फंसी हुई वायु के कारण उत्पन्न होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which specific soil enzyme activity is widely used as a universal biochemical indicator of total viable microbial metabolic activity in agricultural soils?",
+      "qh": "कृषि मृदाओं में कुल जीवित सूक्ष्मजीवी चयापचय सक्रियता के सार्वभौम जैव-रासायनिक सूचक के रूप में किस मृदा एंजाइम की सक्रियता मापी जाती है?",
+      "oe": [
+        "Cellulase",
+        "Dehydrogenase",
+        "Invertase",
+        "Amylase"
+      ],
+      "oh": [
+        "सेल्यूलेज़",
+        "डिहाइड्रोजनेज",
+        "इन्वर्टेज़",
+        "एमाइलेज़"
+      ],
+      "a": 1,
+      "ee": "Dehydrogenase exists only inside intact living microbial cells (no extracellular accumulation), making it the most reliable index of overall soil microbial activity.",
+      "eh": "डिहाइड्रोजनेज केवल जीवित सूक्ष्मजीवी कोशिकाओं के भीतर सक्रिय होता है, अतः यह समग्र मृदा जैविक सक्रियता का सर्वोत्तम सूचक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the classification of water-soluble fertilizers used in drip fertigation, which fertilizer supplies BOTH nitrogen (13%) and potassium (45% K2O) with zero chloride?",
+      "qh": "टपक फर्टिगेशन में प्रयुक्त जल-घुलनशील उर्वरकों में कौन सा उर्वरक बिना क्लोराइड के नाइट्रोजन (13%) और पोटैशियम (45% K2O) दोनों की आपूर्ति करता है?",
+      "oe": [
+        "Urea Phosphate",
+        "Mono Ammonium Phosphate",
+        "Potassium Nitrate",
+        "Calcium Nitrate"
+      ],
+      "oh": [
+        "यूरिया फॉस्फेट",
+        "मोनो अमोनियम फॉस्फेट",
+        "पोटैशियम नाइट्रेट",
+        "कैल्शियम नाइट्रेट"
+      ],
+      "a": 2,
+      "ee": "Potassium Nitrate (13-0-45) is 100% water-soluble and chloride-free; MAP is 12-61-0; MKP is 0-52-34; Calcium nitrate is 15.5% N + 18.8% Ca.",
+      "eh": "पोटैशियम नाइट्रेट (13-0-45) क्लोराइड-रहित जल-घुलनशील उर्वरक है जो फर्टिगेशन में N और K दोनों देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which physical method of estimating soil moisture content in situ relies on fast neutrons emitted from a radioactive Americium-Beryllium source slowed down by hydrogen nuclei?",
+      "qh": "खेत में स्व-स्थाने मृदा नमी मापने की कौन सी विधि रेडियोधर्मी अमेरिशियम-बेरिलियम स्रोत से निकले तीव्र न्यूट्रॉन के हाइड्रोजन नाभिक से धीमे होने पर आधारित है?",
+      "oe": [
+        "Time domain reflectometer",
+        "Gypsum resistance block",
+        "Pressure plate apparatus",
+        "Neutron moisture meter"
+      ],
+      "oh": [
+        "टाइम डोमेन रिफ्लेक्टोमीटर",
+        "जिप्सम प्रतिरोध ब्लॉक",
+        "प्रेशर प्लेट उपकरण",
+        "न्यूट्रॉन नमी मापी"
+      ],
+      "a": 3,
+      "ee": "Neutron moisture probe measures volumetric water content by counting thermalized (slow) neutrons scattered by H atoms in soil water.",
+      "eh": "न्यूट्रॉन नमी मापी मृदा जल के हाइड्रोजन परमाणुओं द्वारा धीमे किए गए न्यूट्रॉनों की गिनती से आयतनिक नमी मापता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "When soil organic matter decomposes in a compost pit using the 'Indore Method' developed by Sir Albert Howard, the decomposition process is predominantly:",
+      "qh": "सर अल्बर्ट हॉवर्ड द्वारा विकसित 'इंदौर विधि' से कम्पोस्ट गड्ढे में जैविक पदार्थ का अपघटन मुख्यतः किस प्रकार का होता है?",
+      "oe": [
+        "Aerobic with turnings",
+        "Strictly anaerobic sealed",
+        "Vermicasting by worms",
+        "Chemical acid digestion"
+      ],
+      "oh": [
+        "पलटाई सहित वायवीय",
+        "पूर्णतः अवायवीय बंद",
+        "केंचुओं द्वारा पाचन",
+        "रासायनिक अम्ल पाचन"
+      ],
+      "a": 0,
+      "ee": "Indore method (Howard & Wad) is aerobic with 3 periodic turnings (ready in 3–4 months); Bangalore method (C.N. Acharya) is anaerobic/semi-anaerobic (no turning, plastered).",
+      "eh": "इंदौर विधि (हॉवर्ड) में 3 बार पलटाई के साथ वायवीय अपघटन होता है, जबकि बैंगलोर विधि (सी.एन. आचार्य) अवायवीय होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which micronutrient is an integral cofactor of the enzyme Urease, making it essential for plants to metabolize foliar or soil-applied urea without leaf-tip necrosis?",
+      "qh": "कौन सा सूक्ष्म पोषक तत्व यूरिएज (Urease) एंजाइम का अनिवार्य सहकारक है, जिसके बिना पौधे यूरिया का चयापचय नहीं कर पाते और पत्ती के सिरे झुलस जाते हैं?",
+      "oe": [
+        "Chlorine",
+        "Nickel",
+        "Boron",
+        "Cobalt"
+      ],
+      "oh": [
+        "क्लोरीन",
+        "निकेल",
+        "बोरॉन",
+        "कोबाल्ट"
+      ],
+      "a": 1,
+      "ee": "Nickel (Ni, 17th essential element, Brown et al. 1987) is the metallic cofactor of urease; Ni deficiency causes toxic urea accumulation ('mouse-ear' in pecan).",
+      "eh": "निकेल (17वाँ आवश्यक तत्व) यूरिएज एंजाइम का अनिवार्य घटक है जो पौधों में यूरिया विघटन के लिए जरूरी है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In soil thermal properties, why do dark-coloured wet clay soils warm up much MORE SLOWLY in spring than light-coloured dry sandy soils?",
+      "qh": "मृदा तापीय गुणों में वसंत ऋतु में हल्की शुष्क बलुई मृदा की तुलना में गीली चिकनी मृदा बहुत धीरे-धीरे क्यों गर्म होती है?",
+      "oe": [
+        "High surface albedo",
+        "Low thermal conductivity",
+        "High specific heat of water",
+        "Absence of soil pores"
+      ],
+      "oh": [
+        "उच्च सतही परावर्तन",
+        "कम ऊष्मीय चालकता",
+        "जल की उच्च विशिष्ट ऊष्मा",
+        "मृदा रंध्रों का अभाव"
+      ],
+      "a": 2,
+      "ee": "Water has a very high specific heat (1.0 cal/g/°C vs ~0.2 cal/g/°C for dry mineral soil), so wet clays require far more heat energy to raise temperature by 1°C.",
+      "eh": "जल की विशिष्ट ऊष्मा (1.0 cal/g/°C) शुष्क खनिज मृदा (~0.2) से 5 गुना अधिक होती है, अतः गीली चिकनी मृदा धीरे गर्म होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which soil conservation agronomy measure involves ploughing, sowing, and inter-cultivating across the natural land slope along lines of equal elevation?",
+      "qh": "कौन सा सस्य मृदा संरक्षण उपाय प्राकृतिक भूमि ढलान के आर-पार समान ऊँचाई वाली रेखाओं के साथ जुताई, बुवाई और अंतरा-कृषि करने से संबंधित है?",
+      "oe": [
+        "Subsoiling",
+        "Strip cropping",
+        "Mulch tillage",
+        "Contour farming"
+      ],
+      "oh": [
+        "सबसॉइलिंग",
+        "पट्टीदार खेती",
+        "पलवार भूपरिष्करण",
+        "समोच्च खेती (कंटूर)"
+      ],
+      "a": 3,
+      "ee": "Contour farming creates miniature ridges/furrows perpendicular to slope, slowing runoff velocity, increasing infiltration, and reducing erosion up to 50% on gentle slopes.",
+      "eh": "समोच्च खेती (Contour farming) ढलान के आर-पार समान ऊँचाई पर जुताई कर अपवाह वेग घटाती है और अपरदन ~50% कम करती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the 'Law of Mass Action' and soil buffering capacity, which soil type possesses the GREATEST buffering capacity (resistance to sudden pH changes upon adding acid or lime)?",
+      "qh": "मृदा बफरिंग क्षमता (अम्ल या चूना डालने पर अचानक pH परिवर्तन का प्रतिरोध) किस प्रकार की मृदा में सर्वाधिक होती है?",
+      "oe": [
+        "High-clay humic soil",
+        "Coarse sandy soil",
+        "Low-OM loamy sand",
+        "Leached quartz sand"
+      ],
+      "oh": [
+        "उच्च-क्ले ह्यूमस मृदा",
+        "मोटी बलुई मृदा",
+        "कम जैविक बलुई दोमट",
+        "निक्षालित क्वार्ट्ज बालू"
+      ],
+      "a": 0,
+      "ee": "Buffering capacity is directly proportional to CEC (clay + organic matter content); high-clay humus-rich soils require far more lime to shift pH by 1 unit than sandy soils.",
+      "eh": "मृदा बफरिंग क्षमता CEC (क्ले व ह्यूमस मात्रा) के समानुपाती होती है; उच्च-क्ले ह्यूमस मृदा में बफरिंग क्षमता सर्वाधिक होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which iron-chelate fertilizer remains chemically stable and prevents Fe precipitation even in high-pH calcareous soils (pH 7.5–9.0)?",
+      "qh": "कौन सा लौह-कीलेट उर्वरक उच्च pH वाली चूनायुक्त मृदाओं (pH 7.5–9.0) में भी रासायनिक रूप से स्थिर रहकर लोहे के अवक्षेपण को रोकता है?",
+      "oe": [
+        "Fe-EDTA",
+        "Fe-EDDHA",
+        "Ferrous sulphate",
+        "Ferric chloride"
+      ],
+      "oh": [
+        "Fe-EDTA",
+        "Fe-EDDHA",
+        "फेरस सल्फेट",
+        "फेरिक क्लोराइड"
+      ],
+      "a": 1,
+      "ee": "Fe-EDDHA remains stable up to pH 9–10 (ideal for calcareous soils); Fe-EDTA loses stability above pH 6.5 as Ca2+ displaces Fe3+.",
+      "eh": "Fe-EDDHA pH 9–10 तक स्थिर रहता है (चूनायुक्त मृदाओं हेतु सर्वोत्तम), जबकि Fe-EDTA pH 6.5 के ऊपर अस्थिर हो जाता है।"
+    }
+  ]
+}

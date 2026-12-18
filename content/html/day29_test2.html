@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 29 · Test 29B: N58 Nematology Basics & Nematode Diseases | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 29 · Test 29B: N58 Nematology Basics & Nematode Diseases", "nA": 20, "nB": 0, "dur": 1200, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "All plant-parasitic nematodes share which specialized hollow protractible feeding organ used to puncture plant cell walls and withdraw sap?", "qh": "सभी पादप-परजीवी सूत्रकृमियों में पौधों की कोशिका भित्ति भेदकर रस चूसने हेतु कौन सा विशिष्ट खोखला बाहर निकलने वाला अंग पाया जाता है?", "oe": ["Stylet (spear)", "Mandible (jaw)", "Proboscis (haustellum)", "Radula (ribbon)"], "oh": ["स्टाइलेट (भाला)", "मैंडिबल (जबड़ा)", "प्रोबोसिस (शुंडिका)", "रेडुला (पट्टिका)"], "a": 0, "ee": "Plant-parasitic nematodes possess a hollow stylet—either a stomatostylet (Order Tylenchida) or an odontostylet (Order Dorylaimida)—absent in free-living saprophytes.", "eh": "पादप-परजीवी सूत्रकृमियों में खोखला स्टाइलेट (टाइलेंकिडा में स्टोमैटोस्टाइलेट या डोरीलाइमिडा में ओडोन्टोस्टाइलेट) पाया जाता है।"}, {"s": "A", "qe": "In nematode sensory anatomy, amphids located near the anterior lip region and phasmids located in the tail region function primarily as:", "qh": "सूत्रकृमि की संवेदी संरचना में अग्र ओष्ठ क्षेत्र के पास स्थित एम्फिड्स (Amphids) और पूँछ क्षेत्र में स्थित फैस्मिड्स (Phasmids) मुख्यतः क्या कार्य करते हैं?", "oe": ["Photoreceptors", "Chemoreceptors", "Osmoregulators", "Sound receptors"], "oh": ["प्रकाश-ग्राही अंग", "रसायन-ग्राही अंग", "परासरण-नियामक", "ध्वनि-ग्राही अंग"], "a": 1, "ee": "Amphids (paired anterior sensory pouches) and phasmids (paired posterior sensory organs in class Secernentea) are chemoreceptors guiding host finding and mating.", "eh": "एम्फिड्स (अग्र) और फैस्मिड्स (पश्च) रसायन-ग्राही (Chemoreceptor) अंग हैं जो परपोषी की पहचान में मदद करते हैं।"}, {"s": "A", "qe": "In the typical life cycle of sedentary endoparasitic nematodes (Meloidogyne, Heterodera, Globodera), which developmental stage hatches from the egg and infects roots?", "qh": "स्थिर अंतःपरजीवी सूत्रकृमियों (Meloidogyne, Heterodera, Globodera) के जीवन चक्र में कौन सी अवस्था अंडे से निकलकर जड़ों को संक्रमित करती है?", "oe": ["Third-stage juvenile (J3)", "First-stage juvenile (J1)", "Second-stage juvenile (J2)", "Fourth-stage juvenile (J4)"], "oh": ["तृतीय-अवस्था किशोर (J3)", "प्रथम-अवस्था किशोर (J1)", "द्वितीय-अवस्था किशोर (J2)", "चतुर्थ-अवस्था किशोर (J4)"], "a": 2, "ee": "The first moult (J1 to J2) occurs inside the egg; the vermiform J2 hatches out as the motile infective stage and penetrates root tips.", "eh": "प्रथम निर्मोचन (J1 से J2) अंडे के अंदर होता है; कृमि-रूप J2 बाहर निकलकर जड़ों में प्रवेश करने वाली संक्रामक अवस्था है।"}, {"s": "A", "qe": "Root-knot nematodes (Meloidogyne incognita) establish permanent feeding sites inside host vascular parenchyma by inducing hypertrophied multinucleate:", "qh": "जड़-गाँठ सूत्रकृमि (Meloidogyne incognita) परपोषी संवहनी ऊतक में स्थायी पोषण स्थल बनाने हेतु किन बहुकेंद्रकीय कोशिकाओं को प्रेरित करते हैं?", "oe": ["Corky periderm layers", "Syncytia via wall dissolution", "Nurse cells in cortex", "Giant cells"], "oh": ["कॉर्क पेरीडर्म परतें", "भित्ति विघटन से सिंसिटिया", "कॉर्टेक्स में नर्स कोशिकाएँ", "विशाल कोशिकाएँ (Giant cells)"], "a": 3, "ee": "Meloidogyne induces 5–7 multinucleate Giant Cells via repeated nuclear division without cytokinesis (and hyperplasia causing root galls), whereas cyst nematodes form syncytia.", "eh": "मेलोइडोगाइन बिना कोशिका विभाजन के केंद्रक विभाजन से 'विशाल कोशिकाएँ' बनाता है, जबकि सिस्ट सूत्रकृमि सिंसिटिया बनाते हैं।"}, {"s": "A", "qe": "Molya disease of wheat and barley—causing patchy yellowing, stunted tillers, and bushy shallow roots in Rajasthan and Haryana—is caused by:", "qh": "राजस्थान और हरियाणा में गेहूँ व जौ में चकत्तों में पीलापन, बौने कल्ले व झाड़ीदार उथली जड़ें पैदा करने वाला मोल्या रोग किससे होता है?", "oe": ["Heterodera avenae", "Anguina tritici", "Meloidogyne graminicola", "Pratylenchus thornei"], "oh": ["हेटेरोडेरा एविनी", "एंगुइना ट्रिटिसाई", "मेलोइडोगाइन ग्रैमिनिकोला", "प्रैटाइलेंकस थॉर्नी"], "a": 0, "ee": "Cereal Cyst Nematode (Heterodera avenae), first reported from Sikar (Rajasthan) by Vasudeva (1958), causes Molya disease; females harden into brown lemon-shaped cysts.", "eh": "अनाज सिस्ट सूत्रकृमि (Heterodera avenae) गेहूँ व जौ में मोल्या रोग फैलाता है; इसकी मादाएँ नींबू-आकार के भूरे सिस्ट में बदल जाती हैं।"}, {"s": "A", "qe": "Ear cockle disease of wheat—the first plant-parasitic nematode disease ever recorded (Needham, 1743)—transforms wheat grains into dark seed galls caused by:", "qh": "गेहूँ का सेहूँ / ईयर कॉकल रोग (1743 में नीडहम द्वारा दर्ज प्रथम पादप-परजीवी सूत्रकृमि) दानों को काली गाँठों में बदल देता है; इसका कारक है:", "oe": ["Heterodera avenae", "Anguina tritici", "Ditylenchus dipsaci", "Aphelenchoides besseyi"], "oh": ["हेटेरोडेरा एविनी", "एंगुइना ट्रिटिसाई", "डाइटाइलेंकस डिप्सेसाई", "एफेलेंकोइड्स बेसेई"], "a": 1, "ee": "Anguina tritici (wheat seed gall nematode) survives for decades inside dry seed galls via anhydrobiosis (cryptobiosis) as dormant J2 juveniles.", "eh": "एंगुइना ट्रिटिसाई के J2 किशोर सूखे बीज गाँठों (सेहूँ) के भीतर निर्जल सुप्तावस्था (Anhydrobiosis) में दशकों तक जीवित रहते हैं।"}, {"s": "A", "qe": "Tundu (yellow ear rot) of wheat is a classic nematode-bacterium disease complex in which Anguina tritici acts as the essential vector for:", "qh": "गेहूँ का टुंडू (पीली बाली सड़न) एक प्रमुख सूत्रकृमि-जीवाणु रोग संकुल है जिसमें Anguina tritici किस जीवाणु का आवश्यक वाहक है?", "oe": ["Pseudomonas syringae", "Xanthomonas translucens", "Rathayibacter tritici", "Agrobacterium tumefaciens"], "oh": ["स्यूडोमोनास सिरिंजी", "जैंथोमोनास ट्रांसल्यूसेंस", "रथायीबैक्टर ट्रिटिसाई", "एग्रोबैक्टीरियम ट्यूमेफैसिएंस"], "a": 2, "ee": "Tundu results from synergistic association of Anguina tritici and bacterium Rathayibacter tritici (formerly Clavibacter/Corynebacterium tritici), producing yellow gummy ooze on ears.", "eh": "टुंडू रोग Anguina tritici और Rathayibacter tritici (पूर्व में क्लैविबैक्टर) जीवाणु के सहक्रियात्मक संक्रमण से होता है।"}, {"s": "A", "qe": "Golden cyst nematode of potato (Globodera rostochiensis), first discovered in India in the Nilgiri hills by F.G.W. Jones (1961), is subject to:", "qh": "भारत में 1961 में एफ.जी.डब्ल्यू. जोन्स द्वारा नीलगिरि पहाड़ियों में खोजा गया आलू का सुनहरा सिस्ट सूत्रकृमि (Globodera rostochiensis) किसके अधीन है?", "oe": ["Seed brine flotation treatment", "Biological control by marigold only", "Foliar streptomycin spray schedule", "Domestic quarantine under DIP Act"], "oh": ["बीज नमक घोल प्लवन उपचार", "केवल गेंदा द्वारा जैविक नियंत्रण", "पर्णीय स्ट्रेप्टोमाइसिन छिड़काव", "DIP अधिनियम के तहत घरेलू संगरोध"], "a": 3, "ee": "Globodera rostochiensis and G. pallida are restricted to the Nilgiris (Tamil Nadu) and parts of Himachal/J&K; domestic quarantine prevents movement of infected seed potatoes.", "eh": "आलू का सुनहरा सिस्ट सूत्रकृमि नीलगिरि पहाड़ियों तक सीमित रखने हेतु DIP अधिनियम के अंतर्गत घरेलू संगरोध के अधीन है।"}, {"s": "A", "qe": "Toppling disease (blackhead disease) of banana and slow wilt of black pepper are caused by which migratory endoparasitic nematode?", "qh": "केले का टॉपलिंग रोग (ब्लैकहेड) और काली मिर्च का धीमा उकठा (Slow Wilt) किस प्रवासी अंतःपरजीवी सूत्रकृमि के कारण होता है?", "oe": ["Radopholus similis", "Tylenchulus semipenetrans", "Meloidogyne javanica", "Rotylenchulus reniformis"], "oh": ["रैडोफोलस सिमिलिस", "टाइलेंकुलस सेमीपेनिट्रेंस", "मेलोइडोगाइन जैवानिका", "रोटाइलेंकुलस रेनीफॉर्मिस"], "a": 0, "ee": "Burrowing nematode (Radopholus similis) tunnels through banana root cortex causing reddish-black lesions, root breakage, and toppling of fruiting plants.", "eh": "बिलकारी सूत्रकृमि (Radopholus similis) केले की जड़ों में सुरंग बनाकर उन्हें सड़ा देता है जिससे फलते पौधे गिर (Topple) जाते हैं।"}, {"s": "A", "qe": "Slow decline of citrus, identified by 'dirty roots' where soil particles cling tenaciously to gelatinous egg matrices on feeder roots, is caused by:", "qh": "नींबू का धीमा ह्रास (Slow Decline), जिसमें चिपचिपे अंड-मैट्रिक्स के कारण मिट्टी जड़ों से चिपकी ('गंदी जड़ें') रहती है, किससे होता है?", "oe": ["Radopholus similis", "Tylenchulus semipenetrans", "Xiphinema americanum", "Pratylenchus coffeae"], "oh": ["रैडोफोलस सिमिलिस कृमि", "टाइलेंकुलस सेमीपेनिट्रेंस", "जिफीनेमा अमेरिकैनम कृमि", "प्रैटाइलेंकस कॉफी कृमि"], "a": 1, "ee": "Citrus nematode (Tylenchulus semipenetrans) is a sedentary semi-endoparasite whose swollen posterior protrudes outside feeder roots, secreting sticky egg masses.", "eh": "नींबू सूत्रकृमि (Tylenchulus semipenetrans) एक स्थिर अर्ध-अंतःपरजीवी है जिसके चिपचिपे अंड-समूह से मिट्टी जड़ों पर चिपक जाती है।"}, {"s": "A", "qe": "Intercropping or rotating vegetable crops with French marigold (Tagetes patula) suppresses root-knot nematodes primarily because its roots release:", "qh": "सब्जी फसलों के साथ फ्रेंच गेंदा (Tagetes patula) की अंतरफसली या फसल चक्र लेने से जड़-गाँठ सूत्रकृमि कम होते हैं क्योंकि इसकी जड़ें क्या स्रावित करती हैं?", "oe": ["Salicylic acid volatile ester", "Azadirachtin systemic alkaloid", "Alpha-terthienyl nematicidal exudate", "Pyrethrin contact neurotoxin"], "oh": ["सैलिसिलिक अम्ल वाष्पशील एस्टर", "एजाडिरेक्टिन प्रणालीगत एल्कलॉइड", "अल्फा-टरथिएनाइल सूत्रकृमिनाशी स्राव", "पायरेथ्रिन संपर्क तंत्रिकाविष"], "a": 2, "ee": "Marigold roots exude polythienyls—principally α-terthienyl—which act as toxic nematicides against Meloidogyne and Pratylenchus species in the rhizosphere.", "eh": "गेंदे की जड़ें अल्फा-टरथिएनाइल नामक सूत्रकृमिनाशी रसायन छोड़ती हैं जो मेलोइडोगाइन और प्रैटाइलेंकस को नष्ट करता है।"}, {"s": "A", "qe": "Which nematophagous fungal bio-agent specifically parasitizes eggs and egg masses of Meloidogyne and cyst nematodes in integrated nematode management?", "qh": "समेकित सूत्रकृमि प्रबंधन में कौन सा कवक जैव-एजेंट विशेष रूप से मेलोइडोगाइन व सिस्ट सूत्रकृमि के अंडों पर परजीविता करता है?", "oe": ["Metarhizium anisopliae", "Trichoderma harzianum", "Beauveria bassiana", "Purpureocillium lilacinum"], "oh": ["मेटाराइजियम एनिसोप्ली", "ट्राइकोडर्मा हार्जिएनम", "ब्यूवेरिया बैसियाना", "परप्यूरियोसिलियम लिलासिनम"], "a": 3, "ee": "Purpureocillium lilacinum (formerly Paecilomyces lilacinus) penetrates nematode eggshells using chitinases and proteases, destroying embryos before hatching.", "eh": "परप्यूरियोसिलियम लिलासिनम (पूर्व नाम पैसिलोमाइसीस लिलासिनस) काइटिनेज द्वारा सूत्रकृमि अंडों को नष्ट करने वाला प्रमुख जैव-कवक है।"}, {"s": "A", "qe": "Ufra disease of deepwater rice in eastern India and Bangladesh—first investigated by E.J. Butler (1913)—is caused by which stem-feeding nematode?", "qh": "पूर्वी भारत और बांग्लादेश में गहरे पानी के धान का उफरा (Ufra) रोग (ई.जे. बटलर, 1913) किस तना-भक्षी सूत्रकृमि से होता है?", "oe": ["Ditylenchus angustus", "Aphelenchoides besseyi", "Hirschmanniella oryzae", "Meloidogyne graminicola"], "oh": ["डाइटाइलेंकस एंगस्टस", "एफेलेंकोइड्स बेसेई", "हिर्शमैनिएला ओराइजी", "मेलोइडोगाइन ग्रैमिनिकोला"], "a": 0, "ee": "Ditylenchus angustus feeds ectoparasitically on meristematic tissues of deepwater rice, preventing panicle emergence (swollen ufra) or causing twisted sterile ears.", "eh": "डाइटाइलेंकस एंगस्टस गहरे पानी के धान के कोमल ऊतकों को चूसकर बाली निकलने से रोकता है, जिसे उफरा रोग कहते हैं।"}, {"s": "A", "qe": "White tip disease of rice, where leaf tips turn chlorotic white and flag leaves twist around panicles, is a seed-borne nematode problem caused by:", "qh": "धान का सफेद नोक रोग (White Tip), जिसमें पत्तियों के सिरे सफेद होकर ध्वज पत्ती बाली के चारों ओर मुड़ जाती है, किस बीज-जनित सूत्रकृमि से होता है?", "oe": ["Ditylenchus angustus", "Aphelenchoides besseyi", "Anguina tritici", "Heterodera oryzicola"], "oh": ["डाइटाइलेंकस एंगस्टस", "एफेलेंकोइड्स बेसेई", "एंगुइना ट्रिटिसाई", "हेटेरोडेरा ओराइजीकोला"], "a": 1, "ee": "Aphelenchoides besseyi survives beneath rice hulls as dormant nematodes and is managed by hot water seed treatment at 52–55°C for 10–15 minutes.", "eh": "एफेलेंकोइड्स बेसेई धान के छिलके के नीचे सुप्त रहता है; इसका नियंत्रण 52–55°C गर्म पानी बीजोपचार (10–15 मिनट) से होता है।"}, {"s": "A", "qe": "Which ectoparasitic dagger nematode was the first nematode experimentally proved (Hewitt et al., 1958) to transmit a plant virus (Grapevine Fanleaf Virus)?", "qh": "कौन सा बाह्य-परजीवी डैगर सूत्रकृमि 1958 में पादप विषाणु (अंगूर फैनलीफ विषाणु) संचरित करने वाला प्रथम प्रमाणित सूत्रकृमि था?", "oe": ["Trichodorus primitivus", "Longidorus elongatus", "Xiphinema index", "Paratrichodorus minor"], "oh": ["ट्राइकोडोरस प्रिमिटिवस", "लॉन्जीडोरस एलॉन्गेटस", "जिफीनेमा इंडेक्स", "पैराट्राइकोडोरस माइनर"], "a": 2, "ee": "Hewitt, Raski, and Goheen (1958) demonstrated that Xiphinema index transmits Grapevine Fanleaf Virus (NEPO virus); Trichodorus/Paratrichodorus transmit TOBRA viruses.", "eh": "हेविट व साथियों (1958) ने सिद्ध किया कि जिफीनेमा इंडेक्स अंगूर फैनलीफ विषाणु (NEPO) संचरित करता है।"}, {"s": "A", "qe": "The simplest, most cost-effective physical method to separate Anguina tritici ear cockle galls from contaminated wheat seed lots before sowing is:", "qh": "बुवाई से पूर्व संक्रमित गेहूँ के बीज से Anguina tritici की सेहूँ गाँठों को अलग करने की सबसे सरल व किफायती भौतिक विधि कौन सी है?", "oe": ["Fumigation with phosphine gas", "Soaking in 10% copper sulphate", "Exposure to dry 80°C oven heat", "Flotation in 20% brine solution"], "oh": ["फॉस्फीन गैस से धूम्रन करना", "10% कॉपर सल्फेट में भिगोना", "80°C शुष्क ओवन ताप देना", "20% नमक के घोल में प्लवन विधि"], "a": 3, "ee": "In 20% NaCl brine solution, lighter ear cockle galls float to the surface and are skimmed off, while heavier healthy wheat seeds sink (then rinsed in clean water and dried).", "eh": "20% नमक के घोल में हल्की सेहूँ गाँठें ऊपर तैर आती हैं जिन्हें छानकर हटा देते हैं, और स्वस्थ भारी दाने नीचे बैठ जाते हैं।"}, {"s": "A", "qe": "In the reniform nematode (Rotylenchulus reniformis), which specific life stage serves as the infective stage that penetrates host roots?", "qh": "वृक्काकार सूत्रकृमि (Rotylenchulus reniformis) में कौन सी विशिष्ट जीवन अवस्था जड़ों में प्रवेश करने वाली संक्रामक अवस्था होती है?", "oe": ["Immature vermiform female", "Second-stage juvenile (J2)", "Swollen kidney-shaped female", "Adult vermiform male"], "oh": ["अपरिपक्व कृमि-रूप मादा", "द्वितीय-अवस्था किशोर (J2)", "फूली वृक्काकार मादा", "वयस्क कृमि-रूप नर"], "a": 0, "ee": "Uniquely among sedentary nematodes, R. reniformis juveniles moult to the adult stage in soil without feeding; the immature vermiform female is the infective stage.", "eh": "अन्य स्थिर सूत्रकृमियों से भिन्न, R. reniformis में अपरिपक्व कृमि-रूप मादा जड़ों में प्रवेश कर वृक्काकार (किडनी जैसी) फूल जाती है।"}, {"s": "A", "qe": "Which obligate, endospore-forming bacterial parasite attaches specifically to the cuticle of root-knot nematode (Meloidogyne) juveniles, sterilizing adult females?", "qh": "कौन सा बाध्य अंतःबीजाणु-निर्माता जीवाणु परजीवी जड़-गाँठ सूत्रकृमि (Meloidogyne) के किशोरों की त्वचा से चिपककर मादा को बंध्य बना देता है?", "oe": ["Bacillus thuringiensis", "Pasteuria penetrans", "Pseudomonas fluorescens", "Agrobacterium radiobacter"], "oh": ["बैसिलस थुरिंजिएंसिस", "पास्चुरिया पेनिट्रेंस", "स्यूडोमोनास फ्लोरेसेंस", "एग्रोबैक्टीरियम रेडियोबैक्टर"], "a": 1, "ee": "Pasteuria penetrans endospores adhere to J2 cuticles in soil, germinate after root penetration, and fill the female body with spores instead of eggs.", "eh": "पास्चुरिया पेनिट्रेंस के अंतःबीजाणु J2 की त्वचा से चिपक जाते हैं और मादा के शरीर में अंडों के स्थान पर जीवाणु बीजाणु भर देते हैं।"}, {"s": "A", "qe": "Among chemical nematicides, Carbofuran (Furadan 3G) and Aldicarb belong to which safer modern category compared to older soil fumigants like EDB?", "qh": "रासायनिक सूत्रकृमिनाशियों में, पुराने मृदा धूम्रकों (जैसे EDB) की तुलना में कार्बोफ्यूरान (फ्यूराडान 3G) और एल्डिकार्ब किस वर्ग में आते हैं?", "oe": ["Organic dinitrophenol contacts", "Halogenated hydrocarbon fumigants", "Non-fumigant systemic carbamates", "Inorganic copper fungicides"], "oh": ["कार्बनिक डाइनाइट्रोफिनॉल संपर्क", "हैलोजनीकृत हाइड्रोकार्बन धूम्रक", "गैर-धूम्रक प्रणालीगत कार्बामेट", "अकार्बनिक कॉपर कवकनाशी"], "a": 2, "ee": "Carbofuran and Aldicarb are non-fumigant granular carbamate nematicides that inhibit acetylcholinesterase, offering lower phytotoxicity and easier soil application than fumigants.", "eh": "कार्बोफ्यूरान व एल्डिकार्ब गैर-धूम्रक दानेदार कार्बामेट हैं जो एसीटाइलकोलिनेस्टरेज को रोकते हैं और फसल में आसानी से डाले जा सकते हैं।"}, {"s": "A", "qe": "Who is globally revered as the 'Father of Nematology' for pioneering systematic nematode taxonomy, morphology, and extraction sieves?", "qh": "सूत्रकृमि वर्गीकरण, आकारिकी और पृथक्करण छलनियों में अग्रणी योगदान हेतु किसे विश्व स्तर पर 'सूत्रकृमि विज्ञान का जनक' माना जाता है?", "oe": ["T. Needham", "E.J. Butler", "Anton de Bary", "N.A. Cobb"], "oh": ["टी. नीडहम", "ई.जे. बटलर", "एंटोन डी बैरी", "एन.ए. कॉब"], "a": 3, "ee": "Nathan Augustus Cobb coined the term 'nematology' and developed Cobb's sieving and decanting technique; in India, C.A. Barber (1901) first reported root-knot on tea.", "eh": "नाथन ऑगस्टस कॉब ने 'निमेटोलॉजी' शब्द दिया और कॉब छलनी तकनीक विकसित की; भारत में बार्बर (1901) ने पहली बार चाय में जड़-गाँठ दर्ज की।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

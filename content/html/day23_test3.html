@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 23 · Test 23C: Combined Revision (N45 + N46) | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 23 · Test 23C: Combined Revision (N45 + N46)", "nA": 25, "nB": 0, "dur": 1500, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "What is the foundational ecological philosophy of Integrated Pest Management (IPM) that distinguishes it from calendar-based chemical pest eradication?", "qh": "एकीकृत कीट प्रबंधन (IPM) का मूलभूत पारिस्थितिक सिद्धांत क्या है जो इसे कैलेंडर-आधारित रासायनिक कीट उन्मूलन से अलग करता है?", "oe": ["Maintaining pest populations below EIL", "Total pest eradication at zero cost", "Banning all synthetic chemical inputs", "Eliminating every insect in the field"], "oh": ["कीट आबादी को EIL से नीचे रखना", "शून्य लागत पर पूर्ण कीट उन्मूलन", "सभी सिंथेटिक रसायनों पर प्रतिबंध", "खेत से हर कीट को समाप्त करना"], "a": 0, "ee": "IPM harmonizes cultural, biological, mechanical, and need-based chemical tactics to keep pest densities below the Economic Injury Level (EIL) while conserving natural enemies.", "eh": "IPM का लक्ष्य कीट का पूर्ण उन्मूलन नहीं, बल्कि विभिन्न उपायों के समन्वय से कीट घनत्व को आर्थिक क्षति स्तर (EIL) के नीचे रखना है।"}, {"s": "A", "qe": "Which historic classical biological control triumph (1888–89) saved the California citrus industry—and later Indian Nilgiris wattle/citrus—from cottony cushion scale (Icerya purchasi)?", "qh": "1888–89 की किस ऐतिहासिक शास्त्रीय जैविक नियंत्रण सफलता ने कैलिफ़ोर्निया (व बाद में नीलगिरी) के नींबू उद्योग को कॉटनी कुशन स्केल से बचाया?", "oe": ["Chrysoperla carnea", "Rodolia cardinalis", "Trichogramma chilonis", "Cryptolaemus montrouzieri"], "oh": ["क्राइसोपर्ला कार्निया", "रोडोलिया कार्डिनैलिस", "ट्राइकोग्रामा काइलोनिस", "क्रिप्टोलैमस मॉन्ट्रौज़िरी"], "a": 1, "ee": "The Australian Vedalia ladybird beetle (Rodolia cardinalis) imported by Albert Koebele completely suppressed Icerya purchasi within 18 months—the gold standard of classical biocontrol.", "eh": "ऑस्ट्रेलिया से आयातित वेडालिया भृंग (Rodolia cardinalis) ने कॉटनी कुशन स्केल को पूर्णतः नियंत्रित कर शास्त्रीय जैविक नियंत्रण का इतिहास रचा।"}, {"s": "A", "qe": "Trichogramma chilonis (for cotton bollworms and sugarcane borers) and Trichogramma japonicum (for rice yellow stem borer) belong to which functional category of biocontrol agents?", "qh": "ट्राइकोग्रामा काइलोनिस (कपास व गन्ना छेदक हेतु) और ट्राइकोग्रामा जैपोनिकम (धान पीले तना छेदक हेतु) जैविक नियंत्रण के किस वर्ग में आते हैं?", "oe": ["Larval ectoparasitoids", "Generalist predators", "Egg endoparasitoids", "Pupal endoparasitoids"], "oh": ["लार्वा बाह्य-परजीवी", "सामान्य परभक्षी", "अंड अंतः-परजीवी", "प्यूपा अंतः-परजीवी"], "a": 2, "ee": "Trichogramma spp. (Hymenoptera: Trichogrammatidae) are tiny wasp egg parasitoids mass-reared on Corcyra cephalonica eggs and distributed as Tricho-cards.", "eh": "ट्राइकोग्रामा सूक्ष्म अंड परजीवी ततैया हैं जिन्हें कॉर्सायरा अंडों पर पालकर ट्राइको-कार्ड के रूप में खेत में छोड़ा जाता है।"}, {"s": "A", "qe": "In Bacillus thuringiensis (Bt) microbial insecticides, the ingested Cry delta-endotoxin crystals are solubilized and proteolytically activated specifically inside an insect's:", "qh": "बैसिलस थुरिंजिएंसिस (Bt) सूक्ष्मजैविक कीटनाशी में निगले गए Cry डेल्टा-एंडोटॉक्सिन क्रिस्टल कीट के किस अंग व pH पर सक्रिय होते हैं?", "oe": ["Acidic foregut (pH 3–4)", "Haemolymph cavity (pH 6.8)", "Neutral hindgut (pH 7)", "Alkaline midgut (pH > 9)"], "oh": ["अम्लीय अग्रांत्र (pH 3–4)", "हीमोलिम्फ गुहा (pH 6.8)", "उदासीन पश्चांत्र (pH 7)", "क्षारीय मध्यांत्र (pH > 9)"], "a": 3, "ee": "Bt Cry protoxins dissolve in the alkaline midgut (pH 9–11) of susceptible larvae, bind to brush-border receptors, form pores causing osmotic lysis, and are safe to mammals (acidic stomach).", "eh": "Bt के Cry प्रोटॉक्सिन लार्वा की क्षारीय मध्यांत्र (pH > 9) में घुलकर सक्रिय होते हैं और कोशिका झिल्ली में छिद्र कर देते हैं; स्तनधारियों में यह सुरक्षित है।"}, {"s": "A", "qe": "Caterpillars infected by Nuclear Polyhedrosis Virus (NPV, e.g., HaNPV/SlNPV) exhibit a classic diagnostic symptom known as 'tree-top disease', where dead larvae:", "qh": "न्यूक्लियर पॉलीहेड्रोसिस वायरस (NPV) से संक्रमित इल्लियों में 'ट्री-टॉप रोग' (Tree-top disease) का कौन सा विशिष्ट लक्षण दिखाई देता है?", "oe": ["Hang head-down from plant tops", "Turn chalky white and mummified", "Burrow deeply into dry soil", "Spin thick double cocoons"], "oh": ["पौधे के शीर्ष से उल्टी लटक जाती हैं", "चॉक जैसी सफेद व कठोर हो जाती हैं", "सूखी मिट्टी में गहराई तक धँस जाती हैं", "मोटा दोहरा कोकून बुनती हैं"], "a": 0, "ee": "NPV-infected larvae climb to the top of host plants, die hanging upside down by their prolegs, and liquefy into fragile sacs releasing viral polyhedra (OBs).", "eh": "NPV संक्रमित लार्वा पौधे के शीर्ष पर चढ़कर पिछले पैरों से उल्टे लटककर मर जाते हैं और उनका शरीर तरल होकर विषाणु फैलाता है।"}, {"s": "A", "qe": "Which entomopathogenic fungus causes 'white muscardine' disease in lepidopteran larvae and coleopteran grubs, whereas Metarhizium anisopliae causes 'green muscardine'?", "qh": "कौन सा कीट-रोगजनक कवक लार्वा व ग्रब में 'सफेद मस्कार्डाइन' रोग उत्पन्न करता है, जबकि मेटाराइज़ियम एनिसोप्ली 'हरा मस्कार्डाइन' करता है?", "oe": ["Trichoderma viride", "Beauveria bassiana", "Lecanicillium lecanii", "Nomuraea rileyi"], "oh": ["ट्राइकोडर्मा विरिडी", "ब्यूवेरिया बैसियाना", "लेकैनिसिलियम लेकानी", "नोम्यूरिया रिलेई"], "a": 1, "ee": "Beauveria bassiana produces white powdery conidia on cadavers (white muscardine); Metarhizium anisopliae produces olive-green spores (green muscardine); Lecanicillium targets sucking pests.", "eh": "ब्यूवेरिया बैसियाना सफेद मस्कार्डाइन और मेटाराइज़ियम एनिसोप्ली हरा मस्कार्डाइन रोग पैदा करता है; लेकैनिसिलियम रस-चूषक कीटों पर प्रभावी है।"}, {"s": "A", "qe": "In the 'Push-Pull' habitat management strategy developed by ICIPE (Zeyaur Khan) for cereal stem borers, which intercrop 'pushes' moths away while also suppressing Striga weed?", "qh": "ICIPE द्वारा अनाज तना छेदक हेतु विकसित 'पुश-पुल' रणनीति में कौन सी अंतरफसल पतंगों को दूर भगाती ('पुश') है और स्ट्राइगा खरपतवार भी दबाती है?", "oe": ["Napier grass", "Sudan grass", "Desmodium", "Indian mustard"], "oh": ["नेपियर घास", "सूडान घास", "डेस्मोडियम", "भारतीय सरसों"], "a": 2, "ee": "Desmodium intercrop emits repellent volatiles ('push') and allelopathic root exudates causing suicidal germination of Striga, while border Napier/Brachiaria grass ('pull') traps moths.", "eh": "डेस्मोडियम अंतरफसल विकर्षक गंध से तना छेदक भगाती ('पुश') व स्ट्राइगा रोकती है, जबकि मेड़ पर नेपियर घास कीटों को आकर्षित ('पुल') करती है।"}, {"s": "A", "qe": "Which mechanical control barrier is tied around mango tree trunks in December–January to stop newly hatched nymphs of mango mealybug (Drosicha mangiferae) from ascending?", "qh": "दिसंबर–जनवरी में आम के तनों पर कौन सा यांत्रिक अवरोध बाँधा जाता है ताकि आम के मिलीबग (Drosicha mangiferae) के निम्फ पेड़ पर न चढ़ सकें?", "oe": ["Pheromone delta trap", "Bordeaux paste band", "Yellow sticky sheet", "Alkathene slippery band"], "oh": ["फेरोमोन डेल्टा ट्रैप", "बोर्डो पेस्ट पट्टी", "पीली चिपचिपी शीट", "अल्काथीन फिसलन पट्टी"], "a": 3, "ee": "A 25–30 cm wide 400-gauge alkathene sheet tied snugly around the trunk (with mud/grease below) physically blocks crawling mealybug nymphs from reaching inflorescences.", "eh": "तने पर 25–30 सेमी चौड़ी 400-गेज अल्काथीन पट्टी व ग्रीस बाँधने से मिट्टी से निकले मिलीबग निम्फ पेड़ पर नहीं चढ़ पाते।"}, {"s": "A", "qe": "Cryptolaemus montrouzieri—popularly called the 'Australian ladybird beetle'—is mass-multiplied on pumpkin-reared hosts specifically as a specialist predator of:", "qh": "'ऑस्ट्रेलियाई लेडीबर्ड भृंग' कहलाने वाला क्रिप्टोलैमस मॉन्ट्रौज़िरी विशेष रूप से किस कीट समूह के जैविक नियंत्रण हेतु बड़े पैमाने पर पाला जाता है?", "oe": ["Mealybugs", "Stem borers", "Root grubs", "Fruit flies"], "oh": ["मिलीबग", "तना छेदक", "जड़ ग्रब", "फल मक्खी"], "a": 0, "ee": "Cryptolaemus montrouzieri (Coccinellidae) larvae mimic mealybugs with waxy filaments and voraciously devour grape, citrus, guava, and papaya mealybugs.", "eh": "क्रिप्टोलैमस मॉन्ट्रौज़िरी के लार्वा मोमी धागों के कारण मिलीबग जैसे दिखते हैं और अंगूर, नींबू व पपीता के मिलीबग को तेजी से खाते हैं।"}, {"s": "A", "qe": "Which mirid bug predator is a keystone natural enemy in Indian rice paddies that specifically preys on eggs and nymphs of brown planthopper (BPH) and green leafhopper?", "qh": "भारतीय धान के खेतों में कौन सा मिरिड बग परभक्षी विशेष रूप से भूरे फुदके (BPH) और हरे फुदके के अंडों व निम्फ का भक्षण करता है?", "oe": ["Chrysoperla carnea", "Cyrtorhinus lividipennis", "Coccinella septempunctata", "Bracon hebetor"], "oh": ["क्राइसोपर्ला कार्निया", "सर्टोराइनस लिविडिपेनिस", "कॉक्सिनेला सेप्टेम्पंक्टाटा", "ब्रैकॉन हेबेटर"], "a": 1, "ee": "Green mirid bug (Cyrtorhinus lividipennis) tracks BPH populations closely; a ratio of 1 mirid bug per 2–5 BPH often eliminates the need for chemical sprays.", "eh": "हरा मिरिड बग (Cyrtorhinus lividipennis) धान में BPH के अंडों व निम्फ का प्रमुख परभक्षी है; इसका संरक्षण हॉपरबर्न रोकता है।"}, {"s": "A", "qe": "Which subspecies/strain of Bacillus thuringiensis is specifically active against dipteran larvae (mosquitoes and blackflies) rather than lepidopteran caterpillars?", "qh": "बैसिलस थुरिंजिएंसिस (Bt) की कौन सी उप-प्रजाति लेपिडोप्टेरा इल्लियों के बजाय विशेष रूप से डिप्टेरा लार्वा (मच्छर व ब्लैकफ्लाई) के विरुद्ध सक्रिय है?", "oe": ["Bt var. kurstaki", "Bt var. tenebrionis", "Bt var. israelensis", "Bt var. aizawai"], "oh": ["Bt var. कुर्स्ताकी", "Bt var. टेनेब्रियोनिस", "Bt var. इज़रायलेंसिस", "Bt var. ऐज़ावाई"], "a": 2, "ee": "Bt host specificity: var. kurstaki & aizawai -> Lepidoptera; var. israelensis (Bti) -> Diptera (mosquitoes); var. tenebrionis (san diego) -> Coleoptera (beetles).", "eh": "Bt कुर्स्ताकी लेपिडोप्टेरा पर, Bt इज़रायलेंसिस मच्छरों (डिप्टेरा) पर और Bt टेनेब्रियोनिस भृंगों (कोलिऑप्टेरा) पर प्रभावी होता है।"}, {"s": "A", "qe": "In pheromone-based IPM, what is the critical difference in trap density between 'monitoring' and 'mass trapping' for lepidopteran pests like Helicoverpa or pink bollworm?", "qh": "फेरोमोन-आधारित IPM में लेपिडोप्टेरा कीटों के लिए 'निगरानी' (Monitoring) और 'सामूहिक ट्रैपिंग' (Mass trapping) के बीच ट्रैप घनत्व का क्या अंतर है?", "oe": ["Monitoring uses female lures; mass trapping uses light", "Monitoring uses 50/ha; mass trapping uses 2/ha", "Both always require exactly 100 traps/ha", "Monitoring uses 5/ha; mass trapping uses 15–25+/ha"], "oh": ["निगरानी में मादा ल्योर व मास ट्रैपिंग में प्रकाश", "निगरानी हेतु 50/हेक्टेयर; मास ट्रैपिंग हेतु 2/हेक्टेयर", "दोनों में सदैव ठीक 100 ट्रैप/हेक्टेयर लगते हैं", "निगरानी हेतु 5/हेक्टेयर; मास ट्रैपिंग हेतु 15–25+/हेक्टेयर"], "a": 3, "ee": "Pheromone monitoring requires ~5 traps/ha to detect ETL catches, whereas mass trapping requires 15–25+ (up to 100 for brinjal borer) traps/ha to deplete the male population.", "eh": "निगरानी हेतु लगभग 5 फेरोमोन ट्रैप/हेक्टेयर पर्याप्त हैं, जबकि सामूहिक ट्रैपिंग हेतु 15–25 या अधिक ट्रैप/हेक्टेयर लगाए जाते हैं।"}, {"s": "A", "qe": "Under the Insecticides Rules, 1971 (India), an insecticide displaying a bright RED lower triangle with a skull-and-crossbones symbol and the word 'POISON' has an acute oral LD50 (mg/kg) of:", "qh": "कीटनाशी नियम, 1971 (भारत) के अंतर्गत जिस कीटनाशी के लेबल पर चमकदार लाल त्रिभुज, खोपड़ी-हड्डी चिह्न और 'POISON' लिखा हो, उसका तीव्र मौखिक LD50 (मिग्रा/किग्रा) कितना होता है?", "oe": ["1 to 50 mg/kg", "51 to 500 mg/kg", "501 to 5000 mg/kg", "Above 5000 mg/kg"], "oh": ["1 से 50 मिग्रा/किग्रा", "51 से 500 मिग्रा/किग्रा", "501 से 5000 मिग्रा/किग्रा", "5000 मिग्रा/किग्रा से अधिक"], "a": 0, "ee": "Indian toxicity triangles: Red (Extremely Toxic, 1–50 mg/kg), Yellow (Highly Toxic, 51–500), Blue (Moderately Toxic, 501–5000), Green (Slightly Toxic, >5000).", "eh": "भारतीय विषाक्तता त्रिभुज: लाल (1–50, अत्यंत विषैला), पीला (51–500, उच्च विषैला), नीला (501–5000, मध्यम), हरा (>5000, अल्प विषैला)।"}, {"s": "A", "qe": "Organophosphate insecticides (e.g., chlorpyrifos, quinalphos, malathion) and carbamates (e.g., carbaryl, carbofuran) kill insects through which primary biochemical mode of action?", "qh": "ऑर्गेनोफॉस्फेट (क्लोरपायरीफॉस, क्विनालफॉस) और कार्बामेट (कार्बेरिल, कार्बोफ्यूरान) कीटनाशी किस प्रमुख जैव-रासायनिक क्रियाविधि से कीटों को मारते हैं?", "oe": ["Blocking chitin synthesis", "Inhibiting acetylcholinesterase", "Activating ryanodine receptors", "Modulating sodium channels"], "oh": ["काइटिन संश्लेषण अवरोधन", "एसिटाइलकोलीनएस्टरेज़ अवरोधन", "रायनोडीन रिसेप्टर सक्रियण", "सोडियम चैनल मॉड्यूलेशन"], "a": 1, "ee": "OPs (irreversible phosphorylation) and Carbamates (reversible carbamylation) inhibit AChE at nerve synapses, causing acetylcholine accumulation, hyperexcitation, and paralysis.", "eh": "ऑर्गेनोफॉस्फेट (अपरिवर्तनीय) व कार्बामेट (परिवर्तनीय) तंत्रिका संधि पर AChE एंजाइम को रोककर एसिटाइलकोलीन का संचय करते हैं।"}, {"s": "A", "qe": "In accidental human poisoning by an organophosphate insecticide, which specific pair of clinical antidotes is administered (whereas 2-PAM is contraindicated in carbamate poisoning)?", "qh": "ऑर्गेनोफॉस्फेट कीटनाशी विषाक्तता में कौन सा विशिष्ट प्रतिकारक (Antidote) युग्म दिया जाता है (जबकि कार्बामेट विषाक्तता में 2-PAM वर्जित है)?", "oe": ["Vitamin K1 and charcoal", "BAL and EDTA", "Atropine and 2-PAM", "Naloxone and ethanol"], "oh": ["विटामिन K1 और चारकोल", "बीएएल और ईडीटीए", "एट्रोपिन और 2-PAM", "नैलोक्सोन और एथेनॉल"], "a": 2, "ee": "Atropine blocks muscarinic ACh receptors while 2-PAM reactivates phosphorylated AChE in OP poisoning; in carbamate poisoning, only Atropine is used.", "eh": "ऑर्गेनोफॉस्फेट विषाक्तता में एट्रोपिन व 2-PAM (प्रैलिडॉक्साइम) दोनों दिए जाते हैं, जबकि कार्बामेट में केवल एट्रोपिन दिया जाता है।"}, {"s": "A", "qe": "Synthetic pyrethroids (cypermethrin, deltamethrin, lambda-cyhalothrin) deliver rapid 'knockdown' of insect pests primarily by:", "qh": "सिंथेटिक पाइरेथ्रॉइड (साइपरमेथ्रिन, डेल्टामेथ्रिन) कीटों को तीव्र 'नॉकडाउन' प्रभाव मुख्यतः किस क्रियाविधि से प्रदान करते हैं?", "oe": ["Inhibiting chitin synthase", "Inhibiting mitochondrial ATPase", "Blocking nicotinic ACh receptors", "Prolonging open voltage-gated Na+ channels"], "oh": ["काइटिन सिंथेज़ अवरोधन", "माइटोकॉन्ड्रियल ATPase अवरोधन", "निकोटिनिक ACh रिसेप्टर रोककर", "वोल्टेज-गेटेड Na+ चैनल को खुला रखकर"], "a": 3, "ee": "Pyrethroids bind to axonal voltage-gated sodium channels, keeping them open longer and triggering repetitive nerve discharges; they are highly toxic to fish and bees.", "eh": "पाइरेथ्रॉइड तंत्रिका अक्ष के सोडियम चैनल को लंबे समय तक खुला रखकर तीव्र पक्षाघात करते हैं; ये मछलियों के लिए अत्यंत विषैले हैं।"}, {"s": "A", "qe": "Neonicotinoids (imidacloprid, thiamethoxam, acetamiprid) are systemic insecticides highly effective against sucking pests; what is their specific target site in the insect CNS?", "qh": "नियोनिकोटिनॉइड (इमिडाक्लोप्रिड, थायमेथोक्सम) रस-चूषक कीटों के विरुद्ध प्रभावी सर्वांगी कीटनाशी हैं; कीट तंत्रिका तंत्र में इनका लक्ष्य स्थल क्या है?", "oe": ["Nicotinic acetylcholine receptor", "GABA-gated chloride channel", "Ryanodine calcium channel", "Ecdysone nuclear receptor"], "oh": ["निकोटिनिक एसिटाइलकोलीन रिसेप्टर", "GABA-गेटेड क्लोराइड चैनल", "रायनोडीन कैल्शियम चैनल", "एकडाइसोन नाभिकीय रिसेप्टर"], "a": 0, "ee": "Neonicotinoids act as agonists on postsynaptic nicotinic acetylcholine receptors (nAChRs), mimicking acetylcholine and causing continuous nerve firing; they pose high risks to honeybees.", "eh": "नियोनिकोटिनॉइड निकोटिनिक एसिटाइलकोलीन रिसेप्टर (nAChR) के एगोनिस्ट हैं और मधुमक्खियों के लिए उच्च जोखिम पैदा करते हैं।"}, {"s": "A", "qe": "Diamide insecticides such as chlorantraniliprole (Coragen) and flubendiamide exhibit exceptional safety to mammals while controlling lepidopteran borers by activating:", "qh": "क्लोरेंट्रानिलिप्रोल और फ्लुबेंडियामाइड जैसे डायमाइड कीटनाशी स्तनधारियों के लिए अत्यंत सुरक्षित रहते हुए छेदक इल्लियों को किस लक्ष्य पर मारते हैं?", "oe": ["Acetylcholinesterase enzyme", "Ryanodine calcium receptors", "Voltage-gated sodium channels", "Chitin synthase-1 enzyme"], "oh": ["एसिटाइलकोलीनएस्टरेज़ एंजाइम", "रायनोडीन कैल्शियम रिसेप्टर", "वोल्टेज-गेटेड सोडियम चैनल", "काइटिन सिंथेज़-1 एंजाइम"], "a": 1, "ee": "Diamides (IRAC Group 28) selectively bind insect ryanodine receptors, causing uncontrolled Ca²⁺ release from sarcoplasmic reticulum, feeding cessation, and lethal muscle paralysis.", "eh": "डायमाइड कीटनाशी कीट के रायनोडीन रिसेप्टर को सक्रिय कर अनियंत्रित कैल्शियम स्राव व मांसपेशी पक्षाघात द्वारा इल्लियों को मारते हैं।"}, {"s": "A", "qe": "Comparing two insecticides where Compound X has an acute oral LD50 of 15 mg/kg and Compound Y has an LD50 of 1500 mg/kg, which scientific conclusion is strictly correct?", "qh": "दो कीटनाशियों की तुलना में यदि यौगिक X का तीव्र मौखिक LD50 15 मिग्रा/किग्रा और यौगिक Y का 1500 मिग्रा/किग्रा है, तो कौन सा वैज्ञानिक निष्कर्ष सही है?", "oe": ["Compound Y is 100 times more toxic", "Both have identical acute toxicity", "Compound X is 100 times more toxic", "LD50 cannot compare acute toxicity"], "oh": ["यौगिक Y, 100 गुना अधिक विषैला है", "दोनों की तीव्र विषाक्तता समान है", "यौगिक X, 100 गुना अधिक विषैला है", "LD50 से विषाक्तता की तुलना नहीं होती"], "a": 2, "ee": "LD50 (median lethal dose) is inversely proportional to acute toxicity: a smaller dose needed to kill 50% of test animals means higher toxicity (X is 100× more toxic than Y).", "eh": "LD50 विषाक्तता के व्युत्क्रमानुपाती होता है; कम LD50 का अर्थ अधिक विषाक्तता है, अतः यौगिक X, Y से 100 गुना अधिक विषैला है।"}, {"s": "A", "qe": "Under the Insecticides Act, 1968 (enforced 1971), which statutory body headquartered at Faridabad is empowered to register insecticides for manufacture or import in India?", "qh": "कीटनाशी अधिनियम, 1968 (1971 से लागू) के अंतर्गत फरीदाबाद स्थित कौन सा वैधानिक निकाय भारत में कीटनाशियों के पंजीकरण हेतु अधिकृत है?", "oe": ["FSSAI", "NIPHM", "ICAR-NBAIR", "CIBRC"], "oh": ["एफएसएसएआई (FSSAI)", "एनआईपीएचएम (NIPHM)", "भाकृअनुप-एनबीएआईआर", "सीआईबीआरसी (CIBRC)"], "a": 3, "ee": "The Central Insecticides Board and Registration Committee (CIBRC, Faridabad) under the Insecticides Act, 1968 regulates registration, efficacy, and safety of pesticides in India.", "eh": "केंद्रीय कीटनाशी बोर्ड एवं पंजीकरण समिति (CIBRC, फरीदाबाद) कीटनाशी अधिनियम 1968 के तहत भारत में कीटनाशियों का पंजीकरण करती है।"}, {"s": "A", "qe": "Among solid sprayable insecticide formulations, why are Water Dispersible Granules (WDG/WG) increasingly preferred over traditional Wettable Powders (WP)?", "qh": "ठोस छिड़काव योग्य कीटनाशी फॉर्मूलेशन में पारंपरिक वेटेबल पाउडर (WP) की तुलना में वाटर डिस्पर्सिबल ग्रेन्यूल्स (WDG) को प्राथमिकता क्यों दी जाती है?", "oe": ["WDG is dust-free and easier to measure", "WDG contains flammable xylene", "WDG never requires any water", "WDG has higher dermal drift"], "oh": ["WDG धूल-रहित व मापने में सुरक्षित है", "WDG में ज्वलनशील ज़ाइलीन होता है", "WDG में पानी की आवश्यकता नहीं होती", "WDG में अधिक त्वचीय बहाव होता है"], "a": 0, "ee": "WDG (dry flowables) form dust-free granules that pour cleanly without inhalation hazard during mixing and disperse rapidly into uniform spray suspensions.", "eh": "WDG धूल-रहित दाने होते हैं जिन्हें मिलाते समय श्वसन जोखिम नहीं होता और वे पानी में शीघ्र समान घोल बना लेते हैं।"}, {"s": "A", "qe": "Chitin synthesis inhibitors such as diflubenzuron, novaluron, lufenuron, and buprofezin belong to which functional class of selective insecticides?", "qh": "डाइफ्लूबेंज़ुरॉन, नोवाल्यूरॉन, लुफेन्यूरॉन और ब्यूप्रोफेज़िन जैसे काइटिन संश्लेषण अवरोधक किस चयनात्मक कीटनाशी वर्ग में आते हैं?", "oe": ["Organochlorines", "Insect Growth Regulators", "Botanical neurotoxins", "Inorganic fumigants"], "oh": ["ऑर्गेनोक्लोरीन", "कीट वृद्धि नियामक", "वानस्पतिक न्यूरोटॉक्सिन", "अकार्बनिक धूमक"], "a": 1, "ee": "Insect Growth Regulators (IGRs) disrupt moulting or metamorphosis: benzoylureas (novaluron, lufenuron) and buprofezin inhibit chitin deposition, causing death during ecdysis.", "eh": "कीट वृद्धि नियामक (IGRs) निर्मोचन के समय काइटिन निर्माण रोकते हैं जिससे लार्वा/निम्फ केंचुली उतारते समय मर जाते हैं।"}, {"s": "A", "qe": "Spinosad—a reduced-risk naturalyte insecticide widely used against thrips, DBM, and borers—is obtained by fermentation of which soil actinomycete bacterium?", "qh": "थ्रिप्स, डायमंडबैक मॉथ व छेदकों के विरुद्ध प्रयुक्त सुरक्षित कीटनाशी 'स्पाइनोसैड' किस मृदा एक्टिनोमाइसीट जीवाणु के किण्वन से प्राप्त होता है?", "oe": ["Streptomyces avermitilis", "Bacillus sphaericus", "Saccharopolyspora spinosa", "Pseudomonas fluorescens"], "oh": ["स्ट्रेप्टोमाइसीज एवरमिटिलिस", "बैसिलस स्फेरिकस", "सैकरोपॉलीस्पोरा स्पाइनोसा", "स्यूडोमोनास फ्लोरेसेंस"], "a": 2, "ee": "Spinosad (spinosyns A & D) is derived from Saccharopolyspora spinosa (allosteric nAChR activator), whereas abamectin/emamectin come from Streptomyces avermitilis.", "eh": "स्पाइनोसैड सैकरोपॉलीस्पोरा स्पाइनोसा से और एबामेक्टिन/इमामेक्टिन बेंजोएट स्ट्रेप्टोमाइसीज एवरमिटिलिस से प्राप्त होता है।"}, {"s": "A", "qe": "In pesticide residue safety, the minimum number of days that must elapse between the last insecticide spray and crop harvest so residues fall below the MRL is termed the:", "qh": "कीटनाशी अवशेष सुरक्षा में अंतिम छिड़काव और फसल कटाई के बीच आवश्यक न्यूनतम दिन, ताकि अवशेष MRL से नीचे आ जाएँ, क्या कहलाते हैं?", "oe": ["Economic threshold", "Persistence index", "Half-life period", "Pre-harvest interval"], "oh": ["आर्थिक देहली", "स्थायित्व सूचकांक", "अर्ध-आयु अवधि", "प्रतीक्षा अवधि"], "a": 3, "ee": "The Pre-Harvest Interval (PHI / Waiting Period) ensures pesticide residues degrade below the Maximum Residue Limit (MRL, mg/kg) before produce reaches consumers.", "eh": "प्रतीक्षा अवधि (PHI) अंतिम छिड़काव और तुड़ाई के बीच का सुरक्षित अंतराल है ताकि अवशेष अधिकतम अवशेष सीमा (MRL) से नीचे रहें।"}, {"s": "A", "qe": "When a pest population selected with a pyrethroid simultaneously develops resistance to DDT because both share the same kdr mutation in voltage-gated sodium channels, this is:", "qh": "जब पाइरेथ्रॉइड के संपर्क से किसी कीट में सोडियम चैनल के समान kdr उत्परिवर्तन के कारण DDT के प्रति भी प्रतिरोध विकसित हो जाए, तो इसे क्या कहते हैं?", "oe": ["Cross-resistance", "Multiple resistance", "Behavioural avoidance", "Negative cross-resistance"], "oh": ["क्रॉस-प्रतिरोध (Cross-resistance)", "बहु-प्रतिरोध (Multiple)", "व्यावहारिक बचाव", "ऋणात्मक क्रॉस-प्रतिरोध"], "a": 0, "ee": "Cross-resistance arises when a single genetic mechanism (like kdr target-site mutation) confers resistance to two or more insecticides; multiple resistance involves two or more independent mechanisms.", "eh": "जब एक ही आनुवंशिक तंत्र (जैसे kdr) से दो या अधिक कीटनाशियों के प्रति प्रतिरोध मिले तो उसे क्रॉस-प्रतिरोध कहते हैं।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

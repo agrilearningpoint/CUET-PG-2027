@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 10 · Test 10C: Combined Revision (N19 + N20) | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 10 · Test 10C: Combined Revision (N19 + N20)", "nA": 25, "nB": 0, "dur": 1500, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "Which molecular marker system is PCR-based, co-dominant, multi-allelic, highly reproducible, and most widely preferred for Marker-Assisted Selection (MAS) and cultivar fingerprinting?", "qh": "कौन सी आणविक मार्कर प्रणाली PCR-आधारित, सह-प्रभावी (Co-dominant), बहु-एलीलिक, उच्च पुनरुत्पादनीय और मार्कर-सहायता चयन (MAS) हेतु सर्वाधिक उपयुक्त है?", "oe": ["SSR markers", "RAPD markers", "AFLP markers", "RFLP markers"], "oh": ["SSR मार्कर", "RAPD मार्कर", "AFLP मार्कर", "RFLP मार्कर"], "a": 0, "ee": "SSR (Simple Sequence Repeats / microsatellites) are PCR-based, co-dominant, multi-allelic, and highly reproducible; RAPD and AFLP are dominant, while RFLP is non-PCR hybridization-based.", "eh": "SSR (माइक्रोसैटेलाइट) PCR-आधारित, सह-प्रभावी और बहु-एलीलिक होते हैं; RAPD व AFLP प्रभावी हैं और RFLP गैर-PCR आधारित है।"}, {"s": "A", "qe": "In Marker-Assisted Backcrossing (MABC), which three sequential selection steps are combined to introgress a target gene while recovering >98% recurrent parent genome in just 2–3 backcrosses?", "qh": "मार्कर-सहायता प्रतीप संकरण (MABC) में केवल 2–3 प्रतीप संकरणों में लक्ष्य जीन स्थानांतरित करने व >98% आवर्ती जीनोम पाने हेतु कौन से तीन चयन चरण अपनाए जाते हैं?", "oe": ["Mass, pedigree, and bulk selection", "Foreground, recombinant, and background", "Phenotypic, clonal, and recurrent", "Direct, indirect, and visual selection"], "oh": ["समूह, वंशावली और बल्क चयन", "फोरग्राउंड, रीकॉम्बिनेंट और बैकग्राउंड", "लक्षणप्ररूपीय, क्लोनल और आवर्ती", "प्रत्यक्ष, अप्रत्यक्ष और दृश्य चयन"], "a": 1, "ee": "MABC uses foreground selection (target gene), recombinant selection (flanking markers to cut linkage drag), and background selection (genome-wide markers for recurrent parent recovery).", "eh": "MABC में फोरग्राउंड (लक्ष्य जीन), रीकॉम्बिनेंट (सहलग्नता कर्षण घटाने) और बैकग्राउंड (आवर्ती जीनोम पुनः प्राप्ति) चयन किए जाते हैं।"}, {"s": "A", "qe": "The submergence-tolerant mega rice variety 'Swarna-Sub1' was developed via Marker-Assisted Backcrossing by introgressing the Sub1 QTL from which Indian landrace donor?", "qh": "जलमग्नता-सहिष्णु प्रमुख धान किस्म 'स्वर्णा-सब1' (Swarna-Sub1) किस भारतीय स्थानीय दाता किस्म से Sub1 QTL को मार्कर-सहायता प्रतीप संकरण द्वारा स्थानांतरित कर विकसित की गई?", "oe": ["Pokkali landrace", "N22 landrace", "FR13A landrace", "Tetep landrace"], "oh": ["पोकाली किस्म", "N22 किस्म", "FR13A किस्म", "टेटेप किस्म"], "a": 2, "ee": "Sub1 QTL (Sub1A gene on chromosome 9) was introgressed from Odisha flood-tolerant landrace FR13A into Swarna; Pokkali is a donor for salinity tolerance and N22 for drought/heat.", "eh": "ओडिशा की बाढ़-सहिष्णु स्थानीय किस्म FR13A से Sub1 QTL को स्वर्णा में स्थानांतरित किया गया; पोकाली लवणता और N22 सूखा सहिष्णु दाता हैं।"}, {"s": "A", "qe": "Why are Recombinant Inbred Lines (RILs) and Doubled Haploids (DHs) preferred over an F2 population for multi-location QTL mapping of complex quantitative traits?", "qh": "जटिल मात्रात्मक लक्षणों के बहु-स्थानीय QTL मानचित्रण हेतु F2 आबादी की तुलना में रीकॉम्बिनेंट इनब्रेड लाइन्स (RILs) और द्विक अगुणित (DHs) को क्यों प्राथमिकता दी जाती है?", "oe": ["They eliminate all environmental interactions", "They exhibit maximum heterosis in every trial", "They require no molecular marker genotyping", "They are immortal homozygous true-breeding populations"], "oh": ["ये सभी पर्यावरणीय अंतःक्रियाएँ समाप्त करती हैं", "ये प्रत्येक परीक्षण में अधिकतम संकर ओज दिखाती हैं", "इनमें आणविक मार्कर जीनोटाइपिंग नहीं लगती", "ये स्थायी समयुग्मजी सत्य-प्रजनन आबादियाँ हैं"], "a": 3, "ee": "Unlike ephemeral F2 plants (each genetically unique and segregating), homozygous RILs and DHs can be multiplied indefinitely and replicated across locations and years.", "eh": "F2 के विपरीत, समयुग्मजी RILs और DHs को बार-बार गुणित कर अनेक स्थानों और वर्षों में पुनरावृत्त परीक्षण हेतु उपयोग किया जा सकता है।"}, {"s": "A", "qe": "In the CRISPR-Cas9 (SpCas9) genome-editing system, target DNA recognition and cleavage by Cas9 strictly require a short 5'-NGG-3' motif located immediately downstream of the target called:", "qh": "CRISPR-Cas9 (SpCas9) जीनोम-संपादन प्रणाली में लक्ष्य डीएनए की पहचान और विदलन हेतु लक्ष्य के ठीक बाद स्थित लघु 5'-NGG-3' अनुक्रम क्या कहलाता है?", "oe": ["Protospacer adjacent motif", "TATA box promoter element", "Poly-A tailing sequence", "Shine-Dalgarno sequence"], "oh": ["प्रोटोस्पेसर एडजेसेंट मोटिफ", "TATA बॉक्स प्रमोटर तत्व", "पॉली-ए टेलिंग अनुक्रम", "शाइन-डल्गार्नो अनुक्रम"], "a": 0, "ee": "SpCas9 recognizes the 5'-NGG-3' PAM sequence adjacent to the 20-nt guide RNA target before creating a double-strand break 3 bp upstream of PAM.", "eh": "SpCas9 एंजाइम गाइड आरएनए लक्ष्य के पास स्थित 5'-NGG-3' PAM अनुक्रम को पहचानने के बाद ही डीएनए में द्विरज्जुक विदलन करता है।"}, {"s": "A", "qe": "During Agrobacterium tumefaciens-mediated plant transformation, which phenolic signal compound exuded by wounded dicot plant cells activates the bacterial virulence (vir) genes?", "qh": "एग्रोबैक्टीरियम ट्यूमीफेसियंस (Agrobacterium tumefaciens) द्वारा पादप रूपांतरण के समय घायल द्विबीजपत्री कोशिकाओं से स्रावित कौन सा फिनोलिक यौगिक जीवाणु के vir जीनों को सक्रिय करता है?", "oe": ["Gibberellic acid", "Acetosyringone", "Colchicine alkaloid", "Abscisic acid"], "oh": ["जिबरेलिक अम्ल", "एसिटोसिरिंजोन", "कोल्चिसिन एल्कलॉइड", "एब्सिसिक अम्ल"], "a": 1, "ee": "Wounded dicot tissues release acetosyringone (and hydroxy-acetosyringone), which binds the VirA sensor kinase and activates the vir regulon to transfer T-DNA into plant nuclei.", "eh": "घायल द्विबीजपत्री ऊतक एसिटोसिरिंजोन स्रावित करते हैं जो VirA को सक्रिय कर T-DNA को पादप केंद्रक में स्थानांतरित करने की प्रक्रिया प्रारंभ करता है।"}, {"s": "A", "qe": "Bollgard-II transgenic cotton expresses which stacked pair of Bacillus thuringiensis crystal protein genes to provide broader protection and delay resistance in bollworms?", "qh": "बोलगार्ड-II (Bollgard-II) पारजीनी कपास में बॉलवर्म के विरुद्ध व्यापक सुरक्षा व प्रतिरोधक क्षमता टालने हेतु बैसिलस थुरिंजिएंसिस के किन दो जीनों को संकलित किया गया है?", "oe": ["cry1Ab and cry9C", "cry3Aa and cry3Bb", "cry1Ac and cry2Ab", "cry4Aa and cry11Aa"], "oh": ["cry1Ab और cry9C", "cry3Aa और cry3Bb", "cry1Ac और cry2Ab", "cry4Aa और cry11Aa"], "a": 2, "ee": "Bollgard-I contained single-gene cry1Ac; Bollgard-II pyramids cry1Ac + cry2Ab, whose protoxins activate in the alkaline midgut of lepidopteran larvae.", "eh": "बोलगार्ड-I में केवल cry1Ac था, जबकि बोलगार्ड-II में cry1Ac और cry2Ab दोनों जीन संकलित हैं जो लेपिडोप्टेरा कीटों के क्षारीय मध्यांत्र में सक्रिय होते हैं।"}, {"s": "A", "qe": "In Golden Rice (engineered by Ingo Potrykus and Peter Beyer), beta-carotene biosynthesis in the rice endosperm was restored by introducing which two key transgenes?", "qh": "गोल्डन राइस (इंगो पोट्रिकस और पीटर बेयर द्वारा विकसित) के भ्रूणपोष में बीटा-कैरोटीन संश्लेषण बहाल करने हेतु कौन से दो प्रमुख पारजीन (Transgenes) डाले गए थे?", "oe": ["nifH and nodD genes", "cry1Ac and bar genes", "nptII and gus genes", "psy and crtI genes"], "oh": ["nifH और nodD जीन", "cry1Ac और bar जीन", "nptII और gus जीन", "psy और crtI जीन"], "a": 3, "ee": "Golden Rice expresses phytoene synthase (psy, from daffodil in GR1 / maize in GR2) and carotene desaturase (crtI, from Erwinia uredovora) to synthesize provitamin A.", "eh": "गोल्डन राइस में फाइटोईन सिंथेज़ (psy) और कैरोटीन डीसैचुरेज़ (crtI) जीन डालकर चावल के भ्रूणपोष में प्रोविटामिन-A (बीटा-कैरोटीन) बनाया गया।"}, {"s": "A", "qe": "According to the classic Skoog and Miller (1957) hormonal regulation principle in plant tissue culture, organogenesis of SHOOTS (caulogenesis) from callus is induced by a:", "qh": "पादप ऊतक संवर्धन में स्कूग और मिलर (1957) के हार्मोनल नियमन सिद्धांत के अनुसार, कैलस से प्ररोह निर्माण (Caulogenesis) किस अनुपात द्वारा प्रेरित होता है?", "oe": ["High cytokinin to auxin ratio", "High auxin to cytokinin ratio", "High abscisic to ethylene ratio", "Zero cytokinin with pure sucrose"], "oh": ["उच्च साइटोकाइनिन से ऑक्सिन अनुपात", "उच्च ऑक्सिन से साइटोकाइनिन अनुपात", "उच्च एब्सिसिक से एथिलीन अनुपात", "शून्य साइटोकाइनिन व शुद्ध सुक्रोज़"], "a": 0, "ee": "High cytokinin : auxin ratio induces shooting (caulogenesis); high auxin : cytokinin induces rooting (rhizogenesis); intermediate/balanced ratio promotes undifferentiated callus growth.", "eh": "उच्च साइटोकाइनिन : ऑक्सिन अनुपात से प्ररोह (शूट), उच्च ऑक्सिन : साइटोकाइनिन से जड़ (रूट) और संतुलित अनुपात से कैलस बनता है।"}, {"s": "A", "qe": "Why is Apical Meristem Tip Culture (0.1–0.5 mm dome) the standard micropropagation technique for producing virus-free planting material in potato, banana, and sugarcane?", "qh": "आलू, केला और गन्ने में विषाणु-मुक्त (Virus-free) रोपण सामग्री तैयार करने हेतु शीर्ष विभज्योतक संवर्धन (Meristem tip culture) मानक तकनीक क्यों है?", "oe": ["Meristem cells secrete antiviral toxins", "Apical dome lacks vascular bundles", "Viruses cannot survive in sucrose agar", "Meristem tissue contains double DNA"], "oh": ["विभज्योतक कोशिकाएँ विषाणुनाशी बनाती हैं", "शीर्ष विभज्योतक में संवहन ऊतक नहीं होते", "विषाणु सुक्रोज़ अगर में जीवित नहीं रहते", "विभज्योतक में दोगुना डीएनए होता है"], "a": 1, "ee": "The actively dividing apical meristem lacks differentiated xylem/phloem vascular conduits and divides faster than cell-to-cell viral translocation, keeping it virus-free.", "eh": "शीर्ष विभज्योतक में संवहन ऊतक (ज़ाइलम/फ्लोएम) नहीं होते और तीव्र कोशिका विभाजन के कारण विषाणु वहाँ तक नहीं पहुँच पाते।"}, {"s": "A", "qe": "In 1964, Indian scientists Sipra Guha and S.C. Maheshwari made a landmark breakthrough in plant biotechnology by producing haploid embryos via anther culture in:", "qh": "1964 में भारतीय वैज्ञानिकों शिप्रा गुहा और एस.सी. माहेश्वरी ने किस पौधे में परागकोष संवर्धन (Anther culture) द्वारा अगुणित भ्रूण उत्पन्न कर ऐतिहासिक सफलता प्राप्त की?", "oe": ["Oryza sativa", "Nicotiana tabacum", "Datura innoxia", "Triticum aestivum"], "oh": ["ओराइज़ा सैटाइवा", "निकोटियाना टैबेकम", "धतूरा इनॉक्सिया", "ट्रिटिकम एस्टिवम"], "a": 2, "ee": "Guha & Maheshwari (1964, University of Delhi) first demonstrated androgenesis (haploid embryo formation from anther culture) in Datura innoxia.", "eh": "गुहा और माहेश्वरी (1964, दिल्ली विश्वविद्यालय) ने सर्वप्रथम धतूरा इनॉक्सिया में परागकोष संवर्धन से अगुणित पौधे विकसित किए थे।"}, {"s": "A", "qe": "During somatic hybridization (protoplast fusion), which chemical fusogen is most widely used to induce fusion between naked protoplasts isolated via cellulase and pectinase?", "qh": "कायिक संकरण (प्रोटोप्लास्ट संलयन) में सेल्यूलेज़ व पेक्टिनेज़ से पृथक प्रोटोप्लास्टों के संलयन हेतु सर्वाधिक प्रयुक्त रासायनिक संलयक (Fusogen) कौन सा है?", "oe": ["Potassium permanganate", "Ethyl methane sulphonate", "Sodium hexametaphosphate", "Polyethylene glycol"], "oh": ["पोटैशियम परमैंगनेट", "एथिल मीथेन सल्फोनेट", "सोडियम हेक्सामेटाफॉस्फेट", "पॉलीएथिलीन ग्लाइकॉल"], "a": 3, "ee": "Polyethylene glycol (PEG, MW 1500–6000) in the presence of Ca2+ ions at high pH (9–10) is the standard chemical fusogen for somatic hybridization and cybrid production.", "eh": "पॉलीएथिलीन ग्लाइकॉल (PEG) Ca2+ आयनों के साथ प्रोटोप्लास्ट संलयन हेतु मानक रासायनिक संलयक है।"}, {"s": "A", "qe": "In Hans Jenny's (1941) soil formation equation S = f(cl, o, r, p, t), Joffe (1949) classified which pair strictly as the ACTIVE soil-forming factors?", "qh": "हंस जेनी (1941) के मृदा निर्माण समीकरण S = f(cl, o, r, p, t) में जोफे (1949) ने किस युग्म को सक्रिय (Active) मृदा निर्माण कारक के रूप में वर्गीकृत किया?", "oe": ["Climate and biosphere", "Parent material and relief", "Relief and time", "Parent material and time"], "oh": ["जलवायु और जीवमंडल", "पैतृक पदार्थ और स्थलाकृति", "स्थलाकृति और समय", "पैतृक पदार्थ और समय"], "a": 0, "ee": "Climate (cl) and organisms/biosphere (o) supply energy and mass for soil genesis (active factors), whereas parent material (p), relief (r), and time (t) are passive factors.", "eh": "जलवायु और जीवमंडल (जीव) सक्रिय कारक हैं जो ऊर्जा व क्रियाशीलता प्रदान करते हैं, जबकि पैतृक पदार्थ, स्थलाकृति और समय निष्क्रिय कारक हैं।"}, {"s": "A", "qe": "Which pedogenic process dominates in hot, humid tropical regions, resulting in intense desilication (leaching of silica) and residual accumulation of Fe and Al sesquioxides?", "qh": "उष्ण और आर्द्र उष्णकटिबंधीय क्षेत्रों में कौन सी मृदा-निर्माण प्रक्रिया प्रमुख होती है जिसमें सिलिका का तीव्र निक्षालन और Fe व Al सेस्क्विऑक्साइड का संचय होता है?", "oe": ["Podzolization", "Laterization", "Calcification", "Gleization"], "oh": ["पॉडज़ोलाइजेशन (Podzolization)", "लैटेराइजेशन (Laterization)", "कैल्सीफिकेशन (Calcification)", "ग्लाइज़ेशन (Gleization)"], "a": 1, "ee": "Laterization removes silica and leaves behind Fe/Al oxides in hot humid tropics; Podzolization does the reverse (removes Fe/Al oxides and humus, leaving bleached silica in cool humid climates).", "eh": "लैटेराइजेशन में सिलिका निक्षालित होती है और Fe/Al ऑक्साइड बचते हैं; पॉडज़ोलाइजेशन (शीत आर्द्र जलवायु) में Fe/Al व ह्यूमस नीचे जाते हैं और सिलिका बचती है।"}, {"s": "A", "qe": "In a standard soil profile, the term 'Solum' (true soil) and the term 'Regolith' respectively comprise which master horizons?", "qh": "एक मानक मृदा परिच्छेदिका (Soil profile) में 'सोलम' (सत्य मृदा) और 'रेगोलिथ' क्रमशः किन मुख्य संस्तरों से मिलकर बनते हैं?", "oe": ["Solum: A+B+C; Regolith: A+B+C+R", "Solum: O+A; Regolith: A+B", "Solum: A+E+B; Regolith: A+E+B+C", "Solum: B+C; Regolith: O+A+E"], "oh": ["सोलम: A+B+C; रेगोलिथ: A+B+C+R", "सोलम: O+A; रेगोलिथ: A+B", "सोलम: A+E+B; रेगोलिथ: A+E+B+C", "सोलम: B+C; रेगोलिथ: O+A+E"], "a": 2, "ee": "Solum (A + E + B) is the genetically developed true soil zone; Regolith (A + E + B + C) includes the unconsolidated weathered parent material (C horizon) above bedrock (R).", "eh": "सोलम (A+E+B) वास्तविक मृदा-निर्माण क्षेत्र है, जबकि रेगोलिथ (A+E+B+C) में अपक्षयित पैतृक पदार्थ (C संस्तर) भी सम्मिलित होता है।"}, {"s": "A", "qe": "Among primary rock-forming silicate minerals, which mineral is the MOST resistant to chemical weathering according to Goldich's mineral stability series?", "qh": "गोल्डिच की खनिज स्थिरता शृंखला के अनुसार, प्राथमिक चट्टान-निर्माता सिलिकेट खनिजों में से कौन सा खनिज रासायनिक अपक्षय के प्रति सर्वाधिक प्रतिरोधी है?", "oe": ["Biotite", "Olivine", "Anorthite", "Quartz"], "oh": ["बायोटाइट (Biotite)", "ओलिविन (Olivine)", "एनॉर्थाइट (Anorthite)", "क्वार्ट्ज़ (Quartz)"], "a": 3, "ee": "Quartz (SiO2, tightly bonded 3D framework silicate) is the most resistant primary mineral to weathering, whereas olivine and calcic plagioclase (anorthite) weather most rapidly.", "eh": "क्वार्ट्ज़ (SiO2) रासायनिक अपक्षय के प्रति सर्वाधिक प्रतिरोधी प्राथमिक खनिज है, जबकि ओलिविन सबसे शीघ्र अपक्षयित होता है।"}, {"s": "A", "qe": "Which chemical weathering reaction is considered the single MOST important process responsible for transforming primary silicate minerals (like feldspars) into secondary clay minerals?", "qh": "कौन सी रासायनिक अपक्षय अभिक्रिया प्राथमिक सिलिकेट खनिजों (जैसे फेल्डस्पार) को द्वितीयक मृत्तिका (Clay) खनिजों में बदलने वाली सर्वाधिक महत्वपूर्ण प्रक्रिया है?", "oe": ["Hydrolysis", "Carbonation", "Hydration", "Reduction"], "oh": ["जल-अपघटन (Hydrolysis)", "कार्बोनेशन (Carbonation)", "जलयोजन (Hydration)", "अपचयन (Reduction)"], "a": 0, "ee": "Hydrolysis splits water into H+ and OH-, replacing structural cations (K+, Na+, Ca2+) in feldspars and micas to form secondary clay minerals like kaolinite.", "eh": "जल-अपघटन (Hydrolysis) में जल के H+ और OH- आयन फेल्डस्पार जैसे खनिजों की संरचना तोड़कर द्वितीयक मृत्तिका खनिज बनाते हैं।"}, {"s": "A", "qe": "Under the International Society of Soil Science (ISSS) particle-size classification, what are the exact upper and lower diameter limits of the SILT fraction?", "qh": "अंतर्राष्ट्रीय मृदा विज्ञान सोसायटी (ISSS) के कण-आकार वर्गीकरण के अनुसार, गाद (Silt) अंश की सटीक ऊपरी और निचली व्यास सीमा क्या है?", "oe": ["0.05 to 0.002 mm", "0.02 to 0.002 mm", "0.20 to 0.02 mm", "2.00 to 0.20 mm"], "oh": ["0.05 से 0.002 मिमी", "0.02 से 0.002 मिमी", "0.20 से 0.02 मिमी", "2.00 से 0.20 मिमी"], "a": 1, "ee": "ISSS limits: Coarse sand 2.0–0.2 mm, Fine sand 0.2–0.02 mm, Silt 0.02–0.002 mm, Clay <0.002 mm. (USDA defines silt as 0.05–0.002 mm).", "eh": "ISSS सीमाएँ: मोटी रेत 2.0–0.2 मिमी, महीन रेत 0.2–0.02 मिमी, गाद 0.02–0.002 मिमी, मृत्तिका <0.002 मिमी (USDA में गाद 0.05–0.002 मिमी है)।"}, {"s": "A", "qe": "According to Stokes' Law governing mechanical soil texture analysis, if spherical mineral particle A has TWICE the diameter of particle B of the same density, how much faster does particle A settle in water?", "qh": "मृदा कण-विश्लेषण के स्टोक्स नियम के अनुसार, यदि समान घनत्व वाले गोलाकार कण A का व्यास कण B से दोगुना है, तो जल में कण A कितनी अधिक गति से नीचे बैठेगा?", "oe": ["2 times faster", "8 times faster", "4 times faster", "16 times faster"], "oh": ["2 गुना अधिक तेज", "8 गुना अधिक तेज", "4 गुना अधिक तेज", "16 गुना अधिक तेज"], "a": 2, "ee": "By Stokes' Law, settling velocity v is directly proportional to r² (square of radius/diameter). Doubling diameter increases settling velocity by 2² = 4 times.", "eh": "स्टोक्स नियम के अनुसार अवसादन वेग v कण की त्रिज्या के वर्ग (r²) के समानुपाती होता है। व्यास दोगुना होने पर वेग 2² = 4 गुना हो जाता है।"}, {"s": "A", "qe": "A cultivated mineral soil has a Bulk Density (BD) of 1.325 Mg/m³ and a standard Particle Density (PD) of 2.65 Mg/m³. What is its total porosity percentage?", "qh": "एक कृषि खनिज मृदा का स्थूल घनत्व (BD) 1.325 Mg/m³ और मानक कण घनत्व (PD) 2.65 Mg/m³ है। इस मृदा की कुल सरंध्रता (Porosity) प्रतिशत क्या होगी?", "oe": ["40.0 percent", "45.0 percent", "55.0 percent", "50.0 percent"], "oh": ["40.0 प्रतिशत", "45.0 प्रतिशत", "55.0 प्रतिशत", "50.0 प्रतिशत"], "a": 3, "ee": "Porosity (%) = [1 - (BD / PD)] × 100 = [1 - (1.325 / 2.65)] × 100 = (1 - 0.50) × 100 = 50.0%.", "eh": "सरंध्रता (%) = [1 - (BD / PD)] × 100 = [1 - (1.325 / 2.65)] × 100 = 50.0%।"}, {"s": "A", "qe": "Why do sandy soils drain water much more rapidly than clay soils, even though clay soils actually possess a HIGHER total porosity percentage?", "qh": "यद्यपि मृत्तिका (Clay) मृदाओं की कुल सरंध्रता प्रतिशत बलुई (Sandy) मृदाओं से अधिक होती है, फिर भी बलुई मृदाओं में जल निकास बहुत अधिक तेज क्यों होता है?", "oe": ["Sandy soils contain more interconnected macropores", "Sandy soils possess lower bulk density", "Clay soils have zero capillary pores", "Clay soils repel water molecules strongly"], "oh": ["बलुई मृदा में बड़े वृहत्-रंध्र अधिक होते हैं", "बलुई मृदा का स्थूल घनत्व कम होता है", "मृत्तिका मृदा में केशिका रंध्र नहीं होते", "मृत्तिका मृदा जल अणुओं को प्रतिकर्षित करती है"], "a": 0, "ee": "Total porosity is higher in clay (50–55%) than sand (35–40%), but clay is dominated by tiny micropores that hold water tightly, while sand has abundant macropores (>0.06 mm) for rapid gravity drainage.", "eh": "मृत्तिका में कुल सरंध्रता अधिक होती है पर सूक्ष्मरंध्र जल को जकड़े रहते हैं, जबकि बलुई मृदा में वृहत्-रंध्र (Macropores) अधिक होने से जल शीघ्र नीचे बह जाता है।"}, {"s": "A", "qe": "Which type of soil structure is considered MOST favorable for seedbed preparation, aeration, root penetration, and overall agricultural crop productivity?", "qh": "बीजशय्या तैयारी, वातन, जड़ प्रवेश और समग्र कृषि फसल उत्पादकता हेतु किस प्रकार की मृदा संरचना (Soil structure) सर्वाधिक अनुकूल मानी जाती है?", "oe": ["Platy (laminar) structure", "Crumb (spheroidal) structure", "Columnar (prismatic) structure", "Massive structureless state"], "oh": ["प्लेटी (परतदार) संरचना", "क्रम (गोलाकार) संरचना", "स्तंभाकार (कॉलमनर) संरचना", "ठोस संरचनाविहीन अवस्था"], "a": 1, "ee": "Crumb/granular spheroidal structure provides an optimal balance of macropores (aeration/drainage) and micropores (water retention); platy restricts percolation, and columnar typifies sodic subsoils.", "eh": "क्रम/दानेदार संरचना वृहत्-रंध्रों और सूक्ष्मरंध्रों का सर्वोत्तम संतुलन देती है; प्लेटी संरचना जल-रिसाव रोकती है और स्तंभाकार संरचना क्षारीय अवमृदा में मिलती है।"}, {"s": "A", "qe": "In the Munsell Soil Color notation '10YR 4/6', what do the three components '10YR', '4', and '6' respectively represent?", "qh": "मंसेल मृदा रंग संकेतन (Munsell Soil Color) '10YR 4/6' में तीनों घटक '10YR', '4' और '6' क्रमशः क्या दर्शाते हैं?", "oe": ["Value, Chroma, and Hue", "Chroma, Hue, and Value", "Hue, Value, and Chroma", "Hue, Chroma, and Value"], "oh": ["वैल्यू, क्रोमा और ह्यू", "क्रोमा, ह्यू और वैल्यू", "ह्यू, वैल्यू और क्रोमा", "ह्यू, क्रोमा और वैल्यू"], "a": 2, "ee": "Munsell notation is always ordered as Hue (dominant spectral color, 10YR), Value (lightness/darkness, 4), and Chroma (color purity/strength, 6).", "eh": "मंसेल संकेतन का क्रम सदैव ह्यू (मुख्य वर्ण, 10YR), वैल्यू (हल्कापन/गहरापन, 4) और क्रोमा (रंग की शुद्धता, 6) होता है।"}, {"s": "A", "qe": "During mechanical texture analysis by the International Pipette or Bouyoucos Hydrometer method, which chemical reagent is added as the standard dispersing agent?", "qh": "अंतर्राष्ट्रीय पिपेट या बाउयूकोस हाइड्रोमीटर विधि द्वारा यांत्रिक कण-विश्लेषण में मानक परिक्षेपण कारक (Dispersing agent) के रूप में कौन सा रसायन मिलाया जाता है?", "oe": ["Ammonium acetate", "Calcium sulphate dihydrate", "Potassium dichromate", "Sodium hexametaphosphate"], "oh": ["अमोनियम एसिटेट", "कैल्शियम सल्फेट डाइहाइड्रेट", "पोटैशियम डाइक्रोमेट", "सोडियम हेक्सामेटाफॉस्फेट"], "a": 3, "ee": "Sodium hexametaphosphate (Calgon) replaces flocculating Ca2+/Mg2+ ions on clay micelles with hydrating Na+, dispersing aggregates into individual sand, silt, and clay particles.", "eh": "सोडियम हेक्सामेटाफॉस्फेट (कैल्गॉन) मृत्तिका कणों पर Ca2+ को Na+ से प्रतिस्थापित कर समुच्चयों को पृथक कणों में परिक्षेपित करता है।"}, {"s": "A", "qe": "A sequence of genetically different soils formed from the SAME parent material and under the SAME macroclimate, differing primarily due to slope position and drainage, is termed:", "qh": "समान पैतृक पदार्थ और समान जलवायु के अंतर्गत केवल ढलान की स्थिति और जल-निकास के अंतर से बनी विभिन्न मृदाओं की शृंखला क्या कहलाती है?", "oe": ["Soil catena", "Soil pedon", "Soil series", "Soil consociation"], "oh": ["मृदा कैटेना (Soil catena)", "मृदा पेडॉन (Soil pedon)", "मृदा शृंखला (Soil series)", "मृदा संघ (Soil consociation)"], "a": 0, "ee": "Milne (1935) defined a soil catena (toposequence) as a linked chain of soils from hilltop to valley bottom formed on the same parent material under varying topography and drainage.", "eh": "मिल्ने (1935) के अनुसार समान पैतृक पदार्थ पर स्थलाकृतिक ढलान व जल-निकास भिन्नता से बनी मृदाओं की शृंखला 'मृदा कैटेना' कहलाती है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

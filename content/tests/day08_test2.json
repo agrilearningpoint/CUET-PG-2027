@@ -1,0 +1,431 @@
+{
+  "slug": "day08_test2",
+  "title": "Day 8 · Test 8B: N16 Cross-Pollinated Crops, Heterosis & Inbreeding",
+  "day": 8,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N16",
+  "duration_seconds": 1200,
+  "contents_summary": "N16 Cross-Pollinated Breeding, Heterosis, GCA/SCA & Recurrent Selection",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "If two parental inbred lines yield 40 q/ha (P1) and 50 q/ha (P2), and their F1 hybrid yields 60 q/ha, what is the Heterobeltiosis (better-parent heterosis) percentage?",
+      "qh": "यदि दो अंतःप्रजाति जनकों की उपज 40 क्विंटल/हे. (P1) और 50 क्विंटल/हे. (P2) है, तथा उनके F1 संकर की उपज 60 क्विंटल/हे. है, तो हेटेरोबेल्टिओसिस (श्रेष्ठ-जनक संकर ओज) प्रतिशत क्या होगा?",
+      "oe": [
+        "20.00 percent",
+        "16.67 percent",
+        "33.33 percent",
+        "50.00 percent"
+      ],
+      "oh": [
+        "20.00 प्रतिशत",
+        "16.67 प्रतिशत",
+        "33.33 प्रतिशत",
+        "50.00 प्रतिशत"
+      ],
+      "a": 0,
+      "ee": "Heterobeltiosis (Fonseca & Patterson, 1968) = [(F1 - BP) / BP] × 100 = [(60 - 50) / 50] × 100 = 20.00%. (Mid-parent heterosis is 33.33%).",
+      "eh": "हेटेरोबेल्टिओसिस = [(F1 - श्रेष्ठ जनक) / श्रेष्ठ जनक] × 100 = [(60 - 50) / 50] × 100 = 20.00% (मध्य-जनक संकर ओज 33.33% है)।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Under the Overdominance hypothesis of heterosis (East 1908; Shull 1908; Hull 1945), hybrid vigor is attributed primarily to:",
+      "qh": "संकर ओज की अति-प्रभाविता परिकल्पना (ईस्ट 1908; शल 1908; हल 1945) के अनुसार संकर ओज का मुख्य कारण क्या है?",
+      "oe": [
+        "Masking of deleterious recessive alleles by dominants",
+        "Intrinsic superiority of heterozygotes over homozygotes",
+        "Accumulation of cytoplasmic mitochondrial mutations",
+        "Elimination of linked epistatic gene complexes"
+      ],
+      "oh": [
+        "प्रभावी एलील द्वारा हानिकारक अप्रभावी एलील का छिपना",
+        "विषमयुग्मजी की दोनों समयुग्मजियों पर आंतरिक श्रेष्ठता",
+        "कोशिकाद्रव्यी माइटोकॉन्ड्रियल उत्परिवर्तनों का संचय",
+        "सहलग्न प्रबलता जीन समूहों का पूर्ण विलोपन"
+      ],
+      "a": 1,
+      "ee": "Overdominance states that allelic interaction makes Aa strictly superior to both AA and aa, implying a homozygous line can never equal F1 vigor.",
+      "eh": "अति-प्रभाविता के अनुसार एलीलिक अंतःक्रिया से विषमयुग्मजी (Aa) दोनों समयुग्मजियों (AA, aa) से श्रेष्ठ होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Among the following cross-pollinated crops, which pair exhibits the HIGHEST severity of inbreeding depression upon forced self-pollination?",
+      "qh": "निम्नलिखित पर-परागित फसलों में से किस युग्म में बलपूर्वक स्व-परागण कराने पर अंतःप्रजनन अवनमन (Inbreeding Depression) सर्वाधिक तीव्र होता है?",
+      "oe": [
+        "Onion and sunflower",
+        "Watermelon and pumpkin",
+        "Alfalfa and carrot",
+        "Maize and sorghum"
+      ],
+      "oh": [
+        "प्याज और सूरजमुखी",
+        "तरबूज और कद्दू",
+        "रिजका और गाजर",
+        "मक्का और ज्वार"
+      ],
+      "a": 2,
+      "ee": "Alfalfa (lucerne) and carrot show severe/high inbreeding depression (often lethal beyond S3–S4); maize/sorghum are moderate; cucurbits (watermelon, pumpkin) show very low depression.",
+      "eh": "रिजका (Alfalfa) और गाजर में अंतःप्रजनन अवनमन सर्वाधिक होता है; मक्का/ज्वार में मध्यम और कद्दूवर्गीय फसलों में बहुत कम होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "According to Sprague and Tatum (1942), General Combining Ability (GCA) and Specific Combining Ability (SCA) are predominantly governed by:",
+      "qh": "स्प्रेग और टैटम (1942) के अनुसार, सामान्य संयोजन क्षमता (GCA) और विशिष्ट संयोजन क्षमता (SCA) मुख्यतः किस जीन क्रिया द्वारा नियंत्रित होती हैं?",
+      "oe": [
+        "Both GCA and SCA by cytoplasmic genes",
+        "GCA by dominance; SCA by additive action",
+        "Both GCA and SCA by additive action",
+        "GCA by additive; SCA by non-additive action"
+      ],
+      "oh": [
+        "GCA और SCA दोनों कोशिकाद्रव्यी जीनों से",
+        "GCA प्रभाविता से; SCA योगात्मक जीन क्रिया से",
+        "GCA और SCA दोनों केवल योगात्मक क्रिया से",
+        "GCA योगात्मक से; SCA अयोगात्मक जीन क्रिया से"
+      ],
+      "a": 3,
+      "ee": "GCA reflects average performance of a line in hybrid combinations (additive & additive × additive variance), while SCA reflects specific cross deviation (dominance & epistasis).",
+      "eh": "GCA योगात्मक (Additive) जीन क्रिया से और SCA अयोगात्मक (प्रभाविता एवं प्रबलता) जीन क्रिया से नियंत्रित होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which recurrent selection scheme uses TWO heterozygous source populations (A and B) as reciprocal testers for each other to simultaneously improve both GCA and SCA?",
+      "qh": "कौन सी आवर्ती चयन प्रणाली दो विषमयुग्मजी आबादियों (A और B) को एक-दूसरे के परीक्षक के रूप में उपयोग कर GCA और SCA दोनों को एक साथ सुधारती है?",
+      "oe": [
+        "Reciprocal Recurrent Selection",
+        "Recurrent Selection for GCA",
+        "Recurrent Selection for SCA",
+        "Simple Recurrent Selection"
+      ],
+      "oh": [
+        "व्युत्क्रम आवर्ती चयन",
+        "GCA हेतु आवर्ती चयन",
+        "SCA हेतु आवर्ती चयन",
+        "सरल आवर्ती चयन"
+      ],
+      "a": 0,
+      "ee": "Reciprocal Recurrent Selection (Comstock, Robinson & Harvey, 1949) improves both additive (GCA) and non-additive (SCA) gene effects simultaneously across two populations.",
+      "eh": "व्युत्क्रम आवर्ती चयन (कॉमस्टॉक, रॉबिन्सन और हार्वे, 1949) दो आबादियों को पारस्परिक परीक्षक बनाकर GCA और SCA दोनों को साथ सुधारता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In Recurrent Selection for SCA (Hull, 1945), the tester parent used to evaluate selected S0 plants must strictly have a:",
+      "qh": "SCA हेतु आवर्ती चयन (हल, 1945) में चयनित S0 पौधों के मूल्यांकन हेतु प्रयुक्त परीक्षक जनक (Tester) का आनुवंशिक आधार कैसा होना चाहिए?",
+      "oe": [
+        "Broad genetic base like an OPV",
+        "Narrow genetic base like an inbred",
+        "Heterogeneous mixture of landraces",
+        "Random sample of ten synthetics"
+      ],
+      "oh": [
+        "मुक्त-परागित किस्म जैसा व्यापक आधार",
+        "अंतःप्रजाति जैसा संकीर्ण आनुवंशिक आधार",
+        "स्थानीय किस्मों का विषमांगी मिश्रण",
+        "दस सिंथेटिक किस्मों का यादृच्छिक नमूना"
+      ],
+      "a": 1,
+      "ee": "RSGCA (Jenkins, 1940) uses a broad-base tester (OPV/synthetic), whereas RSSCA (Hull, 1945) uses a narrow-base tester (a homozygous inbred line).",
+      "eh": "RSGCA में व्यापक आधार वाला परीक्षक (OPV) और RSSCA में संकीर्ण आधार वाला परीक्षक (अंतःप्रजाति वंश) उपयोग किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "What is the fundamental breeding difference between a Synthetic variety and a Composite variety in cross-pollinated crops?",
+      "qh": "पर-परागित फसलों में सिंथेटिक (Synthetic) किस्म और कम्पोजिट (Composite) किस्म के बीच मूलभूत प्रजनन अंतर क्या है?",
+      "oe": [
+        "Synthetic varieties cannot be reconstituted",
+        "Composite component lines are tested for GCA",
+        "Synthetic component lines are tested for GCA",
+        "Composite varieties require three-line CGMS"
+      ],
+      "oh": [
+        "सिंथेटिक किस्मों का पुनर्गठन संभव नहीं है",
+        "कम्पोजिट के घटक वंशों का GCA परीक्षण होता है",
+        "सिंथेटिक के घटक वंशों का GCA परीक्षण होता है",
+        "कम्पोजिट किस्मों में तीन-वंश CGMS लगता है"
+      ],
+      "a": 2,
+      "ee": "Synthetic varieties are built from inbreds/clones pre-tested for high GCA and can be reconstituted anytime; composite varieties mix phenotypically good lines without GCA testing.",
+      "eh": "सिंथेटिक किस्मों के घटक वंश उच्च GCA हेतु परीक्षित होते हैं और इन्हें पुनः बनाया जा सकता है, जबकि कम्पोजिट में GCA परीक्षण नहीं होता।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Using Sewall Wright's formula, calculate the predicted F2 yield of a synthetic variety developed from 4 inbred lines whose mean parental yield (P̄) is 40 q/ha and mean F1 yield (F̄1) is 80 q/ha:",
+      "qh": "सीवेल राइट के सूत्र का उपयोग कर 4 अंतःप्रजाति वंशों से बनी सिंथेटिक किस्म की अनुमानित F2 उपज ज्ञात करें, यदि जनक माध्य (P̄) 40 क्विंटल/हे. और F1 माध्य (F̄1) 80 क्विंटल/हे. है:",
+      "oe": [
+        "50 q/ha",
+        "60 q/ha",
+        "75 q/ha",
+        "70 q/ha"
+      ],
+      "oh": [
+        "50 क्विंटल/हे.",
+        "60 क्विंटल/हे.",
+        "75 क्विंटल/हे.",
+        "70 क्विंटल/हे."
+      ],
+      "a": 3,
+      "ee": "Wright's formula: F2 = F̄1 - (F̄1 - P̄) / n = 80 - (80 - 40) / 4 = 80 - 10 = 70 q/ha.",
+      "eh": "राइट का सूत्र: F2 = F̄1 - (F̄1 - P̄) / n = 80 - (80 - 40) / 4 = 80 - 10 = 70 क्विंटल/हे.।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "How many distinct Double Cross hybrids (excluding reciprocals) can theoretically be produced from 6 homozygous inbred lines of maize?",
+      "qh": "मक्का के 6 समयुग्मजी अंतःप्रजाति वंशों (Inbred lines) से सैद्धांतिक रूप से कितने भिन्न द्विसंकर (Double Cross) संकर बनाए जा सकते हैं (व्युत्क्रम छोड़कर)?",
+      "oe": [
+        "45 double crosses",
+        "30 double crosses",
+        "15 double crosses",
+        "90 double crosses"
+      ],
+      "oh": [
+        "45 द्विसंकर",
+        "30 द्विसंकर",
+        "15 द्विसंकर",
+        "90 द्विसंकर"
+      ],
+      "a": 0,
+      "ee": "Number of double crosses = n(n-1)(n-2)(n-3)/8 = (6×5×4×3)/8 = 360/8 = 45. (Single crosses = n(n-1)/2 = 15).",
+      "eh": "द्विसंकरों की संख्या = n(n-1)(n-2)(n-3)/8 = (6×5×4×3)/8 = 45 (एकल संकर = 15)।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Under Jenkins' Method B (1934), the performance of a double-cross hybrid (A × B) × (C × D) is accurately predicted as the mean yield of which four single crosses?",
+      "qh": "जेंकिन्स की विधि B (1934) के अनुसार, द्विसंकर (A × B) × (C × D) की उपज का सटीक पूर्वानुमान किन चार एकल संकरणों के औसत से किया जाता है?",
+      "oe": [
+        "Two parental crosses AB and CD doubled",
+        "Four non-parental crosses AC, AD, BC, BD",
+        "All six single crosses including AB, CD",
+        "Reciprocal crosses BA, DC, CA, and DB"
+      ],
+      "oh": [
+        "दो जनक संकरण AB और CD का दोगुना",
+        "चार गैर-जनक संकरण AC, AD, BC, BD",
+        "AB और CD सहित सभी छह एकल संकरण",
+        "व्युत्क्रम संकरण BA, DC, CA और DB"
+      ],
+      "a": 1,
+      "ee": "Jenkins' Method B averages the four non-parental single crosses (A×C, A×D, B×C, B×D) because those four allelic combinations actually occur in the double cross.",
+      "eh": "जेंकिन्स विधि B में चार गैर-जनक एकल संकरणों (AC, AD, BC, BD) का औसत लिया जाता है क्योंकि यही संयोजन द्विसंकर में बनते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the Cytoplasmic-Genetic Male Sterility (CGMS) three-line hybrid seed production system, what is the exact cytoplasmic and nuclear genotype of the B-line (Maintainer)?",
+      "qh": "कोशिकाद्रव्यी-आनुवंशिक नर बंध्यता (CGMS) तीन-वंश प्रणाली में B-लाइन (अनुरक्षक/Maintainer) का सटीक कोशिकाद्रव्यी एवं केंद्रकीय जीनोटाइप क्या होता है?",
+      "oe": [
+        "Sterile cytoplasm with recessive rfrf",
+        "Sterile cytoplasm with dominant RfRf",
+        "Normal cytoplasm with recessive rfrf",
+        "Normal cytoplasm with dominant RfRf"
+      ],
+      "oh": [
+        "बंध्य कोशिकाद्रव्य एवं अप्रभावी rfrf",
+        "बंध्य कोशिकाद्रव्य एवं प्रभावी RfRf",
+        "सामान्य कोशिकाद्रव्य एवं अप्रभावी rfrf",
+        "सामान्य कोशिकाद्रव्य एवं प्रभावी RfRf"
+      ],
+      "a": 2,
+      "ee": "In CGMS: A-line (male sterile) = S rfrf; B-line (fertile maintainer, isogenic to A) = N rfrf; R-line (fertility restorer) = N/S RfRf.",
+      "eh": "CGMS में A-लाइन = S rfrf (नर बंध्य), B-लाइन = N rfrf (उर्वर अनुरक्षक), और R-लाइन = N/S RfRf (उर्वरता पुनर्स्थापक) होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Why is pure Cytoplasmic Male Sterility (CMS) without a fertility restorer gene commercially practical in onion and ornamentals, but NOT in grain crops like rice or maize?",
+      "qh": "उर्वरता पुनर्स्थापक (Restorer) जीन के बिना शुद्ध कोशिकाद्रव्यी नर बंध्यता (CMS) प्याज और सजावटी पौधों में व्यावहारिक है, पर धान या मक्का में क्यों नहीं?",
+      "oe": [
+        "Maize seeds develop without fertilization",
+        "Onion pollen is always self-incompatible",
+        "Rice lacks mitochondrial DNA genomes",
+        "Economic product is vegetative, not seed"
+      ],
+      "oh": [
+        "मक्का के बीज बिना निषेचन के बनते हैं",
+        "प्याज का पराग सदैव स्व-असंगत होता है",
+        "धान में माइटोकॉन्ड्रियल डीएनए नहीं होता",
+        "आर्थिक उत्पाद कायिक भाग है, बीज नहीं"
+      ],
+      "a": 3,
+      "ee": "Without an Rf restorer gene, the F1 hybrid is male-sterile and sets no seed—acceptable when bulbs/flowers are harvested, but fatal for grain crops.",
+      "eh": "Rf जीन के बिना F1 संकर नर-बंध्य होता है और दाना नहीं बनता; यह कंद/फूल फसलों में उपयोगी है पर अनाज फसलों में नहीं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In a two-line hybrid rice system using TGMS (Temperature-sensitive Genetic Male Sterility), which component of the traditional three-line CGMS system is eliminated?",
+      "qh": "TGMS (तापमान-संवेदनशील आनुवंशिक नर बंध्यता) आधारित दो-वंश संकर धान प्रणाली में पारंपरिक तीन-वंश प्रणाली का कौन सा घटक समाप्त हो जाता है?",
+      "oe": [
+        "Maintainer B-line",
+        "Female sterile A-line",
+        "Pollen donor R-line",
+        "F1 hybrid seed lot"
+      ],
+      "oh": [
+        "अनुरक्षक B-लाइन",
+        "मादा बंध्य A-लाइन",
+        "पराग दाता R-लाइन",
+        "F1 संकर बीज लॉट"
+      ],
+      "a": 0,
+      "ee": "TGMS lines are sterile at high temperatures (for hybrid seed production) and self-fertile at lower temperatures (for self-multiplication), eliminating the B-line.",
+      "eh": "TGMS वंश उच्च तापमान पर नर-बंध्य और निम्न तापमान पर स्व-उर्वर होते हैं, जिससे स्वयं गुणन संभव है और B-लाइन की आवश्यकता समाप्त हो जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which Indian scientist developed 'H-4' (Hybrid-4) in 1970 at Surat, marking the world's first commercially cultivated intraspecific cotton hybrid?",
+      "qh": "किस भारतीय वैज्ञानिक ने 1970 में सूरत में 'H-4' (हाइब्रिड-4) विकसित किया, जो विश्व का प्रथम व्यावसायिक अंतर्जातीय कपास संकर था?",
+      "oe": [
+        "Dr. D.S. Athwal",
+        "Dr. C.T. Patel",
+        "Dr. B.P. Pal",
+        "Dr. M.S. Swaminathan"
+      ],
+      "oh": [
+        "डॉ. डी.एस. अटवाल",
+        "डॉ. सी.टी. पटेल",
+        "डॉ. बी.पी. पाल",
+        "डॉ. एम.एस. स्वामीनाथन"
+      ],
+      "a": 1,
+      "ee": "Dr. C.T. Patel developed H-4 (Gujarat-67 × American Nectariless) in 1970; Dr. D.S. Athwal developed HB-1 (first bajra hybrid, 1965).",
+      "eh": "डॉ. सी.टी. पटेल ने 1970 में H-4 कपास संकर विकसित किया; डॉ. डी.एस. अटवाल ने 1965 में प्रथम बाजरा संकर HB-1 विकसित किया।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In Sporophytic Self-Incompatibility (SSI), commonly found in Brassica crops and radish, the incompatibility reaction of a pollen grain is determined by:",
+      "qh": "ब्रैसिका फसलों और मूली में पाए जाने वाले बीजाणुद्भिद स्व-असंगतता (SSI) में परागकण की असंगतता प्रतिक्रिया किससे निर्धारित होती है?",
+      "oe": [
+        "Cytoplasmic genes of the stigma cells",
+        "Haploid genotype of the pollen grain",
+        "Diploid genotype of pollen-producing plant",
+        "Endosperm ploidy level of the ovule"
+      ],
+      "oh": [
+        "वर्तिकाग्र कोशिकाओं के कोशिकाद्रव्यी जीनों से",
+        "परागकण के अगुणित जीनोटाइप से",
+        "पराग उत्पादक पौधे के द्विगुणित जीनोटाइप से",
+        "बीजांड के भ्रूणपोष गुणिता स्तर से"
+      ],
+      "a": 2,
+      "ee": "In SSI (Brassica, Asteraceae), S-locus proteins from the diploid tapetum coat the pollen exine, so pollen phenotype reflects the diploid sporophyte; in GSI it reflects the haploid pollen genotype.",
+      "eh": "SSI में परागकण की असंगतता द्विगुणित पराग-उत्पादक पौधे (बीजाणुद्भिद) के जीनोटाइप से और GSI में स्वयं अगुणित परागकण के जीनोटाइप से तय होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Gardner's Grid Method of Mass Selection (1961) in maize overcame a major flaw of traditional mass selection primarily by:",
+      "qh": "मक्का में गार्डनर की ग्रिड समूह चयन विधि (1961) ने पारंपरिक समूह चयन की प्रमुख कमी को मुख्यतः किस प्रकार दूर किया?",
+      "oe": [
+        "Advancing only one seed per cob",
+        "Using sterile cytoplasm to block selfing",
+        "Testing every ear in three locations",
+        "Reducing environmental bias via small subplots"
+      ],
+      "oh": [
+        "प्रति भुट्टा केवल एक बीज आगे बढ़ाकर",
+        "स्व-परागण रोकने हेतु बंध्य कोशिकाद्रव्य से",
+        "प्रत्येक भुट्टे का तीन स्थानों पर परीक्षण कर",
+        "छोटे उप-भूखंडों से पर्यावरणीय प्रभाव घटाकर"
+      ],
+      "a": 3,
+      "ee": "Dividing the field into small grids and selecting top plants within each grid neutralizes soil-fertility gradients and boosts selection efficiency.",
+      "eh": "खेत को छोटे ग्रिड (उप-भूखंडों) में बाँटकर प्रत्येक ग्रिड से श्रेष्ठ पौधे चुनने से मृदा उर्वरता के पर्यावरणीय अंतर का प्रभाव समाप्त हो जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In Genetic Male Sterility (GMS) hybrid seed production (e.g., ICPH-8 pigeonpea), why must 50% of plants in the female row be rogued out before flowering?",
+      "qh": "आनुवंशिक नर बंध्यता (GMS) आधारित संकर बीज उत्पादन (जैसे अरहर ICPH-8) में पुष्पन से पूर्व मादा पंक्ति के 50% पौधों की रोगिंग क्यों आवश्यक है?",
+      "oe": [
+        "Msms × msms yields half fertile plants",
+        "Half the seeds fail to germinate well",
+        "Dominant Ms alleles cause seed sterility",
+        "Restorer pollen kills half the ovules"
+      ],
+      "oh": [
+        "Msms × msms से आधे पौधे उर्वर बनते हैं",
+        "आधे बीज ठीक से अंकुरित नहीं होते हैं",
+        "प्रभावी Ms एलील बीज बंध्यता करते हैं",
+        "रिस्टोरर पराग आधे बीजांड नष्ट करता है"
+      ],
+      "a": 0,
+      "ee": "GMS female lines are maintained by crossing msms × Msms, yielding 50% msms (male sterile) and 50% Msms (male fertile) progeny; the fertile 50% must be removed before anthesis.",
+      "eh": "GMS मादा वंश के गुणन (msms × Msms) से 50% नर-बंध्य और 50% नर-उर्वर पौधे बनते हैं; संकर शुद्धता हेतु 50% उर्वर पौधों को हटाना पड़ता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "A Top-Cross (Davis, 1927), defined as crossing an inbred line with an open-pollinated variety, is specifically conducted in maize breeding to evaluate:",
+      "qh": "टॉप-क्रॉस (डेविस, 1927), जिसमें एक अंतःप्रजाति वंश का मुक्त-परागित किस्म से संकरण किया जाता है, मक्का प्रजनन में किसके मूल्यांकन हेतु किया जाता है?",
+      "oe": [
+        "Specific combining ability of two clones",
+        "General combining ability of the inbred",
+        "Cytoplasmic sterility of the tester",
+        "Chromosomal ploidy of the hybrid"
+      ],
+      "oh": [
+        "दो क्लोनों की विशिष्ट संयोजन क्षमता",
+        "अंतःप्रजाति की सामान्य संयोजन क्षमता",
+        "परीक्षक की कोशिकाद्रव्यी बंध्यता",
+        "संकर की गुणसूत्रीय बहुगुणिता"
+      ],
+      "a": 1,
+      "ee": "Because an open-pollinated variety has a broad genetic base, crossing an inbred with it measures the inbred's General Combining Ability (GCA).",
+      "eh": "मुक्त-परागित किस्म का आनुवंशिक आधार व्यापक होता है, अतः इसके साथ संकरण अंतःप्रजाति की सामान्य संयोजन क्षमता (GCA) का मापन करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Increased vegetative size and vigor in an interspecific hybrid accompanied by complete sterility and reduced reproductive fitness is strictly termed:",
+      "qh": "अंतर्जातीय संकर में बढ़ी हुई कायिक वृद्धि और ओज, जिसके साथ पूर्ण बंध्यता एवं प्रजनन क्षमता में कमी हो, क्या कहलाता है?",
+      "oe": [
+        "Euheterosis",
+        "Heterobeltiosis",
+        "Luxuriance",
+        "Economic heterosis"
+      ],
+      "oh": [
+        "यूहेटेरोसिस",
+        "हेटेरोबेल्टिओसिस",
+        "लक्ज़ूरिएंस",
+        "आर्थिक संकर ओज"
+      ],
+      "a": 2,
+      "ee": "Dobzhansky (1952) distinguished true adaptive heterosis (Euheterosis) from Luxuriance (pseudo-heterosis), where interspecific hybrids grow large vegetatively but are sterile.",
+      "eh": "डोबज़ैन्स्की (1952) के अनुसार लक्ज़ूरिएंस (छद्म संकर ओज) में कायिक वृद्धि तो अधिक होती है पर संकर बंध्य होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which statement accurately differentiates Half-Sib family selection from Full-Sib family selection in population improvement?",
+      "qh": "आबादी सुधार में अर्ध-सहोदर (Half-Sib) परिवार चयन और पूर्ण-सहोदर (Full-Sib) परिवार चयन के बीच सही अंतर कौन सा है?",
+      "oe": [
+        "Half-sibs require emasculation; full-sibs do not",
+        "Half-sibs share both parents; full-sibs share one",
+        "Half-sibs are clonal; full-sibs are inbred",
+        "Half-sibs share one parent; full-sibs share both"
+      ],
+      "oh": [
+        "अर्ध-सहोदर में विपुंसन आवश्यक; पूर्ण-सहोदर में नहीं",
+        "अर्ध-सहोदर में दोनों जनक; पूर्ण-सहोदर में एक समान",
+        "अर्ध-सहोदर क्लोन हैं; पूर्ण-सहोदर अंतःप्रजाति हैं",
+        "अर्ध-सहोदर में एक जनक; पूर्ण-सहोदर में दोनों समान"
+      ],
+      "a": 3,
+      "ee": "Half-sibs share only one common parent (typically open-pollinated seed from one female plant), whereas full-sibs share both male and female parents via controlled biparental crosses.",
+      "eh": "अर्ध-सहोदर परिवारों में केवल एक जनक (प्रायः मादा) समान होता है, जबकि पूर्ण-सहोदर परिवार नियंत्रित संकरण से दोनों जनक साझा करते हैं।"
+    }
+  ]
+}

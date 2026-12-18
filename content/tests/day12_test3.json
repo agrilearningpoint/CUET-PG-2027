@@ -1,0 +1,536 @@
+{
+  "slug": "day12_test3",
+  "title": "Day 12 · Test 12C: Combined Revision (N23 + N24)",
+  "day": 12,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N23+N24",
+  "duration_seconds": 1500,
+  "contents_summary": "Combined Revision — Soil Chemistry & Plant Nutrition (25 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "A soil sample shows a pH of 5.2 in distilled water (1:2.5) and 4.4 in 1 N KCl solution. The marked drop in pH upon adding KCl directly reflects the presence of:",
+      "qh": "एक मृदा नमूने का pH आसुत जल (1:2.5) में 5.2 तथा 1 N KCl विलयन में 4.4 आता है। KCl मिलाने पर pH में यह स्पष्ट गिरावट सीधे किसकी उपस्थिति दर्शाती है?",
+      "oe": [
+        "Exchangeable reserve acidity",
+        "Active acidity in soil solution",
+        "Residual non-exchangeable acidity",
+        "Calcareous alkaline buffering"
+      ],
+      "oh": [
+        "विनिमयशील आरक्षित अम्लता",
+        "मृदा विलयन की सक्रिय अम्लता",
+        "अवशिष्ट गैर-विनिमय अम्लता",
+        "चूनायुक्त क्षारीय बफरिंग"
+      ],
+      "a": 0,
+      "ee": "1 N KCl displaces adsorbed H+ and Al3+ ions from the clay-humus exchange complex into solution, measuring active plus exchangeable (reserve) acidity.",
+      "eh": "1 N KCl मृदा कोलाइड पर अधिशोषित H+ और Al3+ आयनों को विलयन में विस्थापित करता है, जिससे विनिमयशील आरक्षित अम्लता मापी जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "Which soil component exhibits the highest Cation Exchange Capacity (CEC) per unit mass, often ranging between 150 and 300 cmol(p+)/kg at neutral pH?",
+      "qh": "कौन सा मृदा घटक प्रति इकाई द्रव्यमान सर्वाधिक धनायन विनिमय क्षमता (CEC) दर्शाता है, जो उदासीन pH पर 150 से 300 cmol(p+)/kg तक होती है?",
+      "oe": [
+        "Montmorillonite clay",
+        "Well-decomposed humus",
+        "Vermiculite mineral",
+        "Kaolinite silicate"
+      ],
+      "oh": [
+        "मॉन्टमोरिलोनाइट क्ले",
+        "पूर्णतः अपघटित ह्यूमस",
+        "वर्मिक्युलाइट खनिज",
+        "केओलिनाइट सिलिकेट"
+      ],
+      "a": 1,
+      "ee": "Humus has the highest CEC (150–300 cmol(p+)/kg), followed by vermiculite (100–150), montmorillonite (80–100), illite (15–40), and kaolinite (3–15).",
+      "eh": "ह्यूमस की CEC सर्वाधिक (150–300 cmol(p+)/kg) होती है, इसके बाद वर्मिक्युलाइट (100–150), मॉन्टमोरिलोनाइट (80–100) और केओलिनाइट (3–15) आते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "A sandy loam soil (pH 5.0, CEC 6 cmol/kg) and a clay loam soil (pH 5.0, CEC 28 cmol/kg) both require liming to pH 6.5. Which statement is agronomically accurate?",
+      "qh": "एक बलुई दोमट मृदा (pH 5.0, CEC 6) और एक मटियार दोमट मृदा (pH 5.0, CEC 28) दोनों को pH 6.5 तक चूना देना है। कौन सा कथन सस्य-वैज्ञानिक रूप से सही है?",
+      "oe": [
+        "Sandy loam needs higher lime dose",
+        "Both soils need identical lime dose",
+        "Clay loam needs higher lime dose",
+        "Neither soil needs liming at pH 5.0"
+      ],
+      "oh": [
+        "बलुई दोमट को अधिक चूना चाहिए",
+        "दोनों मृदाओं को समान चूना चाहिए",
+        "मटियार दोमट को अधिक चूना चाहिए",
+        "pH 5.0 पर किसी को चूना नहीं चाहिए"
+      ],
+      "a": 2,
+      "ee": "Higher CEC and clay content confer greater reserve acidity and buffering capacity, so clay loam requires substantially more lime than sandy loam at the same pH.",
+      "eh": "उच्च CEC और क्ले मात्रा के कारण मटियार दोमट की बफरिंग क्षमता व आरक्षित अम्लता अधिक होती है, अतः इसे अधिक चूने की आवश्यकता होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "In the classical alkaline extraction fractionation of soil humus, the fraction that is soluble in both alkali (NaOH) and acid (HCl) and has the lowest molecular weight is:",
+      "qh": "मृदा ह्यूमस के पारंपरिक क्षारीय निष्कर्षण वर्गीकरण में, वह अंश जो क्षार (NaOH) और अम्ल (HCl) दोनों में घुलनशील होता है तथा जिसका अणुभार न्यूनतम है:",
+      "oe": [
+        "Humic acid fraction",
+        "Hymatomelanic acid",
+        "Insoluble humin fraction",
+        "Fulvic acid fraction"
+      ],
+      "oh": [
+        "ह्यूमिक अम्ल अंश",
+        "हाइमैटोमेलैनिक अम्ल",
+        "अघुलनशील ह्यूमिन अंश",
+        "फल्विक अम्ल अंश"
+      ],
+      "a": 3,
+      "ee": "Fulvic acid is yellow-brown, lowest in molecular weight, highest in CEC/oxygen groups, and soluble in both alkali and acid; humic acid precipitates in acid, while humin is insoluble in both.",
+      "eh": "फल्विक अम्ल क्षार व अम्ल दोनों में घुलनशील होता है और इसका अणुभार सबसे कम होता है; ह्यूमिक अम्ल अम्ल में अवक्षेपित होता है और ह्यूमिन दोनों में अघुलनशील है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "Incorporating raw wheat straw with a C:N ratio of 80:1 into a moist arable soil without supplemental nitrogen will immediately trigger:",
+      "qh": "बिना अतिरिक्त नाइट्रोजन दिए 80:1 C:N अनुपात वाले कच्चे गेहूँ के भूसे को नम कृषि मृदा में मिलाने पर तुरंत कौन सी प्रक्रिया शुरू होगी?",
+      "oe": [
+        "Temporary microbial immobilization",
+        "Rapid net nitrogen mineralization",
+        "Accelerated autotrophic nitrification",
+        "Immediate ammonia volatilization"
+      ],
+      "oh": [
+        "अस्थायी सूक्ष्मजीवी स्थिरीकरण",
+        "तीव्र शुद्ध नाइट्रोजन खनिजीकरण",
+        "त्वरित स्वपोषी नाइट्रीकरण",
+        "तत्काल अमोनिया वाष्पीकरण"
+      ],
+      "a": 0,
+      "ee": "When residue C:N ratio exceeds 30:1, soil heterotrophs immobilize available mineral N (NH4+/NO3-) from soil solution to build microbial biomass, causing temporary N depression.",
+      "eh": "जब अवशेष का C:N अनुपात 30:1 से अधिक होता है, तो सूक्ष्मजीव मृदा विलयन से उपलब्ध नाइट्रोजन को अपने शरीर में स्थिर (Immobilize) कर लेते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "According to the USDA salinity classification, a soil with ECe = 6.5 dS/m, ESP = 10%, and pH = 8.1 is categorized as:",
+      "qh": "USDA लवणता वर्गीकरण के अनुसार, ECe = 6.5 dS/m, ESP = 10% और pH = 8.1 वाली मृदा को किस श्रेणी में रखा जाता है?",
+      "oe": [
+        "Sodic alkali soil",
+        "Saline soil",
+        "Saline-sodic soil",
+        "Normal arable soil"
+      ],
+      "oh": [
+        "सोडिक क्षारीय मृदा",
+        "लवणीय मृदा",
+        "लवणीय-सोडिक मृदा",
+        "सामान्य कृषि मृदा"
+      ],
+      "a": 1,
+      "ee": "Saline soils have ECe > 4 dS/m, ESP < 15%, and pH < 8.5. Sodic soils have ECe < 4, ESP > 15, pH > 8.5; Saline-sodic soils have ECe > 4 and ESP > 15.",
+      "eh": "लवणीय मृदा (Saline soil) में ECe > 4 dS/m, ESP < 15% और pH < 8.5 होता है। सोडिक मृदा में ESP > 15% और pH > 8.5 होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "In the routine laboratory conversion of Walkley–Black organic carbon (%) to soil organic matter (%), the standard Van Bemmelen multiplication factor used is:",
+      "qh": "प्रयोगशाला में वॉकले-ब्लैक जैविक कार्बन (%) को मृदा जैविक पदार्थ (%) में बदलने हेतु प्रयुक्त मानक वैन बेमेलेन गुणांक क्या है?",
+      "oe": [
+        "1.424",
+        "2.290",
+        "1.724",
+        "1.330"
+      ],
+      "oh": [
+        "1.424",
+        "2.290",
+        "1.724",
+        "1.330"
+      ],
+      "a": 2,
+      "ee": "Van Bemmelen factor = 1.724, assuming soil organic matter contains approximately 58% organic carbon (100 / 58 = 1.724).",
+      "eh": "वैन बेमेलेन गुणांक 1.724 है, क्योंकि यह माना जाता है कि मृदा जैविक पदार्थ में लगभग 58% जैविक कार्बन होता है (100 / 58 = 1.724)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "The characteristic C:N ratio of well-humified organic matter in cultivated Indian mineral soils typically stabilizes around:",
+      "qh": "कृषि योग्य भारतीय खनिज मृदाओं में पूर्णतः ह्यूमसयुक्त जैविक पदार्थ का विशिष्ट C:N अनुपात सामान्यतः किसके आसपास स्थिर होता है?",
+      "oe": [
+        "4:1 to 6:1",
+        "60:1 to 80:1",
+        "25:1 to 35:1",
+        "10:1 to 12:1"
+      ],
+      "oh": [
+        "4:1 से 6:1",
+        "60:1 से 80:1",
+        "25:1 से 35:1",
+        "10:1 से 12:1"
+      ],
+      "a": 3,
+      "ee": "Humus in cultivated mineral soils stabilizes at a C:N ratio of 10:1 to 12:1, whereas bacteria are ~5:1, fungi ~10:1, legumes ~20:1, and cereal straw 80:1–100:1.",
+      "eh": "कृषि मृदाओं के ह्यूमस में C:N अनुपात 10:1 से 12:1 पर स्थिर होता है, जबकि जीवाणुओं में ~5:1 और अनाज के भूसे में 80:1–100:1 होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "Why does pH-dependent negative charge dominate in kaolinite and humus, whereas permanent isomorphous substitution charge dominates in montmorillonite?",
+      "qh": "केओलिनाइट और ह्यूमस में pH-आधारित ऋणात्मक आवेश प्रमुख क्यों होता है, जबकि मॉन्टमोरिलोनाइट में स्थायी समरूपी प्रतिस्थापन आवेश प्रमुख होता है?",
+      "oe": [
+        "Dissociation of edge OH and COOH groups",
+        "Substitution of Mg2+ by Al3+ in octahedra",
+        "Hydrolysis of interlayer potassium ions",
+        "Precipitation of calcium carbonate films"
+      ],
+      "oh": [
+        "किनारे के OH व COOH समूहों का वियोजन",
+        "अष्टफलक में Mg2+ का Al3+ से प्रतिस्थापन",
+        "अंतर-परत पोटैशियम आयनों का जल-अपघटन",
+        "कैल्शियम कार्बोनेट परत का अवक्षेपण"
+      ],
+      "a": 0,
+      "ee": "In humus and kaolinite, deprotonation of phenolic/carboxyl (–COOH, –OH) and broken-edge silanol groups at higher pH creates pH-dependent negative charge.",
+      "eh": "ह्यूमस और केओलिनाइट में उच्च pH पर कार्बोक्सिल (–COOH) व हाइड्रॉक्सिल (–OH) समूहों से H+ आयन निकलने पर pH-आधारित ऋणात्मक आवेश बनता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "Which soil pH range provides the maximum balanced availability of macronutrients and micronutrients for most field crops?",
+      "qh": "अधिकांश प्रक्षेत्र फसलों के लिए वृहत् एवं सूक्ष्म पोषक तत्वों की सर्वाधिक संतुलित उपलब्धता किस मृदा pH परास में होती है?",
+      "oe": [
+        "4.5 to 5.5",
+        "6.5 to 7.5",
+        "7.8 to 8.6",
+        "5.0 to 5.8"
+      ],
+      "oh": [
+        "4.5 से 5.5",
+        "6.5 से 7.5",
+        "7.8 से 8.6",
+        "5.0 से 5.8"
+      ],
+      "a": 1,
+      "ee": "A soil pH of 6.5–7.5 minimizes P fixation by Fe/Al (acidic) and Ca (alkaline) while maintaining adequate solubility of N, K, S, Ca, Mg, and micronutrients.",
+      "eh": "6.5 से 7.5 pH पर लोहे/एल्युमिनियम व कैल्शियम द्वारा फॉस्फोरस स्थिरीकरण न्यूनतम रहता है और अधिकांश पोषक तत्व संतुलित रूप से उपलब्ध होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "When a soil's pH decreases from 6.0 to 4.0, the hydrogen ion (H+) activity in the soil solution increases by a factor of:",
+      "qh": "जब किसी मृदा का pH 6.0 से घटकर 4.0 हो जाता है, तो मृदा विलयन में हाइड्रोजन आयन (H+) की सक्रियता कितने गुना बढ़ जाती है?",
+      "oe": [
+        "2 times",
+        "20 times",
+        "100 times",
+        "1000 times"
+      ],
+      "oh": [
+        "2 गुना",
+        "20 गुना",
+        "100 गुना",
+        "1000 गुना"
+      ],
+      "a": 2,
+      "ee": "Because pH is a negative base-10 logarithmic scale (−log10[H+]), a 2-unit decrease represents a 10² = 100-fold increase in H+ activity.",
+      "eh": "चूँकि pH ऋणात्मक लघुगणकीय पैमाना (−log10[H+]) है, इसलिए 2 इकाई की कमी H+ सक्रियता में 10² = 100 गुना वृद्धि दर्शाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "Which single micronutrient increases in plant availability as soil pH rises from acidic (5.0) to mildly alkaline (7.5), opposite to Fe, Mn, Zn, and Cu?",
+      "qh": "कौन सा एकमात्र सूक्ष्म पोषक तत्व मृदा pH के अम्लीय (5.0) से हल्का क्षारीय (7.5) होने पर अधिक उपलब्ध होता है, जो Fe, Mn, Zn व Cu के विपरीत है?",
+      "oe": [
+        "Boron",
+        "Manganese",
+        "Copper",
+        "Molybdenum"
+      ],
+      "oh": [
+        "बोरॉन",
+        "मैंगनीज",
+        "कॉपर",
+        "मोलिब्डेनम"
+      ],
+      "a": 3,
+      "ee": "Molybdenum exists as the molybdate anion (MoO4²⁻), which is strongly adsorbed by Fe/Al oxides at low pH and becomes more soluble as pH increases.",
+      "eh": "मोलिब्डेनम (MoO4²⁻) अम्लीय मृदा में Fe/Al ऑक्साइड से बंध जाता है और pH बढ़ने (चूना डालने) पर इसकी उपलब्धता बढ़ती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "According to the classic Arnon and Stout (1939) criteria of nutrient essentiality, which condition is NOT one of the three mandatory requirements?",
+      "qh": "आर्नोन और स्टाउट (1939) के पोषक तत्व अनिवार्यता के तीन मानदंडों के अनुसार, कौन सी शर्त अनिवार्य आवश्यकताओं में शामिल नहीं है?",
+      "oe": [
+        "Present in high soil concentration",
+        "Specific and non-replaceable",
+        "Directly involved in metabolism",
+        "Needed to complete life cycle"
+      ],
+      "oh": [
+        "मृदा में उच्च सांद्रता में उपस्थिति",
+        "विशिष्ट एवं अपरिवर्तनीय कार्य",
+        "उपापचय में प्रत्यक्ष सहभागिता",
+        "जीवन चक्र पूर्ण करने हेतु आवश्यक"
+      ],
+      "a": 0,
+      "ee": "Arnon & Stout's 3 criteria: (1) necessary to complete vegetative/reproductive life cycle, (2) specific/non-substitutable, (3) directly involved in plant metabolism. High soil concentration is not required.",
+      "eh": "आर्नोन और स्टाउट के तीन मानदंड हैं: जीवन चक्र पूर्ण करना, विशिष्ट कार्य (प्रतिस्थापन असंभव) तथा उपापचय में प्रत्यक्ष भूमिका; मृदा में उच्च सांद्रता मानदंड नहीं है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "Which element was added as the 17th essential plant nutrient (Brown et al., 1987) due to its indispensable role as the metallic cofactor of urease enzyme?",
+      "qh": "यूरिएज़ (Urease) एंजाइम के धात्विक सह-कारक के रूप में अनिवार्य भूमिका के कारण किस तत्व को 17वें आवश्यक पोषक तत्व (ब्राउन, 1987) के रूप में जोड़ा गया?",
+      "oe": [
+        "Silicon",
+        "Nickel",
+        "Cobalt",
+        "Selenium"
+      ],
+      "oh": [
+        "सिलिकॉन",
+        "निकेल",
+        "कोबाल्ट",
+        "सेलेनियम"
+      ],
+      "a": 1,
+      "ee": "Nickel (Ni) is the 17th essential element (functional constituent of urease, converting urea to NH3 and preventing toxic urea accumulation in leaf tips).",
+      "eh": "निकेल (Ni) 17वाँ आवश्यक पोषक तत्व है, जो यूरिएज़ एंजाइम का अनिवार्य घटक है और पत्तियों में यूरिया विषाक्तता रोकता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "Because of its phloem immobility inside the plant, deficiency symptoms of Calcium (Ca) and Boron (B) appear first on:",
+      "qh": "पौधे के भीतर फ्लोएम में अचल (Immobile) होने के कारण कैल्शियम (Ca) और बोरॉन (B) की कमी के लक्षण सर्वप्रथम कहाँ प्रकट होते हैं?",
+      "oe": [
+        "Older basal leaves",
+        "Middle mature leaves",
+        "Terminal buds and young tips",
+        "Mature woody stems"
+      ],
+      "oh": [
+        "पुरानी निचली पत्तियों पर",
+        "मध्यम परिपक्व पत्तियों पर",
+        "शीर्ष कलिकाओं व नई कोपलों पर",
+        "परिपक्व काष्ठीय तनों पर"
+      ],
+      "a": 2,
+      "ee": "Ca and B are immobile in phloem, so deficiency shows first at terminal growing points/apical meristems; mobile nutrients (N, P, K, Mg, Mo) show deficiency on older lower leaves.",
+      "eh": "Ca और B फ्लोएम में अचल होते हैं, अतः इनकी कमी शीर्ष कलिकाओं और नई वृद्धि पर दिखती है, जबकि चल तत्वों (N, P, K, Mg) की कमी पुरानी पत्तियों पर दिखती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "The physiological disorder 'Khaira disease' of rice, characterized by dusty brown spots on lower leaves and stunted growth in calcareous soils, is caused by deficiency of:",
+      "qh": "चूनायुक्त मृदाओं में धान की निचली पत्तियों पर धूल जैसे भूरे धब्बे और अवरुद्ध वृद्धि वाला 'खैरा रोग' किस पोषक तत्व की कमी से होता है?",
+      "oe": [
+        "Iron",
+        "Copper",
+        "Manganese",
+        "Zinc"
+      ],
+      "oh": [
+        "आयरन",
+        "कॉपर",
+        "मैंगनीज",
+        "जिंक"
+      ],
+      "a": 3,
+      "ee": "Khaira disease of rice (first reported by Y.L. Nene at Pantnagar, 1966) is caused by Zinc (Zn) deficiency and corrected by spraying 0.5% ZnSO4 + 0.25% lime.",
+      "eh": "धान का खैरा रोग (वाई.एल. नेने, 1966) जिंक की कमी से होता है; इसके उपचार हेतु 0.5% जिंक सल्फेट + 0.25% चूने का छिड़काव करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "'Whiptail' disorder in cauliflower, where leaf blades fail to develop leaving only distorted bare midribs in acidic soils, results from deficiency of:",
+      "qh": "अम्लीय मृदाओं में फूलगोभी का 'व्हिपटेल' (Whiptail) विकार, जिसमें पर्णफलक विकसित नहीं होता और केवल मध्यशिरा बचती है, किसकी कमी से होता है?",
+      "oe": [
+        "Molybdenum",
+        "Boron",
+        "Calcium",
+        "Magnesium"
+      ],
+      "oh": [
+        "मोलिब्डेनम",
+        "बोरॉन",
+        "कैल्शियम",
+        "मैग्नीशियम"
+      ],
+      "a": 0,
+      "ee": "Molybdenum deficiency causes Whiptail in cauliflower (and scald in beans) because Mo is essential for nitrate reductase and nitrogenase enzymes.",
+      "eh": "फूलगोभी में व्हिपटेल विकार मोलिब्डेनम की कमी से होता है क्योंकि यह नाइट्रेट रिडक्टेस एंजाइम का आवश्यक घटक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "Blossom End Rot (BER) of tomato and pepper, and Bitter Pit of apple, are classic physiological disorders triggered by localized deficiency of:",
+      "qh": "टमाटर व मिर्च का ब्लॉसम एंड रॉट (BER) और सेब का बिटर पिट (Bitter Pit) किस पोषक तत्व की स्थानीय कमी से होने वाले प्रमुख विकार हैं?",
+      "oe": [
+        "Potassium",
+        "Calcium",
+        "Magnesium",
+        "Sulphur"
+      ],
+      "oh": [
+        "पोटैशियम",
+        "कैल्शियम",
+        "मैग्नीशियम",
+        "सल्फर"
+      ],
+      "a": 1,
+      "ee": "Calcium forms calcium pectate in the middle lamella; poor xylem transport to distal fruit tissue causes cell breakdown (Blossom End Rot in tomato, Bitter Pit in apple).",
+      "eh": "कैल्शियम कोशिका भित्ति के मध्य पटलिका में कैल्शियम पेक्टेट बनाता है; फल के सिरे तक कम पहुँचने से टमाटर में ब्लॉसम एंड रॉट व सेब में बिटर पिट होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "The 'Dieback' and 'Exanthema' disorders of citrus, as well as 'Reclamation disease' of cereals on organic peat soils, are caused by deficiency of:",
+      "qh": "नींबूवर्गीय फलों में 'डाईबैक' व 'एक्सेंथेमा' तथा पीट मृदाओं में अनाज का 'रिक्लेमेशन रोग' किस पोषक तत्व की कमी से होता है?",
+      "oe": [
+        "Zinc",
+        "Boron",
+        "Copper",
+        "Iron"
+      ],
+      "oh": [
+        "जिंक",
+        "बोरॉन",
+        "कॉपर",
+        "आयरन"
+      ],
+      "a": 2,
+      "ee": "Copper (Cu) is strongly chelated by peat organic matter, causing Reclamation disease in oats/cereals and Dieback/Exanthema in citrus.",
+      "eh": "पीट मृदाओं में कॉपर जैविक पदार्थ से बंध जाता है, जिससे अनाज में रिक्लेमेशन रोग और नींबूवर्गीय फलों में डाईबैक व एक्सेंथेमा होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "In plant nutrition diagnostics, 'Hidden Hunger' specifically refers to a situation where a crop:",
+      "qh": "पादप पोषण निदान में 'प्रच्छन्न भूख' (Hidden Hunger) विशेष रूप से उस स्थिति को दर्शाती है जहाँ फसल:",
+      "oe": [
+        "Shows severe leaf necrosis",
+        "Recovers after foliar spraying",
+        "Exhibits luxury nutrient uptake",
+        "Suffers yield loss without symptoms"
+      ],
+      "oh": [
+        "गंभीर पर्ण ऊतकक्षय दिखाती है",
+        "पर्णीय छिड़काव से ठीक होती है",
+        "अतिरिक्त विलासी अवशोषण करती है",
+        "बिना बाह्य लक्षण के उपज खोती है"
+      ],
+      "a": 3,
+      "ee": "Hidden hunger occurs when nutrient concentration lies in the marginal zone below the critical level: no visible visual deficiency symptoms appear, yet yield is significantly reduced.",
+      "eh": "प्रच्छन्न भूख (Hidden Hunger) में पोषक तत्व की कमी के बाह्य लक्षण नहीं दिखते, परंतु क्रांतिक स्तर से नीचे होने के कारण उपज में भारी गिरावट आती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "Which element forms the central metallic atom of the porphyrin ring in the chlorophyll molecule and also acts as a ribosome-subunit bridge?",
+      "qh": "कौन सा तत्व क्लोरोफिल अणु के पॉर्फिरिन वलय का केंद्रीय धात्विक परमाणु है और राइबोसोम उप-इकाइयों के संयोजन में भी सहायक है?",
+      "oe": [
+        "Magnesium",
+        "Iron",
+        "Manganese",
+        "Zinc"
+      ],
+      "oh": [
+        "मैग्नीशियम",
+        "आयरन",
+        "मैंगनीज",
+        "जिंक"
+      ],
+      "a": 0,
+      "ee": "Magnesium (Mg2+) is the central atom of chlorophyll (a and b); its deficiency causes interveinal chlorosis on older leaves (e.g., Sand drown of tobacco).",
+      "eh": "मैग्नीशियम (Mg2+) क्लोरोफिल अणु का केंद्रीय परमाणु है; इसकी कमी से पुरानी पत्तियों की शिराओं के बीच पीलापन (जैसे तंबाकू में सैंड ड्राउन) आता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "Which nutrient is uniquely involved in the biosynthesis of Tryptophan, the direct metabolic precursor of Indole-3-Acetic Acid (IAA / Auxin)?",
+      "qh": "कौन सा पोषक तत्व ट्रिप्टोफैन के जैव-संश्लेषण में विशिष्ट भूमिका निभाता है, जो इंडोल-3-एसिटिक अम्ल (IAA / ऑक्सिन) का प्रत्यक्ष पूर्वगामी है?",
+      "oe": [
+        "Boron",
+        "Zinc",
+        "Manganese",
+        "Copper"
+      ],
+      "oh": [
+        "बोरॉन",
+        "जिंक",
+        "मैंगनीज",
+        "कॉपर"
+      ],
+      "a": 1,
+      "ee": "Zinc is required for tryptophan synthesis (precursor of IAA); Zn deficiency therefore causes shortened internodes and 'Little Leaf' in brinjal, mango, and citrus.",
+      "eh": "जिंक ट्रिप्टोफैन (ऑक्सिन के पूर्वगामी) के संश्लेषण हेतु आवश्यक है; इसकी कमी से बैंगन, आम व नींबू में 'लिटिल लीफ' (छोटी पत्ती) विकार होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "Which group of elements is classified as 'Beneficial Elements' (not universally essential for all plants, yet stimulating growth in specific crops like rice, sugarbeet, or legumes)?",
+      "qh": "कौन सा तत्व समूह 'लाभकारी तत्वों' (Beneficial Elements) में वर्गीकृत है, जो सभी पौधों हेतु अनिवार्य नहीं हैं पर धान, चुकंदर या दलहन की वृद्धि बढ़ाते हैं?",
+      "oe": [
+        "Ca, Mg, Fe, Mn",
+        "N, P, K, S",
+        "Na, Si, Co, Se",
+        "B, Zn, Cu, Mo"
+      ],
+      "oh": [
+        "Ca, Mg, Fe, Mn",
+        "N, P, K, S",
+        "Na, Si, Co, Se",
+        "B, Zn, Cu, Mo"
+      ],
+      "a": 2,
+      "ee": "Sodium (Na, C4/sugarbeet), Silicon (Si, rice/sugarcane lodging & blast resistance), Cobalt (Co, vitamin B12 in Rhizobium), and Selenium (Se) are classic beneficial elements.",
+      "eh": "सोडियम (Na), सिलिकॉन (Si), कोबाल्ट (Co) और सेलेनियम (Se) लाभकारी तत्व हैं; ये विशेष फसलों (जैसे धान में Si, दलहन में Co) की वृद्धि बढ़ाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "In oilseed and pulse crops, Sulphur (S) is directly required for synthesizing which pair of sulphur-containing essential amino acids?",
+      "qh": "तिलहन और दलहन फसलों में सल्फर (S) किन दो सल्फर-युक्त आवश्यक अमीनो अम्लों के संश्लेषण हेतु प्रत्यक्ष रूप से आवश्यक है?",
+      "oe": [
+        "Lysine and Arginine",
+        "Alanine and Valine",
+        "Proline and Glycine",
+        "Cysteine and Methionine"
+      ],
+      "oh": [
+        "लाइसिन और आर्जिनिन",
+        "एलानीन और वैलीन",
+        "प्रोलीन और ग्लाइसिन",
+        "सिस्टीन और मेथियोनीन"
+      ],
+      "a": 3,
+      "ee": "Sulphur is a structural constituent of cysteine, cystine, and methionine, as well as glucosinolates (pungency in mustard/onion) and coenzyme A.",
+      "eh": "सल्फर सिस्टीन, सिस्टाइन व मेथियोनीन अमीनो अम्लों तथा सरसों/प्याज में तीखेपन (ग्लूकोसाइनोलेट्स) के निर्माण का प्रमुख घटक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N23_N24",
+      "qe": "Hollow stem of cauliflower, heart rot of sugarbeet, internal necrosis of aonla, and hen-and-chicken disorder of grape are all caused by deficiency of:",
+      "qh": "फूलगोभी का खोखला तना, चुकंदर का हार्ट रॉट, आंवले का आंतरिक ऊतकक्षय और अंगूर का हेन-एंड-चिकन विकार किसकी कमी से होते हैं?",
+      "oe": [
+        "Boron",
+        "Calcium",
+        "Zinc",
+        "Manganese"
+      ],
+      "oh": [
+        "बोरॉन",
+        "कैल्शियम",
+        "जिंक",
+        "मैंगनीज"
+      ],
+      "a": 0,
+      "ee": "Boron governs cell wall cross-linking, sugar translocation, and pollen tube germination; its deficiency causes hollow stem, heart rot, internal necrosis, and uneven berry size.",
+      "eh": "बोरॉन शर्करा संवहन, पराग नलिका अंकुरण व कोशिका विभाजन को नियंत्रित करता है; इसकी कमी से ये सभी दैहिक विकार उत्पन्न होते हैं।"
+    }
+  ]
+}

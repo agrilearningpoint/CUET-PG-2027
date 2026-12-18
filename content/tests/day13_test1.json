@@ -1,0 +1,431 @@
+{
+  "slug": "day13_test1",
+  "title": "Day 13 · Test 13A: N25 Soil Fertility Evaluation, Soil Testing & Nutrient Management",
+  "day": 13,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N25",
+  "duration_seconds": 1200,
+  "contents_summary": "N25 Soil Testing, DRIS, STCR, 4R & Critical Limits (10 PDF + 10 New)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "For estimating available phosphorus in neutral to alkaline and calcareous Indian soils (pH > 6.5), the standard laboratory extractant developed by Olsen (1954) is:",
+      "qh": "उदासीन से क्षारीय एवं चूनायुक्त भारतीय मृदाओं (pH > 6.5) में उपलब्ध फॉस्फोरस के आकलन हेतु ओल्सन (1954) द्वारा विकसित मानक निष्कर्षक है:",
+      "oe": [
+        "0.5 M NaHCO3 at pH 8.5",
+        "0.03 N NH4F + 0.025 N HCl",
+        "1 N Neutral NH4OAc pH 7.0",
+        "0.005 M DTPA at pH 7.3"
+      ],
+      "oh": [
+        "pH 8.5 पर 0.5 M NaHCO3",
+        "0.03 N NH4F + 0.025 N HCl",
+        "pH 7.0 पर 1 N NH4OAc",
+        "pH 7.3 पर 0.005 M DTPA"
+      ],
+      "a": 0,
+      "ee": "Olsen's method uses 0.5 M NaHCO3 (pH 8.5) for neutral/alkaline/calcareous soils; Bray & Kurtz No. 1 (0.03 N NH4F + 0.025 N HCl) is used for acid soils.",
+      "eh": "क्षारीय व चूनायुक्त मृदाओं के लिए ओल्सन विधि (0.5 M NaHCO3, pH 8.5) और अम्लीय मृदाओं के लिए ब्रे-1 विधि (NH4F + HCl) प्रयुक्त होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the Subbiah and Asija (1956) method widely used across Indian Soil Testing Laboratories to estimate available soil nitrogen, soil is distilled with:",
+      "qh": "भारतीय मृदा परीक्षण प्रयोगशालाओं में उपलब्ध नाइट्रोजन के आकलन हेतु प्रयुक्त सुब्बैया और असीजा (1956) विधि में मृदा का आसवन किसके साथ किया जाता है?",
+      "oe": [
+        "Concentrated H2SO4 + CuSO4",
+        "Alkaline 0.32% KMnO4",
+        "1 N K2Cr2O7 + H2SO4",
+        "2 M KCl shaking extract"
+      ],
+      "oh": [
+        "सांद्र H2SO4 + CuSO4",
+        "क्षारीय 0.32% KMnO4",
+        "1 N K2Cr2O7 + H2SO4",
+        "2 M KCl निष्कर्षण घोल"
+      ],
+      "a": 1,
+      "ee": "Subbiah & Asija (1956) uses alkaline 0.32% KMnO4 + 2.5% NaOH to oxidize easily mineralizable organic N to NH3; Kjeldahl measures total N.",
+      "eh": "सुब्बैया और असीजा विधि में क्षारीय 0.32% KMnO4 और 2.5% NaOH द्वारा आसानी से खनिजीकृत होने वाली उपलब्ध नाइट्रोजन मापी जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the Walkley–Black wet oxidation method for soil organic carbon, the oxidizing agent (1 N K2Cr2O7 + conc. H2SO4) recovers approximately what percentage of total organic carbon?",
+      "qh": "मृदा जैविक कार्बन की वॉकले-ब्लैक आर्द्र ऑक्सीकरण विधि में ऑक्सीकारक (1 N K2Cr2O7 + सांद्र H2SO4) कुल जैविक कार्बन का लगभग कितना प्रतिशत ऑक्सीकृत करता है?",
+      "oe": [
+        "58 percent",
+        "95 percent",
+        "77 percent",
+        "45 percent"
+      ],
+      "oh": [
+        "58 प्रतिशत",
+        "95 प्रतिशत",
+        "77 प्रतिशत",
+        "45 प्रतिशत"
+      ],
+      "a": 2,
+      "ee": "Walkley-Black oxidizes about 77% of total organic carbon using heat of dilution alone, so a recovery correction factor of 100/77 = 1.30 (often 1.33) is applied.",
+      "eh": "वॉकले-ब्लैक विधि कुल जैविक कार्बन का लगभग 77% ही ऑक्सीकृत करती है, अतः पूर्ण मान हेतु 1.30 (या 1.33) का सुधार गुणांक लगाया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which extractant developed by Lindsay and Norvell (1978) is the universal standard for simultaneously extracting available Zn, Fe, Cu, and Mn from near-neutral and calcareous soils?",
+      "qh": "लिंडसे और नॉरवेल (1978) द्वारा विकसित कौन सा निष्कर्षक उदासीन व चूनायुक्त मृदाओं से एक साथ उपलब्ध Zn, Fe, Cu व Mn निकालने का मानक है?",
+      "oe": [
+        "Hot water extraction",
+        "Acid ammonium oxalate",
+        "0.15% CaCl2 solution",
+        "0.005 M DTPA (pH 7.3)"
+      ],
+      "oh": [
+        "गर्म जल निष्कर्षण विधि",
+        "अम्लीय अमोनियम ऑक्सालेट",
+        "0.15% CaCl2 विलयन",
+        "0.005 M DTPA (pH 7.3)"
+      ],
+      "a": 3,
+      "ee": "DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA, pH 7.3) extracts Zn, Fe, Cu, Mn; hot water extracts B; 0.15% CaCl2 extracts S; acid ammonium oxalate extracts Mo.",
+      "eh": "DTPA (pH 7.3) से Zn, Fe, Cu, Mn; गर्म जल से बोरॉन; 0.15% CaCl2 से सल्फर तथा अम्लीय अमोनियम ऑक्सालेट से मोलिब्डेनम निकाला जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "According to Indian Soil Testing Laboratory rating limits, a soil is classified as 'Low' in available Nitrogen (Subbiah–Asija) when the value is below:",
+      "qh": "भारतीय मृदा परीक्षण प्रयोगशाला के मानकों के अनुसार, उपलब्ध नाइट्रोजन (सुब्बैया-असीजा) का मान किस सीमा से कम होने पर मृदा 'निम्न' श्रेणी में आती है?",
+      "oe": [
+        "280 kg/ha",
+        "140 kg/ha",
+        "420 kg/ha",
+        "560 kg/ha"
+      ],
+      "oh": [
+        "280 किग्रा/हेक्टेयर",
+        "140 किग्रा/हेक्टेयर",
+        "420 किग्रा/हेक्टेयर",
+        "560 किग्रा/हेक्टेयर"
+      ],
+      "a": 0,
+      "ee": "Indian STL N ratings: Low < 280 kg/ha, Medium 280–560 kg/ha, High > 560 kg/ha. (Organic carbon: Low < 0.5%, Medium 0.5–0.75%, High > 0.75%).",
+      "eh": "भारतीय मानक: उपलब्ध N < 280 किग्रा/हे. निम्न, 280–560 मध्यम तथा > 560 उच्च; जैविक कार्बन < 0.5% निम्न होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The Diagnosis and Recommendation Integrated System (DRIS) developed by Beaufils (1973) evaluates plant nutritional status uniquely by using:",
+      "qh": "ब्यूफिल्स (1973) द्वारा विकसित DRIS प्रणाली पौधे की पोषण स्थिति का मूल्यांकन विशिष्ट रूप से किसके उपयोग द्वारा करती है?",
+      "oe": [
+        "Single critical nutrient thresholds",
+        "Dual nutrient concentration ratios",
+        "Soil pH and EC correlations",
+        "Root cation exchange values"
+      ],
+      "oh": [
+        "एकल क्रांतिक पोषक सीमाएँ",
+        "द्वैत पोषक सांद्रता अनुपात",
+        "मृदा pH व EC सहसंबंध",
+        "जड़ धनायन विनिमय मान"
+      ],
+      "a": 1,
+      "ee": "DRIS uses dual nutrient ratios (e.g., N/P, N/K, P/K) rather than absolute concentrations, making diagnosis relatively independent of plant age and sampling stage.",
+      "eh": "DRIS प्रणाली निरपेक्ष सांद्रता के बजाय पोषक तत्वों के युग्म अनुपात (जैसे N/P, N/K) का उपयोग करती है, जिससे यह फसल की अवस्था से काफी हद तक स्वतंत्र रहती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the Soil Test Crop Response (STCR) targeted yield concept developed by Ramamoorthy (1967), fertilizer doses are calculated by integrating:",
+      "qh": "राममूर्ति (1967) द्वारा विकसित STCR लक्षित उपज अवधारणा में उर्वरक मात्रा की गणना किन्हें एकीकृत करके की जाती है?",
+      "oe": [
+        "Seed rate, irrigation interval & tillage depth",
+        "Rainfall index, soil texture & crop duration",
+        "Crop nutrient need, soil & fertilizer efficiency",
+        "Market price, subsidy rate & labor cost"
+      ],
+      "oh": [
+        "बीज दर, सिंचाई अंतराल व जुताई गहराई",
+        "वर्षा सूचकांक, कणाकार व फसल अवधि",
+        "फसल मांग, मृदा व उर्वरक दक्षता",
+        "बाजार मूल्य, सब्सिडी व श्रम लागत"
+      ],
+      "a": 2,
+      "ee": "STCR targeted yield equation uses Nutrient Requirement (NR, kg/q), Soil Efficiency (%Cs), and Fertilizer Efficiency (%Cf) to prescribe precise doses for a target yield.",
+      "eh": "STCR समीकरण में प्रति क्विंटल पोषक आवश्यकता (NR), मृदा योगदान (%Cs) और उर्वरक दक्षता (%Cf) को मिलाकर लक्षित उपज हेतु उर्वरक मात्रा तय की जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The '4R Nutrient Stewardship' framework for sustainable fertilizer management stands for applying nutrients at the:",
+      "qh": "टिकाऊ उर्वरक प्रबंधन के लिए '4R पोषक तत्व प्रबंधन' ढाँचे का तात्पर्य उर्वरक को किस प्रकार देने से है?",
+      "oe": [
+        "Right Size, Ratio, Tone, Price",
+        "Right Seed, Row, Tillage, Pest",
+        "Right Soil, Rain, Temp, Plant",
+        "Right Source, Rate, Time, Place"
+      ],
+      "oh": [
+        "सही आकार, अनुपात, रंग, मूल्य",
+        "सही बीज, कतार, जुताई, कीट",
+        "सही मृदा, वर्षा, ताप, पौधा",
+        "सही स्रोत, मात्रा, समय, स्थान"
+      ],
+      "a": 3,
+      "ee": "4R Nutrient Stewardship (IPNI): Right Source, Right Rate, Right Time, and Right Place—maximizing Nutrient Use Efficiency (NUE) and minimizing environmental losses.",
+      "eh": "4R सिद्धांत का अर्थ है: सही स्रोत (Right Source), सही मात्रा (Right Rate), सही समय (Right Time) और सही स्थान (Right Place)।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which mathematical law proposed by E.A. Mitscherlich (1909) states that crop yield increases with each unit of a limiting nutrient at a rate proportional to the decrement from maximum yield?",
+      "qh": "ई.ए. मिट्शेरलिच (1909) का कौन सा नियम कहता है कि सीमित पोषक तत्व की प्रत्येक इकाई से उपज वृद्धि, अधिकतम उपज से शेष अंतर के समानुपाती होती है?",
+      "oe": [
+        "Law of Diminishing Returns",
+        "Law of the Minimum",
+        "Law of Constant Proportions",
+        "Inverse Yield-Nitrogen Law"
+      ],
+      "oh": [
+        "ह्रासमान प्रतिफल का नियम",
+        "न्यूनतम का नियम",
+        "स्थिर अनुपात का नियम",
+        "व्युत्क्रम उपज-नाइट्रोजन नियम"
+      ],
+      "a": 0,
+      "ee": "Mitscherlich's Law of Diminishing Returns: dy/dx = (A − y)c, introducing Baule units (1 Baule = 50% of maximum yield; 2 = 75%; 3 = 87.5%). Liebig gave the Law of the Minimum.",
+      "eh": "मिट्शेरलिच का ह्रासमान प्रतिफल नियम: dy/dx = (A − y)c; इसमें बॉल इकाई (1 Baule = 50% अधिकतम उपज) प्रयुक्त होती है। लीबिग ने न्यूनतम का नियम दिया।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the Cate and Nelson (1965) graphical scatter-plot procedure for soil test calibration, the critical soil test level is identified by:",
+      "qh": "मृदा परीक्षण अंशांकन की केट और नेल्सन (1965) ग्राफीय विधि में क्रांतिक मृदा परीक्षण स्तर की पहचान कैसे की जाती है?",
+      "oe": [
+        "Fitting a cubic polynomial curve",
+        "Maximizing points in opposite quadrants",
+        "Averaging all zero-fertilizer plots",
+        "Selecting the highest soil pH plot"
+      ],
+      "oh": [
+        "त्रिघात बहुपद वक्र फिट करके",
+        "विपरीत चतुर्थांशों में अधिकतम बिंदु रखकर",
+        "शून्य-उर्वरक भूखंडों का औसत निकालकर",
+        "उच्चतम pH वाला भूखंड चुनकर"
+      ],
+      "a": 1,
+      "ee": "Cate-Nelson partitions a scatter plot (Relative Yield vs Soil Test Value) into 4 quadrants so that the maximum number of points fall in the lower-left (responsive) and upper-right (non-responsive) quadrants.",
+      "eh": "केट-नेल्सन विधि में ग्राफ को चार चतुर्थांशों में बाँटकर निचले-बाएँ (प्रतिक्रियाशील) और ऊपरी-दाएँ (अप्रतिक्रियाशील) चतुर्थांश में अधिकतम बिंदु रखे जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "According to Indian STL norms, available Potassium extracted by 1 N neutral ammonium acetate (pH 7.0) is rated 'Medium' when it falls between:",
+      "qh": "भारतीय मृदा परीक्षण मानकों के अनुसार, 1 N उदासीन अमोनियम एसीटेट द्वारा निष्कर्षित उपलब्ध पोटैशियम किस परास में 'मध्यम' माना जाता है?",
+      "oe": [
+        "10 to 25 kg K/ha",
+        "280 to 560 kg K/ha",
+        "108 to 280 kg K/ha",
+        "50 to 100 kg K/ha"
+      ],
+      "oh": [
+        "10 से 25 किग्रा K/हे.",
+        "280 से 560 किग्रा K/हे.",
+        "108 से 280 किग्रा K/हे.",
+        "50 से 100 किग्रा K/हे."
+      ],
+      "a": 2,
+      "ee": "Available K ratings (as elemental K): Low < 108 kg/ha (or < 118/120 kg K2O/ha), Medium 108–280 kg K/ha, High > 280 kg K/ha. Available P (elemental): Low < 10, Medium 10–25, High > 25 kg/ha.",
+      "eh": "उपलब्ध पोटैशियम (K): निम्न < 108, मध्यम 108–280 तथा उच्च > 280 किग्रा/हे.; उपलब्ध फॉस्फोरस (P): निम्न < 10, मध्यम 10–25 तथा उच्च > 25 किग्रा/हे.।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The Leaf Colour Chart (LCC) and SPAD chlorophyll meter are rapid field tools developed primarily for real-time management of:",
+      "qh": "पर्ण रंग चार्ट (LCC) और SPAD क्लोरोफिल मीटर मुख्य रूप से किस पोषक तत्व के वास्तविक समय प्रबंधन हेतु विकसित त्वरित प्रक्षेत्र उपकरण हैं?",
+      "oe": [
+        "Basal phosphorus placement",
+        "Gypsum lime requirement",
+        "Foliar boron application",
+        "Split nitrogen top-dressing"
+      ],
+      "oh": [
+        "आधार फॉस्फोरस स्थापन",
+        "जिप्सम चूना आवश्यकता",
+        "पर्णीय बोरॉन छिड़काव",
+        "विभाजित नाइट्रोजन टॉप-ड्रेसिंग"
+      ],
+      "a": 3,
+      "ee": "LCC (IRRI) and SPAD meter track leaf greenness (strongly correlated with leaf N content) to time split urea top-dressings in rice, wheat, and maize, improving N use efficiency.",
+      "eh": "LCC और SPAD मीटर पत्ती के हरेपन (क्लोरोफिल/नाइट्रोजन) को मापकर धान, गेहूँ व मक्का में यूरिया की टॉप-ड्रेसिंग का सही समय तय करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In radioactive tracer studies, the 'A-value' concept introduced by Fried and Dean (1952) quantifies:",
+      "qh": "रेडियोधर्मी ट्रेसर अध्ययनों में फ्राइड और डीन (1952) द्वारा प्रस्तुत 'A-मान' (A-value) अवधारणा किसका मापन करती है?",
+      "oe": [
+        "Soil available nutrient via isotopic dilution",
+        "Active acidity of exchangeable aluminium",
+        "Ammonia volatilization from urea granules",
+        "Aggregate stability against water slaking"
+      ],
+      "oh": [
+        "समस्थानिक तनुकरण से मृदा उपलब्ध पोषक",
+        "विनिमयशील एल्युमिनियम की सक्रिय अम्लता",
+        "यूरिया दानों से अमोनिया वाष्पीकरण",
+        "जल के विरुद्ध मृदा समुच्चय स्थिरता"
+      ],
+      "a": 0,
+      "ee": "A-value = B(1 − y)/y, where B is applied labeled fertilizer (e.g., 32P) and y is the fraction of plant nutrient derived from fertilizer; it measures soil available nutrient in fertilizer equivalents.",
+      "eh": "A-मान = B(1 − y)/y, जो समस्थानिक (जैसे 32P) उर्वरक की तुलना में मृदा से उपलब्ध पोषक तत्व की मात्रा को मापता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which plant is classically used as the indicator crop in the Neubauer seedling method (100 seedlings grown in 100 g soil + 50 g sand for 17 days)?",
+      "qh": "न्यूबॉयर नवोद्भिद विधि (100 ग्राम मृदा + 50 ग्राम रेत में 17 दिन तक 100 पौधे) में पारंपरिक रूप से किस फसल को सूचक पौधे के रूप में प्रयुक्त किया जाता है?",
+      "oe": [
+        "Maize seedlings",
+        "Rye seedlings",
+        "Mustard seedlings",
+        "Cowpea seedlings"
+      ],
+      "oh": [
+        "मक्का के पौधे",
+        "राई (Rye) के पौधे",
+        "सरसों के पौधे",
+        "लोबिया के पौधे"
+      ],
+      "a": 1,
+      "ee": "Neubauer seedling method grows 100 rye (Secale cereale) seedlings in 100 g soil for 17 days to exhaustively extract available P and K; Aspergillus niger is used in biological K/P/Mg assays.",
+      "eh": "न्यूबॉयर विधि में उपलब्ध P और K के आकलन हेतु राई (Secale cereale) के 100 पौधे 17 दिनों तक उगाए जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "What is the widely accepted DTPA-extractable critical limit of available Zinc (Zn) in Indian soils below which crops show response to zinc application?",
+      "qh": "भारतीय मृदाओं में DTPA-निष्कर्षित उपलब्ध जिंक (Zn) की वह सर्वमान्य क्रांतिक सीमा क्या है जिसके नीचे फसलें जिंक के प्रति प्रतिक्रिया दिखाती हैं?",
+      "oe": [
+        "0.2 mg/kg (ppm)",
+        "2.5 mg/kg (ppm)",
+        "0.6 mg/kg (ppm)",
+        "4.5 mg/kg (ppm)"
+      ],
+      "oh": [
+        "0.2 मिग्रा/किग्रा (ppm)",
+        "2.5 मिग्रा/किग्रा (ppm)",
+        "0.6 मिग्रा/किग्रा (ppm)",
+        "4.5 मिग्रा/किग्रा (ppm)"
+      ],
+      "a": 2,
+      "ee": "Standard DTPA critical limits in Indian soils: Zn = 0.6 ppm, Fe = 4.5 ppm, Mn = 2.0 ppm, Cu = 0.2 ppm; hot-water B = 0.5 ppm.",
+      "eh": "भारतीय मृदाओं में DTPA क्रांतिक सीमाएँ: Zn = 0.6 ppm, Fe = 4.5 ppm, Mn = 2.0 ppm, Cu = 0.2 ppm तथा बोरॉन = 0.5 ppm।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Why is Integrated Nutrient Management (INM) superior to sole chemical fertilization over long-term cropping cycles?",
+      "qh": "दीर्घकालिक फसल चक्रों में एकीकृत पोषक तत्व प्रबंधन (INM) केवल रासायनिक उर्वरकों के उपयोग से श्रेष्ठ क्यों है?",
+      "oe": [
+        "Eliminates need for all NPK fertilizers",
+        "Replaces soil testing with fixed doses",
+        "Doubles soil EC to suppress weed seeds",
+        "Combines organics, chemicals & biofertilizers"
+      ],
+      "oh": [
+        "सभी NPK उर्वरकों की आवश्यकता समाप्त करता है",
+        "मृदा परीक्षण के बिना निश्चित मात्रा देता है",
+        "खरपतवार रोकने हेतु मृदा EC दोगुना करता है",
+        "जैविक, रासायनिक व जैव-उर्वरक का समन्वय करता है"
+      ],
+      "a": 3,
+      "ee": "INM synergistically integrates organic manures, inorganic fertilizers, and biofertilizers to sustain soil organic carbon, physical structure, microbial diversity, and multi-nutrient balance.",
+      "eh": "INM जैविक खादों, रासायनिक उर्वरकों व जैव-उर्वरकों का संतुलित समन्वय कर मृदा स्वास्थ्य, जैविक कार्बन और दीर्घकालिक उत्पादकता बनाए रखता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Under the Soil Health Card (SHC) scheme launched by the Government of India (2015), how many soil parameters are tested and reported per card?",
+      "qh": "भारत सरकार द्वारा 2015 में प्रारंभ मृदा स्वास्थ्य कार्ड (SHC) योजना के अंतर्गत प्रत्येक कार्ड में कुल कितने मृदा मानकों का परीक्षण किया जाता है?",
+      "oe": [
+        "12 parameters",
+        "9 parameters",
+        "6 parameters",
+        "18 parameters"
+      ],
+      "oh": [
+        "12 मानक",
+        "9 मानक",
+        "6 मानक",
+        "18 मानक"
+      ],
+      "a": 0,
+      "ee": "Soil Health Card tests 12 parameters: pH, EC, OC (3 physical/chemical); N, P, K (3 macro); S (1 secondary); Zn, Fe, Cu, Mn, B (5 micro).",
+      "eh": "मृदा स्वास्थ्य कार्ड में 12 मानक जाँचे जाते हैं: pH, EC, OC (3), N, P, K (3), S (1), तथा Zn, Fe, Cu, Mn, B (5 सूक्ष्म तत्व)।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which microbiological assay uses the fungus Aspergillus niger to estimate available Potassium and Magnesium in soil based on mycelial dry weight?",
+      "qh": "कौन सा सूक्ष्मजैविक परीक्षण कवक एस्परजिलस नाइजर (Aspergillus niger) के कवकजाल शुष्क भार के आधार पर मृदा में उपलब्ध K और Mg का आकलन करता है?",
+      "oe": [
+        "Sackett–Stewart plaque test",
+        "Mehlich biological method",
+        "Winogradsky column assay",
+        "Kjeldahl digestion test"
+      ],
+      "oh": [
+        "सैकेट-स्टीवर्ट प्लाक परीक्षण",
+        "मेहलिच जैविक विधि",
+        "विनोग्रैडस्की कॉलम परीक्षण",
+        "केल्डाल पाचन परीक्षण"
+      ],
+      "a": 1,
+      "ee": "Mehlich's Aspergillus niger method estimates available K, Mg, and P by weighing fungal mycelium; Sackett-Stewart uses Azotobacter plaque for P and K.",
+      "eh": "मेहलिच की एस्परजिलस नाइजर विधि कवक भार से K, Mg व P का आकलन करती है, जबकि सैकेट-स्टीवर्ट विधि में एजोटोबैक्टर प्लाक प्रयुक्त होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In soil sampling for routine field crops (cereals/pulses), the recommended sampling depth from the plough layer is:",
+      "qh": "सामान्य प्रक्षेत्र फसलों (अनाज/दलहन) के लिए मृदा परीक्षण हेतु जुताई परत से अनुशंसित नमूना गहराई कितनी होती है?",
+      "oe": [
+        "0 to 5 cm",
+        "30 to 45 cm",
+        "0 to 15 cm",
+        "45 to 60 cm"
+      ],
+      "oh": [
+        "0 से 5 सेमी",
+        "30 से 45 सेमी",
+        "0 से 15 सेमी",
+        "45 से 60 सेमी"
+      ],
+      "a": 2,
+      "ee": "For shallow-rooted arable crops, soil is sampled at 0–15 cm (plough layer); for deep-rooted crops like sugarcane/cotton 0–30 cm; for orchards up to 90–180 cm in profile layers.",
+      "eh": "अनाज व दलहन फसलों हेतु 0–15 सेमी (जुताई परत), गन्ना/कपास हेतु 0–30 सेमी और फलोद्यानों हेतु 90–180 सेमी तक परतवार नमूने लिए जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "What is the agronomic term for the additional grain yield produced per kilogram of nutrient applied over the unfertilized control plot?",
+      "qh": "बिना उर्वरक वाले नियंत्रित भूखंड की तुलना में प्रति किलोग्राम प्रयुक्त पोषक तत्व से प्राप्त अतिरिक्त दाना उपज का सस्य-वैज्ञानिक नाम क्या है?",
+      "oe": [
+        "Apparent Recovery Efficiency",
+        "Partial Factor Productivity",
+        "Physiological Efficiency",
+        "Agronomic Efficiency"
+      ],
+      "oh": [
+        "आभासी पुनर्प्राप्ति दक्षता",
+        "आंशिक कारक उत्पादकता",
+        "दैहिक दक्षता",
+        "सस्य-वैज्ञानिक दक्षता"
+      ],
+      "a": 3,
+      "ee": "Agronomic Efficiency (AE) = (Yield_fertilized − Yield_control) / Nutrient_applied (kg grain per kg nutrient). PFP = Yield_fertilized / Nutrient_applied.",
+      "eh": "सस्य-वैज्ञानिक दक्षता (AE) = (उर्वरकयुक्त उपज − नियंत्रित उपज) / प्रयुक्त पोषक तत्व की मात्रा (किग्रा दाना प्रति किग्रा पोषक तत्व)।"
+    }
+  ]
+}

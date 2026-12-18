@@ -1,0 +1,536 @@
+{
+  "slug": "day29_test3",
+  "title": "Day 29 · Test 29C: Combined Revision (N57 + N58)",
+  "day": 29,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N57+N58",
+  "duration_seconds": 1500,
+  "contents_summary": "Combined Revision of N57 & N58 (25 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Boat- or spindle-shaped lesions with a grey center and dark brown margin on rice leaves, progressing to blackened 'rotten neck' at panicle emergence, diagnose:",
+      "qh": "धान की पत्तियों पर भूरे किनारे व धूसर केंद्र वाले नाव-आकार धब्बे और बाली निकलते समय काली 'गर्दन सड़न' (Rotten Neck) किस रोग का निदान है?",
+      "oe": [
+        "Rice blast (Magnaporthe oryzae)",
+        "Brown spot (Bipolaris oryzae)",
+        "Sheath blight (Rhizoctonia solani)",
+        "Bakanae (Fusarium fujikuroi)"
+      ],
+      "oh": [
+        "धान का झोंका (Magnaporthe oryzae)",
+        "भूरा धब्बा (Bipolaris oryzae)",
+        "शीथ ब्लाइट (Rhizoctonia solani)",
+        "बकाने रोग (Fusarium fujikuroi)"
+      ],
+      "a": 0,
+      "ee": "Rice blast (Magnaporthe oryzae / Pyricularia oryzae) produces characteristic spindle/eye-shaped leaf spots and destructive neck blast that causes chaffy panicles.",
+      "eh": "धान का झोंका (ब्लास्ट) पत्ती पर आँख/नाव जैसे धब्बे और बाली के आधार पर गर्दन सड़न पैदा करता है जिससे दाने खोखले रह जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "In Bacterial Leaf Blight (BLB) of rice caused by Xanthomonas oryzae pv. oryzae, the most destructive seedling-stage wilting phase is called:",
+      "qh": "Xanthomonas oryzae pv. oryzae द्वारा होने वाले धान के जीवाणु पर्ण झुलसा (BLB) में पौध अवस्था का सर्वाधिक विनाशकारी मुरझान चरण क्या कहलाता है?",
+      "oe": [
+        "Ufra phase",
+        "Kresek phase",
+        "Tungro phase",
+        "Bakanae phase"
+      ],
+      "oh": [
+        "उफरा अवस्था",
+        "क्रेसेक अवस्था",
+        "टुंगरो अवस्था",
+        "बकाने अवस्था"
+      ],
+      "a": 1,
+      "ee": "Kresek (systemic vascular wilting 1–3 weeks after transplanting) causes complete death of rice hills; cut leaf stems in clear water exude milky bacterial ooze.",
+      "eh": "रोपाई के 1–3 सप्ताह बाद पौधे का पूर्ण मुरझाना क्रेसेक अवस्था कहलाता है; कटे तने को पानी में डालने पर दूधिया जीवाणु स्राव दिखता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Irregular greenish-grey banded lesions resembling a rattlesnake or cobra skin on rice leaf sheaths near the waterline, accompanied by brown sclerotia, indicate:",
+      "qh": "जल स्तर के पास धान के पर्ण आच्छद पर साँप की खाल जैसे धारीदार धब्बे और भूरे स्क्लेरोशिया किस रोग के स्पष्ट लक्षण हैं?",
+      "oe": [
+        "False smut (Ustilaginoidea virens)",
+        "Stem rot (Sclerotium oryzae)",
+        "Sheath blight (Rhizoctonia solani)",
+        "Narrow brown spot (Cercospora janseana)"
+      ],
+      "oh": [
+        "कंडुआ (Ustilaginoidea virens)",
+        "तना सड़न (Sclerotium oryzae)",
+        "शीथ ब्लाइट (Rhizoctonia solani)",
+        "सँकरा भूरा धब्बा (Cercospora janseana)"
+      ],
+      "a": 2,
+      "ee": "Sheath blight (Rhizoctonia solani, teleomorph Thanatephorus cucumeris) thrives under dense high-nitrogen canopies and forms easily detached dark-brown sclerotia.",
+      "eh": "शीथ ब्लाइट (Rhizoctonia solani) अधिक नाइट्रोजन व सघन फसल में पर्ण आच्छद पर कोबरा-त्वचा जैसे धब्बे और भूरे स्क्लेरोशिया बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Rice Tungro Disease, causing severe stunting and yellow-orange leaf discoloration, is a viral complex transmitted in a semi-persistent manner by:",
+      "qh": "धान में गंभीर बौनापन और पीला-नारंगी पर्ण विवर्णन करने वाला टुंगरो विषाणु रोग अर्ध-स्थायी रूप से किस कीट द्वारा संचरित होता है?",
+      "oe": [
+        "Rice gall midge (Orseolia oryzae)",
+        "Brown planthopper (Nilaparvata lugens)",
+        "Whitebacked planthopper (Sogatella furcifera)",
+        "Green leafhopper (Nephotettix virescens)"
+      ],
+      "oh": [
+        "धान गॉल मिज (Orseolia oryzae)",
+        "भूरा फुदका (Nilaparvata lugens)",
+        "सफेद पीठ फुदका (Sogatella furcifera)",
+        "हरा फुदका (Nephotettix virescens)"
+      ],
+      "a": 3,
+      "ee": "Rice tungro results from co-infection of RTBV (bacilliform dsDNA) and RTSV (spherical ssRNA), vectored specifically by green leafhopper (Nephotettix virescens).",
+      "eh": "धान टुंगरो (RTBV + RTSV विषाणु युग्म) मुख्यतः हरे पत्ती फुदके (Nephotettix virescens) द्वारा खेत में फैलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Khaira disease of rice, first diagnosed at Pantnagar by Y.L. Nene (1966) as rusty-brown spots on lower leaves, is an abiotic disorder caused by deficiency of:",
+      "qh": "पंतनगर में वाई.एल. नेने (1966) द्वारा निदान किया गया धान का खैरा रोग (निचली पत्तियों पर कत्थई धब्बे) किस पोषक तत्व की कमी से होता है?",
+      "oe": [
+        "Zinc",
+        "Iron",
+        "Boron",
+        "Manganese"
+      ],
+      "oh": [
+        "जस्ता (Zn)",
+        "लोहा (Fe)",
+        "बोरॉन (B)",
+        "मैंगनीज (Mn)"
+      ],
+      "a": 0,
+      "ee": "Khaira disease is caused by Zinc deficiency in submerged/alkaline rice soils and is corrected by foliar spraying 0.5% ZnSO4 + 0.25% slaked lime.",
+      "eh": "खैरा रोग जलमग्न व क्षारीय मृदा में जिंक की कमी से होता है; इसके उपचार हेतु 0.5% जिंक सल्फेट व 0.25% चूने का छिड़काव करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Which wheat rust is distinguished in the field by lemon-yellow uredial pustules arranged in long narrow stripes along leaf veins under cool temperatures?",
+      "qh": "ठंडे तापमान में पत्तियों की शिराओं के साथ लंबी सँकरी धारियों में नींबू-पीले यूरीडियल फफोले गेहूँ के किस रतुआ रोग की पहचान हैं?",
+      "oe": [
+        "Brown rust (Puccinia triticina)",
+        "Yellow rust (Puccinia striiformis)",
+        "Black rust (Puccinia graminis)",
+        "Flag smut (Urocystis agropyri)"
+      ],
+      "oh": [
+        "भूरा रतुआ (Puccinia triticina)",
+        "पीला रतुआ (Puccinia striiformis)",
+        "काला रतुआ (Puccinia graminis)",
+        "पताका कंड (Urocystis agropyri)"
+      ],
+      "a": 1,
+      "ee": "Yellow/stripe rust (P. striiformis) forms linear lemon-yellow stripes; Brown/leaf rust (P. triticina) forms scattered orange pustules; Black/stem rust forms dark brown pustules on stems.",
+      "eh": "पीला रतुआ (P. striiformis) पत्तियों पर सीधी पीली धारियाँ बनाता है, जबकि भूरा रतुआ बिखरे नारंगी फफोले और काला रतुआ तने पर गहरे फफोले बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Karnal bunt of wheat (Tilletia indica), first reported by M. Mitra (1931), converts only part of the grain into black spore mass emitting a rotten-fish odor due to:",
+      "qh": "एम. मित्रा (1931) द्वारा खोजे गए गेहूँ के करनाल बंट (Tilletia indica) में आंशिक काले दाने से सड़ी मछली जैसी दुर्गंध किस रसायन के कारण आती है?",
+      "oe": [
+        "Dimethyl disulphide",
+        "Hydrogen sulphide",
+        "Trimethylamine",
+        "Butyric acid"
+      ],
+      "oh": [
+        "डाइमिथाइल डाइसल्फाइड",
+        "हाइड्रोजन सल्फाइड",
+        "ट्राइमिथाइलएमीन",
+        "ब्यूटायरिक अम्ल"
+      ],
+      "a": 2,
+      "ee": "Karnal bunt is an air- and soil-borne floral-infecting partial bunt whose teliospores produce trimethylamine, giving infected grain lots a pungent fishy smell.",
+      "eh": "करनाल बंट के टीलियोबीजाणु ट्राइमिथाइलएमीन बनाते हैं जिससे संक्रमित गेहूँ में सड़ी मछली जैसी तीव्र दुर्गंध आती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Water-soaked dark-green to black leaf blotches bordered by a white cottony sporangiophoric ring on the underside during cool foggy weather are diagnostic of:",
+      "qh": "ठंडे कोहरे भरे मौसम में पत्ती की निचली सतह पर सफेद रुई जैसे घेरे के साथ जलसिक्त काले धब्बे किस ऐतिहासिक रोग का निदान हैं?",
+      "oe": [
+        "Charcoal rot of potato",
+        "Early blight of potato",
+        "Black scurf of potato",
+        "Late blight of potato"
+      ],
+      "oh": [
+        "आलू का चारकोल सड़न",
+        "आलू का अगेती झुलसा",
+        "आलू का ब्लैक स्कर्फ",
+        "आलू का पछेती झुलसा"
+      ],
+      "a": 3,
+      "ee": "Late blight (Phytophthora infestans, causal agent of the 1845 Irish Potato Famine) sporulates profusely as white downy rings on the lower leaf surface in high humidity.",
+      "eh": "पछेती झुलसा (Phytophthora infestans, 1845 आयरिश अकाल कारक) उच्च आर्द्रता में पत्ती के नीचे सफेद फफूँदी का घेरा बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Splitting an infected sugarcane stalk lengthwise reveals reddened internal pith interrupted by transverse white patches and a sour alcoholic smell, confirming:",
+      "qh": "संक्रमित गन्ने को लंबाई में चीरने पर सफेद आड़ी पट्टियों से कटा हुआ लाल गूदा और खट्टी मादक गंध किस रोग की पुष्टि करता है?",
+      "oe": [
+        "Red rot (Colletotrichum falcatum)",
+        "Wilt (Fusarium sacchari)",
+        "Whip smut (Sporisorium scitamineum)",
+        "Sett rot (Ceratocystis paradoxa)"
+      ],
+      "oh": [
+        "लाल सड़न (Colletotrichum falcatum)",
+        "उकठा रोग (Fusarium sacchari)",
+        "चाबुक कंड (Sporisorium scitamineum)",
+        "टुकड़ा सड़न (Ceratocystis paradoxa)"
+      ],
+      "a": 0,
+      "ee": "Red rot ('cancer of sugarcane', Colletotrichum falcatum) is uniquely diagnosed by red pith interrupted by white transverse bands and alcoholic odor; sett rot smells like pineapple.",
+      "eh": "लाल सड़न (गन्ने का कैंसर) की विशिष्ट पहचान लाल गूदे में सफेद आड़ी पट्टियाँ व मादक गंध है, जबकि टुकड़ा सड़न में अनन्नास जैसी गंध आती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Raised, corky, crater-like necrotic lesions surrounded by a bright yellow halo on leaves, twigs, and fruits of acid lime are classic symptoms of:",
+      "qh": "कागजी नींबू की पत्तियों, टहनियों और फलों पर चमकीले पीले घेरे से घिरे उभरे हुए कॉर्क जैसे धब्बे किस रोग के प्रमुख लक्षण हैं?",
+      "oe": [
+        "Citrus greening (Liberibacter)",
+        "Citrus canker (Xanthomonas citri)",
+        "Citrus tristeza (CTV virus)",
+        "Citrus gummosis (Phytophthora)"
+      ],
+      "oh": [
+        "नींबू ग्रीनिंग (लिबरीबैक्टर)",
+        "नींबू कैंकर (Xanthomonas citri)",
+        "नींबू ट्रिस्टेजा (CTV विषाणु)",
+        "नींबू गमोसिस (फाइटोफ्थोरा)"
+      ],
+      "a": 1,
+      "ee": "Citrus canker (Xanthomonas citri subsp. citri) produces corky lesions with yellow halos and spreads rapidly through wounds made by citrus leaf miner (Phyllocnistis citrella).",
+      "eh": "नींबू कैंकर (Xanthomonas citri) पीले घेरे वाले कॉर्क जैसे उभरे धब्बे बनाता है जो लीफ माइनर कीट के घावों से तेजी से फैलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Which symptom clearly differentiates Early Tikka leaf spot (Cercospora arachidicola) from Late Tikka (Phaeoisariopsis personata) in groundnut?",
+      "qh": "मूँगफली में अगेती टिक्का (Cercospora arachidicola) को पछेती टिक्का (Phaeoisariopsis personata) से कौन सा लक्षण स्पष्ट रूप से अलग करता है?",
+      "oe": [
+        "White powdery coating on upper surface",
+        "Complete absence of lesions on leaflets",
+        "Prominent yellow halo around brown spots",
+        "Black whip emerging from growing point"
+      ],
+      "oh": [
+        "ऊपरी सतह पर सफेद चूर्णिल आवरण",
+        "पर्णकों पर धब्बों का पूर्ण अभाव",
+        "भूरे धब्बों के चारों ओर स्पष्ट पीला घेरा",
+        "शीर्ष भाग से काली चाबुक निकलना"
+      ],
+      "a": 2,
+      "ee": "Early leaf spot appears 2–3 weeks after sowing with sub-circular reddish-brown spots encircled by a distinct yellow halo; late leaf spot is darker, circular, and lacks a bright halo.",
+      "eh": "अगेती टिक्का में भूरे धब्बों के चारों ओर स्पष्ट पीला घेरा होता है, जबकि पछेती टिक्का के धब्बे गहरे काले व बिना स्पष्ट पीले घेरे के होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "In banana plantations, dark-green broken 'Morse-code' streaks along petioles and leaf veins with stunted rosetted leaves at the crown indicate:",
+      "qh": "केले के बागानों में डंठल व शिराओं पर गहरे हरे टूटे 'मोर्स-कोड' धारीदार निशान और शीर्ष पर गुच्छेदार बौनी पत्तियाँ किस रोग को दर्शाती हैं?",
+      "oe": [
+        "Moko wilt (Ralstonia solanacearum)",
+        "Panama wilt (Fusarium oxysporum)",
+        "Sigatoka spot (Mycosphaerella)",
+        "Bunchy top (BBTV via banana aphid)"
+      ],
+      "oh": [
+        "मोको उकठा (राल्स्टोनिया जीवाणु)",
+        "पनामा उकठा (फ्यूजेरियम कवक)",
+        "सिगाटोका धब्बा (माइकोस्फेरेला)",
+        "बंची टॉप (केला माहू द्वारा विषाणु)"
+      ],
+      "a": 3,
+      "ee": "Banana Bunchy Top Virus (BBTV) is persistently transmitted by banana aphid (Pentalonia nigronervosa) and causes classic Morse-code streaking and choked rosetted crowns.",
+      "eh": "केले का बंची टॉप विषाणु (BBTV) केला माहू (Pentalonia nigronervosa) द्वारा फैलता है और शिराओं पर मोर्स-कोड धारियाँ बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "All plant-parasitic nematodes share which specialized hollow protractible feeding organ used to puncture plant cell walls and withdraw sap?",
+      "qh": "सभी पादप-परजीवी सूत्रकृमियों में पौधों की कोशिका भित्ति भेदकर रस चूसने हेतु कौन सा विशिष्ट खोखला बाहर निकलने वाला अंग पाया जाता है?",
+      "oe": [
+        "Stylet (spear)",
+        "Mandible (jaw)",
+        "Proboscis (haustellum)",
+        "Radula (ribbon)"
+      ],
+      "oh": [
+        "स्टाइलेट (भाला)",
+        "मैंडिबल (जबड़ा)",
+        "प्रोबोसिस (शुंडिका)",
+        "रेडुला (पट्टिका)"
+      ],
+      "a": 0,
+      "ee": "Plant-parasitic nematodes possess a hollow stylet—either a stomatostylet (Order Tylenchida) or an odontostylet (Order Dorylaimida)—absent in free-living saprophytes.",
+      "eh": "पादप-परजीवी सूत्रकृमियों में खोखला स्टाइलेट (टाइलेंकिडा में स्टोमैटोस्टाइलेट या डोरीलाइमिडा में ओडोन्टोस्टाइलेट) पाया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "In nematode sensory anatomy, amphids located near the anterior lip region and phasmids located in the tail region function primarily as:",
+      "qh": "सूत्रकृमि की संवेदी संरचना में अग्र ओष्ठ क्षेत्र के पास स्थित एम्फिड्स (Amphids) और पूँछ क्षेत्र में स्थित फैस्मिड्स (Phasmids) मुख्यतः क्या कार्य करते हैं?",
+      "oe": [
+        "Photoreceptors",
+        "Chemoreceptors",
+        "Osmoregulators",
+        "Sound receptors"
+      ],
+      "oh": [
+        "प्रकाश-ग्राही अंग",
+        "रसायन-ग्राही अंग",
+        "परासरण-नियामक",
+        "ध्वनि-ग्राही अंग"
+      ],
+      "a": 1,
+      "ee": "Amphids (paired anterior sensory pouches) and phasmids (paired posterior sensory organs in class Secernentea) are chemoreceptors guiding host finding and mating.",
+      "eh": "एम्फिड्स (अग्र) और फैस्मिड्स (पश्च) रसायन-ग्राही (Chemoreceptor) अंग हैं जो परपोषी की पहचान में मदद करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "In the typical life cycle of sedentary endoparasitic nematodes (Meloidogyne, Heterodera, Globodera), which developmental stage hatches from the egg and infects roots?",
+      "qh": "स्थिर अंतःपरजीवी सूत्रकृमियों (Meloidogyne, Heterodera, Globodera) के जीवन चक्र में कौन सी अवस्था अंडे से निकलकर जड़ों को संक्रमित करती है?",
+      "oe": [
+        "Third-stage juvenile (J3)",
+        "First-stage juvenile (J1)",
+        "Second-stage juvenile (J2)",
+        "Fourth-stage juvenile (J4)"
+      ],
+      "oh": [
+        "तृतीय-अवस्था किशोर (J3)",
+        "प्रथम-अवस्था किशोर (J1)",
+        "द्वितीय-अवस्था किशोर (J2)",
+        "चतुर्थ-अवस्था किशोर (J4)"
+      ],
+      "a": 2,
+      "ee": "The first moult (J1 to J2) occurs inside the egg; the vermiform J2 hatches out as the motile infective stage and penetrates root tips.",
+      "eh": "प्रथम निर्मोचन (J1 से J2) अंडे के अंदर होता है; कृमि-रूप J2 बाहर निकलकर जड़ों में प्रवेश करने वाली संक्रामक अवस्था है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Root-knot nematodes (Meloidogyne incognita) establish permanent feeding sites inside host vascular parenchyma by inducing hypertrophied multinucleate:",
+      "qh": "जड़-गाँठ सूत्रकृमि (Meloidogyne incognita) परपोषी संवहनी ऊतक में स्थायी पोषण स्थल बनाने हेतु किन बहुकेंद्रकीय कोशिकाओं को प्रेरित करते हैं?",
+      "oe": [
+        "Corky periderm layers",
+        "Syncytia via wall dissolution",
+        "Nurse cells in cortex",
+        "Giant cells"
+      ],
+      "oh": [
+        "कॉर्क पेरीडर्म परतें",
+        "भित्ति विघटन से सिंसिटिया",
+        "कॉर्टेक्स में नर्स कोशिकाएँ",
+        "विशाल कोशिकाएँ (Giant cells)"
+      ],
+      "a": 3,
+      "ee": "Meloidogyne induces 5–7 multinucleate Giant Cells via repeated nuclear division without cytokinesis (and hyperplasia causing root galls), whereas cyst nematodes form syncytia.",
+      "eh": "मेलोइडोगाइन बिना कोशिका विभाजन के केंद्रक विभाजन से 'विशाल कोशिकाएँ' बनाता है, जबकि सिस्ट सूत्रकृमि सिंसिटिया बनाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Molya disease of wheat and barley—causing patchy yellowing, stunted tillers, and bushy shallow roots in Rajasthan and Haryana—is caused by:",
+      "qh": "राजस्थान और हरियाणा में गेहूँ व जौ में चकत्तों में पीलापन, बौने कल्ले व झाड़ीदार उथली जड़ें पैदा करने वाला मोल्या रोग किससे होता है?",
+      "oe": [
+        "Heterodera avenae",
+        "Anguina tritici",
+        "Meloidogyne graminicola",
+        "Pratylenchus thornei"
+      ],
+      "oh": [
+        "हेटेरोडेरा एविनी",
+        "एंगुइना ट्रिटिसाई",
+        "मेलोइडोगाइन ग्रैमिनिकोला",
+        "प्रैटाइलेंकस थॉर्नी"
+      ],
+      "a": 0,
+      "ee": "Cereal Cyst Nematode (Heterodera avenae), first reported from Sikar (Rajasthan) by Vasudeva (1958), causes Molya disease; females harden into brown lemon-shaped cysts.",
+      "eh": "अनाज सिस्ट सूत्रकृमि (Heterodera avenae) गेहूँ व जौ में मोल्या रोग फैलाता है; इसकी मादाएँ नींबू-आकार के भूरे सिस्ट में बदल जाती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Ear cockle disease of wheat—the first plant-parasitic nematode disease ever recorded (Needham, 1743)—transforms wheat grains into dark seed galls caused by:",
+      "qh": "गेहूँ का सेहूँ / ईयर कॉकल रोग (1743 में नीडहम द्वारा दर्ज प्रथम पादप-परजीवी सूत्रकृमि) दानों को काली गाँठों में बदल देता है; इसका कारक है:",
+      "oe": [
+        "Heterodera avenae",
+        "Anguina tritici",
+        "Ditylenchus dipsaci",
+        "Aphelenchoides besseyi"
+      ],
+      "oh": [
+        "हेटेरोडेरा एविनी",
+        "एंगुइना ट्रिटिसाई",
+        "डाइटाइलेंकस डिप्सेसाई",
+        "एफेलेंकोइड्स बेसेई"
+      ],
+      "a": 1,
+      "ee": "Anguina tritici (wheat seed gall nematode) survives for decades inside dry seed galls via anhydrobiosis (cryptobiosis) as dormant J2 juveniles.",
+      "eh": "एंगुइना ट्रिटिसाई के J2 किशोर सूखे बीज गाँठों (सेहूँ) के भीतर निर्जल सुप्तावस्था (Anhydrobiosis) में दशकों तक जीवित रहते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Tundu (yellow ear rot) of wheat is a classic nematode-bacterium disease complex in which Anguina tritici acts as the essential vector for:",
+      "qh": "गेहूँ का टुंडू (पीली बाली सड़न) एक प्रमुख सूत्रकृमि-जीवाणु रोग संकुल है जिसमें Anguina tritici किस जीवाणु का आवश्यक वाहक है?",
+      "oe": [
+        "Pseudomonas syringae",
+        "Xanthomonas translucens",
+        "Rathayibacter tritici",
+        "Agrobacterium tumefaciens"
+      ],
+      "oh": [
+        "स्यूडोमोनास सिरिंजी",
+        "जैंथोमोनास ट्रांसल्यूसेंस",
+        "रथायीबैक्टर ट्रिटिसाई",
+        "एग्रोबैक्टीरियम ट्यूमेफैसिएंस"
+      ],
+      "a": 2,
+      "ee": "Tundu results from synergistic association of Anguina tritici and bacterium Rathayibacter tritici (formerly Clavibacter/Corynebacterium tritici), producing yellow gummy ooze on ears.",
+      "eh": "टुंडू रोग Anguina tritici और Rathayibacter tritici (पूर्व में क्लैविबैक्टर) जीवाणु के सहक्रियात्मक संक्रमण से होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Golden cyst nematode of potato (Globodera rostochiensis), first discovered in India in the Nilgiri hills by F.G.W. Jones (1961), is subject to:",
+      "qh": "भारत में 1961 में एफ.जी.डब्ल्यू. जोन्स द्वारा नीलगिरि पहाड़ियों में खोजा गया आलू का सुनहरा सिस्ट सूत्रकृमि (Globodera rostochiensis) किसके अधीन है?",
+      "oe": [
+        "Seed brine flotation treatment",
+        "Biological control by marigold only",
+        "Foliar streptomycin spray schedule",
+        "Domestic quarantine under DIP Act"
+      ],
+      "oh": [
+        "बीज नमक घोल प्लवन उपचार",
+        "केवल गेंदा द्वारा जैविक नियंत्रण",
+        "पर्णीय स्ट्रेप्टोमाइसिन छिड़काव",
+        "DIP अधिनियम के तहत घरेलू संगरोध"
+      ],
+      "a": 3,
+      "ee": "Globodera rostochiensis and G. pallida are restricted to the Nilgiris (Tamil Nadu) and parts of Himachal/J&K; domestic quarantine prevents movement of infected seed potatoes.",
+      "eh": "आलू का सुनहरा सिस्ट सूत्रकृमि नीलगिरि पहाड़ियों तक सीमित रखने हेतु DIP अधिनियम के अंतर्गत घरेलू संगरोध के अधीन है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Toppling disease (blackhead disease) of banana and slow wilt of black pepper are caused by which migratory endoparasitic nematode?",
+      "qh": "केले का टॉपलिंग रोग (ब्लैकहेड) और काली मिर्च का धीमा उकठा (Slow Wilt) किस प्रवासी अंतःपरजीवी सूत्रकृमि के कारण होता है?",
+      "oe": [
+        "Radopholus similis",
+        "Tylenchulus semipenetrans",
+        "Meloidogyne javanica",
+        "Rotylenchulus reniformis"
+      ],
+      "oh": [
+        "रैडोफोलस सिमिलिस",
+        "टाइलेंकुलस सेमीपेनिट्रेंस",
+        "मेलोइडोगाइन जैवानिका",
+        "रोटाइलेंकुलस रेनीफॉर्मिस"
+      ],
+      "a": 0,
+      "ee": "Burrowing nematode (Radopholus similis) tunnels through banana root cortex causing reddish-black lesions, root breakage, and toppling of fruiting plants.",
+      "eh": "बिलकारी सूत्रकृमि (Radopholus similis) केले की जड़ों में सुरंग बनाकर उन्हें सड़ा देता है जिससे फलते पौधे गिर (Topple) जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Slow decline of citrus, identified by 'dirty roots' where soil particles cling tenaciously to gelatinous egg matrices on feeder roots, is caused by:",
+      "qh": "नींबू का धीमा ह्रास (Slow Decline), जिसमें चिपचिपे अंड-मैट्रिक्स के कारण मिट्टी जड़ों से चिपकी ('गंदी जड़ें') रहती है, किससे होता है?",
+      "oe": [
+        "Radopholus similis",
+        "Tylenchulus semipenetrans",
+        "Xiphinema americanum",
+        "Pratylenchus coffeae"
+      ],
+      "oh": [
+        "रैडोफोलस सिमिलिस कृमि",
+        "टाइलेंकुलस सेमीपेनिट्रेंस",
+        "जिफीनेमा अमेरिकैनम कृमि",
+        "प्रैटाइलेंकस कॉफी कृमि"
+      ],
+      "a": 1,
+      "ee": "Citrus nematode (Tylenchulus semipenetrans) is a sedentary semi-endoparasite whose swollen posterior protrudes outside feeder roots, secreting sticky egg masses.",
+      "eh": "नींबू सूत्रकृमि (Tylenchulus semipenetrans) एक स्थिर अर्ध-अंतःपरजीवी है जिसके चिपचिपे अंड-समूह से मिट्टी जड़ों पर चिपक जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Intercropping or rotating vegetable crops with French marigold (Tagetes patula) suppresses root-knot nematodes primarily because its roots release:",
+      "qh": "सब्जी फसलों के साथ फ्रेंच गेंदा (Tagetes patula) की अंतरफसली या फसल चक्र लेने से जड़-गाँठ सूत्रकृमि कम होते हैं क्योंकि इसकी जड़ें क्या स्रावित करती हैं?",
+      "oe": [
+        "Salicylic acid volatile ester",
+        "Azadirachtin systemic alkaloid",
+        "Alpha-terthienyl nematicidal exudate",
+        "Pyrethrin contact neurotoxin"
+      ],
+      "oh": [
+        "सैलिसिलिक अम्ल वाष्पशील एस्टर",
+        "एजाडिरेक्टिन प्रणालीगत एल्कलॉइड",
+        "अल्फा-टरथिएनाइल सूत्रकृमिनाशी स्राव",
+        "पायरेथ्रिन संपर्क तंत्रिकाविष"
+      ],
+      "a": 2,
+      "ee": "Marigold roots exude polythienyls—principally α-terthienyl—which act as toxic nematicides against Meloidogyne and Pratylenchus species in the rhizosphere.",
+      "eh": "गेंदे की जड़ें अल्फा-टरथिएनाइल नामक सूत्रकृमिनाशी रसायन छोड़ती हैं जो मेलोइडोगाइन और प्रैटाइलेंकस को नष्ट करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Which nematophagous fungal bio-agent specifically parasitizes eggs and egg masses of Meloidogyne and cyst nematodes in integrated nematode management?",
+      "qh": "समेकित सूत्रकृमि प्रबंधन में कौन सा कवक जैव-एजेंट विशेष रूप से मेलोइडोगाइन व सिस्ट सूत्रकृमि के अंडों पर परजीविता करता है?",
+      "oe": [
+        "Metarhizium anisopliae",
+        "Trichoderma harzianum",
+        "Beauveria bassiana",
+        "Purpureocillium lilacinum"
+      ],
+      "oh": [
+        "मेटाराइजियम एनिसोप्ली",
+        "ट्राइकोडर्मा हार्जिएनम",
+        "ब्यूवेरिया बैसियाना",
+        "परप्यूरियोसिलियम लिलासिनम"
+      ],
+      "a": 3,
+      "ee": "Purpureocillium lilacinum (formerly Paecilomyces lilacinus) penetrates nematode eggshells using chitinases and proteases, destroying embryos before hatching.",
+      "eh": "परप्यूरियोसिलियम लिलासिनम (पूर्व नाम पैसिलोमाइसीस लिलासिनस) काइटिनेज द्वारा सूत्रकृमि अंडों को नष्ट करने वाला प्रमुख जैव-कवक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N57_N58",
+      "qe": "Ufra disease of deepwater rice in eastern India and Bangladesh—first investigated by E.J. Butler (1913)—is caused by which stem-feeding nematode?",
+      "qh": "पूर्वी भारत और बांग्लादेश में गहरे पानी के धान का उफरा (Ufra) रोग (ई.जे. बटलर, 1913) किस तना-भक्षी सूत्रकृमि से होता है?",
+      "oe": [
+        "Ditylenchus angustus",
+        "Aphelenchoides besseyi",
+        "Hirschmanniella oryzae",
+        "Meloidogyne graminicola"
+      ],
+      "oh": [
+        "डाइटाइलेंकस एंगस्टस",
+        "एफेलेंकोइड्स बेसेई",
+        "हिर्शमैनिएला ओराइजी",
+        "मेलोइडोगाइन ग्रैमिनिकोला"
+      ],
+      "a": 0,
+      "ee": "Ditylenchus angustus feeds ectoparasitically on meristematic tissues of deepwater rice, preventing panicle emergence (swollen ufra) or causing twisted sterile ears.",
+      "eh": "डाइटाइलेंकस एंगस्टस गहरे पानी के धान के कोमल ऊतकों को चूसकर बाली निकलने से रोकता है, जिसे उफरा रोग कहते हैं।"
+    }
+  ]
+}

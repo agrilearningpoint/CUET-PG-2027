@@ -1,0 +1,641 @@
+{
+  "slug": "day42_subj3",
+  "title": "Day 42 · Subject Grand Test — Complete Genetics & Plant Breeding",
+  "day": 42,
+  "phase": "Phase 3: Subject-Wise Tests",
+  "note_id": "N11-N18",
+  "duration_seconds": 1800,
+  "contents_summary": "Complete Genetics & Plant Breeding Subject Grand Test (30 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In a cross between two heterozygous parents (AaBbCc × AaBbCc) with independent assortment and complete dominance, what fraction of progeny will be homozygous recessive (aabbcc)?",
+      "qh": "स्वतंत्र अपव्यूहन व पूर्ण प्रभाविता वाले त्रिसंकर क्रॉस (AaBbCc × AaBbCc) में संततियों का कितना अंश पूर्णतः समयुग्मज अप्रभावी (aabbcc) होगा?",
+      "oe": [
+        "1 / 64",
+        "1 / 32",
+        "1 / 16",
+        "1 / 128"
+      ],
+      "oh": [
+        "1 / 64",
+        "1 / 32",
+        "1 / 16",
+        "1 / 128"
+      ],
+      "a": 0,
+      "ee": "For n heterozygous loci, the probability of the all-recessive genotype is (1/4)^n = (1/4)^3 = 1/64.",
+      "eh": "n विषमयुग्मज जोड़ों के लिए समयुग्मज अप्रभावी की प्रायिकता (1/4)^n = (1/4)^3 = 1/64 होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "After 4 consecutive generations of self-pollination starting from a single heterozygous F1 plant (Aa), what percentage of the population will be homozygous (AA + aa)?",
+      "qh": "एकल विषमयुग्मज F1 पौधे (Aa) से लगातार 4 पीढ़ियों तक स्व-परागण कराने के बाद समष्टि का कितने प्रतिशत भाग समयुग्मज (AA + aa) हो जाएगा?",
+      "oe": [
+        "75.00 percent",
+        "93.75 percent",
+        "87.50 percent",
+        "96.88 percent"
+      ],
+      "oh": [
+        "75.00 प्रतिशत",
+        "93.75 प्रतिशत",
+        "87.50 प्रतिशत",
+        "96.88 प्रतिशत"
+      ],
+      "a": 1,
+      "ee": "Homozygosity after m generations of selfing = [1 − (1/2)^m] × 100 = [1 − 1/16] × 100 = 93.75% (heterozygosity drops to 6.25%).",
+      "eh": "m पीढ़ी स्व-परागण के बाद समयुग्मजता = [1 − (1/2)^4] × 100 = 93.75% होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which hypothesis explaining heterosis was proposed independently by Davenport (1908), Bruce (1910), and Jones (1917), attributing hybrid vigour to masking of deleterious recessives?",
+      "qh": "डैवनपोर्ट (1908), ब्रूस (1910) और जोन्स (1917) द्वारा स्वतंत्र रूप से प्रस्तावित कौन सी परिकल्पना संकर ओज को हानिकारक अप्रभावी जीनों के ढँकने से जोड़ती है?",
+      "oe": [
+        "Epistasis hypothesis",
+        "Over-dominance hypothesis",
+        "Dominance hypothesis",
+        "Cytoplasmic hypothesis"
+      ],
+      "oh": [
+        "एपिस्टैसिस परिकल्पना",
+        "अति-प्रभाविता परिकल्पना",
+        "प्रभाविता परिकल्पना",
+        "कोशिकाद्रव्यी परिकल्पना"
+      ],
+      "a": 2,
+      "ee": "Dominance hypothesis (Davenport, Bruce, Jones — linked dominant genes) attributes heterosis to dominant alleles masking deleterious recessives; Shull & East proposed Over-dominance.",
+      "eh": "प्रभाविता परिकल्पना के अनुसार प्रभावी जीन हानिकारक अप्रभावी जीनों को ढँककर संकर ओज पैदा करते हैं; शल व ईस्ट ने अति-प्रभाविता दी।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the Mating Design classification of biometrical genetics, which design crosses a set of 'p' inbred lines in all possible pairwise combinations to estimate GCA and SCA?",
+      "qh": "जैवसांख्यिकीय आनुवंशिकी में कौन सा संकरण अभिकल्प (Mating design) 'p' अंतःप्रजात पंक्तियों का सभी संभावित जोड़ों में संकरण कर GCA और SCA का आकलन करता है?",
+      "oe": [
+        "Polycross design",
+        "Line × Tester design",
+        "North Carolina I",
+        "Diallel cross design"
+      ],
+      "oh": [
+        "पॉलीक्रॉस अभिकल्प",
+        "लाइन × टेस्टर अभिकल्प",
+        "नॉर्थ कैरोलिना I",
+        "डायलील क्रॉस अभिकल्प"
+      ],
+      "a": 3,
+      "ee": "Diallel cross (Griffing, 1956; Hayman, 1954) crosses p parents in all possible pairs (p(p−1)/2 without reciprocals) to estimate GCA, SCA, and genetic components.",
+      "eh": "डायलील क्रॉस (ग्रिफिंग, 1956) में सभी p जनकों का परस्पर संकरण कर GCA, SCA और आनुवंशिक घटक ज्ञात किए जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the CRISPR-Cas9 genome editing system, which short 20-nucleotide RNA sequence directs the Cas9 endonuclease to create a precise double-strand break at the target plant gene?",
+      "qh": "CRISPR-Cas9 जीनोम संपादन प्रणाली में कौन सा छोटा 20-न्यूक्लियोटाइड RNA अनुक्रम Cas9 एंडोन्यूक्लिएज़ को लक्षित पादप जीन पर सटीक कट लगाने हेतु निर्देशित करता है?",
+      "oe": [
+        "Single guide RNA",
+        "Transfer RNA",
+        "Small nuclear RNA",
+        "Ribosomal RNA"
+      ],
+      "oh": [
+        "सिंगल गाइड RNA",
+        "ट्रांसफर RNA",
+        "स्मॉल न्यूक्लियर RNA",
+        "राइबोसोमल RNA"
+      ],
+      "a": 0,
+      "ee": "Single guide RNA (sgRNA) hybridizes with the complementary 20-bp target DNA adjacent to a PAM sequence (5'-NGG-3' for SpCas9), guiding Cas9 cleavage.",
+      "eh": "सिंगल गाइड RNA (sgRNA) PAM अनुक्रम के समीप लक्षित DNA से जुड़कर Cas9 एंजाइम को सटीक कट लगाने का निर्देश देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Agrobacterium tumefaciens-mediated plant transformation, which specific segment of the Ti plasmid is physically excised and integrated into the host plant nuclear genome?",
+      "qh": "एग्रोबैक्टीरियम ट्यूमीफेसिएंस द्वारा पादप रूपांतरण में Ti प्लाज्मिड का कौन सा विशिष्ट खंड कटकर परपोषी पादप के केंद्रकीय जीनोम में समाकलित होता है?",
+      "oe": [
+        "Virulence region",
+        "T-DNA region",
+        "Opine catabolism",
+        "Origin of replication"
+      ],
+      "oh": [
+        "विरुलेंस (vir) क्षेत्र",
+        "T-DNA क्षेत्र",
+        "ओपाइन अपचय क्षेत्र",
+        "प्रतिकृति उद्गम स्थल"
+      ],
+      "a": 1,
+      "ee": "The T-DNA (Transfer DNA), flanked by 25-bp left and right border repeats, is transferred into the plant nucleus with the help of vir gene products.",
+      "eh": "25-bp बाईं व दाईं सीमा से घिरा T-DNA खंड vir जीनों की सहायता से पादप केंद्रक जीनोम में समाकलित होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which Indian mustard hybrid (DMH-11), developed by Delhi University's CGMCP team using the barnase-barstar transgenic pollination control system, was approved for environmental release?",
+      "qh": "दिल्ली विश्वविद्यालय की CGMCP टीम द्वारा बार्नेज़-बार्स्टार ट्रांसजेनिक परागण नियंत्रण प्रणाली से विकसित किस भारतीय सरसों संकर को पर्यावरणीय विमोचन की अनुमति मिली?",
+      "oe": [
+        "NRCHB-506 Hybrid",
+        "Pusa Mustard Hybrid-25",
+        "Dhara Mustard Hybrid-11",
+        "Varuna Hybrid-11"
+      ],
+      "oh": [
+        "NRCHB-506 हाइब्रिड",
+        "पूसा मस्टर्ड हाइब्रिड-25",
+        "धारा मस्टर्ड हाइब्रिड-11",
+        "वरुणा हाइब्रिड-11"
+      ],
+      "a": 2,
+      "ee": "DMH-11 (Varuna bn 3.6 × Early Heera-2 bs 2.99) uses barnase (causes male sterility in tapetum) and barstar (restores fertility) from Bacillus amyloliquefaciens.",
+      "eh": "धारा मस्टर्ड हाइब्रिड-11 (DMH-11) में बार्नेज़ (नर बंध्यता) और बार्स्टार (उर्वरता पुनर्स्थापन) जीन प्रणाली प्रयुक्त हुई है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The genetic distance between two closely linked genes is routinely underestimated in two-point test crosses unless corrected by mapping functions because of undetected:",
+      "qh": "दो-बिंदु परीक्षण क्रॉस में दो सहलग्न जीनों के बीच की आनुवंशिक दूरी सामान्यतः वास्तविक से कम आंकी जाती है क्योंकि इसमें कौन सी घटना अनदेखी रह जाती है?",
+      "oe": [
+        "Somatic deletions",
+        "Single crossovers",
+        "Point mutations",
+        "Double crossovers"
+      ],
+      "oh": [
+        "कायिक विलोपन",
+        "एकल क्रॉसओवर",
+        "बिंदु उत्परिवर्तन",
+        "दोहरे क्रॉसओवर"
+      ],
+      "a": 3,
+      "ee": "An even number of crossovers (double crossovers) between two markers restores parental allele combinations, masking recombination unless an intermediate marker is scored.",
+      "eh": "दो जीनों के बीच दोहरा क्रॉसओवर (Double crossover) पुनः पैतृक संयोजन बना देता है, जिससे दूरी कम आंकी जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the Gene-for-Gene hypothesis (H.H. Flor, 1942) established in flax rust (Melampsora lini), an incompatible (resistant) host reaction occurs ONLY when:",
+      "qh": "अलसी के रतुआ (H.H. Flor, 1942) पर आधारित 'जीन-फॉर-जीन' परिकल्पना के अनुसार परपोषी में रोग-प्रतिरोधी (असंगत) प्रतिक्रिया केवल तब होती है जब:",
+      "oe": [
+        "Dominant R meets Avr",
+        "Recessive r meets avr",
+        "Dominant R meets avr",
+        "Recessive r meets Avr"
+      ],
+      "oh": [
+        "प्रभावी R व Avr मिलें",
+        "अप्रभावी r व avr मिलें",
+        "प्रभावी R व avr मिलें",
+        "अप्रभावी r व Avr मिलें"
+      ],
+      "a": 0,
+      "ee": "Resistance (incompatibility) requires matching a dominant host Resistance gene (R) with the corresponding dominant pathogen Avirulence gene (Avr); all other 3 combinations are susceptible.",
+      "eh": "प्रतिरोधकता केवल तब उत्पन्न होती है जब परपोषी का प्रभावी प्रतिरोधी जीन (R) रोगजनक के संगत प्रभावी अविरुलेंस जीन (Avr) से मिलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the Indian Seed Act of 1966 (enforced from October 1969), seed certification in India is legally classified as:",
+      "qh": "भारतीय बीज अधिनियम, 1966 (अक्टूबर 1969 से लागू) के अंतर्गत भारत में बीज प्रमाणीकरण कानूनी रूप से किस प्रकार का है?",
+      "oe": [
+        "Mandatory for all farm seeds",
+        "Voluntary while labelling mandatory",
+        "Compulsory only for cereals",
+        "Optional for both tag and label"
+      ],
+      "oh": [
+        "सभी खेत बीजों हेतु अनिवार्य",
+        "स्वैच्छिक जबकि लेबलिंग अनिवार्य",
+        "केवल अनाज फसलों हेतु अनिवार्य",
+        "टैग व लेबल दोनों स्वैच्छिक"
+      ],
+      "a": 1,
+      "ee": "Under the Seeds Act 1966, seed certification is voluntary, whereas truthful labelling (minimum germination & purity standards) is mandatory for notified varieties.",
+      "eh": "बीज अधिनियम 1966 के अंतर्गत भारत में बीज प्रमाणीकरण स्वैच्छिक है, किंतु अधिसूचित किस्मों की सत्यता लेबलिंग अनिवार्य है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which Indian apex institution located in New Delhi is the national nodal authority for plant germplasm collection, introduction, quarantine, and ex-situ conservation?",
+      "qh": "नई दिल्ली में स्थित कौन सा शीर्ष भारतीय संस्थान पादप जननद्रव्य संग्रहण, आयात, संगरोध और बाह्य-स्थाने संरक्षण का राष्ट्रीय नोडल प्राधिकरण है?",
+      "oe": [
+        "ICAR-NBAIR",
+        "ICAR-IISS",
+        "ICAR-NBPGR",
+        "ICAR-NCIPM"
+      ],
+      "oh": [
+        "ICAR-NBAIR",
+        "ICAR-IISS",
+        "ICAR-NBPGR",
+        "ICAR-NCIPM"
+      ],
+      "a": 2,
+      "ee": "ICAR-National Bureau of Plant Genetic Resources (NBPGR), New Delhi manages India's National Gene Bank and plant germplasm quarantine.",
+      "eh": "ICAR-NBPGR (राष्ट्रीय पादप आनुवंशिक संसाधन ब्यूरो), नई दिल्ली भारत के राष्ट्रीय जीन बैंक और जननद्रव्य संगरोध का प्रमुख संस्थान है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which physiological condition prevents viable seeds from germinating even under optimal moisture, temperature, and oxygen, often broken by cold moist stratification?",
+      "qh": "वह कौन सी कायिकीय अवस्था है जो अनुकूल नमी, तापमान व ऑक्सीजन होने पर भी जीवित बीजों को अंकुरित होने से रोकती है और शीत-आर्द्र स्तरीकरण से टूटती है?",
+      "oe": [
+        "Seed recalcitrance",
+        "Seed quiescence",
+        "Seed vivipary",
+        "Seed dormancy"
+      ],
+      "oh": [
+        "बीज असहिष्णुता",
+        "बीज निष्क्रियता",
+        "बीज जरायुजता",
+        "बीज सुषुप्तावस्था"
+      ],
+      "a": 3,
+      "ee": "Dormancy is an internal block to germination despite favourable conditions; Quiescence is mere resting due to lack of water/warmth; Vivipary is premature germination on mother plant.",
+      "eh": "अनुकूल परिस्थितियों के बावजूद आंतरिक अवरोध से अंकुरण न होना बीज सुषुप्तावस्था (Dormancy) कहलाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "When an elite rice variety is crossed with a wild relative (Oryza nivara) to transfer grassy stunt virus resistance, how many backcrosses are typically needed to recover ~98.4% of the elite genome?",
+      "qh": "घासीय स्तंभ विषाणु प्रतिरोधकता हेतु जब उत्कृष्ट धान किस्म का जंगली प्रजाति (Oryza nivara) से संकरण हो, तो ~98.4% उत्कृष्ट जीनोम पुनः पाने हेतु कितने प्रतीप संकरण लगेंगे?",
+      "oe": [
+        "5 backcrosses",
+        "3 backcrosses",
+        "8 backcrosses",
+        "10 backcrosses"
+      ],
+      "oh": [
+        "5 प्रतीप संकरण",
+        "3 प्रतीप संकरण",
+        "8 प्रतीप संकरण",
+        "10 प्रतीप संकरण"
+      ],
+      "a": 0,
+      "ee": "Recurrent parent genome recovery after n backcrosses = [1 − (1/2)^(n+1)] × 100. For BC5 (n=5): 1 − (1/2)^6 = 63/64 = 98.44%.",
+      "eh": "n प्रतीप संकरण के बाद आवर्ती जनक जीनोम = [1 − (1/2)^(n+1)] × 100; BC5 पर यह 63/64 = 98.44% हो जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In hybrid seed production of rice using TGMS (Thermo-sensitive Genetic Male Sterility), how many parental lines are required compared to the conventional CGMS system?",
+      "qh": "TGMS (ताप-संवेदनशील आनुवंशिक नर बंध्यता) का उपयोग कर धान संकर बीज उत्पादन में पारंपरिक CGMS प्रणाली की तुलना में कितनी जनक पंक्तियों की आवश्यकता होती है?",
+      "oe": [
+        "Three lines",
+        "Two lines",
+        "Four lines",
+        "Five lines"
+      ],
+      "oh": [
+        "तीन पंक्तियाँ",
+        "दो पंक्तियाँ",
+        "चार पंक्तियाँ",
+        "पाँच पंक्तियाँ"
+      ],
+      "a": 1,
+      "ee": "EGMS (TGMS/PGMS) uses a Two-line system (no B-line maintainer needed): the sterile line self-multiplies under permissive cool temperatures and becomes male-sterile under high temperatures.",
+      "eh": "TGMS एक द्वि-पंक्ति (Two-line) प्रणाली है जिसमें B-लाइन की आवश्यकता नहीं होती; कम तापमान पर यह स्वतः गुणित हो जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In chromosomal nomenclature, a chromosome whose centromere is positioned precisely at the midpoint, dividing it into two equal arms (V-shaped at anaphase), is termed:",
+      "qh": "गुणसूत्र नामकरण में वह गुणसूत्र जिसका सेंट्रोमीयर ठीक मध्य में स्थित होकर इसे दो समान भुजाओं (एनाफेज़ में V-आकार) में बाँटता है, क्या कहलाता है?",
+      "oe": [
+        "Acrocentric",
+        "Sub-metacentric",
+        "Metacentric",
+        "Telocentric"
+      ],
+      "oh": [
+        "एक्रोसेंट्रिक",
+        "सब-मेटासेंट्रिक",
+        "मेटासेंट्रिक",
+        "टीलोटसेंट्रिक"
+      ],
+      "a": 2,
+      "ee": "Metacentric = V-shaped (equal arms); Sub-metacentric = L-shaped; Acrocentric = J-shaped; Telocentric = I-shaped (rod).",
+      "eh": "मेटासेंट्रिक (V-आकार), सब-मेटासेंट्रिक (L-आकार), एक्रोसेंट्रिक (J-आकार) और टीलोसेंट्रिक (I-आकार) होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which genetic phenomenon causes an individual possessing a specific dominant disease-causing genotype to completely FAIL to express the expected phenotype?",
+      "qh": "किस आनुवंशिक घटना के कारण एक विशिष्ट प्रभावी जीनप्ररूप धारण करने वाला जीव भी अपेक्षित लक्षणप्ररूप प्रकट करने में पूर्णतः विफल रहता है?",
+      "oe": [
+        "Genetic anticipation",
+        "Variable expressivity",
+        "Codominant expression",
+        "Incomplete penetrance"
+      ],
+      "oh": [
+        "आनुवंशिक प्रत्याशा",
+        "परिवर्ती एक्सप्रेसिविटी",
+        "सह-प्रभावी अभिव्यक्ति",
+        "अपूर्ण पेनेट्रेंस"
+      ],
+      "a": 3,
+      "ee": "Penetrance is the percentage of individuals with a given genotype who show the associated phenotype (<100% = incomplete penetrance); Expressivity is the degree/severity of expression.",
+      "eh": "जब किसी जीनप्ररूप वाले कुछ जीवों में लक्षण बिल्कुल प्रकट न हो, तो उसे अपूर्ण पेनेट्रेंस कहते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In breeding clonally propagated crops like potato, sugarcane, and banana, what is the primary advantage of selecting a superior single F1 hybrid plant?",
+      "qh": "आलू, गन्ना और केला जैसी कायिक प्रवर्धित फसलों में एक उत्कृष्ट एकल F1 संकर पौधे के चयन का मुख्य लाभ क्या है?",
+      "oe": [
+        "Immediate fixation of heterosis",
+        "Elimination of viral diseases",
+        "Reduction of chromosome count",
+        "Induction of seed dormancy"
+      ],
+      "oh": [
+        "संकर ओज का तत्काल स्थिरीकरण",
+        "विषाणु रोगों का उन्मूलन",
+        "गुणसूत्र संख्या में कमी",
+        "बीज सुषुप्तावस्था का प्रेरण"
+      ],
+      "a": 0,
+      "ee": "Clonal propagation reproduces the exact heterozygous F1 genotype mitotically without segregation, permanently fixing maximum heterosis in a single step.",
+      "eh": "कायिक प्रवर्धन द्वारा उत्कृष्ट विषमयुग्मज F1 का बिना पृथक्करण के गुणन होता है, जिससे संकर ओज तुरंत स्थायी हो जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which biometrical parameter indicates that simple phenotypic selection will be highly effective because most observed trait variation is heritable and additive?",
+      "qh": "कौन सा जैवसांख्यिकीय संयोजन दर्शाता है कि सरल लक्षणप्ररूप चयन अत्यंत प्रभावी होगा क्योंकि अधिकांश विविधता वंशागत और योज्य है?",
+      "oe": [
+        "High heritability and low GAM",
+        "High heritability and high GAM",
+        "Low heritability and high GAM",
+        "Low heritability and low GAM"
+      ],
+      "oh": [
+        "उच्च वंशागतित्व व निम्न GAM",
+        "उच्च वंशागतित्व व उच्च GAM",
+        "निम्न वंशागतित्व व उच्च GAM",
+        "निम्न वंशागतित्व व निम्न GAM"
+      ],
+      "a": 1,
+      "ee": "High heritability coupled with high Genetic Advance as % of Mean (GAM) indicates predominance of additive gene action, responding strongly to simple selection.",
+      "eh": "उच्च वंशागतित्व के साथ उच्च आनुवंशिक प्रगति (GAM) योज्य जीन क्रिया दर्शाती है, जहाँ सरल चयन सर्वाधिक प्रभावी होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the history of Indian plant breeding, 'Ganga-1' (released in 1961) holds the landmark distinction of being India's first commercial:",
+      "qh": "भारतीय पादप प्रजनन के इतिहास में 1961 में विमोचित 'गंगा-1' को भारत की पहली व्यावसायिक किस किस्म का गौरव प्राप्त है?",
+      "oe": [
+        "Sorghum single-cross hybrid",
+        "Pearl millet CMS hybrid",
+        "Maize double-cross hybrid",
+        "Rice three-line hybrid"
+      ],
+      "oh": [
+        "ज्वार एकल-संकर किस्म",
+        "बाजरा CMS संकर किस्म",
+        "मक्का द्वि-संकर किस्म",
+        "धान त्रि-पंक्ति संकर किस्म"
+      ],
+      "a": 2,
+      "ee": "Ganga-1, Ganga-101, Ranjit, and Deccan (1961) were India's first maize hybrids; CSH-1 (1964) was first sorghum hybrid; HB-1 (1965) was first bajra hybrid.",
+      "eh": "गंगा-1 (1961) भारत का पहला मक्का संकर था; CSH-1 (1964) पहला ज्वार संकर और HB-1 (1965) पहला बाजरा संकर था।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which type of apomixis occurs when a diploid embryo develops directly from unreduced nucellar or integumentary somatic cells (common in citrus and mango)?",
+      "qh": "नींबू और आम में पाया जाने वाला वह असंगजनन (Apomixis) कौन सा है जिसमें द्विगुणित भ्रूण सीधे बीजांडकाय या अध्यावरण की कायिक कोशिकाओं से बनता है?",
+      "oe": [
+        "Parthenogenesis",
+        "Diplospory",
+        "Apospory",
+        "Adventive embryony"
+      ],
+      "oh": [
+        "अनिषेकजनन",
+        "डिप्लोस्पोरी",
+        "एपोस्पोरी",
+        "अपस्थानिक भ्रूणता"
+      ],
+      "a": 3,
+      "ee": "Adventive embryony (nucellar polyembryony) produces genetically uniform maternal seedlings directly from nucellus/integument cells in Citrus and Mango.",
+      "eh": "अपस्थानिक भ्रूणता (न्यूसेलर पॉलीएम्ब्रियोनी) में बीजांडकाय कोशिकाओं से सीधे मातृ-समान भ्रूण बनते हैं (नींबू, आम)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In polyploidy breeding, an organism having three or more complete sets of chromosomes derived from the SAME diploid species (AAAA) is specifically termed:",
+      "qh": "बहुगुणिता प्रजनन में एक ही द्विगुणित प्रजाति से उत्पन्न तीन या अधिक पूर्ण गुणसूत्र सेटों (AAAA) वाले जीव को विशेष रूप से क्या कहा जाता है?",
+      "oe": [
+        "Autopolyploid",
+        "Allopolyploid",
+        "Segmental polyploid",
+        "Aneuploid"
+      ],
+      "oh": [
+        "स्व-बहुगुणित",
+        "पर-बहुगुणित",
+        "खंडीय बहुगुणित",
+        "असुगुणित"
+      ],
+      "a": 0,
+      "ee": "Autopolyploids (e.g., potato 4x, banana 3x, berseem Pusa Giant 4x) multiply genomes of a single species; Allopolyploids combine distinct species' genomes (wheat, Brassica juncea).",
+      "eh": "स्व-बहुगुणित (Autopolyploid) में एक ही प्रजाति के गुणसूत्र सेट गुणित होते हैं (आलू, केला, पूसा जायंट बरसीम)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The world's first cytoplasmic male sterile hybrid in pearl millet, 'HB-1' (Tift 23A × BIL 3B), was developed in 1965 at PAU Ludhiana by:",
+      "qh": "1965 में PAU लुधियाना में विकसित विश्व का पहला कोशिकाद्रव्यी नर बंध्य बाजरा संकर 'HB-1' (Tift 23A × BIL 3B) किसने विकसित किया था?",
+      "oe": [
+        "B.P. Pal",
+        "D.S. Athwal",
+        "T.S. Venkataraman",
+        "N.G.P. Rao"
+      ],
+      "oh": [
+        "बी.पी. पाल",
+        "डी.एस. अटवाल",
+        "टी.एस. वेंकटरमन",
+        "एन.जी.पी. राव"
+      ],
+      "a": 1,
+      "ee": "Dr. Dilbagh Singh Athwal developed HB-1 (1965) in pearl millet; Dr. T.S. Venkataraman pioneered sugarcane nobilization; Dr. N.G.P. Rao bred CSH-1 sorghum.",
+      "eh": "डॉ. डी.एस. अटवाल ने बाजरे का पहला संकर HB-1 (1965) विकसित किया था; एन.जी.पी. राव ने CSH-1 ज्वार संकर बनाया।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the Bulk Method of breeding self-pollinated crops, natural selection operates most strongly during F2 to F5 generations, making it ideal for:",
+      "qh": "स्व-परागित फसलों की बल्क प्रजनन विधि में F2 से F5 पीढ़ियों के दौरान प्राकृतिक चयन प्रबल होता है, जिससे यह किसके लिए सर्वाधिक उपयुक्त है?",
+      "oe": [
+        "Hybrid vegetable seed",
+        "Fruit tree orchards",
+        "Small-grain cereals",
+        "Clonal rootstocks"
+      ],
+      "oh": [
+        "संकर सब्जी बीज",
+        "फल वृक्ष बागान",
+        "लघु-दाना अनाज फसलें",
+        "कायिक मूलवृंत"
+      ],
+      "a": 2,
+      "ee": "Bulk method (Nilsson-Ehle, 1908) is inexpensive and well suited to closely spaced small grains (wheat, barley, oats) where natural selection eliminates weak/winter-killed genotypes.",
+      "eh": "बल्क विधि (नील्सन-एहले, 1908) सस्ती है और गेहूँ, जौ, जई जैसी सघन लघु-दाना अनाज फसलों हेतु सर्वाधिक उपयुक्त है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which seed moisture content (%) is generally considered the maximum safe threshold for hermetically sealed moisture-proof storage of orthodox cereal seeds?",
+      "qh": "ऑर्थोडॉक्स अनाज बीजों के वायुरुद्ध नमी-रोधी भंडारण के लिए अधिकतम सुरक्षित बीज नमी प्रतिशत सामान्यतः कितना माना जाता है?",
+      "oe": [
+        "20 to 22 percent",
+        "12 to 14 percent",
+        "16 to 18 percent",
+        "6 to 8 percent"
+      ],
+      "oh": [
+        "20 से 22 प्रतिशत",
+        "12 से 14 प्रतिशत",
+        "16 से 18 प्रतिशत",
+        "6 से 8 प्रतिशत"
+      ],
+      "a": 3,
+      "ee": "Per Harrington's Thumb Rule, moisture-proof sealed containers require <=6–8% moisture (open ordinary storage allows ~10–12% for cereals, ~8–9% for oilseeds).",
+      "eh": "वायुरुद्ध नमी-रोधी भंडारण हेतु अनाज बीजों में 6–8% नमी (सामान्य भंडारण में 10–12%) सुरक्षित सीमा मानी जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "According to Harrington's Thumb Rule of seed storage longevity, every 1% decrease in seed moisture content (between 5% and 14%) approximately:",
+      "qh": "बीज भंडारण आयु के हैरिंगटन अंगूठा नियम के अनुसार, 5% से 14% के बीच बीज नमी में प्रत्येक 1% की कमी से बीज की भंडारण आयु लगभग:",
+      "oe": [
+        "Doubles storage life",
+        "Halves storage life",
+        "Triples storage life",
+        "Keeps life unchanged"
+      ],
+      "oh": [
+        "दोगुनी हो जाती है",
+        "आधी हो जाती है",
+        "तिगुनी हो जाती है",
+        "अपरिवर्तित रहती है"
+      ],
+      "a": 0,
+      "ee": "Harrington's rules: (1) Every 1% drop in moisture (5–14%) doubles seed life; (2) Every 5°C drop in temperature (0–50°C) doubles seed life.",
+      "eh": "हैरिंगटन नियम के अनुसार नमी में 1% कमी या तापमान में 5°C कमी होने पर बीज की भंडारण आयु लगभग दोगुनी हो जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which cytogenetic stock in hexaploid bread wheat was painstakingly developed by E.R. Sears (1954) to locate genes onto specific individual chromosomes?",
+      "qh": "षट्गुणित रोटी गेहूँ में विशिष्ट गुणसूत्रों पर जीनों का स्थान ज्ञात करने हेतु ई.आर. सीयर्स (1954) ने कौन सा कोशिकानुवंशिक स्टॉक विकसित किया था?",
+      "oe": [
+        "Autotriploid series",
+        "Complete monosomic series",
+        "Inversion tester series",
+        "Haploid anther series"
+      ],
+      "oh": [
+        "स्व-त्रिगुणित श्रृंखला",
+        "पूर्ण मोनोसोमिक श्रृंखला",
+        "व्युत्क्रमण परीक्षक श्रृंखला",
+        "अगुणित परागकोष श्रृंखला"
+      ],
+      "a": 1,
+      "ee": "E.R. Sears developed all 21 monosomics (2n−1 = 41) and nullisomics in 'Chinese Spring' wheat, enabling precise chromosome-level gene mapping.",
+      "eh": "ई.आर. सीयर्स ने 'चाइनीज स्प्रिंग' गेहूँ में सभी 21 मोनोसोमिक (2n−1) श्रृंखला विकसित कर गुणसूत्र मानचित्रण संभव बनाया।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In mutation breeding of self-pollinated crops, recessive macro-mutations induced by EMS or gamma rays first express phenotypically and are selected in which generation?",
+      "qh": "स्व-परागित फसलों के उत्परिवर्तन प्रजनन में EMS या गामा किरणों से प्रेरित अप्रभावी उत्परिवर्तन सर्वप्रथम किस पीढ़ी में प्रकट होकर चयनित किए जाते हैं?",
+      "oe": [
+        "M1 generation",
+        "M4 generation",
+        "M2 generation",
+        "M6 generation"
+      ],
+      "oh": [
+        "M1 पीढ़ी",
+        "M4 पीढ़ी",
+        "M2 पीढ़ी",
+        "M6 पीढ़ी"
+      ],
+      "a": 2,
+      "ee": "Most induced mutations are recessive (Aa in M1) and therefore remain masked in M1; segregation in M2 produces homozygous recessive mutants (aa) for selection.",
+      "eh": "अधिकांश प्रेरित उत्परिवर्तन अप्रभावी होने के कारण M1 में छिपे रहते हैं और M2 पीढ़ी में समयुग्मज होकर प्रकट होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which international organization headquartered in Zurich establishes globally uniform rules and methods for seed sampling, purity, and germination testing?",
+      "qh": "ज्यूरिख में मुख्यालय वाला कौन सा अंतर्राष्ट्रीय संगठन बीज नमूनाकरण, शुद्धता और अंकुरण परीक्षण हेतु विश्वव्यापी मानक नियम निर्धारित करता है?",
+      "oe": [
+        "IPPC",
+        "UPOV",
+        "CGIAR",
+        "ISTA"
+      ],
+      "oh": [
+        "IPPC",
+        "UPOV",
+        "CGIAR",
+        "ISTA"
+      ],
+      "a": 3,
+      "ee": "International Seed Testing Association (ISTA, founded 1924) sets international seed testing rules; UPOV handles plant variety protection; IPPC handles phytosanitary standards.",
+      "eh": "अंतर्राष्ट्रीय बीज परीक्षण संघ (ISTA) बीज नमूनाकरण, शुद्धता और अंकुरण परीक्षण के वैश्विक मानक निर्धारित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the genetic improvement of sugarcane at SBI Coimbatore, crossing noble cane (Saccharum officinarum) with wild hardy cane (Saccharum spontaneum) followed by backcrossing to noble cane is called:",
+      "qh": "SBI कोयंबटूर में नोबल गन्ने (S. officinarum) का जंगली गन्ने (S. spontaneum) से संकरण कर पुनः नोबल गन्ने से प्रतीप संकरण करने की प्रक्रिया क्या कहलाती है?",
+      "oe": [
+        "Nobilization of cane",
+        "Vernalization of cane",
+        "Ratooning of cane",
+        "Polyploidization of cane"
+      ],
+      "oh": [
+        "गन्ने का नोबिलाइजेशन",
+        "गन्ने का वसंतीकरण",
+        "गन्ने की पेड़ी खेती",
+        "गन्ने का बहुगुणीकरण"
+      ],
+      "a": 0,
+      "ee": "Nobilization (pioneered by Barber & Venkataraman) transferred disease/stress hardiness from S. spontaneum into high-sugar S. officinarum (producing Co 205, Co 419).",
+      "eh": "नोबिलाइजेशन (बार्बर व वेंकटरमन) द्वारा जंगली गन्ने से कठोरता व रोग प्रतिरोधकता को उच्च शर्करा वाले नोबल गन्ने में लाया गया।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "When two parental inbred lines are crossed to produce an F1 hybrid (A × B), and that F1 is subsequently crossed with an open-pollinated variety or a third inbred (C), the resulting hybrid is:",
+      "qh": "जब दो अंतःप्रजात पंक्तियों के F1 संकर (A × B) का संकरण तीसरी अंतःप्रजात पंक्ति (C) से किया जाता है, तो प्राप्त संकर क्या कहलाता है?",
+      "oe": [
+        "Double-cross hybrid",
+        "Three-way cross hybrid",
+        "Single-cross hybrid",
+        "Top-cross hybrid"
+      ],
+      "oh": [
+        "द्वि-संकर किस्म",
+        "त्रि-मार्गी संकर",
+        "एकल-संकर किस्म",
+        "टॉप-क्रॉस संकर"
+      ],
+      "a": 1,
+      "ee": "(A × B) × C = Three-way cross hybrid; (A × B) × (C × D) = Double cross; A × OPV = Top cross; A × B = Single cross.",
+      "eh": "(A × B) × C को त्रि-मार्गी संकर (Three-way cross) कहते हैं, जबकि (A × B) × (C × D) द्वि-संकर कहलाता है।"
+    }
+  ]
+}

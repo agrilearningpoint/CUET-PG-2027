@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Mega Revision Set 10B (50 Qs | Q#1901-Q#1950) | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Mega Revision Set 10B (50 Qs | Q#1901-Q#1950)", "nA": 50, "nB": 0, "dur": 2700, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "Which parametric test is specifically used to compare two sample means when sample sizes are small (n < 30) and the population standard deviation is unknown?", "qh": "जब प्रतिदर्श आकार छोटा (n < 30) हो और समष्टि का मानक विचलन अज्ञात हो, तो दो प्रतिदर्श माध्यों की तुलना हेतु कौन सा प्राचलिक परीक्षण उपयोग होता है?", "oe": ["Student's t-test", "Large-sample Z-test", "Chi-square test", "Kruskal-Wallis test"], "oh": ["स्टूडेंट t-टेस्ट", "बृहत्-प्रतिदर्श Z-टेस्ट", "काई-स्क्वायर टेस्ट", "क्रस्कल-वॉलिस टेस्ट"], "a": 0, "ee": "Student's t-test (W.S. Gosset, 1908) applies to small samples (n < 30) with unknown population σ; Z-test applies when n >= 30 or σ is known.", "eh": "स्टूडेंट t-टेस्ट (डब्ल्यू.एस. गोसेट) छोटे प्रतिदर्श (n < 30) व अज्ञात σ के लिए है, जबकि Z-टेस्ट बड़े प्रतिदर्श (n >= 30) के लिए है।"}, {"s": "A", "qe": "In Fisher's Analysis of Variance (ANOVA), the F-statistic computed to test simultaneous equality of three or more treatment means is defined as:", "qh": "फिशर के प्रसरण विश्लेषण (ANOVA) में तीन या अधिक उपचार माध्यों की एक साथ समानता जाँचने हेतु परिकलित F-सांख्यिकी किसके बराबर होती है?", "oe": ["Error Mean Square / Treatment Mean Square", "Treatment Mean Square / Error Mean Square", "Total Sum of Squares / Replication df", "Treatment Sum of Squares / Total Mean"], "oh": ["त्रुटि माध्य वर्ग / उपचार माध्य वर्ग", "उपचार माध्य वर्ग / त्रुटि माध्य वर्ग", "कुल वर्ग योग / पुनरावृत्ति df", "उपचार वर्ग योग / कुल माध्य"], "a": 1, "ee": "F-ratio = Treatment Mean Square (MST) / Error Mean Square (MSE); if F_calculated exceeds F_table, at least one treatment mean differs significantly.", "eh": "F-अनुपात = उपचार माध्य वर्ग (MST) / त्रुटि माध्य वर्ग (MSE) होता है; F मान सारणी मान से अधिक होने पर उपचार सार्थक माने जाते हैं।"}, {"s": "A", "qe": "Which experimental design utilizes ONLY Replication and Randomization—omitting Local Control—and is therefore restricted to homogeneous lab or pot studies?", "qh": "कौन सा प्रयोगात्मक अभिकल्प स्थानीय नियंत्रण (Local Control) को छोड़कर केवल पुनरावृत्ति व यादृच्छिकीकरण का उपयोग करता है और समरूप प्रयोगशाला/गमला प्रयोगों तक सीमित है?", "oe": ["Randomized Complete Block Design", "Latin Square Experimental Design", "Completely Randomized Design", "Split-Plot Experimental Design"], "oh": ["यादृच्छिक ब्लॉक अभिकल्प (RBD)", "लैटिन वर्ग अभिकल्प (LSD)", "पूर्णतः यादृच्छिक अभिकल्प (CRD)", "स्प्लिट-प्लॉट अभिकल्प (SPD)"], "a": 2, "ee": "CRD omits local control (blocking), maximizing error degrees of freedom when experimental units are completely uniform; RBD adds 1-way blocking.", "eh": "CRD में स्थानीय नियंत्रण नहीं होता, अतः यह केवल पूर्णतः समरूप प्रयोगशाला या गमला प्रयोगों में ही उपयुक्त होता है।"}, {"s": "A", "qe": "When an agricultural field exhibits fertility gradients in TWO perpendicular directions simultaneously, which experimental design controls both gradients?", "qh": "जब किसी कृषि खेत में एक साथ दो लंबवत दिशाओं में उर्वरता प्रवणता (Fertility Gradient) मौजूद हो, तो कौन सा अभिकल्प दोनों को नियंत्रित करता है?", "oe": ["Completely Randomized Design", "Randomized Block Design (RBD)", "Augmented Block Design", "Latin Square Design (LSD)"], "oh": ["पूर्णतः यादृच्छिक अभिकल्प", "यादृच्छिक ब्लॉक अभिकल्प (RBD)", "ऑगमेंटेड ब्लॉक अभिकल्प", "लैटिन वर्ग अभिकल्प (LSD)"], "a": 3, "ee": "Latin Square Design (LSD) uses two-way local control (rows and columns), requiring number of rows = columns = treatments (practically ideal for 5 to 12 treatments).", "eh": "लैटिन वर्ग अभिकल्प (LSD) पंक्तियों व स्तंभों द्वारा द्वि-दिशात्मक स्थानीय नियंत्रण करता है (पंक्ति = स्तंभ = उपचार, आदर्श 5–12 उपचार)।"}, {"s": "A", "qe": "In a Split-Plot Design comparing irrigation schedules (main-plot) and crop varieties (sub-plot), which effects are estimated with GREATER statistical precision?", "qh": "सिंचाई (मुख्य-खंड) और फसल किस्मों (उप-खंड) की तुलना करने वाले स्प्लिट-प्लॉट अभिकल्प में किन प्रभावों का आकलन अधिक सांख्यिकीय परिशुद्धता से होता है?", "oe": ["Sub-plot and interaction effects", "Main-plot factor effects only", "Replication block effects only", "Grand mean effects only"], "oh": ["उप-खंड और अंतःक्रिया प्रभाव", "केवल मुख्य-खंड कारक प्रभाव", "केवल पुनरावृत्ति ब्लॉक प्रभाव", "केवल महा-माध्य प्रभाव"], "a": 0, "ee": "In Split-Plot Design, sub-plot treatments and Main × Sub interactions are tested against a smaller Error (b) with higher df, giving higher precision than main-plot factors.", "eh": "स्प्लिट-प्लॉट में उप-खंड और मुख्य × उप अंतःक्रिया का परीक्षण छोटी त्रुटि (Error b) से होता है, अतः इनकी परिशुद्धता अधिक होती है।"}, {"s": "A", "qe": "For accurate measurement of small to moderate irrigation water discharge in farm channels, which sharp-crested weir uses the formula Q = 0.0138 H^2.5?", "qh": "खेत की नालियों में छोटे से मध्यम सिंचाई जल प्रवाह के सटीक मापन हेतु किस तीक्ष्ण-शीर्ष वियर में Q = 0.0138 H^2.5 सूत्र लगता है?", "oe": ["Rectangular contracted weir", "90-degree V-notch weir", "Cipolletti trapezoidal weir", "Broad-crested concrete weir"], "oh": ["आयताकार संकुचित वियर", "90-डिग्री V-नॉच वियर", "सिपोलेटी समलंब वियर", "चौड़े शीर्ष वाला वियर"], "a": 1, "ee": "The 90° V-notch (triangular) weir gives high accuracy at low flows because small discharge changes produce easily measurable head (H) changes.", "eh": "90° V-नॉच (त्रिभुजाकार) वियर कम प्रवाह पर भी ऊँचाई (H) में स्पष्ट परिवर्तन दिखाता है, जिससे सटीक जल मापन होता है।"}, {"s": "A", "qe": "Which open-channel water-measuring structure is specially suited for flat-slope channels carrying silt-laden irrigation water with minimal head loss?", "qh": "न्यूनतम शीर्ष हानि के साथ गाद-युक्त सिंचाई जल वाली समतल ढाल की नालियों के लिए कौन सी खुली नाली जल-मापन संरचना सर्वोत्तम है?", "oe": ["V-notch weir", "Rectangular weir", "Parshall flume", "Orifice meter"], "oh": ["V-नॉच वियर", "आयताकार वियर", "पार्शल फ्लूम", "ओरिफिस मीटर"], "a": 2, "ee": "Parshall flume (a Venturi-type flume) is self-cleaning (silt does not deposit upstream) and operates accurately even with very low head loss on flat gradients.", "eh": "पार्शल फ्लूम स्वतः साफ रहने वाली वेंचुरी संरचना है जो समतल ढाल और गाद-युक्त पानी में न्यूनतम शीर्ष हानि के साथ सटीक मापन करती है।"}, {"s": "A", "qe": "Why is a standard surface centrifugal pump replaced by a submersible pump when lifting groundwater from deep borewells exceeding 15 m depth?", "qh": "15 मीटर से अधिक गहरे बोरवेल से भूजल उठाने हेतु मानक सतही अपकेंद्री पंप के स्थान पर सबमर्सिबल पंप क्यों लगाया जाता है?", "oe": ["Centrifugals run only on DC current", "Submersibles require manual priming", "Submersibles use single open impellers", "Centrifugal suction lift caps near 6.5 m"], "oh": ["अपकेंद्री केवल DC धारा पर चलते हैं", "सबमर्सिबल को हस्त प्राइमिंग चाहिए", "सबमर्सिबल एकल खुले इम्पेलर वाले हैं", "अपकेंद्री चूषण सीमा लगभग 6.5 मी. है"], "a": 3, "ee": "Surface centrifugal pumps depend on atmospheric pressure for suction (practical limit ~6–7.5 m) and require priming; multi-stage submersible pumps operate submerged without priming.", "eh": "सतही अपकेंद्री पंप वायुमंडलीय दाब के कारण 6–7.5 मीटर से अधिक गहराई से पानी नहीं खींच सकते, जबकि सबमर्सिबल पानी में डूबे रहकर काम करते हैं।"}, {"s": "A", "qe": "An irrigation pump delivers 15 L/s of water against a total dynamic head of 20 m at 60% pump efficiency. Its Water Horsepower (WHP) is:", "qh": "एक सिंचाई पंप 20 मीटर कुल गतिशील शीर्ष पर 15 लीटर/सेकंड पानी 60% पंप दक्षता पर देता है। इसकी जल अश्वशक्ति (WHP) कितनी होगी?", "oe": ["4.00 HP", "6.67 HP", "2.40 HP", "8.00 HP"], "oh": ["4.00 अश्वशक्ति", "6.67 अश्वशक्ति", "2.40 अश्वशक्ति", "8.00 अश्वशक्ति"], "a": 0, "ee": "WHP = (Q × H) / 75 = (15 × 20) / 75 = 4.00 HP; Brake Horsepower required would be BHP = WHP / 0.60 = 6.67 HP.", "eh": "जल अश्वशक्ति WHP = (Q × H) / 75 = (15 × 20) / 75 = 4.00 HP (और आवश्यक BHP = 4.00 / 0.60 = 6.67 HP होगी)।"}, {"s": "A", "qe": "Water Conveyance Efficiency (Ec) in an irrigation network specifically measures the percentage ratio of:", "qh": "सिंचाई नेटवर्क में जल संवहन दक्षता (Water Conveyance Efficiency, Ec) विशेष रूप से किस प्रतिशत अनुपात को मापती है?", "oe": ["Water stored in rootzone / Water delivered", "Water delivered to field / Water diverted", "Crop grain yield / Evapotranspiration", "Water transpired / Total rainfall"], "oh": ["जड़ क्षेत्र में संचित जल / खेत पहुँचा जल", "खेत पहुँचा जल / स्रोत से छोड़ा जल", "फसल दाना उपज / वाष्पोत्सर्जन", "वाष्पोत्सर्जित जल / कुल वर्षा"], "a": 1, "ee": "Conveyance efficiency Ec = (Wf / Wd) × 100 evaluates canal/channel seepage losses, whereas Application efficiency Ea = (Ws / Wf) × 100 evaluates rootzone storage.", "eh": "संवहन दक्षता (Ec) नहर/नाली के रिसाव को दर्शाती है (खेत पहुँचा जल / छोड़ा जल), जबकि अनुप्रयोग दक्षता (Ea) जड़ क्षेत्र में संचित जल मापती है।"}, {"s": "A", "qe": "Which pressurized irrigation system operates at low pressure (1–2.5 kg/cm²), achieves 90–95% application efficiency, and enables precise rootzone fertigation?", "qh": "कौन सी दाब-युक्त सिंचाई प्रणाली निम्न दाब (1–2.5 किग्रा/सेमी²) पर चलती है, 90–95% दक्षता देती है और सटीक फर्टिगेशन संभव बनाती है?", "oe": ["Overhead sprinkler irrigation", "Check basin irrigation", "Drip (trickle) irrigation", "Border strip irrigation"], "oh": ["ऊपरी फव्वारा (स्प्रिंकलर) सिंचाई", "चेक बेसिन सिंचाई", "ड्रिप (टपक) सिंचाई", "बॉर्डर पट्टी सिंचाई"], "a": 2, "ee": "Drip irrigation (pioneered by Simcha Blass in Israel) delivers water drop-by-drop at 1–2.5 kg/cm² with 90–95% efficiency, minimal evaporation, and safe use of moderately saline water.", "eh": "ड्रिप (टपक) सिंचाई 1–2.5 किग्रा/सेमी² दाब पर 90–95% दक्षता देती है, वाष्पीकरण घटाती है और सटीक फर्टिगेशन करती है।"}, {"s": "A", "qe": "Sprinkler irrigation (operating at 2.5–4.5 kg/cm²) is highly advantageous on undulating sandy soils, but is strongly DISCOURAGED when:", "qh": "2.5–4.5 किग्रा/सेमी² दाब पर चलने वाली स्प्रिंकलर सिंचाई ऊँची-नीची बलुई मिट्टी में श्रेष्ठ है, परंतु किस स्थिति में इसका उपयोग अनुपयुक्त है?", "oe": ["Soil infiltration rate is very high", "Land slope is undulating without levelling", "Frost protection is needed in orchards", "Wind speed exceeds 15 km/h or water is saline"], "oh": ["मृदा की अंतःस्रवण दर बहुत अधिक हो", "भूमि बिना समतलीकरण के ऊँची-नीची हो", "बागों में पाले से बचाव आवश्यक हो", "हवा >15 किमी/घं. या पानी लवणीय हो"], "a": 3, "ee": "High winds (>15 km/h) distort sprinkler spray distribution, and saline water sprayed on foliage causes severe leaf scorching.", "eh": "तेज़ हवा (>15 किमी/घं.) से छिड़काव असमान हो जाता है और लवणीय पानी पत्तियों पर पड़ने से गंभीर झुलसाव (Leaf Scorch) करता है।"}, {"s": "A", "qe": "In Everett M. Rogers' classical 5-stage Innovation Adoption Process, which exact sequence do farmers follow from first hearing of a technology to full use?", "qh": "एवरेट एम. रोजर्स की क्लासिक 5-चरणीय नवाचार अंगीकरण प्रक्रिया में किसान किसी तकनीक को सुनने से लेकर पूर्ण उपयोग तक किस क्रम का पालन करते हैं?", "oe": ["Awareness, Interest, Evaluation, Trial, Adoption", "Interest, Awareness, Trial, Evaluation, Adoption", "Awareness, Trial, Interest, Adoption, Evaluation", "Evaluation, Awareness, Interest, Trial, Adoption"], "oh": ["जागरूकता, रुचि, मूल्यांकन, परीक्षण, अंगीकरण", "रुचि, जागरूकता, परीक्षण, मूल्यांकन, अंगीकरण", "जागरूकता, परीक्षण, रुचि, अंगीकरण, मूल्यांकन", "मूल्यांकन, जागरूकता, रुचि, परीक्षण, अंगीकरण"], "a": 0, "ee": "Rogers' 5 adoption stages follow the mnemonic AIETA: Awareness → Interest → Evaluation → Trial → Adoption.", "eh": "रोजर्स के 5 अंगीकरण चरण (AIETA): जागरूकता → रुचि → मूल्यांकन → परीक्षण → अंगीकरण।"}, {"s": "A", "qe": "Krishi Vigyan Kendra (KVK), whose first centre was established at Puducherry in 1974 under TNAU, was recommended by which committee?", "qh": "कृषि विज्ञान केंद्र (KVK), जिसका प्रथम केंद्र 1974 में पुडुचेरी में TNAU के अधीन स्थापित हुआ, किस समिति की सिफारिश पर बना था?", "oe": ["Balwant Rai Mehta Committee", "Mohan Singh Mehta Committee", "M.S. Swaminathan Committee", "Ashok Dalwai Committee"], "oh": ["बलवंत राय मेहता समिति", "मोहन सिंह मेहता समिति", "एम.एस. स्वामीनाथन समिति", "अशोक दलवाई समिति"], "a": 1, "ee": "Mohan Singh Mehta Committee (1974) recommended KVKs for vocational farmer training, On-Farm Testing (OFT), and Front Line Demonstrations (FLD).", "eh": "मोहन सिंह मेहता समिति (1974) की सिफारिश पर KVK की स्थापना हुई, जिनका कार्यक्षेत्र OFT, FLD और व्यावसायिक प्रशिक्षण है।"}, {"s": "A", "qe": "The Training and Visit (T&V) System of agricultural extension, introduced in India in 1974 with World Bank support, was formulated by:", "qh": "भारत में 1974 में विश्व बैंक के सहयोग से शुरू की गई कृषि प्रसार की प्रशिक्षण एवं भ्रमण (T&V) प्रणाली किसने तैयार की थी?", "oe": ["Albert Mayer", "Spencer Hatch", "Daniel Benor", "F.L. Brayne"], "oh": ["अल्बर्ट मेयर", "स्पेंसर हैच", "डेनियल बेनोर", "एफ.एल. ब्रेन"], "a": 2, "ee": "Daniel Benor designed the T&V system (launched first in Rajasthan Canal & Chambal areas) featuring a single line of command, fortnightly training, and contact farmers.", "eh": "डेनियल बेनोर ने T&V प्रणाली विकसित की जिसमें एकल आदेश श्रृंखला, पाक्षिक प्रशिक्षण और संपर्क किसानों की व्यवस्था थी।"}, {"s": "A", "qe": "In irrigation hydrology, the exact mathematical formula linking Delta (Δ in m), Base period (B in days), and Duty (D in ha/cumec) is:", "qh": "सिंचाई जलविज्ञान में डेल्टा (Δ मीटर में), आधार अवधि (B दिन में) और ड्यूटी (D हेक्टेयर/क्यूमेक में) को जोड़ने वाला सटीक सूत्र है:", "oe": ["Δ = 0.864 × B × D", "Δ = 8.64 × D / B", "D = 8.64 × Δ / B", "Δ = 8.64 × B / D"], "oh": ["Δ = 0.864 × B × D", "Δ = 8.64 × D / B", "D = 8.64 × Δ / B", "Δ = 8.64 × B / D"], "a": 3, "ee": "One cumec flowing for B days supplies 86,400 × B m³; dividing by D × 10,000 m² yields Δ = 8.64 × B / D (in metres).", "eh": "एक क्यूमेक जल B दिनों में 86,400 × B घन मीटर पानी देता है; क्षेत्रफल (D हे.) से भाग देने पर Δ = 8.64 × B / D मिलता है।"}, {"s": "A", "qe": "Crop Water Use Efficiency (CWUE) differs from Field Water Use Efficiency (FWUE) because the denominator of CWUE includes ONLY:", "qh": "फसल जल उपयोग दक्षता (CWUE), खेत जल उपयोग दक्षता (FWUE) से भिन्न होती है क्योंकि CWUE के हर (Denominator) में केवल क्या शामिल होता है?", "oe": ["Evapotranspiration (ET)", "Total water requirement (WR)", "Canal seepage plus runoff", "Deep percolation losses"], "oh": ["वाष्पोत्सर्जन (ET)", "कुल जल आवश्यकता (WR)", "नहर रिसाव व अपवाह", "गहरा अंतःस्रवण ह्रास"], "a": 0, "ee": "Crop WUE = Economic Yield / ET, whereas Field WUE = Economic Yield / WR (where WR = ET + deep percolation + application losses).", "eh": "फसल WUE = उपज / वाष्पोत्सर्जन (ET), जबकि खेत WUE = उपज / कुल जल आवश्यकता (WR) होती है।"}, {"s": "A", "qe": "For wide-spaced row crops like potato, sugarcane, and cotton that suffer from crown rot or crusting under flooding, which surface irrigation method is best?", "qh": "आलू, गन्ना और कपास जैसी कतार फसलों के लिए, जो जलभराव से खराब होती हैं, कौन सी सतही सिंचाई विधि सर्वोत्तम है?", "oe": ["Check basin flooding", "Furrow irrigation", "Wild uncontrolled flooding", "Contour border flooding"], "oh": ["चेक बेसिन जलप्लावन", "कूँड़ (Furrow) सिंचाई", "अनियंत्रित मुक्त जलप्लावन", "समोच्च पट्टी जलप्लावन"], "a": 1, "ee": "Furrow irrigation wets only 20–50% of the soil surface between ridges, keeping the crop crown dry, reducing crusting, and saving 20–30% water over flooding.", "eh": "कूँड़ सिंचाई में पानी केवल मेड़ों के बीच बहता है, जिससे फसल का तना सूखा रहता है और 20–30% जल की बचत होती है।"}, {"s": "A", "qe": "In extension teaching methods, how does a Result Demonstration fundamentally differ from a Method Demonstration?", "qh": "प्रसार शिक्षण विधियों में परिणाम प्रदर्शन (Result Demonstration) मूलतः विधि प्रदर्शन (Method Demonstration) से किस प्रकार भिन्न है?", "oe": ["Shows 'how' in a single hour", "Uses only mass radio broadcasts", "Shows 'why' over a full season", "Excludes farmer field plots"], "oh": ["एक घंटे में 'कैसे करें' सिखाता है", "केवल रेडियो प्रसारण करता है", "पूरे मौसम में 'क्यों' सिद्ध करता है", "किसान के खेत को बाहर रखता है"], "a": 2, "ee": "Method demonstration teaches 'how to do' a skill in a short session; Result demonstration (Seaman A. Knapp) proves 'why / local worth' of a practice across a crop season on a farmer's field.", "eh": "विधि प्रदर्शन कम समय में 'कैसे करें' सिखाता है, जबकि परिणाम प्रदर्शन (सीमैन नैप) पूरे मौसम में किसान के खेत पर लाभ ('क्यों') सिद्ध करता है।"}, {"s": "A", "qe": "According to Edgar Dale's Cone of Experience in agricultural communication, learners retain the HIGHEST proportion of knowledge through:", "qh": "कृषि संचार में एडगर डेल के अनुभव शंकु (Cone of Experience) के अनुसार, सीखने वाले सर्वाधिक ज्ञान किस माध्यम से धारण करते हैं?", "oe": ["Listening to radio broadcasts", "Reading printed farm bulletins", "Viewing static wall charts", "Direct purposeful experience"], "oh": ["रेडियो प्रसारण सुनना", "मुद्रित कृषि पत्रिका पढ़ना", "स्थिर दीवार चार्ट देखना", "प्रत्यक्ष सप्रयोजन अनुभव"], "a": 3, "ee": "Edgar Dale's Cone places Direct Purposeful Experience ('learning by doing') at the broad base (~90% retention) and abstract verbal/reading symbols at the apex (~10%).", "eh": "डेल के अनुभव शंकु के आधार पर प्रत्यक्ष सप्रयोजन अनुभव ('करके सीखना') होता है जिससे सर्वाधिक (~90%) ज्ञान स्थायी रहता है।"}, {"s": "A", "qe": "In Rogers' normal bell-curve distribution of adopter categories, which two groups together comprise 68% of the farming community?", "qh": "रोजर्स के अंगीकरणकर्ता वर्गों के सामान्य वक्र में कौन से दो समूह मिलकर कृषक समुदाय का 68% हिस्सा बनाते हैं?", "oe": ["Early majority and late majority", "Innovators and early adopters", "Early adopters and laggards", "Innovators and late majority"], "oh": ["प्रारंभिक बहुमत व विलंबित बहुमत", "नवप्रवर्तक व प्रारंभिक अंगीकरणकर्ता", "प्रारंभिक अंगीकरणकर्ता व पिछड़े", "नवप्रवर्तक व विलंबित बहुमत"], "a": 0, "ee": "Rogers' adopter shares: Innovators (2.5%), Early Adopters (13.5%), Early Majority (34%), Late Majority (34%), and Laggards (16%); Early + Late Majority = 68%.", "eh": "रोजर्स के वर्ग: नवप्रवर्तक 2.5%, प्रारंभिक अंगीकरणकर्ता 13.5%, प्रारंभिक बहुमत 34%, विलंबित बहुमत 34% (कुल 68%) और पिछड़े 16%।"}, {"s": "A", "qe": "Which extension teaching method belongs strictly to the 'Individual Contact' category rather than Group or Mass contact?", "qh": "कौन सी प्रसार शिक्षण विधि समूह या जन-संपर्क के बजाय स्पष्ट रूप से 'व्यक्तिगत संपर्क' (Individual Contact) श्रेणी में आती है?", "oe": ["Method demonstration", "Farm and home visit", "Agricultural exhibition", "Field day tour"], "oh": ["विधि प्रदर्शन", "खेत एवं गृह भेंट", "कृषि प्रदर्शनी", "प्रक्षेत्र दिवस भ्रमण"], "a": 1, "ee": "Individual contacts include farm & home visits, office calls, telephone calls, and personal letters; demonstrations/tours are group methods, and exhibitions/radio/TV are mass methods.", "eh": "खेत एवं गृह भेंट, कार्यालय भेंट व व्यक्तिगत पत्र व्यक्तिगत संपर्क हैं; प्रदर्शन समूह विधि और प्रदर्शनी जन-संपर्क विधि है।"}, {"s": "A", "qe": "The Lab-to-Land Programme (LLP) to transfer proven low-cost farm technologies to small and marginal farmers was launched by ICAR in:", "qh": "लघु एवं सीमांत किसानों तक प्रमाणित कम-लागत कृषि तकनीक पहुँचाने हेतु ICAR द्वारा 'लैब-टू-लैंड कार्यक्रम' (LLP) किस वर्ष शुरू किया गया?", "oe": ["1952 (Community Development)", "1966 (High Yielding Varieties)", "1979 (ICAR Golden Jubilee)", "1995 (IVLP launch year)"], "oh": ["1952 (सामुदायिक विकास)", "1966 (अधिक उपज किस्में)", "1979 (ICAR स्वर्ण जयंती)", "1995 (IVLP प्रारंभ वर्ष)"], "a": 2, "ee": "ICAR launched the Lab-to-Land Programme in 1979 to mark its Golden Jubilee (1929–1979), targeting 50,000 resource-poor farm families; IVLP followed in 1995.", "eh": "ICAR ने अपनी स्वर्ण जयंती (1979) पर लैब-टू-लैंड कार्यक्रम शुरू किया था, जबकि संस्था-ग्राम संपर्क कार्यक्रम (IVLP) 1995 में आया।"}, {"s": "A", "qe": "ATMA (Agricultural Technology Management Agency), pilot-tested under NATP (1998), operates as a registered autonomous society at which administrative level?", "qh": "NATP (1998) के तहत शुरू की गई कृषि प्रौद्योगिकी प्रबंधन एजेंसी (ATMA) किस प्रशासनिक स्तर पर पंजीकृत स्वायत्त सोसायटी के रूप में कार्य करती है?", "oe": ["National ministry level", "Village panchayat level", "Agro-climatic zone level", "District level"], "oh": ["राष्ट्रीय मंत्रालय स्तर पर", "ग्राम पंचायत स्तर पर", "कृषि-जलवायु क्षेत्र स्तर पर", "जिला स्तर पर"], "a": 3, "ee": "ATMA functions at the district level to integrate research, extension, and farmers through a bottom-up Strategic Research and Extension Plan (SREP).", "eh": "ATMA जिला स्तर पर पंजीकृत स्वायत्त संस्था है जो SREP के माध्यम से अनुसंधान, प्रसार और किसानों को एकीकृत करती है।"}, {"s": "A", "qe": "The Institution Village Linkage Programme (IVLP, 1995) was introduced by ICAR primarily to address which gap in earlier top-down transfer-of-technology models?", "qh": "ICAR द्वारा 1995 में शुरू किया गया संस्था-ग्राम संपर्क कार्यक्रम (IVLP) पूर्व के शीर्ष-से-नीचे तकनीक हस्तांतरण मॉडल की किस कमी को दूर करने हेतु था?", "oe": ["Participatory technology refinement", "Free tractor subsidy distribution", "Direct MSP procurement operations", "Centralized canal construction"], "oh": ["सहभागी तकनीक मूल्यांकन व परिष्करण", "निःशुल्क ट्रैक्टर सब्सिडी वितरण", "प्रत्यक्ष MSP खरीद संचालन", "केंद्रीकृत नहर निर्माण"], "a": 0, "ee": "IVLP emphasized Technology Assessment and Refinement (TAR) in farmers' own diverse agro-ecosystems with active farmer participation.", "eh": "IVLP का मुख्य उद्देश्य किसानों की सक्रिय भागीदारी से उनके खेत की परिस्थितियों में तकनीक का मूल्यांकन व परिष्करण (TAR) करना था।"}, {"s": "A", "qe": "In a 4-stroke cycle diesel tractor engine, how many crankshaft revolutions and piston strokes are required to complete ONE power stroke?", "qh": "4-स्ट्रोक चक्र वाले डीजल ट्रैक्टर इंजन में एक शक्ति स्ट्रोक (Power Stroke) पूरा करने हेतु कितने क्रैंकशाफ्ट चक्कर व पिस्टन स्ट्रोक लगते हैं?", "oe": ["1 revolution and 2 strokes", "2 revolutions and 4 strokes", "4 revolutions and 4 strokes", "2 revolutions and 2 strokes"], "oh": ["1 चक्कर और 2 स्ट्रोक", "2 चक्कर और 4 स्ट्रोक", "4 चक्कर और 4 स्ट्रोक", "2 चक्कर और 2 स्ट्रोक"], "a": 1, "ee": "A 4-stroke engine completes suction, compression, power, and exhaust in 4 piston strokes = 2 crankshaft revolutions (720°), whereas a 2-stroke engine delivers 1 power stroke per revolution (360°).", "eh": "4-स्ट्रोक इंजन में 4 पिस्टन स्ट्रोक (2 क्रैंकशाफ्ट चक्कर, 720°) में एक पावर स्ट्रोक होता है, जबकि 2-स्ट्रोक में हर चक्कर में एक।"}, {"s": "A", "qe": "Which standard firing order is universally adopted in 4-cylinder inline agricultural tractor engines to maintain dynamic balance and reduce vibration?", "qh": "गतिशील संतुलन बनाए रखने और कंपन कम करने हेतु 4-सिलेंडर कृषि ट्रैक्टर इंजनों में कौन सा मानक फायरिंग क्रम अपनाया जाता है?", "oe": ["1 – 2 – 3 – 4", "1 – 4 – 2 – 3", "1 – 3 – 4 – 2", "4 – 3 – 2 – 1"], "oh": ["1 – 2 – 3 – 4", "1 – 4 – 2 – 3", "1 – 3 – 4 – 2", "4 – 3 – 2 – 1"], "a": 2, "ee": "The standard firing order for 4-cylinder inline tractor engines is 1–3–4–2 (or 1–2–4–3), ensuring even 180° firing intervals and balanced crankshaft torque.", "eh": "4-सिलेंडर ट्रैक्टर इंजन का मानक फायरिंग क्रम 1–3–4–2 (या 1–2–4–3) होता है जिससे क्रैंकशाफ्ट पर संतुलित बल लगता है।"}, {"s": "A", "qe": "In tractor power measurement, the ratio of Brake Horsepower (BHP) available at the flywheel to Indicated Horsepower (IHP) developed inside cylinders is:", "qh": "ट्रैक्टर शक्ति मापन में, फ्लाईव्हील पर उपलब्ध ब्रेक अश्वशक्ति (BHP) और सिलेंडर के भीतर उत्पन्न सूचित अश्वशक्ति (IHP) का अनुपात क्या कहलाता है?", "oe": ["Volumetric efficiency", "Thermal efficiency", "Tractive efficiency", "Mechanical efficiency"], "oh": ["आयतनिक दक्षता", "तापीय दक्षता", "कर्षण दक्षता", "यांत्रिक दक्षता"], "a": 3, "ee": "Mechanical efficiency = (BHP / IHP) × 100 (typically 75–85%), accounting for frictional losses inside the engine; standard PTO shaft speeds are 540 rpm and 1000 rpm.", "eh": "यांत्रिक दक्षता = (BHP / IHP) × 100 होती है जो इंजन के भीतर घर्षण हानि को दर्शाती है; मानक PTO गति 540 व 1000 rpm है।"}, {"s": "A", "qe": "In a mouldboard (MB) plough, which component cuts the furrow slice horizontally at the bottom while the curved mouldboard lifts and inverts it?", "qh": "मोल्डबोर्ड (MB) हल में कौन सा भाग कूँड़ की पट्टी को नीचे से क्षैतिज रूप से काटता है, जबकि वक्र मोल्डबोर्ड उसे उठाकर पलटता है?", "oe": ["Share", "Landside", "Frog", "Coulter"], "oh": ["फार", "लैंडसाइड", "फ्रॉग", "कौल्टर"], "a": 0, "ee": "The share cuts the furrow slice horizontally, the mouldboard turns/inverts it, the landside absorbs side thrust, and the frog is the central frame joining all three.", "eh": "फार (Share) मिट्टी की पट्टी को नीचे से काटता है, मोल्डबोर्ड पलटता है, लैंडसाइड पार्श्व दबाव सहता है और फ्रॉग तीनों को जोड़ता है।"}, {"s": "A", "qe": "Under sticky, stony, root-infested, or hard dry soil conditions where a mouldboard plough scours poorly, which primary tillage implement is preferred?", "qh": "चिपचिपी, पथरीली, जड़-युक्त या कठोर शुष्क मिट्टी में जहाँ मोल्डबोर्ड हल ठीक से नहीं चलता, वहाँ कौन सा प्राथमिक जुताई यंत्र उपयुक्त है?", "oe": ["Cultivator", "Disc plough", "Planker leveller", "Peg-tooth harrow"], "oh": ["कल्टीवेटर", "डिस्क हल", "पाटा समतलक", "खूँटीदार हैरो"], "a": 1, "ee": "A disc plough rolls over stones/roots without clogging; its standard disc angle is 42–45° (controls width of cut) and tilt angle is 15–25° (controls penetration).", "eh": "डिस्क हल पत्थरों व जड़ों के ऊपर से बिना फँसे चल जाता है; इसका मानक डिस्क कोण 42–45° और झुकाव कोण 15–25° होता है।"}, {"s": "A", "qe": "Which tractor PTO-driven implement combines primary and secondary tillage in a single pass using revolving L-shaped blades to prepare a fine seedbed?", "qh": "ट्रैक्टर के PTO से चलने वाला कौन सा यंत्र घूमते L-आकार ब्लेडों द्वारा एक ही चक्कर में प्राथमिक व द्वितीयक जुताई कर भुरभुरी क्यारी बनाता है?", "oe": ["Subsoiler", "Bund former", "Rotavator", "Ridge plough"], "oh": ["सबसॉइलर", "मेड़ निर्माता", "रोटावेटर", "रिज हल"], "a": 2, "ee": "A rotavator (rotary tiller) driven by tractor PTO pulverizes soil, incorporates crop residue/green manure, and prepares a ready seedbed in 1–2 passes.", "eh": "रोटावेटर (रोटरी टिलर) PTO चालित यंत्र है जो एक ही बार में ढेले तोड़कर फसल अवशेष मिलाता है और बुवाई योग्य क्यारी तैयार करता है।"}, {"s": "A", "qe": "Which seed-metering mechanism is most widely fitted in tractor-drawn seed-cum-fertilizer drills for uniform sowing of wheat and barley?", "qh": "गेहूँ व जौ की एकसमान बुवाई हेतु ट्रैक्टर-चालित सीड-कम-फर्टिलाइजर ड्रिल में सर्वाधिक प्रयुक्त बीज-मापन तंत्र कौन सा है?", "oe": ["Pneumatic vacuum disc", "Inclined plate mechanism", "Centrifugal spinner", "Fluted roller mechanism"], "oh": ["वायवीय वैक्यूम डिस्क", "झुकी हुई प्लेट तंत्र", "अपकेंद्री स्पिनर", "फ्लूटेड रोलर तंत्र"], "a": 3, "ee": "Fluted feed rollers provide accurate, positive metering of free-flowing cereal seeds (wheat, barley, oats) by adjusting the exposed flute length.", "eh": "फ्लूटेड रोलर तंत्र में खाँचों की खुली लंबाई समायोजित करके गेहूँ व जौ जैसे अनाज बीजों की सटीक मात्रा गिराई जाती है।"}, {"s": "A", "qe": "For a moderately asymmetrical (skewed) frequency distribution, Karl Pearson's empirical relationship connecting Mean, Median, and Mode is:", "qh": "मध्यम विषम (Skewed) बारंबारता बंटन के लिए माध्य (Mean), माध्यिका (Median) और बहुलक (Mode) को जोड़ने वाला कार्ल पियर्सन का अनुभवजन्य संबंध है:", "oe": ["Mode = 3 Median − 2 Mean", "Mode = 2 Median − 3 Mean", "Mean = 3 Median − 2 Mode", "Median = 3 Mode − 2 Mean"], "oh": ["बहुलक = 3 माध्यिका − 2 माध्य", "बहुलक = 2 माध्यिका − 3 माध्य", "माध्य = 3 माध्यिका − 2 बहुलक", "माध्यिका = 3 बहुलक − 2 माध्य"], "a": 0, "ee": "In a moderately skewed distribution, Mean − Mode = 3(Mean − Median), which rearranges to Mode = 3 Median − 2 Mean.", "eh": "मध्यम विषम बंटन में माध्य − बहुलक = 3(माध्य − माध्यिका) होता है, जिससे बहुलक = 3 माध्यिका − 2 माध्य प्राप्त होता है।"}, {"s": "A", "qe": "To compare the relative variability of two datasets measured in different units (e.g., plant height in cm vs grain yield in kg/ha), a statistician uses:", "qh": "भिन्न इकाइयों में मापे गए दो आँकड़ों (जैसे पौधे की ऊँचाई सेमी में बनाम उपज किग्रा/हे. में) की सापेक्ष परिवर्तनशीलता की तुलना किससे की जाती है?", "oe": ["Standard Deviation (SD)", "Coefficient of Variation (CV)", "Arithmetic Mean Deviation", "Interquartile Range (IQR)"], "oh": ["मानक विचलन (SD)", "विचरण गुणांक (CV)", "समांतर माध्य विचलन", "अंतर-चतुर्थक परास (IQR)"], "a": 1, "ee": "Coefficient of Variation, CV (%) = (SD / Mean) × 100, is a pure dimensionless percentage allowing valid dispersion comparison across different units or scales.", "eh": "विचरण गुणांक (CV = SD / माध्य × 100) इकाई-रहित प्रतिशत है, जिससे विभिन्न इकाइयों वाले आँकड़ों की सटीक तुलना हो सकती है।"}, {"s": "A", "qe": "In probability theory, which discrete distribution specifically models rare events (e.g., insect counts per trap) and has the unique property that Mean = Variance?", "qh": "प्रायिकता सिद्धांत में कौन सा असतत बंटन दुर्लभ घटनाओं (जैसे प्रति ट्रैप कीट संख्या) को दर्शाता है और जिसमें माध्य = प्रसरण होता है?", "oe": ["Binomial distribution", "Normal distribution", "Poisson distribution", "Student's t-distribution"], "oh": ["द्विपद (Binomial) बंटन", "सामान्य (Normal) बंटन", "प्वासों (Poisson) बंटन", "स्टूडेंट t-बंटन"], "a": 2, "ee": "Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).", "eh": "प्वासों बंटन में माध्य = प्रसरण = λ होता है, जबकि द्विपद (Binomial) बंटन में माध्य हमेशा प्रसरण से बड़ा (np > npq) होता है।"}, {"s": "A", "qe": "Which deep-tillage implement shatters compact subsurface plough-pans at 45–75 cm depth to improve infiltration without inverting the subsoil to the surface?", "qh": "कौन सा गहरी जुताई यंत्र अवमृदा को ऊपर पलटे बिना 45–75 सेमी गहराई की कठोर परत (Hardpan) तोड़कर जल अंतःस्रवण बढ़ाता है?", "oe": ["Offset disc harrow", "Mouldboard plough", "Power rotavator", "Subsoiler"], "oh": ["ऑफसेट डिस्क हैरो", "मोल्डबोर्ड हल", "पावर रोटावेटर", "सबसॉइलर"], "a": 3, "ee": "Subsoilers and chisel ploughs break deep impervious hardpans through vertical shattering without bringing infertile subsoil to the seedbed surface.", "eh": "सबसॉइलर और चिजल हल अनुपजाऊ निचली मिट्टी को ऊपर लाए बिना गहरी कठोर परत को तोड़ देते हैं।"}, {"s": "A", "qe": "When applying pre-emergence soil herbicides uniformly across a field, which sprayer nozzle type is preferred over hollow-cone nozzles to minimize drift?", "qh": "खेत में अंकुरण-पूर्व शाकनाशियों के एकसमान छिड़काव व बहाव (Drift) कम करने हेतु खोखले शंकु नोजल की जगह कौन सा नोजल उपयुक्त है?", "oe": ["Flat fan nozzle", "Solid stream nozzle", "Mist blower nozzle", "Fogging thermal nozzle"], "oh": ["फ्लैट फैन नोजल", "सॉलिड स्ट्रीम नोजल", "मिस्ट ब्लोअर नोजल", "थर्मल फॉगिंग नोजल"], "a": 0, "ee": "Flat fan and flood jet nozzles produce coarser droplets in a uniform fan pattern ideal for herbicides, whereas hollow cone nozzles give fine mist for insecticides/fungicides.", "eh": "फ्लैट फैन और फ्लड जेट नोजल मोटी बूँदों से शाकनाशी का समान छिड़काव करते हैं, जबकि खोखला शंकु नोजल कीटनाशी/कवकनाशी हेतु है।"}, {"s": "A", "qe": "For accurate measurement of small to moderate irrigation water discharge in farm channels, which sharp-crested weir uses the formula Q = 0.0138 H^2.5?", "qh": "खेत की नालियों में छोटे से मध्यम सिंचाई जल प्रवाह के सटीक मापन हेतु किस तीक्ष्ण-शीर्ष वियर में Q = 0.0138 H^2.5 सूत्र लगता है?", "oe": ["Rectangular contracted weir", "90-degree V-notch weir", "Cipolletti trapezoidal weir", "Broad-crested concrete weir"], "oh": ["आयताकार संकुचित वियर", "90-डिग्री V-नॉच वियर", "सिपोलेटी समलंब वियर", "चौड़े शीर्ष वाला वियर"], "a": 1, "ee": "The 90° V-notch (triangular) weir gives high accuracy at low flows because small discharge changes produce easily measurable head (H) changes.", "eh": "90° V-नॉच (त्रिभुजाकार) वियर कम प्रवाह पर भी ऊँचाई (H) में स्पष्ट परिवर्तन दिखाता है, जिससे सटीक जल मापन होता है।"}, {"s": "A", "qe": "Which open-channel water-measuring structure is specially suited for flat-slope channels carrying silt-laden irrigation water with minimal head loss?", "qh": "न्यूनतम शीर्ष हानि के साथ गाद-युक्त सिंचाई जल वाली समतल ढाल की नालियों के लिए कौन सी खुली नाली जल-मापन संरचना सर्वोत्तम है?", "oe": ["V-notch weir", "Rectangular weir", "Parshall flume", "Orifice meter"], "oh": ["V-नॉच वियर", "आयताकार वियर", "पार्शल फ्लूम", "ओरिफिस मीटर"], "a": 2, "ee": "Parshall flume (a Venturi-type flume) is self-cleaning (silt does not deposit upstream) and operates accurately even with very low head loss on flat gradients.", "eh": "पार्शल फ्लूम स्वतः साफ रहने वाली वेंचुरी संरचना है जो समतल ढाल और गाद-युक्त पानी में न्यूनतम शीर्ष हानि के साथ सटीक मापन करती है।"}, {"s": "A", "qe": "Why is a standard surface centrifugal pump replaced by a submersible pump when lifting groundwater from deep borewells exceeding 15 m depth?", "qh": "15 मीटर से अधिक गहरे बोरवेल से भूजल उठाने हेतु मानक सतही अपकेंद्री पंप के स्थान पर सबमर्सिबल पंप क्यों लगाया जाता है?", "oe": ["Centrifugals run only on DC current", "Submersibles require manual priming", "Submersibles use single open impellers", "Centrifugal suction lift caps near 6.5 m"], "oh": ["अपकेंद्री केवल DC धारा पर चलते हैं", "सबमर्सिबल को हस्त प्राइमिंग चाहिए", "सबमर्सिबल एकल खुले इम्पेलर वाले हैं", "अपकेंद्री चूषण सीमा लगभग 6.5 मी. है"], "a": 3, "ee": "Surface centrifugal pumps depend on atmospheric pressure for suction (practical limit ~6–7.5 m) and require priming; multi-stage submersible pumps operate submerged without priming.", "eh": "सतही अपकेंद्री पंप वायुमंडलीय दाब के कारण 6–7.5 मीटर से अधिक गहराई से पानी नहीं खींच सकते, जबकि सबमर्सिबल पानी में डूबे रहकर काम करते हैं।"}, {"s": "A", "qe": "An irrigation pump delivers 15 L/s of water against a total dynamic head of 20 m at 60% pump efficiency. Its Water Horsepower (WHP) is:", "qh": "एक सिंचाई पंप 20 मीटर कुल गतिशील शीर्ष पर 15 लीटर/सेकंड पानी 60% पंप दक्षता पर देता है। इसकी जल अश्वशक्ति (WHP) कितनी होगी?", "oe": ["4.00 HP", "6.67 HP", "2.40 HP", "8.00 HP"], "oh": ["4.00 अश्वशक्ति", "6.67 अश्वशक्ति", "2.40 अश्वशक्ति", "8.00 अश्वशक्ति"], "a": 0, "ee": "WHP = (Q × H) / 75 = (15 × 20) / 75 = 4.00 HP; Brake Horsepower required would be BHP = WHP / 0.60 = 6.67 HP.", "eh": "जल अश्वशक्ति WHP = (Q × H) / 75 = (15 × 20) / 75 = 4.00 HP (और आवश्यक BHP = 4.00 / 0.60 = 6.67 HP होगी)।"}, {"s": "A", "qe": "Water Conveyance Efficiency (Ec) in an irrigation network specifically measures the percentage ratio of:", "qh": "सिंचाई नेटवर्क में जल संवहन दक्षता (Water Conveyance Efficiency, Ec) विशेष रूप से किस प्रतिशत अनुपात को मापती है?", "oe": ["Water stored in rootzone / Water delivered", "Water delivered to field / Water diverted", "Crop grain yield / Evapotranspiration", "Water transpired / Total rainfall"], "oh": ["जड़ क्षेत्र में संचित जल / खेत पहुँचा जल", "खेत पहुँचा जल / स्रोत से छोड़ा जल", "फसल दाना उपज / वाष्पोत्सर्जन", "वाष्पोत्सर्जित जल / कुल वर्षा"], "a": 1, "ee": "Conveyance efficiency Ec = (Wf / Wd) × 100 evaluates canal/channel seepage losses, whereas Application efficiency Ea = (Ws / Wf) × 100 evaluates rootzone storage.", "eh": "संवहन दक्षता (Ec) नहर/नाली के रिसाव को दर्शाती है (खेत पहुँचा जल / छोड़ा जल), जबकि अनुप्रयोग दक्षता (Ea) जड़ क्षेत्र में संचित जल मापती है।"}, {"s": "A", "qe": "Which pressurized irrigation system operates at low pressure (1–2.5 kg/cm²), achieves 90–95% application efficiency, and enables precise rootzone fertigation?", "qh": "कौन सी दाब-युक्त सिंचाई प्रणाली निम्न दाब (1–2.5 किग्रा/सेमी²) पर चलती है, 90–95% दक्षता देती है और सटीक फर्टिगेशन संभव बनाती है?", "oe": ["Overhead sprinkler irrigation", "Check basin irrigation", "Drip (trickle) irrigation", "Border strip irrigation"], "oh": ["ऊपरी फव्वारा (स्प्रिंकलर) सिंचाई", "चेक बेसिन सिंचाई", "ड्रिप (टपक) सिंचाई", "बॉर्डर पट्टी सिंचाई"], "a": 2, "ee": "Drip irrigation (pioneered by Simcha Blass in Israel) delivers water drop-by-drop at 1–2.5 kg/cm² with 90–95% efficiency, minimal evaporation, and safe use of moderately saline water.", "eh": "ड्रिप (टपक) सिंचाई 1–2.5 किग्रा/सेमी² दाब पर 90–95% दक्षता देती है, वाष्पीकरण घटाती है और सटीक फर्टिगेशन करती है।"}, {"s": "A", "qe": "Sprinkler irrigation (operating at 2.5–4.5 kg/cm²) is highly advantageous on undulating sandy soils, but is strongly DISCOURAGED when:", "qh": "2.5–4.5 किग्रा/सेमी² दाब पर चलने वाली स्प्रिंकलर सिंचाई ऊँची-नीची बलुई मिट्टी में श्रेष्ठ है, परंतु किस स्थिति में इसका उपयोग अनुपयुक्त है?", "oe": ["Soil infiltration rate is very high", "Land slope is undulating without levelling", "Frost protection is needed in orchards", "Wind speed exceeds 15 km/h or water is saline"], "oh": ["मृदा की अंतःस्रवण दर बहुत अधिक हो", "भूमि बिना समतलीकरण के ऊँची-नीची हो", "बागों में पाले से बचाव आवश्यक हो", "हवा >15 किमी/घं. या पानी लवणीय हो"], "a": 3, "ee": "High winds (>15 km/h) distort sprinkler spray distribution, and saline water sprayed on foliage causes severe leaf scorching.", "eh": "तेज़ हवा (>15 किमी/घं.) से छिड़काव असमान हो जाता है और लवणीय पानी पत्तियों पर पड़ने से गंभीर झुलसाव (Leaf Scorch) करता है।"}, {"s": "A", "qe": "In Everett M. Rogers' classical 5-stage Innovation Adoption Process, which exact sequence do farmers follow from first hearing of a technology to full use?", "qh": "एवरेट एम. रोजर्स की क्लासिक 5-चरणीय नवाचार अंगीकरण प्रक्रिया में किसान किसी तकनीक को सुनने से लेकर पूर्ण उपयोग तक किस क्रम का पालन करते हैं?", "oe": ["Awareness, Interest, Evaluation, Trial, Adoption", "Interest, Awareness, Trial, Evaluation, Adoption", "Awareness, Trial, Interest, Adoption, Evaluation", "Evaluation, Awareness, Interest, Trial, Adoption"], "oh": ["जागरूकता, रुचि, मूल्यांकन, परीक्षण, अंगीकरण", "रुचि, जागरूकता, परीक्षण, मूल्यांकन, अंगीकरण", "जागरूकता, परीक्षण, रुचि, अंगीकरण, मूल्यांकन", "मूल्यांकन, जागरूकता, रुचि, परीक्षण, अंगीकरण"], "a": 0, "ee": "Rogers' 5 adoption stages follow the mnemonic AIETA: Awareness → Interest → Evaluation → Trial → Adoption.", "eh": "रोजर्स के 5 अंगीकरण चरण (AIETA): जागरूकता → रुचि → मूल्यांकन → परीक्षण → अंगीकरण।"}, {"s": "A", "qe": "Krishi Vigyan Kendra (KVK), whose first centre was established at Puducherry in 1974 under TNAU, was recommended by which committee?", "qh": "कृषि विज्ञान केंद्र (KVK), जिसका प्रथम केंद्र 1974 में पुडुचेरी में TNAU के अधीन स्थापित हुआ, किस समिति की सिफारिश पर बना था?", "oe": ["Balwant Rai Mehta Committee", "Mohan Singh Mehta Committee", "M.S. Swaminathan Committee", "Ashok Dalwai Committee"], "oh": ["बलवंत राय मेहता समिति", "मोहन सिंह मेहता समिति", "एम.एस. स्वामीनाथन समिति", "अशोक दलवाई समिति"], "a": 1, "ee": "Mohan Singh Mehta Committee (1974) recommended KVKs for vocational farmer training, On-Farm Testing (OFT), and Front Line Demonstrations (FLD).", "eh": "मोहन सिंह मेहता समिति (1974) की सिफारिश पर KVK की स्थापना हुई, जिनका कार्यक्षेत्र OFT, FLD और व्यावसायिक प्रशिक्षण है।"}, {"s": "A", "qe": "The Training and Visit (T&V) System of agricultural extension, introduced in India in 1974 with World Bank support, was formulated by:", "qh": "भारत में 1974 में विश्व बैंक के सहयोग से शुरू की गई कृषि प्रसार की प्रशिक्षण एवं भ्रमण (T&V) प्रणाली किसने तैयार की थी?", "oe": ["Albert Mayer", "Spencer Hatch", "Daniel Benor", "F.L. Brayne"], "oh": ["अल्बर्ट मेयर", "स्पेंसर हैच", "डेनियल बेनोर", "एफ.एल. ब्रेन"], "a": 2, "ee": "Daniel Benor designed the T&V system (launched first in Rajasthan Canal & Chambal areas) featuring a single line of command, fortnightly training, and contact farmers.", "eh": "डेनियल बेनोर ने T&V प्रणाली विकसित की जिसमें एकल आदेश श्रृंखला, पाक्षिक प्रशिक्षण और संपर्क किसानों की व्यवस्था थी।"}, {"s": "A", "qe": "In irrigation hydrology, the exact mathematical formula linking Delta (Δ in m), Base period (B in days), and Duty (D in ha/cumec) is:", "qh": "सिंचाई जलविज्ञान में डेल्टा (Δ मीटर में), आधार अवधि (B दिन में) और ड्यूटी (D हेक्टेयर/क्यूमेक में) को जोड़ने वाला सटीक सूत्र है:", "oe": ["Δ = 0.864 × B × D", "Δ = 8.64 × D / B", "D = 8.64 × Δ / B", "Δ = 8.64 × B / D"], "oh": ["Δ = 0.864 × B × D", "Δ = 8.64 × D / B", "D = 8.64 × Δ / B", "Δ = 8.64 × B / D"], "a": 3, "ee": "One cumec flowing for B days supplies 86,400 × B m³; dividing by D × 10,000 m² yields Δ = 8.64 × B / D (in metres).", "eh": "एक क्यूमेक जल B दिनों में 86,400 × B घन मीटर पानी देता है; क्षेत्रफल (D हे.) से भाग देने पर Δ = 8.64 × B / D मिलता है।"}, {"s": "A", "qe": "Crop Water Use Efficiency (CWUE) differs from Field Water Use Efficiency (FWUE) because the denominator of CWUE includes ONLY:", "qh": "फसल जल उपयोग दक्षता (CWUE), खेत जल उपयोग दक्षता (FWUE) से भिन्न होती है क्योंकि CWUE के हर (Denominator) में केवल क्या शामिल होता है?", "oe": ["Evapotranspiration (ET)", "Total water requirement (WR)", "Canal seepage plus runoff", "Deep percolation losses"], "oh": ["वाष्पोत्सर्जन (ET)", "कुल जल आवश्यकता (WR)", "नहर रिसाव व अपवाह", "गहरा अंतःस्रवण ह्रास"], "a": 0, "ee": "Crop WUE = Economic Yield / ET, whereas Field WUE = Economic Yield / WR (where WR = ET + deep percolation + application losses).", "eh": "फसल WUE = उपज / वाष्पोत्सर्जन (ET), जबकि खेत WUE = उपज / कुल जल आवश्यकता (WR) होती है।"}, {"s": "A", "qe": "For wide-spaced row crops like potato, sugarcane, and cotton that suffer from crown rot or crusting under flooding, which surface irrigation method is best?", "qh": "आलू, गन्ना और कपास जैसी कतार फसलों के लिए, जो जलभराव से खराब होती हैं, कौन सी सतही सिंचाई विधि सर्वोत्तम है?", "oe": ["Check basin flooding", "Furrow irrigation", "Wild uncontrolled flooding", "Contour border flooding"], "oh": ["चेक बेसिन जलप्लावन", "कूँड़ (Furrow) सिंचाई", "अनियंत्रित मुक्त जलप्लावन", "समोच्च पट्टी जलप्लावन"], "a": 1, "ee": "Furrow irrigation wets only 20–50% of the soil surface between ridges, keeping the crop crown dry, reducing crusting, and saving 20–30% water over flooding.", "eh": "कूँड़ सिंचाई में पानी केवल मेड़ों के बीच बहता है, जिससे फसल का तना सूखा रहता है और 20–30% जल की बचत होती है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

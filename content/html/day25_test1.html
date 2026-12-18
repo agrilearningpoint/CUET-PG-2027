@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 25 · Test 25A: N49 Cost Concepts & Farm Management Principles | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 25 · Test 25A: N49 Cost Concepts & Farm Management Principles", "nA": 20, "nB": 0, "dur": 1200, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "Under the Commission for Agricultural Costs and Prices (CACP) cost classification framework, which cost concept equals Cost A1 plus rent paid for leased-in land?", "qh": "कृषि लागत और मूल्य आयोग (CACP) के लागत वर्गीकरण ढांचे के अंतर्गत कौन सी लागत अवधारणा 'लागत A1 + पट्टे पर ली गई भूमि का किराया' के बराबर होती है?", "oe": ["Cost A2", "Cost B1", "Cost B2", "Cost C1"], "oh": ["लागत A2", "लागत B1", "लागत B2", "लागत C1"], "a": 0, "ee": "CACP hierarchy: Cost A1 = all actual paid-out expenses in cash/kind; Cost A2 = A1 + rent paid for leased-in land; Cost B1 = A1 + interest on owned fixed capital (excl. land).", "eh": "CACP वर्गीकरण: लागत A1 = सभी वास्तविक नकद/वस्तु व्यय; लागत A2 = A1 + पट्टे की भूमि का किराया; लागत B1 = A1 + स्वामित्व वाली अचल पूंजी पर ब्याज।"}, {"s": "A", "qe": "In the CACP cost framework used for fixing Minimum Support Prices (MSP) in India, which comprehensive cost concept includes Cost A2, imputed value of family labour, rental value of owned land, and interest on owned fixed capital?", "qh": "भारत में न्यूनतम समर्थन मूल्य (MSP) निर्धारण में प्रयुक्त CACP ढांचे की कौन सी व्यापक लागत अवधारणा लागत A2, पारिवारिक श्रम का आरोपित मूल्य, स्वामित्व वाली भूमि का किराया और अचल पूंजी ब्याज सभी को शामिल करती है?", "oe": ["Cost A2 + FL", "Cost C2", "Cost B2", "Cost C3"], "oh": ["लागत A2 + FL", "लागत C2", "लागत B2", "लागत C3"], "a": 1, "ee": "Cost C2 = Cost B2 + imputed value of family labour (i.e., A2 + FL + rental value of owned land + interest on owned fixed capital); Cost C3 = Cost C2 + 10% managerial cost.", "eh": "लागत C2 = लागत B2 + पारिवारिक श्रम का आरोपित मूल्य; लागत C3 = लागत C2 + 10% प्रबंधकीय लागत होती है।"}, {"s": "A", "qe": "When CACP computes Cost C3 (the total economic cost of cultivation), it adds a managerial allowance to Cost C2 equal to exactly:", "qh": "जब CACP कुल आर्थिक कृषि लागत (लागत C3) की गणना करता है, तो वह लागत C2 में कितने प्रतिशत प्रबंधकीय भत्ता (Managerial cost) जोड़ता है?", "oe": ["5% of Cost C2", "15% of Cost C2", "10% of Cost C2", "20% of Cost C2"], "oh": ["लागत C2 का 5%", "लागत C2 का 15%", "लागत C2 का 10%", "लागत C2 का 20%"], "a": 2, "ee": "Cost C3 = Cost C2 + 10% of Cost C2 to account for the farmer's managerial functions (recommended by the Sen Committee on Cost of Cultivation).", "eh": "लागत C3 = लागत C2 + लागत C2 का 10% (किसान के प्रबंधकीय कार्य हेतु, सेन समिति की अनुशंसा पर)।"}, {"s": "A", "qe": "A farmer has limited working capital (Rs 50,000) to allocate across wheat, mustard, and dairy. Which farm management principle dictates that capital should be distributed so that the marginal return per rupee spent is identical across all enterprises?", "qh": "एक किसान के पास गेहूँ, सरसों और डेयरी में लगाने हेतु सीमित कार्यशील पूंजी (₹50,000) है। किस कृषि प्रबंधन सिद्धांत के अनुसार पूंजी इस प्रकार बाँटनी चाहिए कि प्रत्येक उद्यम में अंतिम रुपये से समान सीमांत प्रतिफल मिले?", "oe": ["Principle of variable proportions", "Principle of comparative advantage", "Principle of cost substitution", "Principle of equi-marginal returns"], "oh": ["परिवर्तनशील अनुपात सिद्धांत", "तुलनात्मक लाभ सिद्धांत", "लागत प्रतिस्थापन सिद्धांत", "सम-सीमांत प्रतिफल सिद्धांत"], "a": 3, "ee": "The Principle of Equi-Marginal Returns (Law of Opportunity Cost) guides allocation of limited capital/resources across competing enterprises so that MVP1/Px1 = MVP2/Px2 = MVPn/Pxn.", "eh": "सम-सीमांत प्रतिफल सिद्धांत सीमित पूंजी को विभिन्न उद्यमों में इस प्रकार बाँटने का निर्देश देता है कि प्रत्येक पर अंतिम रुपये से समान सीमांत प्रतिफल मिले।"}, {"s": "A", "qe": "The value of the next best alternative foregone when a farmer chooses to grow paddy instead of cotton on a given hectare of irrigated land is formally defined as:", "qh": "जब कोई किसान एक हेक्टेयर सिंचित भूमि पर कपास के बजाय धान उगाने का निर्णय लेता है, तो त्यागे गए अगले सर्वोत्तम विकल्प के मूल्य को औपचारिक रूप से क्या कहते हैं?", "oe": ["Opportunity cost", "Fixed cost", "Sunk cost", "Marginal cost"], "oh": ["अवसर लागत", "स्थिर लागत", "डूबी हुई लागत", "सीमांत लागत"], "a": 0, "ee": "Opportunity cost (alternative cost) is the net return sacrificed from the next best foregone enterprise when scarce resources (land/capital) are committed to a chosen activity.", "eh": "अवसर लागत वह शुद्ध आय है जो सीमित संसाधन को एक उद्यम में लगाने पर अगले सर्वोत्तम विकल्प को त्यागने से छूट जाती है।"}, {"s": "A", "qe": "In the short run, a farmer will continue producing a crop even while incurring an overall net loss, provided the market price covers at least the:", "qh": "अल्पकाल में एक किसान कुल शुद्ध हानि होने के बावजूद फसल उत्पादन जारी रखेगा, बशर्ते बाजार मूल्य कम से कम किसे पूरा कर ले?", "oe": ["Average Fixed Cost", "Average Variable Cost", "Average Total Cost", "Marginal Fixed Cost"], "oh": ["औसत स्थिर लागत", "औसत परिवर्ती लागत", "औसत कुल लागत", "सीमांत स्थिर लागत"], "a": 1, "ee": "Shut-down point in the short run occurs where Price = minimum Average Variable Cost (AVC). Fixed costs are sunk in the short run, so covering AVC minimizes losses.", "eh": "अल्पकाल में उत्पादन बंद करने का बिंदु (Shut-down point) वह है जहाँ कीमत न्यूनतम औसत परिवर्ती लागत (AVC) के बराबर हो; स्थिर लागत अल्पकाल में अपरिवर्तनीय होती है।"}, {"s": "A", "qe": "Why do farmers in Punjab–Haryana predominantly specialize in rice–wheat while farmers in Assam specialize in tea and Kerala in spices/rubber? This regional specialization is best explained by the:", "qh": "पंजाब-हरियाणा के किसान मुख्यतः धान-गेहूँ, असम के किसान चाय और केरल के किसान मसालों/रबर में विशेषज्ञता क्यों रखते हैं? यह क्षेत्रीय विशिष्टीकरण किस सिद्धांत द्वारा सर्वोत्तम समझाया जाता है?", "oe": ["Principle of diminishing returns", "Principle of factor substitution", "Principle of comparative advantage", "Principle of time comparison"], "oh": ["ह्रासमान प्रतिफल सिद्धांत", "कारक प्रतिस्थापन सिद्धांत", "तुलनात्मक लाभ सिद्धांत", "समय तुलना सिद्धांत"], "a": 2, "ee": "The Principle of Comparative Advantage states that regions specialize in crops/enterprises where their relative net return advantage (or least disadvantage) is greatest.", "eh": "तुलनात्मक लाभ सिद्धांत के अनुसार प्रत्येक क्षेत्र उन फसलों का उत्पादन करता है जिनमें उसका सापेक्षिक शुद्ध लाभ सर्वाधिक होता है।"}, {"s": "A", "qe": "When a farmer wants to evaluate the financial impact of a minor farm adjustment—such as replacing 2 hectares of wheat with mustard or switching from manual weeding to a herbicide—which farm planning tool is most appropriate?", "qh": "जब कोई किसान खेत में छोटे बदलाव—जैसे 2 हेक्टेयर गेहूँ की जगह सरसों बोना या हाथ से निराई की जगह शाकनाशी उपयोग करना—का वित्तीय प्रभाव आँकना चाहता है, तो कौन सा नियोजन उपकरण सर्वाधिक उपयुक्त है?", "oe": ["Complete budgeting", "Net worth statement", "Linear programming", "Partial budgeting"], "oh": ["पूर्ण बजटिंग", "निवल मूल्य विवरण", "रैखिक प्रोग्रामिंग", "आंशिक बजटिंग"], "a": 3, "ee": "Partial budgeting analyzes minor modifications affecting only part of the farm using four components: Added returns + Reduced costs vs. Added costs + Reduced returns.", "eh": "आंशिक बजटिंग खेत के छोटे बदलावों का मूल्यांकन चार घटकों (अतिरिक्त आय + घटी लागत बनाम अतिरिक्त लागत + घटी आय) के आधार पर करती है।"}, {"s": "A", "qe": "In farm financial accounting, a Balance Sheet (Net Worth Statement) captures the financial position of a farm business at a specific point in time using the fundamental identity:", "qh": "कृषि वित्तीय लेखांकन में तुलन-पत्र (निवल मूल्य विवरण) किसी निश्चित तिथि पर खेत की वित्तीय स्थिति को किस मूलभूत समीकरण द्वारा दर्शाता है?", "oe": ["Net Worth = Assets − Liabilities", "Net Worth = Assets + Liabilities", "Net Worth = Income − Expenses", "Net Worth = Equity − Debt"], "oh": ["निवल मूल्य = परिसंपत्तियाँ − देनदारियाँ", "निवल मूल्य = परिसंपत्तियाँ + देनदारियाँ", "निवल मूल्य = आय − व्यय", "निवल मूल्य = इक्विटी − ऋण"], "a": 0, "ee": "Net Worth (Owner's Equity) = Total Assets − Total Liabilities at a specific date (stock concept), whereas an Income Statement (Profit & Loss) measures flow over a period.", "eh": "निवल मूल्य (Net Worth) = कुल परिसंपत्तियाँ − कुल देनदारियाँ (निश्चित तिथि पर स्थिति), जबकि आय विवरण एक अवधि के लाभ-हानि को दर्शाता है।"}, {"s": "A", "qe": "Which mathematical optimization technique—requiring an objective function, linear resource constraints, and non-negativity conditions—is used to determine the exact profit-maximizing crop mix under multiple simultaneous resource restrictions?", "qh": "कौन सी गणितीय अनुकूलन तकनीक—जिसमें उद्देश्य फलन, रैखिक संसाधन प्रतिबंध और गैर-ऋणात्मकता शर्तें होती हैं—एक साथ कई संसाधन सीमाओं के तहत अधिकतम-लाभ फसल संयोजन ज्ञात करने हेतु प्रयुक्त होती है?", "oe": ["Partial budgeting", "Linear programming", "Break-even analysis", "Depreciation accounting"], "oh": ["आंशिक बजटिंग", "रैखिक प्रोग्रामिंग", "सम-विच्छेद विश्लेषण", "मूल्यह्रास लेखांकन"], "a": 1, "ee": "Linear Programming (developed by George Dantzig, 1947; Simplex method) optimizes a linear objective function (e.g., max gross margin) subject to linear land, labour, water, and capital constraints.", "eh": "रैखिक प्रोग्रामिंग (जॉर्ज डेंट्ज़िग, 1947) भूमि, श्रम, जल व पूंजी के रैखिक प्रतिबंधों के अधीन अधिकतम लाभ वाला फसल संयोजन निर्धारित करती है।"}, {"s": "A", "qe": "Among the following farm expenditure items, which one is classified as a FIXED COST (overhead cost) in the short run because it does not vary with the level of crop output?", "qh": "निम्नलिखित कृषि व्यय मदों में से किसे अल्पकाल में 'स्थिर लागत' (Fixed Cost) के रूप में वर्गीकृत किया जाता है क्योंकि यह फसल उत्पादन की मात्रा के साथ नहीं बदलती?", "oe": ["Seed and fertilizer", "Hired casual labour", "Land revenue and depreciation", "Irrigation fuel charges"], "oh": ["बीज और उर्वरक", "किराए का अस्थायी श्रम", "भू-राजस्व और मूल्यह्रास", "सिंचाई ईंधन शुल्क"], "a": 2, "ee": "Fixed (overhead/sunk) costs like land revenue, depreciation on buildings/machinery, and interest on fixed capital remain constant regardless of output; seed, fertilizer, and casual labour are variable costs.", "eh": "भू-राजस्व, मशीनरी/भवन का मूल्यह्रास और अचल पूंजी पर ब्याज स्थिर लागतें हैं; बीज, उर्वरक व अस्थायी श्रम परिवर्ती लागतें हैं।"}, {"s": "A", "qe": "In farm machinery accounting, if a tractor is purchased for Rs 8,00,000 with an expected salvage (junk) value of Rs 80,000 and a useful life of 10 years, its annual depreciation under the Straight-Line Method is:", "qh": "कृषि यंत्र लेखांकन में यदि ₹8,00,000 का ट्रैक्टर खरीदा गया है जिसका अवशेष मूल्य ₹80,000 और उपयोगी जीवन 10 वर्ष है, तो सीधी रेखा विधि (Straight-Line Method) से इसका वार्षिक मूल्यह्रास कितना होगा?", "oe": ["Rs 80,000 per year", "Rs 64,000 per year", "Rs 88,000 per year", "Rs 72,000 per year"], "oh": ["₹80,000 प्रति वर्ष", "₹64,000 प्रति वर्ष", "₹88,000 प्रति वर्ष", "₹72,000 प्रति वर्ष"], "a": 3, "ee": "Straight-Line Annual Depreciation = (Purchase Price − Salvage Value) / Useful Life = (8,00,000 − 80,000) / 10 = Rs 72,000 per year.", "eh": "सीधी रेखा विधि से वार्षिक मूल्यह्रास = (क्रय मूल्य − अवशेष मूल्य) / उपयोगी जीवन = (8,00,000 − 80,000) / 10 = ₹72,000 प्रति वर्ष।"}, {"s": "A", "qe": "Which farm financial ratio—computed as Current Assets divided by Current Liabilities—measures the farm's immediate liquidity to meet short-term obligations within one year?", "qh": "कौन सा कृषि वित्तीय अनुपात—जिसे 'चालू परिसंपत्तियाँ ÷ चालू देनदारियाँ' द्वारा निकाला जाता है—एक वर्ष के भीतर अल्पकालिक देनदारियों को चुकाने की खेत की तात्कालिक तरलता मापता है?", "oe": ["Current ratio", "Net capital ratio", "Working ratio", "Debt-equity ratio"], "oh": ["चालू अनुपात", "निवल पूंजी अनुपात", "कार्यशील अनुपात", "ऋण-इक्विटी अनुपात"], "a": 0, "ee": "Current Ratio = Current Assets / Current Liabilities (measures short-term liquidity); Net Capital Ratio = Total Assets / Total Liabilities (measures long-term solvency).", "eh": "चालू अनुपात (चालू परिसंपत्तियाँ / चालू देनदारियाँ) अल्पकालिक तरलता मापता है, जबकि निवल पूंजी अनुपात (कुल परिसंपत्तियाँ / कुल देनदारियाँ) दीर्घकालिक शोधन-क्षमता मापता है।"}, {"s": "A", "qe": "In farm management income measures, 'Farm Business Income' (representing returns to the farmer's own land, family labour, owned capital, and management) is mathematically defined as:", "qh": "कृषि प्रबंधन के आय मापों में 'कृषि व्यवसाय आय' (Farm Business Income—जो किसान की स्वयं की भूमि, पारिवारिक श्रम, पूंजी व प्रबंधन का प्रतिफल है) गणितीय रूप से किसके बराबर होती है?", "oe": ["Gross Income − Cost B2", "Gross Income − Cost A1/A2", "Gross Income − Cost C2", "Gross Income − Cost C3"], "oh": ["सकल आय − लागत B2", "सकल आय − लागत A1/A2", "सकल आय − लागत C2", "सकल आय − लागत C3"], "a": 1, "ee": "Farm Business Income = Gross Income − Cost A1 (or A2 for tenant farmers); Family Labour Income = Gross Income − Cost B2; Net Farm Income = Gross Income − Cost C2.", "eh": "कृषि व्यवसाय आय = सकल आय − लागत A1 (या A2); पारिवारिक श्रम आय = सकल आय − लागत B2; शुद्ध कृषि आय = सकल आय − लागत C2।"}, {"s": "A", "qe": "When evaluating a multi-year orchard investment (such as mango or litchi) where costs occur today and returns arrive over 15–20 years, the Principle of Time Comparison converts future cash flows into present equivalents via:", "qh": "बहु-वर्षीय बागवानी निवेश (जैसे आम या लीची) का मूल्यांकन करते समय, जहाँ लागत आज और आय 15–20 वर्षों में आती है, समय तुलना सिद्धांत भविष्य की नकदी को वर्तमान मूल्य में किस प्रक्रिया से बदलता है?", "oe": ["Compounding", "Amortization", "Discounting", "Deflating"], "oh": ["चक्रवृद्धि (Compounding)", "परिशोधन (Amortization)", "बट्टाकरण (Discounting)", "अवस्फीति (Deflating)"], "a": 2, "ee": "Discounting converts future returns into Present Value: PV = FV / (1 + r)^n, whereas Compounding converts present sums into Future Value: FV = PV(1 + r)^n.", "eh": "बट्टाकरण (Discounting) भविष्य के प्रतिफल को वर्तमान मूल्य PV = FV/(1+r)^n में बदलता है, जबकि चक्रवृद्धि वर्तमान राशि को भविष्य मूल्य में बदलती है।"}, {"s": "A", "qe": "In project appraisal of agricultural investments, a project is considered economically viable ONLY when its Net Present Worth (NPW), Benefit–Cost Ratio (BCR), and Internal Rate of Return (IRR) satisfy:", "qh": "कृषि निवेश परियोजना के मूल्यांकन में कोई परियोजना आर्थिक रूप से व्यवहार्य तभी मानी जाती है जब उसका निवल वर्तमान मूल्य (NPW), लाभ-लागत अनुपात (BCR) और आंतरिक प्रतिफल दर (IRR) हों:", "oe": ["NPW < 0, BCR > 1, IRR > r", "NPW = 0, BCR < 1, IRR < r", "NPW > 0, BCR < 1, IRR = r", "NPW > 0, BCR > 1, IRR > r"], "oh": ["NPW < 0, BCR > 1, IRR > r", "NPW = 0, BCR < 1, IRR < r", "NPW > 0, BCR < 1, IRR = r", "NPW > 0, BCR > 1, IRR > r"], "a": 3, "ee": "Economic viability criteria: NPW > 0, BCR > 1, and IRR > opportunity cost of capital / discount rate (r).", "eh": "आर्थिक व्यवहार्यता की शर्तें: NPW > 0, BCR > 1 तथा IRR > बट्टा दर (पूंजी की अवसर लागत r) होनी चाहिए।"}, {"s": "A", "qe": "Under the Type of Farming classification, when a single enterprise (such as sugarcane or tea) contributes 50% or more of the total gross income of a farm, the farm is classified as:", "qh": "खेती के प्रकार के वर्गीकरण में जब कोई एकल उद्यम (जैसे गन्ना या चाय) खेत की कुल सकल आय में 50% या अधिक योगदान देता है, तो उसे क्या कहा जाता है?", "oe": ["Specialized farming", "Diversified farming", "Mixed farming", "Ranching farming"], "oh": ["विशिष्ट खेती", "विविधीकृत खेती", "मिश्रित खेती", "रैंचिंग खेती"], "a": 0, "ee": "Specialized farming = single enterprise contributes >=50% of gross farm income; Diversified farming = no single enterprise reaches 50%; Mixed farming = crops + livestock (>=10% from livestock).", "eh": "विशिष्ट खेती में एकल उद्यम >=50% आय देता है; विविधीकृत खेती में कोई भी उद्यम 50% तक नहीं पहुँचता; मिश्रित खेती में फसल के साथ पशुपालन होता है।"}, {"s": "A", "qe": "In agricultural decision-making under uncertainty, 'Risk' differs fundamentally from 'Uncertainty' in that for Risk:", "qh": "अनिश्चितता के अंतर्गत कृषि निर्णय लेने में 'जोखिम' (Risk) और 'अनिश्चितता' (Uncertainty) के बीच मूलभूत अंतर यह है कि जोखिम के संदर्भ में:", "oe": ["Probabilities are unknown", "Probabilities are measurable", "Insurance is impossible", "Outcomes are always positive"], "oh": ["संभावनाएँ अज्ञात होती हैं", "संभावनाएँ मापी जा सकती हैं", "बीमा असंभव होता है", "परिणाम सदैव धनात्मक होते हैं"], "a": 1, "ee": "Frank Knight's distinction: Risk has measurable/known objective probabilities and is insurable (e.g., hail/drought yield risk), whereas Uncertainty has unmeasurable probabilities and cannot be insured.", "eh": "फ्रैंक नाइट के अनुसार जोखिम की संभावनाएँ मापी जा सकती हैं और उसका बीमा संभव है, जबकि अनिश्चितता की संभावनाएँ अज्ञात होती हैं और बीमा संभव नहीं।"}, {"s": "A", "qe": "The Break-Even Point (BEP) in terms of physical crop output—where Total Revenue exactly equals Total Cost (zero profit, zero loss)—is calculated by the formula:", "qh": "भौतिक फसल उत्पादन के रूप में सम-विच्छेद बिंदु (Break-Even Point)—जहाँ कुल आय ठीक कुल लागत के बराबर (न लाभ, न हानि) होती है—किस सूत्र द्वारा ज्ञात किया जाता है?", "oe": ["TC / (Price + AVC)", "TVC / (Price − AFC)", "TFC / (Price − AVC)", "TFC / (Price + AVC)"], "oh": ["TC / (कीमत + AVC)", "TVC / (कीमत − AFC)", "TFC / (कीमत − AVC)", "TFC / (कीमत + AVC)"], "a": 2, "ee": "Break-Even Output = Total Fixed Cost (TFC) / (Price per unit − Variable Cost per unit). The denominator (P − AVC) is the contribution margin per unit.", "eh": "सम-विच्छेद उत्पादन = कुल स्थिर लागत (TFC) / (प्रति इकाई कीमत − प्रति इकाई परिवर्ती लागत AVC)।"}, {"s": "A", "qe": "In systems of farming based on land ownership and operational control, 'Cooperative Collective Farming' is uniquely characterized by:", "qh": "भूमि स्वामित्व और संचालन नियंत्रण पर आधारित कृषि प्रणालियों में 'सहकारी सामूहिक खेती' (Cooperative Collective Farming) की विशिष्ट पहचान क्या है?", "oe": ["Individual ownership, individual operation", "Individual ownership, joint operation", "Collective ownership, individual operation", "Collective ownership, joint operation"], "oh": ["व्यक्तिगत स्वामित्व, व्यक्तिगत संचालन", "व्यक्तिगत स्वामित्व, संयुक्त संचालन", "सामूहिक स्वामित्व, व्यक्तिगत संचालन", "सामूहिक स्वामित्व, संयुक्त संचालन"], "a": 3, "ee": "Cooperative Collective Farming: collective ownership + collective operation; Cooperative Joint Farming: individual ownership + collective operation; Cooperative Tenant Farming: collective ownership + individual operation.", "eh": "सहकारी सामूहिक खेती: सामूहिक स्वामित्व + संयुक्त संचालन; सहकारी संयुक्त खेती: व्यक्तिगत स्वामित्व + संयुक्त संचालन; सहकारी काश्तकारी: सामूहिक स्वामित्व + व्यक्तिगत संचालन।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

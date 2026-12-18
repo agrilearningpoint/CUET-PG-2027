@@ -1,0 +1,536 @@
+{
+  "slug": "day25_test3",
+  "title": "Day 25 · Test 25C: Combined Revision — Farm Management & Agricultural Marketing",
+  "day": 25,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N49+N50",
+  "duration_seconds": 1500,
+  "contents_summary": "Combined Revision of N49 & N50 (25 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "Under the Commission for Agricultural Costs and Prices (CACP) cost classification framework, which cost concept equals Cost A1 plus rent paid for leased-in land?",
+      "qh": "कृषि लागत और मूल्य आयोग (CACP) के लागत वर्गीकरण ढांचे के अंतर्गत कौन सी लागत अवधारणा 'लागत A1 + पट्टे पर ली गई भूमि का किराया' के बराबर होती है?",
+      "oe": [
+        "Cost A2",
+        "Cost B1",
+        "Cost B2",
+        "Cost C1"
+      ],
+      "oh": [
+        "लागत A2",
+        "लागत B1",
+        "लागत B2",
+        "लागत C1"
+      ],
+      "a": 0,
+      "ee": "CACP hierarchy: Cost A1 = all actual paid-out expenses in cash/kind; Cost A2 = A1 + rent paid for leased-in land; Cost B1 = A1 + interest on owned fixed capital (excl. land).",
+      "eh": "CACP वर्गीकरण: लागत A1 = सभी वास्तविक नकद/वस्तु व्यय; लागत A2 = A1 + पट्टे की भूमि का किराया; लागत B1 = A1 + स्वामित्व वाली अचल पूंजी पर ब्याज।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "In the CACP cost framework used for fixing Minimum Support Prices (MSP) in India, which comprehensive cost concept includes Cost A2, imputed value of family labour, rental value of owned land, and interest on owned fixed capital?",
+      "qh": "भारत में न्यूनतम समर्थन मूल्य (MSP) निर्धारण में प्रयुक्त CACP ढांचे की कौन सी व्यापक लागत अवधारणा लागत A2, पारिवारिक श्रम का आरोपित मूल्य, स्वामित्व वाली भूमि का किराया और अचल पूंजी ब्याज सभी को शामिल करती है?",
+      "oe": [
+        "Cost A2 + FL",
+        "Cost C2",
+        "Cost B2",
+        "Cost C3"
+      ],
+      "oh": [
+        "लागत A2 + FL",
+        "लागत C2",
+        "लागत B2",
+        "लागत C3"
+      ],
+      "a": 1,
+      "ee": "Cost C2 = Cost B2 + imputed value of family labour (i.e., A2 + FL + rental value of owned land + interest on owned fixed capital); Cost C3 = Cost C2 + 10% managerial cost.",
+      "eh": "लागत C2 = लागत B2 + पारिवारिक श्रम का आरोपित मूल्य; लागत C3 = लागत C2 + 10% प्रबंधकीय लागत होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "When CACP computes Cost C3 (the total economic cost of cultivation), it adds a managerial allowance to Cost C2 equal to exactly:",
+      "qh": "जब CACP कुल आर्थिक कृषि लागत (लागत C3) की गणना करता है, तो वह लागत C2 में कितने प्रतिशत प्रबंधकीय भत्ता (Managerial cost) जोड़ता है?",
+      "oe": [
+        "5% of Cost C2",
+        "15% of Cost C2",
+        "10% of Cost C2",
+        "20% of Cost C2"
+      ],
+      "oh": [
+        "लागत C2 का 5%",
+        "लागत C2 का 15%",
+        "लागत C2 का 10%",
+        "लागत C2 का 20%"
+      ],
+      "a": 2,
+      "ee": "Cost C3 = Cost C2 + 10% of Cost C2 to account for the farmer's managerial functions (recommended by the Sen Committee on Cost of Cultivation).",
+      "eh": "लागत C3 = लागत C2 + लागत C2 का 10% (किसान के प्रबंधकीय कार्य हेतु, सेन समिति की अनुशंसा पर)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "A farmer has limited working capital (Rs 50,000) to allocate across wheat, mustard, and dairy. Which farm management principle dictates that capital should be distributed so that the marginal return per rupee spent is identical across all enterprises?",
+      "qh": "एक किसान के पास गेहूँ, सरसों और डेयरी में लगाने हेतु सीमित कार्यशील पूंजी (₹50,000) है। किस कृषि प्रबंधन सिद्धांत के अनुसार पूंजी इस प्रकार बाँटनी चाहिए कि प्रत्येक उद्यम में अंतिम रुपये से समान सीमांत प्रतिफल मिले?",
+      "oe": [
+        "Principle of variable proportions",
+        "Principle of comparative advantage",
+        "Principle of cost substitution",
+        "Principle of equi-marginal returns"
+      ],
+      "oh": [
+        "परिवर्तनशील अनुपात सिद्धांत",
+        "तुलनात्मक लाभ सिद्धांत",
+        "लागत प्रतिस्थापन सिद्धांत",
+        "सम-सीमांत प्रतिफल सिद्धांत"
+      ],
+      "a": 3,
+      "ee": "The Principle of Equi-Marginal Returns (Law of Opportunity Cost) guides allocation of limited capital/resources across competing enterprises so that MVP1/Px1 = MVP2/Px2 = MVPn/Pxn.",
+      "eh": "सम-सीमांत प्रतिफल सिद्धांत सीमित पूंजी को विभिन्न उद्यमों में इस प्रकार बाँटने का निर्देश देता है कि प्रत्येक पर अंतिम रुपये से समान सीमांत प्रतिफल मिले।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "The value of the next best alternative foregone when a farmer chooses to grow paddy instead of cotton on a given hectare of irrigated land is formally defined as:",
+      "qh": "जब कोई किसान एक हेक्टेयर सिंचित भूमि पर कपास के बजाय धान उगाने का निर्णय लेता है, तो त्यागे गए अगले सर्वोत्तम विकल्प के मूल्य को औपचारिक रूप से क्या कहते हैं?",
+      "oe": [
+        "Opportunity cost",
+        "Fixed cost",
+        "Sunk cost",
+        "Marginal cost"
+      ],
+      "oh": [
+        "अवसर लागत",
+        "स्थिर लागत",
+        "डूबी हुई लागत",
+        "सीमांत लागत"
+      ],
+      "a": 0,
+      "ee": "Opportunity cost (alternative cost) is the net return sacrificed from the next best foregone enterprise when scarce resources (land/capital) are committed to a chosen activity.",
+      "eh": "अवसर लागत वह शुद्ध आय है जो सीमित संसाधन को एक उद्यम में लगाने पर अगले सर्वोत्तम विकल्प को त्यागने से छूट जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "In the short run, a farmer will continue producing a crop even while incurring an overall net loss, provided the market price covers at least the:",
+      "qh": "अल्पकाल में एक किसान कुल शुद्ध हानि होने के बावजूद फसल उत्पादन जारी रखेगा, बशर्ते बाजार मूल्य कम से कम किसे पूरा कर ले?",
+      "oe": [
+        "Average Fixed Cost",
+        "Average Variable Cost",
+        "Average Total Cost",
+        "Marginal Fixed Cost"
+      ],
+      "oh": [
+        "औसत स्थिर लागत",
+        "औसत परिवर्ती लागत",
+        "औसत कुल लागत",
+        "सीमांत स्थिर लागत"
+      ],
+      "a": 1,
+      "ee": "Shut-down point in the short run occurs where Price = minimum Average Variable Cost (AVC). Fixed costs are sunk in the short run, so covering AVC minimizes losses.",
+      "eh": "अल्पकाल में उत्पादन बंद करने का बिंदु (Shut-down point) वह है जहाँ कीमत न्यूनतम औसत परिवर्ती लागत (AVC) के बराबर हो; स्थिर लागत अल्पकाल में अपरिवर्तनीय होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "Why do farmers in Punjab–Haryana predominantly specialize in rice–wheat while farmers in Assam specialize in tea and Kerala in spices/rubber? This regional specialization is best explained by the:",
+      "qh": "पंजाब-हरियाणा के किसान मुख्यतः धान-गेहूँ, असम के किसान चाय और केरल के किसान मसालों/रबर में विशेषज्ञता क्यों रखते हैं? यह क्षेत्रीय विशिष्टीकरण किस सिद्धांत द्वारा सर्वोत्तम समझाया जाता है?",
+      "oe": [
+        "Principle of diminishing returns",
+        "Principle of factor substitution",
+        "Principle of comparative advantage",
+        "Principle of time comparison"
+      ],
+      "oh": [
+        "ह्रासमान प्रतिफल सिद्धांत",
+        "कारक प्रतिस्थापन सिद्धांत",
+        "तुलनात्मक लाभ सिद्धांत",
+        "समय तुलना सिद्धांत"
+      ],
+      "a": 2,
+      "ee": "The Principle of Comparative Advantage states that regions specialize in crops/enterprises where their relative net return advantage (or least disadvantage) is greatest.",
+      "eh": "तुलनात्मक लाभ सिद्धांत के अनुसार प्रत्येक क्षेत्र उन फसलों का उत्पादन करता है जिनमें उसका सापेक्षिक शुद्ध लाभ सर्वाधिक होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "When a farmer wants to evaluate the financial impact of a minor farm adjustment—such as replacing 2 hectares of wheat with mustard or switching from manual weeding to a herbicide—which farm planning tool is most appropriate?",
+      "qh": "जब कोई किसान खेत में छोटे बदलाव—जैसे 2 हेक्टेयर गेहूँ की जगह सरसों बोना या हाथ से निराई की जगह शाकनाशी उपयोग करना—का वित्तीय प्रभाव आँकना चाहता है, तो कौन सा नियोजन उपकरण सर्वाधिक उपयुक्त है?",
+      "oe": [
+        "Complete budgeting",
+        "Net worth statement",
+        "Linear programming",
+        "Partial budgeting"
+      ],
+      "oh": [
+        "पूर्ण बजटिंग",
+        "निवल मूल्य विवरण",
+        "रैखिक प्रोग्रामिंग",
+        "आंशिक बजटिंग"
+      ],
+      "a": 3,
+      "ee": "Partial budgeting analyzes minor modifications affecting only part of the farm using four components: Added returns + Reduced costs vs. Added costs + Reduced returns.",
+      "eh": "आंशिक बजटिंग खेत के छोटे बदलावों का मूल्यांकन चार घटकों (अतिरिक्त आय + घटी लागत बनाम अतिरिक्त लागत + घटी आय) के आधार पर करती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "In farm financial accounting, a Balance Sheet (Net Worth Statement) captures the financial position of a farm business at a specific point in time using the fundamental identity:",
+      "qh": "कृषि वित्तीय लेखांकन में तुलन-पत्र (निवल मूल्य विवरण) किसी निश्चित तिथि पर खेत की वित्तीय स्थिति को किस मूलभूत समीकरण द्वारा दर्शाता है?",
+      "oe": [
+        "Net Worth = Assets − Liabilities",
+        "Net Worth = Assets + Liabilities",
+        "Net Worth = Income − Expenses",
+        "Net Worth = Equity − Debt"
+      ],
+      "oh": [
+        "निवल मूल्य = परिसंपत्तियाँ − देनदारियाँ",
+        "निवल मूल्य = परिसंपत्तियाँ + देनदारियाँ",
+        "निवल मूल्य = आय − व्यय",
+        "निवल मूल्य = इक्विटी − ऋण"
+      ],
+      "a": 0,
+      "ee": "Net Worth (Owner's Equity) = Total Assets − Total Liabilities at a specific date (stock concept), whereas an Income Statement (Profit & Loss) measures flow over a period.",
+      "eh": "निवल मूल्य (Net Worth) = कुल परिसंपत्तियाँ − कुल देनदारियाँ (निश्चित तिथि पर स्थिति), जबकि आय विवरण एक अवधि के लाभ-हानि को दर्शाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "Which mathematical optimization technique—requiring an objective function, linear resource constraints, and non-negativity conditions—is used to determine the exact profit-maximizing crop mix under multiple simultaneous resource restrictions?",
+      "qh": "कौन सी गणितीय अनुकूलन तकनीक—जिसमें उद्देश्य फलन, रैखिक संसाधन प्रतिबंध और गैर-ऋणात्मकता शर्तें होती हैं—एक साथ कई संसाधन सीमाओं के तहत अधिकतम-लाभ फसल संयोजन ज्ञात करने हेतु प्रयुक्त होती है?",
+      "oe": [
+        "Partial budgeting",
+        "Linear programming",
+        "Break-even analysis",
+        "Depreciation accounting"
+      ],
+      "oh": [
+        "आंशिक बजटिंग",
+        "रैखिक प्रोग्रामिंग",
+        "सम-विच्छेद विश्लेषण",
+        "मूल्यह्रास लेखांकन"
+      ],
+      "a": 1,
+      "ee": "Linear Programming (developed by George Dantzig, 1947; Simplex method) optimizes a linear objective function (e.g., max gross margin) subject to linear land, labour, water, and capital constraints.",
+      "eh": "रैखिक प्रोग्रामिंग (जॉर्ज डेंट्ज़िग, 1947) भूमि, श्रम, जल व पूंजी के रैखिक प्रतिबंधों के अधीन अधिकतम लाभ वाला फसल संयोजन निर्धारित करती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "Among the following farm expenditure items, which one is classified as a FIXED COST (overhead cost) in the short run because it does not vary with the level of crop output?",
+      "qh": "निम्नलिखित कृषि व्यय मदों में से किसे अल्पकाल में 'स्थिर लागत' (Fixed Cost) के रूप में वर्गीकृत किया जाता है क्योंकि यह फसल उत्पादन की मात्रा के साथ नहीं बदलती?",
+      "oe": [
+        "Seed and fertilizer",
+        "Hired casual labour",
+        "Land revenue and depreciation",
+        "Irrigation fuel charges"
+      ],
+      "oh": [
+        "बीज और उर्वरक",
+        "किराए का अस्थायी श्रम",
+        "भू-राजस्व और मूल्यह्रास",
+        "सिंचाई ईंधन शुल्क"
+      ],
+      "a": 2,
+      "ee": "Fixed (overhead/sunk) costs like land revenue, depreciation on buildings/machinery, and interest on fixed capital remain constant regardless of output; seed, fertilizer, and casual labour are variable costs.",
+      "eh": "भू-राजस्व, मशीनरी/भवन का मूल्यह्रास और अचल पूंजी पर ब्याज स्थिर लागतें हैं; बीज, उर्वरक व अस्थायी श्रम परिवर्ती लागतें हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "In farm machinery accounting, if a tractor is purchased for Rs 8,00,000 with an expected salvage (junk) value of Rs 80,000 and a useful life of 10 years, its annual depreciation under the Straight-Line Method is:",
+      "qh": "कृषि यंत्र लेखांकन में यदि ₹8,00,000 का ट्रैक्टर खरीदा गया है जिसका अवशेष मूल्य ₹80,000 और उपयोगी जीवन 10 वर्ष है, तो सीधी रेखा विधि (Straight-Line Method) से इसका वार्षिक मूल्यह्रास कितना होगा?",
+      "oe": [
+        "Rs 80,000 per year",
+        "Rs 64,000 per year",
+        "Rs 88,000 per year",
+        "Rs 72,000 per year"
+      ],
+      "oh": [
+        "₹80,000 प्रति वर्ष",
+        "₹64,000 प्रति वर्ष",
+        "₹88,000 प्रति वर्ष",
+        "₹72,000 प्रति वर्ष"
+      ],
+      "a": 3,
+      "ee": "Straight-Line Annual Depreciation = (Purchase Price − Salvage Value) / Useful Life = (8,00,000 − 80,000) / 10 = Rs 72,000 per year.",
+      "eh": "सीधी रेखा विधि से वार्षिक मूल्यह्रास = (क्रय मूल्य − अवशेष मूल्य) / उपयोगी जीवन = (8,00,000 − 80,000) / 10 = ₹72,000 प्रति वर्ष।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "In agricultural marketing, the actual quantity of produce that a farmer physically sells in the market irrespective of family consumption requirements (often elevated due to immediate cash needs/distress sale) is termed:",
+      "qh": "कृषि विपणन में वह वास्तविक मात्रा जिसे किसान पारिवारिक उपभोग की आवश्यकता की परवाह किए बिना बाजार में बेच देता है (अक्सर नकदी की तत्काल आवश्यकता या मजबूरी में बिक्री के कारण), क्या कहलाती है?",
+      "oe": [
+        "Marketed surplus",
+        "Marketable surplus",
+        "Gross farm surplus",
+        "Net economic surplus"
+      ],
+      "oh": [
+        "विपणित अधिशेष",
+        "विपणन योग्य अधिशेष",
+        "सकल कृषि अधिशेष",
+        "शुद्ध आर्थिक अधिशेष"
+      ],
+      "a": 0,
+      "ee": "Marketable surplus = Total production − On-farm requirements (theoretical residual); Marketed surplus = actual quantity sold. Under distress sale by small farmers, Marketed > Marketable surplus.",
+      "eh": "विपणन योग्य अधिशेष = कुल उत्पादन − खेत की आवश्यकता; विपणित अधिशेष = वास्तव में बेची गई मात्रा। मजबूरी में बिक्री (Distress sale) पर विपणित > विपणन योग्य होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "If a potato farmer receives Rs 12/kg net price at the farm gate and the urban consumer pays Rs 20/kg in the retail market, the Producer's Share in the Consumer's Rupee (Ps) equals:",
+      "qh": "यदि आलू उत्पादक किसान को खेत पर ₹12/किग्रा शुद्ध मूल्य मिलता है और शहरी उपभोक्ता खुदरा बाजार में ₹20/किग्रा चुकाता है, तो उपभोक्ता के रुपये में उत्पादक का हिस्सा (Ps) कितना होगा?",
+      "oe": [
+        "40%",
+        "60%",
+        "50%",
+        "75%"
+      ],
+      "oh": [
+        "40%",
+        "60%",
+        "50%",
+        "75%"
+      ],
+      "a": 1,
+      "ee": "Producer's Share in Consumer's Rupee Ps = (PF / PR) × 100 = (12 / 20) × 100 = 60%. The remaining 40% (Rs 8/kg) is the Price Spread.",
+      "eh": "उत्पादक का हिस्सा Ps = (किसान मूल्य / उपभोक्ता मूल्य) × 100 = (12 / 20) × 100 = 60%; शेष 40% (₹8/किग्रा) मूल्य प्रसार (Price spread) है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "Which formula represents Acharya's Modified Measure of Marketing Efficiency (MME), widely preferred over Shepherd's formula because it explicitly incorporates Net Price received by the farmer (FP), Total Marketing Cost (MC), and Total Net Margin of intermediaries (MM)?",
+      "qh": "विपणन दक्षता मापने हेतु शेफर्ड सूत्र से अधिक प्रचलित 'आचार्य का संशोधित विपणन दक्षता सूत्र' (MME)—जो किसान का शुद्ध मूल्य (FP), विपणन लागत (MC) व मध्यस्थों का शुद्ध मार्जिन (MM) शामिल करता है—कौन सा है?",
+      "oe": [
+        "MME = (FP + MC) / MM",
+        "MME = (MC + MM) / FP",
+        "MME = FP / (MC + MM)",
+        "MME = PR / MC − 1"
+      ],
+      "oh": [
+        "MME = (FP + MC) / MM",
+        "MME = (MC + MM) / FP",
+        "MME = FP / (MC + MM)",
+        "MME = PR / MC − 1"
+      ],
+      "a": 2,
+      "ee": "Acharya's MME = FP / (MC + MM); Shepherd's formula = (Value of goods sold / Total marketing cost) − 1 = (V / I) − 1.",
+      "eh": "आचार्य का संशोधित सूत्र: MME = FP / (MC + MM); शेफर्ड सूत्र: ME = (बेचे गए माल का मूल्य / कुल विपणन लागत) − 1।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "AGMARK, the statutory certification mark ensuring quality grading of agricultural commodities in India, is enforced by the Directorate of Marketing and Inspection (DMI) under which Act?",
+      "qh": "भारत में कृषि उत्पादों की गुणवत्ता ग्रेडिंग सुनिश्चित करने वाला वैधानिक प्रमाणन चिह्न 'एगमार्क' (AGMARK) विपणन एवं निरीक्षण निदेशालय (DMI) द्वारा किस अधिनियम के अंतर्गत लागू किया जाता है?",
+      "oe": [
+        "Essential Commodities Act, 1955",
+        "APMC Model Act, 2003",
+        "Food Safety Act, 2006",
+        "Agricultural Produce Act, 1937"
+      ],
+      "oh": [
+        "आवश्यक वस्तु अधिनियम, 1955",
+        "APMC मॉडल अधिनियम, 2003",
+        "खाद्य सुरक्षा अधिनियम, 2006",
+        "कृषि उपज अधिनियम, 1937"
+      ],
+      "a": 3,
+      "ee": "AGMARK is administered under the Agricultural Produce (Grading and Marking) Act, 1937 (amended 1986). DMI headquarters is at Faridabad (Haryana) and Central AGMARK Laboratory is at Nagpur.",
+      "eh": "एगमार्क 'कृषि उपज (श्रेणीकरण एवं चिह्नांकन) अधिनियम, 1937' के तहत लागू है; DMI मुख्यालय फरीदाबाद और केंद्रीय एगमार्क प्रयोगशाला नागपुर में है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "The Electronic National Agriculture Market (e-NAM), a pan-India electronic trading portal networking existing APMC mandis to create a unified national market, was launched on 14 April 2016 and is implemented by:",
+      "qh": "मौजूदा APMC मंडियों को जोड़कर एकीकृत राष्ट्रीय बाजार बनाने हेतु 14 अप्रैल 2016 को प्रारंभ 'ई-नाम' (e-NAM) पोर्टल का क्रियान्वयन किस एजेंसी द्वारा किया जाता है?",
+      "oe": [
+        "SFAC",
+        "NAFED",
+        "APEDA",
+        "FCI"
+      ],
+      "oh": [
+        "एसएफएसी (SFAC)",
+        "नेफेड (NAFED)",
+        "एपीडा (APEDA)",
+        "एफसीआई (FCI)"
+      ],
+      "a": 0,
+      "ee": "e-NAM is implemented by the Small Farmers' Agribusiness Consortium (SFAC) under the Ministry of Agriculture & Farmers Welfare.",
+      "eh": "ई-नाम (e-NAM) का क्रियान्वयन कृषि एवं किसान कल्याण मंत्रालय के अधीन लघु कृषक कृषि-व्यापार संघ (SFAC) द्वारा किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "The Commission for Agricultural Costs and Prices (CACP, est. 1965 as APC) recommends Minimum Support Prices (MSP) for 22 mandated agricultural crops PLUS a Fair and Remunerative Price (FRP) specifically for:",
+      "qh": "कृषि लागत और मूल्य आयोग (CACP, 1965 में APC के रूप में स्थापित) 22 अनिवार्य फसलों के लिए न्यूनतम समर्थन मूल्य (MSP) के अतिरिक्त किस एक फसल हेतु 'उचित और लाभकारी मूल्य' (FRP) की सिफारिश करता है?",
+      "oe": [
+        "Cotton",
+        "Sugarcane",
+        "Raw jute",
+        "Copra"
+      ],
+      "oh": [
+        "कपास",
+        "गन्ना",
+        "कच्चा जूट",
+        "खोपरा (नारियल)"
+      ],
+      "a": 1,
+      "ee": "CACP recommends MSP for 22 crops (14 Kharif + 6 Rabi + 2 commercial: copra & raw jute) and statutory FRP for Sugarcane (22 + 1 = 23 crops). Final approval is given by CCEA.",
+      "eh": "CACP 22 फसलों (14 खरीफ + 6 रबी + खोपरा व जूट) के लिए MSP तथा गन्ने के लिए वैधानिक FRP (कुल 22+1 = 23 फसलें) की सिफारिश करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "The Food Corporation of India (FCI), the nodal public-sector agency responsible for procurement, storage, buffer stocking, and PDS distribution of foodgrains, was established in 1965 under the Food Corporations Act of:",
+      "qh": "खाद्यान्नों की खरीद, भंडारण, बफर स्टॉक और सार्वजनिक वितरण प्रणाली (PDS) की नोडल एजेंसी 'भारतीय खाद्य निगम' (FCI) की स्थापना 1965 में किस वर्ष के अधिनियम के तहत हुई थी?",
+      "oe": [
+        "1955",
+        "1968",
+        "1964",
+        "1972"
+      ],
+      "oh": [
+        "1955",
+        "1968",
+        "1964",
+        "1972"
+      ],
+      "a": 2,
+      "ee": "FCI was established on 14 January 1965 under the Food Corporations Act, 1964 (first district office at Thanjavur, Tamil Nadu; HQ now in New Delhi).",
+      "eh": "भारतीय खाद्य निगम (FCI) की स्थापना 14 जनवरी 1965 को खाद्य निगम अधिनियम, 1964 के अंतर्गत की गई थी।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "While FCI handles MSP procurement of cereals (wheat and rice), which apex cooperative marketing organization (est. 2 October 1958) serves as the central nodal agency for Price Support Scheme (PSS) procurement of pulses, oilseeds, and copra?",
+      "qh": "जहाँ FCI अनाजों (गेहूँ व चावल) की MSP खरीद करता है, वहीं दलहन, तिलहन और खोपरा की मूल्य समर्थन योजना (PSS) के अंतर्गत खरीद की केंद्रीय नोडल सहकारी एजेंसी (स्थापना 2 अक्टूबर 1958) कौन सी है?",
+      "oe": [
+        "TRIFED",
+        "NCCF",
+        "NDDB",
+        "NAFED"
+      ],
+      "oh": [
+        "ट्राइफेड (TRIFED)",
+        "एनसीसीएफ (NCCF)",
+        "एनडीडीबी (NDDB)",
+        "नेफेड (NAFED)"
+      ],
+      "a": 3,
+      "ee": "NAFED (National Agricultural Cooperative Marketing Federation of India Ltd., HQ New Delhi) is the apex cooperative for marketing and PSS procurement of pulses, oilseeds, and copra.",
+      "eh": "नेफेड (NAFED, मुख्यालय नई दिल्ली, स्थापना 2 अक्टूबर 1958) दलहन, तिलहन व खोपरा की PSS खरीद हेतु शीर्ष सहकारी विपणन संस्था है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "In the Union Budget 2018–19, the Government of India adopted a landmark policy decision to fix MSP for all mandated crops at a minimum level of at least:",
+      "qh": "केंद्रीय बजट 2018–19 में भारत सरकार ने सभी अनिवार्य फसलों का न्यूनतम समर्थन मूल्य (MSP) कम से कम किस स्तर पर निर्धारित करने का प्रमुख नीतिगत निर्णय लिया?",
+      "oe": [
+        "1.5 times Cost A2+FL",
+        "1.5 times Cost A1",
+        "1.5 times Cost C2",
+        "1.5 times Cost C3"
+      ],
+      "oh": [
+        "लागत A2+FL का 1.5 गुना",
+        "लागत A1 का 1.5 गुना",
+        "लागत C2 का 1.5 गुना",
+        "लागत C3 का 1.5 गुना"
+      ],
+      "a": 0,
+      "ee": "Union Budget 2018–19 fixed MSP at least 1.5 times the all-India weighted average cost of production defined as Cost A2 + FL (Swaminathan Commission had recommended C2 + 50%).",
+      "eh": "केंद्रीय बजट 2018–19 में MSP को अखिल भारतीय भारित औसत लागत A2 + FL का कम से कम 1.5 गुना तय किया गया (स्वामीनाथन आयोग ने C2 + 50% की सिफारिश की थी)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "Which marketing structure exists when there is only a SINGLE buyer (e.g., a sole sugar mill in a reserved cane zone) facing numerous small farmers selling their produce?",
+      "qh": "जब किसी क्षेत्र में उपज बेचने वाले अनेक छोटे किसानों के सामने केवल एक ही क्रेता (जैसे आरक्षित गन्ना क्षेत्र में एकमात्र चीनी मिल) मौजूद हो, तो उस बाजार संरचना को क्या कहते हैं?",
+      "oe": [
+        "Monopoly",
+        "Monopsony",
+        "Oligopoly",
+        "Duopoly"
+      ],
+      "oh": [
+        "एकाधिकार (Monopoly)",
+        "एकक्रेताधिकार (Monopsony)",
+        "अल्पाधिकार (Oligopoly)",
+        "द्व्याधिकार (Duopoly)"
+      ],
+      "a": 1,
+      "ee": "Monopsony = single buyer, many sellers; Monopoly = single seller, many buyers; Oligopsony = few buyers, many sellers; Oligopoly = few sellers.",
+      "eh": "एकक्रेताधिकार (Monopsony) में एक क्रेता व अनेक विक्रेता होते हैं, जबकि एकाधिकार (Monopoly) में एक विक्रेता व अनेक क्रेता होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "In regulated APMC markets, which transparent method of price discovery is mandated so that multiple licensed buyers openly bid competitively for each farmer's lot?",
+      "qh": "विनियमित APMC मंडियों में मूल्य निर्धारण की कौन सी पारदर्शी विधि अनिवार्य की गई है ताकि अनेक लाइसेंसधारी व्यापारी किसान के प्रत्येक ढेर पर खुली प्रतिस्पर्धात्मक बोली लगा सकें?",
+      "oe": [
+        "Hatha (under-cover) system",
+        "Dara (average) sale",
+        "Open auction system",
+        "Moghum (verbal) sale"
+      ],
+      "oh": [
+        "हत्था (गुप्त संकेत) प्रणाली",
+        "दारा (औसत) बिक्री",
+        "खुली नीलामी प्रणाली",
+        "मोघम (मौखिक) बिक्री"
+      ],
+      "a": 2,
+      "ee": "Regulated markets mandate Open Auction (or closed tender) to eliminate malpractices like Hatha (under-cloth finger bidding) and Moghum (price fixed later).",
+      "eh": "विनियमित मंडियों में हत्था (कपड़े के नीचे उंगलियों से बोली) जैसी कुप्रथाओं को समाप्त करने हेतु खुली नीलामी प्रणाली अनिवार्य है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "Which specialized market function adds 'Time Utility' to seasonal agricultural produce by bridging the gap between post-harvest glut and lean-season consumer demand?",
+      "qh": "कौन सा विशिष्ट विपणन कार्य कटाई के बाद की अधिकता और गैर-मौसमी उपभोक्ता मांग के बीच के अंतर को पाटकर मौसमी कृषि उपज में 'समय उपयोगिता' (Time Utility) जोड़ता है?",
+      "oe": [
+        "Transportation",
+        "Standardization",
+        "Processing",
+        "Warehousing"
+      ],
+      "oh": [
+        "परिवहन",
+        "मानकीकरण",
+        "प्रसंस्करण",
+        "भंडारण"
+      ],
+      "a": 3,
+      "ee": "Marketing utilities: Storage -> Time utility; Transportation -> Place utility; Processing -> Form utility; Buying & Selling -> Possession utility.",
+      "eh": "विपणन उपयोगिताएँ: भंडारण -> समय उपयोगिता; परिवहन -> स्थान उपयोगिता; प्रसंस्करण -> रूप उपयोगिता; क्रय-विक्रय -> स्वामित्व उपयोगिता।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N49_N50",
+      "qe": "In the Cobweb Theorem of agricultural prices (Nicholas Kaldor, 1934), cyclical price–output fluctuations for seasonal farm crops converge toward equilibrium (damped cobweb) ONLY when the:",
+      "qh": "कृषि मूल्यों के मकड़जाल सिद्धांत (कॉबवेब थ्योरम, काल्डोर 1934) के अनुसार मौसमी फसलों में मूल्य-उत्पादन उतार-चढ़ाव संतुलन की ओर अभिसरित (Damped) तभी होते हैं जब:",
+      "oe": [
+        "Supply is steeper than demand",
+        "Demand is steeper than supply",
+        "Supply and demand have equal slope",
+        "Demand is perfectly inelastic"
+      ],
+      "oh": [
+        "पूर्ति वक्र मांग वक्र से अधिक ढालू हो",
+        "मांग वक्र पूर्ति वक्र से अधिक ढालू हो",
+        "दोनों वक्रों की ढाल समान हो",
+        "मांग पूर्णतः बेलोचदार हो"
+      ],
+      "a": 0,
+      "ee": "Convergent (damped) cobweb requires |slope of supply| > |slope of demand| (i.e., demand is more elastic than supply); if demand is steeper, fluctuations diverge explosively.",
+      "eh": "अभिसारी (Damped) मकड़जाल के लिए पूर्ति वक्र का ढाल मांग वक्र से अधिक (मांग अधिक लोचदार) होना आवश्यक है; विपरीत स्थिति में उतार-चढ़ाव विस्फोटक होते हैं।"
+    }
+  ]
+}

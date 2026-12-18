@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 24 · Test 24A: N47 Beneficial Insects (Apiculture, Sericulture, Lac & Pollinators) | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 24 · Test 24A: N47 Beneficial Insects (Apiculture, Sericulture, Lac & Pollinators)", "nA": 20, "nB": 0, "dur": 1200, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "Among the four true honeybee species found in India, which species builds a single large vertical comb in the open, yields the highest honey per colony (~35–40 kg/year), and cannot be domesticated in hives due to its ferocious temperament?", "qh": "भारत में पाई जाने वाली चार प्रमुख मधुमक्खी प्रजातियों में से कौन सी खुले स्थान में एक बड़ा ऊर्ध्वाधर छत्ता बनाती है, सर्वाधिक शहद (~35–40 किग्रा/वर्ष) देती है, और उग्र स्वभाव के कारण बक्सों में नहीं पाली जा सकती?", "oe": ["Apis dorsata", "Apis cerana indica", "Apis mellifera", "Apis florea"], "oh": ["एपिस डोरसाटा", "एपिस सेराना इंडिका", "एपिस मेलिफेरा", "एपिस फ्लोरिया"], "a": 0, "ee": "Apis dorsata (Rock bee / Giant honeybee) builds a single open vertical comb on tall trees/cliffs and yields ~35–40 kg honey/colony/year, whereas A. cerana indica and A. mellifera are hive-domesticated.", "eh": "एपिस डोरसाटा (रॉक बी / सारंग मक्खी) खुले में एक बड़ा छत्ता बनाती है और ~35–40 किग्रा शहद देती है, जबकि ए. सेराना और ए. मेलिफेरा बक्सों में पाली जाती हैं।"}, {"s": "A", "qe": "The standardized Langstroth ten-frame movable-comb beehive, widely adopted for commercial Apis mellifera beekeeping, is fundamentally engineered around which biological principle discovered by L.L. Langstroth (1851)?", "qh": "व्यावसायिक एपिस मेलिफेरा मधुमक्खी पालन में प्रयुक्त मानक लैंगस्ट्रोथ दस-फ्रेम चल-छत्ता बक्सा, एल.एल. लैंगस्ट्रोथ (1851) द्वारा खोजे गए किस जैविक सिद्धांत पर आधारित है?", "oe": ["Queen excluder", "Bee space", "Swarm control", "Brood spacing"], "oh": ["क्वीन एक्सक्लूडर", "बी स्पेस अंतराल", "स्वार्म नियंत्रण", "ब्रूड अंतराल"], "a": 1, "ee": "Langstroth discovered 'bee space' (~6–9 mm, ~3/8 inch): gaps narrower than this are sealed with propolis and wider gaps are filled with burr comb, allowing removable frames.", "eh": "लैंगस्ट्रोथ ने 'बी स्पेस' (~6–9 मिमी) की खोज की, जिसमें मधुमक्खियाँ न तो प्रोपोलिस भरती हैं और न ही अतिरिक्त छत्ता बनाती हैं, जिससे चल-फ्रेम संभव हुए।"}, {"s": "A", "qe": "In a honeybee colony, Royal Jelly—the protein-rich secretion fed exclusively to queen larvae throughout their larval life—is produced by which glands of young nurse worker bees?", "qh": "मधुमक्खी कॉलोनी में रॉयल जेली—जो रानी लार्वा को संपूर्ण लार्वा अवस्था में खिलाया जाने वाला प्रोटीन-युक्त स्राव है—युवा नर्स श्रमिक मक्खियों की किन ग्रंथियों से स्रावित होता है?", "oe": ["Mandibular glands", "Wax glands", "Hypopharyngeal glands", "Nasonov glands"], "oh": ["मैंडिबुलर ग्रंथियाँ", "मोम ग्रंथियाँ", "हाइपोफैरिंजियल ग्रंथियाँ", "नैसोनोव ग्रंथियाँ"], "a": 2, "ee": "Hypopharyngeal (brood food) glands in the head of young nurse workers (6–12 days old) secrete royal jelly; wax glands lie on abdominal sternites 4–7 and Nasonov gland emits orientation pheromones.", "eh": "युवा नर्स श्रमिक मक्खियों के सिर में स्थित हाइपोफैरिंजियल ग्रंथियाँ रॉयल जेली स्रावित करती हैं; मोम ग्रंथियाँ उदर पर और नैसोनोव ग्रंथि दिशा फेरोमोन हेतु होती है।"}, {"s": "A", "qe": "Karl von Frisch won the 1973 Nobel Prize for decoding honeybee dance language. When a foraging scout performs a 'Waggle Dance' straight UPWARD on the vertical comb, it indicates that the food source lies:", "qh": "कार्ल वॉन फ्रिश को मधुमक्खी की नृत्य भाषा समझने हेतु 1973 का नोबेल पुरस्कार मिला। जब स्काउट मक्खी ऊर्ध्वाधर छत्ते पर सीधे ऊपर की ओर 'वैगल डांस' करती है, तो भोजन स्रोत किस दिशा में होता है?", "oe": ["Within 50 meters", "Directly away from sun", "90° left of the sun", "Directly toward the sun"], "oh": ["50 मीटर के भीतर", "सीधे सूर्य के विपरीत दिशा में", "सूर्य से 90° बाईं ओर", "सीधे सूर्य की दिशा में"], "a": 3, "ee": "In the waggle dance (for food >100 m away), straight upward means fly directly toward the sun's azimuth; downward means away from the sun; round dance indicates food within ~50–100 m.", "eh": "वैगल डांस (>100 मी दूरी) में सीधे ऊपर की दिशा सूर्य की ओर, नीचे की दिशा सूर्य के विपरीत तथा राउंड डांस ~50–100 मी के भीतर भोजन दर्शाता है।"}, {"s": "A", "qe": "Which Indian silkworm species is uniquely endemic to Assam and adjoining North-Eastern states, feeds primarily on Som (Persea bombycina) and Soalu (Litsea monopetala), and produces naturally shimmering golden-yellow silk?", "qh": "कौन सी भारतीय रेशमकीट प्रजाति मुख्यतः असम व पूर्वोत्तर राज्यों तक सीमित है, सोम (Persea bombycina) तथा सोआलू की पत्तियाँ खाती है, और प्राकृतिक सुनहरा-पीला रेशम बनाती है?", "oe": ["Antheraea assamensis", "Antheraea mylitta", "Samia ricini", "Bombyx mori"], "oh": ["एन्थेरिया असामेंसिस", "एन्थेरिया माइलिटा", "सैमिया रिसिनी", "बॉम्बिक्स मोरी"], "a": 0, "ee": "Muga silkworm (Antheraea assamensis, GI-tagged to Assam) feeds on Som and Soalu and yields golden silk; A. mylitta is Tropical Tasar, Samia ricini is Eri, and Bombyx mori is Mulberry silkworm.", "eh": "मूगा रेशमकीट (एन्थेरिया असामेंसिस, असम का GI उत्पाद) सोम व सोआलू पर पलकर सुनहरा रेशम देता है; ए. माइलिटा टसर और सैमिया रिसिनी एरी रेशमकीट है।"}, {"s": "A", "qe": "Pebrine, the most devastating disease of mulberry silkworm (Bombyx mori) that caused the collapse of the 19th-century European silk industry until Louis Pasteur developed mother-moth examination, is caused by:", "qh": "शहतूत रेशमकीट (Bombyx mori) का सर्वाधिक विनाशकारी रोग 'पेब्रिन', जिसके नियंत्रण हेतु लुई पाश्चर ने मदर-मॉथ परीक्षण विकसित किया, किस रोगजनक से होता है?", "oe": ["Beauveria bassiana", "Nosema bombycis", "Bacillus thuringiensis", "Borrelina bombycis"], "oh": ["ब्यूवेरिया बैसियाना", "नोसेमा बॉम्बिसिस", "बैसिलस थुरिंजिएंसिस", "बोरेलिना बॉम्बिसिस"], "a": 1, "ee": "Pebrine is caused by the microsporidian Nosema bombycis and is uniquely transmitted transovarially (egg-borne); Beauveria bassiana causes White Muscardine and Borrelina bombycis causes Grasserie (NPV).", "eh": "पेब्रिन रोग माइक्रोस्पोरिडियन नोसेमा बॉम्बिसिस से होता है और अंडों द्वारा अगली पीढ़ी में फैलता है; ब्यूवेरिया से सफेद मस्कार्डिन व बोरेलिना से ग्रैसरी होता है।"}, {"s": "A", "qe": "In lac cultivation using Kerria lacca, the two major biological strains grown in India differ markedly in host trees and resin quality. Which pair accurately matches the superior-quality Kusumi strain with its primary host and two annual crops?", "qh": "केरिया लैक्का (Kerria lacca) द्वारा लाख उत्पादन में भारत की दो प्रमुख प्रजातियाँ पाई जाती हैं। उच्च गुणवत्ता वाली 'कुसुमी' प्रजाति के मुख्य पोषी वृक्ष और दो वार्षिक फसलों का सही युग्म कौन सा है?", "oe": ["Ber; Baisakhi & Jethwi", "Palas; Baisakhi & Katki", "Kusum; Aghani & Jethwi", "Babul; Katki & Aghani"], "oh": ["बेर; बैसाखी व जेठवी", "पलाश; बैसाखी व कतकी", "कुसुम; अगहनी व जेठवी", "बबूल; कतकी व अगहनी"], "a": 2, "ee": "Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni strain grows on Palas/Ber with Baisakhi and Katki crops.", "eh": "कुसुमी प्रजाति कुसुम वृक्ष पर पलती है और अगहनी व जेठवी फसलें देती है; रंगीनी प्रजाति पलाश/बेर पर पलती है और बैसाखी व कतकी फसलें देती है।"}, {"s": "A", "qe": "The Central Silk Board (CSB), a statutory body under the Ministry of Textiles responsible for sericulture R&D in India, has its headquarters located at:", "qh": "कपड़ा मंत्रालय के अधीन रेशमकीट पालन अनुसंधान एवं विकास हेतु स्थापित वैधानिक निकाय 'केंद्रीय रेशम बोर्ड' (CSB) का मुख्यालय कहाँ स्थित है?", "oe": ["Mysuru, Karnataka", "Jorhat, Assam", "Ranchi, Jharkhand", "Bengaluru, Karnataka"], "oh": ["मैसूरु, कर्नाटक", "जोरहाट, असम", "राँची, झारखंड", "बेंगलुरु, कर्नाटक"], "a": 3, "ee": "Central Silk Board (CSB, est. 1948) is headquartered in Bengaluru, Karnataka; CSR&TI (Mulberry) is in Mysuru, CTR&TI (Tasar) in Ranchi, and CMER&TI (Muga/Eri) in Jorhat.", "eh": "केंद्रीय रेशम बोर्ड (CSB, 1948) का मुख्यालय बेंगलुरु में है; CSR&TI मैसूरु में, टसर संस्थान राँची में और मूगा/एरी संस्थान जोरहाट (असम) में है।"}, {"s": "A", "qe": "Which silkworm produces 'Ahimsa Silk' (peace silk) because its cocoon is open-ended at one pole, enabling the adult moth to emerge without killing the pupa, and whose primary host plant is castor (Ricinus communis)?", "qh": "कौन सा रेशमकीट 'अहिंसा रेशम' उत्पन्न करता है क्योंकि इसका कोकून एक सिरे से खुला होता है जिससे प्यूपा को मारे बिना शलभ बाहर निकल आता है, और इसका मुख्य पोषी अरंडी है?", "oe": ["Eri silkworm", "Tropical tasar silkworm", "Mulberry silkworm", "Muga silkworm"], "oh": ["एरी रेशमकीट", "उष्णकटिबंधीय टसर कीट", "शहतूत रेशमकीट", "मूगा रेशमकीट"], "a": 0, "ee": "Eri silkworm (Samia ricini) is domesticated, feeds on castor/kesseru leaves, spins an open-ended cocoon (spun rather than reeled), and allows silk extraction without stifling the pupa.", "eh": "एरी रेशमकीट (सैमिया रिसिनी) अरंडी की पत्तियाँ खाता है और खुले सिरे वाला कोकून बनाता है, जिससे प्यूपा को मारे बिना रेशम (अहिंसा सिल्क) प्राप्त होता है।"}, {"s": "A", "qe": "In lac processing, raw lac scraped directly from host twigs is called 'Stick lac', washed and crushed lac is 'Seed lac', and the purified, melted, flake-form commercial product is known as:", "qh": "लाख प्रसंस्करण में टहनियों से खुरची गई कच्ची लाख को 'स्टिक लाख', धोकर कूटी गई लाख को 'सीड लाख' और शुद्ध पिघलाकर पपड़ी रूप में बने व्यावसायिक उत्पाद को क्या कहा जाता है?", "oe": ["Button lac", "Shellac", "Garnet lac", "Bleached lac"], "oh": ["बटन लाख", "शैलैक लाख", "गार्नेट लाख", "ब्लीच्ड लाख"], "a": 1, "ee": "Processing sequence: Stick lac (raw scraped) -> Seed lac (crushed & washed) -> Shellac (melted, filtered, and stretched into thin orange-amber flakes).", "eh": "लाख प्रसंस्करण क्रम: स्टिक लाख (कच्ची लाख) -> सीड लाख (धुली हुई) -> शैलैक (पिघलाकर छनी हुई व्यावसायिक पपड़ी)।"}, {"s": "A", "qe": "In honeybee caste determination via haplodiploidy, fertilized diploid eggs (2n = 32) develop into females (queens or workers), whereas unfertilized haploid eggs (n = 16) develop into drones through:", "qh": "मधुमक्खी में हैप्लोडिप्लॉइडी द्वारा जाति निर्धारण में निषेचित द्विगुणित अंडे (2n = 32) मादा (रानी/श्रमिक) बनते हैं, जबकि अनिषेचित अगुणित अंडे (n = 16) किस प्रक्रिया द्वारा नर (ड्रोन) बनते हैं?", "oe": ["Thelytoky parthenogenesis", "Amphitoky parthenogenesis", "Arrhenotoky parthenogenesis", "Paedogenesis reproduction"], "oh": ["थेलीटोकी अनिषेकजनन", "एम्फीटोकी अनिषेकजनन", "एरेहनोटोकी अनिषेकजनन", "पीडोजेनेसिस प्रजनन"], "a": 2, "ee": "Arrhenotoky is parthenogenesis producing exclusively haploid males (drones) from unfertilized eggs; Thelytoky produces only females (e.g., aphids).", "eh": "एरेहनोटोकी (Arrhenotoky) में अनिषेचित अंडों से केवल अगुणित नर (ड्रोन) बनते हैं, जबकि थेलीटोकी में केवल मादाएँ बनती हैं।"}, {"s": "A", "qe": "Which severe viral brood disease of Indian hive bees (Apis cerana indica), characterized by dead stretched larvae with dark pointed heads inside uncapped cells forming fluid-filled sacs, decimated South Indian beekeeping in the 1990s?", "qh": "भारतीय मधुमक्खी (Apis cerana indica) का कौन सा घातक विषाणुजनित ब्रूड रोग, जिसमें मृत लार्वा द्रव-भरी थैली जैसे बन जाते हैं, 1990 के दशक में दक्षिण भारतीय मधुमक्खी पालन को नष्ट कर गया?", "oe": ["American foulbrood", "Chalkbrood disease", "European foulbrood", "Thai sacbrood virus"], "oh": ["अमेरिकन फाउलब्रूड", "चॉकब्रूड रोग", "यूरोपियन फाउलब्रूड", "थाई सैकब्रूड वायरस"], "a": 3, "ee": "Thai Sacbrood Virus (TSBV) devastated A. cerana indica colonies across India (especially Kerala/Karnataka) in 1991–92; AFB (Paenibacillus larvae) and EFB (Melissococcus plutonius) are bacterial.", "eh": "थाई सैकब्रूड वायरस (TSBV) ने 1991–92 में भारत में ए. सेराना कॉलोनियों को भारी नुकसान पहुँचाया; AFB और EFB जीवाणुजनित रोग हैं।"}, {"s": "A", "qe": "The ectoparasitic mite Varroa destructor poses the single greatest global threat to Apis mellifera colonies by feeding on hemolymph/fat bodies and transmitting Deformed Wing Virus. Which hive management strategy is specifically recommended against it?", "qh": "बाह्य-परजीवी माइट 'वरोआ डिस्ट्रक्टर' एपिस मेलिफेरा कॉलोनियों के लिए सबसे बड़ा खतरा है। इसके नियंत्रण हेतु कौन सा रासायनिक/प्रबंधन उपचार विशेष रूप से अनुशंसित है?", "oe": ["Formic acid strips", "Streptomycin spray", "Formalin fumigation", "Copper sulfate dust"], "oh": ["फॉर्मिक अम्ल स्ट्रिप्स", "स्ट्रेप्टोमाइसिन छिड़काव", "फॉर्मेलिन धूम्रपान", "कॉपर सल्फेट धूल"], "a": 0, "ee": "Formic acid (85%, 5 mL/day on cotton pad or strips), oxalic acid, and thymol effectively control Varroa destructor mites without contaminating honey; antibiotics target bacterial foulbrood.", "eh": "फॉर्मिक अम्ल स्ट्रिप्स, ऑक्सालिक अम्ल और थाइमोल वरोआ माइट के प्रभावी नियंत्रण में प्रयुक्त होते हैं, जबकि एंटीबायोटिक जीवाणु रोगों हेतु हैं।"}, {"s": "A", "qe": "In mulberry silkworm rearing, the physiological process of killing the pupa inside the harvested cocoon using hot air or steam BEFORE the adult moth cuts through the continuous silk filament is called:", "qh": "शहतूत रेशमकीट पालन में वयस्क शलभ द्वारा निरंतर रेशम तंतु काटने से पहले गर्म हवा या भाप से कोकून के भीतर प्यूपा को निष्क्रिय करने की प्रक्रिया क्या कहलाती है?", "oe": ["Reeling", "Stifling", "Degumming", "Throwing"], "oh": ["रीलिंग", "स्टाइफलिंग", "डीगमिंग", "थ्रोइंग"], "a": 1, "ee": "Stifling kills the pupa to preserve continuous filament; Reeling unwinds filaments from cocoons; Degumming removes sericin gum; Throwing twists raw silk threads.", "eh": "स्टाइफलिंग से प्यूपा नष्ट कर निरंतर धागा बचाया जाता है; रीलिंग धागा लपेटने और डीगमिंग सेरिसिन गोंद हटाने की प्रक्रिया है।"}, {"s": "A", "qe": "Raw mulberry silk filament extruded from the silk glands of Bombyx mori consists of an inner structural protein core (~75–80%) coated by an outer gummy protein (~20–25%). These two proteins are respectively:", "qh": "बॉम्बिक्स मोरी की रेशम ग्रंथियों से निकलने वाले कच्चे रेशम तंतु में भीतरी संरचनात्मक प्रोटीन (~75–80%) और बाहरी चिपचिपा प्रोटीन (~20–25%) क्रमशः कौन से हैं?", "oe": ["Keratin and Fibroin", "Sericin and Fibroin", "Fibroin and Sericin", "Collagen and Sericin"], "oh": ["केराटिन और फाइब्रोइन", "सेरिसिन और फाइब्रोइन", "फाइब्रोइन और सेरिसिन", "कोलेजन और सेरिसिन"], "a": 2, "ee": "Silk consists of ~75–80% insoluble Fibroin (inner twin brins) cemented together by ~20–25% water-soluble Sericin (outer gum removed during degumming).", "eh": "रेशम में ~75–80% अघुलनशील फाइब्रोइन (भीतरी तंतु) तथा ~20–25% घुलनशील सेरिसिन (बाहरी गोंद) होता है।"}, {"s": "A", "qe": "Flacherie, a major summer-season disease of silkworms characterized by lethargy, loss of appetite, vomiting of brownish fluid, and flaccid putrefying larvae, is caused by:", "qh": "रेशमकीट का प्रमुख ग्रीष्मकालीन रोग 'फ्लैचेरी', जिसमें लार्वा सुस्त होकर भूरा द्रव उगलते हैं और शरीर ढीला पड़कर सड़ जाता है, किस कारण होता है?", "oe": ["Tachinid fly maggots", "Microsporidian spores", "Entomopathogenic fungi", "Bacteria and viruses"], "oh": ["टैकिनिड मक्खी मैगट", "माइक्रोस्पोरिडियन बीजाणु", "कीट-रोगजनक कवक", "जीवाणु और विषाणु"], "a": 3, "ee": "Flacherie is a bacterial/viral complex (Infectious Flacherie Virus, Densovirus, Bacillus/Streptococcus) triggered by high temperature, humidity, and poor mulberry leaf quality.", "eh": "फ्लैचेरी जीवाणु व विषाणु संक्रमण (IFV, बैसिलस/स्ट्रेप्टोकोकस) का संयुक्त रोग है जो उच्च ताप, आर्द्रता और खराब पत्तियों से बढ़ता है।"}, {"s": "A", "qe": "Which serious dipteran endoparasitoid, commonly called the Uzi fly, lays eggs on late-instar silkworm larvae and causes up to 10–20% cocoon loss in South Indian sericulture?", "qh": "कौन सा घातक द्वि-पंखीय अंतःपरजीवी कीट, जिसे सामान्यतः 'उज़ी मक्खी' (Uzi fly) कहा जाता है, अंतिम अवस्था के रेशमकीट लार्वा पर अंडे देकर 10–20% कोकून क्षति करता है?", "oe": ["Exorista bombycis", "Eublemma amabilis", "Holcocera pulverea", "Galleria mellonella"], "oh": ["एक्सोरिस्टा बॉम्बिसिस", "यूब्लेमा एमाबिलिस", "होल्कोसेरा पुल्वेरिया", "गैलेरिया मेलोनेला"], "a": 0, "ee": "Exorista bombycis (Tachinidae) is the Indian Uzi fly parasitizing silkworms; Eublemma amabilis and Holcocera pulverea are lac predators; Galleria mellonella is the greater wax moth of honeybees.", "eh": "एक्सोरिस्टा बॉम्बिसिस रेशमकीट का उज़ी फ्लाई परजीवी है; यूब्लेमा व होल्कोसेरा लाख के परभक्षी हैं और गैलेरिया मधुमक्खी का वैक्स मॉथ है।"}, {"s": "A", "qe": "In lac culture, which two lepidopteran caterpillars are the most destructive predators of Kerria lacca, collectively causing 30–40% loss of the standing lac crop?", "qh": "लाख की खेती में कौन से दो लेपिडोप्टेरन इल्ली (कैटरपिलर) केरिया लैक्का के सर्वाधिक विनाशकारी परभक्षी हैं, जो खड़ी लाख फसल को 30–40% तक नुकसान पहुँचाते हैं?", "oe": ["Galleria and Achroia", "Eublemma and Holcocera", "Exorista and Dermestes", "Tachardiaephagus and Aprostocetus"], "oh": ["गैलेरिया और एक्रोइया", "यूब्लेमा और होल्कोसेरा", "एक्सोरिस्टा और डर्मेस्टेस", "टैकार्डिएफैगस और एप्रोस्टोसेटस"], "a": 1, "ee": "Eublemma amabilis (white lac predator) and Holcocera pulverea (black lac predator) are the two major lepidopteran predators of lac; Galleria/Achroia are wax moths.", "eh": "यूब्लेमा एमाबिलिस (सफेद परभक्षी) और होल्कोसेरा पुल्वेरिया (काला परभक्षी) लाख के दो प्रमुख लेपिडोप्टेरन परभक्षी हैं।"}, {"s": "A", "qe": "Which specialized non-Apis solitary bee is commercially managed across temperate and subtropical regions for pollinating alfalfa (lucerne), where honeybees struggle due to the explosive tripping mechanism of alfalfa florets?", "qh": "रिजका (अल्फाल्फा) के विस्फोटक ट्रिपिंग पुष्प तंत्र के परागण हेतु, जहाँ मधुमक्खियाँ कम प्रभावी होती हैं, किस विशेष एकल मधुमक्खी का व्यावसायिक प्रबंधन किया जाता है?", "oe": ["Blastophaga psenes", "Trigona iridipennis", "Megachile rotundata", "Elaeidobius kamerunicus"], "oh": ["ब्लास्टोफैगा सीन्स", "ट्राइगोना इरिडिपेनिस", "मेगाकाइल रोटुंडाटा", "इलैडोबियस कैमेरूनिकस"], "a": 2, "ee": "Alfalfa leafcutter bee (Megachile rotundata) and Alkali bee (Nomia melanderi) efficiently trip alfalfa flowers; Blastophaga psenes pollinates figs; Elaeidobius kamerunicus pollinates oil palm.", "eh": "अल्फाल्फा लीफकटर बी (मेगाकाइल रोटुंडाटा) रिजका का मुख्य परागणकर्ता है; ब्लास्टोफैगा अंजीर का और इलैडोबियस ऑयल पाम का परागणकर्ता है।"}, {"s": "A", "qe": "The Indian Institute of Natural Resins and Gums (IINRG), formerly the Indian Lac Research Institute (ILRI, est. 1924), is located at Namkum in which Indian city?", "qh": "भारतीय प्राकृतिक राल एवं गोंद संस्थान (IINRG), जिसे पूर्व में भारतीय लाख अनुसंधान संस्थान (ILRI, 1924) कहा जाता था, नामकुम (किस शहर) में स्थित है?", "oe": ["Pune, Maharashtra", "Jabalpur, Madhya Pradesh", "Raipur, Chhattisgarh", "Ranchi, Jharkhand"], "oh": ["पुणे, महाराष्ट्र", "जबलपुर, मध्य प्रदेश", "रायपुर, छत्तीसगढ़", "राँची, झारखंड"], "a": 3, "ee": "ICAR-IINRG (now ICAR-National Institute of Secondary Agriculture, NISA) is located at Namkum, Ranchi (Jharkhand); Central Bee Research & Training Institute (CBRTI) is at Pune.", "eh": "ICAR-IINRG (अब NISA) नामकुम, राँची (झारखंड) में स्थित है, जबकि केंद्रीय मधुमक्खी अनुसंधान एवं प्रशिक्षण संस्थान (CBRTI) पुणे में है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

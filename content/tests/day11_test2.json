@@ -1,0 +1,431 @@
+{
+  "slug": "day11_test2",
+  "title": "Day 11 · Test 11B: N22 Soil Classification, Indian Soils & Problematic Soils",
+  "day": 11,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N22",
+  "duration_seconds": 1200,
+  "contents_summary": "N22 USDA Orders, Indian Soil Types, Saline/Sodic ESP/SAR, Gypsum & Liming",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "According to NBSS&LUP estimates under USDA Soil Taxonomy, which of the 12 Soil Orders occupies the LARGEST geographical area in India (~39.7% of total geographical area)?",
+      "qh": "USDA मृदा वर्गीकरण के अंतर्गत NBSS&LUP के अनुमानों के अनुसार, 12 मृदा गणों (Soil Orders) में से कौन सा गण भारत में सर्वाधिक भौगोलिक क्षेत्र (~39.7%) घेरता है?",
+      "oe": [
+        "Inceptisols",
+        "Vertisols",
+        "Aridisols",
+        "Mollisols"
+      ],
+      "oh": [
+        "इनसेप्टिसॉल्स (Inceptisols)",
+        "वर्टिसॉल्स (Vertisols)",
+        "एरिडिसॉल्स (Aridisols)",
+        "मॉलिसॉल्स (Mollisols)"
+      ],
+      "a": 0,
+      "ee": "In India, Inceptisols cover ~39.7% (largest, mostly alluvial plains with cambic B), followed by Entisols (~28.1%), Alfisols (~13.5%), and Vertisols (~8.5%).",
+      "eh": "भारत में सर्वाधिक क्षेत्र इनसेप्टिसॉल्स (~39.7%) का है, इसके बाद एंटिसॉल्स (~28.1%), एल्फिसॉल्स (~13.5%) और वर्टिसॉल्स (~8.5%) आते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which diagnostic combination of slickensides, deep wide shrinkage cracks when dry, gilgai microrelief, and >30% swelling montmorillonitic clay defines the USDA Soil Order:",
+      "qh": "शुष्क होने पर गहरी दरारें, स्लिकेनसाइड्स, गिल्गाई सूक्ष्म-स्थलाकृति और >30% प्रसरणशील मोंटमोरिलोनाइट मृत्तिका किस USDA मृदा गण की पहचान है?",
+      "oe": [
+        "Oxisols",
+        "Vertisols",
+        "Mollisols",
+        "Histosols"
+      ],
+      "oh": [
+        "ऑक्सिसॉल्स (Oxisols)",
+        "वर्टिसॉल्स (Vertisols)",
+        "मॉलिसॉल्स (Mollisols)",
+        "हिस्टोसॉल्स (Histosols)"
+      ],
+      "a": 1,
+      "ee": "Vertisols (Indian Black Cotton / Regur soils) are dark, self-ploughing (pedoturbation) swelling-clay soils derived mainly from Deccan Trap basalt.",
+      "eh": "वर्टिसॉल्स (काली कपास / रेगुर मृदा) दक्कन ट्रैप बेसाल्ट से बनी स्वतः जुताई वाली प्रसरणशील मृत्तिका मृदाएँ हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Under USDA Soil Taxonomy, what is the fundamental diagnostic difference between Alfisols and Ultisols (both of which possess an argillic clay-enriched B horizon)?",
+      "qh": "USDA मृदा वर्गीकरण में एल्फिसॉल्स (Alfisols) और अल्टिसॉल्स (Ultisols) के बीच मूलभूत अंतर क्या है (दोनों में आर्जिलिक B संस्तर होता है)?",
+      "oe": [
+        "Alfisols are volcanic; Ultisols are permafrost",
+        "Alfisols have <35% base saturation; Ultisols >35%",
+        "Alfisols have >35% base saturation; Ultisols <35%",
+        "Alfisols are organic peat; Ultisols are desert"
+      ],
+      "oh": [
+        "एल्फिसॉल्स ज्वालामुखीय; अल्टिसॉल्स स्थायी हिम हैं",
+        "एल्फिसॉल्स में क्षार संतृप्ति <35%; अल्टिसॉल्स में >35%",
+        "एल्फिसॉल्स में क्षार संतृप्ति >35%; अल्टिसॉल्स में <35%",
+        "एल्फिसॉल्स जैविक पीट; अल्टिसॉल्स मरुस्थलीय हैं"
+      ],
+      "a": 2,
+      "ee": "Both Alfisols and Ultisols have an argillic (illuvial clay) B horizon, but Alfisols maintain >=35% base saturation (more fertile), whereas highly weathered Ultisols have <35%.",
+      "eh": "एल्फिसॉल्स में क्षार संतृप्ति 35% या अधिक होती है (अधिक उपजाऊ), जबकि अत्यधिक अपक्षयित अम्लीय अल्टिसॉल्स में क्षार संतृप्ति 35% से कम होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the Indo-Gangetic alluvial plains of India, 'Khadar' and 'Bhangar' alluvial soils are respectively characterized as:",
+      "qh": "भारत के सिंधु-गंगा जलोढ़ मैदानों में 'खादर' और 'बांगर' जलोढ़ मृदाओं की क्रमशः क्या विशेषताएँ हैं?",
+      "oe": [
+        "Khadar: saline coastal; Bhangar: organic peat",
+        "Khadar: older with kankar; Bhangar: newer fertile",
+        "Khadar: acidic laterite; Bhangar: black basaltic",
+        "Khadar: newer fertile; Bhangar: older with kankar"
+      ],
+      "oh": [
+        "खादर: लवणीय तटीय; बांगर: जैविक पीट",
+        "खादर: पुरानी कंकड़ युक्त; बांगर: नवीन उपजाऊ",
+        "खादर: अम्लीय लैटेराइट; बांगर: काली बेसाल्टिक",
+        "खादर: नवीन उपजाऊ; बांगर: पुरानी कंकड़ युक्त"
+      ],
+      "a": 3,
+      "ee": "Khadar is younger, annually replenished floodplain alluvium (very fertile), whereas Bhangar is older upland terrace alluvium containing calcareous kankar nodules.",
+      "eh": "खादर बाढ़ के मैदानों की नवीन अत्यंत उपजाऊ जलोढ़ मृदा है, जबकि बांगर पुरानी जलोढ़ मृदा है जिसमें कैल्शियम कार्बोनेट के कंकड़ पाए जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "According to the US Salinity Laboratory (Richards, 1954) classification, a SODIC (Alkali / Solonetz) soil is strictly defined by which set of saturation-extract criteria?",
+      "qh": "अमेरिकी लवणता प्रयोगशाला (रिचर्ड्स, 1954) के वर्गीकरण के अनुसार, क्षारीय / सोडिक (Sodic / Alkali) मृदा के सटीक मानक क्या हैं?",
+      "oe": [
+        "ECe < 4 dS/m, ESP > 15, pH > 8.5",
+        "ECe > 4 dS/m, ESP < 15, pH < 8.5",
+        "ECe > 4 dS/m, ESP > 15, pH < 8.5",
+        "ECe < 4 dS/m, ESP < 15, pH < 6.5"
+      ],
+      "oh": [
+        "ECe < 4 dS/m, ESP > 15, pH > 8.5",
+        "ECe > 4 dS/m, ESP < 15, pH < 8.5",
+        "ECe > 4 dS/m, ESP > 15, pH < 8.5",
+        "ECe < 4 dS/m, ESP < 15, pH < 6.5"
+      ],
+      "a": 0,
+      "ee": "Saline: ECe > 4, ESP < 15, pH < 8.5; Sodic (Alkali): ECe < 4, ESP > 15, pH > 8.5 (8.5–10); Saline-Sodic: ECe > 4, ESP > 15, pH < 8.5.",
+      "eh": "लवणीय: ECe > 4, ESP < 15, pH < 8.5; सोडिक/क्षारीय: ECe < 4, ESP > 15, pH > 8.5; लवणीय-क्षारीय: ECe > 4, ESP > 15, pH < 8.5।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "An irrigation water sample contains Na⁺ = 20 meq/L, Ca²⁺ = 6 meq/L, and Mg²⁺ = 2 meq/L. Calculate its Sodium Adsorption Ratio (SAR):",
+      "qh": "एक सिंचाई जल नमूने में Na⁺ = 20 meq/L, Ca²⁺ = 6 meq/L और Mg²⁺ = 2 meq/L है। इसका सोडियम अधिशोषण अनुपात (SAR) ज्ञात करें:",
+      "oe": [
+        "5.0",
+        "10.0",
+        "14.1",
+        "20.0"
+      ],
+      "oh": [
+        "5.0",
+        "10.0",
+        "14.1",
+        "20.0"
+      ],
+      "a": 1,
+      "ee": "SAR = Na⁺ / sqrt[(Ca²⁺ + Mg²⁺) / 2] = 20 / sqrt[(6 + 2) / 2] = 20 / sqrt(4) = 20 / 2 = 10.0 (falls on the S1/S2 boundary).",
+      "eh": "SAR = Na⁺ / √[(Ca²⁺ + Mg²⁺) / 2] = 20 / √[(6 + 2) / 2] = 20 / √4 = 20 / 2 = 10.0।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "A soil sample has a Cation Exchange Capacity (CEC) of 25 cmol(p⁺)/kg and exchangeable Na⁺ of 4.5 cmol(p⁺)/kg. What is its Exchangeable Sodium Percentage (ESP), and how is it classified?",
+      "qh": "एक मृदा नमूने की धनायन विनिमय क्षमता (CEC) 25 cmol(p⁺)/kg और विनिमयशील Na⁺ 4.5 cmol(p⁺)/kg है। इसका ESP प्रतिशत और वर्गीकरण क्या होगा?",
+      "oe": [
+        "12.0 percent — Non-sodic",
+        "15.0 percent — Normal soil",
+        "18.0 percent — Sodic soil",
+        "22.5 percent — Saline soil"
+      ],
+      "oh": [
+        "12.0 प्रतिशत — गैर-सोडिक",
+        "15.0 प्रतिशत — सामान्य मृदा",
+        "18.0 प्रतिशत — सोडिक मृदा",
+        "22.5 प्रतिशत — लवणीय मृदा"
+      ],
+      "a": 2,
+      "ee": "ESP = (Exch. Na⁺ / CEC) × 100 = (4.5 / 25) × 100 = 18.0%. Since ESP > 15%, the soil is classified as sodic (alkali).",
+      "eh": "ESP = (विनिमयशील Na⁺ / CEC) × 100 = (4.5 / 25) × 100 = 18.0%। ESP > 15% होने के कारण यह सोडिक (क्षारीय) मृदा है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Why are Sodic (Alkali) soils traditionally called 'Black Alkali' soils in the field, unlike Saline ('White Alkali') soils?",
+      "qh": "लवणीय ('सफेद क्षार') मृदाओं के विपरीत, सोडिक (क्षारीय) मृदाओं को क्षेत्र में पारंपरिक रूप से 'काला क्षार' (Black Alkali) मृदा क्यों कहा जाता है?",
+      "oe": [
+        "High organic peat accumulates at surface",
+        "High iron oxide precipitates black magnetite",
+        "High chloride salts turn clay black",
+        "High pH dissolves humus leaving a dark crust"
+      ],
+      "oh": [
+        "सतह पर अत्यधिक जैविक पीट जमा हो जाता है",
+        "अधिक लौह ऑक्साइड काला मैग्नेटाइट बनाता है",
+        "अधिक क्लोराइड लवण मृत्तिका को काला करते हैं",
+        "उच्च pH ह्यूमस घोलकर सतह पर काली परत बनाता है"
+      ],
+      "a": 3,
+      "ee": "At pH > 8.5 with high Na2CO3, dispersed soil organic matter (humus) dissolves in soil solution and deposits as a black/dark-brown crust upon surface evaporation.",
+      "eh": "pH > 8.5 और Na2CO3 की अधिकता से मृदा ह्यूमस घुलकर वाष्पीकरण के बाद सतह पर काली-भूरी पपड़ी के रूप में जम जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "What is the most effective and scientifically sound reclamation strategy for a purely SALINE soil (ECe > 4 dS/m, ESP < 15, pH < 8.5)?",
+      "qh": "शुद्ध लवणीय मृदा (ECe > 4 dS/m, ESP < 15, pH < 8.5) के सुधार की सर्वाधिक प्रभावी एवं वैज्ञानिक विधि क्या है?",
+      "oe": [
+        "Leaching with good water and drainage",
+        "Applying heavy doses of burnt lime",
+        "Applying gypsum without any drainage",
+        "Adding sodium carbonate to neutralize"
+      ],
+      "oh": [
+        "अच्छे जल से निक्षालन एवं उचित जल-निकास",
+        "बिना बुझे चूने की भारी मात्रा का प्रयोग",
+        "बिना जल-निकास के केवल जिप्सम डालना",
+        "उदासीनीकरण हेतु सोडियम कार्बोनेट मिलाना"
+      ],
+      "a": 0,
+      "ee": "Saline soils already contain excess soluble neutral salts (NaCl, Na2SO4) with low ESP; chemical amendments are unnecessary—leaching excess salts below the root zone with good drainage reclaims them.",
+      "eh": "लवणीय मृदाओं में रासायनिक सुधारक की आवश्यकता नहीं होती; अच्छे गुणवत्ता वाले जल से निक्षालन (Leaching) व उचित जल-निकास से लवण हटाए जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "When reclaiming a non-calcareous SODIC soil using Gypsum (CaSO₄·2H₂O), what is the primary chemical role of gypsum?",
+      "qh": "गैर-चूनेदार सोडिक (क्षारीय) मृदा के सुधार में जिप्सम (CaSO₄·2H₂O) की मुख्य रासायनिक भूमिका क्या होती है?",
+      "oe": [
+        "Increases soil pH above 9.5",
+        "Replaces exchangeable Na⁺ with Ca²⁺",
+        "Converts clay into coarse sand",
+        "Precipitates soluble sodium chloride"
+      ],
+      "oh": [
+        "मृदा pH को 9.5 से ऊपर बढ़ाना",
+        "विनिमयशील Na⁺ को Ca²⁺ से प्रतिस्थापित करना",
+        "मृत्तिका को मोटी रेत में बदलना",
+        "घुलनशील सोडियम क्लोराइड को अवक्षेपित करना"
+      ],
+      "a": 1,
+      "ee": "Gypsum supplies soluble Ca²⁺ to displace exchangeable Na⁺ from clay micelles, forming leachable Na2SO4 while flocculating dispersed soil structure.",
+      "eh": "जिप्सम घुलनशील Ca²⁺ प्रदान कर मृत्तिका पर चिपके Na⁺ को हटाता है जिससे निक्षालनीय Na2SO4 बनता है और मृदा संरचना सुधरती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Why can Iron Pyrite (FeS₂) or elemental sulfur reclaim CALCAREOUS sodic soils effectively, whereas they fail in non-calcareous sodic soils unless lime is added?",
+      "qh": "लौह पाइराइट (FeS₂) या तात्विक गंधक चूनेदार (Calcareous) सोडिक मृदाओं को प्रभावी ढंग से सुधारते हैं, पर गैर-चूनेदार सोडिक मृदा में अकेले असफल क्यों रहते हैं?",
+      "oe": [
+        "Sulfur raises soil pH above 10.0",
+        "Pyrite reacts directly with quartz sand",
+        "Acid formed must react with native CaCO₃",
+        "Pyrite supplies direct soluble Ca²⁺ ions"
+      ],
+      "oh": [
+        "गंधक मृदा pH को 10.0 से ऊपर बढ़ाता है",
+        "पाइराइट सीधे क्वार्ट्ज़ रेत से क्रिया करता है",
+        "बने अम्ल को स्थानीय CaCO₃ से क्रिया करनी होती है",
+        "पाइराइट सीधे घुलनशील Ca²⁺ आयन देता है"
+      ],
+      "a": 2,
+      "ee": "Pyrite/sulfur oxidize to H2SO4, which dissolves native insoluble CaCO3 in calcareous sodic soils to release soluble Ca²⁺ (as CaSO4) that then displaces Na⁺.",
+      "eh": "पाइराइट/गंधक ऑक्सीकृत होकर H2SO4 बनाते हैं जो मृदा के स्थानीय CaCO3 को घोलकर Ca²⁺ मुक्त करता है; CaCO3 न होने पर Ca²⁺ नहीं मिलता।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Among the following liming materials used to reclaim acidic soils, which has the HIGHEST Neutralizing Value (Calcium Carbonate Equivalent, CCE)?",
+      "qh": "अम्लीय मृदाओं के सुधार हेतु प्रयुक्त निम्नलिखित चूना पदार्थों में से किसका उदासीनीकरण मान (कैल्शियम कार्बोनेट समतुल्य, CCE) सर्वाधिक है?",
+      "oe": [
+        "Calcite (CaCO₃) — 100%",
+        "Dolomite (CaMg(CO₃)₂) — 109%",
+        "Slaked lime (Ca(OH)₂) — 136%",
+        "Burnt lime (CaO) — 179%"
+      ],
+      "oh": [
+        "कैल्साइट (CaCO₃) — 100%",
+        "डोलोमाइट (CaMg(CO₃)₂) — 109%",
+        "बुझा चूना (Ca(OH)₂) — 136%",
+        "बिना बुझा चूना (CaO) — 179%"
+      ],
+      "a": 3,
+      "ee": "CCE values relative to pure CaCO3 (100%): Burnt/quick lime (CaO) = 179%, Slaked/hydrated lime (Ca(OH)2) = 136%, Dolomite = 109%, Basic slag = 60–70%.",
+      "eh": "शुद्ध CaCO3 (100%) की तुलना में CCE मान: बिना बुझा चूना (CaO) = 179%, बुझा चूना (Ca(OH)2) = 136%, डोलोमाइट = 109%।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Acid Sulphate Soils (locally known as 'Kari' soils in Kerala) develop extreme acidity (pH < 3.5) upon drainage primarily due to oxidation of:",
+      "qh": "अम्ल सल्फेट मृदाएँ (केरल में स्थानीय रूप से 'कारी' मृदाएँ) जल-निकास के बाद अत्यधिक अम्लीय (pH < 3.5) मुख्यतः किसके ऑक्सीकरण से हो जाती हैं?",
+      "oe": [
+        "Iron pyrite into sulfuric acid",
+        "Calcium carbonate into carbonic acid",
+        "Urea fertilizer into nitric acid",
+        "Organic humus into acetic acid"
+      ],
+      "oh": [
+        "लौह पाइराइट का सल्फ्यूरिक अम्ल में",
+        "कैल्शियम कार्बोनेट का कार्बोनिक अम्ल में",
+        "यूरिया उर्वरक का नाइट्रिक अम्ल में",
+        "जैविक ह्यूमस का एसिटिक अम्ल में"
+      ],
+      "a": 0,
+      "ee": "When waterlogged coastal Kari soils are drained and aerated, reduced iron sulfides/pyrite (FeS2) oxidize to sulfuric acid (H2SO4) and yellow jarosite mottles.",
+      "eh": "जलमग्न तटीय कारी मृदाओं में जल-निकास से लौह पाइराइट (FeS2) ऑक्सीकृत होकर सल्फ्यूरिक अम्ल (H2SO4) और पीला जैरोसाइट बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which fraction of soil acidity determines the actual Lime Requirement (LR) of an acid soil in the field?",
+      "qh": "क्षेत्र में किसी अम्लीय मृदा की वास्तविक चूना आवश्यकता (Lime Requirement) मृदा अम्लता के किस अंश द्वारा निर्धारित होती है?",
+      "oe": [
+        "Active H⁺ in soil solution alone",
+        "Reserve/exchangeable Al³⁺ and H⁺",
+        "Atmospheric CO₂ dissolved in rain",
+        "Total soil potassium concentration"
+      ],
+      "oh": [
+        "केवल मृदा विलयन के सक्रिय H⁺",
+        "संचित/विनिमयशील Al³⁺ और H⁺",
+        "वर्षा में घुली वायुमंडलीय CO₂",
+        "कुल मृदा पोटैशियम सांद्रता"
+      ],
+      "a": 1,
+      "ee": "Active acidity (measured by pH meter) represents a tiny fraction of total acidity; neutralizing an acid soil requires countering exchangeable/reserve Al³⁺ and H⁺ adsorbed on clay and humus.",
+      "eh": "सक्रिय अम्लता बहुत कम होती है; वास्तविक चूना आवश्यकता मृत्तिका व ह्यूमस पर अधिशोषित संचित/विनिमयशील Al³⁺ और H⁺ से तय होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Where are the headquarters of ICAR-CSSRI (Central Soil Salinity Research Institute) and ICAR-NBSS&LUP (National Bureau of Soil Survey and Land Use Planning) located, respectively?",
+      "qh": "ICAR-CSSRI (केंद्रीय मृदा लवणता अनुसंधान संस्थान) और ICAR-NBSS&LUP (राष्ट्रीय मृदा सर्वेक्षण एवं भूमि उपयोग नियोजन ब्यूरो) के मुख्यालय क्रमशः कहाँ स्थित हैं?",
+      "oe": [
+        "Jodhpur and Hyderabad",
+        "Bhopal and Dehradun",
+        "Karnal and Nagpur",
+        "New Delhi and Lucknow"
+      ],
+      "oh": [
+        "जोधपुर और हैदराबाद",
+        "भोपाल और देहरादून",
+        "करनाल और नागपुर",
+        "नई दिल्ली और लखनऊ"
+      ],
+      "a": 2,
+      "ee": "ICAR-CSSRI is at Karnal (Haryana, est. 1969); ICAR-NBSS&LUP is at Nagpur (Maharashtra); ICAR-IISS is at Bhopal; ICAR-IISWC is at Dehradun.",
+      "eh": "ICAR-CSSRI करनाल (हरियाणा) में और ICAR-NBSS&LUP नागपुर (महाराष्ट्र) में स्थित है; IISS भोपाल में और IISWC देहरादून में है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Under Eaton's (1950) Residual Sodium Carbonate (RSC) index for irrigation water quality, water with RSC exceeding what threshold is considered UNSUITABLE for irrigation?",
+      "qh": "ईटन (1950) के सिंचाई जल गुणवत्ता के अवशिष्ट सोडियम कार्बोनेट (RSC) सूचकांक के अनुसार, किस सीमा से अधिक RSC वाला जल सिंचाई हेतु अनुपयुक्त माना जाता है?",
+      "oe": [
+        "Greater than 10.0 meq/L",
+        "Greater than 1.25 meq/L",
+        "Greater than 0.50 meq/L",
+        "Greater than 2.50 meq/L"
+      ],
+      "oh": [
+        "10.0 meq/L से अधिक",
+        "1.25 meq/L से अधिक",
+        "0.50 meq/L से अधिक",
+        "2.50 meq/L से अधिक"
+      ],
+      "a": 3,
+      "ee": "RSC = (CO3²⁻ + HCO3⁻) − (Ca²⁺ + Mg²⁺). Safe: <1.25 meq/L; Marginal: 1.25–2.50 meq/L; Unsuitable: >2.50 meq/L (causes sodicity hazard).",
+      "eh": "RSC मानक: <1.25 meq/L सुरक्षित, 1.25–2.50 मध्यम, और >2.50 meq/L सिंचाई हेतु अनुपयुक्त (मृदा में क्षारीयता उत्पन्न करता है)।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which pair of field crops exhibits HIGH tolerance to soil salinity (ECe > 8 dS/m) and is recommended for salt-affected tracts?",
+      "qh": "निम्नलिखित में से कौन सा फसल युग्म मृदा लवणता (ECe > 8 dS/m) के प्रति उच्च सहिष्णुता दर्शाता है और लवण-प्रभावित क्षेत्रों हेतु अनुशंसित है?",
+      "oe": [
+        "Barley and Sugarbeet",
+        "French bean and Carrot",
+        "Onion and Pea",
+        "Chickpea and Lentil"
+      ],
+      "oh": [
+        "जौ और चुकंदर",
+        "फ्रेंच बीन और गाजर",
+        "प्याज और मटर",
+        "चना और मसूर"
+      ],
+      "a": 0,
+      "ee": "Barley, sugarbeet, date palm, and cotton are highly salt-tolerant crops, whereas pulses (beans, pea, chickpea) and vegetables (carrot, onion) are salt-sensitive.",
+      "eh": "जौ, चुकंदर, खजूर और कपास उच्च लवण-सहिष्णु फसलें हैं, जबकि दलहन (बीन, मटर, चना) और गाजर/प्याज लवण-संवेदनशील हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The characteristic red coloration of Indian Red Soils (dominant in Tamil Nadu, Karnataka, and Odisha) is caused primarily by a wide diffusion of:",
+      "qh": "भारतीय लाल मृदाओं (तमिलनाडु, कर्नाटक व ओडिशा में प्रमुख) का विशिष्ट लाल रंग मुख्यतः किसके व्यापक विसरण के कारण होता है?",
+      "oe": [
+        "Ferrous sulfide (Pyrite)",
+        "Ferric oxide (Hematite)",
+        "Manganese carbonate",
+        "Titaniferous magnetite"
+      ],
+      "oh": [
+        "फेरस सल्फाइड (पाइराइट)",
+        "फेरिक ऑक्साइड (हेमेटाइट)",
+        "मैंगनीज कार्बोनेट",
+        "टाइटैनिफेरस मैग्नेटाइट"
+      ],
+      "a": 1,
+      "ee": "Dehydrated ferric oxide (hematite, Fe2O3) gives red soils their red color (hydrated limonite gives yellow); titaniferous magnetite contributes to the dark color of black soils.",
+      "eh": "निर्जल फेरिक ऑक्साइड (हेमेटाइट) लाल मृदाओं को लाल रंग देता है, जबकि टाइटैनिफेरस मैग्नेटाइट काली मृदाओं के गहरे रंग में योगदान करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In USDA Soil Taxonomy, which pair correctly distinguishes a diagnostic surface EPIPEDON from a diagnostic subsurface ENDOPEDON?",
+      "qh": "USDA मृदा वर्गीकरण में कौन सा युग्म सतही नैदानिक संस्तर (Epipedon) और उप-सतही नैदानिक संस्तर (Endopedon) का सही अंतर दर्शाता है?",
+      "oe": [
+        "Natric is epipedon; Ochric is endopedon",
+        "Argillic is epipedon; Mollic is endopedon",
+        "Mollic is epipedon; Argillic is endopedon",
+        "Oxic is epipedon; Umbric is endopedon"
+      ],
+      "oh": [
+        "नैट्रिक एपिपेडॉन है; ऑक्रिक एंडोपेडॉन है",
+        "आर्जिलिक एपिपेडॉन है; मॉलिक एंडोपेडॉन है",
+        "मॉलिक एपिपेडॉन है; आर्जिलिक एंडोपेडॉन है",
+        "ऑक्सिक एपिपेडॉन है; अम्ब्रिक एंडोपेडॉन है"
+      ],
+      "a": 2,
+      "ee": "Surface epipedons include Mollic, Umbric, Ochric, Histic; subsurface endopedons include Argillic (clay), Natric (clay+Na), Spodic, Oxic, and Calcic.",
+      "eh": "मॉलिक, अम्ब्रिक, ऑक्रिक और हिस्टिक सतही एपिपेडॉन हैं, जबकि आर्जिलिक, नैट्रिक, स्पोडिक और ऑक्सिक उप-सतही एंडोपेडॉन हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "For a physically problematic soil with a dense subsurface hardpan (plough sole at 20–30 cm depth) restricting root growth, what is the standard mechanical reclamation practice?",
+      "qh": "20–30 सेमी गहराई पर सघन अवमृदा कठोर परत (Hardpan) वाली भौतिक रूप से समस्याग्रस्त मृदा के सुधार हेतु मानक यांत्रिक उपाय क्या है?",
+      "oe": [
+        "Flooding continuously for sixty days",
+        "Repeated shallow harrowing at 5 cm",
+        "Rolling with 400 kg stone roller",
+        "Chisel ploughing to 45–50 cm depth"
+      ],
+      "oh": [
+        "साठ दिनों तक लगातार जलभराव करना",
+        "5 सेमी गहराई पर बार-बार उथली हैरोइंग",
+        "400 किग्रा पत्थर रोलर से समतलीकरण",
+        "45–50 सेमी गहराई तक चिज़ल हल से जुताई"
+      ],
+      "a": 3,
+      "ee": "Chisel ploughing (subsoiling to 45–50 cm at 50 cm intervals every 2–3 years) shatters subsoil hardpans; a 400 kg stone roller is used specifically for fluffy paddy soils.",
+      "eh": "45–50 सेमी गहराई तक चिज़ल हल (सबसॉइलर) चलाकर कठोर परत तोड़ी जाती है; 400 किग्रा पत्थर रोलर फूली हुई धान मृदा (Fluffy paddy soil) हेतु प्रयुक्त होता है।"
+    }
+  ]
+}

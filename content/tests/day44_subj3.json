@@ -1,0 +1,641 @@
+{
+  "slug": "day44_subj3",
+  "title": "Day 44 · Subject Grand Test — Complete Plant Physiology & Biochemistry",
+  "day": 44,
+  "phase": "Phase 3: Subject-Wise Tests",
+  "note_id": "N27-N32",
+  "duration_seconds": 1800,
+  "contents_summary": "Complete Plant Physiology & Biochemistry Subject Grand Test (30 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Michaelis-Menten enzyme kinetics, the Michaelis constant (Km) is quantitatively defined as the substrate concentration [S] at which the reaction velocity reaches:",
+      "qh": "माइकेलिस-मेंटेन एंजाइम गतिकी में माइकेलिस स्थिरांक (Km) को उस क्रियाधार सांद्रता [S] के रूप में परिभाषित किया जाता है जिस पर अभिक्रिया वेग हो जाता है:",
+      "oe": [
+        "Half of Vmax",
+        "Equal to Vmax",
+        "Double of Vmax",
+        "Quarter of Vmax"
+      ],
+      "oh": [
+        "Vmax का आधा",
+        "Vmax के बराबर",
+        "Vmax का दोगुना",
+        "Vmax का चौथाई"
+      ],
+      "a": 0,
+      "ee": "Km = [S] at v = Vmax/2. A lower Km signifies higher binding affinity of the enzyme for its substrate (e.g., PEP carboxylase has a much lower Km for CO2/HCO3- than RuBisCO).",
+      "eh": "Km वह क्रियाधार सांद्रता है जिस पर अभिक्रिया वेग Vmax का ठीक आधा (Vmax/2) होता है; कम Km उच्च बंधुता दर्शाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In competitive enzyme inhibition (such as malonate inhibiting succinate dehydrogenase), increasing the substrate concentration sufficiently causes the apparent Km and Vmax to:",
+      "qh": "प्रतिस्पर्धी एंजाइम अवरोधन (जैसे मैलोनेट द्वारा सक्सीनेट डिहाइड्रोजनेज का अवरोधन) में आभासी Km और Vmax पर क्या प्रभाव पड़ता है?",
+      "oe": [
+        "Km unchanged, Vmax drops",
+        "Km rises, Vmax unchanged",
+        "Both Km and Vmax drop",
+        "Both Km and Vmax rise"
+      ],
+      "oh": [
+        "Km अपरिवर्तित, Vmax घटता है",
+        "Km बढ़ता है, Vmax अपरिवर्तित",
+        "Km व Vmax दोनों घटते हैं",
+        "Km व Vmax दोनों बढ़ते हैं"
+      ],
+      "a": 1,
+      "ee": "Competitive inhibitors bind the active site: apparent Km increases (lower apparent affinity), but excess substrate outcompetes the inhibitor so Vmax stays unchanged.",
+      "eh": "प्रतिस्पर्धी अवरोधन में Km बढ़ता है किंतु अधिक क्रियाधार देने पर Vmax अपरिवर्तित रहता है; गैर-प्रतिस्पर्धी में Vmax घटता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which disaccharide is composed of Glucose and Galactose linked by a β-(1→4) glycosidic bond and acts as a reducing sugar?",
+      "qh": "कौन सा डाइसैकेराइड β-(1→4) ग्लाइकोसिडिक बंध से जुड़े ग्लूकोज और गैलेक्टोज से बना होता है तथा एक अपचायक शर्करा के रूप में कार्य करता है?",
+      "oe": [
+        "Trehalose",
+        "Sucrose",
+        "Lactose",
+        "Maltose"
+      ],
+      "oh": [
+        "ट्रीहैलोज",
+        "सुक्रोज",
+        "लैक्टोज",
+        "माल्टोज"
+      ],
+      "a": 2,
+      "ee": "Lactose = Galactose + Glucose (β-1,4, reducing); Maltose = Glucose + Glucose (α-1,4, reducing); Sucrose = Glucose + Fructose (α-1,β-2, non-reducing).",
+      "eh": "लैक्टोज (गैलेक्टोज + ग्लूकोज, β-1,4) व माल्टोज अपचायक शर्कराएँ हैं, जबकि सुक्रोज व ट्रीहैलोज अन-अपचायक शर्कराएँ हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which structural plant polysaccharide consists of unbranched chains of β-D-glucose units linked by β-(1→4) glycosidic bonds, making it indigestible by human α-amylase?",
+      "qh": "कौन सा संरचनात्मक पादप पॉलीसैकेराइड β-(1→4) ग्लाइकोसिडिक बंध से जुड़ी β-D-ग्लूकोज की अशाखित श्रृंखलाओं से बना है, जिसे मानव α-एमाइलेज़ नहीं पचा सकता?",
+      "oe": [
+        "Glycogen",
+        "Amylose",
+        "Amylopectin",
+        "Cellulose"
+      ],
+      "oh": [
+        "ग्लाइकोजन",
+        "एमाइलोज",
+        "एमाइलोपेक्टिन",
+        "सेल्यूलोज"
+      ],
+      "a": 3,
+      "ee": "Cellulose has β-(1→4) linkages forming rigid microfibrils in plant cell walls; starch (amylose/amylopectin) and glycogen use α-(1→4) and α-(1→6) linkages.",
+      "eh": "सेल्यूलोज में β-(1→4) बंध होते हैं जो पादप कोशिका भित्ति बनाते हैं, जबकि स्टार्च (एमाइलोज/एमाइलोपेक्टिन) में α-बंध होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which two sulphur-containing amino acids are essential for forming covalent disulphide bridges (-S-S-) that stabilize tertiary protein structures and gluten elasticity in wheat?",
+      "qh": "कौन से दो सल्फर-युक्त अमीनो अम्ल प्रोटीन की तृतीयक संरचना और गेहूँ के ग्लूटेन लचीलेपन को स्थिर करने वाले डाइसल्फाइड बंध (-S-S-) हेतु महत्वपूर्ण हैं?",
+      "oe": [
+        "Cysteine and Methionine",
+        "Lysine and Arginine",
+        "Proline and Glycine",
+        "Serine and Threonine"
+      ],
+      "oh": [
+        "सिस्टीन एवं मेथियोनीन",
+        "लाइसिन एवं आर्जिनिन",
+        "प्रोलीन एवं ग्लाइसिन",
+        "सीरीन एवं थ्रियोनीन"
+      ],
+      "a": 0,
+      "ee": "Cysteine (thiol -SH group forms disulphide S-S bonds) and Methionine (thioether) are the two S-containing proteinogenic amino acids.",
+      "eh": "सिस्टीन (-SH समूह द्वारा डाइसल्फाइड बंध) और मेथियोनीन दो सल्फर-युक्त अमीनो अम्ल हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "During severe drought and salinity stress, crop plants actively accumulate which compatible osmolyte amino acid in their cytosol to maintain cell turgor and protect enzymes?",
+      "qh": "गंभीर सूखा और लवणता तनाव के दौरान फसली पौधे कोशिका स्फीति बनाए रखने व एंजाइमों की रक्षा हेतु कोशिकाद्रव्य में कौन सा परासरणी अमीनो अम्ल संचित करते हैं?",
+      "oe": [
+        "Alanine",
+        "Proline",
+        "Leucine",
+        "Histidine"
+      ],
+      "oh": [
+        "एलनिन",
+        "प्रोलीन",
+        "ल्यूसीन",
+        "हिस्टिडीन"
+      ],
+      "a": 1,
+      "ee": "Free Proline (along with glycine betaine and mannitol) accumulates 10–100 fold under drought/salt stress as a non-toxic osmoprotectant and ROS scavenger.",
+      "eh": "सूखा व लवणता तनाव में पौधे कोशिकाद्रव्य में मुक्त प्रोलीन (और ग्लाइसिन बीटेन) संचित कर परासरणी समायोजन करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the Biochemical Oxygen Demand and lipid chemistry of edible oils, the 'Iodine Value' (grams of I2 absorbed per 100 g oil) specifically measures the degree of:",
+      "qh": "खाद्य तेलों के जैव-रसायन में 'आयोडीन मान' (प्रति 100 ग्राम तेल द्वारा अवशोषित आयोडीन के ग्राम) विशेष रूप से किसकी कोटि को मापता है?",
+      "oe": [
+        "Average molecular weight",
+        "Free fatty acid rancidity",
+        "Fatty acid unsaturation",
+        "Peroxide oxidation level"
+      ],
+      "oh": [
+        "औसत आणविक भार",
+        "मुक्त वसीय अम्ल विकृतगंधिता",
+        "वसीय अम्ल असंतृप्तता",
+        "परॉक्साइड ऑक्सीकरण स्तर"
+      ],
+      "a": 2,
+      "ee": "Iodine Value measures the number of C=C double bonds (unsaturation); Saponification value reflects average chain length (inversely proportional to MW); Acid value measures free fatty acids.",
+      "eh": "आयोडीन मान तेल में असंतृप्त द्वि-बंधों (Unsaturation) की संख्या मापता है; सैपोनिफिकेशन मान औसत श्रृंखला लंबाई दर्शाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which fat-soluble vitamin serves as a powerful lipid-phase antioxidant protecting plant chloroplast membranes and vegetable oils (wheat germ, sunflower) from lipid peroxidation?",
+      "qh": "कौन सा वसा-घुलनशील विटामिन पादप हरितलवक झिल्लियों और वनस्पति तेलों को लिपिड परऑक्सीडेशन से बचाने वाले शक्तिशाली एंटीऑक्सीडेंट का कार्य करता है?",
+      "oe": [
+        "Vitamin A (Retinol)",
+        "Vitamin K (Phylloquinone)",
+        "Vitamin D (Calciferol)",
+        "Vitamin E (Tocopherol)"
+      ],
+      "oh": [
+        "विटामिन A (रेटिनॉल)",
+        "विटामिन K (फाइलोक्विनोन)",
+        "विटामिन D (कैल्सीफेरॉल)",
+        "विटामिन E (टोकोफेरॉल)"
+      ],
+      "a": 3,
+      "ee": "Alpha-tocopherol (Vitamin E) quenches singlet oxygen and lipid peroxyl radicals in thylakoid membranes and edible seed oils.",
+      "eh": "विटामिन E (अल्फा-टोकोफेरॉल) थायलाकोइड झिल्लियों व खाद्य तेलों में लिपिड परऑक्सीडेशन रोकने वाला प्रमुख एंटीऑक्सीडेंट है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which water-soluble vitamin functions as the precursor of NAD+ and NADP+, the two central electron-carrying coenzymes in glycolysis, Krebs cycle, and photosynthesis?",
+      "qh": "कौन सा जल-घुलनशील विटामिन ग्लाइकोलिसिस, क्रेब्स चक्र और प्रकाश संश्लेषण के प्रमुख इलेक्ट्रॉन-वाहक सह-एंजाइम NAD+ और NADP+ का पूर्ववर्ती है?",
+      "oe": [
+        "Niacin (Vitamin B3)",
+        "Thiamine (Vitamin B1)",
+        "Riboflavin (Vitamin B2)",
+        "Pyridoxine (Vitamin B6)"
+      ],
+      "oh": [
+        "नियासिन (विटामिन B3)",
+        "थायमीन (विटामिन B1)",
+        "राइबोफ्लेविन (विटामिन B2)",
+        "पाइरिडॉक्सिन (विटामिन B6)"
+      ],
+      "a": 0,
+      "ee": "Vitamin coenzymes: B1 (Thiamine) -> TPP; B2 (Riboflavin) -> FAD/FMN; B3 (Niacin) -> NAD+/NADP+; B5 (Pantothenic acid) -> Coenzyme A.",
+      "eh": "नियासिन (B3) से NAD+/NADP+, राइबोफ्लेविन (B2) से FAD/FMN, थायमीन (B1) से TPP और B5 से कोएंजाइम-A बनता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the biological assimilation of soil nitrate (NO3-) into amino acids inside plant cells, the FIRST cytosolic enzyme Nitrate Reductase requires which essential micronutrient cofactor?",
+      "qh": "पादप कोशिकाओं में मृदा नाइट्रेट (NO3-) के अमीनो अम्लों में स्वांगीकरण हेतु प्रथम कोशिकाद्रव्यी एंजाइम नाइट्रेट रिडक्टेज़ को किस सूक्ष्म तत्व की आवश्यकता होती है?",
+      "oe": [
+        "Boron",
+        "Molybdenum",
+        "Copper",
+        "Chlorine"
+      ],
+      "oh": [
+        "बोरॉन",
+        "मोलिब्डेनम",
+        "ताँबा (कॉपर)",
+        "क्लोरीन"
+      ],
+      "a": 1,
+      "ee": "Nitrate reductase (cytosol, NO3- -> NO2-) requires Molybdenum (Mo) + NADH; Nitrite reductase (plastid/chloroplast, NO2- -> NH4+) requires Fe-S + ferredoxin.",
+      "eh": "नाइट्रेट रिडक्टेज़ (NO3- -> NO2-) हेतु मोलिब्डेनम तथा नाइट्राइट रिडक्टेज़ (NO2- -> NH4+) हेतु आयरन-सल्फर आवश्यक होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "After nitrate is reduced to ammonium (NH4+) in chloroplasts, the primary enzymatic pathway assimilating NH4+ into glutamine and glutamate in plants is the:",
+      "qh": "हरितलवक में नाइट्रेट के अमोनियम (NH4+) में अपचयन के बाद पौधों में NH4+ को ग्लूटामीन व ग्लूटामेट में स्वांगीकृत करने वाला प्राथमिक एंजाइमी पथ कौन सा है?",
+      "oe": [
+        "Cori lactate cycle",
+        "Urea ornithine cycle",
+        "GS-GOGAT cycle",
+        "Shikimate pathway"
+      ],
+      "oh": [
+        "कोरी लैक्टेट चक्र",
+        "यूरिया ऑर्निथिन चक्र",
+        "GS-GOGAT चक्र",
+        "शिकिमेट पथ"
+      ],
+      "a": 2,
+      "ee": "Glutamine Synthetase (GS) + Glutamate Synthase (GOGAT) is the primary high-affinity pathway for NH4+ assimilation in higher plants (using ATP and reduced ferredoxin/NADH).",
+      "eh": "ग्लूटामीन सिंथेज़ (GS) एवं ग्लूटामेट सिंथेज़ (GOGAT) चक्र उच्च पादपों में अमोनियम स्वांगीकरण का मुख्य पथ है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the total energy balance of complete aerobic oxidation of 1 molecule of Glucose via glycolysis, pyruvate oxidation, Krebs cycle, and ETC (malate-aspartate shuttle), total ATP produced is:",
+      "qh": "ग्लाइकोलिसिस, पायरुवेट ऑक्सीकरण, क्रेब्स चक्र और ETC (मैलेट-एस्पार्टेट शटल) द्वारा 1 ग्लूकोज अणु के पूर्ण वायवीय ऑक्सीकरण से कुल कितने ATP बनते हैं?",
+      "oe": [
+        "2 to 4 ATP",
+        "12 to 14 ATP",
+        "20 to 24 ATP",
+        "36 to 38 ATP"
+      ],
+      "oh": [
+        "2 से 4 ATP",
+        "12 से 14 ATP",
+        "20 से 24 ATP",
+        "36 से 38 ATP"
+      ],
+      "a": 3,
+      "ee": "Classical stoichiometry yields 36–38 ATP (modern P/O ratios give ~30–32 ATP) per glucose molecule under aerobic respiration, compared to only 2 net ATP in anaerobic glycolysis.",
+      "eh": "1 ग्लूकोज के पूर्ण वायवीय श्वसन से पारंपरिक गणना में 36–38 ATP (आधुनिक P/O मान से 30–32 ATP) तथा अवायवीय में केवल 2 ATP बनते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which enzyme in plants is the most abundant protein on Earth, comprising up to 50% of total soluble leaf protein, and exhibits dual carboxylase and oxygenase activities?",
+      "qh": "पौधों में पाया जाने वाला कौन सा एंजाइम पृथ्वी पर सर्वाधिक प्रचुर प्रोटीन है (कुल घुलनशील पर्ण प्रोटीन का ~50%) और द्वि-कार्बोक्सिलेज़ व ऑक्सीजनेज़ क्रिया दर्शाता है?",
+      "oe": [
+        "RuBisCO",
+        "PEP carboxylase",
+        "ATP synthase",
+        "Nitrogenase"
+      ],
+      "oh": [
+        "रुबिस्को",
+        "PEP कार्बोक्सिलेज़",
+        "ATP सिंथेज़",
+        "नाइट्रोजनेज"
+      ],
+      "a": 0,
+      "ee": "Ribulose-1,5-bisphosphate carboxylase/oxygenase (RuBisCO, 16 subunits: 8 large chloroplast-encoded + 8 small nuclear-encoded) catalyzes both C3 fixation and C2 photorespiration.",
+      "eh": "रुबिस्को (RuBisCO) पृथ्वी पर सर्वाधिक प्रचुर प्रोटीन है जो CO2 स्थिरीकरण और O2 के साथ प्रकाश-श्वसन दोनों उत्प्रेरित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In C4 plants like maize, the initial CO2 fixation into 4-carbon Oxaloacetic Acid (OAA) by PEP carboxylase occurs in mesophyll cells, while the Calvin cycle occurs in:",
+      "qh": "मक्का जैसे C4 पादपों में PEP कार्बोक्सिलेज़ द्वारा OAA निर्माण मीसोफिल कोशिकाओं में होता है, जबकि कैल्विन चक्र कहाँ संचालित होता है?",
+      "oe": [
+        "Epidermal guard cells",
+        "Bundle sheath cells",
+        "Spongy parenchyma",
+        "Phloem companion cells"
+      ],
+      "oh": [
+        "अधिचर्म द्वार कोशिकाओं में",
+        "बंडल शीथ कोशिकाओं में",
+        "स्पंजी मृदूतक में",
+        "फ्लोएम सहचर कोशिकाओं में"
+      ],
+      "a": 1,
+      "ee": "C4 Kranz anatomy separates carbon fixation spatially: Mesophyll cells (PEPcase, no RuBisCO) -> 4C malate/aspartate -> Bundle sheath cells (decarboxylation + RuBisCO/Calvin cycle).",
+      "eh": "C4 पादपों की क्रैंज शारीरिकी में प्राथमिक स्थिरीकरण मीसोफिल में तथा कैल्विन चक्र (रुबिस्को) बंडल शीथ कोशिकाओं में होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which specific wavelength band of solar radiation (in nanometres) is defined as Photosynthetically Active Radiation (PAR) utilized by plant chlorophylls?",
+      "qh": "सौर विकिरण की कौन सी विशिष्ट तरंगदैर्ध्य सीमा (नैनोमीटर में) प्रकाश संश्लेषी सक्रिय विकिरण (PAR) कहलाती है जिसका उपयोग क्लोरोफिल करते हैं?",
+      "oe": [
+        "700 to 1100 nm",
+        "200 to 400 nm",
+        "400 to 700 nm",
+        "300 to 500 nm"
+      ],
+      "oh": [
+        "700 से 1100 nm",
+        "200 से 400 nm",
+        "400 से 700 nm",
+        "300 से 500 nm"
+      ],
+      "a": 2,
+      "ee": "PAR spans 400–700 nm (visible spectrum, ~45–50% of total incoming solar radiation), with chlorophyll absorption peaks in blue (~430–450 nm) and red (~650–680 nm).",
+      "eh": "प्रकाश संश्लेषी सक्रिय विकिरण (PAR) की सीमा 400 से 700 नैनोमीटर होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which plant secondary metabolite class, derived from the shikimate/phenylpropanoid pathway, provides structural rigidity to xylem vessels and waterproofs secondary cell walls?",
+      "qh": "शिकिमेट/फेनिलप्रोपेनॉइड पथ से बना कौन सा द्वितीयक उपापचयज वर्ग जाइलम वाहिकाओं को यांत्रिक कठोरता और द्वितीयक कोशिका भित्ति को जलरोधी बनाता है?",
+      "oe": [
+        "Saponin glycosides",
+        "Alkaloid bases",
+        "Essential terpenes",
+        "Lignin polymers"
+      ],
+      "oh": [
+        "सैपोनिन ग्लाइकोसाइड",
+        "एल्कलॉइड क्षार",
+        "वाष्पशील टर्पीन",
+        "लिग्निन बहुलक"
+      ],
+      "a": 3,
+      "ee": "Lignin (polymer of monolignols: p-coumaryl, coniferyl, sinapyl alcohols) strengthens xylem against negative transpirational tension and resists microbial decay.",
+      "eh": "लिग्निन बहुलक जाइलम वाहिकाओं व द्वितीयक भित्ति को कठोरता और जलरोधकता प्रदान करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In cellular bioenergetics, the standard free energy change (ΔG°') released upon hydrolysis of the terminal phosphoanhydride bond of ATP to ADP + Pi is approximately:",
+      "qh": "कोशिकीय जैव-ऊर्जाविज्ञान में ATP के अंतिम फॉस्फोएनहाइड्राइड बंध के जल-अपघटन (ATP → ADP + Pi) से मुक्त होने वाली मानक मुक्त ऊर्जा (ΔG°') लगभग कितनी होती है?",
+      "oe": [
+        "-7.3 kcal/mol",
+        "-1.5 kcal/mol",
+        "-18.5 kcal/mol",
+        "+7.3 kcal/mol"
+      ],
+      "oh": [
+        "-7.3 किलोकैलोरी/मोल",
+        "-1.5 किलोकैलोरी/मोल",
+        "-18.5 किलोकैलोरी/मोल",
+        "+7.3 किलोकैलोरी/मोल"
+      ],
+      "a": 0,
+      "ee": "Hydrolysis of ATP to ADP + Pi releases ΔG°' = −7.3 kcal/mol (−30.5 kJ/mol), powering endergonic cellular work.",
+      "eh": "ATP के ADP + Pi में जल-अपघटन से लगभग −7.3 किलोकैलोरी/मोल (−30.5 kJ/mol) मानक मुक्त ऊर्जा निकलती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which physiological index is calculated as the ratio of total leaf area of a crop canopy to the ground land area it occupies (dimensionless)?",
+      "qh": "कौन सा कायिकीय सूचकांक फसल छत्र के कुल पर्ण क्षेत्रफल और उसके द्वारा घेरे गए भूमि क्षेत्रफल के अनुपात (विमाहीन) के रूप में निकाला जाता है?",
+      "oe": [
+        "Leaf Area Ratio",
+        "Leaf Area Index",
+        "Specific Leaf Weight",
+        "Harvest Index"
+      ],
+      "oh": [
+        "पर्ण क्षेत्र अनुपात (LAR)",
+        "पर्ण क्षेत्र सूचकांक (LAI)",
+        "विशिष्ट पर्ण भार (SLW)",
+        "कटाई सूचकांक (HI)"
+      ],
+      "a": 1,
+      "ee": "Leaf Area Index (Watson, 1947) = Total Leaf Area / Ground Area. Optimal LAI for maximum dry matter production is ~4–5 for cereals.",
+      "eh": "पर्ण क्षेत्र सूचकांक (वाटसन, 1947) = कुल पर्ण क्षेत्र / भूमि क्षेत्रफल; अनाज फसलों हेतु आदर्श LAI 4–5 होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "When plants are exposed to sudden high-temperature heat stress, which conserved protective proteins are rapidly synthesized to act as molecular chaperones preventing protein denaturation?",
+      "qh": "अचानक उच्च तापमान (ऊष्मा तनाव) के संपर्क में आने पर पौधे प्रोटीन विकृतीकरण रोकने हेतु आणविक चैपरोन के रूप में किन संरक्षित प्रोटीनों का तीव्र संश्लेषण करते हैं?",
+      "oe": [
+        "Antifreeze Glycoproteins",
+        "Late Embryogenesis Proteins",
+        "Heat Shock Proteins",
+        "Pathogenesis Proteins"
+      ],
+      "oh": [
+        "एंटीफ्रीज ग्लाइकोप्रोटीन",
+        "लेट एम्ब्रियोजेनेसिस प्रोटीन",
+        "हीट शॉक प्रोटीन",
+        "रोगजनन प्रोटीन"
+      ],
+      "a": 2,
+      "ee": "Heat Shock Proteins (HSP70, HSP90, small HSPs) refold denatured proteins under thermal stress; LEA proteins mainly protect cells during seed desiccation/drought.",
+      "eh": "हीट शॉक प्रोटीन (HSPs) आणविक चैपरोन के रूप में उच्च तापमान पर प्रोटीन की संरचना को विकृत होने से बचाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which biochemical reagent is universally used in qualitative laboratory testing to detect the presence of REDUCING sugars (glucose, fructose, maltose) via a brick-red Cu2O precipitate?",
+      "qh": "अपचायक शर्कराओं (ग्लूकोज, फ्रक्टोज, माल्टोज) की गुणात्मक जांच में ईंट-जैसा लाल Cu2O अवक्षेप बनाने हेतु कौन सा अभिकर्मक प्रयुक्त होता है?",
+      "oe": [
+        "Sudan III dye",
+        "Biuret reagent",
+        "Ninhydrin reagent",
+        "Benedict's reagent"
+      ],
+      "oh": [
+        "सूडान III रंजक",
+        "बाययूरेट अभिकर्मक",
+        "निनहाइड्रिन अभिकर्मक",
+        "बेनेडिक्ट अभिकर्मक"
+      ],
+      "a": 3,
+      "ee": "Benedict's/Fehling's test detects reducing sugars; Biuret detects peptide bonds/proteins; Ninhydrin detects free amino acids; Sudan III detects lipids.",
+      "eh": "बेनेडिक्ट/फेहलिंग परीक्षण अपचायक शर्करा, बाययूरेट प्रोटीन, निनहाइड्रिन अमीनो अम्ल और सूडान III वसा की पहचान करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which plant organ exhibits 'negative geotropism' and 'positive phototropism', mediated by lateral redistribution of auxin toward the shaded side (Cholodny-Went hypothesis)?",
+      "qh": "पौधे का कौन सा अंग 'ऋणात्मक गुरुत्वानुवर्तन' और 'धनात्मक प्रकाशानुवर्तन' दर्शाता है, जो कोलोडनी-वेंट परिकल्पना के अनुसार छायांकित भाग में ऑक्सिन संचयन से होता है?",
+      "oe": [
+        "Growing shoot coleoptile",
+        "Primary tap root",
+        "Underground rhizome",
+        "Lateral root cap"
+      ],
+      "oh": [
+        "बढ़ता प्ररोह प्रांकुरचोल",
+        "प्राथमिक मूसला जड़",
+        "भूमिगत प्रकंद",
+        "पार्श्व जड़ टोपी"
+      ],
+      "a": 0,
+      "ee": "Higher auxin on the shaded side of the shoot stimulates faster cell elongation, bending the shoot toward light; in roots, high auxin inhibits elongation (positive geotropism).",
+      "eh": "प्ररोह की छायांकित ओर अधिक ऑक्सिन कोशिका वृद्धि तेज कर इसे प्रकाश की ओर मोड़ता है (धनात्मक प्रकाशानुवर्तन)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the enzymatic browning of cut apples, potatoes, and brinjal exposed to air, phenolic substrates are oxidized to brown melanins (quinones) by:",
+      "qh": "हवा के संपर्क में आने पर कटे सेब, आलू और बैंगन के भूरे पड़ने (एंजाइमी ब्राउनिंग) में फिनोलिक यौगिकों का ऑक्सीकरण किस एंजाइम से होता है?",
+      "oe": [
+        "Pectin methylesterase",
+        "Polyphenol oxidase",
+        "Lipoxygenase enzyme",
+        "Catalase enzyme"
+      ],
+      "oh": [
+        "पेक्टिन मेथिलएस्टरेज़",
+        "पॉलीफिनॉल ऑक्सीडेज़",
+        "लिपोऑक्सीजनेज एंजाइम",
+        "कैटालेज़ एंजाइम"
+      ],
+      "a": 1,
+      "ee": "Polyphenol Oxidase (PPO, a copper-containing enzyme) oxidizes o-diphenols to o-quinones which polymerize into brown melanins; prevented by blanching, citric/ascorbic acid, or SO2.",
+      "eh": "पॉलीफिनॉल ऑक्सीडेज़ (PPO, ताँबा-युक्त एंजाइम) हवा की उपस्थिति में फिनोल को भूरे रंग के मेलानिन में बदलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In seed physiology, 'Orthodox' seeds differ from 'Recalcitrant' seeds (like mango, litchi, cocoa, jackfruit) because orthodox seeds can survive:",
+      "qh": "बीज कार्यिकी में 'ऑर्थोडॉक्स' बीज 'रिकैल्सिट्रेंट' बीजों (आम, लीची, कोको, कटहल) से भिन्न होते हैं क्योंकि ऑर्थोडॉक्स बीज किसे सहन कर सकते हैं?",
+      "oe": [
+        "High 45 percent moisture",
+        "Continuous flooding only",
+        "Desiccation and freezing",
+        "Complete lack of dormancy"
+      ],
+      "oh": [
+        "उच्च 45 प्रतिशत नमी",
+        "केवल निरंतर जलभराव",
+        "शुष्कता एवं हिमीकरण",
+        "सुषुप्तावस्था का अभाव"
+      ],
+      "a": 2,
+      "ee": "Orthodox seeds (cereals, pulses) tolerate drying down to 5–7% moisture and −20°C storage; Recalcitrant seeds (mango, litchi, rubber, citrus) die if dried below 20–30% moisture or frozen.",
+      "eh": "ऑर्थोडॉक्स बीज 5–7% नमी तक सुखाने व −20°C भंडारण को सहन कर लेते हैं, जबकि रिकैल्सिट्रेंट बीज सुखाने पर नष्ट हो जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which hormone-signalling receptor protein complex degrades DELLA growth-repressor proteins via the ubiquitin-26S proteasome pathway to trigger stem elongation?",
+      "qh": "कौन सा हार्मोन-संकेत संकुल यूबिक्विटिन-26S प्रोटियासोम पथ द्वारा DELLA वृद्धि-दमनकारी प्रोटीन को विघटित कर तने की लंबाई वृद्धि प्रेरित करता है?",
+      "oe": [
+        "Auxin-PIN1 complex",
+        "ABA-PYR/PYL complex",
+        "Ethylene-CTR1 complex",
+        "Gibberellin-GID1 complex"
+      ],
+      "oh": [
+        "ऑक्सिन-PIN1 संकुल",
+        "ABA-PYR/PYL संकुल",
+        "एथिलीन-CTR1 संकुल",
+        "जिबरेलिन-GID1 संकुल"
+      ],
+      "a": 3,
+      "ee": "Gibberellin binds nuclear receptor GID1, recruiting the SCF^SLY1 ubiquitin ligase to degrade DELLA repressors (note: wheat Rht1/Rht2 Green Revolution genes encode GA-insensitive DELLA mutants).",
+      "eh": "जिबरेलिन GID1 ग्राही से जुड़कर DELLA दमनकारी प्रोटीन को नष्ट करता है; हरित क्रांति के Rht1/Rht2 गेहूँ जीन GA-असंवेदनशील DELLA हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which physiological measurement using a Scholander Pressure Chamber directly determines the internal water status of a crop plant in the field?",
+      "qh": "खेत में स्कॉलैंडर प्रेशर चैंबर उपकरण से सीधे फसल की आंतरिक जल स्थिति का कौन सा कायिकीय मापदंड ज्ञात किया जाता है?",
+      "oe": [
+        "Leaf water potential",
+        "Stomatal conductance",
+        "Canopy chlorophyll",
+        "Root respiration rate"
+      ],
+      "oh": [
+        "पर्ण जल विभव",
+        "रंध्र चालकता",
+        "छत्र क्लोरोफिल",
+        "जड़ श्वसन दर"
+      ],
+      "a": 0,
+      "ee": "The Scholander Pressure Bomb applies gas pressure to a cut shoot until xylem sap just appears at the cut end, directly measuring negative xylem/leaf water potential.",
+      "eh": "स्कॉलैंडर प्रेशर चैंबर कटी टहनी पर गैस दाब लगाकर सीधे जाइलम/पर्ण जल विभव (Leaf water potential) मापता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In stomatal conductance measurement, which handheld field instrument quantifies the rate of water vapour diffusion through leaf stomata (mmol/m²/s)?",
+      "qh": "पत्ती के रंध्रों से जल वाष्प विसरण की दर (रंध्र चालकता) मापने हेतु खेत में कौन सा पोर्टेबल उपकरण उपयोग किया जाता है?",
+      "oe": [
+        "Potometer",
+        "Porometer",
+        "Auxanometer",
+        "Lysimeter"
+      ],
+      "oh": [
+        "पोटोमीटर",
+        "पोरोमीटर",
+        "ऑक्सैनोमीटर",
+        "लाइसीमीटर"
+      ],
+      "a": 1,
+      "ee": "Porometer measures stomatal conductance/aperture; Ganong's Potometer measures rate of water uptake/transpiration; Auxanometer measures linear plant growth; Lysimeter measures field ET.",
+      "eh": "पोरोमीटर रंध्र चालकता, पोटोमीटर जल अवशोषण दर, ऑक्सैनोमीटर पादप वृद्धि और लाइसीमीटर खेत का ET मापता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which unsaturated 18-carbon essential fatty acid with THREE double bonds (omega-3) is abundantly found in linseed (flaxseed) oil?",
+      "qh": "अलसी (फ्लैक्ससीड) के तेल में प्रचुर मात्रा में पाया जाने वाला तीन द्वि-बंधों वाला 18-कार्बन आवश्यक ओमेगा-3 वसीय अम्ल कौन सा है?",
+      "oe": [
+        "Stearic fatty acid",
+        "Oleic fatty acid",
+        "Alpha-linolenic acid",
+        "Lauric fatty acid"
+      ],
+      "oh": [
+        "स्टीयरिक वसीय अम्ल",
+        "ओलिक वसीय अम्ल",
+        "अल्फा-लिनोलेनिक अम्ल",
+        "लॉरिक वसीय अम्ल"
+      ],
+      "a": 2,
+      "ee": "Linseed oil contains ~50–55% alpha-linolenic acid (18:3, omega-3); Oleic acid is 18:1 (olive/groundnut); Linoleic acid is 18:2 (sunflower/safflower).",
+      "eh": "अलसी के तेल में 50–55% अल्फा-लिनोलेनिक अम्ल (18:3, ओमेगा-3) होता है; ओलिक (18:1) व लिनोलिक (18:2) अम्ल हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the biological nitrogen fixation reaction catalyzed by Nitrogenase (N2 + 8H+ + 8e- + 16 ATP → 2NH3 + H2 + 16 ADP + 16 Pi), how many ATP molecules are hydrolyzed per molecule of NH3 formed?",
+      "qh": "नाइट्रोजनेज द्वारा उत्प्रेरित जैविक नाइट्रोजन स्थिरीकरण अभिक्रिया (N2 → 2NH3) में प्रति अणु NH3 निर्माण हेतु कितने ATP अणु खर्च होते हैं?",
+      "oe": [
+        "2 ATP",
+        "16 ATP",
+        "4 ATP",
+        "8 ATP"
+      ],
+      "oh": [
+        "2 ATP",
+        "16 ATP",
+        "4 ATP",
+        "8 ATP"
+      ],
+      "a": 3,
+      "ee": "Fixing 1 molecule of N2 produces 2 molecules of NH3 at the expense of 16 ATP; therefore, per molecule of NH3 formed, 16 / 2 = 8 ATP are required.",
+      "eh": "1 अणु N2 से 2 अणु NH3 बनाने में कुल 16 ATP लगते हैं, अतः प्रति अणु NH3 के लिए 8 ATP खर्च होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which nucleic acid base is present exclusively in RNA molecules in place of the Thymine (5-methyluracil) found in DNA?",
+      "qh": "DNA में पाए जाने वाले थायमीन (5-मेथिलयूरेसिल) के स्थान पर केवल RNA अणुओं में कौन सा पाइरीमिडीन क्षार उपस्थित होता है?",
+      "oe": [
+        "Uracil",
+        "Cytosine",
+        "Guanine",
+        "Adenine"
+      ],
+      "oh": [
+        "यूरेसिल",
+        "साइटोसिन",
+        "ग्वानीन",
+        "एडेनीन"
+      ],
+      "a": 0,
+      "ee": "RNA contains Adenine, Guanine, Cytosine, and Uracil (along with ribose sugar having a 2'-OH group); DNA contains Thymine and 2'-deoxyribose.",
+      "eh": "RNA में थायमीन के स्थान पर यूरेसिल पाइरीमिडीन क्षार तथा राइबोज शर्करा उपस्थित होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which cellular antioxidant enzyme pair converts toxic superoxide radicals (O2•−) generated under drought/heat stress into harmless water and oxygen?",
+      "qh": "सूखा व ताप तनाव में उत्पन्न विषाक्त सुपरऑक्साइड मूलकों (O2•−) को हानिरहित जल और ऑक्सीजन में बदलने वाला प्रमुख कोशिकीय एंटीऑक्सीडेंट एंजाइम युग्म कौन सा है?",
+      "oe": [
+        "Amylase and Invertase",
+        "SOD and Catalase",
+        "Urease and Cellulase",
+        "Lipase and Protease"
+      ],
+      "oh": [
+        "एमाइलेज़ एवं इन्वर्टेज़",
+        "SOD एवं कैटालेज़",
+        "यूरिएज एवं सेल्यूलेज़",
+        "लाइपेज़ एवं प्रोटिएज़"
+      ],
+      "a": 1,
+      "ee": "Superoxide Dismutase (SOD) dismutates O2•− into H2O2, and Catalase (CAT) / Ascorbate Peroxidase (APX) detoxify H2O2 into H2O + O2.",
+      "eh": "सुपरऑक्साइड डिसम्यूटेज़ (SOD) सुपरऑक्साइड को H2O2 में तथा कैटालेज़/परऑक्सीडेज़ H2O2 को जल व ऑक्सीजन में बदल देते हैं।"
+    }
+  ]
+}

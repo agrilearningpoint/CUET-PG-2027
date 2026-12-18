@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 22 · Test 22B: N44 Pests of Pulses, Oilseeds & Vegetables + Management | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 22 · Test 22B: N44 Pests of Pulses, Oilseeds & Vegetables + Management", "nA": 20, "nB": 0, "dur": 1200, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "Gram pod borer (Helicoverpa armigera) is the key pest of chickpea and pigeonpea; what is the recommended field dose of HaNPV for its microbial management?", "qh": "चना फली छेदक (Helicoverpa armigera) चना व अरहर का प्रमुख कीट है; इसके सूक्ष्मजैविक प्रबंधन हेतु HaNPV की अनुशंसित मात्रा प्रति हेक्टेयर कितनी है?", "oe": ["250 LE per hectare", "50 LE per hectare", "1000 LE per hectare", "25 LE per hectare"], "oh": ["250 LE प्रति हेक्टेयर", "50 LE प्रति हेक्टेयर", "1000 LE प्रति हेक्टेयर", "25 LE प्रति हेक्टेयर"], "a": 0, "ee": "Spraying HaNPV @ 250 LE/ha (1.5 × 10¹² POBs) during evening hours with UV protectant (Robin blue/jaggery) effectively controls young Helicoverpa larvae.", "eh": "सायं काल UV-रक्षक (गुड़/नील) के साथ 250 LE/हेक्टेयर HaNPV का छिड़काव चना फली छेदक के छोटे लार्वा को प्रभावी ढंग से नियंत्रित करता है।"}, {"s": "A", "qe": "Which concealed pod pest of pigeonpea belongs to order Diptera (Agromyzidae), where maggots feed inside developing seeds without external symptoms until a pin-hole exit appears?", "qh": "अरहर का कौन सा छिपा हुआ फली कीट डिप्टेरा (एग्रोमाइजिडी) गण का है, जिसका मैगट बिना बाहरी लक्षण के बीज खाता है और अंत में पिन-जैसा छेद दिखता है?", "oe": ["Gram pod borer", "Pigeonpea pod fly", "Tur plume moth", "Spotted pod borer"], "oh": ["चना फली छेदक", "अरहर फली मक्खी", "तूर प्लूम मॉथ", "चित्तीदार फली छेदक"], "a": 1, "ee": "Pigeonpea pod fly (Melanagromyza obtusa) lays eggs inside tender pod walls; maggots mine seeds internally and pupate inside, leaving tiny exit holes.", "eh": "अरहर फली मक्खी (Melanagromyza obtusa) फली के भीतर अंडे देती है; मैगट बीज खोखला कर पिन-जैसे छेद से बाहर निकलते हैं।"}, {"s": "A", "qe": "Mustard sawfly (Athalia lugens proxima) is a destructive seedling pest of rapeseed-mustard; which unusual combination of order and larval behavior distinguishes it?", "qh": "सरसों की आरा मक्खी (Athalia lugens proxima) सरसों का घातक पौध कीट है; किस गण व लार्वा व्यवहार से इसकी विशिष्ट पहचान होती है?", "oe": ["Lepidoptera; webs leaves with silk", "Coleoptera; jumps when disturbed", "Hymenoptera; feigns death when touched", "Diptera; mines inside leaf petioles"], "oh": ["लेपिडोप्टेरा; रेशम से पत्तियाँ बुनता है", "कोलिऑप्टेरा; छूने पर उछलता है", "हाइमेनोप्टेरा; छूने पर मृत जैसा गिरता है", "डिप्टेरा; डंठल में सुरंग बनाता है"], "a": 2, "ee": "Mustard sawfly belongs to Hymenoptera (Tenthredinidae); its greenish-black larva has 8 pairs of abdominal prolegs (no crochets) and curls up feigning death when disturbed.", "eh": "सरसों की आरा मक्खी हाइमेनोप्टेरा गण की है; इसके लार्वा में 8 जोड़ी प्रोलेग होते हैं और छूने पर यह मृत होने का नाटक कर गिर जाता है।"}, {"s": "A", "qe": "Which single cultural practice in North India is most effective in escaping severe mustard aphid (Lipaphis erysimi) outbreaks during cloudy winter weather?", "qh": "उत्तर भारत में बादल भरे शीत मौसम के दौरान सरसों माहूँ (Lipaphis erysimi) के गंभीर प्रकोप से बचने हेतु सबसे प्रभावी शस्य उपाय कौन सा है?", "oe": ["Late sowing in December", "Intercropping with potato", "Heavy urea top-dressing", "Timely early sowing by mid-October"], "oh": ["दिसंबर में पछेती बुवाई", "आलू के साथ अंतरफसल", "अधिक यूरिया टॉप-ड्रेसिंग", "मध्य अक्टूबर तक अगेती बुवाई"], "a": 3, "ee": "Sowing mustard before 15–20 October ensures the crop completes flowering and pod formation before the peak aphid population builds up in January–February.", "eh": "15–20 अक्टूबर तक सरसों की समय पर अगेती बुवाई करने से जनवरी–फरवरी के माहूँ प्रकोप से पहले ही फली बन जाती है।"}, {"s": "A", "qe": "White grub (Holotrichia consanguinea) causes wilting of groundnut and bajra plants in patches; what is the most targeted community-level management strategy against its adults?", "qh": "सफेद लट (Holotrichia consanguinea) मूंगफली व बाजरा के पौधों को टुकड़ों में सुखा देती है; इसके वयस्क भृंगों के विरुद्ध सबसे लक्षित सामुदायिक उपाय क्या है?", "oe": ["Spraying host trees after first monsoon", "Foliar spray on standing crop", "Flooding sandy soils in May", "Clipping leaf tips at sowing"], "oh": ["पहली मानसून वर्षा पर पोषी पेड़ों पर छिड़काव", "खड़ी फसल पर पर्णीय छिड़काव", "मई में रेतीली मिट्टी में जलभराव", "बुवाई पर पत्तियों के सिरे काटना"], "a": 0, "ee": "Adult chafer beetles emerge en masse from soil immediately after the first monsoon shower and congregate at dusk on neem, ber, and babul trees—spraying/shaking these trees breaks the cycle.", "eh": "पहली मानसून वर्षा के बाद वयस्क भृंग नीम, बेर व बबूल के पेड़ों पर एकत्र होते हैं; इन पेड़ों पर छिड़काव या भृंग इकट्ठा करना सर्वोत्तम उपाय है।"}, {"s": "A", "qe": "Diamondback moth (Plutella xylostella), a notorious insecticide-resistant pest of cabbage and cauliflower, is effectively managed by an IIHR-developed trap cropping system using:", "qh": "पत्तागोभी व फूलगोभी के कीटनाशी-प्रतिरोधी कीट डायमंडबैक मॉथ (Plutella xylostella) के नियंत्रण हेतु IIHR द्वारा विकसित ट्रैप फसल प्रणाली में किसका उपयोग होता है?", "oe": ["Marigold (1:16 rows)", "Indian mustard (2:25 rows)", "Castor (1:10 rows)", "Okra (2:20 rows)"], "oh": ["गेंदा (1:16 कतारें)", "भारतीय सरसों (2:25 कतारें)", "अरंडी (1:10 कतारें)", "भिंडी (2:20 कतारें)"], "a": 1, "ee": "Planting 2 rows of bold-seeded Indian mustard (one sown 15 days before, one 25 days after cabbage planting) for every 25 rows of cabbage traps >80% of DBM larvae.", "eh": "पत्तागोभी की प्रत्येक 25 कतारों पर 2 कतार भारतीय सरसों (ट्रैप फसल) लगाने से 80% से अधिक डायमंडबैक मॉथ आकर्षित होकर नष्ट हो जाते हैं।"}, {"s": "A", "qe": "Brinjal shoot and fruit borer (Leucinodes orbonalis, Crambidae) causes 40–60% yield loss; which integrated practice forms the foundation of its IPM?", "qh": "बैंगन का तना एवं फल छेदक (Leucinodes orbonalis) 40–60% उपज हानि करता है; इसके IPM की आधारशिला कौन सा एकीकृत उपाय है?", "oe": ["Mustard trap crop plus neem cake", "Deep flooding plus sulfur dusting", "Clipped withered shoots plus leucilure", "Early sowing plus clipping tips"], "oh": ["सरसों ट्रैप फसल व नीम खली", "गहरा जलभराव व गंधक बुरकाव", "प्ररोह कटाई व ल्यूसील्योर ट्रैप", "अगेती बुवाई व सिरे काटना"], "a": 2, "ee": "Weekly mechanical clipping and destruction of drooping shoots/bored fruits combined with sex pheromone traps (leucilure @ 100/ha for mass trapping) sharply curbs L. orbonalis.", "eh": "साप्ताहिक रूप से मुरझाए तने व छेद वाले फल नष्ट करना तथा ल्यूसील्योर फेरोमोन ट्रैप लगाना बैंगन छेदक प्रबंधन की नींव है।"}, {"s": "A", "qe": "Melon / cucurbit fruit fly (Bactrocera cucurbitae) is most efficiently monitored and mass-trapped using which specific male parapheromone lure?", "qh": "कद्दूवर्गीय फल मक्खी (Bactrocera cucurbitae) की निगरानी और सामूहिक ट्रैपिंग किस विशिष्ट नर पैराफेरोमोन ल्योर से की जाती है?", "oe": ["Methyl eugenol", "Helilure", "Gossyplure", "Cue-lure"], "oh": ["मिथाइल यूजीनॉल", "हेलील्योर", "गॉसीप्ल्योर", "क्यू-ल्योर"], "a": 3, "ee": "Cue-lure attracts male Bactrocera cucurbitae (melon fly); Methyl eugenol attracts male Bactrocera dorsalis (Oriental/mango fruit fly).", "eh": "क्यू-ल्योर कद्दूवर्गीय फल मक्खी (B. cucurbitae) को और मिथाइल यूजीनॉल आम फल मक्खी (B. dorsalis) के नर को आकर्षित करता है।"}, {"s": "A", "qe": "In tomato, interplanting African tall marigold (Tagetes erecta) as a trap crop (1 row marigold : 16 rows tomato, with marigold transplanted 15 days earlier) specifically targets:", "qh": "टमाटर में अफ्रीकन गेंदा (1 कतार गेंदा : 16 कतार टमाटर) को ट्रैप फसल के रूप में लगाने से विशेष रूप से किस कीट का नियंत्रण होता है?", "oe": ["Tomato fruit borer", "Tomato whitefly", "Serpentine leaf miner", "Red spider mite"], "oh": ["टमाटर फल छेदक", "टमाटर सफेद मक्खी", "सर्पेन्टाइन लीफ माइनर", "लाल मकड़ी"], "a": 0, "ee": "Srinivasan et al. (IIHR) showed synchronized flowering of African marigold attracts female Helicoverpa armigera moths to lay eggs on marigold buds instead of tomato.", "eh": "अफ्रीकन गेंदे के फूल टमाटर फल छेदक (Helicoverpa armigera) की मादाओं को अंडे देने हेतु आकर्षित करते हैं, जिससे टमाटर सुरक्षित रहता है।"}, {"s": "A", "qe": "Chilli thrips (Scirtothrips dorsalis) causes characteristic 'upward boat-shaped leaf curling' (Chilli leaf curl / Murda complex), whereas broad mite (Polyphagotarsonemus latus) causes:", "qh": "मिर्च थ्रिप्स (Scirtothrips dorsalis) पत्तियों में 'ऊपर की ओर नाव जैसा मुड़ाव' करता है, जबकि पीली मकड़ी (Polyphagotarsonemus latus) कौन सा लक्षण उत्पन्न करती है?", "oe": ["Upward leaf rolling", "Downward leaf curling", "Shot-hole leaf feeding", "White powdery blisters"], "oh": ["ऊपर की ओर पत्ती मुड़ना", "नीचे की ओर पत्ती मुड़ना", "पत्ती में गोल छेद होना", "सफेद चूर्णी फफोले"], "a": 1, "ee": "In chilli Murda complex: Thrips -> upward curling (boat-shaped) + elongated petioles; Broad/yellow mite -> downward curling (inverted boat) + bronzing.", "eh": "मिर्च में थ्रिप्स से पत्तियाँ ऊपर की ओर मुड़ती हैं, जबकि पीली मकड़ी (माइट) से पत्तियाँ नीचे की ओर मुड़ती हैं और डंठल लंबे हो जाते हैं।"}, {"s": "A", "qe": "Which pulse storage pest (Coleoptera: Bruchidae) begins infestation in the field on maturing pods and continues breeding in stored grains, leaving circular exit holes with papery caps?", "qh": "कौन सा दलहन भंडारण कीट (ब्रूकिडी) खेत में पकती फलियों से ही संक्रमण शुरू कर भंडार में प्रजनन करता है और बीजों पर गोल निकास छिद्र छोड़ता है?", "oe": ["Sitophilus oryzae", "Tribolium castaneum", "Callosobruchus chinensis", "Rhyzopertha dominica"], "oh": ["सिटोफिलस ओराइजी", "ट्राइबोलियम कैस्टैनियम", "कैलोसोब्रूकस चाइनेंसिस", "राइज़ोपर्था डोमिनिका"], "a": 2, "ee": "Pulse beetle (Callosobruchus chinensis / C. maculatus) lays white oval eggs glued to pulse seeds; grubs hollow out cotyledons and adults emerge through neat circular holes.", "eh": "दलहन भृंग (Callosobruchus chinensis) दलहन बीजों पर सफेद अंडे चिपकाता है और वयस्क गोल छिद्र बनाकर बाहर निकलते हैं।"}, {"s": "A", "qe": "In pigeonpea, webbing together of flowers, buds, and tender pods with silken threads and dark frass pellets is the diagnostic field symptom of:", "qh": "अरहर में फूलों, कलियों और कोमल फलियों को रेशमी धागों व काले मल के साथ आपस में जाले में बाँधना किस कीट का विशिष्ट लक्षण है?", "oe": ["Pigeonpea pod fly", "Gram pod borer", "Tur plume moth", "Spotted pod borer"], "oh": ["अरहर फली मक्खी", "चना फली छेदक", "तूर प्लूम मॉथ", "चित्तीदार फली छेदक"], "a": 3, "ee": "Spotted pod borer (Maruca vitrata, Crambidae) feeds concealed inside webbed floral clusters and pods, making contact insecticides less effective unless sprayed at bud initiation.", "eh": "चित्तीदार फली छेदक (Maruca vitrata) फूलों व फलियों का जाला बनाकर भीतर छिपकर खाता है, जिससे सामान्य छिड़काव कम प्रभावी होता है।"}, {"s": "A", "qe": "Groundnut leaf miner (Aproaerema modicella, Gelechiidae) gives severely infested rainfed groundnut fields a characteristic 'burnt' appearance from a distance because larvae:", "qh": "मूंगफली लीफ माइनर (Aproaerema modicella) के गंभीर प्रकोप में खेत दूर से 'जला हुआ' प्रतीत होता है क्योंकि इसके लार्वा:", "oe": ["Mine leaflets and web dried folds", "Sever roots below soil surface", "Bore into developing pegs and pods", "Suck phloem from main stems"], "oh": ["पर्णकों में सुरंग व सूखे जाले बनाते हैं", "मिट्टी के नीचे जड़ें काटते हैं", "बनती खूँटियों व फलियों में छेद करते हैं", "मुख्य तने से रस चूसते हैं"], "a": 0, "ee": "Young Aproaerema modicella larvae mine into leaflets forming brown blotches, while older larvae web adjacent leaflets together, turning the whole canopy brown and scorched.", "eh": "मूंगफली लीफ माइनर के छोटे लार्वा पत्तियों में सुरंग बनाते हैं और बड़े लार्वा पत्तियों को जाले में लपेटकर पूरी फसल को झुलसा देते हैं।"}, {"s": "A", "qe": "Which coccinellid beetle is a major exception to the beneficial ladybird family because both its spiny yellow grubs and spotted adults are phytophagous skeletonizers of brinjal and potato?", "qh": "कौन सा कॉक्सिनेलिड भृंग लाभकारी लेडीबर्ड परिवार का प्रमुख अपवाद है, जिसके काँटेदार पीले ग्रब व धब्बेदार वयस्क बैंगन व आलू की पत्तियों को जालीदार बना देते हैं?", "oe": ["Coccinella septempunctata", "Henosepilachna vigintioctopunctata", "Cryptolaemus montrouzieri", "Menochilus sexmaculatus"], "oh": ["कॉक्सिनेला सेप्टेम्पंक्टाटा", "हेनोसेपिलैक्ना विजिन्टिऑक्टोपंक्टाटा", "क्रिप्टोलैमस मॉन्ट्रौज़िरी", "मेनोचिलस सेक्समैक्युलेटस"], "a": 1, "ee": "Hadda / Epilachna beetle (Henosepilachna vigintioctopunctata, subfamily Epilachninae) scrapes green tissue in parallel ladder-like patterns, leaving lace-like skeletonized leaves.", "eh": "हड्डा/एपिलैक्ना भृंग कॉक्सिनेलिडी परिवार का शाकाहारी अपवाद है जो बैंगन, आलू व करेले की पत्तियों को जालीदार (स्केलेटनाइज़) कर देता है।"}, {"s": "A", "qe": "Painted bug (Bagrada hilaris, Pentatomidae) causes severe wilting of young mustard seedlings and also damages harvested crop bundles left on the threshing floor by:", "qh": "पेंटेड बग (Bagrada hilaris) सरसों के छोटे पौधों को सुखाने के साथ-साथ खलिहान में रखी कटी फसल की पूलियों को कैसे नुकसान पहुँचाता है?", "oe": ["Chewing seed coats into powder", "Webbing siliquae with silk", "Sucking sap and oil from pods", "Boring tunnels into main stems"], "oh": ["बीज आवरण को चूर्ण बनाकर", "फलियों पर रेशमी जाला बनाकर", "फलियों से रस व तेल चूसकर", "मुख्य तने में सुरंग बनाकर"], "a": 2, "ee": "Bagrada hilaris nymphs and adults congregate on seedlings at germination and again on harvested bundles at threshing, sucking sap/oil and lowering germination and oil percentage.", "eh": "पेंटेड बग अंकुरण पर छोटे पौधों का और खलिहान में कटी फलियों का रस व तेल चूसकर उपज व तेल प्रतिशत घटा देता है।"}, {"s": "A", "qe": "The tur plume moth (Exelastis atomosa, Pterophoridae) is distinguished as an adult by its delicately cleft, feather-like wings and causes damage in pigeonpea by:", "qh": "तूर प्लूम मॉथ (Exelastis atomosa) के वयस्क पंख पंखनुमा कटे होते हैं; इसके काँटेदार लार्वा अरहर की फसल को किस प्रकार क्षति पहुँचाते हैं?", "oe": ["Boring into main woody stems", "Cutting roots at collar region", "Mining inside leaf mesophyll", "Scraping pod wall and eating seeds"], "oh": ["मुख्य काष्ठीय तने में छेद करके", "कॉलर क्षेत्र पर जड़ें काटकर", "पत्ती के मध्यभाग में सुरंग बनाकर", "फली भित्ति खुरचकर व बीज खाकर"], "a": 3, "ee": "Greenish-brown spiny larvae of Exelastis atomosa scrape pod surfaces and bore small circular holes to devour developing seeds from outside, pupating on the pod surface.", "eh": "तूर प्लूम मॉथ के हरे-भूरे काँटेदार लार्वा फली की सतह खुरचकर छोटा छेद करते हैं और बाहर से ही बीज खा जाते हैं।"}, {"s": "A", "qe": "Which pest of sweet potato (Coleoptera: Brentidae) causes bitter, unmarketable tubers filled with dark frass-lined tunnels due to terpenoid (ipomeamarone) accumulation?", "qh": "शकरकंद का कौन सा भृंग कीट कंदों में काले मल भरी सुरंगें बनाता है और टर्पीनॉइड (इपोमियामैरोन) बनने से कंदों को कड़वा व अविक्रेय कर देता है?", "oe": ["Sweet potato weevil", "Potato tuber moth", "Epilachna beetle", "Red pumpkin beetle"], "oh": ["शकरकंद घुन", "आलू कंद पतंगा", "एपिलैक्ना भृंग", "लाल कद्दू भृंग"], "a": 0, "ee": "Sweet potato weevil (Cylas formicarius) grubs tunnel into vines and tubers; injured tubers synthesize bitter stress metabolites (ipomeamarone) making them unfit even for livestock.", "eh": "शकरकंद घुन (Cylas formicarius) की सुरंगों से कंदों में कड़वा इपोमियामैरोन रसायन बनता है जिससे वे खाने योग्य नहीं रहते।"}, {"s": "A", "qe": "In onion cultivation, infestation by onion thrips (Thrips tabaci) manifests as silvery-white blotches ('silvering') on leaves and also serves as the key vector of:", "qh": "प्याज की खेती में प्याज थ्रिप्स (Thrips tabaci) पत्तियों पर चाँदी जैसे सफेद धब्बे बनाता है और किस प्रमुख विषाणु रोग का वाहक है?", "oe": ["Purple blotch fungus", "Iris yellow spot virus", "Onion smut fungus", "Downy mildew oomycete"], "oh": ["पर्पल ब्लॉच कवक", "आइरिस येलो स्पॉट विषाणु", "प्याज स्मट कवक", "डाउनी मिल्ड्यू कवक"], "a": 1, "ee": "Thrips tabaci rasps leaf epidermis causing silvery streaks and distorted bulbs, transmits Iris Yellow Spot Virus (IYSV), and predisposes leaves to Alternaria purple blotch.", "eh": "प्याज थ्रिप्स पत्तियों पर चाँदी जैसी धारियाँ बनाता है और आइरिस येलो स्पॉट विषाणु (IYSV) फैलाता है।"}, {"s": "A", "qe": "Red pumpkin beetle (Aulacophora foveicollis, Chrysomelidae) is most destructive to cucurbit crops at which specific growth stage?", "qh": "लाल कद्दू भृंग (Aulacophora foveicollis) कद्दूवर्गीय फसलों को किस विशिष्ट वृद्धि अवस्था पर सर्वाधिक क्षति पहुँचाता है?", "oe": ["Post-harvest storage stage", "Full fruit maturity stage", "Cotyledonary and seedling stage", "Late senescence stage"], "oh": ["फसल-उपरांत भंडारण अवस्था", "पूर्ण फल परिपक्वता अवस्था", "बीजपत्र व प्रारंभिक पौध अवस्था", "अंतिम जीर्णता अवस्था"], "a": 2, "ee": "Orange-red adult beetles devour cotyledons and tender seedlings, often necessitating resowing, while soil-dwelling grubs bore into roots and fruits touching the soil.", "eh": "नारंगी-लाल वयस्क भृंग बीजपत्र व कोमल पौध को खाकर नष्ट कर देते हैं जिससे पुनः बुवाई करनी पड़ती है, जबकि ग्रब जड़ों में छेद करते हैं।"}, {"s": "A", "qe": "Potato tuber moth (Phthorimaea operculella, Gelechiidae) is a dual field-and-storage pest; which simple cultural practice in the field markedly cuts tuber infestation before harvest?", "qh": "आलू कंद पतंगा (Phthorimaea operculella) खेत व भंडार दोनों का कीट है; खेत में कौन सी सरल शस्य क्रिया कटाई पूर्व कंद संक्रमण को काफी कम करती है?", "oe": ["Shallow planting on flat beds", "Spraying urea at tuberization", "Leaving tubers exposed to sun", "Timely deep earthing up of ridges"], "oh": ["समतल क्यारी में उथली बुवाई", "कंद बनते समय यूरिया छिड़काव", "कंदों को धूप में खुला छोड़ना", "मेड़ों पर समय पर गहरी मिट्टी चढ़ाना"], "a": 3, "ee": "Proper earthing up covers exposed tubers and seals soil cracks so female moths cannot lay eggs on tubers; in country stores, covering tubers with dried Lantana/Eucalyptus leaves repels moths.", "eh": "समय पर गहरी मिट्टी चढ़ाने से दरारें बंद हो जाती हैं और पतंगे खुले कंदों पर अंडे नहीं दे पाते।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

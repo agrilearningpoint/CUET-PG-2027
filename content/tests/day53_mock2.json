@@ -1,0 +1,1586 @@
+{
+  "slug": "day53_mock2",
+  "title": "CUET PG SCQP01 Full-Length Mock #6 (75 Qs | 90 Min)",
+  "day": 53,
+  "phase": "Phase 4: Full-Length Mocks",
+  "note_id": "Mock-06",
+  "duration_seconds": 5400,
+  "contents_summary": "Full-length NTA CUET PG SCQP01 Mock #6 (75 Qs | 90 Min | +4/-1) following official subject weightage: Agronomy (14), Genetics & Plant Breeding (10), Soil Science & Agricultural Chemistry (10), Plant Physiology & Biochemistry (8), Horticulture (9), Agricultural Entomology (8), Plant Pathology & Nematology (8), Agricultural Economics & Extension (4), and Agricultural Engineering & Statistics (4).",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Agronomy",
+      "qe": "In wheat agronomy, the 'FIRB (Furrow Irrigated Raised Bed)' planting system saves 25-30% irrigation water and reduces lodging mainly because:",
+      "qh": "गेहूँ शस्य विज्ञान में 'FIRB (नाली सिंचित उठी क्यारी)' बुवाई प्रणाली 25-30% सिंचाई जल बचाती है और फसल गिरना रोकती है क्योंकि:",
+      "oe": [
+        "Water flows only in narrow furrows between beds",
+        "Seeds are sown 12 cm deep inside wet furrows",
+        "Surface soil is puddled tightly before sowing",
+        "Row spacing is widened to 60 cm uniformly"
+      ],
+      "oh": [
+        "जल केवल क्यारियों के बीच संकरी नालियों में बहता है",
+        "बीज गीली नालियों में 12 सेमी गहरे बोए जाते हैं",
+        "बुवाई से पहले ऊपरी मृदा की सख्त पडलिंग होती है",
+        "कतार दूरी एक समान 60 सेमी रखी जाती है"
+      ],
+      "a": 0,
+      "ee": "FIRB sows 2-3 rows of wheat atop 37-40 cm raised beds while irrigation runs solely in furrows, reducing evaporative surface, crusting, and Phalaris minor infestation.",
+      "eh": "FIRB में 2-3 कतारें उठी क्यारियों पर बोई जाती हैं और सिंचाई केवल नालियों में होती है, जिससे जल बचत, कम पपड़ी और कम फसल गिरना मिलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Agronomy",
+      "qe": "Which cereal crop is termed a 'Nutri-cereal' with exceptionally high calcium content (~344 mg/100 g grain), far exceeding wheat, rice, and maize?",
+      "qh": "किस 'पोषक-अनाज' (Nutri-cereal) में कैल्शियम की मात्रा (~344 मिग्रा/100 ग्राम दाना) गेहूँ, धान और मक्का की तुलना में अत्यधिक अधिक होती है?",
+      "oe": [
+        "Foxtail millet (Setaria italica)",
+        "Finger millet (Eleusine coracana)",
+        "Little millet (Panicum sumatrense)",
+        "Proso millet (Panicum miliaceum)"
+      ],
+      "oh": [
+        "कांगनी (Setaria italica)",
+        "रागी / मडुआ (Eleusine coracana)",
+        "कुटकी (Panicum sumatrense)",
+        "चेना (Panicum miliaceum)"
+      ],
+      "a": 1,
+      "ee": "Finger millet (ragi) contains ~344 mg Ca/100 g (nearly 10x that of rice/wheat) plus high dietary fiber and polyphenols with low glycemic index.",
+      "eh": "रागी/मडुआ (Eleusine coracana) में ~344 मिग्रा/100 ग्राम कैल्शियम होता है, जो सभी प्रमुख अनाजों में सर्वाधिक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Agronomy",
+      "qe": "In oilseed agronomy, 'Sesame (Sesamum indicum)' is popularly called the 'Queen of Oilseeds' because its oil exhibits remarkable resistance to oxidative rancidity due to natural antioxidants:",
+      "qh": "तिल (Sesamum indicum) को 'तिलहनों की रानी' कहा जाता है क्योंकि इसके तेल में ऑक्सीकरण-जनित दुर्गंध के प्रति उच्च प्रतिरोध किन प्राकृतिक एंटीऑक्सीडेंट्स से होता है?",
+      "oe": [
+        "Ricinoleic and oleic acid",
+        "Erucic and linoleic acid",
+        "Sesamol and sesamolin",
+        "Gossypol and tocotrienol"
+      ],
+      "oh": [
+        "रिसिनोलिक और ओलिक अम्ल",
+        "इरूसिक और लिनोलिक अम्ल",
+        "सेसमोल और सेसमोलिन",
+        "गॉसीपॉल और टोकोट्राइनॉल"
+      ],
+      "a": 2,
+      "ee": "Lignans such as sesamol, sesamin, and sesamolin act as potent natural antioxidants in sesame oil, granting exceptional shelf stability without artificial preservatives.",
+      "eh": "तिल के तेल में प्राकृतिक एंटीऑक्सीडेंट सेसमोल और सेसमोलिन पाए जाते हैं जो तेल को लंबे समय तक खराब होने से बचाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Agronomy",
+      "qe": "Which parasitic weed is a total stem parasite (holoparasite) lacking chlorophyll that severely infests lucerne (alfalfa), niger, and greengram in India?",
+      "qh": "कौन सा परजीवी खरपतवार क्लोरोफिल-रहित पूर्ण तना परजीवी है जो भारत में रिजका (ल्यूसर्न), रामतिल और मूँग को गंभीर क्षति पहुँचाता है?",
+      "oe": [
+        "Loranthus elasticus (Mistletoe)",
+        "Striga lutea (Witchweed)",
+        "Orobanche aegyptiaca (Broomrape)",
+        "Cuscuta campestris (Dodder)"
+      ],
+      "oh": [
+        "लोरैंथस इलास्टिकस (बाँदा)",
+        "स्ट्राइगा ल्यूटिया (रूखड़ी)",
+        "ओरोबैंकी इजिप्टियाका (मर्गोज़ा)",
+        "कस्कुटा कैम्पेस्ट्रिस (अमरबेल)"
+      ],
+      "a": 3,
+      "ee": "Cuscuta (dodder/amarbel) is a total stem parasite on lucerne/niger/pulses; Loranthus is a partial stem parasite on fruit trees; Striga/Orobanche are root parasites.",
+      "eh": "कस्कुटा (अमरबेल) पूर्ण तना परजीवी है जो रिजका व रामतिल पर लगता है; लोरैंथस आंशिक तना परजीवी तथा स्ट्राइगा व ओरोबैंकी जड़ परजीवी हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Agronomy",
+      "qe": "In the calculation of 'Crop Coefficient (Kc)' used in irrigation scheduling (ETc = Kc x ETo), the value of Kc for an annual field crop peaks during which stage?",
+      "qh": "सिंचाई निर्धारण में प्रयुक्त फसल गुणांक (ETc = Kc × ETo) के अंतर्गत किसी वार्षिक क्षेत्र फसल हेतु Kc का मान किस अवस्था में अधिकतम होता है?",
+      "oe": [
+        "Mid-season full canopy stage",
+        "Initial germination stage",
+        "Late senescence harvest stage",
+        "Pre-sowing dry tillage stage"
+      ],
+      "oh": [
+        "मध्य-मौसम पूर्ण छत्र अवस्था",
+        "प्रारंभिक अंकुरण अवस्था",
+        "अंतिम जीर्णता कटाई अवस्था",
+        "बुवाई-पूर्व शुष्क जुताई अवस्था"
+      ],
+      "a": 0,
+      "ee": "Kc starts low (~0.3-0.4) at initial emergence, rises during crop development, peaks (~1.05-1.20) at mid-season full ground cover/flowering, and declines at maturity.",
+      "eh": "वार्षिक फसलों में Kc का मान अंकुरण पर कम (~0.35), मध्य-मौसम पूर्ण छत्र/पुष्पन अवस्था में अधिकतम (~1.1-1.2) और परिपक्वता पर पुनः घटता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Agronomy",
+      "qe": "Which herbicide is a pre-emergence chloroacetamide widely applied in transplanted rice within 3-5 days of transplanting to suppress Echinochloa and annual sedges?",
+      "qh": "रोपित धान में रोपाई के 3-5 दिनों के भीतर साँवा और वार्षिक मोथा रोकने हेतु कौन सा अंकुरण-पूर्व क्लोरोएसिटामाइड शाकनाशी व्यापक रूप से प्रयुक्त होता है?",
+      "oe": [
+        "Bispyribac-sodium",
+        "Pretilachlor",
+        "Metsulfuron-methyl",
+        "Clodinafop-propargyl"
+      ],
+      "oh": [
+        "बिस्पायरीबैक-सोडियम",
+        "प्रीटिलाक्लोर",
+        "मेटसल्फ्यूरॉन-मिथाइल",
+        "क्लोडिनैफॉप-प्रोपार्जिल"
+      ],
+      "a": 1,
+      "ee": "Pretilachlor (and butachlor) are pre-emergence chloroacetamides (0-5 DAT); bispyribac-sodium is post-emergence (15-25 DAT) in rice; clodinafop is for wheat.",
+      "eh": "प्रीटिलाक्लोर (और ब्यूटाक्लोर) रोपित धान में 3-5 दिन के भीतर प्रयुक्त अंकुरण-पूर्व शाकनाशी हैं; बिस्पायरीबैक-सोडियम अंकुरण-पश्चात है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Agronomy",
+      "qe": "In dryland agriculture, 'Dust Mulching' (shallow inter-row hoeing after a rain shower) conserves subsoil moisture primarily by:",
+      "qh": "शुष्क भूमि कृषि में वर्षा के बाद हल्की अंतः-कतार गुड़ाई द्वारा 'डस्ट मल्चिंग' (धूल पलवार) अधोमृदा नमी को मुख्य रूप से कैसे संरक्षित करती है?",
+      "oe": [
+        "Raising soil thermal conductivity sharply",
+        "Increasing downward deep percolation speed",
+        "Breaking soil capillary continuity to surface",
+        "Sealing surface pores with clay paste"
+      ],
+      "oh": [
+        "मृदा की ऊष्मीय चालकता तेजी से बढ़ाकर",
+        "नीचे की ओर गहरे रिसाव की गति बढ़ाकर",
+        "सतह तक केशिका निरंतरता तोड़कर",
+        "मृत्तिका लेप से सतही रंध्र बंद करके"
+      ],
+      "a": 2,
+      "ee": "Creating a loose 2-5 cm dry soil layer disrupts capillary pores reaching the evaporating surface and closes shrinkage cracks in Vertisols, curbing evaporative loss.",
+      "eh": "ऊपरी 2-5 सेमी मिट्टी भुरभुरी करने से केशिका नलियाँ टूट जाती हैं और दरारें बंद हो जाती हैं, जिससे सतही वाष्पीकरण हानि घटती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Agronomy",
+      "qe": "In pigeonpea (Cajanus cajan), the main reason why indeterminate long-duration cultivars (>220 days) grown in UP and Bihar suffer heavy yield loss in December-January is:",
+      "qh": "उत्तर प्रदेश और बिहार में उगाई जाने वाली लंबी अवधि (>220 दिन) की अरहर किस्मों को दिसंबर-जनवरी में भारी उपज हानि का मुख्य कारण क्या है?",
+      "oe": [
+        "Short-day photo-inhibition of roots",
+        "Terminal heat stress above 45°C",
+        "Excess monsoon waterlogging stress",
+        "Frost injury at flowering and podding"
+      ],
+      "oh": [
+        "अल्प-दिवस जड़ प्रकाश-अवरोधन",
+        "45°C से अधिक अंतिम ताप तनाव",
+        "अत्यधिक मानसूनी जलभराव तनाव",
+        "पुष्पन व फली अवस्था में पाला क्षति"
+      ],
+      "a": 3,
+      "ee": "Long-duration Bahar/Narendra Arhar types flower in December-January in the Indo-Gangetic Plains, exposing tender pods and flowers to sub-zero radiation frost.",
+      "eh": "सिंधु-गंगा के मैदानों में लंबी अवधि की अरहर दिसंबर-जनवरी में फूल व फली अवस्था में होती है, जिससे शीतकालीन पाले से भारी नुकसान होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Agronomy",
+      "qe": "If 1 hectare of paddy requires 50 kg K2O/ha, how much Muriate of Potash (MOP, 60% K2O) is needed?",
+      "qh": "यदि 1 हेक्टेयर धान के लिए 50 किग्रा K2O/हेक्टेयर अनुशंसित है, तो कितना म्यूरेट ऑफ पोटाश (MOP, 60% K2O) आवश्यक होगा?",
+      "oe": [
+        "83.3 kg/ha",
+        "100.0 kg/ha",
+        "60.0 kg/ha",
+        "120.0 kg/ha"
+      ],
+      "oh": [
+        "83.3 किग्रा/हेक्टेयर",
+        "100.0 किग्रा/हेक्टेयर",
+        "60.0 किग्रा/हेक्टेयर",
+        "120.0 किग्रा/हेक्टेयर"
+      ],
+      "a": 0,
+      "ee": "MOP required = 50 / 0.60 = 83.33 kg/ha.",
+      "eh": "आवश्यक MOP = 50 / 0.60 = 83.3 किग्रा/हेक्टेयर।"
+    },
+    {
+      "s": "A",
+      "source_type": "Agronomy",
+      "qe": "In soybean (Glycine max), the seed oil and protein percentages are approximately:",
+      "qh": "सोयाबीन (Glycine max) के बीज में तेल और प्रोटीन का प्रतिशत क्रमशः लगभग कितना होता है?",
+      "oe": [
+        "40% oil and 20% protein",
+        "20% oil and 40% protein",
+        "30% oil and 30% protein",
+        "10% oil and 50% protein"
+      ],
+      "oh": [
+        "40% तेल और 20% प्रोटीन",
+        "20% तेल और 40% प्रोटीन",
+        "30% तेल और 30% प्रोटीन",
+        "10% तेल और 50% प्रोटीन"
+      ],
+      "a": 1,
+      "ee": "Soybean ('Wonder Crop' / 'Golden Bean') uniquely combines ~40-42% high-quality protein with ~20% edible oil (whereas groundnut has ~45% oil and ~26% protein).",
+      "eh": "सोयाबीन ('वंडर क्रॉप') में लगभग 20% तेल और 40-42% उच्च गुणवत्ता वाला प्रोटीन पाया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Agronomy",
+      "qe": "Which meteorological instrument measures the rate of open-surface water evaporation (mm/day) used directly in IW/CPE irrigation scheduling?",
+      "qh": "कौन सा मौसम विज्ञान यंत्र खुली जल सतह से वाष्पीकरण दर (मिमी/दिन) मापता है, जिसका उपयोग सीधे IW/CPE सिंचाई निर्धारण में होता है?",
+      "oe": [
+        "Stevenson Screen Psychrometer",
+        "Campbell-Stokes Sunshine Recorder",
+        "USWB Class-A Open Pan Evaporimeter",
+        "Tipping Bucket Rain Gauge"
+      ],
+      "oh": [
+        "स्टीवेन्सन स्क्रीन साइक्रोमीटर",
+        "कैम्पबेल-स्टोक्स धूप अभिलेखक",
+        "USWB क्लास-A ओपन पैन इवेपोरीमीटर",
+        "टिपिंग बकेट वर्षामापी यंत्र"
+      ],
+      "a": 2,
+      "ee": "The USWB Class-A open pan evaporimeter (120.7 cm diameter, 25.4 cm deep) measures daily pan evaporation (Epan); ETo = Kp x Epan (Kp ~ 0.7-0.8).",
+      "eh": "USWB क्लास-A ओपन पैन इवेपोरीमीटर दैनिक पैन वाष्पीकरण मापता है जिसका उपयोग IW/CPE सिंचाई निर्धारण में किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Agronomy",
+      "qe": "In the 'Alley Cropping' agroforestry system practiced on sloping drylands, arable food crops are grown between contour-planted hedgerows of fast-growing nitrogen-fixing shrubs such as:",
+      "qh": "ढलानदार शुष्क भूमियों में 'एली क्रॉपिंग' कृषि वानिकी प्रणाली में खाद्य फसलें किन शीघ्र बढ़ने वाले नाइट्रोजन-स्थिरीकारी झाड़ियों की कतारों के बीच उगाई जाती हैं?",
+      "oe": [
+        "Pinus roxburghii (Chir pine)",
+        "Eucalyptus tereticornis (Safeda)",
+        "Tectona grandis (Teak wood)",
+        "Leucaena leucocephala (Subabul)"
+      ],
+      "oh": [
+        "पाइनस रॉक्सबर्घाई (चीड़ वृक्ष)",
+        "यूकेलिप्टस टेरेटिकॉर्निस (सफेदा)",
+        "टेक्टोना ग्रैंडिस (सागौन वृक्ष)",
+        "ल्यूसीना ल्यूकोसेफाला (सुबबूल)"
+      ],
+      "a": 3,
+      "ee": "Subabul (Leucaena leucocephala) and Gliricidia sepium are pruned periodically in alley cropping to supply N-rich green leaf mulch, fodder, and soil erosion barriers.",
+      "eh": "एली क्रॉपिंग में सुबबूल (Leucaena) व ग्लिरिसिडिया की कतारों के बीच फसलें उगाई जाती हैं; इनकी कटाई से हरी खाद मल्च व चारा मिलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Agronomy",
+      "qe": "Which oilseed crop of India contains high levels of ricinoleic acid (~85-90% of fatty acids), making its non-edible oil indispensable for lubricants, nylon, and aviation fluids?",
+      "qh": "भारत की किस तिलहनी फसल के तेल में ~85-90% रिसिनोलिक अम्ल होता है, जो इसे स्नेहक, नायलॉन और विमानन उद्योग हेतु अत्यंत उपयोगी बनाता है?",
+      "oe": [
+        "Castor (Ricinus communis)",
+        "Linseed (Linum usitatissimum)",
+        "Mustard (Brassica juncea)",
+        "Niger (Guizotia abyssinica)"
+      ],
+      "oh": [
+        "अरंडी (Ricinus communis)",
+        "अलसी (Linum usitatissimum)",
+        "सरसों (Brassica juncea)",
+        "रामतिल (Guizotia abyssinica)"
+      ],
+      "a": 0,
+      "ee": "Castor oil contains ~85-90% ricinoleic acid (a hydroxy fatty acid) conferring high viscosity and stability; linseed oil is rich in alpha-linolenic acid (drying oil).",
+      "eh": "अरंडी के तेल में 85-90% रिसिनोलिक अम्ल होता है जो इसे औद्योगिक स्नेहक हेतु श्रेष्ठ बनाता है; अलसी में लिनोलेनिक अम्ल (सूखने वाला तेल) होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Agronomy",
+      "qe": "In the 'Organic Farming' standards of NPOP (India), the mandatory minimum conversion period required before annual crops from a conventional farm can be certified organic is:",
+      "qh": "भारत के NPOP जैविक कृषि मानकों के अंतर्गत पारंपरिक खेत की वार्षिक फसलों को प्रमाणित जैविक घोषित करने हेतु न्यूनतम रूपांतरण अवधि कितनी है?",
+      "oe": [
+        "6 months (half year)",
+        "2 years (24 months)",
+        "5 years (60 months)",
+        "1 year (12 months)"
+      ],
+      "oh": [
+        "6 माह (आधा वर्ष)",
+        "2 वर्ष (24 माह)",
+        "5 वर्ष (60 माह)",
+        "1 वर्ष (12 माह)"
+      ],
+      "a": 1,
+      "ee": "Under NPOP (APEDA), conversion period is 2 years before sowing for annual crops and 3 years before first organic harvest for perennial plantation/orchard crops.",
+      "eh": "NPOP (APEDA) मानकों के अनुसार वार्षिक फसलों हेतु न्यूनतम 2 वर्ष और बहुवर्षीय बागानी/फल फसलों हेतु 3 वर्ष की रूपांतरण अवधि अनिवार्य है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Genetics & Breeding",
+      "qe": "In a dihybrid cross exhibiting inhibitory gene action (such as anthocyanin leaf pigment in rice where dominant gene I suppresses color gene P), the F2 phenotypic ratio becomes:",
+      "qh": "जब द्विसंकर संकरण में निरोधक जीन क्रिया (जैसे धान में प्रभावी जीन I द्वारा रंग जीन P का दमन) होती है, तो F2 दृश्यप्ररूप अनुपात क्या मिलता है?",
+      "oe": [
+        "9 : 7",
+        "15 : 1",
+        "13 : 3",
+        "12 : 4"
+      ],
+      "oh": [
+        "9 : 7",
+        "15 : 1",
+        "13 : 3",
+        "12 : 4"
+      ],
+      "a": 2,
+      "ee": "In inhibitory gene action (13:3), the dominant inhibitor I prevents expression of P (so I_P_, I_pp, and iipp = 13 colorless), leaving only iiP_ = 3 colored.",
+      "eh": "निरोधक जीन क्रिया में केवल iiP_ (3) रंगीन होते हैं और शेष सभी (13) रंगहीन रहते हैं, जिससे अनुपात 13:3 प्राप्त होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Genetics & Breeding",
+      "qe": "Which classical cytogenetic term describes an individual carrying TWO extra copies of two DIFFERENT chromosomes (genomic formula 2n + 1 + 1)?",
+      "qh": "कोशिका आनुवंशिकी में दो भिन्न समजात जोड़ों में एक-एक अतिरिक्त गुणसूत्र वाले जीव (जीनोम सूत्र 2n + 1 + 1) को क्या कहा जाता है?",
+      "oe": [
+        "Autotetraploid",
+        "Tetrasomic",
+        "Double monosomic",
+        "Double trisomic"
+      ],
+      "oh": [
+        "स्व-चतुर्गुणित (Autotetraploid)",
+        "टेट्रासोमिक (Tetrasomic)",
+        "द्वि-मोनोसोमिक (Double monosomic)",
+        "द्वि-ट्राइसोमिक (Double trisomic)"
+      ],
+      "a": 3,
+      "ee": "2n+1 = Trisomic; 2n+2 = Tetrasomic (two extra copies of the SAME chromosome); 2n+1+1 = Double trisomic (one extra copy each of two DIFFERENT chromosomes).",
+      "eh": "2n+2 टेट्रासोमिक (एक ही गुणसूत्र की दो अतिरिक्त प्रतियाँ) और 2n+1+1 द्वि-ट्राइसोमिक (दो भिन्न गुणसूत्रों की एक-एक अतिरिक्त प्रति) कहलाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Genetics & Breeding",
+      "qe": "In quantitative genetics, the 'Recurrent Selection for Specific Combining Ability (RS-SCA)' proposed by Hull (1945) differs from RS-GCA (Jenkins) by utilizing which type of tester?",
+      "qh": "हल (1945) द्वारा प्रस्तावित विशिष्ट संयोजन क्षमता हेतु आवर्ती चयन (RS-SCA) में जेनकिंस के RS-GCA की तुलना में किस प्रकार के परीक्षक का प्रयोग होता है?",
+      "oe": [
+        "Narrow genetic base inbred tester",
+        "Broad genetic base open-pollinated tester",
+        "Heterozygous synthetic composite tester",
+        "Wild diploid species donor tester"
+      ],
+      "oh": [
+        "संकीर्ण आनुवंशिक आधार अंतःप्रजात परीक्षक",
+        "व्यापक आनुवंशिक आधार मुक्त-परागित परीक्षक",
+        "विषमयुग्मजी संश्लेषित समग्र परीक्षक",
+        "जंगली द्विगुणित प्रजाति दाता परीक्षक"
+      ],
+      "a": 0,
+      "ee": "RS-GCA uses a broad-genetic-base tester (OPV/synthetic) to improve additive variance, whereas RS-SCA (Hull) uses a narrow-genetic-base inbred tester to exploit overdominance/SCA.",
+      "eh": "RS-GCA में व्यापक आधार वाला परीक्षक तथा RS-SCA में संकीर्ण आधार वाला अंतःप्रजात (Inbred) परीक्षक प्रयुक्त होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Genetics & Breeding",
+      "qe": "In DNA molecular structure (Watson and Crick B-DNA), the two antiparallel polynucleotide strands are held together specifically by:",
+      "qh": "वाटसन और क्रिक के B-DNA की आणविक संरचना में दोनों प्रतिसमानांतर पॉलीन्यूक्लियोटाइड रज्जुक विशेष रूप से किस बंध द्वारा जुड़े रहते हैं?",
+      "oe": [
+        "Phosphodiester bonds across strands",
+        "Hydrogen bonds between base pairs",
+        "Peptide bonds along sugar rings",
+        "Disulfide bridges between purines"
+      ],
+      "oh": [
+        "रज्जुकों के पार फॉस्फोडाइएस्टर बंध",
+        "क्षार युग्मों के बीच हाइड्रोजन बंध",
+        "शर्करा वलयों के साथ पेप्टाइड बंध",
+        "प्यूरीनों के मध्य डाइसल्फाइड सेतु"
+      ],
+      "a": 1,
+      "ee": "Complementary bases pair via 2 hydrogen bonds (A=T) and 3 hydrogen bonds (G≡C); phosphodiester bonds link nucleotides within the same backbone strand.",
+      "eh": "दोनों DNA रज्जुक पूरक क्षारों के बीच हाइड्रोजन बंधों (A=T में 2, G≡C में 3) से जुड़ते हैं; फॉस्फोडाइएस्टर बंध एक ही रज्जुक की रीढ़ बनाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Genetics & Breeding",
+      "qe": "Which phenomenon occurs when a single gene simultaneously influences two or more seemingly unrelated phenotypic traits (e.g., sickle-cell allele or white-eye pleiotropy in Drosophila)?",
+      "qh": "जब एक ही जीन एक साथ दो या अधिक असंबद्ध दिखाई देने वाले दृश्यप्ररूप लक्षणों को प्रभावित करता है, तो इस घटना को क्या कहते हैं?",
+      "oe": [
+        "Penetrance",
+        "Epistasis",
+        "Pleiotropy",
+        "Expressivity"
+      ],
+      "oh": [
+        "भेद्यता (Penetrance)",
+        "प्रबलता (Epistasis)",
+        "बहुप्रभाविता (Pleiotropy)",
+        "अभिव्यक्तिता (Expressivity)"
+      ],
+      "a": 2,
+      "ee": "Pleiotropy = one gene affecting multiple traits (contrasted with polygenic inheritance = many genes affecting one trait).",
+      "eh": "एक जीन द्वारा अनेक लक्षणों का नियंत्रण बहुप्रभाविता (Pleiotropy) कहलाता है, जबकि अनेक जीनों द्वारा एक लक्षण का नियंत्रण बहुजीनी वंशागति है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Genetics & Breeding",
+      "qe": "In the PCR (Polymerase Chain Reaction) amplification cycle invented by Kary Mullis (1983), the three repeating temperature steps proceed in which exact order?",
+      "qh": "कैरी मुलिस (1983) द्वारा आविष्कृत PCR (पॉलीमरेज़ चेन रिएक्शन) चक्र में तीन दोहराए जाने वाले तापमान चरण किस सटीक क्रम में चलते हैं?",
+      "oe": [
+        "Denaturation -> Extension -> Annealing",
+        "Annealing -> Denaturation -> Extension",
+        "Extension -> Annealing -> Denaturation",
+        "Denaturation -> Annealing -> Extension"
+      ],
+      "oh": [
+        "विकृतीकरण → विस्तारण → एनीलिंग",
+        "एनीलिंग → विकृतीकरण → विस्तारण",
+        "विस्तारण → एनीलिंग → विकृतीकरण",
+        "विकृतीकरण → एनीलिंग → विस्तारण"
+      ],
+      "a": 3,
+      "ee": "PCR cycle: Denaturation (~94-95°C separates dsDNA), Annealing (~50-65°C binds primers), and Extension (~72°C Taq DNA polymerase synthesizes new strands).",
+      "eh": "PCR चक्र क्रम: विकृतीकरण (94-95°C) → प्राइमर एनीलिंग (50-65°C) → टैक पॉलीमरेज़ द्वारा विस्तारण (72°C)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Genetics & Breeding",
+      "qe": "The first interspecific cotton hybrid commercially released anywhere in the world (Varalaxmi, 1972) was developed at UAS Dharwad by crossing:",
+      "qh": "विश्व में व्यावसायिक रूप से जारी प्रथम अंतराजातीय कपास संकर 'वरलक्ष्मी' (1972) को UAS धारवाड़ में किन दो प्रजातियों के संकरण से विकसित किया गया?",
+      "oe": [
+        "Gossypium hirsutum x G. barbadense",
+        "Gossypium arboreum x G. herbaceum",
+        "Gossypium hirsutum x G. arboreum",
+        "Gossypium barbadense x G. herbaceum"
+      ],
+      "oh": [
+        "गॉसीपियम हिर्सुटम × जी. बारबेडेंस",
+        "गॉसीपियम आर्बोरियम × जी. हर्बेसियम",
+        "गॉसीपियम हिर्सुटम × जी. आर्बोरियम",
+        "गॉसीपियम बारबेडेंस × जी. हर्बेसियम"
+      ],
+      "a": 0,
+      "ee": "H-4 (C.T. Patel, 1970, G. hirsutum x G. hirsutum) was the world's first intraspecific cotton hybrid; Varalaxmi (B.H. Katarki, 1972, G. hirsutum x G. barbadense) was the first interspecific hybrid.",
+      "eh": "H-4 (1970) विश्व की पहली अंतःजातीय और वरलक्ष्मी (1972, G. hirsutum × G. barbadense) पहली अंतराजातीय व्यावसायिक संकर कपास थी।"
+    },
+    {
+      "s": "A",
+      "source_type": "Genetics & Breeding",
+      "qe": "In plant genetic resources conservation, orthodox seeds (wheat, rice, pulses) are stored for long-term base collections (50-100 years) at the National Gene Bank (NBPGR, New Delhi) at:",
+      "qh": "राष्ट्रीय जीन बैंक (NBPGR, नई दिल्ली) में दीर्घकालिक आधार संग्रह (50-100 वर्ष) हेतु ऑर्थोडॉक्स बीजों (गेहूँ, धान, दलहन) को किस तापमान पर संग्रहित किया जाता है?",
+      "oe": [
+        "+4°C to +10°C (15% moisture)",
+        "-18°C to -20°C (5-7% moisture)",
+        "0°C to +2°C (20% moisture)",
+        "-196°C exclusively in liquid N2"
+      ],
+      "oh": [
+        "+4°C से +10°C (15% नमी)",
+        "-18°C से -20°C (5-7% नमी)",
+        "0°C से +2°C (20% नमी)",
+        "केवल -196°C तरल नाइट्रोजन में"
+      ],
+      "a": 1,
+      "ee": "Orthodox seeds survive drying to 5-7% moisture and freezing at -18°C to -20°C in long-term base collections; recalcitrant seeds (mango, rubber, cocoa) require cryopreservation (-196°C) or field gene banks.",
+      "eh": "ऑर्थोडॉक्स बीजों को 5-7% नमी पर सुखाकर -18°C से -20°C में दीर्घकालिक संग्रह में रखा जाता है; रिकैल्सिट्रेंट बीजों हेतु क्रायोसंरक्षण (-196°C) या फील्ड जीन बैंक प्रयुक्त होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Genetics & Breeding",
+      "qe": "Which type of apomixis bypasses meiosis and fertilization entirely so that an embryo develops directly from a diploid somatic cell of the nucellus or integument (common in Citrus and Mango)?",
+      "qh": "किस प्रकार के असंगजनन (Apomixis) में अर्धसूत्री विभाजन व निषेचन के बिना सीधे बीजांडकाय (Nucellus) की द्विगुणित कायिक कोशिका से भ्रूण बनता है (नींबू व आम में सामान्य)?",
+      "oe": [
+        "Haploid parthenogenesis",
+        "Diplospory apomixis",
+        "Adventive embryony",
+        "Androgenesis embryony"
+      ],
+      "oh": [
+        "अगुणित अनिषेकजनन",
+        "डिप्लोस्पोरी असंगजनन",
+        "अपस्थानिक भ्रूणता विधि",
+        "एंड्रोजेनेसिस भ्रूणता"
+      ],
+      "a": 2,
+      "ee": "Adventive (nucellar) embryony produces true-to-type clonal maternal seedlings alongside the zygotic embryo (polyembryony) in Citrus and polyembryonic mangoes.",
+      "eh": "अपस्थानिक भ्रूणता (Adventive embryony) में बीजांडकाय कोशिकाओं से सीधे मातृ-समान क्लोनल भ्रूण बनते हैं, जो नींबू व आम में बहुभ्रूणता देते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Genetics & Breeding",
+      "qe": "In quality protein maize (QPM) breeding at CIMMYT and India, the recessive mutant gene responsible for doubling endosperm lysine and tryptophan content is:",
+      "qh": "CIMMYT और भारत में गुणवत्ता प्रोटीन मक्का (QPM) प्रजनन में भ्रूणपोष के भीतर लाइसिन और ट्रिप्टोफैन को दोगुना करने वाला अप्रभावी उत्परिवर्ती जीन कौन सा है?",
+      "oe": [
+        "waxy-1 (wx1) gene",
+        "shrunken-2 (sh2) gene",
+        "sugary-1 (su1) gene",
+        "opaque-2 (o2) gene"
+      ],
+      "oh": [
+        "वैक्सी-1 (wx1) जीन",
+        "श्रंकन-2 (sh2) जीन",
+        "शुगरी-1 (su1) जीन",
+        "ओपेक-2 (o2) जीन"
+      ],
+      "a": 3,
+      "ee": "The opaque-2 (o2) mutation reduces lysine-poor zein storage proteins and doubles lysine and tryptophan (Surinder Vasal & Evangelina Villegas won the 2000 World Food Prize for QPM).",
+      "eh": "ओपेक-2 (o2) जीन मक्का में ज़ीन प्रोटीन घटाकर लाइसिन और ट्रिप्टोफैन को दोगुना करता है; इसके लिए सुरिंदर वसल को विश्व खाद्य पुरस्कार मिला।"
+    },
+    {
+      "s": "A",
+      "source_type": "Soil Science",
+      "qe": "In soil microbiology, the earthy aroma released when the first rain falls on dry parched soil ('petrichor') is caused by the volatile terpene 'geosmin' produced by:",
+      "qh": "सूखी मिट्टी पर पहली वर्षा की बूँदें गिरने पर आने वाली सोंधी खुशबू ('पेट्रीकोर') किस सूक्ष्मजीव समूह द्वारा उत्पादित वाष्पशील 'जिओस्मिन' से होती है?",
+      "oe": [
+        "Actinomycetes fungi-like",
+        "Azotobacter bacteria",
+        "Nitrosomonas bacteria",
+        "Saccharomyces yeasts"
+      ],
+      "oh": [
+        "एक्टिनोमाइसीट्स जीवाणु",
+        "एज़ोटोबैक्टर जीवाणु",
+        "नाइट्रोसोमोनास जीवाणु",
+        "सैकेरोमाइसीज़ खमीर"
+      ],
+      "a": 0,
+      "ee": "Filamentous soil Actinomycetes (especially Streptomyces spp.) synthesize geosmin; they thrive in neutral-alkaline moist soils and also produce major antibiotics.",
+      "eh": "मृदा में पाए जाने वाले एक्टिनोमाइसीट्स (स्ट्रेप्टोमाइसीज़) जिओस्मिन उत्पन्न करते हैं जिससे पहली बारिश में मिट्टी की सोंधी सुगंध आती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Soil Science",
+      "qe": "Which secondary nutrient is an essential constituent of the sulfur-containing amino acids cysteine and methionine and critically boosts oil content in mustard and groundnut?",
+      "qh": "कौन सा द्वितीयक पोषक तत्व सिस्टीन और मेथियोनीन अमीनो अम्लों का अनिवार्य घटक है और सरसों व मूँगफली में तेल की मात्रा उल्लेखनीय रूप से बढ़ाता है?",
+      "oe": [
+        "Calcium",
+        "Sulphur",
+        "Magnesium",
+        "Silicon"
+      ],
+      "oh": [
+        "कैल्शियम तत्व",
+        "सल्फर (गंधक)",
+        "मैग्नीशियम तत्व",
+        "सिलिकॉन तत्व"
+      ],
+      "a": 1,
+      "ee": "Sulphur (absorbed as SO4²-) is integral to cysteine, methionine, coenzyme-A, and glucosinolates/oil synthesis in oilseeds and pungency in onion/garlic.",
+      "eh": "सल्फर (SO4²⁻ रूप में अवशोषित) सिस्टीन व मेथियोनीन का घटक है और तिलहनी फसलों में तेल प्रतिशत व प्याज-लहसुन में तीखापन बढ़ाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Soil Science",
+      "qe": "In a submerged rice soil, the redox potential (Eh) drops progressively from +400 mV to below -200 mV; which electron acceptor is reduced FIRST after molecular O2 is exhausted?",
+      "qh": "जलमग्न धान मृदा में अपचयोपचय विभव (Eh) +400 mV से घटकर -200 mV नीचे जाता है; O2 समाप्त होने के बाद सबसे पहले कौन सा इलेक्ट्रॉन ग्राही अपचयित होता है?",
+      "oe": [
+        "Sulphate (SO4²- to H2S)",
+        "Ferric iron (Fe3+ to Fe2+)",
+        "Nitrate (NO3- to N2)",
+        "Carbon dioxide (CO2 to CH4)"
+      ],
+      "oh": [
+        "सल्फेट (SO4²⁻ से H2S)",
+        "फेरिक लौह (Fe3+ से Fe2+)",
+        "नाइट्रेट (NO3⁻ से N2)",
+        "कार्बन डाइऑक्साइड (CO2 से CH4)"
+      ],
+      "a": 2,
+      "ee": "Sequential thermodynamic reduction order in flooded soils: O2 -> NO3- (+220 mV) -> Mn4+ -> Fe3+ (+120 mV) -> SO4²- (-150 mV) -> CO2/CH4 (-250 mV).",
+      "eh": "जलमग्न मृदा में क्रमिक अपचयन क्रम: O2 → NO3⁻ → Mn4+ → Fe3+ → SO4²⁻ → CO2 (मीथेन) होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Soil Science",
+      "qe": "Which clay mineral has a 2:1 non-expanding crystal lattice where potassium ions (K+) fit tightly into hexagonal cavities between tetrahedral sheets, causing strong K-fixation?",
+      "qh": "किस 2:1 अप्रसारशील मृत्तिका खनिज के चतुष्फलकीय परतों के षट्कोणीय छिद्रों में K+ आयन कसकर फँस जाते हैं, जिससे प्रबल पोटैशियम स्थिरीकरण होता है?",
+      "oe": [
+        "Allophane (Amorphous)",
+        "Kaolinite (1:1 clay)",
+        "Montmorillonite (Smectite)",
+        "Illite (Hydrous mica)"
+      ],
+      "oh": [
+        "एलोफेन (अक्रिस्टलीय)",
+        "काओलिनाइट (1:1 मृत्तिका)",
+        "मोंटमोरिलोनाइट (स्मेक्टाइट)",
+        "इलाइट (जलयोजित अभ्रक)"
+      ],
+      "a": 3,
+      "ee": "Illite (2:1 non-expanding) and vermiculite strongly fix K+ and NH4+ ions whose unhydrated ionic radii closely match the hexagonal silica sheet cavities.",
+      "eh": "इलाइट (2:1 अप्रसारशील) और वर्मिक्यूलाइट में K+ व NH4+ आयन षट्कोणीय छिद्रों में फँसकर प्रबल पोटैशियम स्थिरीकरण करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Soil Science",
+      "qe": "If a soil sample contains 0.60% Organic Carbon (by Walkley-Black), its estimated Organic Matter percentage using the Van Bemmelen conversion factor (1.724) is approximately:",
+      "qh": "यदि किसी मृदा नमूने में 0.60% कार्बनिक कार्बन पाया जाता है, तो वैन बेमेलेन गुणांक (1.724) के अनुसार उसमें कार्बनिक पदार्थ का प्रतिशत लगभग कितना होगा?",
+      "oe": [
+        "1.03%",
+        "0.35%",
+        "1.72%",
+        "2.40%"
+      ],
+      "oh": [
+        "1.03%",
+        "0.35%",
+        "1.72%",
+        "2.40%"
+      ],
+      "a": 0,
+      "ee": "Organic Matter (%) = Organic Carbon (%) x 1.724 = 0.60 x 1.724 = 1.034% (~1.03%), based on humus containing ~58% carbon (100/58 = 1.724).",
+      "eh": "कार्बनिक पदार्थ (%) = 0.60 × 1.724 = 1.03% (ह्यूमस में ~58% कार्बन होता है, अतः 100/58 = 1.724)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Soil Science",
+      "qe": "In the Soil Fertility Rating scale used across India, available soil Nitrogen (by alkaline KMnO4) is rated as 'Medium' when it falls within:",
+      "qh": "भारत में प्रयुक्त मृदा उर्वरता श्रेणीकरण में क्षारीय KMnO4 द्वारा मापा गया उपलब्ध नाइट्रोजन किस परास में 'मध्यम' (Medium) माना जाता है?",
+      "oe": [
+        "10 to 25 kg N/ha",
+        "280 to 560 kg N/ha",
+        "110 to 280 kg N/ha",
+        "560 to 840 kg N/ha"
+      ],
+      "oh": [
+        "10 से 25 किग्रा N/हे.",
+        "280 से 560 किग्रा N/हे.",
+        "110 से 280 किग्रा N/हे.",
+        "560 से 840 किग्रा N/हे."
+      ],
+      "a": 1,
+      "ee": "Indian fertility limits: Available N (<280 Low, 280-560 Medium, >560 High); Available P (<10 Low, 10-25 Medium, >25 High); Available K (<110 Low, 110-280 Medium, >280 High kg/ha).",
+      "eh": "भारतीय मानक: उपलब्ध N (280-560 मध्यम), उपलब्ध P (10-25 मध्यम) तथा उपलब्ध K (110-280 किग्रा/हे. मध्यम) होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Soil Science",
+      "qe": "Which chelating agent is universally used in Lindsay and Norvell's (1978) soil extractant at pH 7.3 to simultaneously determine plant-available Zn, Fe, Cu, and Mn?",
+      "qh": "लिंडसे और नॉरवेल (1978) की pH 7.3 वाली मृदा निष्कर्षण विधि में उपलब्ध Zn, Fe, Cu और Mn के एक साथ आकलन हेतु कौन सा कीलेटिंग कारक प्रयुक्त होता है?",
+      "oe": [
+        "NaHCO3 (0.5 M)",
+        "EDTA (0.500 M)",
+        "DTPA (0.005 M)",
+        "KMnO4 (0.32%)"
+      ],
+      "oh": [
+        "NaHCO3 (0.5 M)",
+        "EDTA (0.500 M)",
+        "DTPA (0.005 M)",
+        "KMnO4 (0.32%)"
+      ],
+      "a": 2,
+      "ee": "DTPA (Diethylenetriaminepentaacetic acid, 0.005 M + 0.01 M CaCl2 + 0.1 M TEA at pH 7.3) extracts available cationic micronutrients (Zn, Fe, Cu, Mn) without dissolving CaCO3.",
+      "eh": "लिंडसे व नॉरवेल की DTPA (0.005 M, pH 7.3) विधि से मृदा में उपलब्ध सूक्ष्म पोषक तत्वों (Zn, Fe, Cu, Mn) का एक साथ विश्लेषण किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Soil Science",
+      "qe": "Which nutrient element is the central coordinating metal atom located at the core of the porphyrin ring of every chlorophyll molecule?",
+      "qh": "प्रत्येक क्लोरोफिल अणु के पोरफाइरिन वलय के केंद्र में स्थित केंद्रीय समन्वयक धातु परमाणु कौन सा पोषक तत्व है?",
+      "oe": [
+        "Iron atom (Fe)",
+        "Manganese (Mn)",
+        "Molybdenum (Mo)",
+        "Magnesium (Mg)"
+      ],
+      "oh": [
+        "लौह परमाणु (Fe)",
+        "मैंगनीज (Mn)",
+        "मॉलिब्डेनम (Mo)",
+        "मैग्नीशियम (Mg)"
+      ],
+      "a": 3,
+      "ee": "Magnesium (Mg2+) sits at the center of the chlorophyll porphyrin ring; Fe is required for chlorophyll synthesis (not part of its structure); Mg deficiency causes interveinal chlorosis on older leaves.",
+      "eh": "मैग्नीशियम (Mg) क्लोरोफिल के पोरफाइरिन वलय का केंद्रीय परमाणु है; इसकी कमी से पुरानी पत्तियों में अंतःशिरीय क्लोरोसिस होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Soil Science",
+      "qe": "In the fertilizer classification, 'Diammonium Phosphate (DAP)' — India's most widely applied complex phosphatic fertilizer — supplies which exact guaranteed nutrient grade?",
+      "qh": "भारत के सर्वाधिक प्रयुक्त जटिल फास्फेटिक उर्वरक 'डाइअमोनियम फॉस्फेट (DAP)' में पोषक तत्वों का मानक अनुपात (N-P2O5-K2O) क्या होता है?",
+      "oe": [
+        "18-46-0",
+        "12-32-16",
+        "20-20-0",
+        "16-20-0"
+      ],
+      "oh": [
+        "18-46-0",
+        "12-32-16",
+        "20-20-0",
+        "16-20-0"
+      ],
+      "a": 0,
+      "ee": "DAP contains 18% N (all in ammoniacal NH4+ form) and 46% P2O5 (41% water-soluble) with 0% K2O.",
+      "eh": "DAP में 18% नाइट्रोजन (अमोनियाकल रूप) और 46% P2O5 (फास्फोरस) होता है, जबकि पोटैशियम 0% होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Soil Science",
+      "qe": "Which soil conservation mechanical measure is recommended specifically on steep hill slopes (>16-33% slope) where contour bunding fails and level cropping strips are needed?",
+      "qh": "तीव्र पहाड़ी ढलानों (>16-33% ढाल) पर जहाँ समोच्च मेड़बंदी विफल हो जाती है, वहाँ समतल खेती हेतु कौन सा यांत्रिक मृदा संरक्षण उपाय अनुशंसित है?",
+      "oe": [
+        "Contour bunding",
+        "Bench terracing",
+        "Graded bunding",
+        "Subsoil ripping"
+      ],
+      "oh": [
+        "समोच्च मेड़बंदी (कंटूर बंडिंग)",
+        "सीढ़ीदार खेत (बेंच टेरेसिंग)",
+        "क्रमित मेड़बंदी (ग्रेडेड बंडिंग)",
+        "अधोमृदा रिपिंग जुताई"
+      ],
+      "a": 1,
+      "ee": "Contour bunding suits <6% slope in low rainfall (<600 mm); graded bunding suits <6% slope in high rainfall (>600 mm); bench terracing is mandatory on steep 16-33% hill slopes.",
+      "eh": "6% से कम ढाल पर समोच्च/क्रमित मेड़बंदी और 16-33% तीव्र पहाड़ी ढाल पर सीढ़ीदार खेत (बेंच टेरेसिंग) बनाए जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Plant Physiology",
+      "qe": "Which hormone-mediated triple response is classically observed in dark-grown dicot seedlings exposed to gaseous ethylene?",
+      "qh": "गैसीय एथिलीन के संपर्क में आने पर अंधेरे में उगते द्विबीजपत्री नवोद्भिदों में कौन सी विशिष्ट 'त्रि-प्रतिक्रिया' (Triple response) दिखाई देती है?",
+      "oe": [
+        "Profuse rooting, open cotyledon, greening",
+        "Rapid elongation, thin stem, vertical tip",
+        "Reduced elongation, thick stem, apical hook",
+        "Early flowering, leaf shedding, wilting"
+      ],
+      "oh": [
+        "अत्यधिक जड़ें, खुले बीजपत्र और हरियाली",
+        "तीव्र लंबाई, पतला तना और सीधा शीर्ष",
+        "कम लंबाई, मोटा तना और शीर्ष हुक",
+        "शीघ्र पुष्पन, पत्ती झड़ना और म्लानि"
+      ],
+      "a": 2,
+      "ee": "Ethylene's triple response (Neljubow, 1901) — inhibited stem elongation, radial stem swelling, and exaggerated apical hook — helps seedlings push safely through crusted soil.",
+      "eh": "एथिलीन की त्रि-प्रतिक्रिया (लंबाई में कमी, तना मोटा होना और शीर्ष हुक झुकना) नवोद्भिद को कठोर मृदा पपड़ी से सुरक्षित बाहर निकलने में मदद करती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Plant Physiology",
+      "qe": "In the biological classification of proteins, the primary force stabilizing the alpha-helix and beta-pleated sheet secondary structures of a polypeptide chain is:",
+      "qh": "प्रोटीन संरचना में किसी पॉलीपेप्टाइड श्रृंखला की अल्फा-हेलिक्स और बीटा-प्लीटेड शीट द्वितीयक संरचनाओं को स्थिर रखने वाला मुख्य बल कौन सा है?",
+      "oe": [
+        "Ionic salt-bridge attractions",
+        "Covalent disulfide linkages",
+        "Hydrophobic core interactions",
+        "Intramolecular hydrogen bonds"
+      ],
+      "oh": [
+        "आयनिक लवण-सेतु आकर्षण",
+        "सहसंयोजक डाइसल्फाइड बंध",
+        "जलविरोधी क्रोड अंतःक्रियाएँ",
+        "अंतः-आणविक हाइड्रोजन बंध"
+      ],
+      "a": 3,
+      "ee": "Hydrogen bonds between backbone carbonyl oxygen (C=O) and amide hydrogen (N-H) stabilize alpha-helices and beta-sheets; disulfide/hydrophobic/ionic bonds stabilize tertiary structure.",
+      "eh": "पेप्टाइड रीढ़ के C=O और N-H समूहों के बीच हाइड्रोजन बंध द्वितीयक संरचना (अल्फा-हेलिक्स/बीटा-शीट) को स्थायित्व प्रदान करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Plant Physiology",
+      "qe": "Which essential mineral ion plays a unique direct role in the water-splitting reaction (photolysis) of Photosystem II alongside Cl- and Ca2+?",
+      "qh": "फोटोसिस्टम-II की जल-विखंडन अभिक्रिया (प्रकाश-अपघटन) में Cl⁻ और Ca2+ के साथ कौन सा अनिवार्य खनिज आयन प्रत्यक्ष उत्प्रेरक भूमिका निभाता है?",
+      "oe": [
+        "Manganese (Mn2+)",
+        "Zinc ion (Zn2+)",
+        "Cobalt ion (Co2+)",
+        "Copper ion (Cu2+)"
+      ],
+      "oh": [
+        "मैंगनीज (Mn2+)",
+        "जिंक आयन (Zn2+)",
+        "कोबाल्ट आयन (Co2+)",
+        "ताँबा आयन (Cu2+)"
+      ],
+      "a": 0,
+      "ee": "Four manganese atoms form the catalytic Mn4CaO5 cluster of the oxygen-evolving complex (OEC) in PS-II that oxidizes water to O2.",
+      "eh": "PS-II के ऑक्सीजन-उत्सर्जक संकुल (OEC) में मैंगनीज (Mn4CaO5 क्लस्टर) जल के प्रकाश-अपघटन को सीधे उत्प्रेरित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Plant Physiology",
+      "qe": "In plant water relations, the movement of water exclusively through the continuous non-living cell walls and intercellular spaces of the root cortex up to the Casparian strip is called:",
+      "qh": "जड़ के वल्कुट की निर्जीव कोशिका भित्तियों और अंतःकोशिकीय अवकाशों से होकर कैस्पेरियन पट्टी तक जल के प्रवाह को क्या कहते हैं?",
+      "oe": [
+        "Symplastic pathway",
+        "Apoplastic pathway",
+        "Transmembrane route",
+        "Vacuolar transport"
+      ],
+      "oh": [
+        "सिम्प्लास्टिक पथ (Symplastic)",
+        "एपोप्लास्टिक पथ (Apoplastic)",
+        "पार-झिल्ली मार्ग (Transmembrane)",
+        "रसधानी परिवहन (Vacuolar)"
+      ],
+      "a": 1,
+      "ee": "Water moves passively via the apoplast (cell walls) until the suberized Casparian strip of the endodermis forces it across the plasma membrane into the symplast.",
+      "eh": "एपोप्लास्टिक पथ में जल कोशिका भित्तियों से बहता है, किंतु अंतस्त्वचा की सुबेरिन-युक्त कैस्पेरियन पट्टी पर उसे सिम्प्लास्ट (जीवद्रव्य) में प्रवेश करना पड़ता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Plant Physiology",
+      "qe": "Which enzyme catalyzes the carboxylation of ribulose-1,5-bisphosphate (RuBP) in the Calvin cycle and is the most abundant protein on Earth?",
+      "qh": "कैल्विन चक्र में राइबुलोज़-1,5-बिसफॉस्फेट (RuBP) के कार्बोक्सिलीकरण को उत्प्रेरित करने वाला पृथ्वी पर सर्वाधिक प्रचुर प्रोटीन एंजाइम कौन सा है?",
+      "oe": [
+        "ATP synthase",
+        "PEP carboxylase",
+        "RuBisCO enzyme",
+        "Carbonic anhydrase"
+      ],
+      "oh": [
+        "ATP सिंथेज़",
+        "PEP कार्बोक्सिलेज़",
+        "रुबिस्को एंजाइम",
+        "कार्बोनिक एनहाइड्रेज़"
+      ],
+      "a": 2,
+      "ee": "RuBisCO (Ribulose-1,5-bisphosphate carboxylase/oxygenase) constitutes up to 50% of soluble leaf protein in C3 plants, catalyzing both carbon fixation and photorespiration.",
+      "eh": "रुबिस्को (RuBisCO) C3 पत्तियों के घुलनशील प्रोटीन का ~50% भाग होता है और कैल्विन चक्र में CO2 स्थिरीकरण का प्रथम चरण उत्प्रेरित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Plant Physiology",
+      "qe": "In biochemical nutrition, which fat-soluble vitamin is synthesized in animals from the plant carotenoid pigment beta-carotene (provitamin A)?",
+      "qh": "जैव-रासायनिक पोषण में कौन सा वसा-घुलनशील विटामिन पादप कैरोटीनॉइड वर्णक बीटा-कैरोटीन (प्रोविटामिन-A) से संश्लेषित होता है?",
+      "oe": [
+        "Vitamin K (Phylloquinone)",
+        "Vitamin D (Calciferol)",
+        "Vitamin E (Tocopherol)",
+        "Vitamin A (Retinol)"
+      ],
+      "oh": [
+        "विटामिन K (फाइलोक्विनोन)",
+        "विटामिन D (कैल्सीफेरॉल)",
+        "विटामिन E (टोकोफेरॉल)",
+        "विटामिन A (रेटिनॉल)"
+      ],
+      "a": 3,
+      "ee": "Beta-carotene (abundant in carrot, mango, papaya, sweet potato, Golden Rice) is cleaved enzymatically in the intestine into Vitamin A (retinol).",
+      "eh": "गाजर, आम, पपीता व गोल्डन राइस में प्रचुर बीटा-कैरोटीन शरीर में एंजाइम द्वारा विटामिन-A (रेटिनॉल) में परिवर्तित होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Plant Physiology",
+      "qe": "Which anti-transpirant chemical — applied at very low concentration (10⁻⁴ M) — reduces transpiration by inducing partial stomatal closure in crops?",
+      "qh": "अत्यंत कम सांद्रता (10⁻⁴ M) पर प्रयुक्त कौन सा वाष्पोत्सर्जन-रोधी रसायन फसलों में आंशिक रंध्र बंद करके वाष्पोत्सर्जन घटाता है?",
+      "oe": [
+        "Phenylmercuric acetate (PMA)",
+        "Kaolin white clay spray",
+        "Mobileaf waxy emulsion",
+        "Cycocel growth retardant"
+      ],
+      "oh": [
+        "फिनाइलमर्क्यूरिक एसीटेट",
+        "काओलिन सफेद मिट्टी छिड़काव",
+        "मोबिलीफ मोमी पायस",
+        "साइकोसेल वृद्धि मंदक"
+      ],
+      "a": 0,
+      "ee": "Stomata-closing antitranspirants: PMA, ABA, atrazine (low dose), CO2; Reflectant: Kaolin; Film-forming: Mobileaf, hexadecanol; Growth retardant: Cycocel (CCC).",
+      "eh": "PMA और ABA रंध्र-बंद करने वाले, काओलिन परावर्तक, मोबिलीफ फिल्म-निर्माता तथा साइकोसेल वृद्धि-मंदक वाष्पोत्सर्जन-रोधी हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Plant Physiology",
+      "qe": "During anaerobic glycolysis (alcoholic fermentation) in waterlogged roots, pyruvate is converted first to acetaldehyde and then to ethanol with regeneration of:",
+      "qh": "जलमग्न जड़ों में अवायवीय किण्वन (एल्कोहॉलिक किण्वन) के दौरान पाइरुवेट पहले एसिटेल्डिहाइड और फिर एथेनॉल में बदलता है, जिससे किसका पुनर्जनन होता है?",
+      "oe": [
+        "FADH2 to drive Krebs cycle",
+        "NAD+ to sustain glycolysis",
+        "O2 to support mitochondria",
+        "NADPH to run Calvin cycle"
+      ],
+      "oh": [
+        "क्रेब्स चक्र हेतु FADH2 का",
+        "ग्लाइकोलिसिस हेतु NAD+ का",
+        "माइटोकॉन्ड्रिया हेतु O2 का",
+        "कैल्विन चक्र हेतु NADPH का"
+      ],
+      "a": 1,
+      "ee": "Fermentation oxidizes NADH back to NAD+ so glyceraldehyde-3-phosphate dehydrogenase can keep running glycolysis to generate 2 net ATP per glucose under anoxia.",
+      "eh": "अवायवीय किण्वन में NADH पुनः NAD+ में ऑक्सीकृत होता है ताकि ऑक्सीजन के बिना भी ग्लाइकोलिसिस से 2 शुद्ध ATP बनते रहें।"
+    },
+    {
+      "s": "A",
+      "source_type": "Horticulture",
+      "qe": "In grape (Vitis vinifera) production, spraying Gibberellic Acid (GA3, 25-50 ppm) at the pre-bloom and berry-set stages of Thompson Seedless is done primarily to:",
+      "qh": "थॉम्पसन सीडलेस अंगूर उत्पादन में पुष्पन-पूर्व और दाना बनते समय जिबरेलिक अम्ल (GA3, 25-50 ppm) के छिड़काव का मुख्य उद्देश्य क्या है?",
+      "oe": [
+        "Accelerate winter leaf senescence",
+        "Induce seed formation inside berries",
+        "Elongate rachis and enlarge berry size",
+        "Increase skin astringency and tannins"
+      ],
+      "oh": [
+        "शीतकालीन पत्ती जीर्णता तेज करना",
+        "दानों के भीतर बीज निर्माण प्रेरित करना",
+        "गुच्छा लंबा करना व दाना आकार बढ़ाना",
+        "छिलके का कसैलापन व टैनिन बढ़ाना"
+      ],
+      "a": 2,
+      "ee": "GA3 stretches the rachis (reducing bunch compactness/rot), thins excess blossoms, and markedly increases berry size and export grade of seedless grapes.",
+      "eh": "GA3 अंगूर के गुच्छे को लंबा कर सघनता घटाता है तथा बीज-रहित दानों के आकार और निर्यात गुणवत्ता में उल्लेखनीय वृद्धि करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Horticulture",
+      "qe": "Which physiological disorder of pomegranate — causing irregular splitting of the leathery rind just before harvest — is aggravated by irregular irrigation and boron/calcium deficiency?",
+      "qh": "अनार की कटाई से ठीक पहले अनियमित सिंचाई व बोरॉन/कैल्शियम की कमी से चमड़े जैसा छिलका फट जाने वाला प्रमुख विकार कौन सा है?",
+      "oe": [
+        "Aril browning",
+        "Internal breakdown",
+        "Sunscald necrosis",
+        "Fruit cracking"
+      ],
+      "oh": [
+        "एरिल भूरापन विकार",
+        "आंतरिक विघटन विकार",
+        "धूप झुलसा परिगलन",
+        "फल फटना दैहिक विकार"
+      ],
+      "a": 3,
+      "ee": "Fruit cracking is the most serious physiological disorder of pomegranate (especially under dry-wet moisture swings and B/Ca deficiency); drip irrigation and 0.2% borax reduce it.",
+      "eh": "अनार में फल फटना (Fruit cracking) सर्वाधिक गंभीर दैहिक विकार है, जिसे नियमित ड्रिप सिंचाई और 0.2% बोरेक्स छिड़काव से कम किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Horticulture",
+      "qe": "In apple orchards, 'Delicious' cultivars (Red Delicious, Royal Delicious) are self-incompatible and require planting at least 20-33% pollinizer varieties (such as Golden Delicious) because:",
+      "qh": "सेब के बागों में 'डिलीशियस' किस्में स्व-असंगत होती हैं और कम से कम 20-33% परागणकारी किस्में (जैसे गोल्डन डिलीशियस) लगाना क्यों अनिवार्य है?",
+      "oe": [
+        "Cross-pollination by bees is essential for fruit set",
+        "Pollinizers fix atmospheric nitrogen for roots",
+        "Pollinizers repel woolly apple aphid colonies",
+        "Delicious trees produce only female flowers"
+      ],
+      "oh": [
+        "फलन हेतु मधुमक्खियों द्वारा पर-परागण अनिवार्य है",
+        "परागणकारी जड़ों हेतु नाइट्रोजन स्थिर करते हैं",
+        "परागणकारी वूली एफिड को दूर भगाते हैं",
+        "डिलीशियस वृक्षों में केवल मादा फूल आते हैं"
+      ],
+      "a": 0,
+      "ee": "Most commercial apple cultivars exhibit gametophytic self-incompatibility, requiring synchronous-blooming diploid pollinizers (Golden Delicious, Red Gold, Manchurian crab) and honeybees.",
+      "eh": "सेब की अधिकांश व्यावसायिक किस्में स्व-असंगत होती हैं, अतः पर्याप्त फलन के लिए 20-33% परागणकारी किस्में और मधुमक्खी परागण आवश्यक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Horticulture",
+      "qe": "Which cool-season vegetable belonging to family Brassicaceae produces an edible swollen fleshy stem above the ground ('knob') rather than a curd or head?",
+      "qh": "ब्रैसिकेसी कुल की कौन सी शीतकालीन सब्जी कर्ड या शीर्ष के बजाय भूमि के ऊपर फूला हुआ मांसल खाद्य तना ('नॉब' / गाँठ) बनाती है?",
+      "oe": [
+        "Broccoli (Sprouting)",
+        "Knol-khol (Kohlrabi)",
+        "Savoy cabbage",
+        "Brussels sprout"
+      ],
+      "oh": [
+        "ब्रोकोली (अंकुरित)",
+        "गाँठगोभी (नोल-खोल)",
+        "सेवॉय पत्तागोभी",
+        "ब्रसेल्स स्प्राउट"
+      ],
+      "a": 1,
+      "ee": "Knol-khol (Brassica oleracea var. gongylodes) forms an edible swollen stem (knob) above ground; cauliflower/broccoli form curds/heads, and Brussels sprouts form axillary buds.",
+      "eh": "गाँठगोभी (Brassica oleracea var. gongylodes) में भूमि के ऊपर तना फूलकर खाद्य गाँठ (नॉब) बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Horticulture",
+      "qe": "The characteristic 'red color' of ripe tomato fruits is due to the carotenoid pigment lycopene, whose biosynthesis is sharply inhibited when ambient temperature exceeds:",
+      "qh": "पके टमाटर का विशिष्ट लाल रंग लाइकोपीन कैरोटीनॉइड के कारण होता है, जिसका संश्लेषण किस तापमान से अधिक होने पर तेजी से अवरुद्ध हो जाता है?",
+      "oe": [
+        "45°C (optimal 38-40°C)",
+        "15°C (optimal 8-10°C)",
+        "30°C (optimal 21-24°C)",
+        "20°C (optimal 12-15°C)"
+      ],
+      "oh": [
+        "45°C (अनुकूलतम 38-40°C)",
+        "15°C (अनुकूलतम 8-10°C)",
+        "30°C (अनुकूलतम 21-24°C)",
+        "20°C (अनुकूलतम 12-15°C)"
+      ],
+      "a": 2,
+      "ee": "Lycopene synthesis peaks at 21-24°C and virtually ceases above 30°C (and below 10°C), causing summer tomatoes to turn pale yellowish-orange (beta-carotene still forms).",
+      "eh": "टमाटर में लाइकोपीन निर्माण 21-24°C पर सर्वोत्तम होता है और 30°C से ऊपर रुक जाता है, जिससे गर्मी के टमाटर पीले-नारंगी रह जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Horticulture",
+      "qe": "In onion (Allium cepa), the volatile sulphur compound responsible for pungency and lachrymatory (tear-inducing) effect upon slicing is:",
+      "qh": "प्याज (Allium cepa) को काटने पर तीखेपन और आँखों में आँसू आने के लिए उत्तरदायी वाष्पशील सल्फर यौगिक कौन सा है?",
+      "oe": [
+        "Capsaicin alkaloid",
+        "Diallyl disulphide oil",
+        "Allyl isothiocyanate",
+        "Allyl propyl disulphide"
+      ],
+      "oh": [
+        "कैप्सेसिन एल्कलॉइड",
+        "डाइएलाइल डाइसल्फाइड तेल",
+        "एलाइल आइसोथियोसाइनेट",
+        "एलाइल प्रोपाइल डाइसल्फाइड"
+      ],
+      "a": 3,
+      "ee": "Onion pungency is due to allyl propyl disulphide (and syn-propanethial-S-oxide tear factor); garlic pungency is due to diallyl disulphide / allicin.",
+      "eh": "प्याज का तीखापन एलाइल प्रोपाइल डाइसल्फाइड के कारण और लहसुन का तीखापन डाइएलाइल डाइसल्फाइड (एलिसिन) के कारण होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Horticulture",
+      "qe": "In post-harvest cold storage of tropical fruits (banana, mango, papaya), storing fruits below 10-12°C induces physiological damage known as:",
+      "qh": "केला, आम और पपीता जैसे उष्णकटिबंधीय फलों को 10-12°C से कम तापमान पर शीतगृह में रखने से उत्पन्न दैहिक क्षति क्या कहलाती है?",
+      "oe": [
+        "Chilling injury",
+        "Freezing burn",
+        "Solar scald rot",
+        "Bitter pit rot"
+      ],
+      "oh": [
+        "शीत आघात (Chilling injury)",
+        "हिमीकरण दग्ध (Freezing)",
+        "सौर झुलसा (Solar scald)",
+        "बिटर पिट (Bitter pit)"
+      ],
+      "a": 0,
+      "ee": "Tropical fruits suffer chilling injury (surface pitting, peel blackening, failure to ripen) at non-freezing temperatures below 10-13°C; banana is stored safely at 13-14°C.",
+      "eh": "उष्णकटिबंधीय फलों को 10-12°C से नीचे रखने पर बिना जमे ही छिलका काला पड़ने व न पकने की क्षति होती है, जिसे शीत आघात (Chilling injury) कहते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Horticulture",
+      "qe": "Which loose flower crop is strictly a 'short-day plant' requiring critical dark periods for bud initiation, enabling year-round greenhouse production via blackout curtains?",
+      "qh": "कौन सी पुष्प फसल एक 'अल्प-प्रदीप्तिकाली पौधा' है जिसमें कली बनने हेतु क्रांतिक अंधकार अवधि चाहिए, जिससे पॉलीहाउस में ब्लैकआउट पर्दों से वर्षभर उत्पादन होता है?",
+      "oe": [
+        "Gladiolus (Gladiolus spp.)",
+        "Chrysanthemum (Dendranthema)",
+        "Marigold (Tagetes patula)",
+        "Tuberose (Polianthes)"
+      ],
+      "oh": [
+        "ग्लेडियोलस (Gladiolus)",
+        "गुलदाउदी (क्राइसैंथिमम)",
+        "गेंदा (Tagetes patula)",
+        "रजनीगंधा (पोलिएंथस)"
+      ],
+      "a": 1,
+      "ee": "Chrysanthemum (Queen of the East) is a classic quantitative short-day plant; growers use black cloth to shorten daylength in summer and night-break lighting to keep plants vegetative in winter.",
+      "eh": "गुलदाउदी (पूर्व की रानी) अल्प-प्रदीप्तिकाली फसल है; ब्लैकआउट पर्दों से कृत्रिम लघु दिवस देकर वर्षभर इसके फूल उगाए जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Horticulture",
+      "qe": "In tea (Camellia sinensis) plantations of Assam and Darjeeling, the plucking standard yielding the finest orthodox quality tea leaves is:",
+      "qh": "असम और दार्जिलिंग के चाय बागानों में सर्वोत्तम ऑर्थोडॉक्स गुणवत्ता वाली चाय हेतु पत्तियों की तुड़ाई का मानक क्या है?",
+      "oe": [
+        "Single old woody shoot tip",
+        "Four mature basal stem leaves",
+        "Two leaves and a terminal bud",
+        "Whole pruned winter branch"
+      ],
+      "oh": [
+        "एक पुराना काष्ठीय प्ररोह सिरा",
+        "चार परिपक्व निचली तना पत्तियाँ",
+        "दो कोमल पत्तियाँ और एक कली",
+        "पूरी छँटाई की गई शीत शाखा"
+      ],
+      "a": 2,
+      "ee": "Fine plucking harvests the unopened apical bud and two youngest tender leaves ('two leaves and a bud'), which have peak concentrations of polyphenols (catechins) and caffeine.",
+      "eh": "सर्वोत्तम गुणवत्ता की चाय हेतु 'दो कोमल पत्तियाँ और एक शीर्ष कली' (Two leaves and a bud) तोड़ी जाती है जिसमें सर्वाधिक पॉलीफेनॉल व कैफीन होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Entomology",
+      "qe": "Which major pest of rice folds leaf blades longitudinally into tubular shelters using silk threads and scrapes green chlorophyll, leaving papery white longitudinal streaks?",
+      "qh": "धान का कौन सा प्रमुख कीट रेशमी धागों से पत्तियों को लंबाई में लपेटकर नली बनाता है और हरा क्लोरोफिल खुरचकर सफेद कागज़ी धारियाँ छोड़ देता है?",
+      "oe": [
+        "Nymphula depunctalis",
+        "Scirpophaga incertulas",
+        "Dicladispa armigera",
+        "Cnaphalocrocis medinalis"
+      ],
+      "oh": [
+        "निम्फुला डिपंक्टैलिस",
+        "स्किर्पोफैगा इनसर्टुलस",
+        "डाइक्लैडिस्पा आर्मीजेरा",
+        "नेफैलोक्रेसिस मेडिनैलिस"
+      ],
+      "a": 3,
+      "ee": "Rice leaf folder (Cnaphalocrocis medinalis) folds single leaves longitudinally and scrapes mesophyll; Dicladispa armigera (rice hispa) grubs mine inside leaves; Nymphula is rice caseworm.",
+      "eh": "धान का पत्ती लपेटक (Cnaphalocrocis medinalis) पत्ती को नलीनुमा मोड़कर क्लोरोफिल खुरचता है, जिससे सफेद कागज़ी धारियाँ बन जाती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Entomology",
+      "qe": "In mango orchards across North India, the giant mealybug (Drosicha mangiferae) nymphs crawl UP tree trunks from soil in December-January and are cheaply blocked by:",
+      "qh": "उत्तर भारत के आम बागों में दिसंबर-जनवरी में मृदा से वृक्ष के तने पर चढ़ने वाले मिलीबग (Drosicha mangiferae) के शिशुओं को सस्ते में कैसे रोका जाता है?",
+      "oe": [
+        "Alkathene slippery trunk banding",
+        "Aerial fogging of sulphur dust",
+        "Flooding orchard floor with urea",
+        "Pruning entire top canopy crown"
+      ],
+      "oh": [
+        "तने पर फिसलनदार एल्काथीन पट्टी बाँधकर",
+        "गंधक चूर्ण के हवाई धुएँ द्वारा",
+        "बाग की सतह पर यूरिया बाढ़ द्वारा",
+        "वृक्ष का संपूर्ण ऊपरी छत्र काटकर"
+      ],
+      "a": 0,
+      "ee": "Female mango mealybugs lay eggs in soil during May; wrapping 25-30 cm wide 400-gauge alkathene (polythene) bands greased at lower edges around trunks in Dec blocks ascending crawlers.",
+      "eh": "दिसंबर में आम के तने के चारों ओर 25-30 सेमी चौड़ी चिकनी एल्काथीन (पॉलीथीन) पट्टी व ग्रीस लगाने से मृदा से चढ़ने वाले मिलीबग रुक जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Entomology",
+      "qe": "Which hymenopteran larval parasitoid is mass-multiplied and released against coconut black-headed caterpillar (Opisina arenosella) in South Indian coconut belts?",
+      "qh": "दक्षिण भारत के नारियल क्षेत्रों में ब्लैक-हेडेड कैटरपिलर (Opisina arenosella) के जैविक नियंत्रण हेतु किस लार्वा परजीव्याभ का बहुगुणन व विमोचन किया जाता है?",
+      "oe": [
+        "Trichogramma japonicum",
+        "Goniozus nephantidis",
+        "Encarsia formosa",
+        "Cotesia flavipes"
+      ],
+      "oh": [
+        "ट्राइकोग्रामा जैपोनिकम",
+        "गोनियोज़स नेफैंटिडिस",
+        "एनकार्सिया फॉर्मोसा",
+        "कोटेशिया फ्लेविपेस"
+      ],
+      "a": 1,
+      "ee": "Goniozus nephantidis (Bethylidae) and Bracon brevicornis are larval parasitoids of Opisina arenosella; Trichogramma japonicum targets rice yellow stem borer; Cotesia flavipes targets sugarcane borers.",
+      "eh": "गोनियोज़स नेफैंटिडिस नारियल ब्लैक-हेडेड कैटरपिलर का प्रमुख लार्वा परजीव्याभ है; ट्राइकोग्रामा जैपोनिकम धान तना छेदक हेतु है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Entomology",
+      "qe": "Which insect respiratory structure — consisting of external paired openings along the thorax and abdomen — regulates gas exchange and water loss via muscular valves?",
+      "qh": "कीट श्वसन तंत्र में वक्ष और उदर के पार्श्वों पर स्थित युग्मित बाहरी छिद्र, जो पेशीय कपाटों द्वारा गैस विनिमय व जल हानि नियंत्रित करते हैं, क्या कहलाते हैं?",
+      "oe": [
+        "Book lungs (Lamellae)",
+        "Tracheoles (End cells)",
+        "Spiracles (Stigmata)",
+        "Malpighian pores"
+      ],
+      "oh": [
+        "बुक लंग्स (पटलिकाएँ)",
+        "ट्रैकियोल्स (अंत्य कोशिका)",
+        "श्वासरंध्र (Spiracles)",
+        "मैल्पीघी छिद्र"
+      ],
+      "a": 2,
+      "ee": "Insects breathe through paired segmental spiracles (typically 2 thoracic + 8 abdominal pairs) opening into branching chitin-lined tracheae and terminal tracheoles.",
+      "eh": "कीट वक्ष व उदर पर स्थित युग्मित श्वासरंध्रों (Spiracles) से श्वसन करते हैं जो श्वासनलियों (Tracheae) और ट्रैकियोल्स से जुड़े रहते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Entomology",
+      "qe": "The 'Termite' (Odontotermes obesus), a major subterranean pest of rainfed wheat, sugarcane, and orchard trees, digests woody cellulose inside its hindgut with the aid of:",
+      "qh": "असिंचित गेहूँ, गन्ना और फलोद्यानों का प्रमुख भूमिगत कीट दीमक (Odontotermes obesus) अपनी पश्चांत्र में काष्ठीय सेल्यूलोज़ का पाचन किसकी सहायता से करता है?",
+      "oe": [
+        "External fungal leaf gardens only",
+        "Acidic gastric pepsin enzymes",
+        "Alkaline salivary amylase juice",
+        "Symbiotic protozoa and bacteria"
+      ],
+      "oh": [
+        "केवल बाहरी कवक पत्ती उद्यान",
+        "अम्लीय जठर पेप्सिन एंजाइम",
+        "क्षारीय लार एमाइलेज़ रस",
+        "सहजीवी प्रोटोजोआ और जीवाणु"
+      ],
+      "a": 3,
+      "ee": "Termites rely on mutualistic gut flagellates (Trichonympha in lower termites) and bacteria/fungus combs (Termitomyces in higher Macrotermitinae) producing cellulase enzymes.",
+      "eh": "दीमक अपनी आंत में मौजूद सहजीवी प्रोटोजोआ/जीवाणु (और उच्च दीमकों में कवक उद्यान) के सेल्युलेज़ एंजाइम की सहायता से सेल्यूलोज़ पचाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Entomology",
+      "qe": "Which insect pest of pulses (chickpea, pigeonpea, greengram, cowpea) is the most destructive storage bruchid, gluing translucent white oval eggs directly onto seed coats?",
+      "qh": "चना, अरहर, मूँग और लोबिया का सर्वाधिक विनाशकारी भंडारण ब्रूचिड कीट कौन सा है, जो सीधे बीज के छिलके पर पारभासी सफेद अंडाकार अंडे चिपकाता है?",
+      "oe": [
+        "Callosobruchus chinensis",
+        "Rhyzopertha dominica",
+        "Sitophilus granarius",
+        "Lasioderma serricorne"
+      ],
+      "oh": [
+        "कैलोसोब्रुकस चाइनेंसिस",
+        "राइज़ोपर्था डोमिनिका",
+        "सिटोफिलस ग्रैनेरियस",
+        "लैसियोडर्मा सेरीकॉर्नी"
+      ],
+      "a": 0,
+      "ee": "Pulse beetle (Callosobruchus chinensis / C. maculatus) lays white eggs glued on pulse seeds and emerges through neat circular windows; Rhyzopertha is lesser grain borer.",
+      "eh": "दलहन घुन (कैलोसोब्रुकस चाइनेंसिस) दलहनों के बीजों पर सफेद अंडे चिपकाता है और गोल छेद बनाकर बाहर निकलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Entomology",
+      "qe": "In the mode of action of 'Insect Growth Regulators (IGRs)' such as novaluron and diflubenzuron, insect larvae die during molting specifically because these chemicals:",
+      "qh": "नोवाल्यूरॉन और डाइफ्लूबेन्ज़ूरॉन जैसे 'कीट वृद्धि नियामकों (IGRs)' के प्रभाव से कीट लार्वा निर्मोचन के समय विशेष रूप से किस कारण मर जाते हैं?",
+      "oe": [
+        "Block acetylcholinesterase at synapses",
+        "Inhibit chitin synthesis in new cuticle",
+        "Uncouple mitochondrial ATP synthesis",
+        "Overstimulate GABA chloride channels"
+      ],
+      "oh": [
+        "सिनैप्स पर एसिटाइलकोलीनेस्टरेज़ रोककर",
+        "नई उपत्वचा में काइटिन संश्लेषण रोककर",
+        "माइटोकॉन्ड्रियल ATP संश्लेषण तोड़कर",
+        "GABA क्लोराइड चैनल अति-उत्तेजित कर"
+      ],
+      "a": 1,
+      "ee": "Benzoylureas (diflubenzuron, lufenuron, novaluron) are Chitin Synthesis Inhibitors (CSIs) that prevent formation of a rigid new endocuticle, causing lethal abortive molting.",
+      "eh": "बेंज़ोइल्यूरिया (डाइफ्लूबेन्ज़ूरॉन, नोवाल्यूरॉन) काइटिन संश्लेषण अवरोधक हैं जो नई उपत्वचा न बनने देकर निर्मोचन के समय लार्वा को मारते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Entomology",
+      "qe": "Which European honeybee species was successfully introduced into Punjab (PAU Ludhiana) in the 1960s and today produces the bulk of India's commercial export honey?",
+      "qh": "1960 के दशक में पंजाब (PAU लुधियाना) में सफलतापूर्वक लाई गई कौन सी यूरोपीय मधुमक्खी प्रजाति आज भारत के व्यावसायिक निर्यात शहद का प्रमुख स्रोत है?",
+      "oe": [
+        "Apis cerana",
+        "Apis dorsata",
+        "Apis mellifera",
+        "Trigona iridipennis"
+      ],
+      "oh": [
+        "एपिस सिराना",
+        "एपिस डॉर्सेटा",
+        "एपिस मेलिफेरा",
+        "ट्राइगोना इरिडिपेनिस"
+      ],
+      "a": 2,
+      "ee": "Italian/European honeybee (Apis mellifera) yields 30-50 kg honey/colony/year (vs 5-8 kg for A. cerana) with low swarming tendency; Trigona is the stingless dammer bee.",
+      "eh": "यूरोपीय/इटालियन मधुमक्खी (Apis mellifera) प्रति बक्सा 30-50 किग्रा/वर्ष शहद देती है और कम झुंड छोड़ने के कारण व्यावसायिक मधुमक्खी पालन का आधार है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Plant Pathology",
+      "qe": "In mango orchards, 'Mango Malformation' — turning vegetative shoots into compact bunchy tops and floral panicles into sterile hypertrophied masses — is associated with:",
+      "qh": "आम के बागों में वानस्पतिक प्ररोहों को सघन गुच्छों और बौर को बंध्य फूले हुए द्रव्यमान में बदलने वाला 'आम का गुच्छा रोग' (Malformation) किससे जुड़ा है?",
+      "oe": [
+        "Cephaleuros virescens alga",
+        "Colletotrichum gloeosporioides",
+        "Oidium mangiferae fungus",
+        "Fusarium mangiferae (moniliforme)"
+      ],
+      "oh": [
+        "सिफेल्यूरोस वायरेंसेंस शैवाल",
+        "कोलेटोट्राइकम ग्लियोस्पोरियोइड्स",
+        "ओइडियम मैंगीफेरी कवक",
+        "फ्यूजेरियम मैंगीफेरी (मोनिलिफॉर्मी)"
+      ],
+      "a": 3,
+      "ee": "Fusarium mangiferae causes mango malformation (aggravated by eriophyid mite Aceria mangiferae); spraying NAA (200 ppm) in October reduces floral malformation.",
+      "eh": "फ्यूजेरियम मैंगीफेरी आम का गुच्छा रोग (मैलफॉर्मेशन) करता है; अक्टूबर में 200 ppm NAA का छिड़काव इसकी तीव्रता को कम करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Plant Pathology",
+      "qe": "Which devastating viral disease of rice — transmitted semi-persistently by the Green Leafhopper (Nephotettix virescens) — is actually a co-infection of a bacilliform dsDNA virus and a spherical ssRNA virus?",
+      "qh": "हरे फुदके (Nephotettix virescens) द्वारा अर्ध-स्थायी रूप से फैलने वाला धान का कौन सा विनाशकारी विषाणु रोग dsDNA और ssRNA दो विषाणुओं का सह-संक्रमण है?",
+      "oe": [
+        "Rice Tungro Disease (RTSV + RTBV)",
+        "Rice Grassy Stunt Tenuivirus",
+        "Rice Ragged Stunt Oryzavirus",
+        "Rice Dwarf Phytoreovirus"
+      ],
+      "oh": [
+        "धान का टुंग्रो रोग (RTSV + RTBV)",
+        "धान ग्रासी स्टंट टेनुईवायरस",
+        "धान रैग्ड स्टंट ओराइज़ावायरस",
+        "धान ड्वार्फ फाइटोरियोवायरस"
+      ],
+      "a": 0,
+      "ee": "Rice Tungro requires Rice Tungro Spherical Virus (RTSV, helper for GLH transmission) and Rice Tungro Bacilliform Virus (RTBV, causes yellow-orange leaf discoloration and stunting).",
+      "eh": "धान का टुंग्रो रोग दो विषाणुओं (RTSV और RTBV) का संयुक्त संक्रमण है, जिसका वाहक हरा फुदका (Nephotettix virescens) है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Plant Pathology",
+      "qe": "In pigeonpea (Cajanus cajan), 'Sterility Mosaic Disease' — often called the 'Green Plague' because infected bushes stay lush green but fail to flower — is transmitted by:",
+      "qh": "अरहर का 'बंध्यता मोज़ेक रोग' (ग्रीन प्लेग), जिसमें संक्रमित पौधे हरे-भरे रहते हैं किंतु फूल-फलियाँ नहीं बनते, किसके द्वारा प्रसारित होता है?",
+      "oe": [
+        "Bemisia tabaci (Whitefly)",
+        "Aceria cajani (Eriophyid mite)",
+        "Aphis craccivora (Cowpea aphid)",
+        "Melanagromyza obtusa (Pod fly)"
+      ],
+      "oh": [
+        "बेमिसिया टैबेसाई (सफेद मक्खी)",
+        "एसेरिया कैजैनी (इरियोफिड माइट)",
+        "एफिस क्रैसीवोरा (लोबिया माहूँ)",
+        "मेलैनैग्रोमाइज़ा ऑब्ट्यूसा (फली मक्खी)"
+      ],
+      "a": 1,
+      "ee": "Pigeonpea Sterility Mosaic Virus (Emaravirus) is transmitted exclusively by the microscopic eriophyid mite Aceria cajani.",
+      "eh": "अरहर का बंध्यता मोज़ेक विषाणु (ग्रीन प्लेग) विशेष रूप से सूक्ष्म इरियोफिड माइट (Aceria cajani) द्वारा प्रसारित होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Plant Pathology",
+      "qe": "Which multi-site protectant dithiocarbamate fungicide (combining manganese and zinc ions) is the world's most widely applied broad-spectrum foliar protectant against early/late blights and leaf spots?",
+      "qh": "मैंगनीज और जिंक आयनों से युक्त कौन सा बहु-स्थल संरक्षी डाइथायोकार्बामेट कवकनाशी झुलसा और पर्ण धब्बों के विरुद्ध विश्व में सर्वाधिक प्रयुक्त होता है?",
+      "oe": [
+        "Tricyclazole (Beam)",
+        "Carbendazim (Bavistin)",
+        "Mancozeb (Dithane M-45)",
+        "Thiophanate-methyl (Topsin)"
+      ],
+      "oh": [
+        "ट्राइसाइक्लाज़ोल (बीम)",
+        "कार्बेन्डाजिम (बाविस्टिन)",
+        "मैंकोज़ेब (डाइथेन M-45)",
+        "थायोफैनेट-मिथाइल (टॉप्सिन)"
+      ],
+      "a": 2,
+      "ee": "Mancozeb (EBDC group) acts at multiple biochemical sites in fungi, preventing resistance buildup; tricyclazole is specific for rice blast (melanin biosynthesis inhibitor).",
+      "eh": "मैंकोज़ेब (डाइथेन M-45) बहु-स्थल संरक्षी कवकनाशी है जिसमें कवक प्रतिरोध विकसित नहीं होता; ट्राइसाइक्लाज़ोल विशेष रूप से धान ब्लास्ट हेतु है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Plant Pathology",
+      "qe": "Black arm (angular leaf spot) of cotton — producing water-soaked angular lesions bounded by small leaf veins, dark stem cankers, and boll rot — is caused by:",
+      "qh": "कपास का ब्लैक आर्म (कोणीय पर्ण धब्बा) रोग, जिसमें पत्तियों पर शिराओं से घिरे जलासिक्त कोणीय धब्बे व तने पर काले घाव बनते हैं, किससे होता है?",
+      "oe": [
+        "Alternaria macrospora fungus",
+        "Fusarium oxysporum f. sp. vasinfectum",
+        "Rhizoctonia bataticola fungus",
+        "Xanthomonas citri pv. malvacearum"
+      ],
+      "oh": [
+        "अल्टरनेरिया मैक्रोस्पोरा कवक",
+        "फ्यूजेरियम ऑक्सीस्पोरम वैसिनफेक्टम",
+        "राइजोक्टोनिया बैटाटिकोला कवक",
+        "ज़ैंथोमोनास सिट्राई pv. माल्वेसिएरम"
+      ],
+      "a": 3,
+      "ee": "Xanthomonas citri pv. malvacearum (formerly X. axonopodis pv. malvacearum) causes angular leaf spot/black arm; seed delinting with H2SO4 and streptocycline spray control it.",
+      "eh": "ज़ैंथोमोनास माल्वेसिएरम कपास में कोणीय पर्ण धब्बा (ब्लैक आर्म) रोग करता है; बीज का अम्ल-डिलिंटिंग व स्ट्रेप्टोसाइक्लिन छिड़काव इसे रोकता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Plant Pathology",
+      "qe": "The 'Covered smut of barley' (Ustilago hordei) and 'Grain smut of sorghum' (Sporisorium sorghi) are classified as EXTERNALLY seed-borne, meaning they are effectively controlled by:",
+      "qh": "जौ का आवृत कंडुआ (Ustilago hordei) और ज्वार का दाना कंडुआ (Sporisorium sorghi) बाह्य बीज-जनित रोग हैं, जिन्हें प्रभावी रूप से कैसे नियंत्रित किया जाता है?",
+      "oe": [
+        "Protectant seed dressing (Thiram/Sulphur)",
+        "Hot water embryo therapy at 54°C",
+        "Foliar insecticide spray at heading",
+        "Flooding field at vegetative stage"
+      ],
+      "oh": [
+        "संरक्षी बीजोपचार (थायरम/गंधक) द्वारा",
+        "54°C पर गर्म जल भ्रूण उपचार द्वारा",
+        "बाली अवस्था पर कीटनाशी छिड़काव से",
+        "वानस्पतिक अवस्था में जलभराव द्वारा"
+      ],
+      "a": 0,
+      "ee": "Externally seed-borne smuts survive as teliospores on the seed surface (unlike internally seed-borne loose smut of wheat), so cheap surface seed dressers (thiram, captan, sulphur, carboxin) give complete control.",
+      "eh": "बाह्य बीज-जनित कंडुआ के बीजाणु बीज की बाहरी सतह पर रहते हैं, अतः सस्ते सतही बीजोपचार (थायरम, कैप्टान, गंधक) से पूर्ण नियंत्रण मिल जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Plant Pathology",
+      "qe": "Which sedentary semi-endoparasitic nematode ('Citrus nematode') causes 'Slow Decline' of citrus orchards worldwide by feeding on feeder root cortex?",
+      "qh": "कौन सा स्थानबद्ध अर्ध-अंतःपरजीवी सूत्रकृमि ('सिट्रस निमेटोड') विश्वभर के नींबूवर्गीय बागों में जड़ों के वल्कुट पर पलकर 'स्लो डिक्लाइन' रोग करता है?",
+      "oe": [
+        "Radopholus similis pest",
+        "Tylenchulus semipenetrans",
+        "Meloidogyne arenaria",
+        "Xiphinema index pest"
+      ],
+      "oh": [
+        "रैडोफोलस सिमिलिस",
+        "टाइलेंकुलस सेमिपेनेट्रेंस",
+        "मेलॉइडोगाइन एरेनेरिया",
+        "ज़ाइफिनेमा इंडेक्स"
+      ],
+      "a": 1,
+      "ee": "Tylenchulus semipenetrans causes slow decline of citrus (Poncirus trifoliata rootstock is resistant); Xiphinema index (dagger nematode) transmits Grapevine Fanleaf Virus.",
+      "eh": "टाइलेंकुलस सेमिपेनेट्रेंस नींबूवर्गीय फलों में स्लो डिक्लाइन रोग करता है (पॉनसायरस ट्राइफोलिएटा मूलवृंत प्रतिरोधी है); ज़ाइफिनेमा अंगूर फैनलीफ वायरस फैलाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Plant Pathology",
+      "qe": "In plant defense physiology, 'Phytoalexins' (such as pisatin in pea, phaseollin in bean, and capsidiol in pepper) are specifically defined as:",
+      "qh": "पादप प्रतिरक्षा दैहिकी में 'फाइटोएलेक्सिन्स' (जैसे मटर में पाइसेटिन और सेम में फैजियोलिन) को विशेष रूप से किस रूप में परिभाषित किया जाता है?",
+      "oe": [
+        "Fungal toxins secreted to kill host mesophyll",
+        "Pre-formed waxy cuticle layers on healthy leaves",
+        "Antimicrobial compounds synthesized after infection",
+        "Viral coat proteins enabling aphid attachment"
+      ],
+      "oh": [
+        "परपोषी कोशिका मारने वाले कवक विष",
+        "स्वस्थ पत्तियों पर पूर्व-निर्मित मोमी परतें",
+        "संक्रमण बाद संश्लेषित रोगाणुरोधी यौगिक",
+        "माहूँ जुड़ाव हेतु विषाणु प्रोटीन आवरण"
+      ],
+      "a": 2,
+      "ee": "Phytoalexins (Muller & Borger, 1940) are low-molecular-weight antimicrobial metabolites synthesized de novo by host plants ONLY after pathogen attack or elicitor recognition.",
+      "eh": "फाइटोएलेक्सिन्स कम अणुभार वाले रोगाणुरोधी यौगिक हैं जिनका संश्लेषण पौधे केवल रोगजनक के आक्रमण के बाद सुरक्षा हेतु करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Ag Economics & Extension",
+      "qe": "In farm financial analysis, the 'Net Worth Statement' (Balance Sheet) of a farm business summarizes its financial position at a specific point in time using the accounting identity:",
+      "qh": "प्रक्षेत्र वित्तीय विश्लेषण में किसी कृषि व्यवसाय का 'नेट वर्थ विवरण' (तुलन-पत्र / Balance Sheet) किस लेखा समीकरण द्वारा एक निश्चित तिथि पर वित्तीय स्थिति दर्शाता है?",
+      "oe": [
+        "Net Worth = Cash Sales + Family Labor",
+        "Net Worth = Gross Income - Variable Cost",
+        "Net Worth = Total Revenue / Fixed Cost",
+        "Net Worth = Total Assets - Total Liabilities"
+      ],
+      "oh": [
+        "नेट वर्थ = नकद बिक्री + पारिवारिक श्रम",
+        "नेट वर्थ = सकल आय - परिवर्ती लागत",
+        "नेट वर्थ = कुल राजस्व / स्थिर लागत",
+        "नेट वर्थ = कुल परिसंपत्तियाँ - कुल देयताएँ"
+      ],
+      "a": 3,
+      "ee": "Balance Sheet (Net Worth Statement) captures stock solvency at a point in time (Assets - Liabilities = Net Worth/Equity); Income Statement measures flow profit over a period.",
+      "eh": "तुलन-पत्र (Balance Sheet) किसी निश्चित तिथि पर नेट वर्थ = कुल परिसंपत्तियाँ - कुल देयताएँ दर्शाता है, जबकि आय विवरण एक अवधि का लाभ दर्शाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Ag Economics & Extension",
+      "qe": "In agricultural marketing, 'Producer's Share in Consumer's Rupee (Ps)' is mathematically defined as:",
+      "qh": "कृषि विपणन में 'उपभोक्ता के रुपये में उत्पादक का हिस्सा' (Producer's Share in Consumer's Rupee) गणितीय रूप से कैसे परिभाषित किया जाता है?",
+      "oe": [
+        "(Net price received by farmer / Retail price) x 100",
+        "(Total marketing cost / Wholesale price) x 100",
+        "(Retail price - Farm price) / Wholesale price",
+        "(MSP announced / Market arrival volume) x 100"
+      ],
+      "oh": [
+        "(किसान को शुद्ध मूल्य / खुदरा मूल्य) × 100",
+        "(कुल विपणन लागत / थोक मूल्य) × 100",
+        "(खुदरा मूल्य - प्रक्षेत्र मूल्य) / थोक मूल्य",
+        "(घोषित MSP / मंडी आवक मात्रा) × 100"
+      ],
+      "a": 0,
+      "ee": "Ps = (PF / PR) x 100, where PF is net price received by the producer and PR is retail price paid by the consumer; higher Ps reflects greater marketing efficiency.",
+      "eh": "Ps = (किसान को प्राप्त शुद्ध मूल्य / उपभोक्ता द्वारा दिया गया खुदरा मूल्य) × 100; उच्च Ps अधिक विपणन दक्षता का सूचक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Ag Economics & Extension",
+      "qe": "In agricultural extension evaluation, the 'ATMA (Agricultural Technology Management Agency)' model — established as a registered society at the district level — integrates:",
+      "qh": "कृषि प्रसार में जिला स्तर पर पंजीकृत सोसाइटी के रूप में स्थापित 'आत्मा (ATMA)' मॉडल मुख्य रूप से किसे एकीकृत करता है?",
+      "oe": [
+        "Export customs and port quarantine tariffs",
+        "Research, extension, and farmer groups locally",
+        "Crop insurance actuarial underwriting only",
+        "Fertilizer factory import pricing subsidies"
+      ],
+      "oh": [
+        "निर्यात सीमा शुल्क और बंदरगाह संगरोध को",
+        "स्थानीय स्तर पर शोध, प्रसार व कृषक समूहों को",
+        "केवल फसल बीमा एक्चुरियल मूल्यांकन को",
+        "उर्वरक कारखाना आयात मूल्य सब्सिडी को"
+      ],
+      "a": 1,
+      "ee": "ATMA (piloted under NATP 1998, scaled nationwide 2005) decentralizes district extension by linking KVKs, line departments, NGOs, private sector, and Farmer Interest Groups.",
+      "eh": "आत्मा (ATMA) जिला स्तर पर कृषि शोध (KVK), राजकीय विभागों, निजी क्षेत्र और कृषक हित समूहों (FIGs) को एकीकृत कर विकेंद्रीकृत प्रसार करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Ag Economics & Extension",
+      "qe": "Which principle of extension education emphasizes that extension programmes must start with the existing felt needs, local resources, and socioeconomic level of rural families?",
+      "qh": "प्रसार शिक्षा का कौन सा सिद्धांत इस बात पर बल देता है कि प्रसार कार्यक्रम ग्रामीण परिवारों की वर्तमान आवश्यकताओं, स्थानीय संसाधनों व सामाजिक स्तर से शुरू होने चाहिए?",
+      "oe": [
+        "Principle of centralized urban control",
+        "Principle of top-down legal enforcement",
+        "Principle of grass-root organization",
+        "Principle of uniform national subsidy"
+      ],
+      "oh": [
+        "केंद्रीकृत शहरी नियंत्रण सिद्धांत",
+        "शीर्ष-अधो कानूनी प्रवर्तन सिद्धांत",
+        "जमीनी स्तर संगठन (Grass-root) सिद्धांत",
+        "समान राष्ट्रीय सब्सिडी सिद्धांत"
+      ],
+      "a": 2,
+      "ee": "The Grass-root principle ('start where the people are, with what they have') ensures local ownership, cultural compatibility, and voluntary participation in extension.",
+      "eh": "जमीनी स्तर का सिद्धांत ('जहाँ लोग हैं और जो उनके पास है, वहीं से शुरू करें') स्थानीय भागीदारी और स्वैच्छिक अंगीकरण सुनिश्चित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Ag Engineering & Statistics",
+      "qe": "In a farm tractor's power transmission system, the standard rotational speed of the Power Take-Off (PTO) shaft standardized globally (ASAE/BIS) for driving rotavators and threshers is:",
+      "qh": "रोटावेटर और थ्रेशर चलाने हेतु ट्रैक्टर के पावर टेक-ऑफ (PTO) शाफ्ट की विश्व स्तर पर मानकीकृत (ASAE/BIS) घूर्णन गति कितनी होती है?",
+      "oe": [
+        "2200 RPM (and 4000 RPM)",
+        "1500 RPM (and 3000 RPM)",
+        "250 RPM (and 400 RPM)",
+        "540 RPM (and 1000 RPM)"
+      ],
+      "oh": [
+        "2200 RPM (एवं 4000 RPM)",
+        "1500 RPM (एवं 3000 RPM)",
+        "250 RPM (एवं 400 RPM)",
+        "540 RPM (एवं 1000 RPM)"
+      ],
+      "a": 3,
+      "ee": "Standard agricultural tractor PTO operates at 540 ± 10 RPM (6-spline shaft, most Indian tractors) or 1000 ± 25 RPM (21-spline shaft for high-HP tractors).",
+      "eh": "मानक ट्रैक्टर PTO शाफ्ट 540 RPM (6-स्प्लाइन, अधिकांश भारतीय ट्रैक्टर) या उच्च हॉर्सपावर में 1000 RPM पर संचालित होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Ag Engineering & Statistics",
+      "qe": "In agricultural processing engineering, removing moisture from harvested paddy from 22% down to safe storage moisture of 12-14% (wet basis) prevents mold and insect buildup by lowering:",
+      "qh": "कटे हुए धान की नमी को 22% से घटाकर सुरक्षित भंडारण नमी 12-14% पर सुखाने से फफूँद व कीट प्रकोप किसे कम करके रोका जाता है?",
+      "oe": [
+        "Water activity (aw) below 0.65",
+        "Grain bulk density below 0.2",
+        "Starch amylopectin content",
+        "Husk silica percentage sharply"
+      ],
+      "oh": [
+        "जल सक्रियता (aw) 0.65 से नीचे लाकर",
+        "अनाज स्थूल घनत्व 0.2 से नीचे लाकर",
+        "स्टार्च एमाइलोपेक्टिन मात्रा घटाकर",
+        "छिलका सिलिका प्रतिशत तेजी से घटाकर"
+      ],
+      "a": 0,
+      "ee": "Drying cereal grains to 12-14% moisture lowers equilibrium relative humidity / water activity (aw) below 0.65, halting storage fungi (Aspergillus/Penicillium) and heating.",
+      "eh": "अनाज को 12-14% नमी तक सुखाने से जल सक्रियता (aw) 0.65 से नीचे आ जाती है, जिससे भंडारण कवक (एस्परजिलस) की वृद्धि रुक जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Ag Engineering & Statistics",
+      "qe": "In linear regression analysis (Y = a + bX), if the regression coefficient 'b' of grain yield (kg/ha) on applied nitrogen (kg/ha) is +18.5, this directly means:",
+      "qh": "रैखिक समाश्रयण विश्लेषण (Y = a + bX) में यदि नाइट्रोजन (X) पर दाना उपज (Y) का समाश्रयण गुणांक 'b' = +18.5 है, तो इसका सीधा अर्थ है:",
+      "oe": [
+        "Yield is 18.5 kg/ha at zero nitrogen",
+        "Each 1 kg N adds 18.5 kg/ha yield",
+        "Correlation r equals exactly 0.185",
+        "Nitrogen explains 18.5% variance"
+      ],
+      "oh": [
+        "शून्य नाइट्रोजन पर उपज 18.5 किग्रा/हे. है",
+        "प्रति 1 किग्रा N से 18.5 किग्रा/हे. उपज वृद्धि",
+        "सहसंबंध r ठीक 0.185 के बराबर है",
+        "नाइट्रोजन 18.5% विचरण की व्याख्या करता है"
+      ],
+      "a": 1,
+      "ee": "The regression slope b = dY/dX represents the expected change in dependent variable Y per unit increase in independent variable X; 'a' is the Y-intercept at X = 0.",
+      "eh": "समाश्रयण गुणांक b (ढाल) स्वतंत्र चर X में प्रति इकाई वृद्धि पर आश्रित चर Y में होने वाले परिवर्तन को दर्शाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Ag Engineering & Statistics",
+      "qe": "Which probability distribution is discrete, characterized by Mean = Variance = λ, and models rare independent events such as the number of diseased plants per 1000-plant plot?",
+      "qh": "कौन सा असतत प्रायिकता वितरण माध्य = प्रसरण = λ की विशेषता रखता है और प्रति 1000 पौधों में रोगग्रस्त पौधों जैसी दुर्लभ घटनाओं का मॉडल बनाता है?",
+      "oe": [
+        "Normal distribution",
+        "Binomial distribution",
+        "Poisson distribution",
+        "Student's t distribution"
+      ],
+      "oh": [
+        "सामान्य वितरण (Normal)",
+        "द्विपद वितरण (Binomial)",
+        "पॉइसन वितरण (Poisson)",
+        "स्टूडेंट का t वितरण"
+      ],
+      "a": 2,
+      "ee": "Poisson distribution models rare discrete counts (large n, very small p) with Mean = Variance = λ; Binomial has Mean = np > Variance = npq.",
+      "eh": "पॉइसन वितरण में माध्य = प्रसरण = λ होता है और यह दुर्लभ असतत घटनाओं (जैसे खेत में विरल रोगग्रस्त पौधों की संख्या) को दर्शाता है।"
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "slug": "day23_test2",
+  "title": "Day 23 · Test 23B: N46 Insecticides: Classes, Formulations, Toxicity & Resistance",
+  "day": 23,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N46",
+  "duration_seconds": 1200,
+  "contents_summary": "N46 Insecticides, Toxicity & Resistance (10 PDF + 10 New)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Under the Insecticides Rules, 1971 (India), an insecticide displaying a bright RED lower triangle with a skull-and-crossbones symbol and the word 'POISON' has an acute oral LD50 (mg/kg) of:",
+      "qh": "कीटनाशी नियम, 1971 (भारत) के अंतर्गत जिस कीटनाशी के लेबल पर चमकदार लाल त्रिभुज, खोपड़ी-हड्डी चिह्न और 'POISON' लिखा हो, उसका तीव्र मौखिक LD50 (मिग्रा/किग्रा) कितना होता है?",
+      "oe": [
+        "1 to 50 mg/kg",
+        "51 to 500 mg/kg",
+        "501 to 5000 mg/kg",
+        "Above 5000 mg/kg"
+      ],
+      "oh": [
+        "1 से 50 मिग्रा/किग्रा",
+        "51 से 500 मिग्रा/किग्रा",
+        "501 से 5000 मिग्रा/किग्रा",
+        "5000 मिग्रा/किग्रा से अधिक"
+      ],
+      "a": 0,
+      "ee": "Indian toxicity triangles: Red (Extremely Toxic, 1–50 mg/kg), Yellow (Highly Toxic, 51–500), Blue (Moderately Toxic, 501–5000), Green (Slightly Toxic, >5000).",
+      "eh": "भारतीय विषाक्तता त्रिभुज: लाल (1–50, अत्यंत विषैला), पीला (51–500, उच्च विषैला), नीला (501–5000, मध्यम), हरा (>5000, अल्प विषैला)।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Organophosphate insecticides (e.g., chlorpyrifos, quinalphos, malathion) and carbamates (e.g., carbaryl, carbofuran) kill insects through which primary biochemical mode of action?",
+      "qh": "ऑर्गेनोफॉस्फेट (क्लोरपायरीफॉस, क्विनालफॉस) और कार्बामेट (कार्बेरिल, कार्बोफ्यूरान) कीटनाशी किस प्रमुख जैव-रासायनिक क्रियाविधि से कीटों को मारते हैं?",
+      "oe": [
+        "Blocking chitin synthesis",
+        "Inhibiting acetylcholinesterase",
+        "Activating ryanodine receptors",
+        "Modulating sodium channels"
+      ],
+      "oh": [
+        "काइटिन संश्लेषण अवरोधन",
+        "एसिटाइलकोलीनएस्टरेज़ अवरोधन",
+        "रायनोडीन रिसेप्टर सक्रियण",
+        "सोडियम चैनल मॉड्यूलेशन"
+      ],
+      "a": 1,
+      "ee": "OPs (irreversible phosphorylation) and Carbamates (reversible carbamylation) inhibit AChE at nerve synapses, causing acetylcholine accumulation, hyperexcitation, and paralysis.",
+      "eh": "ऑर्गेनोफॉस्फेट (अपरिवर्तनीय) व कार्बामेट (परिवर्तनीय) तंत्रिका संधि पर AChE एंजाइम को रोककर एसिटाइलकोलीन का संचय करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In accidental human poisoning by an organophosphate insecticide, which specific pair of clinical antidotes is administered (whereas 2-PAM is contraindicated in carbamate poisoning)?",
+      "qh": "ऑर्गेनोफॉस्फेट कीटनाशी विषाक्तता में कौन सा विशिष्ट प्रतिकारक (Antidote) युग्म दिया जाता है (जबकि कार्बामेट विषाक्तता में 2-PAM वर्जित है)?",
+      "oe": [
+        "Vitamin K1 and charcoal",
+        "BAL and EDTA",
+        "Atropine and 2-PAM",
+        "Naloxone and ethanol"
+      ],
+      "oh": [
+        "विटामिन K1 और चारकोल",
+        "बीएएल और ईडीटीए",
+        "एट्रोपिन और 2-PAM",
+        "नैलोक्सोन और एथेनॉल"
+      ],
+      "a": 2,
+      "ee": "Atropine blocks muscarinic ACh receptors while 2-PAM reactivates phosphorylated AChE in OP poisoning; in carbamate poisoning, only Atropine is used.",
+      "eh": "ऑर्गेनोफॉस्फेट विषाक्तता में एट्रोपिन व 2-PAM (प्रैलिडॉक्साइम) दोनों दिए जाते हैं, जबकि कार्बामेट में केवल एट्रोपिन दिया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Synthetic pyrethroids (cypermethrin, deltamethrin, lambda-cyhalothrin) deliver rapid 'knockdown' of insect pests primarily by:",
+      "qh": "सिंथेटिक पाइरेथ्रॉइड (साइपरमेथ्रिन, डेल्टामेथ्रिन) कीटों को तीव्र 'नॉकडाउन' प्रभाव मुख्यतः किस क्रियाविधि से प्रदान करते हैं?",
+      "oe": [
+        "Inhibiting chitin synthase",
+        "Inhibiting mitochondrial ATPase",
+        "Blocking nicotinic ACh receptors",
+        "Prolonging open voltage-gated Na+ channels"
+      ],
+      "oh": [
+        "काइटिन सिंथेज़ अवरोधन",
+        "माइटोकॉन्ड्रियल ATPase अवरोधन",
+        "निकोटिनिक ACh रिसेप्टर रोककर",
+        "वोल्टेज-गेटेड Na+ चैनल को खुला रखकर"
+      ],
+      "a": 3,
+      "ee": "Pyrethroids bind to axonal voltage-gated sodium channels, keeping them open longer and triggering repetitive nerve discharges; they are highly toxic to fish and bees.",
+      "eh": "पाइरेथ्रॉइड तंत्रिका अक्ष के सोडियम चैनल को लंबे समय तक खुला रखकर तीव्र पक्षाघात करते हैं; ये मछलियों के लिए अत्यंत विषैले हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Neonicotinoids (imidacloprid, thiamethoxam, acetamiprid) are systemic insecticides highly effective against sucking pests; what is their specific target site in the insect CNS?",
+      "qh": "नियोनिकोटिनॉइड (इमिडाक्लोप्रिड, थायमेथोक्सम) रस-चूषक कीटों के विरुद्ध प्रभावी सर्वांगी कीटनाशी हैं; कीट तंत्रिका तंत्र में इनका लक्ष्य स्थल क्या है?",
+      "oe": [
+        "Nicotinic acetylcholine receptor",
+        "GABA-gated chloride channel",
+        "Ryanodine calcium channel",
+        "Ecdysone nuclear receptor"
+      ],
+      "oh": [
+        "निकोटिनिक एसिटाइलकोलीन रिसेप्टर",
+        "GABA-गेटेड क्लोराइड चैनल",
+        "रायनोडीन कैल्शियम चैनल",
+        "एकडाइसोन नाभिकीय रिसेप्टर"
+      ],
+      "a": 0,
+      "ee": "Neonicotinoids act as agonists on postsynaptic nicotinic acetylcholine receptors (nAChRs), mimicking acetylcholine and causing continuous nerve firing; they pose high risks to honeybees.",
+      "eh": "नियोनिकोटिनॉइड निकोटिनिक एसिटाइलकोलीन रिसेप्टर (nAChR) के एगोनिस्ट हैं और मधुमक्खियों के लिए उच्च जोखिम पैदा करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Diamide insecticides such as chlorantraniliprole (Coragen) and flubendiamide exhibit exceptional safety to mammals while controlling lepidopteran borers by activating:",
+      "qh": "क्लोरेंट्रानिलिप्रोल और फ्लुबेंडियामाइड जैसे डायमाइड कीटनाशी स्तनधारियों के लिए अत्यंत सुरक्षित रहते हुए छेदक इल्लियों को किस लक्ष्य पर मारते हैं?",
+      "oe": [
+        "Acetylcholinesterase enzyme",
+        "Ryanodine calcium receptors",
+        "Voltage-gated sodium channels",
+        "Chitin synthase-1 enzyme"
+      ],
+      "oh": [
+        "एसिटाइलकोलीनएस्टरेज़ एंजाइम",
+        "रायनोडीन कैल्शियम रिसेप्टर",
+        "वोल्टेज-गेटेड सोडियम चैनल",
+        "काइटिन सिंथेज़-1 एंजाइम"
+      ],
+      "a": 1,
+      "ee": "Diamides (IRAC Group 28) selectively bind insect ryanodine receptors, causing uncontrolled Ca²⁺ release from sarcoplasmic reticulum, feeding cessation, and lethal muscle paralysis.",
+      "eh": "डायमाइड कीटनाशी कीट के रायनोडीन रिसेप्टर को सक्रिय कर अनियंत्रित कैल्शियम स्राव व मांसपेशी पक्षाघात द्वारा इल्लियों को मारते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Comparing two insecticides where Compound X has an acute oral LD50 of 15 mg/kg and Compound Y has an LD50 of 1500 mg/kg, which scientific conclusion is strictly correct?",
+      "qh": "दो कीटनाशियों की तुलना में यदि यौगिक X का तीव्र मौखिक LD50 15 मिग्रा/किग्रा और यौगिक Y का 1500 मिग्रा/किग्रा है, तो कौन सा वैज्ञानिक निष्कर्ष सही है?",
+      "oe": [
+        "Compound Y is 100 times more toxic",
+        "Both have identical acute toxicity",
+        "Compound X is 100 times more toxic",
+        "LD50 cannot compare acute toxicity"
+      ],
+      "oh": [
+        "यौगिक Y, 100 गुना अधिक विषैला है",
+        "दोनों की तीव्र विषाक्तता समान है",
+        "यौगिक X, 100 गुना अधिक विषैला है",
+        "LD50 से विषाक्तता की तुलना नहीं होती"
+      ],
+      "a": 2,
+      "ee": "LD50 (median lethal dose) is inversely proportional to acute toxicity: a smaller dose needed to kill 50% of test animals means higher toxicity (X is 100× more toxic than Y).",
+      "eh": "LD50 विषाक्तता के व्युत्क्रमानुपाती होता है; कम LD50 का अर्थ अधिक विषाक्तता है, अतः यौगिक X, Y से 100 गुना अधिक विषैला है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Under the Insecticides Act, 1968 (enforced 1971), which statutory body headquartered at Faridabad is empowered to register insecticides for manufacture or import in India?",
+      "qh": "कीटनाशी अधिनियम, 1968 (1971 से लागू) के अंतर्गत फरीदाबाद स्थित कौन सा वैधानिक निकाय भारत में कीटनाशियों के पंजीकरण हेतु अधिकृत है?",
+      "oe": [
+        "FSSAI",
+        "NIPHM",
+        "ICAR-NBAIR",
+        "CIBRC"
+      ],
+      "oh": [
+        "एफएसएसएआई (FSSAI)",
+        "एनआईपीएचएम (NIPHM)",
+        "भाकृअनुप-एनबीएआईआर",
+        "सीआईबीआरसी (CIBRC)"
+      ],
+      "a": 3,
+      "ee": "The Central Insecticides Board and Registration Committee (CIBRC, Faridabad) under the Insecticides Act, 1968 regulates registration, efficacy, and safety of pesticides in India.",
+      "eh": "केंद्रीय कीटनाशी बोर्ड एवं पंजीकरण समिति (CIBRC, फरीदाबाद) कीटनाशी अधिनियम 1968 के तहत भारत में कीटनाशियों का पंजीकरण करती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Among solid sprayable insecticide formulations, why are Water Dispersible Granules (WDG/WG) increasingly preferred over traditional Wettable Powders (WP)?",
+      "qh": "ठोस छिड़काव योग्य कीटनाशी फॉर्मूलेशन में पारंपरिक वेटेबल पाउडर (WP) की तुलना में वाटर डिस्पर्सिबल ग्रेन्यूल्स (WDG) को प्राथमिकता क्यों दी जाती है?",
+      "oe": [
+        "WDG is dust-free and easier to measure",
+        "WDG contains flammable xylene",
+        "WDG never requires any water",
+        "WDG has higher dermal drift"
+      ],
+      "oh": [
+        "WDG धूल-रहित व मापने में सुरक्षित है",
+        "WDG में ज्वलनशील ज़ाइलीन होता है",
+        "WDG में पानी की आवश्यकता नहीं होती",
+        "WDG में अधिक त्वचीय बहाव होता है"
+      ],
+      "a": 0,
+      "ee": "WDG (dry flowables) form dust-free granules that pour cleanly without inhalation hazard during mixing and disperse rapidly into uniform spray suspensions.",
+      "eh": "WDG धूल-रहित दाने होते हैं जिन्हें मिलाते समय श्वसन जोखिम नहीं होता और वे पानी में शीघ्र समान घोल बना लेते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Chitin synthesis inhibitors such as diflubenzuron, novaluron, lufenuron, and buprofezin belong to which functional class of selective insecticides?",
+      "qh": "डाइफ्लूबेंज़ुरॉन, नोवाल्यूरॉन, लुफेन्यूरॉन और ब्यूप्रोफेज़िन जैसे काइटिन संश्लेषण अवरोधक किस चयनात्मक कीटनाशी वर्ग में आते हैं?",
+      "oe": [
+        "Organochlorines",
+        "Insect Growth Regulators",
+        "Botanical neurotoxins",
+        "Inorganic fumigants"
+      ],
+      "oh": [
+        "ऑर्गेनोक्लोरीन",
+        "कीट वृद्धि नियामक",
+        "वानस्पतिक न्यूरोटॉक्सिन",
+        "अकार्बनिक धूमक"
+      ],
+      "a": 1,
+      "ee": "Insect Growth Regulators (IGRs) disrupt moulting or metamorphosis: benzoylureas (novaluron, lufenuron) and buprofezin inhibit chitin deposition, causing death during ecdysis.",
+      "eh": "कीट वृद्धि नियामक (IGRs) निर्मोचन के समय काइटिन निर्माण रोकते हैं जिससे लार्वा/निम्फ केंचुली उतारते समय मर जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Spinosad—a reduced-risk naturalyte insecticide widely used against thrips, DBM, and borers—is obtained by fermentation of which soil actinomycete bacterium?",
+      "qh": "थ्रिप्स, डायमंडबैक मॉथ व छेदकों के विरुद्ध प्रयुक्त सुरक्षित कीटनाशी 'स्पाइनोसैड' किस मृदा एक्टिनोमाइसीट जीवाणु के किण्वन से प्राप्त होता है?",
+      "oe": [
+        "Streptomyces avermitilis",
+        "Bacillus sphaericus",
+        "Saccharopolyspora spinosa",
+        "Pseudomonas fluorescens"
+      ],
+      "oh": [
+        "स्ट्रेप्टोमाइसीज एवरमिटिलिस",
+        "बैसिलस स्फेरिकस",
+        "सैकरोपॉलीस्पोरा स्पाइनोसा",
+        "स्यूडोमोनास फ्लोरेसेंस"
+      ],
+      "a": 2,
+      "ee": "Spinosad (spinosyns A & D) is derived from Saccharopolyspora spinosa (allosteric nAChR activator), whereas abamectin/emamectin come from Streptomyces avermitilis.",
+      "eh": "स्पाइनोसैड सैकरोपॉलीस्पोरा स्पाइनोसा से और एबामेक्टिन/इमामेक्टिन बेंजोएट स्ट्रेप्टोमाइसीज एवरमिटिलिस से प्राप्त होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In pesticide residue safety, the minimum number of days that must elapse between the last insecticide spray and crop harvest so residues fall below the MRL is termed the:",
+      "qh": "कीटनाशी अवशेष सुरक्षा में अंतिम छिड़काव और फसल कटाई के बीच आवश्यक न्यूनतम दिन, ताकि अवशेष MRL से नीचे आ जाएँ, क्या कहलाते हैं?",
+      "oe": [
+        "Economic threshold",
+        "Persistence index",
+        "Half-life period",
+        "Pre-harvest interval"
+      ],
+      "oh": [
+        "आर्थिक देहली",
+        "स्थायित्व सूचकांक",
+        "अर्ध-आयु अवधि",
+        "प्रतीक्षा अवधि"
+      ],
+      "a": 3,
+      "ee": "The Pre-Harvest Interval (PHI / Waiting Period) ensures pesticide residues degrade below the Maximum Residue Limit (MRL, mg/kg) before produce reaches consumers.",
+      "eh": "प्रतीक्षा अवधि (PHI) अंतिम छिड़काव और तुड़ाई के बीच का सुरक्षित अंतराल है ताकि अवशेष अधिकतम अवशेष सीमा (MRL) से नीचे रहें।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "When a pest population selected with a pyrethroid simultaneously develops resistance to DDT because both share the same kdr mutation in voltage-gated sodium channels, this is:",
+      "qh": "जब पाइरेथ्रॉइड के संपर्क से किसी कीट में सोडियम चैनल के समान kdr उत्परिवर्तन के कारण DDT के प्रति भी प्रतिरोध विकसित हो जाए, तो इसे क्या कहते हैं?",
+      "oe": [
+        "Cross-resistance",
+        "Multiple resistance",
+        "Behavioural avoidance",
+        "Negative cross-resistance"
+      ],
+      "oh": [
+        "क्रॉस-प्रतिरोध (Cross-resistance)",
+        "बहु-प्रतिरोध (Multiple)",
+        "व्यावहारिक बचाव",
+        "ऋणात्मक क्रॉस-प्रतिरोध"
+      ],
+      "a": 0,
+      "ee": "Cross-resistance arises when a single genetic mechanism (like kdr target-site mutation) confers resistance to two or more insecticides; multiple resistance involves two or more independent mechanisms.",
+      "eh": "जब एक ही आनुवंशिक तंत्र (जैसे kdr) से दो या अधिक कीटनाशियों के प्रति प्रतिरोध मिले तो उसे क्रॉस-प्रतिरोध कहते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which insecticide formulation—consisting of active ingredient dissolved in an organic solvent plus an emulsifier—forms a milky-white emulsion when mixed with water?",
+      "qh": "कौन सा कीटनाशी फॉर्मूलेशन, जिसमें सक्रिय तत्व कार्बनिक विलायक व पायसीकारक में घुला होता है, पानी में मिलाने पर दूधिया सफेद पायस बनाता है?",
+      "oe": [
+        "Wettable Powder (WP)",
+        "Emulsifiable Concentrate (EC)",
+        "Granules (GR)",
+        "Soluble Powder (SP)"
+      ],
+      "oh": [
+        "वेटेबल पाउडर (WP)",
+        "इमल्सीफायबल कंसंट्रेट (EC)",
+        "ग्रेन्यूल्स (GR)",
+        "सॉल्यूबल पाउडर (SP)"
+      ],
+      "a": 1,
+      "ee": "Emulsifiable Concentrates (EC) mix easily with water to form milky emulsions and penetrate waxy cuticles well, though solvents can increase phytotoxicity and dermal absorption.",
+      "eh": "इमल्सीफायबल कंसंट्रेट (EC) में विलायक व पायसीकारक होता है जो पानी के साथ दूधिया पायस बनाता है और पत्तियों पर अच्छी तरह फैलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Who was awarded the 1948 Nobel Prize in Physiology or Medicine for discovering the potent contact insecticidal properties of DDT in 1939?",
+      "qh": "1939 में DDT के प्रबल संपर्क कीटनाशी गुणों की खोज के लिए 1948 का चिकित्सा का नोबेल पुरस्कार किसे प्रदान किया गया था?",
+      "oe": [
+        "Othmar Zeidler",
+        "Rachel Carson",
+        "Paul Hermann Müller",
+        "Gerhard Schrader"
+      ],
+      "oh": [
+        "ओथमार ज़ाइडलर",
+        "राचेल कार्सन",
+        "पॉल हरमन मुलर",
+        "गेरहार्ड श्रैडर"
+      ],
+      "a": 2,
+      "ee": "Othmar Zeidler synthesized DDT in 1874, Paul Müller discovered its insecticidal power in 1939 (Nobel 1948), Gerhard Schrader pioneered OPs, and Rachel Carson wrote 'Silent Spring' (1962).",
+      "eh": "ज़ाइडलर ने 1874 में DDT संश्लेषित किया, पॉल मुलर ने 1939 में इसका कीटनाशी गुण खोजा (1948 नोबेल), और श्रैडर ने ऑर्गेनोफॉस्फेट विकसित किए।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "What is the most effective Insecticide Resistance Management (IRM) tactic recommended by IRAC to delay target-site resistance in field crops?",
+      "qh": "खेत की फसलों में लक्ष्य-स्थल कीटनाशी प्रतिरोध को टालने हेतु IRAC द्वारा अनुशंसित सबसे प्रभावी प्रतिरोध प्रबंधन (IRM) रणनीति क्या है?",
+      "oe": [
+        "Increasing spray dose every week",
+        "Spraying sub-lethal prophylactic doses",
+        "Using one broad-spectrum molecule",
+        "Rotating different IRAC MoA groups"
+      ],
+      "oh": [
+        "हर सप्ताह छिड़काव मात्रा बढ़ाना",
+        "अल्प-घातक निवारक छिड़काव करना",
+        "एक ही व्यापक अणु का उपयोग",
+        "विभिन्न IRAC क्रियाविधि समूहों का चक्रीकरण"
+      ],
+      "a": 3,
+      "ee": "Rotating insecticides from distinct IRAC Mode-of-Action (MoA) groups across pest generations (rather than brand names of the same group) prevents continuous selection of one resistance allele.",
+      "eh": "विभिन्न पीढ़ियों में अलग-अलग IRAC क्रियाविधि (MoA) समूह के कीटनाशियों का अदल-बदल कर उपयोग प्रतिरोध विकास को रोकता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Why do organochlorine insecticides like DDT and aldrin undergo severe biomagnification along aquatic and terrestrial food chains?",
+      "qh": "DDT और एल्ड्रिन जैसे ऑर्गेनोक्लोरीन कीटनाशी जलीय व स्थलीय खाद्य श्रृंखलाओं में गंभीर जैव-आवर्धन (Biomagnification) क्यों दर्शाते हैं?",
+      "oe": [
+        "High lipophilicity and slow degradation",
+        "Rapid hydrolysis in neutral water",
+        "High water solubility and volatility",
+        "Instant excretion via urine"
+      ],
+      "oh": [
+        "उच्च वसा-घुलनशीलता व धीमा अपघटन",
+        "उदासीन जल में तीव्र अपघटन",
+        "उच्च जल-घुलनशीलता व वाष्पशीलता",
+        "मूत्र द्वारा त्वरित उत्सर्जन"
+      ],
+      "a": 0,
+      "ee": "Organochlorines are highly fat-soluble (lipophilic) and chemically persistent, accumulating in adipose tissues and concentrating progressively at higher trophic levels.",
+      "eh": "ऑर्गेनोक्लोरीन अत्यधिक वसा में घुलनशील व धीमी गति से अपघटित होने वाले होते हैं, जिससे वे वसा ऊतकों व उच्च पोषी स्तरों में संचित होते जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Emamectin benzoate (a semi-synthetic avermectin widely used against cotton/vegetable bollworms and DBM) paralyzes caterpillars by activating:",
+      "qh": "कपास व सब्जियों की सुंडियों के विरुद्ध प्रयुक्त अर्ध-सिंथेटिक एवरमेक्टिन 'इमामेक्टिन बेंजोएट' लार्वा में पक्षाघात किस लक्ष्य पर उत्पन्न करता है?",
+      "oe": [
+        "Acetylcholinesterase enzyme",
+        "Glutamate-gated chloride channels",
+        "Voltage-gated sodium channels",
+        "Juvenile hormone receptors"
+      ],
+      "oh": [
+        "एसिटाइलकोलीनएस्टरेज़ एंजाइम",
+        "ग्लूटामेट-गेटेड क्लोराइड चैनल",
+        "वोल्टेज-गेटेड सोडियम चैनल",
+        "जुवेनाइल हार्मोन रिसेप्टर"
+      ],
+      "a": 1,
+      "ee": "Avermectins (IRAC Group 6: abamectin, emamectin benzoate) activate glutamate-gated chloride (GluCl) channels, causing hyperpolarization, irreversible paralysis, and rapid feeding cessation.",
+      "eh": "एवरमेक्टिन (इमामेक्टिन बेंजोएट) ग्लूटामेट-गेटेड क्लोराइड चैनल को खोलकर लार्वा में तत्काल भोजन बंद होना व पक्षाघात पैदा करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which fumigant insecticide releases phosphine (PH3) gas on contact with atmospheric moisture to disinfest stored grains in airtight godowns?",
+      "qh": "कौन सा धूमक (Fumigant) कीटनाशी वायुमंडलीय नमी के संपर्क में फॉस्फीन (PH3) गैस छोड़कर वायुरोधी गोदामों में भंडारित अनाज को कीटमुक्त करता है?",
+      "oe": [
+        "Malathion 50 EC",
+        "Carbaryl 50 WP",
+        "Aluminium phosphide",
+        "Phorate 10 G"
+      ],
+      "oh": [
+        "मैलाथियान 50 EC",
+        "कार्बेरिल 50 WP",
+        "एल्यूमिनियम फॉस्फाइड",
+        "फोरेट 10 G"
+      ],
+      "a": 2,
+      "ee": "Aluminium phosphide (Celphos/Phostoxin tablets) reacts with moisture to liberate toxic phosphine gas (PH3) that penetrates grain bulks and kills all insect stages.",
+      "eh": "एल्यूमिनियम फॉस्फाइड (सेल्फॉस) नमी से अभिक्रिया कर फॉस्फीन (PH3) गैस छोड़ता है जो भंडारित अनाज के सभी कीट अवस्थाओं को नष्ट कर देती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which toxicity color triangle on an Indian pesticide label corresponds to 'Moderately Toxic' (oral LD50 501–5000 mg/kg) bearing the warning word 'DANGER'?",
+      "qh": "भारतीय कीटनाशी लेबल पर कौन सा विषाक्तता त्रिभुज रंग 'मध्यम विषैला' (मौखिक LD50 501–5000 मिग्रा/किग्रा) और चेतावनी शब्द 'DANGER' दर्शाता है?",
+      "oe": [
+        "Bright Red",
+        "Bright Green",
+        "Bright Yellow",
+        "Bright Blue"
+      ],
+      "oh": [
+        "चमकदार लाल",
+        "चमकदार हरा",
+        "चमकदार पीला",
+        "चमकदार नीला"
+      ],
+      "a": 3,
+      "ee": "Blue triangle = Moderately Toxic (501–5000 mg/kg, 'DANGER'); Red = Extremely Toxic ('POISON' + skull); Yellow = Highly Toxic ('POISON'); Green = Slightly Toxic ('CAUTION').",
+      "eh": "नीला त्रिभुज मध्यम विषैले (501–5000 मिग्रा/किग्रा, 'DANGER') कीटनाशियों को दर्शाता है, जबकि हरा 'CAUTION' दर्शाता है।"
+    }
+  ]
+}

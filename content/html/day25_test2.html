@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 25 · Test 25B: N50 Agricultural Marketing, Regulated Markets & MSP | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 25 · Test 25B: N50 Agricultural Marketing, Regulated Markets & MSP", "nA": 20, "nB": 0, "dur": 1200, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "In agricultural marketing, the actual quantity of produce that a farmer physically sells in the market irrespective of family consumption requirements (often elevated due to immediate cash needs/distress sale) is termed:", "qh": "कृषि विपणन में वह वास्तविक मात्रा जिसे किसान पारिवारिक उपभोग की आवश्यकता की परवाह किए बिना बाजार में बेच देता है (अक्सर नकदी की तत्काल आवश्यकता या मजबूरी में बिक्री के कारण), क्या कहलाती है?", "oe": ["Marketed surplus", "Marketable surplus", "Gross farm surplus", "Net economic surplus"], "oh": ["विपणित अधिशेष", "विपणन योग्य अधिशेष", "सकल कृषि अधिशेष", "शुद्ध आर्थिक अधिशेष"], "a": 0, "ee": "Marketable surplus = Total production − On-farm requirements (theoretical residual); Marketed surplus = actual quantity sold. Under distress sale by small farmers, Marketed > Marketable surplus.", "eh": "विपणन योग्य अधिशेष = कुल उत्पादन − खेत की आवश्यकता; विपणित अधिशेष = वास्तव में बेची गई मात्रा। मजबूरी में बिक्री (Distress sale) पर विपणित > विपणन योग्य होता है।"}, {"s": "A", "qe": "If a potato farmer receives Rs 12/kg net price at the farm gate and the urban consumer pays Rs 20/kg in the retail market, the Producer's Share in the Consumer's Rupee (Ps) equals:", "qh": "यदि आलू उत्पादक किसान को खेत पर ₹12/किग्रा शुद्ध मूल्य मिलता है और शहरी उपभोक्ता खुदरा बाजार में ₹20/किग्रा चुकाता है, तो उपभोक्ता के रुपये में उत्पादक का हिस्सा (Ps) कितना होगा?", "oe": ["40%", "60%", "50%", "75%"], "oh": ["40%", "60%", "50%", "75%"], "a": 1, "ee": "Producer's Share in Consumer's Rupee Ps = (PF / PR) × 100 = (12 / 20) × 100 = 60%. The remaining 40% (Rs 8/kg) is the Price Spread.", "eh": "उत्पादक का हिस्सा Ps = (किसान मूल्य / उपभोक्ता मूल्य) × 100 = (12 / 20) × 100 = 60%; शेष 40% (₹8/किग्रा) मूल्य प्रसार (Price spread) है।"}, {"s": "A", "qe": "Which formula represents Acharya's Modified Measure of Marketing Efficiency (MME), widely preferred over Shepherd's formula because it explicitly incorporates Net Price received by the farmer (FP), Total Marketing Cost (MC), and Total Net Margin of intermediaries (MM)?", "qh": "विपणन दक्षता मापने हेतु शेफर्ड सूत्र से अधिक प्रचलित 'आचार्य का संशोधित विपणन दक्षता सूत्र' (MME)—जो किसान का शुद्ध मूल्य (FP), विपणन लागत (MC) व मध्यस्थों का शुद्ध मार्जिन (MM) शामिल करता है—कौन सा है?", "oe": ["MME = (FP + MC) / MM", "MME = (MC + MM) / FP", "MME = FP / (MC + MM)", "MME = PR / MC − 1"], "oh": ["MME = (FP + MC) / MM", "MME = (MC + MM) / FP", "MME = FP / (MC + MM)", "MME = PR / MC − 1"], "a": 2, "ee": "Acharya's MME = FP / (MC + MM); Shepherd's formula = (Value of goods sold / Total marketing cost) − 1 = (V / I) − 1.", "eh": "आचार्य का संशोधित सूत्र: MME = FP / (MC + MM); शेफर्ड सूत्र: ME = (बेचे गए माल का मूल्य / कुल विपणन लागत) − 1।"}, {"s": "A", "qe": "AGMARK, the statutory certification mark ensuring quality grading of agricultural commodities in India, is enforced by the Directorate of Marketing and Inspection (DMI) under which Act?", "qh": "भारत में कृषि उत्पादों की गुणवत्ता ग्रेडिंग सुनिश्चित करने वाला वैधानिक प्रमाणन चिह्न 'एगमार्क' (AGMARK) विपणन एवं निरीक्षण निदेशालय (DMI) द्वारा किस अधिनियम के अंतर्गत लागू किया जाता है?", "oe": ["Essential Commodities Act, 1955", "APMC Model Act, 2003", "Food Safety Act, 2006", "Agricultural Produce Act, 1937"], "oh": ["आवश्यक वस्तु अधिनियम, 1955", "APMC मॉडल अधिनियम, 2003", "खाद्य सुरक्षा अधिनियम, 2006", "कृषि उपज अधिनियम, 1937"], "a": 3, "ee": "AGMARK is administered under the Agricultural Produce (Grading and Marking) Act, 1937 (amended 1986). DMI headquarters is at Faridabad (Haryana) and Central AGMARK Laboratory is at Nagpur.", "eh": "एगमार्क 'कृषि उपज (श्रेणीकरण एवं चिह्नांकन) अधिनियम, 1937' के तहत लागू है; DMI मुख्यालय फरीदाबाद और केंद्रीय एगमार्क प्रयोगशाला नागपुर में है।"}, {"s": "A", "qe": "The Electronic National Agriculture Market (e-NAM), a pan-India electronic trading portal networking existing APMC mandis to create a unified national market, was launched on 14 April 2016 and is implemented by:", "qh": "मौजूदा APMC मंडियों को जोड़कर एकीकृत राष्ट्रीय बाजार बनाने हेतु 14 अप्रैल 2016 को प्रारंभ 'ई-नाम' (e-NAM) पोर्टल का क्रियान्वयन किस एजेंसी द्वारा किया जाता है?", "oe": ["SFAC", "NAFED", "APEDA", "FCI"], "oh": ["एसएफएसी (SFAC)", "नेफेड (NAFED)", "एपीडा (APEDA)", "एफसीआई (FCI)"], "a": 0, "ee": "e-NAM is implemented by the Small Farmers' Agribusiness Consortium (SFAC) under the Ministry of Agriculture & Farmers Welfare.", "eh": "ई-नाम (e-NAM) का क्रियान्वयन कृषि एवं किसान कल्याण मंत्रालय के अधीन लघु कृषक कृषि-व्यापार संघ (SFAC) द्वारा किया जाता है।"}, {"s": "A", "qe": "The Commission for Agricultural Costs and Prices (CACP, est. 1965 as APC) recommends Minimum Support Prices (MSP) for 22 mandated agricultural crops PLUS a Fair and Remunerative Price (FRP) specifically for:", "qh": "कृषि लागत और मूल्य आयोग (CACP, 1965 में APC के रूप में स्थापित) 22 अनिवार्य फसलों के लिए न्यूनतम समर्थन मूल्य (MSP) के अतिरिक्त किस एक फसल हेतु 'उचित और लाभकारी मूल्य' (FRP) की सिफारिश करता है?", "oe": ["Cotton", "Sugarcane", "Raw jute", "Copra"], "oh": ["कपास", "गन्ना", "कच्चा जूट", "खोपरा (नारियल)"], "a": 1, "ee": "CACP recommends MSP for 22 crops (14 Kharif + 6 Rabi + 2 commercial: copra & raw jute) and statutory FRP for Sugarcane (22 + 1 = 23 crops). Final approval is given by CCEA.", "eh": "CACP 22 फसलों (14 खरीफ + 6 रबी + खोपरा व जूट) के लिए MSP तथा गन्ने के लिए वैधानिक FRP (कुल 22+1 = 23 फसलें) की सिफारिश करता है।"}, {"s": "A", "qe": "The Food Corporation of India (FCI), the nodal public-sector agency responsible for procurement, storage, buffer stocking, and PDS distribution of foodgrains, was established in 1965 under the Food Corporations Act of:", "qh": "खाद्यान्नों की खरीद, भंडारण, बफर स्टॉक और सार्वजनिक वितरण प्रणाली (PDS) की नोडल एजेंसी 'भारतीय खाद्य निगम' (FCI) की स्थापना 1965 में किस वर्ष के अधिनियम के तहत हुई थी?", "oe": ["1955", "1968", "1964", "1972"], "oh": ["1955", "1968", "1964", "1972"], "a": 2, "ee": "FCI was established on 14 January 1965 under the Food Corporations Act, 1964 (first district office at Thanjavur, Tamil Nadu; HQ now in New Delhi).", "eh": "भारतीय खाद्य निगम (FCI) की स्थापना 14 जनवरी 1965 को खाद्य निगम अधिनियम, 1964 के अंतर्गत की गई थी।"}, {"s": "A", "qe": "While FCI handles MSP procurement of cereals (wheat and rice), which apex cooperative marketing organization (est. 2 October 1958) serves as the central nodal agency for Price Support Scheme (PSS) procurement of pulses, oilseeds, and copra?", "qh": "जहाँ FCI अनाजों (गेहूँ व चावल) की MSP खरीद करता है, वहीं दलहन, तिलहन और खोपरा की मूल्य समर्थन योजना (PSS) के अंतर्गत खरीद की केंद्रीय नोडल सहकारी एजेंसी (स्थापना 2 अक्टूबर 1958) कौन सी है?", "oe": ["TRIFED", "NCCF", "NDDB", "NAFED"], "oh": ["ट्राइफेड (TRIFED)", "एनसीसीएफ (NCCF)", "एनडीडीबी (NDDB)", "नेफेड (NAFED)"], "a": 3, "ee": "NAFED (National Agricultural Cooperative Marketing Federation of India Ltd., HQ New Delhi) is the apex cooperative for marketing and PSS procurement of pulses, oilseeds, and copra.", "eh": "नेफेड (NAFED, मुख्यालय नई दिल्ली, स्थापना 2 अक्टूबर 1958) दलहन, तिलहन व खोपरा की PSS खरीद हेतु शीर्ष सहकारी विपणन संस्था है।"}, {"s": "A", "qe": "In the Union Budget 2018–19, the Government of India adopted a landmark policy decision to fix MSP for all mandated crops at a minimum level of at least:", "qh": "केंद्रीय बजट 2018–19 में भारत सरकार ने सभी अनिवार्य फसलों का न्यूनतम समर्थन मूल्य (MSP) कम से कम किस स्तर पर निर्धारित करने का प्रमुख नीतिगत निर्णय लिया?", "oe": ["1.5 times Cost A2+FL", "1.5 times Cost A1", "1.5 times Cost C2", "1.5 times Cost C3"], "oh": ["लागत A2+FL का 1.5 गुना", "लागत A1 का 1.5 गुना", "लागत C2 का 1.5 गुना", "लागत C3 का 1.5 गुना"], "a": 0, "ee": "Union Budget 2018–19 fixed MSP at least 1.5 times the all-India weighted average cost of production defined as Cost A2 + FL (Swaminathan Commission had recommended C2 + 50%).", "eh": "केंद्रीय बजट 2018–19 में MSP को अखिल भारतीय भारित औसत लागत A2 + FL का कम से कम 1.5 गुना तय किया गया (स्वामीनाथन आयोग ने C2 + 50% की सिफारिश की थी)।"}, {"s": "A", "qe": "Which marketing structure exists when there is only a SINGLE buyer (e.g., a sole sugar mill in a reserved cane zone) facing numerous small farmers selling their produce?", "qh": "जब किसी क्षेत्र में उपज बेचने वाले अनेक छोटे किसानों के सामने केवल एक ही क्रेता (जैसे आरक्षित गन्ना क्षेत्र में एकमात्र चीनी मिल) मौजूद हो, तो उस बाजार संरचना को क्या कहते हैं?", "oe": ["Monopoly", "Monopsony", "Oligopoly", "Duopoly"], "oh": ["एकाधिकार (Monopoly)", "एकक्रेताधिकार (Monopsony)", "अल्पाधिकार (Oligopoly)", "द्व्याधिकार (Duopoly)"], "a": 1, "ee": "Monopsony = single buyer, many sellers; Monopoly = single seller, many buyers; Oligopsony = few buyers, many sellers; Oligopoly = few sellers.", "eh": "एकक्रेताधिकार (Monopsony) में एक क्रेता व अनेक विक्रेता होते हैं, जबकि एकाधिकार (Monopoly) में एक विक्रेता व अनेक क्रेता होते हैं।"}, {"s": "A", "qe": "In regulated APMC markets, which transparent method of price discovery is mandated so that multiple licensed buyers openly bid competitively for each farmer's lot?", "qh": "विनियमित APMC मंडियों में मूल्य निर्धारण की कौन सी पारदर्शी विधि अनिवार्य की गई है ताकि अनेक लाइसेंसधारी व्यापारी किसान के प्रत्येक ढेर पर खुली प्रतिस्पर्धात्मक बोली लगा सकें?", "oe": ["Hatha (under-cover) system", "Dara (average) sale", "Open auction system", "Moghum (verbal) sale"], "oh": ["हत्था (गुप्त संकेत) प्रणाली", "दारा (औसत) बिक्री", "खुली नीलामी प्रणाली", "मोघम (मौखिक) बिक्री"], "a": 2, "ee": "Regulated markets mandate Open Auction (or closed tender) to eliminate malpractices like Hatha (under-cloth finger bidding) and Moghum (price fixed later).", "eh": "विनियमित मंडियों में हत्था (कपड़े के नीचे उंगलियों से बोली) जैसी कुप्रथाओं को समाप्त करने हेतु खुली नीलामी प्रणाली अनिवार्य है।"}, {"s": "A", "qe": "Which specialized market function adds 'Time Utility' to seasonal agricultural produce by bridging the gap between post-harvest glut and lean-season consumer demand?", "qh": "कौन सा विशिष्ट विपणन कार्य कटाई के बाद की अधिकता और गैर-मौसमी उपभोक्ता मांग के बीच के अंतर को पाटकर मौसमी कृषि उपज में 'समय उपयोगिता' (Time Utility) जोड़ता है?", "oe": ["Transportation", "Standardization", "Processing", "Warehousing"], "oh": ["परिवहन", "मानकीकरण", "प्रसंस्करण", "भंडारण"], "a": 3, "ee": "Marketing utilities: Storage -> Time utility; Transportation -> Place utility; Processing -> Form utility; Buying & Selling -> Possession utility.", "eh": "विपणन उपयोगिताएँ: भंडारण -> समय उपयोगिता; परिवहन -> स्थान उपयोगिता; प्रसंस्करण -> रूप उपयोगिता; क्रय-विक्रय -> स्वामित्व उपयोगिता।"}, {"s": "A", "qe": "In the Cobweb Theorem of agricultural prices (Nicholas Kaldor, 1934), cyclical price–output fluctuations for seasonal farm crops converge toward equilibrium (damped cobweb) ONLY when the:", "qh": "कृषि मूल्यों के मकड़जाल सिद्धांत (कॉबवेब थ्योरम, काल्डोर 1934) के अनुसार मौसमी फसलों में मूल्य-उत्पादन उतार-चढ़ाव संतुलन की ओर अभिसरित (Damped) तभी होते हैं जब:", "oe": ["Supply is steeper than demand", "Demand is steeper than supply", "Supply and demand have equal slope", "Demand is perfectly inelastic"], "oh": ["पूर्ति वक्र मांग वक्र से अधिक ढालू हो", "मांग वक्र पूर्ति वक्र से अधिक ढालू हो", "दोनों वक्रों की ढाल समान हो", "मांग पूर्णतः बेलोचदार हो"], "a": 0, "ee": "Convergent (damped) cobweb requires |slope of supply| > |slope of demand| (i.e., demand is more elastic than supply); if demand is steeper, fluctuations diverge explosively.", "eh": "अभिसारी (Damped) मकड़जाल के लिए पूर्ति वक्र का ढाल मांग वक्र से अधिक (मांग अधिक लोचदार) होना आवश्यक है; विपरीत स्थिति में उतार-चढ़ाव विस्फोटक होते हैं।"}, {"s": "A", "qe": "In futures trading of agricultural commodities, the risk-management practice of taking an opposite position in the futures market to offset potential price-change losses in the physical (spot) market is called:", "qh": "कृषि जिंसों के वायदा व्यापार (Futures trading) में हाजिर (स्पॉट) बाजार के संभावित मूल्य-परिवर्तन नुकसान से बचने के लिए वायदा बाजार में विपरीत सौदा करने की जोखिम प्रबंधन प्रक्रिया क्या कहलाती है?", "oe": ["Speculation", "Hedging", "Arbitrage", "Hoarding"], "oh": ["सट्टेबाजी (Speculation)", "हेजिंग (Hedging)", "आर्बिट्राज (Arbitrage)", "जमाखोरी (Hoarding)"], "a": 1, "ee": "Hedging protects genuine buyers/sellers against adverse price movements by taking equal and opposite positions in spot and futures markets; Speculation deliberately assumes price risk for profit.", "eh": "हेजिंग हाजिर व वायदा बाजार में विपरीत सौदे लेकर मूल्य जोखिम से सुरक्षा देती है, जबकि सट्टेबाजी लाभ हेतु जानबूझकर मूल्य जोखिम लेती है।"}, {"s": "A", "qe": "Which national institute—established in 1988 under the Ministry of Agriculture and located at Jaipur, Rajasthan—is the premier apex body for training, research, and consultancy in agricultural marketing in India?", "qh": "कृषि मंत्रालय के अधीन 1988 में स्थापित और जयपुर (राजस्थान) में स्थित भारत का शीर्ष राष्ट्रीय कृषि विपणन प्रशिक्षण एवं अनुसंधान संस्थान कौन सा है?", "oe": ["NIRD&PR", "MANAGE", "CCS NIAM", "IIRM"], "oh": ["एनआईआरडी संस्थान", "मैनेज संस्थान", "CCS नियाम", "आईआईआरएम संस्थान"], "a": 2, "ee": "Chaudhary Charan Singh National Institute of Agricultural Marketing (CCS NIAM, Jaipur) is India's apex agricultural marketing institute; MANAGE (Hyderabad) is for agricultural extension.", "eh": "चौधरी चरण सिंह राष्ट्रीय कृषि विपणन संस्थान (CCS NIAM, जयपुर) कृषि विपणन का शीर्ष संस्थान है; MANAGE (हैदराबाद) कृषि प्रसार हेतु है।"}, {"s": "A", "qe": "In the structure of Indian agricultural markets, 'Terminal Markets' are best characterized as markets where produce is:", "qh": "भारतीय कृषि बाजारों की संरचना में 'टर्मिनल बाजार' (Terminal Markets) की सर्वोत्तम पहचान यह है कि वहाँ उपज:", "oe": ["Sold directly by farmers to village traders", "Auctioned exclusively on weekly haats", "Exchanged only through barter", "Assembled for final consumption or export"], "oh": ["किसानों द्वारा सीधे गाँव के व्यापारियों को बेची जाती है", "केवल साप्ताहिक हाटों में नीलाम होती है", "केवल वस्तु-विनिमय द्वारा बदली जाती है", "अंतिम उपभोग, प्रसंस्करण या निर्यात हेतु एकत्र होती है"], "a": 3, "ee": "Terminal markets (e.g., metropolitan/port markets like Azadpur Delhi, Vashi Mumbai) are final assembly points for urban consumption, processing, or export.", "eh": "टर्मिनल बाजार (जैसे आज़ादपुर दिल्ली, वाशी मुंबई) वे अंतिम बाजार हैं जहाँ उपज अंतिम उपभोग, प्रसंस्करण या निर्यात हेतु एकत्र होती है।"}, {"s": "A", "qe": "Which pioneering direct farmer-to-consumer marketing model—bypassing middlemen and providing stall space and electronic weighing to farmers—was launched in Tamil Nadu in 1999?", "qh": "मध्यस्थों को हटाकर किसानों को सीधे उपभोक्ताओं को उपज बेचने हेतु स्टॉल व इलेक्ट्रॉनिक तौल सुविधा प्रदान करने वाला कौन सा मॉडल 1999 में तमिलनाडु में शुरू किया गया था?", "oe": ["Uzhavar Sandhai", "Rythu Bazar", "Apni Mandi", "Shetkari Bazar"], "oh": ["उझावर संधाई", "रायथु बाजार", "अपनी मंडी", "शेतकरी बाजार"], "a": 0, "ee": "Direct farmer markets in India: Apni Mandi (Punjab/Haryana, 1987), Rythu Bazar (Andhra Pradesh/Telangana, 1999), Uzhavar Sandhai (Tamil Nadu, 1999), Shetkari Bazar (Maharashtra), Raitha Santhe (Karnataka).", "eh": "सीधे किसान बाजार: अपनी मंडी (पंजाब), रायथु बाजार (आंध्र प्रदेश), उझावर संधाई (तमिलनाडु, 1999) और शेतकरी बाजार (महाराष्ट्र)।"}, {"s": "A", "qe": "When a warehouse issues an electronic Negotiable Warehouse Receipt (e-NWR) regulated by the Warehousing Development and Regulatory Authority (WDRA, Act 2007), the primary financial benefit to the farmer is:", "qh": "जब वेयरहाउसिंग विकास एवं नियामक प्राधिकरण (WDRA, अधिनियम 2007) द्वारा विनियमित गोदाम इलेक्ट्रॉनिक परक्राम्य गोदाम रसीद (e-NWR) जारी करता है, तो किसान को मुख्य वित्तीय लाभ क्या होता है?", "oe": ["Immediate MSP cash subsidy", "Pledge loan without distress sale", "Free rail transport to ports", "Exemption from all mandi fees"], "oh": ["तत्काल MSP नकद सब्सिडी", "मजबूरी में बिक्री बिना बंधक ऋण", "बंदरगाहों तक निःशुल्क रेल परिवहन", "सभी मंडी शुल्कों से पूर्ण छूट"], "a": 1, "ee": "e-NWR allows farmers to store produce safely during post-harvest price lows and obtain institutional pledge loans (up to ~70–75% of value) from banks, avoiding distress sales.", "eh": "e-NWR से किसान कटाई के समय कम दाम पर उपज बेचने से बचते हैं और गोदाम में रखी उपज पर बैंकों से बंधक ऋण (Pledge loan) प्राप्त कर सकते हैं।"}, {"s": "A", "qe": "Under the Government of India's Market Intervention Scheme (MIS), price-support procurement is specifically triggered for which category of agricultural commodities when market prices crash by at least 10%?", "qh": "भारत सरकार की बाजार हस्तक्षेप योजना (MIS) के अंतर्गत बाजार मूल्य में कम से कम 10% की गिरावट होने पर किस श्रेणी के कृषि उत्पादों हेतु मूल्य-समर्थन खरीद की जाती है?", "oe": ["22 MSP-covered field crops", "Export-only plantation spices", "Perishable horticultural crops", "Processed dairy commodities"], "oh": ["22 MSP-आच्छादित क्षेत्र फसलें", "केवल निर्यात हेतु बागान मसाले", "शीघ्र नष्ट होने वाली बागवानी फसलें", "प्रसंस्कृत डेयरी उत्पाद"], "a": 2, "ee": "MIS covers perishable agricultural/horticultural commodities (e.g., apple, onion, potato, garlic, ginger) NOT covered under MSP, on request of State Governments sharing losses 50:50.", "eh": "MIS उन शीघ्र नष्ट होने वाली बागवानी/कृषि फसलों (सेब, प्याज, आलू, अदरक आदि) के लिए है जो MSP के दायरे में नहीं आतीं।"}, {"s": "A", "qe": "The difference between the price paid by the ultimate consumer and the net price received by the farmer-producer (comprising marketing costs plus net margins of intermediaries) is formally called:", "qh": "अंतिम उपभोक्ता द्वारा चुकाए गए मूल्य और उत्पादक किसान को प्राप्त शुद्ध मूल्य के बीच का अंतर (जिसमें विपणन लागत व मध्यस्थों का शुद्ध मार्जिन शामिल है) औपचारिक रूप से क्या कहलाता है?", "oe": ["Marketing efficiency", "Parity index", "Marketable margin", "Price spread"], "oh": ["विपणन दक्षता", "समता सूचकांक", "विपणन योग्य मार्जिन", "मूल्य प्रसार"], "a": 3, "ee": "Price Spread (Gross Marketing Margin) = Consumer's Price − Producer's Net Price = Total Marketing Costs + Net Margins of all intermediaries.", "eh": "मूल्य प्रसार (Price Spread) = उपभोक्ता मूल्य − किसान का शुद्ध मूल्य = कुल विपणन लागत + सभी मध्यस्थों का शुद्ध मार्जिन।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

@@ -1,0 +1,641 @@
+{
+  "slug": "day50_subj1",
+  "title": "Day 50 · Mixed Grand Test 1 — Agronomy, Soil Science & Genetics",
+  "day": 50,
+  "phase": "Phase 3: Subject-Wise Tests",
+  "note_id": "N01-N60",
+  "duration_seconds": 1800,
+  "contents_summary": "Mixed Grand Test 1: Agronomy, Soil Science & Genetics (30 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the System of Rice Intensification (SRI), transplanting single young seedlings (8–12 days old, 2-leaf stage) at 25 × 25 cm spacing boosts yield primarily by preserving:",
+      "qh": "श्री (SRI) धान विधि में 8–12 दिन की एकल नन्ही पौध को 25 × 25 सेमी दूरी पर रोपने से उपज मुख्यतः किस जैविक क्षमता को सुरक्षित रखकर बढ़ती है?",
+      "oe": [
+        "Phyllochron tillering potential",
+        "Primary taproot elongation",
+        "Anaerobic methane oxidation",
+        "Photoperiod sensitivity genes"
+      ],
+      "oh": [
+        "फाइलोक्रोन कल्ले फूटने की क्षमता",
+        "प्राथमिक मूसला जड़ लंबाई",
+        "अवायवीय मीथेन ऑक्सीकरण",
+        "दीप्तिकालिक संवेदनशीलता जीन"
+      ],
+      "a": 0,
+      "ee": "Early transplanting before the 4th phyllochron avoids transplanting shock and unlocks exponential tillering and deeper aerobic root growth under alternate wetting and drying.",
+      "eh": "चौथे फाइलोक्रोन से पहले एकल पौध रोपने से रोपाई आघात नहीं लगता और प्रचुर कल्ले व मजबूत जड़ तंत्र विकसित होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In irrigated wheat, if a farmer can afford ONLY ONE irrigation during the entire Rabi season, applying it at which phenological stage gives the highest grain yield response?",
+      "qh": "सिंचित गेहूँ में यदि किसान पूरे रबी मौसम में केवल एक ही सिंचाई दे सकता है, तो किस क्रांतिक अवस्था पर सिंचाई करने से सर्वाधिक दाना उपज मिलती है?",
+      "oe": [
+        "Late tillering stage",
+        "Crown root initiation",
+        "Flowering anthesis stage",
+        "Milky grain stage"
+      ],
+      "oh": [
+        "पछेती कल्ले अवस्था",
+        "ताज जड़ बनना (CRI)",
+        "पुष्पन (एंथेसिस) अवस्था",
+        "दुग्धावस्था (मिल्की स्टेज)"
+      ],
+      "a": 1,
+      "ee": "Crown Root Initiation (CRI, 21 DAS) is the most critical moisture-sensitive stage of wheat; drought at CRI prevents crown root establishment and drastically cuts tillers.",
+      "eh": "ताज जड़ अवस्था (CRI, बुवाई के 21 दिन बाद) गेहूँ की सर्वाधिक जल-संवेदनशील क्रांतिक अवस्था है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In intercropping agronomy, if a pigeonpea + sorghum intercrop achieves a Land Equivalent Ratio (LER) of 1.32, what does this value quantitatively signify?",
+      "qh": "अंतरासस्यन (Intercropping) में यदि अरहर + ज्वार मिश्रण का भूमि समतुल्य अनुपात (LER) 1.32 प्राप्त हो, तो यह मान मात्रात्मक रूप से क्या दर्शाता है?",
+      "oe": [
+        "32% yield loss over sole crop",
+        "132% higher water requirement",
+        "32% land saving over sole crops",
+        "32% lower harvest index"
+      ],
+      "oh": [
+        "एकल फसल से 32% उपज हानि",
+        "132% अधिक जल आवश्यकता",
+        "एकल फसलों से 32% भूमि बचत",
+        "32% कम कटाई सूचकांक"
+      ],
+      "a": 2,
+      "ee": "LER = (Yab / Yaa) + (Yba / Ybb) > 1.0 signals biological yield advantage; LER = 1.32 means 32% more sole-crop land area would be needed to match intercrop output.",
+      "eh": "LER = 1.32 का अर्थ है कि अंतरासस्यन के बराबर उत्पादन एकल फसलों से लेने के लिए 32% अधिक भूमि की आवश्यकता पड़ती।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which selective post-emergence herbicide specifically controls the grass weed Phalaris minor (Canary grass / Gehun ka mama) in wheat without injuring the wheat crop?",
+      "qh": "कौन सा चयनात्मक अंकुरण-पश्चात शाकनाशी गेहूँ की फसल को नुकसान पहुँचाए बिना घास खरपतवार गेहूँसा (Phalaris minor) को प्रभावी ढंग से नियंत्रित करता है?",
+      "oe": [
+        "2,4-D ethyl ester",
+        "Paraquat dichloride",
+        "Atrazine wettable powder",
+        "Sulfosulfuron / Clodinafop"
+      ],
+      "oh": [
+        "2,4-D एथिल एस्टर",
+        "पैराक्वाट डाइक्लोराइड",
+        "एट्राज़ीन वेटेबल पाउडर",
+        "सल्फोसल्फ्यूरॉन / क्लोडिनैफॉप"
+      ],
+      "a": 3,
+      "ee": "Sulfosulfuron (25 g/ha), Clodinafop-propargyl (60 g/ha), or Pinoxaden control isoproturon-resistant Phalaris minor in wheat; 2,4-D controls broadleaf weeds only.",
+      "eh": "सल्फोसल्फ्यूरॉन या क्लोडिनैफॉप गेहूँ में आइसोप्रोट्यूरॉन-प्रतिरोधी गेहूँसा को नियंत्रित करते हैं; 2,4-D केवल चौड़ी पत्ती खरपतवारों पर कार्य करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In dryland agriculture, spraying kaolin (5–6%) on crop foliage during terminal moisture stress conserves soil water by functioning as which type of antitranspirant?",
+      "qh": "शुष्क भूमि कृषि में अंतिम नमी तनाव के दौरान फसल पर 5–6% केओलिन का छिड़काव किस प्रकार के वाष्पोत्सर्जन-रोधी (Antitranspirant) के रूप में जल बचाता है?",
+      "oe": [
+        "Reflectant radiation type",
+        "Stomatal closing type",
+        "Film-forming waxy type",
+        "Growth retardant type"
+      ],
+      "oh": [
+        "विकिरण परावर्तक प्रकार",
+        "रंध्र बंद करने वाला प्रकार",
+        "फिल्म-निर्माता मोमी प्रकार",
+        "वृद्धि मंदक प्रकार"
+      ],
+      "a": 0,
+      "ee": "Kaolin (white clay) acts as a reflectant antitranspirant increasing leaf albedo and lowering leaf temperature; PMA/ABA are stomatal closing; Mobil leaf/silicone are film-forming; Cycocel is growth retardant.",
+      "eh": "केओलिन (सफेद मिट्टी) परावर्तक वाष्पोत्सर्जन-रोधी है जो पत्ती का तापमान घटाता है; PMA/ABA रंध्र बंद करते हैं और साइकोसेल वृद्धि मंदक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In sugarcane agronomy, the 'Trench Method' and 'Paired-Row' planting combined with trash mulching primarily improve cane productivity in northern India by:",
+      "qh": "उत्तर भारत में गन्ने की खेती में 'ट्रेंच विधि' और पलवार (Trash mulching) से गन्ने की उत्पादकता मुख्यतः किस प्रकार बढ़ती है?",
+      "oe": [
+        "Eliminating nitrogen fertilization",
+        "Preventing lodging and conserving moisture",
+        "Shortening maturity to 6 months",
+        "Inducing early arrowing flowering"
+      ],
+      "oh": [
+        "नाइट्रोजन उर्वरक समाप्त करके",
+        "गिरने से बचाव व नमी संरक्षण से",
+        "परिपक्वता 6 माह घटाकर",
+        "अगेती पुष्पन (एरोइंग) प्रेरित करके"
+      ],
+      "a": 1,
+      "ee": "Trench planting anchors deep root systems resisting lodging against winds and allows furrow irrigation with trash mulching to cut evaporation and weeds.",
+      "eh": "ट्रेंच बुवाई से जड़ें गहरी जमने पर गन्ना गिरता नहीं और पलवार से नमी संरक्षण व खरपतवार नियंत्रण होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In groundnut cultivation, calcium deficiency during pegging and pod development directly produces empty, unfilled pods known as 'Pops' because developing pods absorb Ca2+ directly from:",
+      "qh": "मूंगफली में पेगिंग व फली विकास के दौरान कैल्शियम की कमी से खाली फलियां ('पॉप्स') बनती हैं क्योंकि विकसित होती फलियां Ca2+ सीधे कहाँ से अवशोषित करती हैं?",
+      "oe": [
+        "Phloem sap from leaves",
+        "Xylem stream from roots",
+        "Surrounding soil solution",
+        "Atmospheric dust deposits"
+      ],
+      "oh": [
+        "पत्तियों के फ्लोएम रस से",
+        "जड़ों की जाइलम धारा से",
+        "आसपास के मृदा घोल से",
+        "वायुमंडलीय धूल कणों से"
+      ],
+      "a": 2,
+      "ee": "Calcium is immobile in phloem; subterranean groundnut pods absorb Ca2+ directly through the gynophore/pod wall from the fruiting zone, hence gypsum (250–500 kg/ha) is applied at pegging.",
+      "eh": "कैल्शियम फ्लोएम में अचल है, अतः मूंगफली की फलियां सीधे फली-क्षेत्र की मिट्टी से Ca2+ सोखती हैं; इसलिए पेगिंग पर जिप्सम डाला जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In oilseed brassicas (Indian mustard), the characteristic pungent flavour of mustard oil is caused by sinigrin/gluconapin hydrolysed by myrosinase—a compound enriched by applying:",
+      "qh": "भारतीय सरसों के तेल की विशिष्ट तीखी गंध सिनिग्रिन/ग्लूकोनैपिन (ग्लूकोसाइनोलेट्स) के कारण होती है, जिसकी मात्रा किस पोषक तत्व के प्रयोग से बढ़ती है?",
+      "oe": [
+        "Potassium chloride",
+        "Sodium molybdate",
+        "Zinc sulphate",
+        "Elemental sulphur"
+      ],
+      "oh": [
+        "पोटैशियम क्लोराइड",
+        "सोडियम मॉलिब्डेट",
+        "जिंक सल्फेट",
+        "गंधक (सल्फर)"
+      ],
+      "a": 3,
+      "ee": "Sulphur is essential for cysteine, methionine, glucosinolates, and oil synthesis in crucifers; applying 20–40 kg S/ha (gypsum/SSP) raises both seed yield and oil percentage.",
+      "eh": "गंधक (सल्फर) सरसों में ग्लूकोसाइनोलेट्स और तेल संश्लेषण के लिए अनिवार्य है, जिससे उपज व तेल प्रतिशत दोनों बढ़ते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In irrigation scheduling using climatological approach, if a crop requires 60 mm depth of irrigation and is irrigated at an IW/CPE ratio of 0.75, irrigation is due when cumulative pan evaporation reaches:",
+      "qh": "जलवायुवीय सिंचाई निर्धारण में यदि फसल को 60 मिमी सिंचाई 0.75 के IW/CPE अनुपात पर देनी हो, तो संचयी पैन वाष्पीकरण (CPE) कितना होने पर सिंचाई की जाएगी?",
+      "oe": [
+        "80 mm",
+        "45 mm",
+        "75 mm",
+        "90 mm"
+      ],
+      "oh": [
+        "80 मिमी",
+        "45 मिमी",
+        "75 मिमी",
+        "90 मिमी"
+      ],
+      "a": 0,
+      "ee": "IW / CPE = 0.75 => CPE = IW / 0.75 = 60 / 0.75 = 80 mm.",
+      "eh": "IW / CPE = 0.75 => CPE = 60 / 0.75 = 80 मिमी संचयी वाष्पीकरण होने पर सिंचाई दी जाएगी।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which crop-weather index proposed by Hargreaves (1971)—defined as the ratio of dependable rainfall (at 75% probability) to potential evapotranspiration (PET)—classifies dryland moisture adequacy?",
+      "qh": "हारग्रीव्स (1971) द्वारा प्रस्तावित कौन सा सूचकांक—75% प्रायिकता पर विश्वसनीय वर्षा और संभावित वाष्पोत्सर्जन (PET) का अनुपात—शुष्क भूमि नमी पर्याप्तता को वर्गीकृत करता है?",
+      "oe": [
+        "Aridity Index",
+        "Moisture Availability Index",
+        "Palmer Drought Index",
+        "Relative Crowding Index"
+      ],
+      "oh": [
+        "शुष्कता सूचकांक",
+        "नमी उपलब्धता सूचकांक (MAI)",
+        "पामर सूखा सूचकांक",
+        "सापेक्ष भीड़ सूचकांक"
+      ],
+      "a": 1,
+      "ee": "Moisture Availability Index (MAI = PD / PET, Hargreaves 1971): MAI < 0.33 = very deficient, 0.34–0.67 = moderately deficient, 0.68–1.00 = adequate, > 1.00 = excessive.",
+      "eh": "नमी उपलब्धता सूचकांक (MAI = विश्वसनीय वर्षा / PET, हारग्रीव्स 1971) शुष्क क्षेत्रों में फसल उपयुक्तता दर्शाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Among soil clay minerals, which 2:1 expanding-lattice phyllosilicate dominates Indian Black Cotton Soils (Vertisols), imparting high CEC (80–120 cmol/kg) and deep summer cracking?",
+      "qh": "भारतीय काली कपास मृदाओं (वर्टिसोल्स) में कौन सा 2:1 विस्तारशील मृत्तिका खनिज प्रमुख होता है जो उच्च CEC (80–120 cmol/kg) और गहरी ग्रीष्म दरारें पैदा करता है?",
+      "oe": [
+        "Kaolinite",
+        "Illite",
+        "Montmorillonite",
+        "Chlorite"
+      ],
+      "oh": [
+        "केओलिनाइट",
+        "इलाइट",
+        "मॉन्टमोरिलोनाइट",
+        "क्लोराइट"
+      ],
+      "a": 2,
+      "ee": "Montmorillonite (smectite group, 2:1 expanding) dominates Vertisols; Kaolinite (1:1 non-expanding, low CEC 3–15) dominates red/laterite soils; Illite (2:1 non-expanding) dominates alluvial soils.",
+      "eh": "मॉन्टमोरिलोनाइट (2:1 विस्तारशील) काली मृदाओं में, केओलिनाइट (1:1) लाल/लैटेराइट में और इलाइट जलोढ़ मृदाओं में प्रमुख होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "A salt-affected soil in the Indo-Gangetic plains tests at pH 9.4, ECe 2.8 dS/m, and ESP 28%. According to the USDA Salinity Laboratory classification, this soil is strictly:",
+      "qh": "गंगा के मैदान की एक लवण-प्रभावित मिट्टी का pH 9.4, ECe 2.8 dS/m और ESP 28% है। USDA लवणता प्रयोगशाला वर्गीकरण के अनुसार यह मिट्टी क्या है?",
+      "oe": [
+        "Saline soil",
+        "Acid sulphate soil",
+        "Saline-sodic soil",
+        "Sodic (Alkali) soil"
+      ],
+      "oh": [
+        "लवणीय मृदा",
+        "अम्ल सल्फेट मृदा",
+        "लवणीय-क्षारीय मृदा",
+        "क्षारीय (सोडिक) मृदा"
+      ],
+      "a": 3,
+      "ee": "Sodic (alkali) soil: pH > 8.5, ECe < 4 dS/m, ESP > 15% (reclaimed with gypsum CaSO4·2H2O); Saline: pH < 8.5, ECe > 4, ESP < 15% (reclaimed by leaching).",
+      "eh": "क्षारीय (सोडिक) मृदा में pH > 8.5, ECe < 4 dS/m और ESP > 15% होता है; इसका सुधार जिप्सम द्वारा किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Why does incorporating raw cereal straw (C:N ratio ~80:1) directly before sowing wheat often cause temporary yellowing (nitrogen depression) in young seedlings?",
+      "qh": "गेहूँ की बुवाई से ठीक पहले कच्चा अनाज भूसा (C:N अनुपात ~80:1) मिट्टी में मिलाने से नवजात पौधों में अस्थायी पीलापन (नाइट्रोजन अवनमन) क्यों आता है?",
+      "oe": [
+        "Microbial nitrogen immobilization",
+        "Rapid ammonia volatilization",
+        "Nitrate leaching to subsoil",
+        "Iron toxicity in rhizosphere"
+      ],
+      "oh": [
+        "सूक्ष्मजीवी नाइट्रोजन स्थिरीकरण",
+        "तीव्र अमोनिया वाष्पीकरण",
+        "अधोमृदा में नाइट्रेट निक्षालन",
+        "जड़-क्षेत्र में लौह विषाक्तता"
+      ],
+      "a": 0,
+      "ee": "When residue C:N > 30:1, heterotrophic soil microbes consume available soil NH4+/NO3− to build their own biomass (net immobilization); net mineralization occurs when C:N < 20:1.",
+      "eh": "C:N अनुपात 30:1 से अधिक होने पर मृदा सूक्ष्मजीव उपलब्ध नाइट्रोजन को अपने शरीर में बांध लेते हैं (Immobilization), जिससे फसल को अस्थायी कमी होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In strongly acidic soils (pH < 5.5), applied water-soluble phosphorus (SSP/DAP) undergoes rapid chemical fixation primarily by precipitating as insoluble:",
+      "qh": "अत्यधिक अम्लीय मृदाओं (pH < 5.5) में डाला गया जल-घुलनशील फॉस्फोरस (SSP/DAP) मुख्यतः किस अघुलनशील रूप में अवक्षेपित होकर स्थिर हो जाता है?",
+      "oe": [
+        "Tricalcium phosphates",
+        "Iron and aluminium phosphates",
+        "Magnesium pyrophosphates",
+        "Sodium orthophosphates"
+      ],
+      "oh": [
+        "ट्राइकैल्शियम फॉस्फेट",
+        "लौह और एल्युमिनियम फॉस्फेट",
+        "मैग्नीशियम पायरोफॉस्फेट",
+        "सोडियम ऑर्थोफॉस्फेट"
+      ],
+      "a": 1,
+      "ee": "In acid soils (<pH 5.5), H2PO4− precipitates with active Fe3+ and Al3+ (strengite/variscite); in alkaline/calcareous soils (>pH 7.5), it precipitates with Ca2+ as apatite/tricalcium phosphate.",
+      "eh": "अम्लीय मृदाओं में फॉस्फोरस Fe व Al के साथ, जबकि क्षारीय/चूनायुक्त मृदाओं में कैल्शियम के साथ अघुलनशील फॉस्फेट बनाकर स्थिर हो जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the biological nitrogen fixation enzyme complex Nitrogenase (present in Rhizobium bacteroids), which two transition metals form the essential FeMo-cofactor required to reduce N2 to NH3?",
+      "qh": "राइज़ोबियम बैक्टीरॉइड्स में जैविक नाइट्रोजन स्थिरीकरण करने वाले नाइट्रोजिनेज़ एंजाइम के अनिवार्य को-फैक्टर में कौन सी दो संक्रमण धातुएं होती हैं?",
+      "oe": [
+        "Zinc and Copper",
+        "Manganese and Boron",
+        "Iron and Molybdenum",
+        "Cobalt and Nickel"
+      ],
+      "oh": [
+        "जिंक और कॉपर",
+        "मैंगनीज और बोरॉन",
+        "लौह और मॉलिब्डेनम",
+        "कोबाल्ट और निकेल"
+      ],
+      "a": 2,
+      "ee": "Nitrogenase comprises Fe-protein (dinitrogenase reductase) and MoFe-protein (dinitrogenase); Cobalt is needed for vitamin B12 / leghemoglobin synthesis in nodules.",
+      "eh": "नाइट्रोजिनेज़ एंजाइम में लौह (Fe) और मॉलिब्डेनम (Mo) अनिवार्य घटक हैं जो N2 को NH3 में अपचयित करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Under submerged lowland rice conditions, why is Ammoniacal nitrogen (e.g., ammonium sulphate or urea) applied in the REDUCED zone rather than nitrate fertilizers?",
+      "qh": "जलमग्न धान के खेतों में नाइट्रेट उर्वरकों के बजाय अमोनियाकल नाइट्रोजन (यूरिया/अमोनियम सल्फेट) को अपचयित (Reduced) परत में क्यों दिया जाता है?",
+      "oe": [
+        "Nitrate is toxic to rice roots",
+        "Nitrate blocks silica uptake",
+        "Ammonia boosts soil pH rapidly",
+        "Prevents denitrification and leaching"
+      ],
+      "oh": [
+        "नाइट्रेट धान जड़ों हेतु विषैला है",
+        "नाइट्रेट सिलिका अवशोषण रोकता है",
+        "अमोनिया मृदा pH तेजी से बढ़ाती है",
+        "विनाइट्रीकरण व निक्षालन से बचाव"
+      ],
+      "a": 3,
+      "ee": "In flooded soil, NO3− placed in the anaerobic reduced zone is rapidly lost as N2/N2O gas via denitrification and leaches easily; NH4+ stays adsorbed on soil colloids and is stable in the reduced zone.",
+      "eh": "जलमग्न अपचयित परत में नाइट्रेट विनाइट्रीकरण (N2/N2O गैस) व निक्षालन से नष्ट हो जाता है, जबकि NH4+ मृदा कणों पर स्थिर रहता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In soil physics, the soil moisture content held between Field Capacity (−0.33 bar) and Permanent Wilting Point (−15 bar) is termed:",
+      "qh": "मृदा भौतिकी में क्षेत्र क्षमता (−0.33 बार) और स्थायी म्लानि बिंदु (−15 बार) के बीच मृदा में धारित जल मात्रा को क्या कहा जाता है?",
+      "oe": [
+        "Available soil water",
+        "Hygroscopic water",
+        "Gravitational water",
+        "Saturation water"
+      ],
+      "oh": [
+        "उपलब्ध मृदा जल",
+        "आर्द्रताग्राही जल",
+        "गुरुत्वीय जल",
+        "संतृप्त जल"
+      ],
+      "a": 0,
+      "ee": "Available Water Capacity (AWC) = Field Capacity (−0.33 bar) − Permanent Wilting Point (−15 bar); hygroscopic water (<−31 bar) is unavailable to plants.",
+      "eh": "उपलब्ध जल = क्षेत्र क्षमता (−0.33 बार) − स्थायी म्लानि बिंदु (−15 बार); आर्द्रताग्राही जल पौधों को उपलब्ध नहीं होता।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which micronutrient is uniquely MORE available in alkaline soils (pH 7.5–8.5) than in acidic soils, directly opposite to the pH availability trend of Fe, Mn, Zn, Cu, and B?",
+      "qh": "कौन सा सूक्ष्म पोषक तत्व Fe, Mn, Zn, Cu और B की प्रवृत्ति के ठीक विपरीत अम्लीय मृदाओं की अपेक्षा क्षारीय मृदाओं (pH 7.5–8.5) में अधिक उपलब्ध होता है?",
+      "oe": [
+        "Copper (Cu)",
+        "Molybdenum (Mo)",
+        "Manganese (Mn)",
+        "Boron (B)"
+      ],
+      "oh": [
+        "कॉपर (Cu)",
+        "मॉलिब्डेनम (Mo)",
+        "मैंगनीज (Mn)",
+        "बोरॉन (B)"
+      ],
+      "a": 1,
+      "ee": "Molybdenum (absorbed as MoO4²⁻ anion) increases in solubility as soil pH rises; liming acid soils cures Mo deficiency (such as Whiptail of cauliflower).",
+      "eh": "मॉलिब्डेनम (MoO4²⁻) की उपलब्धता मृदा pH बढ़ने पर बढ़ती है; अम्लीय मृदा में चूना डालने से फूलगोभी का व्हिपटेल रोग ठीक होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the Universal Soil Taxonomy (USDA), which soil order encompasses the vast, fertile, geologically young Alluvial Soils of the Indo-Gangetic Plains lacking well-developed diagnostic horizons?",
+      "qh": "USDA मृदा वर्गीकरण में गंगा के मैदानों की विशाल, उपजाऊ, भूगर्भीय रूप से युवा जलोढ़ मृदाएं (जिनमें विकसित नैदानिक संस्तर नहीं होते) किस मृदा गण में आती हैं?",
+      "oe": [
+        "Alfisols and Oxisols",
+        "Vertisols and Mollisols",
+        "Entisols and Inceptisols",
+        "Spodosols and Histosols"
+      ],
+      "oh": [
+        "एल्फीसोल्स और ऑक्सीसोल्स",
+        "वर्टिसोल्स और मॉलीसोल्स",
+        "एंटीसोल्स और इनसेप्टीसोल्स",
+        "स्पोडोसोल्स और हिस्टोसोल्स"
+      ],
+      "a": 2,
+      "ee": "Indo-Gangetic alluvial soils are predominantly Entisols (no diagnostic subsurface horizon) and Inceptisols (embryonic cambic B horizon); Inceptisols cover the largest area in India (~39%).",
+      "eh": "गंगा के मैदान की जलोढ़ मृदाएं मुख्यतः एंटीसोल्स और इनसेप्टीसोल्स (भारत में सर्वाधिक क्षेत्रफल) के अंतर्गत आती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "According to Stokes' Law applied in mechanical soil texture analysis (hydrometer/pipette method), the terminal settling velocity of a soil particle in water is directly proportional to:",
+      "qh": "यांत्रिक मृदा कणाकार विश्लेषण (हाइड्रोमीटर/पिपेट विधि) में लागू स्टोक्स के नियम के अनुसार, जल में मृदा कण का अंतिम अवसादन वेग किसके समानुपाती होता है?",
+      "oe": [
+        "Particle radius directly",
+        "Cube of particle radius",
+        "Square root of radius",
+        "Square of particle radius"
+      ],
+      "oh": [
+        "कण की त्रिज्या के सीधे",
+        "कण की त्रिज्या के घन के",
+        "त्रिज्या के वर्गमूल के",
+        "कण की त्रिज्या के वर्ग के"
+      ],
+      "a": 3,
+      "ee": "Stokes' Law: v = [2 g r² (ρp − ρw)] / (9 η); settling velocity is proportional to r² (or d²), so sand settles in seconds while clay stays suspended for hours.",
+      "eh": "स्टोक्स नियम के अनुसार कण का अवसादन वेग कण की त्रिज्या के वर्ग (r²) के समानुपाती होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Mendelian dihybrid genetics, which epistatic gene interaction between two loci modifies the standard 9:3:3:1 F2 phenotypic ratio into a 9:7 ratio (as in sweet pea flower colour)?",
+      "qh": "मेंडेलियन द्विसंकर आनुवंशिकी में दो जीन स्थलों के बीच कौन सी प्रबलता (Epistasis) मानक 9:3:3:1 F2 अनुपात को 9:7 में बदल देती है (जैसे मीठी मटर के फूल का रंग)?",
+      "oe": [
+        "Complementary gene action",
+        "Supplementary epistasis",
+        "Duplicate dominant action",
+        "Dominant inhibitory action"
+      ],
+      "oh": [
+        "पूरक जीन क्रिया",
+        "संपूरक प्रबलता",
+        "डुप्लिकेट प्रभावी क्रिया",
+        "प्रभावी अवरोधक क्रिया"
+      ],
+      "a": 0,
+      "ee": "Complementary genes = 9:7; Supplementary/Recessive epistasis = 9:3:4; Dominant epistasis = 12:3:1; Inhibitory = 13:3; Duplicate dominant = 15:1.",
+      "eh": "पूरक जीन = 9:7; संपूरक = 9:3:4; प्रभावी प्रबलता = 12:3:1; अवरोधक = 13:3; डुप्लिकेट प्रभावी = 15:1।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "During prophase I of meiosis, homologous chromosomes pair tightly via the synaptonemal complex in Zygotene, while physical exchange of chromatid segments (crossing over) occurs specifically during:",
+      "qh": "अर्धसूत्री विभाजन के प्रोफेज़-I में समजात गुणसूत्र ज़ाइगोटीन में युग्मित होते हैं, जबकि क्रोमैटिड खंडों का भौतिक विनिमय (Crossing over) किस उप-अवस्था में होता है?",
+      "oe": [
+        "Leptotene",
+        "Pachytene",
+        "Diplotene",
+        "Diakinesis"
+      ],
+      "oh": [
+        "लेप्टोटीन",
+        "पैकीटीन",
+        "डिप्लोटीन",
+        "डायाकाइनेसिस"
+      ],
+      "a": 1,
+      "ee": "Prophase I order: Leptotene (condensation) -> Zygotene (synapsis) -> Pachytene (crossing over) -> Diplotene (chiasmata visible) -> Diakinesis (terminalization).",
+      "eh": "पैकीटीन उप-अवस्था में क्रॉसिंग ओवर होता है; ज़ाइगोटीन में युग्मन और डिप्लोटीन में काएज़्मेटा दिखाई देते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In hybrid seed production of rice, pearl millet, and sorghum using the Cytoplasmic-Genetic Male Sterility (CGMS) three-line system, which line is crossed with the male-sterile A-line to produce commercial F1 hybrid seed?",
+      "qh": "धान, बाजरा व ज्वार में CGMS तीन-लाइन प्रणाली द्वारा व्यावसायिक F1 संकर बीज उत्पादन हेतु नर-बंध्य A-लाइन का संकरण किस लाइन से किया जाता है?",
+      "oe": [
+        "B-line (Maintainer)",
+        "S-line (Sterile check)",
+        "R-line (Restorer)",
+        "O-line (Open pollinated)"
+      ],
+      "oh": [
+        "B-लाइन (अनुरक्षक)",
+        "S-लाइन (बंध्य चेक)",
+        "R-लाइन (पुनर्स्थापक)",
+        "O-लाइन (मुक्त परागित)"
+      ],
+      "a": 2,
+      "ee": "A × B maintains the male-sterile A-line (both rf/rf); A × R (carrying dominant fertility restorer Rf genes) produces fertile commercial F1 hybrid seed.",
+      "eh": "A × B से नर-बंध्य A-लाइन का अनुरक्षण होता है, जबकि A × R (प्रभावी Rf जीन युक्त पुनर्स्थापक) से उपजाऊ व्यावसायिक F1 संकर बीज बनता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which breeding method is exclusively used to transfer ONE or TWO simply inherited traits (such as rust resistance from a wild relative) into an otherwise elite adapted cultivar without altering its background?",
+      "qh": "किसी उत्कृष्ट प्रचलित किस्म की पृष्ठभूमि बदले बिना उसमें एक या दो सरलता से वंशागत लक्षण (जैसे रस्ट प्रतिरोधकता) स्थानांतरित करने हेतु कौन सी प्रजनन विधि प्रयुक्त होती है?",
+      "oe": [
+        "Pedigree selection method",
+        "Recurrent selection method",
+        "Bulk population method",
+        "Backcross breeding method"
+      ],
+      "oh": [
+        "वंशावली चयन विधि",
+        "आवर्ती चयन विधि",
+        "पुंज समष्टि विधि",
+        "प्रतीप संकरण (बैक्रॉस) विधि"
+      ],
+      "a": 3,
+      "ee": "Backcross breeding repeatedly crosses F1 and subsequent resistant progenies to the Recurrent Parent, recovering >98% of its genome by BC6 while retaining the donor gene.",
+      "eh": "प्रतीप संकरण (Backcross) विधि में आवर्ती जनक से बार-बार संकरण कर BC6 तक >98% मूल जीनोम के साथ वांछित प्रतिरोधी जीन स्थानांतरित हो जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In quantitative genetics, 'Narrow-Sense Heritability' (h²_ns = VA / VP) is far more valuable to plant breeders than broad-sense heritability because it isolates which transmissible genetic variance?",
+      "qh": "मात्रात्मक आनुवंशिकी में संकीर्ण-अर्थ वंशागतित्व (h²_ns = VA / VP) पादप प्रजनकों के लिए व्यापक-अर्थ वंशागतित्व से अधिक उपयोगी है क्योंकि यह किस संचरणीय प्रसरण को अलग करता है?",
+      "oe": [
+        "Additive variance (VA)",
+        "Dominance variance (VD)",
+        "Epistatic variance (VI)",
+        "Environmental variance (VE)"
+      ],
+      "oh": [
+        "योगात्मक प्रसरण (VA)",
+        "प्रभाविता प्रसरण (VD)",
+        "प्रबलता प्रसरण (VI)",
+        "पर्यावरणीय प्रसरण (VE)"
+      ],
+      "a": 0,
+      "ee": "Additive genetic variance (VA) is fixable and reliably transmitted from parents to offspring via gametes, directly governing Genetic Advance under selection (GA = k · σp · h²_ns).",
+      "eh": "योगात्मक आनुवंशिक प्रसरण (VA) जनकों से संतति में स्थायी रूप से संचरित होता है और चयन के तहत आनुवंशिक प्रगति निर्धारित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The semi-dwarfing wheat gene Rht1/Rht2 that triggered the Green Revolution in India was originally derived from which Japanese wheat cultivar?",
+      "qh": "भारत में हरित क्रांति लाने वाले अर्ध-बौने गेहूँ जीन Rht1/Rht2 मूल रूप से किस जापानी गेहूँ किस्म से प्राप्त किए गए थे?",
+      "oe": [
+        "Dee-Geo-Woo-Gen",
+        "Norin 10",
+        "Sonora 64",
+        "Lerma Rojo"
+      ],
+      "oh": [
+        "डी-जियो-वू-जेन",
+        "नोरिन 10",
+        "सोनोरा 64",
+        "लर्मा रोजो"
+      ],
+      "a": 1,
+      "ee": "Norin 10 (Japan) donated Rht1 & Rht2 to Norman Borlaug's Mexican wheats; Dee-Geo-Woo-Gen (Taiwan) donated the sd1 dwarfing gene for semi-dwarf rice (TN1, IR8).",
+      "eh": "नोरिन 10 से गेहूँ के Rht1/Rht2 बौने जीन और डी-जियो-वू-जेन से धान का sd1 बौना जीन प्राप्त हुआ था।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In seed technology (Indian Minimum Seed Certification Standards), what is the official tag colour prescribed for CERTIFIED SEED lots sold commercially to farmers?",
+      "qh": "भारतीय न्यूनतम बीज प्रमाणन मानकों के अंतर्गत किसानों को व्यावसायिक बिक्री हेतु 'प्रमाणित बीज' (Certified seed) की थैलियों पर किस रंग का टैग लगाया जाता है?",
+      "oe": [
+        "Golden yellow tag",
+        "Pure white tag",
+        "Azure blue tag",
+        "Opal green tag"
+      ],
+      "oh": [
+        "सुनहरा पीला टैग",
+        "शुद्ध सफेद टैग",
+        "एज़्योर नीला टैग",
+        "ओपल हरा टैग"
+      ],
+      "a": 2,
+      "ee": "Indian seed tag colours: Breeder = Golden yellow; Foundation = White; Certified = Azure blue; Truthfully Labelled (TL) = Opal green.",
+      "eh": "बीज टैग रंग: प्रजनक (Breeder) = सुनहरा पीला, आधारीय (Foundation) = सफेद, प्रमाणित (Certified) = नीला (Azure blue), TL = ओपल हरा।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In biochemical seed viability testing (Tetrazolium / TZ test), living respiring embryo tissues stain bright carmine-red because dehydrogenase enzymes reduce colourless 2,3,5-triphenyl tetrazolium chloride into insoluble:",
+      "qh": "जैव-रासायनिक बीज जीवनक्षमता परीक्षण (टेट्राज़ोलियम परीक्षण) में जीवित भ्रूण ऊतक चमकीले लाल रंग के हो जाते हैं क्योंकि डिहाइड्रोजनेज़ एंजाइम रंगहीन TZ क्लोराइड को किसमें अपचयित करता है?",
+      "oe": [
+        "Indigo carmine",
+        "Aniline crimson",
+        "Methylene blue",
+        "Red formazan"
+      ],
+      "oh": [
+        "इंडिगो कारमाइन",
+        "एनिलिन क्रिमसन",
+        "मेथिलीन ब्लू",
+        "लाल फॉर्मैज़न"
+      ],
+      "a": 3,
+      "ee": "Active dehydrogenases in living embryo cells reduce colourless soluble TTC into red insoluble formazan (developed by Lakon, 1942); dead tissues remain unstained.",
+      "eh": "जीवित कोशिकाओं के डिहाइड्रोजनेज़ एंजाइम रंगहीन TTC को अघुलनशील लाल फॉर्मैज़न में बदल देते हैं, जबकि मृत ऊतक रंगहीन रहते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In molecular plant breeding, which PCR-based DNA marker system is CO-DOMINANT (able to distinguish heterozygotes from homozygotes), multi-allelic, and widely used for varietal DNA fingerprinting?",
+      "qh": "आणविक पादप प्रजनन में कौन सा PCR-आधारित DNA मार्कर सह-प्रभावी (विषमयुग्मजी व समयुग्मजी में भेद करने में सक्षम) और बहु-एलीलिक होता है?",
+      "oe": [
+        "SSR marker",
+        "RAPD marker",
+        "AFLP marker",
+        "ISSR marker"
+      ],
+      "oh": [
+        "SSR मार्कर",
+        "RAPD मार्कर",
+        "AFLP मार्कर",
+        "ISSR मार्कर"
+      ],
+      "a": 0,
+      "ee": "SSR (Simple Sequence Repeats) and SNP markers are co-dominant and highly reproducible; RAPD, AFLP, and ISSR are predominantly dominant markers.",
+      "eh": "SSR (माइक्रोसैटेलाइट) व SNP सह-प्रभावी मार्कर हैं जो विषमयुग्मजी की पहचान करते हैं, जबकि RAPD व AFLP प्रभावी मार्कर हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In self-incompatibility systems preventing self-fertilization, Brassicaceae (mustard, cabbage) and Asteraceae exhibit which system where pollen phenotype is dictated by the diploid genotype of the pollen-producing plant?",
+      "qh": "स्व-निषेचन रोकने वाली स्व-अनिषेच्यता प्रणालियों में ब्रैसीकेसी (सरसों, पत्तागोभी) में कौन सी प्रणाली होती है जहाँ पराग का लक्षणप्ररूप जनक पौधे के द्विगुणित जीनप्ररूप से तय होता है?",
+      "oe": [
+        "Gametophytic self-incompatibility",
+        "Sporophytic self-incompatibility",
+        "Heteromorphic distyly",
+        "Cleistogamous autogamy"
+      ],
+      "oh": [
+        "युग्मकोद्भिद स्व-अनिषेच्यता",
+        "बीजाणुद्भिद स्व-अनिषेच्यता",
+        "विषमरूपी द्वि-वर्तिकाग्रता",
+        "निमीलपरागणी स्वयुग्मन"
+      ],
+      "a": 1,
+      "ee": "Sporophytic Self-Incompatibility (SSI, Hughes & Babcock 1950) occurs in Brassicaceae/Asteraceae with stigma-surface rejection; Gametophytic (GSI) occurs in Solanaceae/Poaceae with stylar rejection.",
+      "eh": "बीजाणुद्भिद स्व-अनिषेच्यता (SSI) सरसों/पत्तागोभी (ब्रैसीकेसी) में और युग्मकोद्भिद (GSI) सोलानेसी/पोएसी में पाई जाती है।"
+    }
+  ]
+}

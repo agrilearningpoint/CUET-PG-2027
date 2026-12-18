@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 29 · Test 29A: N57 Major Crop Diseases & Symptoms | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 29 · Test 29A: N57 Major Crop Diseases & Symptoms", "nA": 20, "nB": 0, "dur": 1200, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "Boat- or spindle-shaped lesions with a grey center and dark brown margin on rice leaves, progressing to blackened 'rotten neck' at panicle emergence, diagnose:", "qh": "धान की पत्तियों पर भूरे किनारे व धूसर केंद्र वाले नाव-आकार धब्बे और बाली निकलते समय काली 'गर्दन सड़न' (Rotten Neck) किस रोग का निदान है?", "oe": ["Rice blast (Magnaporthe oryzae)", "Brown spot (Bipolaris oryzae)", "Sheath blight (Rhizoctonia solani)", "Bakanae (Fusarium fujikuroi)"], "oh": ["धान का झोंका (Magnaporthe oryzae)", "भूरा धब्बा (Bipolaris oryzae)", "शीथ ब्लाइट (Rhizoctonia solani)", "बकाने रोग (Fusarium fujikuroi)"], "a": 0, "ee": "Rice blast (Magnaporthe oryzae / Pyricularia oryzae) produces characteristic spindle/eye-shaped leaf spots and destructive neck blast that causes chaffy panicles.", "eh": "धान का झोंका (ब्लास्ट) पत्ती पर आँख/नाव जैसे धब्बे और बाली के आधार पर गर्दन सड़न पैदा करता है जिससे दाने खोखले रह जाते हैं।"}, {"s": "A", "qe": "In Bacterial Leaf Blight (BLB) of rice caused by Xanthomonas oryzae pv. oryzae, the most destructive seedling-stage wilting phase is called:", "qh": "Xanthomonas oryzae pv. oryzae द्वारा होने वाले धान के जीवाणु पर्ण झुलसा (BLB) में पौध अवस्था का सर्वाधिक विनाशकारी मुरझान चरण क्या कहलाता है?", "oe": ["Ufra phase", "Kresek phase", "Tungro phase", "Bakanae phase"], "oh": ["उफरा अवस्था", "क्रेसेक अवस्था", "टुंगरो अवस्था", "बकाने अवस्था"], "a": 1, "ee": "Kresek (systemic vascular wilting 1–3 weeks after transplanting) causes complete death of rice hills; cut leaf stems in clear water exude milky bacterial ooze.", "eh": "रोपाई के 1–3 सप्ताह बाद पौधे का पूर्ण मुरझाना क्रेसेक अवस्था कहलाता है; कटे तने को पानी में डालने पर दूधिया जीवाणु स्राव दिखता है।"}, {"s": "A", "qe": "Irregular greenish-grey banded lesions resembling a rattlesnake or cobra skin on rice leaf sheaths near the waterline, accompanied by brown sclerotia, indicate:", "qh": "जल स्तर के पास धान के पर्ण आच्छद पर साँप की खाल जैसे धारीदार धब्बे और भूरे स्क्लेरोशिया किस रोग के स्पष्ट लक्षण हैं?", "oe": ["False smut (Ustilaginoidea virens)", "Stem rot (Sclerotium oryzae)", "Sheath blight (Rhizoctonia solani)", "Narrow brown spot (Cercospora janseana)"], "oh": ["कंडुआ (Ustilaginoidea virens)", "तना सड़न (Sclerotium oryzae)", "शीथ ब्लाइट (Rhizoctonia solani)", "सँकरा भूरा धब्बा (Cercospora janseana)"], "a": 2, "ee": "Sheath blight (Rhizoctonia solani, teleomorph Thanatephorus cucumeris) thrives under dense high-nitrogen canopies and forms easily detached dark-brown sclerotia.", "eh": "शीथ ब्लाइट (Rhizoctonia solani) अधिक नाइट्रोजन व सघन फसल में पर्ण आच्छद पर कोबरा-त्वचा जैसे धब्बे और भूरे स्क्लेरोशिया बनाता है।"}, {"s": "A", "qe": "Rice Tungro Disease, causing severe stunting and yellow-orange leaf discoloration, is a viral complex transmitted in a semi-persistent manner by:", "qh": "धान में गंभीर बौनापन और पीला-नारंगी पर्ण विवर्णन करने वाला टुंगरो विषाणु रोग अर्ध-स्थायी रूप से किस कीट द्वारा संचरित होता है?", "oe": ["Rice gall midge (Orseolia oryzae)", "Brown planthopper (Nilaparvata lugens)", "Whitebacked planthopper (Sogatella furcifera)", "Green leafhopper (Nephotettix virescens)"], "oh": ["धान गॉल मिज (Orseolia oryzae)", "भूरा फुदका (Nilaparvata lugens)", "सफेद पीठ फुदका (Sogatella furcifera)", "हरा फुदका (Nephotettix virescens)"], "a": 3, "ee": "Rice tungro results from co-infection of RTBV (bacilliform dsDNA) and RTSV (spherical ssRNA), vectored specifically by green leafhopper (Nephotettix virescens).", "eh": "धान टुंगरो (RTBV + RTSV विषाणु युग्म) मुख्यतः हरे पत्ती फुदके (Nephotettix virescens) द्वारा खेत में फैलता है।"}, {"s": "A", "qe": "Khaira disease of rice, first diagnosed at Pantnagar by Y.L. Nene (1966) as rusty-brown spots on lower leaves, is an abiotic disorder caused by deficiency of:", "qh": "पंतनगर में वाई.एल. नेने (1966) द्वारा निदान किया गया धान का खैरा रोग (निचली पत्तियों पर कत्थई धब्बे) किस पोषक तत्व की कमी से होता है?", "oe": ["Zinc", "Iron", "Boron", "Manganese"], "oh": ["जस्ता (Zn)", "लोहा (Fe)", "बोरॉन (B)", "मैंगनीज (Mn)"], "a": 0, "ee": "Khaira disease is caused by Zinc deficiency in submerged/alkaline rice soils and is corrected by foliar spraying 0.5% ZnSO4 + 0.25% slaked lime.", "eh": "खैरा रोग जलमग्न व क्षारीय मृदा में जिंक की कमी से होता है; इसके उपचार हेतु 0.5% जिंक सल्फेट व 0.25% चूने का छिड़काव करते हैं।"}, {"s": "A", "qe": "Which wheat rust is distinguished in the field by lemon-yellow uredial pustules arranged in long narrow stripes along leaf veins under cool temperatures?", "qh": "ठंडे तापमान में पत्तियों की शिराओं के साथ लंबी सँकरी धारियों में नींबू-पीले यूरीडियल फफोले गेहूँ के किस रतुआ रोग की पहचान हैं?", "oe": ["Brown rust (Puccinia triticina)", "Yellow rust (Puccinia striiformis)", "Black rust (Puccinia graminis)", "Flag smut (Urocystis agropyri)"], "oh": ["भूरा रतुआ (Puccinia triticina)", "पीला रतुआ (Puccinia striiformis)", "काला रतुआ (Puccinia graminis)", "पताका कंड (Urocystis agropyri)"], "a": 1, "ee": "Yellow/stripe rust (P. striiformis) forms linear lemon-yellow stripes; Brown/leaf rust (P. triticina) forms scattered orange pustules; Black/stem rust forms dark brown pustules on stems.", "eh": "पीला रतुआ (P. striiformis) पत्तियों पर सीधी पीली धारियाँ बनाता है, जबकि भूरा रतुआ बिखरे नारंगी फफोले और काला रतुआ तने पर गहरे फफोले बनाता है।"}, {"s": "A", "qe": "Karnal bunt of wheat (Tilletia indica), first reported by M. Mitra (1931), converts only part of the grain into black spore mass emitting a rotten-fish odor due to:", "qh": "एम. मित्रा (1931) द्वारा खोजे गए गेहूँ के करनाल बंट (Tilletia indica) में आंशिक काले दाने से सड़ी मछली जैसी दुर्गंध किस रसायन के कारण आती है?", "oe": ["Dimethyl disulphide", "Hydrogen sulphide", "Trimethylamine", "Butyric acid"], "oh": ["डाइमिथाइल डाइसल्फाइड", "हाइड्रोजन सल्फाइड", "ट्राइमिथाइलएमीन", "ब्यूटायरिक अम्ल"], "a": 2, "ee": "Karnal bunt is an air- and soil-borne floral-infecting partial bunt whose teliospores produce trimethylamine, giving infected grain lots a pungent fishy smell.", "eh": "करनाल बंट के टीलियोबीजाणु ट्राइमिथाइलएमीन बनाते हैं जिससे संक्रमित गेहूँ में सड़ी मछली जैसी तीव्र दुर्गंध आती है।"}, {"s": "A", "qe": "Water-soaked dark-green to black leaf blotches bordered by a white cottony sporangiophoric ring on the underside during cool foggy weather are diagnostic of:", "qh": "ठंडे कोहरे भरे मौसम में पत्ती की निचली सतह पर सफेद रुई जैसे घेरे के साथ जलसिक्त काले धब्बे किस ऐतिहासिक रोग का निदान हैं?", "oe": ["Charcoal rot of potato", "Early blight of potato", "Black scurf of potato", "Late blight of potato"], "oh": ["आलू का चारकोल सड़न", "आलू का अगेती झुलसा", "आलू का ब्लैक स्कर्फ", "आलू का पछेती झुलसा"], "a": 3, "ee": "Late blight (Phytophthora infestans, causal agent of the 1845 Irish Potato Famine) sporulates profusely as white downy rings on the lower leaf surface in high humidity.", "eh": "पछेती झुलसा (Phytophthora infestans, 1845 आयरिश अकाल कारक) उच्च आर्द्रता में पत्ती के नीचे सफेद फफूँदी का घेरा बनाता है।"}, {"s": "A", "qe": "Splitting an infected sugarcane stalk lengthwise reveals reddened internal pith interrupted by transverse white patches and a sour alcoholic smell, confirming:", "qh": "संक्रमित गन्ने को लंबाई में चीरने पर सफेद आड़ी पट्टियों से कटा हुआ लाल गूदा और खट्टी मादक गंध किस रोग की पुष्टि करता है?", "oe": ["Red rot (Colletotrichum falcatum)", "Wilt (Fusarium sacchari)", "Whip smut (Sporisorium scitamineum)", "Sett rot (Ceratocystis paradoxa)"], "oh": ["लाल सड़न (Colletotrichum falcatum)", "उकठा रोग (Fusarium sacchari)", "चाबुक कंड (Sporisorium scitamineum)", "टुकड़ा सड़न (Ceratocystis paradoxa)"], "a": 0, "ee": "Red rot ('cancer of sugarcane', Colletotrichum falcatum) is uniquely diagnosed by red pith interrupted by white transverse bands and alcoholic odor; sett rot smells like pineapple.", "eh": "लाल सड़न (गन्ने का कैंसर) की विशिष्ट पहचान लाल गूदे में सफेद आड़ी पट्टियाँ व मादक गंध है, जबकि टुकड़ा सड़न में अनन्नास जैसी गंध आती है।"}, {"s": "A", "qe": "Raised, corky, crater-like necrotic lesions surrounded by a bright yellow halo on leaves, twigs, and fruits of acid lime are classic symptoms of:", "qh": "कागजी नींबू की पत्तियों, टहनियों और फलों पर चमकीले पीले घेरे से घिरे उभरे हुए कॉर्क जैसे धब्बे किस रोग के प्रमुख लक्षण हैं?", "oe": ["Citrus greening (Liberibacter)", "Citrus canker (Xanthomonas citri)", "Citrus tristeza (CTV virus)", "Citrus gummosis (Phytophthora)"], "oh": ["नींबू ग्रीनिंग (लिबरीबैक्टर)", "नींबू कैंकर (Xanthomonas citri)", "नींबू ट्रिस्टेजा (CTV विषाणु)", "नींबू गमोसिस (फाइटोफ्थोरा)"], "a": 1, "ee": "Citrus canker (Xanthomonas citri subsp. citri) produces corky lesions with yellow halos and spreads rapidly through wounds made by citrus leaf miner (Phyllocnistis citrella).", "eh": "नींबू कैंकर (Xanthomonas citri) पीले घेरे वाले कॉर्क जैसे उभरे धब्बे बनाता है जो लीफ माइनर कीट के घावों से तेजी से फैलता है।"}, {"s": "A", "qe": "Which symptom clearly differentiates Early Tikka leaf spot (Cercospora arachidicola) from Late Tikka (Phaeoisariopsis personata) in groundnut?", "qh": "मूँगफली में अगेती टिक्का (Cercospora arachidicola) को पछेती टिक्का (Phaeoisariopsis personata) से कौन सा लक्षण स्पष्ट रूप से अलग करता है?", "oe": ["White powdery coating on upper surface", "Complete absence of lesions on leaflets", "Prominent yellow halo around brown spots", "Black whip emerging from growing point"], "oh": ["ऊपरी सतह पर सफेद चूर्णिल आवरण", "पर्णकों पर धब्बों का पूर्ण अभाव", "भूरे धब्बों के चारों ओर स्पष्ट पीला घेरा", "शीर्ष भाग से काली चाबुक निकलना"], "a": 2, "ee": "Early leaf spot appears 2–3 weeks after sowing with sub-circular reddish-brown spots encircled by a distinct yellow halo; late leaf spot is darker, circular, and lacks a bright halo.", "eh": "अगेती टिक्का में भूरे धब्बों के चारों ओर स्पष्ट पीला घेरा होता है, जबकि पछेती टिक्का के धब्बे गहरे काले व बिना स्पष्ट पीले घेरे के होते हैं।"}, {"s": "A", "qe": "In banana plantations, dark-green broken 'Morse-code' streaks along petioles and leaf veins with stunted rosetted leaves at the crown indicate:", "qh": "केले के बागानों में डंठल व शिराओं पर गहरे हरे टूटे 'मोर्स-कोड' धारीदार निशान और शीर्ष पर गुच्छेदार बौनी पत्तियाँ किस रोग को दर्शाती हैं?", "oe": ["Moko wilt (Ralstonia solanacearum)", "Panama wilt (Fusarium oxysporum)", "Sigatoka spot (Mycosphaerella)", "Bunchy top (BBTV via banana aphid)"], "oh": ["मोको उकठा (राल्स्टोनिया जीवाणु)", "पनामा उकठा (फ्यूजेरियम कवक)", "सिगाटोका धब्बा (माइकोस्फेरेला)", "बंची टॉप (केला माहू द्वारा विषाणु)"], "a": 3, "ee": "Banana Bunchy Top Virus (BBTV) is persistently transmitted by banana aphid (Pentalonia nigronervosa) and causes classic Morse-code streaking and choked rosetted crowns.", "eh": "केले का बंची टॉप विषाणु (BBTV) केला माहू (Pentalonia nigronervosa) द्वारा फैलता है और शिराओं पर मोर्स-कोड धारियाँ बनाता है।"}, {"s": "A", "qe": "Panama wilt of banana (Fusarium oxysporum f. sp. cubense) is confirmed internally in the field by slicing the pseudostem to observe:", "qh": "केले के पनामा उकठा (Fusarium oxysporum f. sp. cubense) की खेत में आंतरिक पुष्टि आभासी तने को काटकर किस लक्षण से होती है?", "oe": ["Reddish-brown vascular bundle streaks", "Creamy bacterial ooze in pith cavity", "Hollow black tunnels with frass pellets", "Watery green gelatinous resin pockets"], "oh": ["संवहनी बंडलों में लाल-भूरा विवर्णन", "गूदे में मलाईदार जीवाणु स्राव", "मल कणों सहित खोखली काली सुरंगें", "पानी जैसी हरी गोंद की थैलियाँ"], "a": 0, "ee": "Panama wilt plugs xylem vessels, turning vascular strands reddish-brown to purple while older outer leaves yellow progressively from the margin inward.", "eh": "पनामा उकठा में जाइलम वाहिकाएँ अवरुद्ध होकर लाल-भूरी पड़ जाती हैं और पुरानी बाहरी पत्तियाँ किनारों से पीली होकर लटक जाती हैं।"}, {"s": "A", "qe": "Citrus greening (Huanglongbing), characterized by asymmetrical blotchy leaf mottle and lopsided bitter fruits that stay green at the stylar end, is vectored by:", "qh": "असमान चित्तीदार पत्तियों व तिरछे कड़वे फलों वाले नींबू ग्रीनिंग (हुआंगलोंगबिंग) रोग का कीट वाहक कौन है?", "oe": ["Black citrus aphid (Toxoptera citricida)", "Asian citrus psylla (Diaphorina citri)", "Citrus leaf miner (Phyllocnistis citrella)", "Citrus whitefly (Dialeurodes citri)"], "oh": ["काला नींबू माहू (Toxoptera citricida)", "एशियाई नींबू साइला (Diaphorina citri)", "नींबू लीफ माइनर (Phyllocnistis citrella)", "नींबू सफेद मक्खी (Dialeurodes citri)"], "a": 1, "ee": "Citrus greening is caused by phloem-limited bacterium Candidatus Liberibacter asiaticus and transmitted by Asian citrus psylla (Diaphorina citri).", "eh": "नींबू ग्रीनिंग (Candidatus Liberibacter asiaticus) फ्लोएम-सीमित जीवाणु से होता है और एशियाई नींबू साइला द्वारा फैलता है।"}, {"s": "A", "qe": "Individual rice grains swelling into velvety yellow-orange balls that turn olive-green to black at maturity—often nicknamed 'Lakshmi disease'—are caused by:", "qh": "धान के अलग-अलग दाने मखमली पीले-नारंगी गोलों में फूलकर पकने पर जैतूनी-काले हो जाते हैं (जिसे 'लक्ष्मी रोग' भी कहते हैं); इसका रोगजनक है:", "oe": ["Sarocladium oryzae (Sheath rot)", "Tilletia barclayana (Kernel smut)", "Ustilaginoidea virens (False smut)", "Ephelis oryzae (Udbatta disease)"], "oh": ["Sarocladium oryzae (शीथ सड़न)", "Tilletia barclayana (दाना कंड)", "Ustilaginoidea virens (आभासी कंड)", "Ephelis oryzae (उदबत्ता रोग)"], "a": 2, "ee": "False smut (Ustilaginoidea virens) transforms individual spikelets into spore balls containing ustiloxin mycotoxins; historically associated with good rainfall years.", "eh": "आभासी कंड (Ustilaginoidea virens) धान के दानों को मखमली बीजाणु गोलों में बदल देता है जिनमें अस्टीलॉक्सिन विष बनता है।"}, {"s": "A", "qe": "Transformation of pearl millet (bajra) earhead florets into twisted green leafy structures (phyllody/virescence) is the hallmark symptom of:", "qh": "बाजरा की बाली के पुष्पों का मुड़ी हुई हरी पत्ती जैसी संरचनाओं (विरेसेंस) में बदल जाना किस रोग का प्रमुख लक्षण है?", "oe": ["Blast disease (Pyricularia grisea)", "Ergot disease (Claviceps fusiformis)", "Smut disease (Moesziomyces penicillariae)", "Downy mildew (Sclerospora graminicola)"], "oh": ["झोंका रोग (Pyricularia grisea)", "अरगट रोग (Claviceps fusiformis)", "कंडुआ रोग (Moesziomyces penicillariae)", "मृदुरोमिल आसिता (Sclerospora graminicola)"], "a": 3, "ee": "Downy mildew or Green Ear disease of pearl millet (Sclerospora graminicola) produces downy white growth on leaf undersides and green leafy ears; ergot produces honeydew/sclerotia.", "eh": "बाजरा का मृदुरोमिल आसिता (हरित बाली रोग) बाली को हरी पत्तियों में बदल देता है, जबकि अरगट में मधुस्राव व काले स्क्लेरोशिया बनते हैं।"}, {"s": "A", "qe": "Concentric dark-brown rings forming a distinct 'target-board' pattern on older lower leaves of potato and tomato are diagnostic of:", "qh": "आलू व टमाटर की पुरानी निचली पत्तियों पर संकेंद्रित गहरे भूरे छल्लों वाली 'टारगेट-बोर्ड' आकृति किस रोग की विशिष्ट पहचान है?", "oe": ["Early blight (Alternaria solani)", "Late blight (Phytophthora infestans)", "Septoria spot (Septoria lycopersici)", "Bacterial speck (Pseudomonas syringae)"], "oh": ["अगेती झुलसा (Alternaria solani)", "पछेती झुलसा (Phytophthora infestans)", "सेप्टोरिया धब्बा (Septoria lycopersici)", "जीवाणु स्पेक (Pseudomonas syringae)"], "a": 0, "ee": "Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage under warm alternating wet-dry spells.", "eh": "अगेती झुलसा (Alternaria solani) निचली पुरानी पत्तियों पर संकेंद्रित छल्लों वाले सूखे धब्बे (टारगेट-बोर्ड) बनाता है।"}, {"s": "A", "qe": "Emergence of a long, curved, black whip-like structure covered by a silvery membrane from the central growing spindle of sugarcane diagnoses:", "qh": "गन्ने के केंद्रीय बढ़ते शीर्ष से चाँदी जैसी झिल्ली से ढकी लंबी मुड़ी हुई काली चाबुक जैसी संरचना निकलना किस रोग की पहचान है?", "oe": ["Grassy shoot (Phytoplasma)", "Whip smut (Sporisorium scitamineum)", "Red stripe (Acidovorax avenae)", "Mosaic (Sugarcane mosaic virus)"], "oh": ["घासीय प्ररोह (फाइटोप्लाज्मा)", "चाबुक कंड (Sporisorium scitamineum)", "लाल धारी (Acidovorax avenae)", "मोजेक (गन्ना मोजेक विषाणु)"], "a": 1, "ee": "Whip smut (Sporisorium scitamineum, formerly Ustilago scitaminea) replaces the apical meristem with a black teliospore whip, severe in ratoon crops.", "eh": "चाबुक कंड (Sporisorium scitamineum) मुख्यतः पेड़ी गन्ने में शीर्ष कलिका को काले बीजाणु युक्त चाबुक में बदल देता है।"}, {"s": "A", "qe": "In loose smut of wheat (Ustilago segetum var. tritici), how does primary infection establish in the crop, and when do symptoms become visible?", "qh": "गेहूँ के अनावृत कंड (Ustilago segetum var. tritici) में प्राथमिक संक्रमण कैसे स्थापित होता है और लक्षण कब दिखाई देते हैं?", "oe": ["Airborne uredia; visible at boot stage", "Soil-borne spores; visible at tillering", "Internally seed-borne; visible at heading", "Insect-vectored; visible at seedling stage"], "oh": ["वायु-जनित; बूट अवस्था पर दृश्य", "मृदा-जनित; कल्ले फूटने पर दृश्य", "आंतरिक बीज-जनित; बाली निकलने पर दृश्य", "कीट-जनित; अंकुरण अवस्था पर दृश्य"], "a": 2, "ee": "Loose smut mycelium lies dormant inside the wheat embryo (floral infection of previous season), grows systemically, and converts the emerging ear into black powder.", "eh": "अनावृत कंड का कवकजाल बीज के भ्रूण में सुप्त रहता है और बाली निकलने पर पूरी बाली को काले चूर्ण में बदल देता है।"}, {"s": "A", "qe": "Unlike downy mildews that demand free water and cool humid nights, powdery mildews (e.g., Erysiphe pisi in pea) thrive primarily under:", "qh": "मृदुरोमिल आसिता (जिसे मुक्त पानी व नमी चाहिए) के विपरीत, चूर्णिल आसिता (जैसे मटर में Erysiphe pisi) मुख्यतः किस मौसम में पनपती है?", "oe": ["Sub-zero freezing frost conditions", "Continuous waterlogged paddy fields", "Heavy monsoon rain washing leaves", "Dry warm days with cool nights"], "oh": ["शून्य से नीचे पाला अवस्था", "लगातार जलमग्न धान के खेत", "पत्तियाँ धोने वाली भारी मानसून वर्षा", "शुष्क गर्म दिन और ठंडी रातें"], "a": 3, "ee": "Powdery mildew conidia have high internal water content and germinate well at moderate humidity without free water; heavy rain actually washes away ectophytic mycelium.", "eh": "चूर्णिल आसिता के कोनिडिया बिना मुक्त पानी के शुष्क गर्म दिनों व ठंडी रातों में तेजी से फैलते हैं; भारी वर्षा इन्हें धो देती है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

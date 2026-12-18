@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 41 · Subject Test 1 — Agronomy Part A (Tillage, Cropping Systems, Dryland, Irrigation & Weed Management) | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 41 · Subject Test 1 — Agronomy Part A (Tillage, Cropping Systems, Dryland, Irrigation & Weed Management)", "nA": 30, "nB": 0, "dur": 1800, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "In conservation agriculture practiced across the Indo-Gangetic Plains, retaining at least what percentage of crop residue on the soil surface after planting is mandatory?", "qh": "सिंधु-गंगा के मैदानों में प्रचलित संरक्षण कृषि (Conservation Agriculture) में बुवाई के बाद मृदा सतह पर कम से कम कितने प्रतिशत फसल अवशेष बनाए रखना अनिवार्य है?", "oe": ["30 percent", "15 percent", "45 percent", "60 percent"], "oh": ["30 प्रतिशत", "15 प्रतिशत", "45 प्रतिशत", "60 प्रतिशत"], "a": 0, "ee": "FAO defines conservation tillage/agriculture by maintaining >=30% permanent organic soil cover along with minimal mechanical soil disturbance and crop diversification.", "eh": "FAO के अनुसार संरक्षण कृषि में बुवाई के बाद मृदा सतह पर कम से कम 30% फसल अवशेष आवरण आवश्यक है।"}, {"s": "A", "qe": "Which tillage implement is specifically designed to break deep subsurface hardpans (30–50 cm) without inverting the topsoil layer?", "qh": "कौन सा भूपरिष्करण यंत्र ऊपरी मृदा परत को पलटे बिना गहरी उप-सतह सख्त परत (30–50 सेमी) को तोड़ने के लिए विशेष रूप से बनाया गया है?", "oe": ["Mouldboard plough", "Chisel plough", "Disc harrow", "Rotary tiller"], "oh": ["मोल्डबोर्ड हल", "चिज़ल हल", "डिस्क हैरो", "रोटरी टिलर"], "a": 1, "ee": "A chisel plough or subsoiler shatters compacted plough soles at 30–50 cm depth without inverting soil horizons, improving infiltration and root penetration.", "eh": "चिज़ल हल (Chisel plough) मृदा को पलटे बिना 30–50 सेमी गहराई पर सख्त परत तोड़कर जल अंतःस्रवण बढ़ाता है।"}, {"s": "A", "qe": "When two crops grown together in an intercropping system exhibit a Land Equivalent Ratio (LER) of 1.28, what does this quantitatively indicate?", "qh": "जब अंतःफसली प्रणाली में एक साथ उगाई गई दो फसलों का भूमि समतुल्य अनुपात (LER) 1.28 होता है, तो यह मात्रात्मक रूप से क्या दर्शाता है?", "oe": ["28 percent yield reduction", "12.8 percent yield advantage", "28 percent yield advantage", "72 percent land efficiency"], "oh": ["28 प्रतिशत उपज कमी", "12.8 प्रतिशत उपज लाभ", "28 प्रतिशत उपज लाभ", "72 प्रतिशत भूमि दक्षता"], "a": 2, "ee": "LER = (Yab/Yaa) + (Yba/Ybb). An LER of 1.28 means sole cropping would require 28% more land area to produce the same combined yield as intercropping.", "eh": "LER = 1.28 का अर्थ है कि अंतःफसली से प्राप्त उपज लेने के लिए एकल खेती में 28% अधिक भूमि की आवश्यकता होती।"}, {"s": "A", "qe": "A cropping system where the second crop is sown into the standing first crop just before its harvest (e.g., lathyrus in standing rice) is termed:", "qh": "ऐसी फसल प्रणाली जिसमें दूसरी फसल की बुवाई पहली खड़ी फसल की कटाई से ठीक पहले की जाती है (जैसे धान में खेसारी), क्या कहलाती है?", "oe": ["Strip intercropping", "Alley cropping", "Ratoon cropping", "Relay cropping"], "oh": ["पट्टी अंतःफसल", "एली क्रॉपिंग", "पेड़ी फसल प्रणाली", "रिले क्रॉपिंग"], "a": 3, "ee": "Relay (paira/utera) cropping overlaps the life cycles of two crops by sowing the succeeding crop before harvesting the standing crop to utilize residual moisture.", "eh": "रिले क्रॉपिंग (पैरा/उतेरा) में खड़ी फसल की कटाई से पूर्व अगली फसल बोकर अवशिष्ट नमी का उपयोग किया जाता है।"}, {"s": "A", "qe": "In dryland agriculture classification, regions receiving annual rainfall between 750 mm and 1150 mm with a growing period of 75–120 days are categorized under:", "qh": "शुष्क भूमि कृषि वर्गीकरण में 750 मिमी से 1150 मिमी वार्षिक वर्षा और 75–120 दिन की वृद्धि अवधि वाले क्षेत्र किस श्रेणी में आते हैं?", "oe": ["Dryland farming", "Dry farming", "Rainfed farming", "Arid farming"], "oh": ["शुष्कभूमि खेती", "शुष्क खेती", "वर्षाधीन खेती", "मरुस्थलीय खेती"], "a": 0, "ee": "Dry farming: <750 mm rainfall; Dryland farming: 750–1150 mm rainfall (moisture conservation + drainage); Rainfed farming: >1150 mm rainfall.", "eh": "शुष्क खेती <750 मिमी, शुष्कभूमि खेती 750–1150 मिमी और वर्षाधीन खेती >1150 मिमी वार्षिक वर्षा वाले क्षेत्रों में आती है।"}, {"s": "A", "qe": "Which antitranspirant acts as a stomata-closing metabolic chemical by inhibiting guard cell turgor rather than forming a physical wax film?", "qh": "कौन सा वाष्पोत्सर्जन-रोधी (Antitranspirant) भौतिक मोम परत बनाने के बजाय रंध्र बंद करने वाले चयापचय रसायन के रूप में कार्य करता है?", "oe": ["Kaolin clay", "Phenyl mercuric acetate", "Mobil leaf wax", "Silicone emulsion"], "oh": ["काओलिन क्ले", "फेनिल मर्क्यूरिक एसीटेट", "मोबिल लीफ वैक्स", "सिलिकॉन इमल्शन"], "a": 1, "ee": "Phenyl Mercuric Acetate (PMA), ABA, and Atrazine act as stomatal-closing antitranspirants; Kaolin is a reflectant; silicone/wax are film-forming.", "eh": "फेनिल मर्क्यूरिक एसीटेट (PMA) रंध्र-बंद करने वाला वाष्पोत्सर्जन-रोधी है, जबकि काओलिन परावर्तक और मोम परत-निर्माता है।"}, {"s": "A", "qe": "Under the IW/CPE ratio approach to irrigation scheduling, if 60 mm irrigation depth is applied whenever cumulative pan evaporation reaches 75 mm, the IW/CPE ratio is:", "qh": "सिंचाई निर्धारण के IW/CPE अनुपात दृष्टिकोण में यदि 75 मिमी संचयी पैन वाष्पीकरण पर 60 मिमी सिंचाई दी जाती है, तो IW/CPE अनुपात क्या होगा?", "oe": ["0.60", "0.75", "0.80", "1.25"], "oh": ["0.60", "0.75", "0.80", "1.25"], "a": 2, "ee": "IW/CPE = Irrigation Water depth (60 mm) / Cumulative Pan Evaporation (75 mm) = 0.80, which is a common scheduling ratio for wheat.", "eh": "IW/CPE = 60 / 75 = 0.80; गेहूँ जैसी फसलों में 0.80–0.90 अनुपात पर सिंचाई अनुशंसित की जाती है।"}, {"s": "A", "qe": "Which irrigation method achieves the highest water application efficiency (90–95%) by delivering water directly to the active root zone at low pressure?", "qh": "कौन सी सिंचाई विधि कम दबाव पर सीधे सक्रिय जड़ क्षेत्र में जल पहुँचाकर सर्वाधिक जल उपयोग दक्षता (90–95%) प्राप्त करती है?", "oe": ["Furrow irrigation", "Check basin method", "Sprinkler irrigation", "Drip irrigation"], "oh": ["कूड़ सिंचाई विधि", "चेक बेसिन विधि", "फव्वारा सिंचाई विधि", "टपक सिंचाई विधि"], "a": 3, "ee": "Drip (trickle) irrigation delivers water drop-by-drop at 1–2 kg/cm² pressure directly near roots, achieving 90–95% application efficiency and 40–60% water saving.", "eh": "टपक (ड्रिप) सिंचाई सीधे जड़ क्षेत्र में कम दबाव पर जल देती है, जिससे 90–95% तक सिंचाई दक्षता मिलती है।"}, {"s": "A", "qe": "A tensiometer installed in a sandy loam field becomes unreliable and experiences air-column breakage when soil matric suction exceeds approximately:", "qh": "बलुई दोमट खेत में लगा टेंसियोमीटर लगभग कितने मृदा मैट्रिक चूषण से अधिक होने पर वायु-स्तंभ टूटने के कारण अविश्वसनीय हो जाता है?", "oe": ["0.85 bar", "0.33 bar", "2.50 bar", "15.0 bar"], "oh": ["0.85 बार", "0.33 बार", "2.50 बार", "15.0 बार"], "a": 0, "ee": "Tensiometers accurately measure soil moisture tension only up to 0.80–0.85 bar (85 kPa); beyond this, air enters the porous ceramic cup and breaks the water column.", "eh": "टेंसियोमीटर केवल 0.85 बार तक ही मृदा नमी तनाव माप सकता है; इससे अधिक तनाव पर जल स्तंभ टूट जाता है।"}, {"s": "A", "qe": "If a farmer has a farm of 4 ha and cultivates 4 ha in Kharif, 3 ha in Rabi, and 1 ha in Zaid, the Cropping Intensity (CI) of the farm is:", "qh": "यदि किसी किसान के पास 4 हेक्टेयर भूमि है और वह खरीफ में 4 हेक्टेयर, रबी में 3 हेक्टेयर और जायद में 1 हेक्टेयर में खेती करता है, तो फसल सघनता क्या होगी?", "oe": ["150 percent", "200 percent", "175 percent", "225 percent"], "oh": ["150 प्रतिशत", "200 प्रतिशत", "175 प्रतिशत", "225 प्रतिशत"], "a": 1, "ee": "Cropping Intensity = (Gross Cropped Area / Net Sown Area) × 100 = ((4 + 3 + 1) / 4) × 100 = 200%.", "eh": "फसल सघनता = (सकल बोया गया क्षेत्र / शुद्ध बोया गया क्षेत्र) × 100 = (8 / 4) × 100 = 200%।"}, {"s": "A", "qe": "In the biological control of Parthenium hysterophorus (Congress grass) in India, which introduced Mexican beetle specifically defoliates the weed?", "qh": "भारत में पार्थेनियम हिस्टेरोफोरस (गाजर घास) के जैविक नियंत्रण में कौन सा मैक्सिकन भृंग विशेष रूप से इस खरपतवार की पत्तियाँ खाता है?", "oe": ["Neochetina bruchi", "Cyrtobagous salviniae", "Zygogramma bicolorata", "Dactylopius tomentosus"], "oh": ["नियोचेटिना ब्रूची", "सिरटोबैगस साल्विनिया", "जाइगोग्रामा बाइकोलोराटा", "डैक्टाइलोपियस टोमेंटोसस"], "a": 2, "ee": "Zygogramma bicolorata controls Parthenium; Neochetina spp. control water hyacinth; Cyrtobagous controls Salvinia; Dactylopius controls prickly pear (Opuntia).", "eh": "जाइगोग्रामा बाइकोलोराटा गाजर घास को नियंत्रित करता है; नियोचेटिना जलकुंभी और सिरटोबैगस साल्विनिया के लिए प्रयुक्त होता है।"}, {"s": "A", "qe": "Which parasitic weed is classified as a total root parasite (holoparasite) that severely damages solanaceous crops like tobacco, brinjal, and mustard?", "qh": "कौन सा परजीवी खरपतवार पूर्ण जड़ परजीवी (Total root parasite) है जो तंबाकू, बैंगन और सरसों जैसी फसलों को गंभीर क्षति पहुँचाता है?", "oe": ["Cuscuta reflexa", "Loranthus longiflorus", "Striga asiatica", "Orobanche cernua"], "oh": ["कस्कुटा रिफ्लेक्सा", "लोरैंथस लॉन्गीफ्लोरस", "स्ट्राइगा एशियाटिका", "ओरोबैंकी सेर्नुआ"], "a": 3, "ee": "CL-OS mnemonic: Cuscuta = Total stem, Loranthus = Partial stem, Orobanche = Total root, Striga = Partial root parasite.", "eh": "ओरोबैंकी पूर्ण जड़ परजीवी है; कस्कुटा पूर्ण तना, लोरैंथस आंशिक तना और स्ट्राइगा आंशिक जड़ परजीवी है।"}, {"s": "A", "qe": "Which pre-emergence dinitroaniline herbicide is most widely recommended for broad-spectrum weed control in pulses, soybean, and cotton without crop injury?", "qh": "दलहन, सोयाबीन और कपास में फसल को क्षति पहुँचाए बिना व्यापक खरपतवार नियंत्रण के लिए कौन सा अंकुरण-पूर्व डाइनाइट्रोएनिलिन शाकनाशी सर्वाधिक अनुशंसित है?", "oe": ["Pendimethalin", "Sulfosulfuron", "Clodinafop", "Metsulfuron"], "oh": ["पेंडीमेथालिन", "सल्फोसल्फ्यूरॉन", "क्लोडिनोफॉप", "मेटसल्फ्यूरॉन"], "a": 0, "ee": "Pendimethalin (1.0 kg a.i./ha PE) inhibits microtubule assembly (root growth) and is safe across pulses, oilseeds, cotton, and vegetables.", "eh": "पेंडीमेथालिन एक अंकुरण-पूर्व डाइनाइट्रोएनिलिन शाकनाशी है जो दलहन, तिलहन और कपास में सुरक्षित व्यापक नियंत्रण देता है।"}, {"s": "A", "qe": "Resistance of Phalaris minor (little seed canary grass) to Isoproturon in North-West Indian wheat fields was first conclusively reported in the early 1990s due to:", "qh": "उत्तर-पश्चिम भारत के गेहूँ खेतों में 1990 के दशक में फैलेरिस माइनर में आइसोप्रोट्यूरॉन के प्रति प्रतिरोधकता किस कारण उत्पन्न हुई?", "oe": ["Reduced root uptake", "Enhanced herbicide metabolism", "Altered waxy cuticle", "Seed coat dormancy"], "oh": ["कम जड़ अवशोषण दर", "बढ़ी शाकनाशी चयापचय गति", "बदली हुई मोमी परत", "बीजावरण सुषुप्तावस्था"], "a": 1, "ee": "Phalaris minor evolved metabolic resistance to isoproturon via enhanced cytochrome P450 monooxygenase detoxification after continuous rice-wheat monocropping.", "eh": "धान-गेहूँ फसल चक्र में आइसोप्रोट्यूरॉन के निरंतर प्रयोग से फैलेरिस माइनर में साइटोक्रोम P450 द्वारा त्वरित विघटन (चयापचय प्रतिरोधकता) विकसित हो गई।"}, {"s": "A", "qe": "The biochemical mode of action of Glyphosate, a non-selective systemic post-emergence herbicide, involves competitive inhibition of which enzyme?", "qh": "गैर-चयनात्मक दैहिक अंकुरण-पश्चात शाकनाशी ग्लाइफोसेट की जैव-रासायनिक क्रियाविधि किस एंजाइम के प्रतिस्पर्धी अवरोधन पर आधारित है?", "oe": ["ALS enzyme", "ACCase enzyme", "EPSPS enzyme", "HPPD enzyme"], "oh": ["ALS एंजाइम", "ACCase एंजाइम", "EPSPS एंजाइम", "HPPD एंजाइम"], "a": 2, "ee": "Glyphosate inhibits 5-enolpyruvylshikimate-3-phosphate synthase (EPSPS) in the shikimate pathway, blocking aromatic amino acid (Phe, Tyr, Trp) synthesis.", "eh": "ग्लाइफोसेट शिकिमेट पथ में EPSPS एंजाइम को अवरुद्ध कर एरोमैटिक अमीनो अम्लों के संश्लेषण को रोक देता है।"}, {"s": "A", "qe": "Which herbicide formulation requires thorough soil incorporation immediately after spraying (Pre-Plant Incorporation) due to its high photodecomposition and volatility?", "qh": "कौन सा शाकनाशी उच्च प्रकाश-अपघटन और वाष्पशीलता के कारण छिड़काव के तुरंत बाद मृदा में मिलाने (बुवाई-पूर्व निगमन) की माँग करता है?", "oe": ["Paraquat", "Atrazine", "2,4-D ester", "Fluchloralin"], "oh": ["पैराक्वाट", "एट्राज़ीन", "2,4-D एस्टर", "फ्लूक्लोरालिन"], "a": 3, "ee": "Fluchloralin (Basalin) and Trifluralin are volatile dinitroanilines susceptible to photodegradation, so they must be incorporated into topsoil before sowing (PPI).", "eh": "फ्लूक्लोरालिन वाष्पशील व प्रकाश-संवेदनशील है, इसलिए इसे बुवाई से पूर्व (PPI) मृदा में मिलाना आवश्यक होता है।"}, {"s": "A", "qe": "In calculating herbicide requirement, how much commercial Atrazine 50% WP is needed to treat 2 hectares at a recommended rate of 1.0 kg a.i./ha?", "qh": "1.0 किग्रा सक्रिय तत्व/हेक्टेयर की अनुशंसित दर से 2 हेक्टेयर क्षेत्र के उपचार हेतु एट्राज़ीन 50% WP की कितनी व्यावसायिक मात्रा आवश्यक होगी?", "oe": ["4.0 kg", "2.0 kg", "1.0 kg", "5.0 kg"], "oh": ["4.0 किग्रा", "2.0 किग्रा", "1.0 किग्रा", "5.0 किग्रा"], "a": 0, "ee": "Commercial product = (Rate × Area × 100) / % a.i. = (1.0 × 2 × 100) / 50 = 4.0 kg of Atrazine 50% WP.", "eh": "व्यावसायिक मात्रा = (1.0 × 2 × 100) / 50 = 4.0 किग्रा एट्राज़ीन 50% WP।"}, {"s": "A", "qe": "Which type of drainage system is most effective for lowering a high water table and reclaiming waterlogged saline-alkali soils with deep impermeable layers?", "qh": "उच्च भूजल स्तर को नीचे लाने और गहरी अपारगम्य परत वाली जलभरावग्रस्त लवणीय-क्षारीय मृदाओं के सुधार हेतु कौन सी जल निकास प्रणाली सर्वाधिक प्रभावी है?", "oe": ["Surface bedding", "Subsurface tile", "Random ditch", "Ridge and furrow"], "oh": ["सतही क्यारी प्रणाली", "उप-सतह टाइल प्रणाली", "यादृच्छिक खाई प्रणाली", "मेड़ एवं कूड़ प्रणाली"], "a": 1, "ee": "Subsurface tile (perforated pipe) drainage removes excess gravitational water from the root zone, lowers the water table, and enables salt leaching.", "eh": "उप-सतह टाइल जल निकास जड़ क्षेत्र से अतिरिक्त गुरुत्वीय जल निकालकर जल स्तर घटाता है और लवण निक्षालन संभव बनाता है।"}, {"s": "A", "qe": "In irrigation water quality assessment, water having a Residual Sodium Carbonate (RSC) value greater than 2.5 meq/L is classified as:", "qh": "सिंचाई जल गुणवत्ता मूल्यांकन में 2.5 meq/L से अधिक अवशिष्ट सोडियम कार्बोनेट (RSC) मान वाले जल को किस श्रेणी में रखा जाता है?", "oe": ["Completely safe", "Marginally suitable", "Unsuitable for irrigation", "Suitable for sandy soil"], "oh": ["पूर्णतः सुरक्षित", "सीमांत रूप से उपयुक्त", "सिंचाई हेतु अनुपयुक्त", "बलुई मृदा हेतु उपयुक्त"], "a": 2, "ee": "RSC classification (Eaton): <1.25 meq/L = Safe; 1.25–2.5 meq/L = Marginal; >2.5 meq/L = Unsuitable due to high sodicity hazard.", "eh": "ईटन वर्गीकरण के अनुसार RSC <1.25 सुरक्षित, 1.25–2.5 सीमांत तथा >2.5 meq/L सिंचाई हेतु अनुपयुक्त माना जाता है।"}, {"s": "A", "qe": "Which soil and water conservation structure is specifically recommended on dryland agricultural slopes ranging between 2% and 6% in medium-to-deep black soils (Vertisols)?", "qh": "मध्यम से गहरी काली मृदाओं (वर्टिसोल) में 2% से 6% ढलान वाली शुष्कभूमि पर कौन सी मृदा एवं जल संरक्षण संरचना विशेष रूप से अनुशंसित है?", "oe": ["Contour bunding", "Zingg terracing", "Bench terracing", "Graded bunding"], "oh": ["समोच्च मेड़बंदी", "जिंग सीढ़ीदार खेती", "बेंच सीढ़ीदार खेती", "श्रेणीबद्ध मेड़बंदी"], "a": 3, "ee": "Graded bunds (0.2–0.4% channel grade) safely dispose of excess runoff in high-rainfall or poorly permeable Vertisols where contour bunds cause waterlogging.", "eh": "गहरी काली मृदाओं (कम पारगम्यता) में जलभराव रोकने हेतु समोच्च मेड़ के बजाय श्रेणीबद्ध मेड़बंदी (Graded bunding) अनुशंसित की जाती है।"}, {"s": "A", "qe": "The broad bed and furrow (BBF) system developed by ICRISAT is primarily designed to manage moisture and drainage in which soil-crop environment?", "qh": "ICRISAT द्वारा विकसित चौड़ी क्यारी एवं कूड़ (BBF) प्रणाली मुख्यतः किस मृदा-फसल परिवेश में नमी और जल निकास प्रबंधन हेतु बनाई गई है?", "oe": ["Deep Vertisols", "Desert Aridisols", "Acidic Histosols", "Alluvial Entisols"], "oh": ["गहरी काली मृदा", "मरुस्थलीय मृदा", "अम्लीय जैविक मृदा", "जलोढ़ मृदा"], "a": 0, "ee": "ICRISAT's BBF system (100–120 cm beds + 30–50 cm furrows) improves drainage, aeration, and in-situ moisture conservation in deep black clay soils (Vertisols).", "eh": "ICRISAT की BBF प्रणाली गहरी काली चिकनी मृदाओं (वर्टिसोल) में जल निकास, वातन और स्व-स्थाने नमी संरक्षण हेतु विकसित की गई है।"}, {"s": "A", "qe": "In weather forecasting for contingency crop planning, a 'Medium-Range Weather Forecast' issued by IMD/NCMRWF covers a validity period of:", "qh": "आकस्मिक फसल योजना हेतु IMD/NCMRWF द्वारा जारी 'मध्यम-अवधि मौसम पूर्वानुमान' की वैधता अवधि कितनी होती है?", "oe": ["1 to 2 days", "3 to 10 days", "15 to 30 days", "1 to 3 months"], "oh": ["1 से 2 दिन", "3 से 10 दिन", "15 से 30 दिन", "1 से 3 माह"], "a": 1, "ee": "Weather forecast ranges: Short-range (<3 days / up to 72 hrs), Medium-range (3–10 days — most useful for agricultural operations), Long-range (>10 days/seasonal).", "eh": "मध्यम-अवधि मौसम पूर्वानुमान 3 से 10 दिनों के लिए होता है और कृषि कार्यों की योजना के लिए सर्वाधिक उपयोगी है।"}, {"s": "A", "qe": "An index that measures the economic competitiveness of two intercrops by comparing their relative yield totals and sowing proportions is called:", "qh": "दो अंतःफसलों के सापेक्ष उपज योग और बुवाई अनुपात की तुलना कर उनकी प्रतिस्पर्धात्मकता मापने वाला सूचकांक क्या कहलाता है?", "oe": ["Aridity index", "Harvest index", "Aggressivity index", "Leaf area index"], "oh": ["शुष्कता सूचकांक", "कटाई सूचकांक", "आक्रामकता सूचकांक", "पर्ण क्षेत्र सूचकांक"], "a": 2, "ee": "Aggressivity (McGilchrist, 1965) measures how much the relative yield increase in component crop A exceeds that of crop B in an intercropping mixture.", "eh": "आक्रामकता सूचकांक (Aggressivity) अंतःफसली में एक घटक फसल की दूसरी फसल पर प्रतिस्पर्धी श्रेष्ठता को मापता है।"}, {"s": "A", "qe": "Which perennial grass-legume alley cropping system uses pruned hedgerows of a fast-growing nitrogen-fixing tree to supply green leaf mulch to arable crops?", "qh": "किस एली क्रॉपिंग प्रणाली में तेज बढ़ने वाले नाइट्रोजन-स्थिरीकरण वृक्ष की कटी हुई बाड़ से फसलों को हरी पत्ती पलवार मिलती है?", "oe": ["Populus deltoides", "Eucalyptus tereticornis", "Tectona grandis", "Leucaena leucocephala"], "oh": ["पॉपुलस डेल्टॉइड्स", "यूकैलिप्टस टेरेटिकॉर्निस", "टेक्टोना ग्रैंडिस", "ल्यूसीना ल्यूकोसेफाला"], "a": 3, "ee": "Subabul (Leucaena leucocephala) and Gliricidia sepium are premier N-fixing hedgerow species in alley cropping for green leaf manuring and fodder.", "eh": "सुबबूल (ल्यूसीना ल्यूकोसेफाला) एली क्रॉपिंग में नाइट्रोजन-स्थिरीकरण और हरी पत्ती पलवार हेतु सर्वोत्तम वृक्ष है।"}, {"s": "A", "qe": "The critical period of crop-weed competition for most short-duration Kharif field crops (like maize, soybean, and mungbean) generally spans:", "qh": "अधिकांश कम अवधि की खरीफ फसलों (जैसे मक्का, सोयाबीन और मूंग) के लिए फसल-खरपतवार प्रतिस्पर्धा की क्रांतिक अवधि सामान्यतः कब तक होती है?", "oe": ["15 to 45 DAS", "0 to 10 DAS", "50 to 75 DAS", "75 to 100 DAS"], "oh": ["15 से 45 दिन", "0 से 10 दिन", "50 से 75 दिन", "75 से 100 दिन"], "a": 0, "ee": "Keeping the field weed-free during the first 1/4 to 1/3 of crop duration (typically 15–45 DAS in Kharif crops) prevents >90% of potential weed-induced yield loss.", "eh": "अधिकांश खरीफ फसलों में बुवाई के 15 से 45 दिन तक खरपतवार मुक्त रखना उपज हानि रोकने हेतु क्रांतिक होता है।"}, {"s": "A", "qe": "Which aquatic weed is known as the 'Terror of Bengal' due to its rapid vegetative proliferation and depletion of dissolved oxygen in freshwater bodies?", "qh": "तीव्र वानस्पतिक प्रसार और मीठे जल स्रोतों में घुलित ऑक्सीजन कम करने के कारण किस जलीय खरपतवार को 'बंगाल का आतंक' कहा जाता है?", "oe": ["Hydrilla verticillata", "Eichhornia crassipes", "Typha angustata", "Pistia stratiotes"], "oh": ["हाइड्रिला वर्टिसिलाटा", "आइकोर्निया क्रैसिपस", "टाइफा एंगस्टाटा", "पिस्टिया स्ट्रैटियोट्स"], "a": 1, "ee": "Water hyacinth (Eichhornia crassipes) doubles its biomass in 1–2 weeks, choking waterways and causing fish mortality by depleting dissolved oxygen.", "eh": "जलकुंभी (आइकोर्निया क्रैसिपस) को बंगाल का आतंक कहा जाता है क्योंकि यह जलाशयों में घुलित ऑक्सीजन घटा देती है।"}, {"s": "A", "qe": "In Parshall flume measurement of open-channel irrigation water, discharge rate (Q) is directly calculated by measuring:", "qh": "खुली नाली के सिंचाई जल को पार्शाल फ्लूम (Parshall flume) द्वारा मापने में निस्सरण दर (Q) की गणना सीधे किसके मापन से की जाती है?", "oe": ["Water temperature", "Channel bed slope", "Upstream water head", "Flowing silt load"], "oh": ["जल का तापमान", "नाली तल ढलान", "ऊपरी जल शीर्ष", "प्रवाहित गाद भार"], "a": 2, "ee": "Under free-flow conditions, Parshall flume discharge Q depends solely on the single upstream head (Ha) measured in the converging section.", "eh": "मुक्त-प्रवाह स्थिति में पार्शाल फ्लूम में निस्सरण दर केवल अभिसारी खंड के ऊपरी जल शीर्ष (Ha) से ज्ञात की जाती है।"}, {"s": "A", "qe": "When water is applied to a field in excess of field capacity, the fraction of water that drains downward under gravity within 24–72 hours is termed:", "qh": "जब खेत में क्षेत्र धारिता से अधिक जल दिया जाता है, तो 24–72 घंटों के भीतर गुरुत्वाकर्षण से नीचे बहने वाला जल अंश क्या कहलाता है?", "oe": ["Capillary water", "Bound crystal water", "Hygroscopic water", "Gravitational water"], "oh": ["केशिकीय जल", "बद्ध क्रिस्टल जल", "आर्द्रताग्राही जल", "गुरुत्वीय जल"], "a": 3, "ee": "Gravitational water is held at tensions < 1/3 bar (0 to -0.33 bar) in macropores and drains rapidly under gravity; capillary water (-0.33 to -31 bar) is plant-available.", "eh": "गुरुत्वीय जल 0.33 बार से कम तनाव पर वृहद रंध्रों में होता है और 24–72 घंटे में नीचे रिस जाता है।"}, {"s": "A", "qe": "Which term describes the total amount of water needed by a crop for transpiration, soil evaporation, and metabolic tissue building, excluding conveyance losses?", "qh": "वह शब्द कौन सा है जो संवहन हानि को छोड़कर वाष्पोत्सर्जन, मृदा वाष्पीकरण और चयापचय हेतु फसल की कुल जल आवश्यकता को दर्शाता है?", "oe": ["Consumptive use", "Irrigation requirement", "Net duty of water", "Base period depth"], "oh": ["उपभोग्य जल उपयोग", "सिंचाई आवश्यकता", "जल का शुद्ध ड्यूटी", "आधार अवधि गहराई"], "a": 0, "ee": "Consumptive Use (CU) = Evapotranspiration (ET) + Water used in metabolic activities (<1% of ET). Irrigation Requirement = WR − (ER + S).", "eh": "उपभोग्य जल उपयोग (CU) = वाष्पन-वाष्पोत्सर्जन (ET) + चयापचय जल; इसमें नाली संवहन हानि शामिल नहीं होती।"}, {"s": "A", "qe": "In Zero Tillage wheat sowing after rice harvest in Punjab and Haryana, which specialized machine cuts through loose paddy straw without clogging?", "qh": "पंजाब और हरियाणा में धान कटाई के बाद शून्य भूपरिष्करण गेहूँ बुवाई हेतु कौन सी मशीन बिना अवरोध के धान के पुआल को काटकर बुवाई करती है?", "oe": ["Cultipacker", "Happy Seeder", "Subsoiler", "Disc plough"], "oh": ["कल्टीपैकर", "हैप्पी सीडर", "सबसॉइलर", "डिस्क हल"], "a": 1, "ee": "Happy Seeder combines a straw-management flail rotor with a zero-till drill, cutting and mulching standing/loose paddy stubble while sowing wheat directly.", "eh": "हैप्पी सीडर धान की पराली को काटकर पलवार के रूप में बिछाते हुए सीधे गेहूँ की शून्य-भूपरिष्करण बुवाई करता है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

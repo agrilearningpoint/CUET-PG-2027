@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 48 · Subject Test 1 — Plant Pathology Part A (Mycology, Disease Triangle, Epidemics & Host Resistance) | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 48 · Subject Test 1 — Plant Pathology Part A (Mycology, Disease Triangle, Epidemics & Host Resistance)", "nA": 30, "nB": 0, "dur": 1800, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "The Irish Potato Famine (1845), caused by Phytophthora infestans, led Anton de Bary in 1861 to conclusively prove the fungal origin of late blight, earning him the title:", "qh": "आयरिश आलू अकाल (1845) के कारक Phytophthora infestans पर 1861 में निर्णायक शोध कर आधुनिक पादप रोग विज्ञान के जनक की उपाधि किसने प्राप्त की?", "oe": ["Anton de Bary", "E.J. Butler", "Robert Koch", "T.J. Burrill"], "oh": ["एंटोन डी बैरी", "ई.जे. बटलर", "रॉबर्ट कोच", "टी.जे. बुरिल"], "a": 0, "ee": "Anton de Bary is the Father of Modern Plant Pathology & Mycology; E.J. Butler is the Father of Indian Plant Pathology; T.J. Burrill discovered the first bacterial plant disease (fire blight).", "eh": "एंटोन डी बैरी आधुनिक पादप रोग विज्ञान के जनक हैं; ई.जे. बटलर भारतीय पादप रोग विज्ञान के जनक और बुरिल ने प्रथम जीवाणु पादप रोग खोजा।"}, {"s": "A", "qe": "Oomycetes (such as Pythium, Phytophthora, Peronospora, and Albugo) are now classified under Kingdom Stramenopila rather than true Fungi (Eumycota) primarily because their cell walls contain:", "qh": "ओमाइसिटीज़ (पाइथियम, फाइटोफ्थोरा, एल्बुगो) को वास्तविक कवक (Eumycota) के बजाय किंगडम स्ट्रैमेनोपिला में रखा गया है क्योंकि इनकी कोशिका भित्ति किससे बनी होती है?", "oe": ["Chitin and glucans", "Cellulose and glucans", "Peptidoglycan layers", "Mannan and chitosan"], "oh": ["काइटिन और ग्लूकेन्स", "सेल्युलोज और ग्लूकेन्स", "पेप्टिडोग्लाइकन परतें", "मैनन और काइटोसन"], "a": 1, "ee": "Oomycetes (water moulds) have cellulosic cell walls (lacking chitin), diploid somatic mycelium, biflagellate heterokont zoospores, and oospores.", "eh": "ओमाइसिटीज़ की कोशिका भित्ति सेल्युलोज व ग्लूकेन से बनी होती है (काइटिन नहीं), और इनमें द्विगुणित कवकजाल व ऊस्पोर होते हैं।"}, {"s": "A", "qe": "Which sexual spore is thick-walled, formed by gametangial contact between a globose oogonium and a club-shaped antheridium, and serves as the resting survival stage in downy mildews?", "qh": "कौन सा मोटी भित्ति वाला लैंगिक बीजाणु गोलाकार ऊगोनियम और एंथेरिडियम के संपर्क से बनता है और मृदुरोमिल आसिता (Downy mildew) में सुप्तावस्था के रूप में जीवित रहता है?", "oe": ["Zygospore", "Ascospore", "Oospore", "Basidiospore"], "oh": ["ज़ाइगोस्पोर", "एस्कोस्पोर", "ऊस्पोर", "बेसिडियोस्पोर"], "a": 2, "ee": "Oospores are diploid resting sexual spores of Oomycetes (Phytophthora, Sclerospora, Albugo); zygospores occur in Zygomycetes (Rhizopus/Mucor).", "eh": "ऊस्पोर ओमाइसिटीज़ के मोटी भित्ति वाले लैंगिक सुप्त बीजाणु हैं, जबकि ज़ाइगोस्पोर ज़ाइगोमाइसिटीज़ (राइजोपस) में बनते हैं।"}, {"s": "A", "qe": "In Ascomycetes, a completely closed, globose ascocarp lacking any natural ostiole (opening)—characteristic of powdery mildew fungi like Erysiphe and Uncinula—is termed:", "qh": "एस्कोमाइसिटीज़ में पूर्णतः बंद गोलाकार एस्कोकार्प जिसमें कोई प्राकृतिक छिद्र (ऑस्टियोल) नहीं होता—जो चूर्णिल आसिता कवकों की पहचान है—क्या कहलाता है?", "oe": ["Perithecium", "Pseudothecium", "Apothecium", "Cleistothecium"], "oh": ["पेरिथीसियम", "स्यूडोथीसियम", "एपोथीसियम", "क्लीस्टोथीसियम"], "a": 3, "ee": "Cleistothecium (chasmothecium) is completely closed (powdery mildews); Perithecium is flask-shaped with ostiole (Claviceps); Apothecium is cup/saucer-shaped (Sclerotinia).", "eh": "क्लीस्टोथीसियम पूर्णतः बंद फलकाय है (चूर्णिल आसिता); पेरिथीसियम फ्लास्कनुमा और एपोथीसियम प्यालेनुमा होता है।"}, {"s": "A", "qe": "In Basidiomycetes, which specialized hyphal bypass structure ensures faithful distribution of two genetically distinct nuclei (dikaryon, n + n) during conjugate cell division?", "qh": "बेसिडियोमाइसिटीज़ में कौन सी विशिष्ट कवकतंतु संरचना संयुग्मी कोशिका विभाजन के दौरान दो भिन्न केंद्रकों (डाइकैरियॉन, n + n) का सटीक वितरण सुनिश्चित करती है?", "oe": ["Clamp connection", "Crozier hook", "Appressorium pad", "Haustorial neck"], "oh": ["क्लैम्प कनेक्शन", "क्रोज़ियर हुक", "एप्रेसोरियम पैड", "हॉस्टोरियल नेक"], "a": 0, "ee": "Clamp connections maintain the dikaryotic (n + n) phase in Basidiomycetes; crozier hooks perform the analogous function in ascogenous hyphae of Ascomycetes.", "eh": "बेसिडियोमाइसिटीज़ में क्लैम्प कनेक्शन डाइकैरियोटिक (n + n) अवस्था बनाए रखते हैं, जबकि एस्कोमाइसिटीज़ में क्रोज़ियर हुक यह कार्य करते हैं।"}, {"s": "A", "qe": "A macrocyclic heteroecious rust fungus like Puccinia graminis tritici produces five distinct spore stages; which spore stage is strictly the repeating (secondary spread) stage on wheat?", "qh": "पक्सिनिया ग्रैमिनिस ट्रिटिसाई जैसे मैक्रोसाइक्लिक हेटेरोसियस रस्ट कवक के पाँच बीजाणु चरणों में से गेहूँ पर द्वितीयक प्रसार (Repeating stage) वाला बीजाणु कौन सा है?", "oe": ["Aeciospore", "Uredospore", "Teliospore", "Basidiospore"], "oh": ["एसियोस्पोर", "यूरीडोस्पोर", "टीलियोस्पोर", "बेसिडियोस्पोर"], "a": 1, "ee": "Uredospores (dikaryotic, brick-red) repeatedly reinfect wheat in the field; teliospores are black resting spores; basidiospores infect barberry; aeciospores fly from barberry to wheat.", "eh": "यूरीडोस्पोर (द्विकेंद्रकीय, ईंट-लाल) गेहूँ की फसल में बार-बार संक्रमण फैलाते हैं, जबकि टीलियोस्पोर सुप्त अवस्था हैं।"}, {"s": "A", "qe": "In Koch's Postulates used to establish causal proof of a plant disease, which step is IMPOSSIBLE to fulfill directly for obligate biotrophic pathogens such as rusts, powdery mildews, and viruses?", "qh": "पादप रोग का कारक सिद्ध करने हेतु कोच के अभिगृहीतों (Koch's Postulates) का कौन सा चरण रस्ट, चूर्णिल आसिता व विषाणु जैसे अविकल्पी परजीवियों पर सीधे लागू नहीं हो सकता?", "oe": ["Constant host association", "Host symptom reproduction", "Axenic pure culturing", "Pathogen re-isolation"], "oh": ["पोषी से स्थायी संबद्धता", "पोषी में लक्षण पुनरुत्पादन", "शुद्ध संवर्धन माध्यम में उगाना", "रोगजनक का पुनः पृथक्करण"], "a": 2, "ee": "Obligate biotrophs (viruses, viroids, phytoplasmas, rusts, powdery mildews, downy mildews) cannot be cultured on synthetic cell-free agar media (Step 2).", "eh": "अविकल्पी परजीवी (विषाणु, फाइटोप्लाज्मा, रस्ट, चूर्णिल आसिता) कृत्रिम अकोशिकीय संवर्धन माध्यम (शुद्ध कल्चर) पर नहीं उगाए जा सकते।"}, {"s": "A", "qe": "In plant disease epidemiology (Vanderplank, 1963), a 'Compound Interest Disease' (polycyclic epidemic such as late blight of potato or wheat stem rust) is characterized by:", "qh": "पादप रोग महामारी विज्ञान (वैंडरप्लैंक, 1963) में 'चक्रवृद्धि ब्याज रोग' (बहुचक्रीय महामारी, जैसे आलू का पछेती झुलसा) की प्रमुख विशेषता क्या है?", "oe": ["Single cycle per season", "Linear progress curve", "Soil-borne inoculum only", "Multiple secondary cycles"], "oh": ["प्रति मौसम एकल चक्र", "रैखिक रोग प्रगति वक्र", "केवल मृदा-जनित इनोकुलम", "अनेक द्वितीयक संक्रमण चक्र"], "a": 3, "ee": "Polycyclic (compound interest) diseases undergo multiple repeating generations within one season (sigmoid progress curve), whereas monocyclic (simple interest, e.g., smuts, vascular wilts) complete one cycle.", "eh": "बहुचक्रीय (चक्रवृद्धि ब्याज) रोगों में एक ही मौसम में अनेक द्वितीयक संक्रमण चक्र चलते हैं, जबकि एकचक्रीय रोगों (कंडुआ, उकठा) में केवल एक चक्र होता है।"}, {"s": "A", "qe": "According to Vanderplank's epidemiological framework, Horizontal Resistance (polygenic/minor-gene resistance) slows down a polycyclic epidemic primarily by:", "qh": "वैंडरप्लैंक के महामारी ढांचे के अनुसार, क्षैतिज प्रतिरोधकता (बहुजीनी/माइनर-जीन प्रतिरोध) बहुचक्रीय महामारी को मुख्यतः किस प्रकार धीमा करती है?", "oe": ["Reducing apparent infection rate", "Eliminating initial inoculum", "Preventing spore germination", "Blocking host recognition"], "oh": ["आभासी संक्रमण दर (r) घटाकर", "प्रारंभिक इनोकुलम समाप्त करके", "बीजाणु अंकुरण रोककर", "पोषी पहचान अवरुद्ध करके"], "a": 0, "ee": "Vertical resistance delays epidemic onset by reducing effective initial inoculum (X0), whereas Horizontal resistance reduces the apparent infection rate (r) across all pathogen races.", "eh": "ऊर्ध्वाधर प्रतिरोध प्रारंभिक इनोकुलम (X0) घटाता है, जबकि क्षैतिज प्रतिरोध सभी नस्लों के विरुद्ध आभासी संक्रमण दर (r) को कम करता है।"}, {"s": "A", "qe": "In Harold Flor's Gene-for-Gene Hypothesis (1942) formulated from flax rust (Melampsora lini), an INCOMPATIBLE (resistant/hypersensitive) host-pathogen reaction occurs ONLY when:", "qh": "फ्लैक्स रस्ट (Melampsora lini) पर आधारित हैरोल्ड फ्लोर की जीन-फॉर-जीन परिकल्पना (1942) में असंगत (प्रतिरोधी) प्रतिक्रिया केवल तब होती है जब:", "oe": ["Recessive r meets dominant Avr", "Dominant R meets dominant Avr", "Dominant R meets recessive avr", "Recessive r meets recessive avr"], "oh": ["अप्रभावी r व प्रभावी Avr मिलें", "प्रभावी R व प्रभावी Avr मिलें", "प्रभावी R व अप्रभावी avr मिलें", "अप्रभावी r व अप्रभावी avr मिलें"], "a": 1, "ee": "Resistance (incompatibility) requires recognition between a dominant host Resistance gene (R) and the corresponding dominant pathogen Avirulence gene (Avr); all other 3 combinations yield susceptibility.", "eh": "प्रतिरोधकता केवल प्रभावी पोषी प्रतिरोध जीन (R) और संगत प्रभावी रोगजनक अविरुलेंस जीन (Avr) की परस्पर क्रिया से उत्पन्न होती है।"}, {"s": "A", "qe": "Low-molecular-weight antimicrobial secondary metabolites synthesized DE NOVO by plant cells rapidly after pathogen attack (such as pisatin in pea and phaseollin in bean) are called:", "qh": "रोगजनक आक्रमण के तुरंत बाद पादप कोशिकाओं द्वारा नए सिरे से संश्लेषित कम आणविक भार वाले रोगाणुरोधी द्वितीयक उपापचयज (जैसे मटर में पिसाटिन) क्या कहलाते हैं?", "oe": ["Prohibitins", "Pathotoxins", "Phytoalexins", "Elicitors"], "oh": ["प्रोहिबिटिन्स", "पैथोटॉक्सिन्स", "फाइटोएलेक्सिन्स", "एलिसिटर्स"], "a": 2, "ee": "Phytoalexins (Müller & Börger, 1940) are inducible post-infection antimicrobial compounds (pisatin, phaseollin, rishitin, gossypol); prohibitins/phytoanticipins are preformed.", "eh": "फाइटोएलेक्सिन्स (पिसाटिन, रिशिटिन, फैजियोलिन) संक्रमण के बाद प्रेरित होने वाले रोगाणुरोधी यौगिक हैं, जबकि प्रोहिबिटिन्स पूर्व-निर्मित होते हैं।"}, {"s": "A", "qe": "Systemic Acquired Resistance (SAR)—conferring broad-spectrum long-lasting defence in distant untreated leaves after a localized necrotic infection—is mediated primarily by:", "qh": "स्थानीयकृत नेक्रोटिक संक्रमण के बाद दूरस्थ अनुपचारित पत्तियों में व्यापक दीर्घकालीन सुरक्षा देने वाला सिस्टमिक एक्वायर्ड रेजिस्टेंस (SAR) मुख्यतः किसके द्वारा संचालित होता है?", "oe": ["Jasmonic acid pathway", "Gibberellic acid pathway", "Abscisic acid pathway", "Salicylic acid pathway"], "oh": ["जैस्मोनिक अम्ल पथ", "जिबरेलिक अम्ल पथ", "एब्सिसिक अम्ल पथ", "सैलिसिलिक अम्ल पथ"], "a": 3, "ee": "SAR depends on Salicylic Acid (SA) accumulation and Pathogenesis-Related (PR) proteins; Induced Systemic Resistance (ISR) triggered by PGPR relies on Jasmonic Acid / Ethylene.", "eh": "SAR सैलिसिलिक अम्ल (SA) व PR प्रोटीन पर निर्भर है, जबकि PGPR द्वारा प्रेरित ISR जैस्मोनिक अम्ल व एथिलीन पथ से चलता है।"}, {"s": "A", "qe": "Which host-specific toxin (HST) produced by Cochliobolus victoriae (Bipolaris victoriae) caused the famous epidemic of Victoria blight on oats carrying the Pc-2 resistance gene?", "qh": "कोक्लियोबोलस विक्टोरिए द्वारा निर्मित किस पोषी-विशिष्ट विष (HST) ने Pc-2 जीन युक्त जई की किस्मों में विक्टोरिया झुलसा की प्रसिद्ध महामारी फैलाई थी?", "oe": ["Victorin", "Tabtoxin", "Fusicoccin", "Tentoxin"], "oh": ["विक्टोरिन", "टैबटॉक्सिन", "फ्यूसिकॉक्सिन", "टेंटॉक्सिन"], "a": 0, "ee": "Victorin (HV-toxin) is a classic host-specific toxin affecting only oat cultivars with the Vb/Pc-2 gene; T-toxin (Bipolaris maydis) affected T-cytoplasm maize.", "eh": "विक्टोरिन एक पोषी-विशिष्ट विष है जो केवल Vb/Pc-2 जीन वाली जई को प्रभावित करता है; टी-टॉक्सिन ने टी-साइटोप्लाज्म मक्का को प्रभावित किया था।"}, {"s": "A", "qe": "In plant-pathogenic bacteria, which specialized cell-wall-less prokaryotes are restricted to PHLOEM sieve tubes, transmitted by leafhoppers/planthoppers, and cause phyllody and little leaf?", "qh": "पादप रोगजनक प्रोकैरियोट्स में वे कौन से कोशिका-भित्ति-रहित सूक्ष्मजीव हैं जो फ्लोएम चालनी नलिकाओं में रहते हैं, फुदकों से फैलते हैं और फाइलोडी व लिटिल लीफ रोग करते हैं?", "oe": ["Spiroplasmas", "Phytoplasmas", "Fastidious bacteria", "Rickettsia-like organisms"], "oh": ["स्पाइरोप्लाज्मा", "फाइटोप्लाज्मा", "फास्टीडियस जीवाणु", "रिकेट्सिया-सदृश जीव"], "a": 1, "ee": "Phytoplasmas (formerly MLOs; pleomorphic, wall-less, non-culturable, tetracycline-sensitive) inhabit phloem and cause sesame phyllody, brinjal little leaf, and sandal spike; Spiroplasmas are helical and culturable.", "eh": "फाइटोप्लाज्मा (पूर्व नाम MLO) कोशिका-भित्ति-रहित, फ्लोएम-निवासी व टेट्रासाइक्लिन-संवेदनशील जीव हैं जो तिल फाइलोडी व बैंगन लिटिल लीफ करते हैं।"}, {"s": "A", "qe": "Viroids—such as Potato Spindle Tuber Viroid (PSTVd) discovered by T.O. Diener (1971)—differ fundamentally from plant viruses because viroids consist exclusively of:", "qh": "टी.ओ. डीनर (1971) द्वारा खोजे गए वायरॉइड्स (जैसे आलू स्पिंडल ट्यूबर वायरॉइड) पादप विषाणुओं से मूलतः भिन्न हैं क्योंकि इनमें केवल क्या होता है?", "oe": ["Naked single-stranded DNA", "Protein capsid only", "Naked circular ssRNA", "Double-stranded viral RNA"], "oh": ["नग्न एकल-रज्जुकीय DNA", "केवल प्रोटीन कैप्सिड", "नग्न वृत्ताकार ssRNA", "द्वि-रज्जुकीय वायरल RNA"], "a": 2, "ee": "Viroids are the smallest known infectious agents composed solely of naked, low-molecular-weight, circular single-stranded RNA lacking any protein coat (capsid).", "eh": "वायरॉइड्स बिना किसी प्रोटीन आवरण (कैप्सिड) के केवल नग्न, छोटे, वृत्ताकार एकल-रज्जुकीय RNA से बने सबसे छोटे संक्रामक कारक हैं।"}, {"s": "A", "qe": "In virus transmission by insect vectors, a 'Persistent-Circulative' virus (such as Banana Bunchy Top Virus or Barley Yellow Dwarf Virus) is characterized by:", "qh": "कीट वाहकों द्वारा विषाणु संचरण में 'स्थायी-परिसंचारी' (Persistent-Circulative) विषाणु (जैसे बनाना बंची टॉप वायरस) की प्रमुख विशेषता क्या है?", "oe": ["Seconds of feeding only", "Loss of infectivity after moult", "Stylet-tip mechanical binding", "Definite latent period in vector"], "oh": ["केवल कुछ सेकंड का भोजन", "निर्मोचन के बाद संक्रामकता समाप्ति", "स्टाइलट सिरे पर यांत्रिक जुड़ाव", "वाहक में निश्चित सुप्तावस्था काल"], "a": 3, "ee": "Persistent circulative viruses require longer acquisition feeding, exhibit a latent period while circulating through gut -> hemolymph -> salivary glands, and are retained across moults.", "eh": "स्थायी-परिसंचारी विषाणुओं में वाहक के भीतर एक निश्चित सुप्तावस्था काल (Latent period) होता है और निर्मोचन के बाद भी संक्रामकता बनी रहती है।"}, {"s": "A", "qe": "The classic 'Whetzel's Four Principles of Plant Disease Management' (later expanded to six) classifies plant quarantine and certification of disease-free seed under which principle?", "qh": "पादप रोग प्रबंधन के वेटज़ेल सिद्धांतों के अंतर्गत पादप संगरोध (Quarantine) और रोग-मुक्त बीज प्रमाणन को किस सिद्धांत के अधीन वर्गीकृत किया जाता है?", "oe": ["Exclusion", "Eradication", "Protection", "Immunization"], "oh": ["अपवर्जन (Exclusion)", "उन्मूलन (Eradication)", "संरक्षण (Protection)", "प्रतिरक्षण (Immunization)"], "a": 0, "ee": "Exclusion prevents entry of a pathogen into a pathogen-free area (quarantine, seed inspection); Eradication eliminates already established inoculum (crop rotation, sanitation, roguing).", "eh": "अपवर्जन (Exclusion) रोगजनक को नए क्षेत्र में प्रवेश से रोकता है (संगरोध, प्रमाणित बीज), जबकि उन्मूलन स्थापित रोगजनक को हटाता है।"}, {"s": "A", "qe": "Which fungal genus belongs to Deuteromycetes (Fungi Imperfecti / Mitotic fungi) producing sickle-shaped (canoe-shaped) septate macroconidia and microconidia causing vascular wilts?", "qh": "ड्यूटेरोमाइसिटीज़ का कौन सा कवक वंश हंसियाकार (नाव के आकार के) पटयुक्त मैक्रोकोनिडिया व माइक्रोकोनिडिया बनाता है और संवहनी उकठा रोग फैलाता है?", "oe": ["Alternaria", "Fusarium", "Colletotrichum", "Cercospora"], "oh": ["ऑल्टरनेरिया", "फ्यूजेरियम", "कोलेटोट्राइकम", "सर्कोस्पोरा"], "a": 1, "ee": "Fusarium produces canoe/sickle-shaped multiseptate macroconidia, ovoid microconidia, and thick-walled chlamydospores; Alternaria produces muriform (beaked) conidia.", "eh": "फ्यूजेरियम हंसियाकार मैक्रोकोनिडिया व क्लेमाइडोस्पोर बनाता है और उकठा रोग करता है; ऑल्टरनेरिया चोंचदार म्यूरीफॉर्म कोनिडिया बनाता है।"}, {"s": "A", "qe": "Which specialized fungal infection structure swells at the tip of a germ tube on the leaf surface to generate immense turgor pressure (up to 8 MPa in Magnaporthe oryzae) for direct penetration?", "qh": "पत्ती की सतह पर अंकुरण नलिका के सिरे पर फूली हुई वह कौन सी कवक संरचना है जो प्रत्यक्ष भेदन हेतु अत्यधिक स्फीति दाब (Magnaporthe में 8 MPa तक) उत्पन्न करती है?", "oe": ["Haustorium", "Synnema", "Appressorium", "Acervulus"], "oh": ["हॉस्टोरियम", "सिनेमा", "एप्रेसोरियम", "एसर्वुलस"], "a": 2, "ee": "Melanized appressoria accumulate glycerol to generate huge turgor pressure pushing a penetration peg through the cuticle; haustoria absorb nutrients inside host cells.", "eh": "मेलैनाइज्ड एप्रेसोरियम अत्यधिक स्फीति दाब बनाकर क्यूटिकल को भेदता है, जबकि हॉस्टोरियम पोषी कोशिका के भीतर से पोषण सोखता है।"}, {"s": "A", "qe": "The standard Gram-negative plant pathogenic bacterium Agrobacterium tumefaciens induces crown gall tumours on dicot stems by transferring which segment of its Ti plasmid into host nuclear DNA?", "qh": "ग्राम-ऋणात्मक पादप रोगजनक जीवाणु एग्रोबैक्टीरियम ट्यूमेफेशिएंस द्विबीजपत्री तनों में क्राउन गॉल ट्यूमर अपने Ti प्लाज्मिड के किस खंड को पोषी DNA में स्थानांतरित करके बनाता है?", "oe": ["Vir region", "Origin of replication", "Opine catabolism region", "T-DNA region"], "oh": ["Vir क्षेत्र", "प्रतिकृति उद्गम स्थल", "ओपाइन अपचय क्षेत्र", "T-DNA क्षेत्र"], "a": 3, "ee": "Agrobacterium transfers T-DNA (carrying auxin/cytokinin biosynthesis & opine genes) into the host chromosome, mediated by proteins encoded by the vir region.", "eh": "एग्रोबैक्टीरियम अपने Ti प्लाज्मिड का T-DNA खंड (ऑक्सिन व साइटोकाइनिन जीन सहित) पोषी केंद्रकीय DNA में प्रवेश कराकर क्राउन गॉल ट्यूमर बनाता है।"}, {"s": "A", "qe": "In fungal asexual fruiting bodies (conidiomata), a saucer-shaped sub-epidermal cushion of conidiophores bearing dark sterile spines (setae)—typical of Colletotrichum—is called:", "qh": "कवकीय अलैंगिक फलकाय में कोनिडियोफोर्स की तश्तरीनुमा उप-अधिचर्मीय गद्दी जिसमें गहरे रंग के बंध्य कांटे (Setae) होते हैं—जो कोलेटोट्राइकम की पहचान है—क्या कहलाती है?", "oe": ["Acervulus", "Pycnidium", "Sporodochium", "Synnema"], "oh": ["एसर्वुलस", "पिक्निडियम", "स्पोरोडोकियम", "सिनेमा"], "a": 0, "ee": "Acervulus (with setae) is diagnostic of Colletotrichum (anthracnose / sugarcane red rot); Pycnidium is a flask-shaped asexual fruiting body (Phoma, Septoria, Macrophomina).", "eh": "एसर्वुलस (कांटों/सीटी युक्त) कोलेटोट्राइकम (एन्थ्रेक्नोज़/लाल सड़न) की पहचान है, जबकि पिक्निडियम फ्लास्कनुमा फलकाय है।"}, {"s": "A", "qe": "In the Disease Triangle of Plant Pathology, adding the fourth critical dimension 'TIME' converts the triangle into a Disease Pyramid, whereas human agricultural intervention forms the:", "qh": "पादप रोग विज्ञान के रोग त्रिभुज में चौथा आयाम 'समय (Time)' जोड़ने पर रोग पिरामिड बनता है, जबकि मानवीय कृषि हस्तक्षेप जोड़ने पर क्या बनता है?", "oe": ["Disease cycle", "Disease pentagon", "Disease tetrahedron", "Disease gradient"], "oh": ["रोग चक्र", "रोग पंचभुज", "रोग चतुष्फलक", "रोग प्रवणता"], "a": 1, "ee": "Host + Pathogen + Environment = Disease Triangle; + Time = Disease Pyramid/Tetrahedron; + Human intervention (5th factor) = Disease Pentagon/Cone.", "eh": "पोषी + रोगजनक + पर्यावरण = रोग त्रिभुज; समय जोड़ने पर पिरामिड और मानव हस्तक्षेप (5वां कारक) जोड़ने पर रोग पंचभुज बनता है।"}, {"s": "A", "qe": "Which physiological symptom is characterized by overgrowth due to excessive INCREASE IN CELL NUMBER (rapid mitosis) as seen in clubroot of crucifers and crown gall?", "qh": "कौन सा रोग लक्षण कोशिकाओं की संख्या में अत्यधिक वृद्धि (तीव्र समसूत्री विभाजन) के कारण होने वाली अतिवृद्धि को दर्शाता है, जैसा क्रूसीफर क्लबरूट और क्राउन गॉल में दिखता है?", "oe": ["Hypertrophy", "Hypoplasia", "Hyperplasia", "Etiolation"], "oh": ["अतिवृद्धि (हाइपरट्रॉफी)", "अल्पवर्धन (हाइपोप्लासिया)", "अतिवर्धन (हाइपरप्लासिया)", "पांडुरता (इटियोलेशन)"], "a": 2, "ee": "Hyperplasia = increase in cell number (division); Hypertrophy = increase in individual cell size (enlargement); Hypoplasia = underdevelopment/stunting.", "eh": "हाइपरप्लासिया कोशिकाओं की संख्या में वृद्धि है, जबकि हाइपरट्रॉफी प्रत्येक कोशिका के आकार में असामान्य वृद्धि को दर्शाता है।"}, {"s": "A", "qe": "The simple field diagnostic 'Ooze Test'—placing a freshly cut stem piece in clear water and observing milky-white bacterial strands streaming from vascular bundles—confirms:", "qh": "खेत में किया जाने वाला सरल 'ऊज़ परीक्षण'—ताजे कटे तने को साफ पानी में रखने पर संवहन बंडलों से दूधिया सफेद जीवाणु धागों का निकलना—किसकी पुष्टि करता है?", "oe": ["Fusarium wilt", "Root-knot decline", "Verticillium wilt", "Bacterial wilt"], "oh": ["फ्यूजेरियम उकठा", "जड़-गांठ ह्रास", "वर्टिसिलियम उकठा", "जीवाणु उकठा"], "a": 3, "ee": "Bacterial ooze test instantaneously distinguishes bacterial wilt (Ralstonia solanacearum) or rice bacterial blight (Xanthomonas oryzae) from fungal wilts (Fusarium/Verticillium).", "eh": "ऊज़ परीक्षण जीवाणु उकठा (Ralstonia solanacearum) और धान जीवाणु झुलसा को कवक जनित उकठा (फ्यूजेरियम) से तुरंत अलग पहचानता है।"}, {"s": "A", "qe": "In the life cycle of Cereal Smuts, which pathogen is INTERNALLY seed-borne (dormant mycelium inside the wheat embryo) and therefore requires systemic fungicide or hot-water treatment?", "qh": "अनाज के कंडुआ रोगों में कौन सा रोगजनक आंतरिक रूप से बीज-जनित (गेहूँ के भ्रूण के भीतर सुप्त कवकजाल) होता है और इसके लिए सर्वांगी कवकनाशी या गर्म जल उपचार आवश्यक है?", "oe": ["Loose smut of wheat", "Covered smut of barley", "Flag smut of wheat", "Karnal bunt of wheat"], "oh": ["गेहूँ का अनावृत कंडुआ", "जौ का आवृत कंडुआ", "गेहूँ का ध्वज कंडुआ", "गेहूँ का करनाल बंट"], "a": 0, "ee": "Loose smut of wheat (Ustilago segetum var. tritici) infects flowers and overwinters inside the embryo; managed by carboxin/tebuconazole seed dressing or Luthra & Sattar solar heat treatment.", "eh": "गेहूँ का अनावृत कंडुआ (Ustilago tritici) भ्रूण के भीतर सुप्त रहता है; इसका नियंत्रण कार्बोक्सिन या सौर ऊष्मा उपचार से किया जाता है।"}, {"s": "A", "qe": "Which classical epidemiological forecasting model—developed by Beaumont and refined for Indian hills—predicts Potato Late Blight outbreaks based on continuous high humidity (>90%) and cool temperatures?", "qh": "ब्यूमोंट द्वारा विकसित और भारतीय पहाड़ियों हेतु परिष्कृत कौन सा पूर्वानुमान मॉडल लगातार उच्च आर्द्रता (>90%) और ठंडे तापमान के आधार पर आलू के पछेती झुलसा की भविष्यवाणी करता है?", "oe": ["BLITECAST model", "JHULSACAST model", "EPIPRE model", "SIMCAST model"], "oh": ["ब्लाइटकास्ट मॉडल", "झुलसाकास्ट मॉडल", "एपिप्री मॉडल", "सिमकास्ट मॉडल"], "a": 1, "ee": "JHULSACAST was developed by CPRI Shimla specifically for Indian plains and hills to forecast Phytophthora infestans outbreaks; BLITECAST was developed in Pennsylvania (USA).", "eh": "झुलसाकास्ट (JHULSACAST) CPRI शिमला द्वारा भारतीय परिस्थितियों में आलू के पछेती झुलसा के पूर्वानुमान हेतु विकसित किया गया है।"}, {"s": "A", "qe": "The phenomenon of 'Cross-Protection' in plant virology—intentionally inoculating citrus or papaya seedlings with a mild virus strain to shield against a severe strain—succeeds against:", "qh": "पादप विषाणु विज्ञान में 'क्रॉस-प्रोटेक्शन' (गंभीर प्रभेद से बचाने हेतु पौधों को सौम्य विषाणु प्रभेद से संरोपित करना) किसके विरुद्ध सफल होता है?", "oe": ["Unrelated fungal pathogens", "Bacterial vascular blights", "Closely related virus strains", "Phytoplasma yellows diseases"], "oh": ["असंबंधित कवक रोगजनक", "जीवाणु संवहनी झुलसा", "निकट संबंधी विषाणु प्रभेद", "फाइटोप्लाज्मा पीत रोग"], "a": 2, "ee": "Cross-protection operates via RNA silencing / coat-protein interference strictly between closely related strains of the same virus (e.g., Citrus Tristeza Virus, Papaya Ringspot Virus).", "eh": "क्रॉस-प्रोटेक्शन केवल एक ही विषाणु के निकट संबंधी प्रभेदों (जैसे सिट्रस ट्रिस्टेज़ा वायरस) के विरुद्ध प्रभावी होता है।"}, {"s": "A", "qe": "Which parasitic flowering plant (phanerogamic parasite) is a TOTAL ROOT parasite lacking chlorophyll that severely devastates tobacco, brinjal, tomato, and mustard fields?", "qh": "कौन सा परजीवी पुष्पीय पौधा क्लोरोफिल-रहित 'पूर्ण जड़ परजीवी' है जो तंबाकू, बैंगन, टमाटर और सरसों के खेतों को गंभीर क्षति पहुँचाता है?", "oe": ["Cuscuta reflexa", "Loranthus longiflorus", "Striga asiatica", "Orobanche cernua"], "oh": ["कस्कुटा रिफ्लेक्सा", "लोरैंथस लॉन्गीफ्लोरस", "स्ट्राइगा एशियाटिका", "ओरोबैंकी सेर्नुआ"], "a": 3, "ee": "CL-OS mnemonic: Cuscuta = Total stem; Loranthus = Partial stem; Orobanche (broomrape) = Total root; Striga (witchweed) = Partial root parasite.", "eh": "CL-OS सूत्र: कस्कुटा पूर्ण तना, लोरैंथस आंशिक तना, ओरोबैंकी पूर्ण जड़ और स्ट्राइगा आंशिक जड़ परजीवी है।"}, {"s": "A", "qe": "In fungi, the parasexual cycle—allowing genetic recombination without meiosis via hyphal anastomosis, heterokaryosis, diploidization, and mitotic crossing-over—was discovered in Aspergillus nidulans by:", "qh": "कवकों में अर्धसूत्री विभाजन के बिना आनुवंशिक पुनर्संयोजन की प्रक्रिया 'पैरासेक्सुअल चक्र' की खोज एस्परजिलस निडुलेंस में किसने की थी?", "oe": ["Pontecorvo and Roper", "A.F. Blakeslee", "E.C. Stakman", "H.H. Flor"], "oh": ["पोंटेकोर्वो और रोपर", "ए.एफ. ब्लेकस्ली", "ई.सी. स्टैकमैन", "एच.एच. फ्लोर"], "a": 0, "ee": "Pontecorvo & Roper (1952) discovered the parasexual cycle in Aspergillus nidulans; Blakeslee (1904) discovered heterothallism in Mucorales.", "eh": "पोंटेकोर्वो और रोपर (1952) ने एस्परजिलस निडुलेंस में पैरासेक्सुअल चक्र की खोज की थी, जबकि ब्लेकस्ली ने हेटेरोथैलिज़्म खोजा था।"}, {"s": "A", "qe": "Which physiological mechanism explains how vascular wilt fungi (Fusarium oxysporum) cause irreversible midday wilting and death of host plants?", "qh": "संवहनी उकठा कवक (Fusarium oxysporum) किस कार्यिकीय तंत्र द्वारा पोषी पौधों में अपरिवर्तनीय म्लानि और मृत्यु उत्पन्न करते हैं?", "oe": ["Phloem sieve collapse", "Xylem plugging by tyloses", "Stomatal guard necrosis", "Chloroplast thylakoid lysis"], "oh": ["फ्लोएम चालनी का ढहना", "टाइलोसिस द्वारा जाइलम अवरोध", "रंध्र द्वार-कोशिका क्षय", "हरितलवक थायलाकोइड विघटन"], "a": 1, "ee": "Fusarium colonizes xylem vessels and triggers host tyloses, gums, gels, and fungal mycelium/spores that plug water transport, aided by fusaric acid toxin.", "eh": "फ्यूजेरियम जाइलम वाहिकाओं में बसकर टाइलोसिस, गोंद व कवकजाल द्वारा जल परिवहन अवरुद्ध कर देता है, जिससे पौधा सूख जाता है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

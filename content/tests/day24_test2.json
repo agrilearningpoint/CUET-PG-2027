@@ -1,0 +1,431 @@
+{
+  "slug": "day24_test2",
+  "title": "Day 24 · Test 24B: N48 Agricultural Economics (Demand, Supply, Elasticity & Production Function)",
+  "day": 24,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N48",
+  "duration_seconds": 1200,
+  "contents_summary": "N48 Agricultural Economics: Demand, Supply, Elasticity & Production Function (10 PDF + 10 New)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "According to the Law of Diminishing Marginal Utility (Gossen's First Law), as a consumer continuously consumes successive units of a homogeneous commodity under ceteris paribus conditions, Total Utility (TU) reaches its MAXIMUM precisely when:",
+      "qh": "ह्रासमान सीमांत उपयोगिता के नियम (गॉसेन का प्रथम नियम) के अनुसार, जब उपभोक्ता एक ही वस्तु की उत्तरोत्तर इकाइयों का उपभोग करता है, तो कुल उपयोगिता (TU) अधिकतम कब होती है?",
+      "oe": [
+        "Marginal Utility is zero",
+        "Marginal Utility is maximum",
+        "Marginal Utility is negative",
+        "Marginal Utility equals price"
+      ],
+      "oh": [
+        "जब सीमांत उपयोगिता शून्य हो",
+        "जब सीमांत उपयोगिता अधिकतम हो",
+        "जब सीमांत उपयोगिता ऋणात्मक हो",
+        "जब सीमांत उपयोगिता मूल्य के बराबर हो"
+      ],
+      "a": 0,
+      "ee": "When MU > 0, TU rises at a diminishing rate; when MU = 0 (point of satiety), TU is at its maximum; when MU < 0, TU declines.",
+      "eh": "जब MU > 0 तो TU घटती दर से बढ़ती है; जब MU = 0 (पूर्ण तृप्ति बिंदु) तो TU अधिकतम होती है; जब MU < 0 तो TU घटती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "If a 10% rise in the price of onions causes the quantity demanded to fall by only 3%, the price elasticity of demand (Ed) is 0.3, which classifies onion demand as:",
+      "qh": "यदि प्याज की कीमत में 10% की वृद्धि से उसकी मांगी गई मात्रा में केवल 3% की कमी आती है, तो मांग की कीमत लोच (Ed) 0.3 होगी, जो प्याज की मांग को किस श्रेणी में रखती है?",
+      "oe": [
+        "Relatively elastic",
+        "Relatively inelastic",
+        "Unitary elastic",
+        "Perfectly inelastic"
+      ],
+      "oh": [
+        "सापेक्षतः लोचदार",
+        "सापेक्षतः बेलोचदार",
+        "इकाई लोचदार",
+        "पूर्णतः बेलोचदार"
+      ],
+      "a": 1,
+      "ee": "|Ed| = 3% / 10% = 0.3 (< 1), meaning demand is relatively inelastic—typical of essential farm staples like foodgrains, salt, and onions.",
+      "eh": "|Ed| = 3% / 10% = 0.3 (< 1), जो सापेक्षतः बेलोचदार मांग दर्शाता है; यह खाद्यान्न, नमक और प्याज जैसी आवश्यक वस्तुओं का लक्षण है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "For an inferior agricultural commodity (such as coarse millet replaced by wheat/rice as household earnings rise), the Income Elasticity of Demand (Ey) is strictly:",
+      "qh": "किसी निम्नस्तरीय (Inferior) कृषि वस्तु के लिए—जिसे आय बढ़ने पर उपभोक्ता बेहतर अनाज से प्रतिस्थापित कर देते हैं—मांग की आय लोच (Ey) कैसी होती है?",
+      "oe": [
+        "Greater than one",
+        "Equal to zero",
+        "Less than zero",
+        "Between zero and one"
+      ],
+      "oh": [
+        "एक से अधिक",
+        "शून्य के बराबर",
+        "शून्य से कम",
+        "शून्य और एक के बीच"
+      ],
+      "a": 2,
+      "ee": "Income elasticity Ey < 0 for inferior goods (demand falls as income rises), 0 < Ey < 1 for necessities, and Ey > 1 for luxury goods.",
+      "eh": "निम्नस्तरीय वस्तुओं के लिए आय लोच ऋणात्मक (Ey < 0), आवश्यक वस्तुओं के लिए 0 से 1 के बीच और विलासिता वस्तुओं के लिए Ey > 1 होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Tea and coffee are classic substitute goods, whereas tractor and diesel are complementary goods. Their respective Cross Price Elasticities of Demand (Ec) are:",
+      "qh": "चाय और कॉफी प्रतिस्थापन वस्तुएँ हैं, जबकि ट्रैक्टर और डीजल पूरक वस्तुएँ हैं। इनकी मांग की आड़ी कीमत लोच (Ec) क्रमशः कैसी होती है?",
+      "oe": [
+        "Both negative",
+        "Negative and positive",
+        "Both positive",
+        "Positive and negative"
+      ],
+      "oh": [
+        "दोनों ऋणात्मक",
+        "ऋणात्मक और धनात्मक",
+        "दोनों धनात्मक",
+        "धनात्मक और ऋणात्मक"
+      ],
+      "a": 3,
+      "ee": "For substitutes (tea & coffee), a price rise in one raises demand for the other (Ec > 0); for complements (tractor & diesel), a price rise in one reduces demand for the other (Ec < 0).",
+      "eh": "प्रतिस्थापन वस्तुओं के लिए आड़ी लोच धनात्मक (Ec > 0) तथा पूरक वस्तुओं के लिए ऋणात्मक (Ec < 0) होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the classical three-stage factor-product production function (Law of Variable Proportions), which stage is designated as the 'Rational Zone' where a profit-maximizing farmer must operate?",
+      "qh": "शास्त्रीय त्रि-स्तरीय कारक-उत्पाद उत्पादन फलन (परिवर्तनशील अनुपात का नियम) में किस अवस्था को 'तर्कसंगत क्षेत्र' (Rational Zone) कहा जाता है जहाँ लाभ-अधिकतमकरण करने वाला किसान उत्पादन करता है?",
+      "oe": [
+        "Stage II only",
+        "Stage I only",
+        "Stage III only",
+        "Stages I and II"
+      ],
+      "oh": [
+        "केवल अवस्था II",
+        "केवल अवस्था I",
+        "केवल अवस्था III",
+        "अवस्था I और II"
+      ],
+      "a": 0,
+      "ee": "Stage II (from max APP where APP = MPP, to max TPP where MPP = 0; Elasticity of production 0 <= Ep <= 1) is the only rational zone of production.",
+      "eh": "अवस्था II (अधिकतम APP जहाँ APP = MPP से अधिकतम TPP जहाँ MPP = 0 तक; 0 <= Ep <= 1) ही उत्पादन का एकमात्र तर्कसंगत क्षेत्र है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "At the exact boundary separating Stage I and Stage II of the classical production function, which mathematical relationship holds between Average Physical Product (APP), Marginal Physical Product (MPP), and Elasticity of Production (Ep)?",
+      "qh": "शास्त्रीय उत्पादन फलन में अवस्था I और अवस्था II को अलग करने वाली ठीक सीमा पर औसत भौतिक उत्पाद (APP), सीमांत भौतिक उत्पाद (MPP) और उत्पादन लोच (Ep) के बीच क्या संबंध होता है?",
+      "oe": [
+        "MPP = 0 and Ep = 0",
+        "MPP = APP and Ep = 1",
+        "MPP > APP and Ep > 1",
+        "MPP < APP and Ep < 0"
+      ],
+      "oh": [
+        "MPP = 0 और Ep = 0",
+        "MPP = APP और Ep = 1",
+        "MPP > APP और Ep > 1",
+        "MPP < APP और Ep < 0"
+      ],
+      "a": 1,
+      "ee": "Stage I ends and Stage II begins where APP is maximum, MPP cuts APP from above (MPP = APP), and Ep = MPP / APP = 1.",
+      "eh": "अवस्था I की समाप्ति और अवस्था II के प्रारंभ बिंदु पर APP अधिकतम होता है, MPP = APP होता है और Ep = MPP/APP = 1 होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The point on the Total Physical Product (TPP) curve where Marginal Physical Product (MPP) reaches its maximum and TPP shifts from increasing at an increasing rate to increasing at a diminishing rate is called the:",
+      "qh": "कुल भौतिक उत्पाद (TPP) वक्र का वह बिंदु जहाँ सीमांत भौतिक उत्पाद (MPP) अधिकतम होता है और TPP बढ़ती दर के बजाय घटती दर से बढ़ना शुरू करता है, क्या कहलाता है?",
+      "oe": [
+        "Point of satiety",
+        "Break-even point",
+        "Point of inflection",
+        "Ridge line point"
+      ],
+      "oh": [
+        "तृप्ति बिंदु",
+        "सम-विच्छेद बिंदु",
+        "नति-परिवर्तन बिंदु",
+        "रिज लाइन बिंदु"
+      ],
+      "a": 2,
+      "ee": "At the Point of Inflection (inside Stage I), TPP changes curvature from concave upward to concave downward and MPP attains its maximum.",
+      "eh": "नति-परिवर्तन बिंदु (अवस्था I के भीतर) पर MPP अधिकतम होता है और TPP की ढाल बढ़ती दर से घटती दर में बदलती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In Factor–Factor (input–input) production economics, a curve representing all possible combinations of two variable inputs (e.g., N and P fertilizers) that yield the exact same level of crop output is called an:",
+      "qh": "कारक-कारक (इनपुट-इनपुट) उत्पादन अर्थशास्त्र में दो परिवर्ती आदानों (जैसे N व P उर्वरक) के उन सभी संयोगों को दर्शाने वाला वक्र जो समान फसल उत्पादन देते हैं, क्या कहलाता है?",
+      "oe": [
+        "Iso-cost line",
+        "Production frontier",
+        "Iso-revenue line",
+        "Isoquant curve"
+      ],
+      "oh": [
+        "सम-लागत रेखा",
+        "उत्पादन संभावना वक्र",
+        "सम-आय रेखा",
+        "सम-उत्पाद वक्र"
+      ],
+      "a": 3,
+      "ee": "An Isoquant (iso-product curve) shows equal output from varying combinations of two inputs; its slope is the Marginal Rate of Technical Substitution (MRTS).",
+      "eh": "सम-उत्पाद वक्र (Isoquant) दो आदानों के विभिन्न संयोगों से प्राप्त समान उत्पादन दर्शाता है; इसकी ढाल MRTS कहलाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "To achieve the least-cost combination of two variable inputs X1 and X2 for a target output level, the isoquant must be tangent to the iso-cost line. What is the exact mathematical condition at this equilibrium?",
+      "qh": "एक निश्चित उत्पादन स्तर के लिए दो परिवर्ती आदानों X1 और X2 के न्यूनतम-लागत संयोग हेतु सम-उत्पाद वक्र सम-लागत रेखा को स्पर्श करता है। इस संतुलन की सटीक गणितीय शर्त क्या है?",
+      "oe": [
+        "MRTS(X1,X2) = PX1 / PX2",
+        "MRTS(X1,X2) = PX2 / PX1",
+        "MRPS(Y1,Y2) = PY1 / PY2",
+        "MVP(X1) = PX1 × PX2"
+      ],
+      "oh": [
+        "MRTS(X1,X2) = PX1 / PX2",
+        "MRTS(X1,X2) = PX2 / PX1",
+        "MRPS(Y1,Y2) = PY1 / PY2",
+        "MVP(X1) = PX1 × PX2"
+      ],
+      "a": 0,
+      "ee": "Least-cost input combination occurs where slope of isoquant equals slope of iso-cost line: ΔX2 / ΔX1 = PX1 / PX2 (i.e., MRTS of X1 for X2 = Price ratio PX1/PX2).",
+      "eh": "न्यूनतम-लागत संयोग पर सम-उत्पाद वक्र की ढाल = सम-लागत रेखा की ढाल होती है: MRTS(X1,X2) = ΔX2/ΔX1 = PX1 / PX2।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In Product–Product (enterprise combination) analysis, the optimum profit-maximizing combination of two competing crops Y1 and Y2 given fixed farm resources is achieved where:",
+      "qh": "उत्पाद-उत्पाद (उद्यम संयोग) विश्लेषण में सीमित कृषि संसाधनों के साथ दो प्रतिस्पर्धी फसलों Y1 और Y2 का अधिकतम-लाभ संयोग किस शर्त पर प्राप्त होता है?",
+      "oe": [
+        "MRPS(Y1,Y2) = PY2 / PY1",
+        "MRPS(Y1,Y2) = PY1 / PY2",
+        "MRTS(X1,X2) = PY1 / PY2",
+        "APP(Y1) = APP(Y2)"
+      ],
+      "oh": [
+        "MRPS(Y1,Y2) = PY2 / PY1",
+        "MRPS(Y1,Y2) = PY1 / PY2",
+        "MRTS(X1,X2) = PY1 / PY2",
+        "APP(Y1) = APP(Y2)"
+      ],
+      "a": 1,
+      "ee": "Optimum enterprise combination occurs where the Production Possibility Curve (PPC) is tangent to the Iso-revenue line: ΔY2 / ΔY1 (MRPS of Y1 for Y2) = PY1 / PY2.",
+      "eh": "सर्वोत्तम उद्यम संयोग वहाँ होता है जहाँ उत्पादन संभावना वक्र सम-आय रेखा को स्पर्श करे: MRPS(Y1,Y2) = ΔY2/ΔY1 = PY1 / PY2।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In a Cobb–Douglas production function Y = a · X1^0.45 · X2^0.35, the sum of production elasticities (b1 + b2) equals 0.80, which directly indicates:",
+      "qh": "कॉब-डगलस उत्पादन फलन Y = a · X1^0.45 · X2^0.35 में उत्पादन लोचों का योग (b1 + b2) = 0.80 है, जो सीधे क्या दर्शाता है?",
+      "oe": [
+        "Increasing returns to scale",
+        "Constant returns to scale",
+        "Decreasing returns to scale",
+        "Negative marginal returns"
+      ],
+      "oh": [
+        "पैमाने के बढ़ते प्रतिफल",
+        "पैमाने के स्थिर प्रतिफल",
+        "पैमाने के घटते प्रतिफल",
+        "ऋणात्मक सीमांत प्रतिफल"
+      ],
+      "a": 2,
+      "ee": "In Cobb–Douglas Y = a·X1^b1·X2^b2, sum of exponents (b1 + b2) represents returns to scale: >1 increasing, =1 constant, <1 decreasing returns to scale.",
+      "eh": "कॉब-डगलस फलन में घातांकों का योग (b1 + b2) पैमाने के प्रतिफल बताता है: >1 बढ़ते, =1 स्थिर और <1 घटते प्रतिफल।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "When two farm enterprises—such as dairy cattle and crop production (where manure boosts crop yield and crop residues feed cattle)—mutually enhance each other's output from given resources, the enterprise relationship is termed:",
+      "qh": "जब दो कृषि उद्यम—जैसे डेयरी पशुपालन और फसल उत्पादन (जहाँ गोबर से फसल बढ़ती है व भूसा पशुओं का चारा बनता है)—एक-दूसरे के उत्पादन को बढ़ाते हैं, तो यह संबंध क्या कहलाता है?",
+      "oe": [
+        "Competitive enterprises",
+        "Supplementary enterprises",
+        "Joint product enterprises",
+        "Complementary enterprises"
+      ],
+      "oh": [
+        "प्रतिस्पर्धी उद्यम",
+        "अनुपूरक उद्यम",
+        "संयुक्त उत्पाद उद्यम",
+        "पूरक उद्यम"
+      ],
+      "a": 3,
+      "ee": "Complementary enterprises show positive MRPS (increasing one increases the other); Supplementary enterprises show zero MRPS (e.g., backyard poultry with crops); Competitive enterprises show negative MRPS.",
+      "eh": "पूरक (Complementary) उद्यमों में एक के बढ़ने से दूसरा भी बढ़ता है (धनात्मक MRPS); अनुपूरक में MRPS शून्य और प्रतिस्पर्धी में ऋणात्मक होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Under the Factor–Product relationship, a rational farmer operating with unlimited capital applies a variable input (like nitrogen fertilizer) up to the exact point where:",
+      "qh": "कारक-उत्पाद संबंध के अंतर्गत असीमित पूंजी वाला एक तर्कसंगत किसान किसी परिवर्ती आदान (जैसे नाइट्रोजन उर्वरक) का उपयोग ठीक किस बिंदु तक करता है?",
+      "oe": [
+        "MVP equals MIC",
+        "APP equals MPP",
+        "MPP equals zero",
+        "TPP is maximum"
+      ],
+      "oh": [
+        "MVP = MIC हो",
+        "APP = MPP हो",
+        "MPP = शून्य हो",
+        "TPP अधिकतम हो"
+      ],
+      "a": 0,
+      "ee": "Profit maximization in Factor–Product occurs where Marginal Value Product (MVP = MPP × Py) equals Marginal Input Cost (MIC = Px), i.e., ΔY/ΔX = Px/Py.",
+      "eh": "कारक-उत्पाद में अधिकतम लाभ वहाँ होता है जहाँ सीमांत मूल्य उत्पाद (MVP = MPP × Py) सीमांत आदान लागत (MIC = Px) के बराबर हो।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Engel's Law of family expenditure, widely tested in agricultural economics, states that as household income increases, the percentage (proportion) of total income spent on food:",
+      "qh": "कृषि अर्थशास्त्र में प्रसिद्ध 'एंजेल का नियम' बताता है कि जैसे-जैसे पारिवारिक आय बढ़ती है, कुल आय में से भोजन पर व्यय होने वाला प्रतिशत (अनुपात):",
+      "oe": [
+        "Increases proportionally",
+        "Decreases progressively",
+        "Remains strictly constant",
+        "First falls then rises"
+      ],
+      "oh": [
+        "आनुपातिक रूप से बढ़ता है",
+        "क्रमशः घटता जाता है",
+        "बिल्कुल स्थिर रहता है",
+        "पहले घटकर फिर बढ़ता है"
+      ],
+      "a": 1,
+      "ee": "Engel's Law (Ernst Engel, 1857): absolute food spending may rise, but the proportion (%) of income spent on food decreases as income rises because food has income elasticity < 1.",
+      "eh": "एंजेल के नियम के अनुसार आय बढ़ने पर भोजन पर कुल खर्च बढ़ सकता है, किंतु कुल आय का प्रतिशत हिस्सा घटता जाता है क्योंकि भोजन की आय लोच < 1 होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "A Giffen good is a rare exception to the Law of Demand whose demand curve slopes upward from left to right. For a commodity to behave as a Giffen good, its negative income effect must:",
+      "qh": "गिफिन वस्तु मांग के नियम का दुर्लभ अपवाद है जिसका मांग वक्र बाएँ से दाएँ ऊपर की ओर उठता है। किसी वस्तु के गिफिन होने के लिए उसका ऋणात्मक आय प्रभाव कैसा होना चाहिए?",
+      "oe": [
+        "Be smaller than substitution",
+        "Equal substitution effect",
+        "Outweigh substitution effect",
+        "Be strictly zero"
+      ],
+      "oh": [
+        "प्रतिस्थापन प्रभाव से कम हो",
+        "प्रतिस्थापन प्रभाव के बराबर हो",
+        "प्रतिस्थापन प्रभाव से अधिक हो",
+        "पूर्णतः शून्य हो"
+      ],
+      "a": 2,
+      "ee": "All Giffen goods are inferior goods, but only those inferior goods whose strong negative income effect outweighs the positive substitution effect have an upward-sloping demand curve.",
+      "eh": "सभी गिफिन वस्तुएँ निम्नस्तरीय होती हैं, परंतु गिफिन तभी कहलाती हैं जब उनका ऋणात्मक आय प्रभाव प्रतिस्थापन प्रभाव से अधिक शक्तिशाली हो।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In Factor–Factor analysis, the locus of all points on successive isoquants where the Marginal Rate of Technical Substitution (MRTS) equals either zero or infinity—bounding the economic region of production—is known as:",
+      "qh": "कारक-कारक विश्लेषण में क्रमिक सम-उत्पाद वक्रों पर उन बिंदुओं को जोड़ने वाली रेखाएँ जहाँ MRTS शून्य या अनंत होता है और जो उत्पादन के आर्थिक क्षेत्र की सीमा तय करती हैं, क्या कहलाती हैं?",
+      "oe": [
+        "Expansion path",
+        "Isoclines",
+        "Iso-cost lines",
+        "Ridge lines"
+      ],
+      "oh": [
+        "विस्तार पथ",
+        "आइसोक्लाइन्स",
+        "सम-लागत रेखाएँ",
+        "रिज लाइन्स"
+      ],
+      "a": 3,
+      "ee": "Ridge lines join points on isoquants where MPP of one input is zero (MRTS = 0 or ∞), enclosing the rational economic region of input substitution; Expansion path connects least-cost points.",
+      "eh": "रिज लाइन्स उन बिंदुओं को जोड़ती हैं जहाँ एक आदान का MPP शून्य (MRTS = 0 या ∞) होता है और आर्थिक क्षेत्र की सीमा बनाती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Wheat grain and wheat straw, or cotton lint and cottonseed, are produced simultaneously in a nearly fixed physical proportion from a single production process. Such products are classified as:",
+      "qh": "गेहूँ का दाना व भूसा, अथवा कपास का रेशा व बिनौला एक ही उत्पादन प्रक्रिया से लगभग निश्चित भौतिक अनुपात में एक साथ उत्पन्न होते हैं। इन्हें क्या कहा जाता है?",
+      "oe": [
+        "Joint products",
+        "Complementary products",
+        "Supplementary products",
+        "Competitive products"
+      ],
+      "oh": [
+        "संयुक्त उत्पाद",
+        "पूरक उत्पाद",
+        "अनुपूरक उत्पाद",
+        "प्रतिस्पर्धी उत्पाद"
+      ],
+      "a": 0,
+      "ee": "Joint products (grain & straw, milk & manure, lint & cottonseed) arise together from the same production process and are treated as a single enterprise in farm planning.",
+      "eh": "संयुक्त उत्पाद (दाना व भूसा, रेशा व बिनौला) एक ही प्रक्रिया से एक साथ उत्पन्न होते हैं और खेत नियोजन में एक ही उद्यम माने जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "When two inputs are perfect substitutes in a farm ration or fertilizer blend (constant MRTS), the shape of the resulting isoquant is a:",
+      "qh": "जब किसी पशु आहार या उर्वरक मिश्रण में दो आदान पूर्ण प्रतिस्थापन (स्थिर MRTS) होते हैं, तो उनसे बनने वाले सम-उत्पाद वक्र (Isoquant) का आकार कैसा होता है?",
+      "oe": [
+        "Convex downward curve",
+        "Downward straight line",
+        "Right-angled L-shape",
+        "Concave to origin"
+      ],
+      "oh": [
+        "मूल की ओर उत्तल वक्र",
+        "नीचे गिरती सीधी रेखा",
+        "समकोण L-आकार",
+        "मूल की ओर अवतल वक्र"
+      ],
+      "a": 1,
+      "ee": "Perfect substitutes have constant MRTS -> straight-line isoquant; Perfect complements (fixed proportion, e.g., 1 tractor + 1 driver) -> L-shaped isoquant; Imperfect substitutes -> convex to origin.",
+      "eh": "पूर्ण प्रतिस्थापन आदानों का सम-उत्पाद वक्र सीधी रेखा, पूर्ण पूरक आदानों का L-आकार और अपूर्ण प्रतिस्थापन का मूल की ओर उत्तल होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In demand analysis, the excess of the maximum price a consumer is willing to pay for a commodity over the actual market price paid is termed 'Consumer's Surplus', a concept formally popularized by:",
+      "qh": "मांग विश्लेषण में उपभोक्ता किसी वस्तु के लिए जो अधिकतम मूल्य देने को तैयार है और जो वास्तविक बाजार मूल्य वह चुकाता है, उसके अंतर को 'उपभोक्ता की बचत' कहते हैं। इसे किसने लोकप्रिय बनाया?",
+      "oe": [
+        "Adam Smith",
+        "David Ricardo",
+        "Alfred Marshall",
+        "Lionel Robbins"
+      ],
+      "oh": [
+        "एडम स्मिथ",
+        "डेविड रिकार्डो",
+        "अल्फ्रेड मार्शल",
+        "लियोनेल रॉबिन्स"
+      ],
+      "a": 2,
+      "ee": "Dupuit originated the idea, and Alfred Marshall formally developed and popularized Consumer's Surplus (= Willingness to pay − Actual price paid) in Principles of Economics (1890).",
+      "eh": "उपभोक्ता की बचत (देने की तत्परता − वास्तविक भुगतान) की अवधारणा को अल्फ्रेड मार्शल ने अपनी पुस्तक 'प्रिंसिपल्स ऑफ इकोनॉमिक्स' (1890) में लोकप्रिय बनाया।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The supply of perishable agricultural commodities (like fresh tomatoes or leafy vegetables) in a local daily mandi—where existing stock cannot be stored or increased on the same day—exhibits:",
+      "qh": "स्थानीय दैनिक मंडी में शीघ्र नष्ट होने वाली कृषि उपज (जैसे ताजा टमाटर या हरी पत्तेदार सब्जियाँ)—जहाँ उसी दिन भंडारण या उत्पादन वृद्धि संभव नहीं—की पूर्ति कैसी होती है?",
+      "oe": [
+        "Perfectly elastic supply",
+        "Relatively elastic supply",
+        "Unitary elastic supply",
+        "Perfectly inelastic supply"
+      ],
+      "oh": [
+        "पूर्णतः लोचदार पूर्ति",
+        "सापेक्षतः लोचदार पूर्ति",
+        "इकाई लोचदार पूर्ति",
+        "पूर्णतः बेलोचदार पूर्ति"
+      ],
+      "a": 3,
+      "ee": "Market-period supply of perishable farm goods is fixed for the day regardless of price changes, yielding a vertical supply curve with Elasticity of Supply Es = 0 (perfectly inelastic).",
+      "eh": "शीघ्र नष्ट होने वाली कृषि वस्तुओं की अल्पकालिक दैनिक पूर्ति स्थिर होती है, जिससे पूर्ति वक्र ऊर्ध्वाधर (Es = 0, पूर्णतः बेलोचदार) होता है।"
+    }
+  ]
+}

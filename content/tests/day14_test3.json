@@ -1,0 +1,536 @@
+{
+  "slug": "day14_test3",
+  "title": "Day 14 · Test 14C: Combined Revision (N27 + N28)",
+  "day": 14,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N27+N28",
+  "duration_seconds": 1500,
+  "contents_summary": "Combined Revision — Soil Biology, Conservation & Plant-Water Relations (25 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "In the two-step autotrophic nitrification pathway in well-aerated soils, the specific obligate chemoautotrophic bacterial genera responsible for NH4+ -> NO2− and NO2− -> NO3− respectively are:",
+      "qh": "सुवातित मृदाओं में द्वि-चरणीय स्वपोषी नाइट्रीकरण पथ में NH4+ -> NO2− और NO2− -> NO3− के लिए क्रमशः कौन से जीवाणु वंश उत्तरदायी हैं?",
+      "oe": [
+        "Nitrosomonas and Nitrobacter",
+        "Nitrobacter and Nitrosomonas",
+        "Pseudomonas and Bacillus",
+        "Azotobacter and Clostridium"
+      ],
+      "oh": [
+        "नाइट्रोसोमोनास और नाइट्रोबैक्टर",
+        "नाइट्रोबैक्टर और नाइट्रोसोमोनास",
+        "स्यूडोमोनास और बैसिलस",
+        "एजोटोबैक्टर और क्लोस्ट्रीडियम"
+      ],
+      "a": 0,
+      "ee": "Nitrosomonas (and Nitrosospira) oxidizes NH4+ to NO2−; Nitrobacter (and Nitrospira) oxidizes NO2− to NO3−. Both require O2 and neutral-to-alkaline pH.",
+      "eh": "नाइट्रोसोमोनास अमोनियम (NH4+) को नाइट्राइट (NO2−) में और नाइट्रोबैक्टर नाइट्राइट (NO2−) को नाइट्रेट (NO3−) में ऑक्सीकृत करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "Under flooded anaerobic paddy conditions, facultative anaerobic bacteria such as Pseudomonas and Paracoccus reduce NO3− to gaseous N2O and N2. This loss pathway is termed:",
+      "qh": "जलमग्न अवायवीय धान खेतों में स्यूडोमोनास और पैराकोकस जैसे जीवाणु NO3− को गैसीय N2O व N2 में अपचयित करते हैं। यह हानि प्रक्रिया क्या कहलाती है?",
+      "oe": [
+        "Ammonification",
+        "Denitrification",
+        "Immobilization",
+        "Volatilization"
+      ],
+      "oh": [
+        "अमोनीकरण",
+        "विनाइट्रीकरण",
+        "स्थिरीकरण",
+        "वाष्पीकरण"
+      ],
+      "a": 1,
+      "ee": "Denitrification is anaerobic nitrate respiration (NO3− -> NO2− -> NO -> N2O -> N2) by Pseudomonas, Bacillus, and Paracoccus in waterlogged soils rich in decomposable C.",
+      "eh": "विनाइट्रीकरण (Denitrification) अवायवीय परिस्थितियों में स्यूडोमोनास व बैसिलस द्वारा नाइट्रेट को गैसीय N2O व N2 में बदलने की प्रक्रिया है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "In legume root nodules, the pink-red oxygen-binding pigment Leghaemoglobin performs which critical physiological function for biological nitrogen fixation?",
+      "qh": "दलहनी फसलों की जड़ ग्रंथियों में गुलाबी-लाल रंग का ऑक्सीजन-बंधक वर्णक लेगहीमोग्लोबिन जैविक नाइट्रोजन स्थिरीकरण हेतु कौन सा महत्वपूर्ण कार्य करता है?",
+      "oe": [
+        "Supplies direct ATP to bacteroids",
+        "Transports NO3− into root xylem",
+        "Protects nitrogenase from free O2",
+        "Converts NH3 directly into urea"
+      ],
+      "oh": [
+        "बैक्टीरॉइड्स को सीधा ATP देता है",
+        "जड़ जाइलम में NO3− का परिवहन करता है",
+        "नाइट्रोजिनेस को मुक्त O2 से बचाता है",
+        "NH3 को सीधे यूरिया में बदलता है"
+      ],
+      "a": 2,
+      "ee": "Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer, keeping free O2 ultra-low while delivering O2 for respiration.",
+      "eh": "नाइट्रोजिनेस (Mo–Fe एंजाइम) मुक्त ऑक्सीजन से निष्क्रिय हो जाता है; लेगहीमोग्लोबिन ऑक्सीजन स्कैवेंजर बनकर इसकी रक्षा करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "How many molecules of ATP are theoretically consumed by the nitrogenase enzyme complex to reduce ONE molecule of atmospheric N2 into two molecules of NH3 (including obligate H2 evolution)?",
+      "qh": "वायुमंडलीय N2 के एक अणु को NH3 के दो अणुओं में अपचयित करने हेतु नाइट्रोजिनेस एंजाइम संकुल द्वारा सैद्धांतिक रूप से कितने ATP अणु खर्च होते हैं?",
+      "oe": [
+        "8 ATP molecules",
+        "12 ATP molecules",
+        "24 ATP molecules",
+        "16 ATP molecules"
+      ],
+      "oh": [
+        "8 ATP अणु",
+        "12 ATP अणु",
+        "24 ATP अणु",
+        "16 ATP अणु"
+      ],
+      "a": 3,
+      "ee": "Balanced nitrogenase equation: N2 + 8H+ + 8e− + 16 ATP -> 2NH3 + H2 + 16 ADP + 16 Pi. Thus 16 ATP (8 ATP per NH3) are required.",
+      "eh": "समीकरण: N2 + 8H+ + 8e− + 16 ATP -> 2NH3 + H2 + 16 ADP + 16 Pi; अतः एक N2 अणु के स्थिरीकरण में 16 ATP लगते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "Which stage of water erosion removes a thin, almost uniform layer of nutrient-rich topsoil across an entire sloping field and is often termed 'the death of farmers' because it goes unnoticed?",
+      "qh": "जल अपरदन की कौन सी अवस्था ढलान वाले खेत से पोषक तत्वों से भरपूर ऊपरी मृदा की एकसमान पतली परत हटाती है और अनदेखी रहने के कारण 'किसानों की मृत्यु' कहलाती है?",
+      "oe": [
+        "Sheet erosion",
+        "Splash erosion",
+        "Rill erosion",
+        "Gully erosion"
+      ],
+      "oh": [
+        "परत (शीट) अपरदन",
+        "बूँद (स्प्लैश) अपरदन",
+        "क्षुद्रसरिता (रिल) अपरदन",
+        "अवनालिका (गली) अपरदन"
+      ],
+      "a": 0,
+      "ee": "Sheet erosion silently strips the fertile A-horizon uniformly without visible channels; rill erosion forms small tillage-erasable channels, while gully erosion forms deep permanent ravines.",
+      "eh": "परत अपरदन (Sheet erosion) बिना स्पष्ट नाली बनाए उपजाऊ ऊपरी मृदा को समान रूप से बहा ले जाता है, जिसे 'किसानों की मृत्यु' कहा जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "In the Universal Soil Loss Equation (USLE: A = R × K × L × S × C × P) developed by Wischmeier and Smith, the factor 'K' specifically denotes:",
+      "qh": "विश्मायर और स्मिथ के सार्वभौमिक मृदा हानि समीकरण (USLE: A = R × K × L × S × C × P) में कारक 'K' विशेष रूप से किसे दर्शाता है?",
+      "oe": [
+        "Rainfall erosivity index",
+        "Soil erodibility factor",
+        "Crop management factor",
+        "Conservation practice factor"
+      ],
+      "oh": [
+        "वर्षा अपरदनशीलता सूचकांक",
+        "मृदा अपरदनीयता कारक",
+        "फसल प्रबंधन कारक",
+        "संरक्षण अभ्यास कारक"
+      ],
+      "a": 1,
+      "ee": "USLE factors: A = annual soil loss, R = rainfall erosivity, K = soil erodibility, LS = slope length & steepness, C = crop/cover management, P = support/conservation practice.",
+      "eh": "USLE में R = वर्षा अपरदनशीलता, K = मृदा अपरदनीयता, LS = ढलान लंबाई/तीव्रता, C = फसल प्रबंधन तथा P = संरक्षण अभ्यास कारक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "In wind erosion mechanics, which particle transport process accounts for the largest share (50–75%) of total soil movement via short bouncing hops of 0.1–0.5 mm sand grains?",
+      "qh": "वायु अपरदन यांत्रिकी में, कौन सी कण परिवहन प्रक्रिया 0.1–0.5 मिमी रेत कणों की छोटी उछालों द्वारा कुल मृदा संचलन का सर्वाधिक (50–75%) भाग वहन करती है?",
+      "oe": [
+        "Suspension movement",
+        "Surface creep movement",
+        "Saltation movement",
+        "Sheet runoff movement"
+      ],
+      "oh": [
+        "निलंबन (सस्पेंशन) संचलन",
+        "सतही विसर्पण (क्रीप)",
+        "उच्छलन (साल्टेशन) संचलन",
+        "परत अपवाह संचलन"
+      ],
+      "a": 2,
+      "ee": "Wind erosion modes: Saltation (0.1–0.5 mm, 50–75% of loss, triggers both suspension and creep), Surface creep (>0.5 mm, 5–25%), Suspension (<0.1 mm, 3–40%).",
+      "eh": "वायु अपरदन में साल्टेशन (0.1–0.5 मिमी कणों की उछाल) से 50–75% मृदा हानि होती है; सतही विसर्पण (>0.5 मिमी) से 5–25% व निलंबन (<0.1 मिमी) से 3–40% होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "Which mechanical soil conservation measure is specifically recommended on steep hill slopes (16% to 33%) to convert long slopes into a series of level cultivation steps?",
+      "qh": "तीव्र पहाड़ी ढलानों (16% से 33%) पर लंबे ढाल को समतल खेती योग्य सीढ़ियों की श्रृंखला में बदलने हेतु कौन सा यांत्रिक मृदा संरक्षण उपाय अनुशंसित है?",
+      "oe": [
+        "Contour bunding",
+        "Graded bunding",
+        "Broad-bed furrow",
+        "Bench terracing"
+      ],
+      "oh": [
+        "समोच्च मेड़बंदी",
+        "श्रेणीबद्ध मेड़बंदी",
+        "चौड़ी क्यारी-नाली विधि",
+        "सीढ़ीदार वेदिका निर्माण"
+      ],
+      "a": 3,
+      "ee": "Bench terracing is used on steep slopes (16–33%); contour bunding is suited to <6% slope in low-rainfall (<600 mm) permeable soils; graded bunding is for 600–1000 mm rainfall.",
+      "eh": "बेंच टेरेसिंग 16–33% तीव्र ढाल पर अपनाई जाती है; समोच्च मेड़बंदी <6% ढाल व <600 मिमी वर्षा वाले क्षेत्रों हेतु उपयुक्त है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "The characteristic earthy smell ('petrichor') noticed immediately after the first monsoon shower on dry soil is produced by geosmin secreted by which group of soil microbes?",
+      "qh": "सूखी मिट्टी पर मानसून की पहली बारिश के तुरंत बाद आने वाली सोंधी खुशबू (जियोस्मिन) मृदा सूक्ष्मजीवों के किस समूह द्वारा उत्पन्न होती है?",
+      "oe": [
+        "Filamentous actinomycetes",
+        "Nitrogen-fixing rhizobia",
+        "Arbuscular mycorrhizal fungi",
+        "Nitrifying archaea"
+      ],
+      "oh": [
+        "तंतुमय एक्टिनोमाइसीट्स",
+        "नाइट्रोजन-स्थिरीकरण राइजोबिया",
+        "आर्बस्कुलर माइकोराइजल कवक",
+        "नाइट्रीकरण आर्किया"
+      ],
+      "a": 0,
+      "ee": "Actinomycetes (especially Streptomyces species) produce geosmin; they are transitional filamentous bacteria thriving in neutral-to-alkaline, well-aerated, dry/warm soils.",
+      "eh": "एक्टिनोमाइसीट्स (विशेषकर स्ट्रेप्टोमाइसीज) जियोस्मिन उत्पन्न करते हैं, जिससे पहली बारिश के बाद मिट्टी की सोंधी खुशबू आती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "Among the major soil microbial groups, which group has the highest total biomass per hectare in arable soils and dominates organic matter decomposition under acidic conditions (pH < 5.5)?",
+      "qh": "प्रमुख मृदा सूक्ष्मजीव समूहों में से किस समूह का प्रति हेक्टेयर कुल जैवभार सर्वाधिक होता है और अम्लीय मृदाओं (pH < 5.5) में अपघटन पर वर्चस्व रहता है?",
+      "oe": [
+        "Bacteria",
+        "Fungi",
+        "Actinomycetes",
+        "Protozoa"
+      ],
+      "oh": [
+        "जीवाणु (बैक्टीरिया)",
+        "कवक (फंजाई)",
+        "एक्टिनोमाइसीट्स",
+        "प्रोटोजोआ"
+      ],
+      "a": 1,
+      "ee": "Bacteria are highest in population numbers, whereas Fungi have the highest total biomass (especially in forest/acidic soils pH < 5.5) and degrade recalcitrant lignin/cellulose.",
+      "eh": "संख्या में जीवाणु सर्वाधिक होते हैं, परंतु कुल जैवभार (Biomass) में कवक सर्वाधिक होते हैं और अम्लीय मृदाओं (pH < 5.5) में अपघटन में प्रमुख भूमिका निभाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "In the biological mineralization of organic nitrogen, the initial conversion of proteins and amino acids into NH4+ by diverse heterotrophic microbes is termed:",
+      "qh": "जैविक नाइट्रोजन के खनिजीकरण में, विविध परपोषी सूक्ष्मजीवों द्वारा प्रोटीन व अमीनो अम्लों का NH4+ में प्रारंभिक रूपांतरण क्या कहलाता है?",
+      "oe": [
+        "Nitrification",
+        "Denitrification",
+        "Ammonification",
+        "Volatilization"
+      ],
+      "oh": [
+        "नाइट्रीकरण",
+        "विनाइट्रीकरण",
+        "अमोनीकरण",
+        "वाष्पीकरण"
+      ],
+      "a": 2,
+      "ee": "Mineralization proceeds as Aminization (proteins -> amino acids) -> Ammonification (amino acids -> NH4+ by heterotrophs) -> Nitrification (NH4+ -> NO3− by autotrophs).",
+      "eh": "खनिजीकरण में पहले एमिनीकरण (प्रोटीन -> अमीनो अम्ल) और फिर अमोनीकरण (अमीनो अम्ल -> NH4+) होता है, जिसे विविध परपोषी सूक्ष्मजीव करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "Which free-living soil bacterium fixes atmospheric N2 strictly under ANAEROBIC conditions, unlike the aerobic free-living Azotobacter?",
+      "qh": "वायवीय मुक्त-जीवी एजोटोबैक्टर के विपरीत, कौन सा मुक्त-जीवी मृदा जीवाणु पूर्णतः अवायवीय परिस्थितियों में वायुमंडलीय N2 स्थिर करता है?",
+      "oe": [
+        "Rhizobium meliloti",
+        "Beijerinckia indica",
+        "Derxia gummosa",
+        "Clostridium pasteurianum"
+      ],
+      "oh": [
+        "राइजोबियम मेलिलोटी",
+        "बेइजरिंकिया इंडिका",
+        "डर्क्सिया गमोसा",
+        "क्लोस्ट्रीडियम पाश्चुरियानम"
+      ],
+      "a": 3,
+      "ee": "Clostridium pasteurianum is an obligate anaerobic free-living N-fixer; Azotobacter (neutral/alkaline) and Beijerinckia (acidic soils) are aerobic free-living N-fixers.",
+      "eh": "क्लोस्ट्रीडियम पाश्चुरियानम अवायवीय मुक्त-जीवी नाइट्रोजन स्थिरीकरणकर्ता है, जबकि एजोटोबैक्टर व बेइजरिंकिया वायवीय मुक्त-जीवी हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "A plant cell has an osmotic (solute) potential Ψs = −1.4 MPa and a turgor (pressure) potential Ψp = +0.6 MPa. What is its net Water Potential (Ψw), and in which direction will water flow if placed in a solution of Ψw = −0.5 MPa?",
+      "qh": "एक पादप कोशिका का परासरण विभव Ψs = −1.4 MPa और स्फीति विभव Ψp = +0.6 MPa है। इसका शुद्ध जल विभव (Ψw) क्या होगा, और Ψw = −0.5 MPa वाले विलयन में रखने पर जल किस दिशा में जाएगा?",
+      "oe": [
+        "−0.8 MPa; water enters cell",
+        "−0.8 MPa; water exits cell",
+        "−2.0 MPa; water exits cell",
+        "+0.8 MPa; water enters cell"
+      ],
+      "oh": [
+        "−0.8 MPa; जल कोशिका में घुसेगा",
+        "−0.8 MPa; जल कोशिका से निकलेगा",
+        "−2.0 MPa; जल कोशिका से निकलेगा",
+        "+0.8 MPa; जल कोशिका में घुसेगा"
+      ],
+      "a": 0,
+      "ee": "Ψw = Ψs + Ψp = −1.4 + 0.6 = −0.8 MPa. Water moves from higher Ψw (−0.5 MPa solution) to lower Ψw (−0.8 MPa cell), so water enters the cell (endosmosis).",
+      "eh": "Ψw = Ψs + Ψp = −1.4 + 0.6 = −0.8 MPa। जल उच्च जल विभव (−0.5 MPa) से निम्न जल विभव (−0.8 MPa) की ओर, अर्थात् कोशिका के भीतर प्रवेश करेगा।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "At incipient plasmolysis—the exact moment when the protoplast just begins to pull away from the cell wall—the turgor pressure (Ψp) of the plant cell equals:",
+      "qh": "प्रारंभिक जीवद्रव्यकुंचन (Incipient Plasmolysis) के ठीक उस क्षण जब जीवद्रव्य कोशिका भित्ति से अलग होना शुरू करता है, कोशिका का स्फीति दाब (Ψp) कितना होता है?",
+      "oe": [
+        "Equal to −Ψs (Ψw = 0)",
+        "Zero (Ψw = Ψs)",
+        "Maximum positive value",
+        "Half of osmotic potential"
+      ],
+      "oh": [
+        "−Ψs के बराबर (Ψw = 0)",
+        "शून्य (Ψw = Ψs)",
+        "अधिकतम धनात्मक मान",
+        "परासरण विभव का आधा"
+      ],
+      "a": 1,
+      "ee": "At incipient plasmolysis (flaccid state), Ψp = 0, so Ψw = Ψs. At full turgidity, Ψp = −Ψs and Ψw = 0.",
+      "eh": "प्रारंभिक जीवद्रव्यकुंचन (श्लथ अवस्था) में Ψp = 0 होता है, अतः Ψw = Ψs; पूर्ण स्फीति अवस्था में Ψw = 0 होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "In radial water movement across the root cortex from epidermis to xylem, water moving via the non-living cell walls and intercellular spaces (Apoplast pathway) is strictly blocked at the endodermis by:",
+      "qh": "जड़ के वल्कुट से जाइलम तक जल के अरीय संचलन में, निर्जीव कोशिका भित्तियों (एपोप्लास्ट पथ) से जाने वाला जल अंतस्त्वचा (एंडोडर्मिस) पर किसके द्वारा रुक जाता है?",
+      "oe": [
+        "Cuticular epidermal wax",
+        "Lignified xylem vessels",
+        "Suberized Casparian strips",
+        "Pectin middle lamellae"
+      ],
+      "oh": [
+        "क्यूटिकल बाह्यत्वचा मोम द्वारा",
+        "लिग्निनयुक्त जाइलम वाहिकाओं द्वारा",
+        "सुबेरिनयुक्त कैस्पेरियन पट्टियों द्वारा",
+        "पेक्टिन मध्य पटलिका द्वारा"
+      ],
+      "a": 2,
+      "ee": "The hydrophobic suberin Casparian strip in endodermal radial/transverse walls blocks apoplastic flow, forcing water and solutes to cross the selectively permeable plasma membrane (symplast).",
+      "eh": "अंतस्त्वचा की सुबेरिनयुक्त कैस्पेरियन पट्टियाँ एपोप्लास्ट मार्ग को अवरुद्ध कर जल व आयनों को कोशिका झिल्ली (सिम्प्लास्ट पथ) से होकर गुजरने को बाध्य करती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "The universally accepted Cohesion–Tension–Transpiration Pull theory explaining the ascent of sap in tall trees (>100 m) was proposed by:",
+      "qh": "ऊँचे वृक्षों (>100 मी.) में रसारोहण (Ascent of Sap) की व्याख्या करने वाला सर्वमान्य ससंजन-तनाव-वाष्पोत्सर्जन खिंचाव सिद्धांत किसने प्रतिपादित किया था?",
+      "oe": [
+        "J.C. Bose (1923)",
+        "Stephen Hales (1727)",
+        "Ernst Munch (1930)",
+        "Dixon and Joly (1894)"
+      ],
+      "oh": [
+        "जे.सी. बोस (1923)",
+        "स्टीफन हेल्स (1727)",
+        "अर्न्स्ट मुंच (1930)",
+        "डिक्सन और जोली (1894)"
+      ],
+      "a": 3,
+      "ee": "Dixon and Joly (1894) proposed the Cohesion-Tension theory based on H-bonding cohesion of water, adhesion to xylem walls, and negative transpirational pull; Munch gave Pressure Flow (phloem).",
+      "eh": "डिक्सन और जोली (1894) ने ससंजन-तनाव सिद्धांत दिया, जबकि मुंच (1930) ने फ्लोएम स्थानांतरण का दाब प्रवाह सिद्धांत दिया।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "According to Levitt's (1974) Active K+–Malate Ion Transport Theory, stomatal opening during daylight is driven directly by:",
+      "qh": "लेविट (1974) के सक्रिय K+–मैलेट आयन परिवहन सिद्धांत के अनुसार, दिन के समय रंध्रों का खुलना सीधे किसके द्वारा संचालित होता है?",
+      "oe": [
+        "K+ influx into guard cells",
+        "K+ efflux from guard cells",
+        "Starch synthesis in guard cells",
+        "Abscisic acid accumulation"
+      ],
+      "oh": [
+        "द्वार कोशिकाओं में K+ का अंतर्वाह",
+        "द्वार कोशिकाओं से K+ का बहिर्वाह",
+        "द्वार कोशिकाओं में स्टार्च संश्लेषण",
+        "एब्सिसिक अम्ल का संचयन"
+      ],
+      "a": 0,
+      "ee": "Blue light activates H+-ATPase proton pumps in guard cell membranes, driving active K+ uptake balanced by malate²⁻/Cl−, which lowers Ψs, draws water in, and increases turgor to open stomata.",
+      "eh": "प्रकाश में प्रोटॉन पंप सक्रिय होने से द्वार कोशिकाओं में K+ (तथा मैलेट/Cl−) प्रवेश करते हैं, जिससे परासरण विभव घटता है और स्फीति बढ़कर रंध्र खुलते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "Which plant hormone acts as the primary root-to-shoot drought stress signal that triggers rapid stomatal closure by inducing K+ efflux from guard cells?",
+      "qh": "कौन सा पादप हार्मोन सूखे के तनाव में जड़ से प्ररोह तक प्राथमिक संकेत का कार्य करता है और द्वार कोशिकाओं से K+ बहिर्वाह कर रंध्र बंद करता है?",
+      "oe": [
+        "Gibberellic acid (GA3)",
+        "Abscisic acid (ABA)",
+        "Indole acetic acid (IAA)",
+        "Cytokinin (Zeatin)"
+      ],
+      "oh": [
+        "जिबरेलिक अम्ल (GA3)",
+        "एब्सिसिक अम्ल (ABA)",
+        "इंडोल एसिटिक अम्ल (IAA)",
+        "साइटोकाइनिन (जिएटिन)"
+      ],
+      "a": 1,
+      "ee": "Abscisic acid (ABA, the stress hormone) opens Ca2+ and anion channels in guard cells, depolarizing the membrane and causing K+ efflux, loss of turgor, and stomatal closure.",
+      "eh": "एब्सिसिक अम्ल (ABA) सूखे की स्थिति में द्वार कोशिकाओं से K+ बाहर निकालकर स्फीति घटाता है और रंध्रों को तुरंत बंद कर देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "In dryland agriculture, Kaolin (5% spray) reduces transpirational water loss from crop canopies specifically by acting as which class of antitranspirant?",
+      "qh": "शुष्क कृषि में केओलिन (5% छिड़काव) फसल वितान से वाष्पोत्सर्जन जल हानि को किस श्रेणी के वाष्पोत्सर्जन-रोधी (Antitranspirant) के रूप में कम करता है?",
+      "oe": [
+        "Stomatal closing type",
+        "Film-forming type",
+        "Reflectant type",
+        "Growth retardant type"
+      ],
+      "oh": [
+        "रंध्र बंद करने वाला प्रकार",
+        "परत (फिल्म) बनाने वाला प्रकार",
+        "परावर्तक (रिफ्लेक्टेंट) प्रकार",
+        "वृद्धि मंदक प्रकार"
+      ],
+      "a": 2,
+      "ee": "Antitranspirant classes: Reflectant = Kaolin, Lime water (reflects solar radiation, lowers leaf temp); Stomatal closing = PMA, Atrazine, ABA; Film-forming = Mobileaf, Silicone, Wax; Growth retardant = Cycocel (CCC).",
+      "eh": "केओलिन (5%) परावर्तक वाष्पोत्सर्जन-रोधी है जो सौर विकिरण को परावर्तित कर पत्ती का तापमान घटाता है; PMA रंध्र-रोधक व मोबिलीफ परत-निर्माता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "Guttation—the exudation of liquid water droplets containing dissolved salts and sugars along leaf margins in cool humid mornings—occurs through specialized structures called:",
+      "qh": "ठंडी आर्द्र सुबह में पत्तियों के किनारों से घुले लवण व शर्करा युक्त द्रव जल की बूँदों का स्राव (बिंदुस्राव / Guttation) किन विशिष्ट संरचनाओं से होता है?",
+      "oe": [
+        "Stomata",
+        "Trichomes",
+        "Lenticels",
+        "Hydathodes"
+      ],
+      "oh": [
+        "रंध्र (स्टोमेटा)",
+        "रोम (ट्राइकोम्स)",
+        "वातरंध्र (लेंटिसेल्स)",
+        "जल-रंध्र (हाइडैथोड्स)"
+      ],
+      "a": 3,
+      "ee": "Guttation occurs through permanently open hydathodes (water stomata) backed by loose epithem tissue and is driven by positive root pressure when transpiration is minimal.",
+      "eh": "बिंदुस्राव स्थायी रूप से खुले जल-रंध्रों (हाइडैथोड्स) द्वारा होता है और यह धनात्मक मूल दाब (Root Pressure) के कारण होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "Which laboratory instrument is specifically designed to measure the rate of water uptake (and indirectly transpiration rate) of a cut leafy shoot?",
+      "qh": "कटी हुई पत्तीदार टहनी द्वारा जल अवशोषण की दर (तथा अप्रत्यक्ष रूप से वाष्पोत्सर्जन दर) मापने हेतु विशेष रूप से कौन सा उपकरण प्रयुक्त होता है?",
+      "oe": [
+        "Ganong's potometer",
+        "Porometer",
+        "Tensiometer",
+        "Psychrometer"
+      ],
+      "oh": [
+        "गैनॉन्ग पोटोमीटर",
+        "पोरोमीटर",
+        "टेंशियोमीटर",
+        "साइक्रोमीटर"
+      ],
+      "a": 0,
+      "ee": "Ganong's / Farmer's potometer measures water uptake rate (indirect transpiration); Porometer measures stomatal conductance/aperture; Lysimeter measures field evapotranspiration.",
+      "eh": "गैनॉन्ग पोटोमीटर जल अवशोषण/वाष्पोत्सर्जन दर मापता है, पोरोमीटर रंध्र चौड़ाई व लाइसिमीटर खेत में वाष्पीकरण-वाष्पोत्सर्जन (ET) मापता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "Under normal daytime transpiring conditions, more than 95% of total water absorbed by field crops enters the root via which mechanism?",
+      "qh": "दिन के सामान्य वाष्पोत्सर्जन के समय, प्रक्षेत्र फसलों द्वारा अवशोषित कुल जल का 95% से अधिक भाग जड़ों में किस तंत्र द्वारा प्रवेश करता है?",
+      "oe": [
+        "Active osmotic absorption",
+        "Passive transpirational pull",
+        "Active non-osmotic pumping",
+        "Direct cuticular imbibition"
+      ],
+      "oh": [
+        "सक्रिय परासरणी अवशोषण",
+        "निष्क्रिय वाष्पोत्सर्जन खिंचाव",
+        "सक्रिय गैर-परासरणी पंपन",
+        "प्रत्यक्ष क्यूटिकल अंतःशोषण"
+      ],
+      "a": 1,
+      "ee": "Passive absorption (>95–98%) is driven by negative tension generated in leaves by transpiration and requires no direct root ATP; active absorption (~2–4%) relies on root pressure at night.",
+      "eh": "निष्क्रिय अवशोषण (>95%) पत्तियों में वाष्पोत्सर्जन से उत्पन्न ऋणात्मक तनाव द्वारा होता है; सक्रिय अवशोषण (2–4%) रात में मूल दाब से होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "The 'Transpiration Ratio' (water requirement per unit dry matter) is typically lowest in CAM plants (50–100), intermediate in C4 plants (250–350), and highest in C3 plants (500–800) because:",
+      "qh": "वाष्पोत्सर्जन अनुपात CAM पौधों (50–100) में सबसे कम, C4 (250–350) में मध्यम और C3 (500–800) में सर्वाधिक क्यों होता है?",
+      "oe": [
+        "C3 plants lack leaf cuticles",
+        "CAM plants lack root xylem",
+        "C4/CAM fix CO2 with less H2O loss",
+        "C4 plants transpire only at night"
+      ],
+      "oh": [
+        "C3 पौधों में क्यूटिकल नहीं होता",
+        "CAM पौधों में जड़ जाइलम नहीं होता",
+        "C4/CAM कम जल हानि में CO2 स्थिर करते हैं",
+        "C4 पौधे केवल रात में वाष्पोत्सर्जन करते हैं"
+      ],
+      "a": 2,
+      "ee": "C4 (PEP carboxylase + Kranz CO2 concentration) and CAM (nocturnal stomatal opening) achieve much higher Water Use Efficiency (WUE), needing far less water per gram of dry matter produced.",
+      "eh": "C4 व CAM पौधों में PEP कार्बोक्सिलेस व जल-संरक्षी रंध्र तंत्र के कारण प्रति ग्राम शुष्क पदार्थ निर्माण में बहुत कम जल व्यय होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "In classical plant-water terminology, the Diffusion Pressure Deficit (DPD) of a cell is numerically equal to which expression?",
+      "qh": "पारंपरिक पादप-जल शब्दावली में, किसी कोशिका का विसरण दाब न्यूनता (DPD) संख्यात्मक रूप से किस व्यंजक के बराबर होता है?",
+      "oe": [
+        "OP + TP",
+        "OP × TP",
+        "TP − OP",
+        "OP − TP"
+      ],
+      "oh": [
+        "OP + TP",
+        "OP × TP",
+        "TP − OP",
+        "OP − TP"
+      ],
+      "a": 3,
+      "ee": "DPD = OP − TP (or OP − WP). In modern thermodynamics, DPD corresponds to −Ψw, OP corresponds to −Ψs, and TP corresponds to +Ψp.",
+      "eh": "DPD = OP − TP (परासरण दाब − स्फीति दाब); आधुनिक जल विभव शब्दावली में DPD, −Ψw के समतुल्य होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N27_N28",
+      "qe": "Which physiological phenomenon accounts for the tremendous swelling pressure developed by dry seeds (e.g., pea/gram) when soaked in water prior to germination?",
+      "qh": "अंकुरण से पूर्व सूखे बीजों (जैसे मटर/चना) को जल में भिगोने पर उत्पन्न होने वाला अत्यधिक स्फीति दाब किस दैहिक घटना के कारण होता है?",
+      "oe": [
+        "Imbibition",
+        "Endosmosis",
+        "Guttation",
+        "Plasmolysis"
+      ],
+      "oh": [
+        "अंतःशोषण",
+        "अंतःपरासरण",
+        "बिंदुस्राव",
+        "जीवद्रव्यकुंचन"
+      ],
+      "a": 0,
+      "ee": "Imbibition is adsorption of water by hydrophilic colloidal macromolecules (proteins > pectin > starch > cellulose) without forming a solution, generating huge matric potential (Ψm) pressure.",
+      "eh": "अंतःशोषण (Imbibition) बीज के जलस्नेही कोलाइड्स (प्रोटीन > पेक्टिन > स्टार्च) द्वारा जल का अधिशोषण है, जो अत्यधिक दाब उत्पन्न करता है।"
+    }
+  ]
+}

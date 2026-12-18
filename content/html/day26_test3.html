@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 26 · Test 26C: Combined Revision — Agricultural Finance, WTO & Agri-Policy | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 26 · Test 26C: Combined Revision — Agricultural Finance, WTO & Agri-Policy", "nA": 25, "nB": 0, "dur": 1500, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "In institutional agricultural credit appraisal, banks evaluate loan proposals using the classical '3 Rs of Credit'. Which set accurately represents the 3 Rs?", "qh": "संस्थागत कृषि ऋण मूल्यांकन में बैंक ऋण प्रस्तावों की जांच हेतु शास्त्रीय 'ऋण के 3 R' (3 Rs of Credit) का उपयोग करते हैं। कौन सा समूह इन 3 R को सही दर्शाता है?", "oe": ["Returns, Repayment, Risk-bearing", "Rate, Revenue, Reserve", "Resource, Recovery, Ratio", "Return, Renewal, Rebate"], "oh": ["प्रतिफल, पुनर्भुगतान, जोखिम-क्षमता", "दर, राजस्व, आरक्षित निधि", "संसाधन, वसूली, अनुपात", "प्रतिफल, नवीनीकरण, छूट"], "a": 0, "ee": "The 3 Rs of Credit (economic feasibility tests) are: Returns from the investment, Repayment capacity, and Risk-bearing ability.", "eh": "ऋण के 3 R हैं: निवेश से प्रतिफल (Returns), पुनर्भुगतान क्षमता (Repayment capacity) और जोखिम वहन क्षमता (Risk-bearing ability)।"}, {"s": "A", "qe": "Alongside the 3 Rs, rural lenders screen borrowers' creditworthiness through the '5 Cs of Credit'. Which of the following is NOT one of the traditional 5 Cs?", "qh": "3 R के साथ-साथ ग्रामीण ऋणदाता उधारकर्ता की साख जांचने हेतु 'ऋण के 5 C' (5 Cs of Credit) का प्रयोग करते हैं। निम्नलिखित में से कौन पारंपरिक 5 C में शामिल नहीं है?", "oe": ["Character", "Consumption", "Collateral", "Capacity"], "oh": ["चरित्र (Character)", "उपभोग (Consumption)", "संपार्श्विक (Collateral)", "क्षमता (Capacity)"], "a": 1, "ee": "The 5 Cs of Credit are Character, Capacity, Capital, Condition, and Collateral (sometimes expanded to 7 Cs adding Commonsense and Coverage/Confidence).", "eh": "ऋण के 5 C हैं: चरित्र (Character), क्षमता (Capacity), पूंजी (Capital), परिस्थिति (Condition) और संपार्श्विक/जमानत (Collateral)।"}, {"s": "A", "qe": "The National Bank for Agriculture and Rural Development (NABARD) was established on 12 July 1982 by merging ACD/RPCC of RBI and ARDC, based on the recommendation of which committee?", "qh": "राष्ट्रीय कृषि और ग्रामीण विकास बैंक (NABARD) की स्थापना 12 जुलाई 1982 को किस समिति की सिफारिश पर की गई थी?", "oe": ["Narasimham Committee", "R.V. Gupta Committee", "B. Sivaraman Committee", "Vaidyanathan Committee"], "oh": ["नरसिंहम समिति", "आर.वी. गुप्ता समिति", "बी. शिवरामन समिति", "वैद्यनाथन समिति"], "a": 2, "ee": "NABARD (HQ Mumbai) was set up on 12 July 1982 via the NABARD Act 1981 on the recommendation of the B. Sivaraman Committee (CRAFICARD, 1979). Narasimham Committee recommended RRBs.", "eh": "नाबार्ड की स्थापना बी. शिवरामन समिति (CRAFICARD) की सिफारिश पर 12 जुलाई 1982 को हुई; नरसिंहम समिति ने क्षेत्रीय ग्रामीण बैंकों (RRB) की सिफारिश की थी।"}, {"s": "A", "qe": "Regional Rural Banks (RRBs) were first established on 2 October 1975 (starting with Prathama Bank at Moradabad, UP) with share capital jointly subscribed by Central Government, Sponsor Bank, and State Government in the ratio of:", "qh": "क्षेत्रीय ग्रामीण बैंकों (RRBs) की स्थापना 2 अक्टूबर 1975 को (प्रथम बैंक: प्रथमा बैंक, मुरादाबाद) हुई। इनकी अंश पूंजी में केंद्र सरकार, प्रायोजक बैंक और राज्य सरकार का योगदान अनुपात क्या है?", "oe": ["40 : 40 : 20", "50 : 25 : 25", "60 : 25 : 15", "50 : 35 : 15"], "oh": ["40 : 40 : 20", "50 : 25 : 25", "60 : 25 : 15", "50 : 35 : 15"], "a": 3, "ee": "RRB equity shareholding ratio is strictly 50% Central Government : 35% Sponsor Bank : 15% State Government (under the RRB Act, 1976).", "eh": "क्षेत्रीय ग्रामीण बैंकों की पूंजी संरचना 50% केंद्र सरकार : 35% प्रायोजक बैंक : 15% राज्य सरकार के अनुपात में होती है।"}, {"s": "A", "qe": "Under the three-tier Short-Term Cooperative Credit Structure (STCCS) in India, which institution operates directly at the village level to disburse crop loans to farmer-members?", "qh": "भारत की त्रि-स्तरीय अल्पकालिक सहकारी ऋण संरचना (STCCS) के अंतर्गत कौन सी संस्था सीधे ग्राम स्तर पर कार्य करते हुए किसान-सदस्यों को फसल ऋण वितरित करती है?", "oe": ["Primary Credit Society", "District Central Bank", "State Cooperative Bank", "Land Development Bank"], "oh": ["प्राथमिक कृषि ऋण समिति", "जिला केंद्रीय सहकारी बैंक", "राज्य सहकारी बैंक", "भूमि विकास बैंक"], "a": 0, "ee": "Short-term 3-tier cooperative credit: PACS (village level) -> DCCB (district level) -> SCB (state level). Long-term cooperative credit is handled by SCARDB/PCARDB (Land Development Banks).", "eh": "अल्पकालिक 3-स्तरीय सहकारी ढांचा: ग्राम स्तर पर PACS -> जिला स्तर पर DCCB -> राज्य स्तर पर SCB।"}, {"s": "A", "qe": "Under the Pradhan Mantri Fasal Bima Yojana (PMFBY, launched Kharif 2016), what are the uniform maximum farmer premium rates payable for Kharif crops, Rabi crops, and Annual Commercial/Horticultural crops respectively?", "qh": "प्रधानमंत्री फसल बीमा योजना (PMFBY, खरीफ 2016 से प्रारंभ) के अंतर्गत किसानों द्वारा खरीफ फसलों, रबी फसलों और वार्षिक वाणिज्यिक/बागवानी फसलों के लिए देय अधिकतम प्रीमियम दरें क्रमशः क्या हैं?", "oe": ["1.5%, 2.0%, and 5.0%", "2.0%, 1.5%, and 5.0%", "2.5%, 1.5%, and 4.0%", "2.0%, 2.0%, and 5.0%"], "oh": ["1.5%, 2.0%, और 5.0%", "2.0%, 1.5%, और 5.0%", "2.5%, 1.5%, और 4.0%", "2.0%, 2.0%, और 5.0%"], "a": 1, "ee": "PMFBY uniform farmer premium caps: 2% of sum insured for all Kharif food/oilseed crops, 1.5% for all Rabi food/oilseed crops, and 5% for annual commercial/horticultural crops.", "eh": "PMFBY में किसान प्रीमियम सीमा: खरीफ फसलों पर 2%, रबी फसलों पर 1.5% तथा वार्षिक वाणिज्यिक/बागवानी फसलों पर 5% निर्धारित है।"}, {"s": "A", "qe": "The Kisan Credit Card (KCC) scheme, introduced in August 1998 to provide timely and hassle-free revolving short-term credit to farmers, was formulated by NABARD on the recommendation of which committee?", "qh": "किसानों को समय पर और सुगम अल्पकालिक ऋण उपलब्ध कराने हेतु अगस्त 1998 में प्रारंभ 'किसान क्रेडिट कार्ड' (KCC) योजना नाबार्ड द्वारा किस समिति की सिफारिश पर तैयार की गई थी?", "oe": ["M.S. Swaminathan Committee", "B. Sivaraman Committee", "R.V. Gupta Committee", "Usha Thorat Committee"], "oh": ["एम.एस. स्वामीनाथन समिति", "बी. शिवरामन समिति", "आर.वी. गुप्ता समिति", "उषा थोराट समिति"], "a": 2, "ee": "KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extended to animal husbandry and fisheries farmers.", "eh": "किसान क्रेडिट कार्ड (KCC, 1998) आर.वी. गुप्ता समिति की अनुशंसा पर शुरू किया गया; 2019 में इसे पशुपालन व मत्स्यपालन तक विस्तारित किया गया।"}, {"s": "A", "qe": "In Indian agricultural credit classification by repayment period, Medium-Term agricultural loans (typically sanctioned for buying milch cattle, pump sets, or minor farm implements) carry a standard tenure of:", "qh": "पुनर्भुगतान अवधि के आधार पर भारतीय कृषि ऋण वर्गीकरण में 'मध्यम अवधि कृषि ऋण' (दुधारू पशु, पंप सेट या छोटे यंत्र खरीदने हेतु) की मानक अवधि कितनी होती है?", "oe": ["Up to 15 months", "15 years to 25 years", "5 years to 15 years", "15 months to 5 years"], "oh": ["15 माह तक", "15 वर्ष से 25 वर्ष तक", "5 वर्ष से 15 वर्ष तक", "15 माह से 5 वर्ष तक"], "a": 3, "ee": "Tenure classification: Short-term (crop loans) <= 15–18 months; Medium-term = 15 months to 5 years; Long-term (tractors, land development, orchards) = 5 to 20 years.", "eh": "अवधि वर्गीकरण: अल्पकालिक <= 15–18 माह; मध्यम अवधि = 15 माह से 5 वर्ष; दीर्घकालिक (ट्रैक्टर, भूमि सुधार) = 5 से 20 वर्ष।"}, {"s": "A", "qe": "Under RBI's Priority Sector Lending (PSL) guidelines for Domestic Scheduled Commercial Banks, what is the mandatory overall Priority Sector target and the specific Agriculture sub-target (as % of ANBC)?", "qh": "भारतीय रिज़र्व बैंक (RBI) के प्राथमिकता क्षेत्र ऋण (PSL) दिशानिर्देशों के तहत घरेलू अनुसूचित वाणिज्यिक बैंकों के लिए कुल प्राथमिकता क्षेत्र लक्ष्य और कृषि उप-लक्ष्य (ANBC के % में) क्रमशः क्या हैं?", "oe": ["40% total and 18% agriculture", "35% total and 15% agriculture", "45% total and 20% agriculture", "50% total and 18% agriculture"], "oh": ["40% कुल और 18% कृषि", "35% कुल और 15% कृषि", "45% कुल और 20% कृषि", "50% कुल और 18% कृषि"], "a": 0, "ee": "Domestic commercial banks must lend 40% of Adjusted Net Bank Credit (ANBC) to Priority Sectors, including 18% to Agriculture (with 10% specifically reserved for Small & Marginal Farmers). RRBs have a 75% PSL target.", "eh": "घरेलू वाणिज्यिक बैंकों के लिए कुल PSL लक्ष्य 40% और कृषि उप-लक्ष्य 18% (जिसमें 10% लघु एवं सीमांत किसानों हेतु) निर्धारित है।"}, {"s": "A", "qe": "Who determines the 'Scale of Finance' (per-hectare crop loan limit covering cash and kind components) for different crops in each district of India?", "qh": "भारत के प्रत्येक जिले में विभिन्न फसलों के लिए 'वित्त का पैमाना' (Scale of Finance—प्रति हेक्टेयर फसल ऋण सीमा) कौन निर्धारित करता है?", "oe": ["Reserve Bank of India", "District Level Technical Committee", "Commission for Agri Costs", "State Planning Commission"], "oh": ["भारतीय रिज़र्व बैंक (RBI)", "जिला स्तरीय तकनीकी समिति", "कृषि लागत और मूल्य आयोग", "राज्य योजना आयोग"], "a": 1, "ee": "The District Level Technical Committee (DLTC)—chaired by the District Collector/DCCB with agriculture experts and bankers—fixes crop-wise Scale of Finance annually.", "eh": "जिला स्तरीय तकनीकी समिति (DLTC) प्रतिवर्ष प्रत्येक जिले में फसल-वार 'स्केल ऑफ फाइनेंस' (प्रति हेक्टेयर ऋण सीमा) निर्धारित करती है।"}, {"s": "A", "qe": "Under the Modified Interest Subvention Scheme (MISS) for short-term crop loans up to Rs 3 lakh via KCC, what is the effective annual interest rate paid by a farmer who repays promptly within the due date?", "qh": "KCC के माध्यम से ₹3 लाख तक के अल्पकालिक फसल ऋण पर संशोधित ब्याज अनुदान योजना (MISS) के तहत समय पर पुनर्भुगतान करने वाले किसान को प्रभावी वार्षिक ब्याज दर कितनी चुकानी पड़ती है?", "oe": ["7.0% per annum", "5.5% per annum", "4.0% per annum", "2.0% per annum"], "oh": ["7.0% प्रति वर्ष", "5.5% प्रति वर्ष", "4.0% प्रति वर्ष", "2.0% प्रति वर्ष"], "a": 2, "ee": "Crop loans up to Rs 3 lakh are offered at 7% p.a. (with interest subvention to banks), plus a 3% Prompt Repayment Incentive (PRI) for timely repayers, reducing the effective rate to 4% p.a.", "eh": "₹3 लाख तक के फसल ऋण पर 7% ब्याज दर है, और समय पर भुगतान करने पर 3% अतिरिक्त प्रोत्साहन (PRI) मिलने से प्रभावी ब्याज दर केवल 4% प्रति वर्ष रह जाती है।"}, {"s": "A", "qe": "In the Lead Bank Scheme (launched by RBI in December 1969 based on the Gadgil Study Group and Nariman Committee), one designated commercial bank in each district acts as a consortium leader specifically to:", "qh": "गाडगिल अध्ययन समूह व नरीमन समिति की सिफारिश पर दिसंबर 1969 में शुरू 'लीड बैंक योजना' में प्रत्येक जिले में एक नामित वाणिज्यिक बैंक कंसोर्टियम लीडर के रूप में मुख्यतः क्या करता है?", "oe": ["Regulate APMC mandis", "Monopolize all farm loans", "Fix crop MSP rates", "Coordinate District Credit Plans"], "oh": ["APMC मंडियों का विनियमन", "सभी कृषि ऋणों पर एकाधिकार", "फसल MSP दरों का निर्धारण", "जिला ऋण योजनाओं का समन्वय"], "a": 3, "ee": "Under the Service Area Approach / Lead Bank Scheme, the Lead Bank coordinates all financial institutions in the district to prepare and implement the District Credit Plan (DCP).", "eh": "लीड बैंक योजना में अग्रणी बैंक जिले के सभी वित्तीय संस्थानों के बीच समन्वय कर जिला ऋण योजना (DCP) तैयार और क्रियान्वित करता है।"}, {"s": "A", "qe": "The World Trade Organization (WTO), which replaced GATT following the Uruguay Round (Marrakesh Agreement), officially commenced operations on:", "qh": "उरुग्वे दौर (मराकेश समझौते) के बाद GATT का स्थान लेने वाले विश्व व्यापार संगठन (WTO) ने आधिकारिक रूप से अपना कार्य कब प्रारंभ किया?", "oe": ["1 January 1995", "1 January 1991", "1 July 1997", "1 January 2001"], "oh": ["1 जनवरी 1995", "1 जनवरी 1991", "1 जुलाई 1997", "1 जनवरी 2001"], "a": 0, "ee": "WTO began functioning on 1 January 1995 (HQ Geneva, Switzerland) under the Marrakesh Agreement signed in April 1994, incorporating the Agreement on Agriculture (AoA).", "eh": "विश्व व्यापार संगठन (WTO, मुख्यालय जिनेवा) ने अप्रैल 1994 के मराकेश समझौते के तहत 1 जनवरी 1995 से कार्य प्रारंभ किया।"}, {"s": "A", "qe": "Under the WTO Agreement on Agriculture (AoA), domestic agricultural subsidies that directly distort production and trade—such as Minimum Support Prices (MSP) and fertilizer/power input subsidies—are placed in the:", "qh": "WTO के कृषि समझौते (AoA) के अंतर्गत वे घरेलू कृषि सब्सिडी जो उत्पादन व व्यापार को सीधे विकृत करती हैं—जैसे MSP और उर्वरक/बिजली सब्सिडी—किस बॉक्स में रखी जाती हैं?", "oe": ["Green Box", "Amber Box", "Blue Box", "Red Box"], "oh": ["ग्रीन बॉक्स", "एम्बर बॉक्स", "ब्लू बॉक्स", "रेड बॉक्स"], "a": 1, "ee": "Amber Box = trade-distorting subsidies (measured by Aggregate Measurement of Support, AMS, subject to reduction); Green Box = non-distorting (R&D, extension, food aid, decoupled income support); Blue Box = production-limiting subsidies.", "eh": "एम्बर बॉक्स में व्यापार-विकृत करने वाली सब्सिडी (MSP, उर्वरक/बिजली), ग्रीन बॉक्स में गैर-विकृतकारी (शोध, प्रसार) और ब्लू बॉक्स में उत्पादन-सीमित करने वाली सब्सिडी आती हैं।"}, {"s": "A", "qe": "Under the WTO AoA 'De Minimis' clause, what is the permissible ceiling on Amber Box (trade-distorting) domestic agricultural support as a percentage of total value of agricultural production for Developing Countries vs. Developed Countries respectively?", "qh": "WTO के कृषि समझौते की 'डी मिनिमिस' (De Minimis) सीमा के तहत विकासशील देशों और विकसित देशों के लिए कुल कृषि उत्पादन मूल्य के प्रतिशत के रूप में अनुमत एम्बर बॉक्स सब्सिडी सीमा क्रमशः क्या है?", "oe": ["15% and 5%", "5% and 10%", "10% and 5%", "10% and 2%"], "oh": ["15% और 5%", "5% और 10%", "10% और 5%", "10% और 2%"], "a": 2, "ee": "De Minimis ceiling on Amber Box AMS: 10% of total value of agricultural production for Developing Countries (like India) and 5% for Developed Countries.", "eh": "एम्बर बॉक्स हेतु डी मिनिमिस सीमा विकासशील देशों (जैसे भारत) के लिए कुल कृषि उत्पादन मूल्य का 10% और विकसित देशों के लिए 5% है।"}, {"s": "A", "qe": "Which WTO subsidy category covers government expenditure on agricultural research, pest and disease control, extension services, rural infrastructure, and public stockholding for food security—with NO upper financial cap?", "qh": "WTO की कौन सी सब्सिडी श्रेणी कृषि अनुसंधान, कीट-रोग नियंत्रण, प्रसार सेवाएँ, ग्रामीण ढांचा और खाद्य सुरक्षा हेतु सार्वजनिक भंडारण पर सरकारी व्यय को बिना किसी ऊपरी वित्तीय सीमा के अनुमति देती है?", "oe": ["Amber Box", "Blue Box", "S&D Box", "Green Box"], "oh": ["एम्बर बॉक्स", "ब्लू बॉक्स", "एस एंड डी बॉक्स", "ग्रीन बॉक्स"], "a": 3, "ee": "Green Box subsidies are deemed non- or minimally trade-distorting and are exempt from reduction commitments with no ceiling (Annex 2 of WTO AoA).", "eh": "ग्रीन बॉक्स सब्सिडी को गैर-विकृतकारी माना जाता है और इन पर कोई कटौती या ऊपरी वित्तीय सीमा लागू नहीं होती।"}, {"s": "A", "qe": "In WTO international agri-trade disputes, which specific agreement empowers member nations to enforce science-based quarantine, pesticide MRL, and food-safety standards to protect human, animal, and plant health?", "qh": "WTO के अंतर्राष्ट्रीय कृषि व्यापार में कौन सा समझौता सदस्य देशों को मानव, पशु और पादप स्वास्थ्य की रक्षा हेतु विज्ञान-आधारित संगरोध (Quarantine), कीटनाशक MRL और खाद्य सुरक्षा मानक लागू करने का अधिकार देता है?", "oe": ["SPS Agreement", "TBT Agreement", "TRIPS Agreement", "TRIMS Agreement"], "oh": ["SPS समझौता", "TBT समझौता", "TRIPS समझौता", "TRIMS समझौता"], "a": 0, "ee": "SPS (Agreement on the Application of Sanitary and Phytosanitary Measures) governs food safety and plant/animal health standards (referencing Codex, IPPC, WOAH); TBT covers technical regulations, packaging, and labeling.", "eh": "SPS (स्वच्छता एवं पादप-स्वच्छता उपाय समझौता) खाद्य सुरक्षा, कीटनाशक MRL व पादप संगरोध से संबंधित है, जबकि TBT पैकेजिंग व तकनीकी मानकों से जुड़ा है।"}, {"s": "A", "qe": "To comply with WTO TRIPS Article 27.3(b) requiring sui generis protection for plant varieties while simultaneously safeguarding Indian farmers' rights to save, reuse, and exchange farm-saved seed, India enacted the:", "qh": "WTO के TRIPS अनुच्छेद 27.3(b) के अनुपालन में पादप किस्मों के संरक्षण और किसानों के बीज सहेजने व विनिमय के अधिकारों की रक्षा हेतु भारत ने कौन सा अधिनियम पारित किया?", "oe": ["Seeds Act, 1966", "PPV&FR Act, 2001", "Biological Diversity Act, 2002", "Geographical Indications Act, 1999"], "oh": ["बीज अधिनियम, 1966", "PPV&FR अधिनियम, 2001", "जैव विविधता अधिनियम, 2002", "भौगोलिक संकेतक अधिनियम, 1999"], "a": 1, "ee": "Protection of Plant Varieties and Farmers' Rights (PPV&FR) Act, 2001 (Authority est. 2005, New Delhi) uniquely protects both plant breeders' rights and farmers' rights (including Plant Genome Saviour Awards).", "eh": "पौधा किस्म और कृषक अधिकार संरक्षण (PPV&FR) अधिनियम, 2001 प्रजनक अधिकारों के साथ-साथ किसानों के बीज अधिकारों की रक्षा करता है।"}, {"s": "A", "qe": "Which statutory export-promotion body under the Ministry of Commerce & Industry (est. 1985/1986) is responsible for promoting exports of scheduled agricultural products such as Basmati rice, fresh fruits, vegetables, and floriculture from India?", "qh": "वाणिज्य एवं उद्योग मंत्रालय के अधीन 1985/1986 में स्थापित कौन सा वैधानिक निकाय भारत से बासमती चावल, ताजे फल, सब्जियाँ और पुष्प-उत्पादों के निर्यात को बढ़ावा देता है?", "oe": ["MPEDA", "NAFED", "APEDA", "TRIFED"], "oh": ["एमपीडा (MPEDA)", "नेफेड (NAFED)", "एपीडा (APEDA)", "ट्राइफेड (TRIFED)"], "a": 2, "ee": "APEDA (Agricultural and Processed Food Products Export Development Authority, HQ New Delhi) promotes scheduled agri/processed exports and accredits organic NPOP certification; MPEDA handles marine exports.", "eh": "एपीडा (APEDA, मुख्यालय नई दिल्ली) बासमती चावल, फल-सब्जी व प्रसंस्कृत कृषि उत्पादों के निर्यात को बढ़ावा देता है; MPEDA समुद्री उत्पादों हेतु है।"}, {"s": "A", "qe": "Under the Pradhan Mantri Kisan Samman Nidhi (PM-KISAN, launched February 2019), eligible landholding farmer families receive direct income support transferred via DBT equal to:", "qh": "प्रधानमंत्री किसान सम्मान निधि (PM-KISAN, फरवरी 2019 से प्रारंभ) योजना के अंतर्गत पात्र भूमिधारक किसान परिवारों को DBT के माध्यम से कितनी प्रत्यक्ष आय सहायता दी जाती है?", "oe": ["Rs 4,000/year in 2 installments", "Rs 10,000/year in 2 installments", "Rs 8,000/year in 4 installments", "Rs 6,000/year in 3 installments"], "oh": ["₹4,000/वर्ष (2 किस्तों में)", "₹10,000/वर्ष (2 किस्तों में)", "₹8,000/वर्ष (4 किस्तों में)", "₹6,000/वर्ष (3 किस्तों में)"], "a": 3, "ee": "PM-KISAN is a 100% Central Sector Scheme providing Rs 6,000 per year in three equal four-monthly installments of Rs 2,000 directly into farmers' Aadhaar-seeded bank accounts.", "eh": "PM-KISAN शत-प्रतिशत केंद्रीय क्षेत्र की योजना है, जिसमें प्रतिवर्ष ₹6,000 (₹2,000 की तीन समान किस्तों में) सीधे किसानों के बैंक खाते में भेजे जाते हैं।"}, {"s": "A", "qe": "The Mission for Integrated Development of Horticulture (MIDH), launched in 2014–15 for holistic growth of fruits, vegetables, root/tuber crops, spices, flowers, and plantation crops, subsumed NHM, HMNEH, NHB, CDB, and:", "qh": "फल, सब्जी, मसाले, फूल व बागान फसलों के समग्र विकास हेतु 2014–15 में प्रारंभ 'एकीकृत बागवानी विकास मिशन' (MIDH) में NHM, HMNEH, NHB, CDB के साथ किसे समाहित किया गया?", "oe": ["Central Institute for Horticulture", "National Dairy Development Board", "Small Farmers Agribusiness Consortium", "National Seed Corporation"], "oh": ["केंद्रीय बागवानी संस्थान", "राष्ट्रीय डेयरी विकास बोर्ड", "लघु कृषक कृषि-व्यापार संघ", "राष्ट्रीय बीज निगम"], "a": 0, "ee": "MIDH subsumed 5 major horticulture schemes/bodies: NHM, HMNEH, National Horticulture Board (NHB), Coconut Development Board (CDB), and Central Institute for Horticulture (CIH, Nagaland).", "eh": "MIDH में 5 प्रमुख उप-योजनाएँ/संस्थान शामिल हैं: NHM, HMNEH, राष्ट्रीय बागवानी बोर्ड (NHB), नारियल विकास बोर्ड (CDB) और केंद्रीय बागवानी संस्थान (CIH)।"}, {"s": "A", "qe": "Rashtriya Krishi Vikas Yojana (RKVY), launched in 2007–08 to incentivize states to increase public investment in agriculture and later revamped as RKVY-RAFTAAR (2017–18), primarily focuses on:", "qh": "कृषि में सार्वजनिक निवेश बढ़ाने हेतु 2007–08 में प्रारंभ और 2017–18 में RKVY-RAFTAAR के रूप में पुनर्गठित 'राष्ट्रीय कृषि विकास योजना' मुख्य रूप से किस पर केंद्रित है?", "oe": ["Free tractor distribution", "Agri-infrastructure & startups", "Mandatory export tariffs", "Direct MSP cash transfer"], "oh": ["निःशुल्क ट्रैक्टर वितरण", "कृषि ढांचा और कृषि-उद्यमिता", "अनिवार्य निर्यात शुल्क", "प्रत्यक्ष MSP नकद हस्तांतरण"], "a": 1, "ee": "RKVY-RAFTAAR (Remunerative Approaches for Agriculture and Allied Sector Rejuvenation) funds state-specific agricultural infrastructure, value chains, and agri-startup/agripreneurship incubation.", "eh": "RKVY-RAFTAAR राज्य-विशिष्ट कृषि बुनियादी ढांचा निर्माण, मूल्य श्रृंखला और कृषि-स्टार्टअप एवं उद्यमिता को बढ़ावा देने पर केंद्रित है।"}, {"s": "A", "qe": "Under the WTO Bali Ministerial Decision (2013), India secured an interim protection mechanism—shielding its MSP-based public stockholding food security programmes from legal challenge even if Amber Box limits are breached—popularly called the:", "qh": "WTO के बाली मंत्रिस्तरीय सम्मेलन (2013) में भारत ने अपने MSP-आधारित सार्वजनिक खाद्य भंडारण कार्यक्रमों को एम्बर बॉक्स सीमा पार होने पर भी कानूनी चुनौती से बचाने हेतु कौन सा संरक्षण तंत्र प्राप्त किया?", "oe": ["Green Clause", "Safeguard Clause", "Peace Clause", "Waiver Clause"], "oh": ["ग्रीन खंड (Green Clause)", "सुरक्षा खंड (Safeguard Clause)", "शांति खंड (Peace Clause)", "छूट खंड (Waiver Clause)"], "a": 2, "ee": "The Bali 'Peace Clause' (made perpetual in 2014 until a permanent solution is agreed) protects developing countries' public stockholding food security programs from WTO dispute challenges.", "eh": "बाली 'शांति खंड' (Peace Clause) विकासशील देशों के खाद्य सुरक्षा हेतु सार्वजनिक भंडारण कार्यक्रमों को WTO विवाद कार्यवाही से संरक्षण प्रदान करता है।"}, {"s": "A", "qe": "Darjeeling Tea (2004–05) became the very first Indian agricultural product to receive Geographical Indication (GI) registration. Under India's GI Act, 1999, an initial GI registration remains valid for:", "qh": "दार्जिलिंग चाय (2004–05) भौगोलिक संकेतक (GI) टैग पाने वाला भारत का प्रथम कृषि उत्पाद था। भारत के GI अधिनियम, 1999 के तहत प्रारंभिक GI पंजीकरण कितने वर्षों के लिए वैध होता है?", "oe": ["5 years (renewable)", "20 years (non-renewable)", "15 years (non-renewable)", "10 years (renewable)"], "oh": ["5 वर्ष (नवीकरणीय)", "20 वर्ष (गैर-नवीकरणीय)", "15 वर्ष (गैर-नवीकरणीय)", "10 वर्ष (नवीकरणीय)"], "a": 3, "ee": "Under the Geographical Indications of Goods (Registration and Protection) Act, 1999 (Registry at Chennai), a GI tag is valid for 10 years and can be renewed indefinitely every 10 years.", "eh": "GI अधिनियम, 1999 (रजिस्ट्री चेन्नई) के अंतर्गत GI टैग प्रारंभ में 10 वर्षों के लिए वैध होता है और इसे हर 10 वर्ष पर अनंत काल तक नवीनीकृत किया जा सकता है।"}, {"s": "A", "qe": "In international trade accounting, the difference between the monetary value of a country's merchandise (visible) exports and merchandise imports during a financial year is specifically defined as:", "qh": "अंतर्राष्ट्रीय व्यापार लेखांकन में किसी वित्तीय वर्ष के दौरान किसी देश के दृश्य वस्तु निर्यात और दृश्य वस्तु आयात के मौद्रिक मूल्य के अंतर को विशेष रूप से क्या कहा जाता है?", "oe": ["Balance of Trade", "Balance of Payments", "Current Account Balance", "Terms of Trade"], "oh": ["व्यापार संतुलन", "भुगतान संतुलन", "चालू खाता संतुलन", "व्यापार की शर्तें"], "a": 0, "ee": "Balance of Trade (BoT) covers only visible goods (exports − imports); Balance of Payments (BoP) is broader, encompassing goods, services (invisibles), transfers, and capital flows.", "eh": "व्यापार संतुलन (BoT) केवल दृश्य वस्तुओं के निर्यात व आयात का अंतर है, जबकि भुगतान संतुलन (BoP) में वस्तुएँ, सेवाएँ और पूंजी प्रवाह सभी शामिल हैं।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

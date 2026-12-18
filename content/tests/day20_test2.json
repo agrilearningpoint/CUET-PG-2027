@@ -1,0 +1,431 @@
+{
+  "slug": "day20_test2",
+  "title": "Day 20 · Test 20B: N40 Insect Morphology, Anatomy & Metamorphosis",
+  "day": 20,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N40",
+  "duration_seconds": 1200,
+  "contents_summary": "N40 Insect Morphology, Anatomy & Metamorphosis (10 PDF + 10 New)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which outermost, non-chitinous layer of the insect cuticle contains a wax and cement barrier that primarily prevents evaporative water loss (desiccation)?",
+      "qh": "कीट क्यूटिकल की सबसे बाहरी, गैर-काइटिनी परत कौन सी है जिसमें मोम व सीमेंट स्तर होता है जो मुख्यतः जल हानि (शुष्कीकरण) को रोकता है?",
+      "oe": [
+        "Epicuticle",
+        "Endocuticle",
+        "Exocuticle",
+        "Epidermis"
+      ],
+      "oh": [
+        "एपिक्यूटिकल",
+        "एंडोक्यूटिकल",
+        "एक्सोक्यूटिकल",
+        "एपिडर्मिस"
+      ],
+      "a": 0,
+      "ee": "Epicuticle is thin (1–4 µm), devoid of chitin, and bears wax + cement layers that waterproof the insect; exocuticle gives rigidity via sclerotization.",
+      "eh": "एपिक्यूटिकल काइटिन-रहित सबसे बाहरी परत है जिसमें मोम परत जल हानि रोकती है; एक्सोक्यूटिकल कठोरता प्रदान करती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "During insect moulting (ecdysis), enzymes in the moulting fluid digest and reabsorb up to 90% of which cuticle layer before the old exuvia is shed?",
+      "qh": "कीट निर्मोचन (Ecdysis) के दौरान निर्मोचन द्रव के एंजाइम पुरानी केंचुली गिरने से पहले क्यूटिकल की किस परत का ~90% भाग पचाकर पुनः अवशोषित करते हैं?",
+      "oe": [
+        "Epicuticle",
+        "Endocuticle",
+        "Exocuticle",
+        "Basement membrane"
+      ],
+      "oh": [
+        "एपिक्यूटिकल",
+        "एंडोक्यूटिकल",
+        "एक्सोक्यूटिकल",
+        "बेसमेंट झिल्ली"
+      ],
+      "a": 1,
+      "ee": "Only the soft, unsclerotized endocuticle (chitin + arthropodin) is digested by chitinase and protease during moulting; sclerotized exocuticle and epicuticle are shed.",
+      "eh": "निर्मोचन में केवल कोमल एंडोक्यूटिकल का पाचन व पुनः अवशोषण होता है, जबकि कठोर एक्सोक्यूटिकल व एपिक्यूटिकल केंचुली के रूप में उतर जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which type of antennal modification—having a distinct elbow-like bend between a long scape and the flagellum—is characteristic of honeybees and ants?",
+      "qh": "किस प्रकार की श्रृंगिका (Antenna) में लंबे स्केप और फ्लैजेलम के बीच स्पष्ट कोहनी जैसा मोड़ होता है, जो मधुमक्खी और चींटी की पहचान है?",
+      "oe": [
+        "Lamellate",
+        "Aristate",
+        "Geniculate",
+        "Moniliform"
+      ],
+      "oh": [
+        "लैमेलेट",
+        "एरिस्टेट",
+        "जेनीकुलेट",
+        "मोनिलीफॉर्म"
+      ],
+      "a": 2,
+      "ee": "Geniculate (elbowed) antennae occur in honeybees, ants, and weevils; lamellate in scarab beetles, aristate in houseflies, and moniliform in termites.",
+      "eh": "मधुमक्खी, चींटी व घुन में जेनीकुलेट, भृंग में लैमेलेट, घरेलू मक्खी में एरिस्टेट और दीमक में मोनिलीफॉर्म श्रृंगिका होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Forelegs modified with broad, toothed tibiae for digging underground burrows in mole crickets (Gryllotalpa) are specifically classified as:",
+      "qh": "मोल क्रिकेट (Gryllotalpa) में भूमिगत बिल खोदने हेतु चौड़े दांतेदार टिबिया वाले रूपांतरित अग्रपाद किस श्रेणी में आते हैं?",
+      "oe": [
+        "Raptorial legs",
+        "Natatorial legs",
+        "Saltatorial legs",
+        "Fossorial legs"
+      ],
+      "oh": [
+        "रैप्टोरियल पैर",
+        "नेटेटोरियल पैर",
+        "साल्टेटोरियल पैर",
+        "फॉसोरियल पैर"
+      ],
+      "a": 3,
+      "ee": "Fossorial = digging (mole cricket); Raptorial = grasping prey (praying mantid); Saltatorial = jumping (grasshopper); Natatorial = swimming (water beetle).",
+      "eh": "फॉसोरियल = खोदने वाले (मोल क्रिकेट), रैप्टोरियल = शिकार पकड़ने वाले (मैंटिस), साल्टेटोरियल = कूदने वाले (टिड्डा)।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In Diptera (true flies and mosquitoes), the hindwings are reduced to club-shaped balancing organs that function as gyroscopes during flight, termed:",
+      "qh": "डिप्टेरा (मक्खियों व मच्छरों) में पश्च-पंख मुगदरनुमा संतुलन अंगों में रूपांतरित होते हैं जो उड़ान में जाइरोस्कोप का कार्य करते हैं; इन्हें क्या कहते हैं?",
+      "oe": [
+        "Halteres",
+        "Elytra",
+        "Tegmina",
+        "Hemelytra"
+      ],
+      "oh": [
+        "हॉल्टियर्स",
+        "एलिट्रा",
+        "टेगमिना",
+        "हेमीएलिट्रा"
+      ],
+      "a": 0,
+      "ee": "Halteres are modified hindwings in Diptera (balancing organs); elytra are horny forewings in Coleoptera; hemelytra occur in Heteroptera; tegmina in Orthoptera.",
+      "eh": "डिप्टेरा में पश्च-पंख हॉल्टियर्स कहलाते हैं; कोलिऑप्टेरा में एलिट्रा, हेटेरोप्टेरा में हेमीएलिट्रा और ऑर्थोप्टेरा में टेगमिना होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which region of the insect alimentary canal is endodermal in origin, lacks a chitinous intima, and secretes the protective peritrophic membrane?",
+      "qh": "कीट आहारनाल का कौन सा भाग एंडोडर्मल उत्पत्ति का होता है, जिसमें काइटिनी अस्तर नहीं होता और जो सुरक्षात्मक पेरिट्रॉफिक झिल्ली स्रावित करता है?",
+      "oe": [
+        "Foregut (Stomodaeum)",
+        "Midgut (Mesenteron)",
+        "Hindgut (Proctodaeum)",
+        "Crop and Proventriculus"
+      ],
+      "oh": [
+        "अग्रांत्र (स्टोमोडियम)",
+        "मध्यांत्र (मेसेंटेरॉन)",
+        "पश्चांत्र (प्रॉक्टोडियम)",
+        "क्रॉप एवं प्रोवेंट्रिकुलस"
+      ],
+      "a": 1,
+      "ee": "Midgut (mesenteron) is endodermal, lined by epithelial cells without cuticular intima, and is the principal site of enzyme secretion and nutrient absorption.",
+      "eh": "मध्यांत्र (मेसेंटेरॉन) एंडोडर्मल होता है, इसमें काइटिन परत नहीं होती और यहीं मुख्य पाचन व पोषक अवशोषण होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Malpighian tubules—the primary excretory organs of insects that convert nitrogenous waste into water-conserving uric acid—open directly at the junction of:",
+      "qh": "कीटों के प्रमुख उत्सर्जी अंग माल्पीघियन नलिकाएँ, जो नाइट्रोजनी अपशिष्ट को यूरिक अम्ल में बदलती हैं, आहारनाल के किस संधि स्थल पर खुलती हैं?",
+      "oe": [
+        "Foregut and midgut",
+        "Pharynx and crop",
+        "Midgut and hindgut",
+        "Ileum and rectum"
+      ],
+      "oh": [
+        "अग्रांत्र व मध्यांत्र",
+        "ग्रसनी व क्रॉप",
+        "मध्यांत्र व पश्चांत्र",
+        "इलियम व मलाशय"
+      ],
+      "a": 2,
+      "ee": "Malpighian tubules arise at the midgut–hindgut junction (pylorus), float in haemolymph, and discharge uric acid into the hindgut where water is reabsorbed by the rectum.",
+      "eh": "माल्पीघियन नलिकाएँ मध्यांत्र और पश्चांत्र के जोड़ पर खुलती हैं और जल संरक्षण हेतु यूरिक अम्ल उत्सर्जित करती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "To prevent collapse under negative pressure during respiration, the chitinous intima of insect tracheae is spirally thickened into rings called:",
+      "qh": "श्वसन के दौरान दबाव में पिचकने से बचाने हेतु कीटों की श्वासनलियों (Tracheae) के भीतर काइटिन के सर्पिलाकार वलय क्या कहलाते हैं?",
+      "oe": [
+        "Spiracles",
+        "Peritreme",
+        "Tracheoles",
+        "Taenidia"
+      ],
+      "oh": [
+        "स्पाइरेकल्स",
+        "पेरिट्रीम",
+        "ट्रैकियोल्स",
+        "टीनीडिया"
+      ],
+      "a": 3,
+      "ee": "Taenidia are spiral cuticular thickenings keeping tracheae open; gaseous exchange with tissues occurs at the fine, fluid-filled blind ends called tracheoles.",
+      "eh": "टीनीडिया सर्पिलाकार काइटिन वलय हैं जो श्वासनली को खुला रखते हैं; वास्तविक गैस विनिमय सूक्ष्म ट्रैकियोल्स पर होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which metamorphosis type features four distinct stages—egg, active feeding larva, quiescent pupa, and winged adult—as seen in moths, beetles, and flies?",
+      "qh": "किस कायांतरण प्रकार में चार स्पष्ट अवस्थाएँ—अंडा, सक्रिय लार्वा, निष्क्रिय प्यूपा और पंखयुक्त वयस्क—होती हैं (जैसे पतंगे, भृंग, मक्खी)?",
+      "oe": [
+        "Holometabolous",
+        "Ametabolous",
+        "Hemimetabolous",
+        "Paurometabolous"
+      ],
+      "oh": [
+        "होलोमेटाबोलस",
+        "ए मेटाबोलस",
+        "हेमीमेटाबोलस",
+        "पॉरोमेटाबोलस"
+      ],
+      "a": 0,
+      "ee": "Holometabolous (complete metamorphosis) includes a pupal stage and occurs in Endopterygota (Lepidoptera, Coleoptera, Diptera, Hymenoptera).",
+      "eh": "होलोमेटाबोलस (पूर्ण कायांतरण) में प्यूपा अवस्था होती है, जो लेपिडोप्टेरा, कोलिऑप्टेरा, डिप्टेरा व हाइमेनोप्टेरा में पाया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the endocrine regulation of insect metamorphosis, the prothoracic gland secretes ecdysone (moulting hormone) while juvenile hormone (JH) is secreted by:",
+      "qh": "कीट कायांतरण के अंतःस्रावी नियंत्रण में प्रोथोरैसिक ग्रंथि एकडाइसोन स्रावित करती है, जबकि जुवेनाइल हार्मोन (JH) किस ग्रंथि से स्रावित होता है?",
+      "oe": [
+        "Corpora cardiaca",
+        "Corpora allata",
+        "Suboesophageal ganglion",
+        "Neurosecretory cells"
+      ],
+      "oh": [
+        "कॉर्पोरा कार्डियाका",
+        "कॉर्पोरा अलाटा",
+        "सबइसोफेजियल गैंग्लियन",
+        "न्यूरोसिक्रेटरी कोशिकाएँ"
+      ],
+      "a": 1,
+      "ee": "Corpora allata secretes Juvenile Hormone (JH): high JH + ecdysone -> larva-to-larva moult; low JH -> pupa; zero JH -> adult emergence.",
+      "eh": "कॉर्पोरा अलाटा जुवेनाइल हार्मोन (JH) स्रावित करता है; उच्च JH लार्वा अवस्था बनाए रखता है और JH अनुपस्थित होने पर वयस्क बनता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In honeybee (Apis spp.) worker hindlegs, the specialized pollen basket (corbicula) is formed by a smooth concavity fringed with stiff hairs on the outer surface of the:",
+      "qh": "श्रमिक मधुमक्खी के पश्च-पाद में विशिष्ट पराग टोकरी (कॉर्बिकुला) किस खंड की बाहरी सतह पर कड़े रोमों से घिरे गड्ढे के रूप में बनती है?",
+      "oe": [
+        "Femur",
+        "Basitarsus",
+        "Tibia",
+        "Trochanter"
+      ],
+      "oh": [
+        "फीमर",
+        "बेसीटार्सस",
+        "टिबिया",
+        "ट्रोकैंटर"
+      ],
+      "a": 2,
+      "ee": "The corbicula (pollen basket) is located on the outer hind tibia of worker honeybees, while the pollen comb is on the inner basitarsus.",
+      "eh": "मधुमक्खी में पराग टोकरी (कॉर्बिकुला) पश्च टिबिया पर और पराग कंघी (पोलेन कॉम्ब) बेसीटार्सस पर स्थित होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which wing-coupling mechanism in Hymenoptera (honeybees and wasps) locks the forewing and hindwing together during flight using a row of tiny hooks?",
+      "qh": "हाइमेनोप्टेरा (मधुमक्खी व ततैया) में उड़ान के दौरान अग्र-पंख और पश्च-पंख को छोटे हुकों की कतार से जोड़ने वाली संरचना क्या कहलाती है?",
+      "oe": [
+        "Frenulum",
+        "Tegula",
+        "Jugum",
+        "Hamuli"
+      ],
+      "oh": [
+        "फ्रेनुलम",
+        "टेगुला",
+        "जुगम",
+        "हैमुली"
+      ],
+      "a": 3,
+      "ee": "Hamuli are minute hooks along the costal margin of the hindwing in Hymenoptera that clasp the folded posterior margin of the forewing; frenulum occurs in moths.",
+      "eh": "हाइमेनोप्टेरा में पश्च-पंख के किनारे पर स्थित सूक्ष्म हुक हैमुली कहलाते हैं; पतंगों में फ्रेनुलम पाया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In the insect head capsule, the primitive condition where the mouthparts are directed straight downwards perpendicular to the body axis (as in grasshoppers) is:",
+      "qh": "कीट शीर्ष में वह आदिम स्थिति जिसमें मुखांग शरीर के अक्ष के लंबवत सीधे नीचे की ओर निर्देशित होते हैं (जैसे टिड्डे में), क्या कहलाती है?",
+      "oe": [
+        "Hypognathous",
+        "Prognathous",
+        "Opisthognathous",
+        "Entognathous"
+      ],
+      "oh": [
+        "हाइपोग्नैथस",
+        "प्रोग्नैथस",
+        "ओपिस्थोग्नैथस",
+        "एंटोग्नैथस"
+      ],
+      "a": 0,
+      "ee": "Hypognathous = downward (grasshopper); Prognathous = forward (predatory beetles, termites); Opisthognathous = backward between legs (bugs/Hemiptera).",
+      "eh": "हाइपोग्नैथस = नीचे की ओर (टिड्डा), प्रोग्नैथस = आगे की ओर (भृंग), और ओपिस्थोग्नैथस = पीछे की ओर (बग/हेमीप्टेरा)।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which aquatic larval form with external tracheal gills is uniquely associated with hemimetabolous orders like Odonata (dragonflies) and Ephemeroptera (mayflies)?",
+      "qh": "बाह्य श्वासनली गलफड़ों वाला कौन सा जलीय अपरिपक्व रूप ओडोनेटा (ड्रैगनफ्लाई) और एफिमेरोप्टेरा के हेमीमेटाबोलस कायांतरण में पाया जाता है?",
+      "oe": [
+        "Grub",
+        "Naiad",
+        "Maggot",
+        "Caterpillar"
+      ],
+      "oh": [
+        "ग्रब",
+        "नैयैड",
+        "मैगट",
+        "कैटरपिलर"
+      ],
+      "a": 1,
+      "ee": "Naiads are aquatic immature stages of hemimetabolous insects (dragonflies, damselflies, mayflies, stoneflies); terrestrial immatures of paurometabolous insects are nymphs.",
+      "eh": "हेमीमेटाबोलस जलीय कीटों (ड्रैगनफ्लाई, मेफ्लाई) की अपरिपक्व अवस्था नैयैड कहलाती है, जबकि स्थलीय कीटों में निम्फ होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In the open circulatory system of insects, haemolymph generally lacks respiratory pigments and plays no direct role in O2 transport, EXCEPT in the aquatic larva of:",
+      "qh": "कीटों के खुले परिसंचरण तंत्र में हीमोलिम्फ में सामान्यतः श्वसन वर्णक नहीं होते, सिवाय किस जलीय कीट के लार्वा (ब्लडवर्म) के जिसमें हीमोग्लोबिन होता है?",
+      "oe": [
+        "Culex mosquito",
+        "Dragonfly naiad",
+        "Chironomus midge",
+        "Water beetle"
+      ],
+      "oh": [
+        "क्यूलेक्स मच्छर",
+        "ड्रैगनफ्लाई नैयैड",
+        "काइरोनोमस मिज",
+        "जल भृंग"
+      ],
+      "a": 2,
+      "ee": "Chironomus (bloodworm) larvae live in oxygen-poor mud and possess dissolved haemoglobin in their haemolymph to bind and store oxygen.",
+      "eh": "काइरोनोमस (ब्लडवर्म) लार्वा कम ऑक्सीजन वाले कीचड़ में रहते हैं और उनके हीमोलिम्फ में घुला हुआ हीमोग्लोबिन पाया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The Johnston's organ—a specialized chordotonal mechanoreceptor responsible for detecting sound vibrations and flight speed—is housed within which antennal segment?",
+      "qh": "जॉनस्टन अंग (ध्वनि कंपन और उड़ान गति संसूचक विशिष्ट संवेदी अंग) कीट श्रृंगिका (Antenna) के किस खंड में स्थित होता है?",
+      "oe": [
+        "Scape",
+        "Arista",
+        "Flagellum",
+        "Pedicel"
+      ],
+      "oh": [
+        "स्केप",
+        "एरिस्टा",
+        "फ्लैजेलम",
+        "पेडिसेल"
+      ],
+      "a": 3,
+      "ee": "Johnston's organ is always located inside the second antennal segment (pedicel); it is especially enlarged in male mosquitoes to hear female wingbeats.",
+      "eh": "जॉनस्टन अंग सदैव श्रृंगिका के दूसरे खंड (पेडिसेल) में होता है; नर मच्छरों में यह मादा के पंखों की ध्वनि सुनने में सहायक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In stored-grain Coleoptera (like Tribolium) and Lepidoptera larvae living in dry habitats, the distal ends of Malpighian tubules are closely applied to the rectum to maximize water recovery; this is called:",
+      "qh": "शुष्क आवास में रहने वाले भंडारण भृंगों व लार्वा में अधिकतम जल पुनः अवशोषण हेतु माल्पीघियन नलिकाओं के सिरे मलाशय से सटे होते हैं; इस व्यवस्था को क्या कहते हैं?",
+      "oe": [
+        "Cryptonephridial system",
+        "Nephridial system",
+        "Peritrophic system",
+        "Tracheal system"
+      ],
+      "oh": [
+        "क्रिप्टोनेफ्रिडियल तंत्र",
+        "नेफ्रिडियल तंत्र",
+        "पेरिट्रॉफिक तंत्र",
+        "ट्रैकियल तंत्र"
+      ],
+      "a": 0,
+      "ee": "The cryptonephridial (cryptonephric) arrangement creates a steep osmotic gradient around the rectum, enabling beetles and caterpillars to excrete bone-dry frass.",
+      "eh": "क्रिप्टोनेफ्रिडियल व्यवस्था मलाशय के चारों ओर परासरण प्रवणता बनाकर शुष्क मल उत्सर्जन व अधिकतम जल संरक्षण संभव बनाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which pupal type has its appendages (legs and wings) tightly glued to the body wall by a hardened moulting secretion, characteristic of butterflies and moths?",
+      "qh": "किस प्रकार के प्यूपा में उपांग (पैर व पंख) कठोर स्राव द्वारा शरीर की भित्ति से चिपके होते हैं, जो तितलियों व पतंगों की विशेषता है?",
+      "oe": [
+        "Exarate pupa",
+        "Obtect pupa",
+        "Coarctate pupa",
+        "Decticous pupa"
+      ],
+      "oh": [
+        "एक्सरेट प्यूपा",
+        "ऑब्टेक्ट प्यूपा",
+        "कोआर्क्टेट प्यूपा",
+        "डेक्टिकस प्यूपा"
+      ],
+      "a": 1,
+      "ee": "Obtect pupa (appendages glued to body) = Lepidoptera (chrysalis); Exarate (free appendages) = Coleoptera & Hymenoptera; Coarctate (inside puparium) = Diptera (housefly).",
+      "eh": "ऑब्टेक्ट प्यूपा = लेपिडोप्टेरा, एक्सरेट (मुक्त उपांग) = भृंग/मधुमक्खी, और कोआर्क्टेट (प्यूपरियम में बंद) = घरेलू मक्खी।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In insects undergoing ametabolous development (such as silverfish, Lepisma saccharina), which unique post-embryonic trait distinguishes them from winged insects?",
+      "qh": "ए-मेटाबोलस विकास वाले कीटों (जैसे सिल्वरफिश) में कौन सा विशिष्ट गुण उन्हें पंखयुक्त कीटों से अलग करता है?",
+      "oe": [
+        "They form a puparium",
+        "They possess halteres",
+        "They moult as adults",
+        "They have aquatic naiads"
+      ],
+      "oh": [
+        "वे प्यूपरियम बनाते हैं",
+        "उनमें हॉल्टियर्स होते हैं",
+        "वे वयस्क में भी निर्मोचन करते हैं",
+        "उनमें जलीय नैयैड होते हैं"
+      ],
+      "a": 2,
+      "ee": "Ametabolous apterygote insects (silverfish, bristletails) lack wings and metamorphosis, and continue to moult even after reaching sexual maturity.",
+      "eh": "ए-मेटाबोलस अपंखी कीटों (सिल्वरफिश) में कायांतरण नहीं होता और वे लैंगिक परिपक्वता के बाद भी निर्मोचन जारी रखते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which plumose (feathery) antennal structure is prominently developed in male mosquitoes (Anopheles/Culex) to increase surface area for acoustic reception?",
+      "qh": "नर मच्छरों (एनोफिलीज/क्यूलेक्स) में ध्वनि ग्रहण क्षेत्र बढ़ाने हेतु कौन सी पंखदार श्रृंगिका (Antenna) प्रमुख रूप से विकसित होती है?",
+      "oe": [
+        "Pilose antennae",
+        "Clavate antennae",
+        "Setaceous antennae",
+        "Plumose antennae"
+      ],
+      "oh": [
+        "पाइलोज़ श्रृंगिका",
+        "क्लैवेट श्रृंगिका",
+        "सिटेशियस श्रृंगिका",
+        "प्लूमोज़ श्रृंगिका"
+      ],
+      "a": 3,
+      "ee": "Male mosquitoes have densely whorled plumose antennae for detecting female wingbeat frequencies, whereas female mosquitoes have sparser pilose antennae.",
+      "eh": "नर मच्छरों में घने रोमों वाली प्लूमोज़ श्रृंगिका होती है, जबकि मादा मच्छरों में अपेक्षाकृत विरल पाइलोज़ श्रृंगिका पाई जाती है।"
+    }
+  ]
+}

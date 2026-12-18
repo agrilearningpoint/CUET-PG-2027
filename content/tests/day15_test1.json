@@ -1,0 +1,431 @@
+{
+  "slug": "day15_test1",
+  "title": "Day 15 · Test 15A: N29 Photosynthesis — C3, C4, CAM & Photorespiration",
+  "day": 15,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N29",
+  "duration_seconds": 1200,
+  "contents_summary": "N29 Z-Scheme, Calvin, Hatch-Slack, CAM & C2 Photorespiration (10 PDF + 10 New)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the non-cyclic electron transport chain (Z-scheme) of photosynthesis, photolysis of water and evolution of molecular O2 occur strictly at the Oxygen-Evolving Complex associated with:",
+      "qh": "प्रकाश-संश्लेषण की अचक्रीय इलेक्ट्रॉन परिवहन श्रृंखला (Z-स्कीम) में जल का प्रकाश-अपघटन और O2 का निष्कासन किस प्रकाश-तंत्र से जुड़े ऑक्सीजन-उत्पादक संकुल में होता है?",
+      "oe": [
+        "Photosystem II (P680)",
+        "Photosystem I (P700)",
+        "Cytochrome b6f complex",
+        "ATP synthase (CF0–CF1)"
+      ],
+      "oh": [
+        "प्रकाश-तंत्र II (P680)",
+        "प्रकाश-तंत्र I (P700)",
+        "साइटोक्रोम b6f संकुल",
+        "ATP सिंथेज़ (CF0–CF1)"
+      ],
+      "a": 0,
+      "ee": "PS-II (reaction centre P680) houses the Mn4CaO5 oxygen-evolving complex (requiring Mn2+, Cl−, Ca2+) on the lumenal side of grana thylakoids, splitting H2O into O2, H+, and e−.",
+      "eh": "PS-II (प्रतिक्रिया केंद्र P680) के ल्यूमेन भाग में Mn2+ व Cl− की उपस्थिति में जल का प्रकाश-अपघटन होता है और O2 मुक्त होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "What is the exact energy cost (ATP and NADPH) required in the Calvin–Benson (C3) cycle to fix ONE molecule of CO2, and therefore to synthesize ONE molecule of hexose (C6H12O6)?",
+      "qh": "कैल्विन-बेंसन (C3) चक्र में CO2 के एक अणु के स्थिरीकरण और इस प्रकार एक हेक्सोज (C6H12O6) अणु के संश्लेषण हेतु सटीक ऊर्जा लागत (ATP व NADPH) कितनी है?",
+      "oe": [
+        "2 ATP, 2 NADPH / 12 ATP, 12 NADPH",
+        "3 ATP, 2 NADPH / 18 ATP, 12 NADPH",
+        "5 ATP, 2 NADPH / 30 ATP, 12 NADPH",
+        "3 ATP, 3 NADPH / 18 ATP, 18 NADPH"
+      ],
+      "oh": [
+        "2 ATP, 2 NADPH / 12 ATP, 12 NADPH",
+        "3 ATP, 2 NADPH / 18 ATP, 12 NADPH",
+        "5 ATP, 2 NADPH / 30 ATP, 12 NADPH",
+        "3 ATP, 3 NADPH / 18 ATP, 18 NADPH"
+      ],
+      "a": 1,
+      "ee": "C3 cycle uses 3 ATP + 2 NADPH per CO2 (18 ATP + 12 NADPH per glucose). C4 cycle requires 2 extra ATP per CO2 for PEP regeneration, totaling 5 ATP + 2 NADPH per CO2 (30 ATP + 12 NADPH per glucose).",
+      "eh": "C3 चक्र में प्रति CO2 3 ATP + 2 NADPH (प्रति ग्लूकोज 18 ATP + 12 NADPH) लगते हैं, जबकि C4 चक्र में 5 ATP + 2 NADPH प्रति CO2 (30 ATP + 12 NADPH) लगते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In C4 plants (maize, sugarcane, sorghum) possessing Kranz anatomy, primary atmospheric CO2 fixation and the Calvin cycle (RuBisCO) are spatially separated into:",
+      "qh": "क्रैंज (Kranz) शारीरिकी वाले C4 पौधों (मक्का, गन्ना, ज्वार) में प्राथमिक CO2 स्थिरीकरण और कैल्विन चक्र (RuBisCO) स्थानिक रूप से किन कोशिकाओं में विभाजित होते हैं?",
+      "oe": [
+        "Bundle sheath and mesophyll",
+        "Epidermis and palisade cells",
+        "Mesophyll and bundle sheath",
+        "Guard cells and spongy cells"
+      ],
+      "oh": [
+        "बंडल शीथ और मीजोफिल",
+        "बाह्यत्वचा और पैलीसेड कोशिका",
+        "मीजोफिल और बंडल शीथ",
+        "द्वार कोशिका और स्पंजी कोशिका"
+      ],
+      "a": 2,
+      "ee": "In C4 plants, PEP carboxylase fixes CO2 into 4-carbon oxaloacetate (OAA) in mesophyll cells (which lack RuBisCO); malate/aspartate moves to bundle sheath cells where CO2 is released for RuBisCO.",
+      "eh": "C4 पौधों में PEP कार्बोक्सिलेस मीजोफिल कोशिकाओं में CO2 स्थिर कर OAA बनाता है, जबकि कैल्विन चक्र (RuBisCO) बंडल शीथ कोशिकाओं में संपन्न होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In Crassulacean Acid Metabolism (CAM) plants such as pineapple, Agave, and Opuntia, stomatal opening and nocturnal CO2 fixation by PEP carboxylase produce malic acid that is stored overnight in:",
+      "qh": "अनानास, एगेव और नागफनी जैसे CAM पौधों में रात को रंध्र खुलने पर PEP कार्बोक्सिलेस द्वारा बना मैलिक अम्ल रात्रि में कहाँ संचित किया जाता है?",
+      "oe": [
+        "Chloroplast stroma",
+        "Peroxisomal lumen",
+        "Mitochondrial matrix",
+        "Large central vacuole"
+      ],
+      "oh": [
+        "हरितलवक स्ट्रोमा में",
+        "परॉक्सीसोम ल्यूमेन में",
+        "माइटोकॉन्ड्रियल मैट्रिक्स में",
+        "विशाल केंद्रीय रिक्तिका में"
+      ],
+      "a": 3,
+      "ee": "CAM plants temporally separate fixation: stomata open at night (scotoactive), PEP carboxylase forms malic acid stored in vacuoles; during the day stomata close and malate is decarboxylated for Calvin cycle.",
+      "eh": "CAM पौधों में रात में रंध्र खुलते हैं और मैलिक अम्ल केंद्रीय रिक्तिका (Vacuole) में संचित होता है; दिन में रंध्र बंद रहकर इसी CO2 से कैल्विन चक्र चलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The C2 photorespiratory (glycolate) pathway in C3 plants requires sequential cooperation of which exact trio of cellular organelles?",
+      "qh": "C3 पौधों में C2 प्रकाश-श्वसन (ग्लाइकोलेट) पथ के पूर्ण संचालन हेतु किन तीन कोशिकांगों का क्रमिक सहयोग आवश्यक होता है?",
+      "oe": [
+        "Chloroplast, Peroxisome, Mitochondrion",
+        "Chloroplast, Golgi, Vacuole",
+        "Ribosome, Lysosome, Nucleus",
+        "Mitochondrion, ER, Chloroplast"
+      ],
+      "oh": [
+        "हरितलवक, परॉक्सीसोम, माइटोकॉन्ड्रिया",
+        "हरितलवक, गॉल्जीकाय, रिक्तिका",
+        "राइबोसोम, लाइसोसोम, केंद्रक",
+        "माइटोकॉन्ड्रिया, ER, हरितलवक"
+      ],
+      "a": 0,
+      "ee": "Photorespiration (C2 cycle) spans Chloroplast (RuBP + O2 -> phosphoglycolate -> glycolate) -> Peroxisome (glycolate -> glyoxylate -> glycine) -> Mitochondrion (2 glycine -> serine + CO2 + NH3).",
+      "eh": "प्रकाश-श्वसन (C2 चक्र) क्रमिक रूप से हरितलवक -> परॉक्सीसोम -> माइटोकॉन्ड्रिया में संपन्न होता है, जहाँ माइटोकॉन्ड्रिया में CO2 मुक्त होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The Emerson Enhancement Effect (1957)—where simultaneous illumination with red light (650 nm) and far-red light (>680 nm) yields a higher photosynthetic rate than the sum of both wavelengths separately—provided the first direct proof of:",
+      "qh": "इमर्सन संवर्धन प्रभाव (1957)—जिसमें लाल (650 nm) व सुदूर-लाल (>680 nm) प्रकाश एक साथ देने पर प्रकाश-संश्लेषण दर उनके अलग योग से अधिक होती है—ने किसका प्रथम प्रमाण दिया?",
+      "oe": [
+        "Dark reaction Calvin cycle",
+        "Two cooperating photosystems",
+        "C4 Kranz leaf anatomy",
+        "Photorespiratory CO2 release"
+      ],
+      "oh": [
+        "अप्रकाशीय कैल्विन चक्र का",
+        "दो सहयोगी प्रकाश-तंत्रों का",
+        "C4 क्रैंज पर्ण शारीरिकी का",
+        "प्रकाश-श्वसन CO2 निष्कासन का"
+      ],
+      "a": 1,
+      "ee": "Emerson's red drop (>680 nm) and enhancement effect proved that two distinct pigment systems (PS-I absorbing up to 700 nm and PS-II up to 680 nm) operate in series.",
+      "eh": "इमर्सन के रेड ड्रॉप और संवर्धन प्रभाव ने सिद्ध किया कि प्रकाश-संश्लेषण में दो भिन्न प्रकाश-तंत्र (PS-I व PS-II) श्रेणीक्रम में कार्य करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Why do C4 crops (maize, sorghum, sugarcane) show a very low CO2 compensation point (0–10 ppm) and negligible photorespiration compared to C3 crops (40–100 ppm)?",
+      "qh": "C3 फसलों (40–100 ppm) की तुलना में C4 फसलों (मक्का, ज्वार, गन्ना) का CO2 प्रतिपूर्ति बिंदु अत्यंत कम (0–10 ppm) और प्रकाश-श्वसन नगण्य क्यों होता है?",
+      "oe": [
+        "C4 leaves never absorb oxygen gas",
+        "C4 plants lack RuBisCO completely",
+        "PEP carboxylase lacks oxygenase activity",
+        "C4 chloroplasts lack thylakoid grana"
+      ],
+      "oh": [
+        "C4 पत्तियाँ ऑक्सीजन गैस अवशोषित नहीं करतीं",
+        "C4 पौधों में RuBisCO पूर्णतः अनुपस्थित है",
+        "PEP कार्बोक्सिलेस में ऑक्सीजिनेस क्रिया नहीं होती",
+        "C4 हरितलवक में थायलाकोइड नहीं होते"
+      ],
+      "a": 2,
+      "ee": "PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activity, pumping high CO2 into bundle sheath cells around RuBisCO and suppressing its oxygenase (photorespiratory) reaction.",
+      "eh": "PEP कार्बोक्सिलेस की CO2 के प्रति उच्च बंधुता होती है और इसमें ऑक्सीजिनेस क्रिया नहीं होती, जिससे बंडल शीथ में उच्च CO2 सांद्रता बनी रहती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the Calvin cycle, the first stable organic product formed upon carboxylation of Ribulose-1,5-bisphosphate (RuBP) by RuBisCO is:",
+      "qh": "कैल्विन चक्र में RuBisCO द्वारा राइबुलोज-1,5-बिसफॉस्फेट (RuBP) के कार्बोक्सिलीकरण से बनने वाला प्रथम स्थायी कार्बनिक उत्पाद कौन सा है?",
+      "oe": [
+        "Oxaloacetic acid (4C)",
+        "Phosphoenolpyruvate (3C)",
+        "Malic acid (4C)",
+        "3-Phosphoglyceric acid (3C)"
+      ],
+      "oh": [
+        "ऑक्जेलोएसिटिक अम्ल (4C)",
+        "फॉस्फोइनॉलपाइरूवेट (3C)",
+        "मैलिक अम्ल (4C)",
+        "3-फॉस्फोग्लिसरिक अम्ल (3C)"
+      ],
+      "a": 3,
+      "ee": "In C3 plants, RuBP (5C) + CO2 -> unstable 6C intermediate -> two molecules of 3-PGA (3-phosphoglyceric acid, 3C). In C4/CAM, the first stable product is 4-carbon OAA.",
+      "eh": "C3 पौधों में प्रथम स्थायी उत्पाद 3-कार्बन वाला 3-फॉस्फोग्लिसरिक अम्ल (3-PGA) है, जबकि C4 पौधों में 4-कार्बन वाला ऑक्जेलोएसिटिक अम्ल (OAA) है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Unlike non-cyclic photophosphorylation, Cyclic Photophosphorylation involves only Photosystem I (P700) in stroma lamellae and produces:",
+      "qh": "अचक्रीय प्रकाश-फॉस्फोरिलीकरण के विपरीत, चक्रीय प्रकाश-फॉस्फोरिलीकरण में केवल प्रकाश-तंत्र I (P700) भाग लेता है और क्या उत्पन्न करता है?",
+      "oe": [
+        "Only ATP (no NADPH or O2)",
+        "ATP, NADPH, and O2",
+        "Only NADPH and O2",
+        "Glucose and water directly"
+      ],
+      "oh": [
+        "केवल ATP (कोई NADPH/O2 नहीं)",
+        "ATP, NADPH और O2",
+        "केवल NADPH और O2",
+        "सीधे ग्लूकोज व जल"
+      ],
+      "a": 0,
+      "ee": "Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water splitting (O2) nor NADP+ reduction occurs.",
+      "eh": "चक्रीय प्रकाश-फॉस्फोरिलीकरण में केवल ATP बनता है; इसमें न तो जल का अपघटन (O2) होता है और न ही NADPH का निर्माण होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "According to Blackman's Law of Limiting Factors (1905), when a physiological process like photosynthesis is conditioned by several factors, its rate is limited by the pace of the:",
+      "qh": "ब्लैकमैन के सीमाकारी कारक नियम (1905) के अनुसार, जब प्रकाश-संश्लेषण जैसी प्रक्रिया अनेक कारकों से प्रभावित होती है, तो उसकी दर किसके द्वारा सीमित होती है?",
+      "oe": [
+        "Most abundant factor",
+        "Slowest (minimal) factor",
+        "Average of all factors",
+        "Highest temperature factor"
+      ],
+      "oh": [
+        "सर्वाधिक प्रचुर कारक द्वारा",
+        "सबसे धीमे (न्यूनतम) कारक द्वारा",
+        "सभी कारकों के औसत द्वारा",
+        "उच्चतम तापमान कारक द्वारा"
+      ],
+      "a": 1,
+      "ee": "Blackman's Law of Limiting Factors states that the rate of a multi-factor process is governed by whichever factor is nearest to its minimum value.",
+      "eh": "ब्लैकमैन के नियम के अनुसार, बहु-कारक प्रक्रिया की दर सदैव उस कारक से नियंत्रित होती है जो अपने न्यूनतम मान के सबसे निकट हो।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The Warburg Effect (1920) in C3 plants refers to the reversible inhibition of net photosynthesis caused by:",
+      "qh": "C3 पौधों में वारबर्ग प्रभाव (1920) किसके कारण होने वाले शुद्ध प्रकाश-संश्लेषण के उत्क्रमणीय अवरोध को दर्शाता है?",
+      "oe": [
+        "Blue light monochromatic exposure",
+        "High atmospheric CO2 concentration",
+        "High atmospheric O2 concentration",
+        "Low nighttime air temperature"
+      ],
+      "oh": [
+        "नीले एकवर्णी प्रकाश का प्रभाव",
+        "उच्च वायुमंडलीय CO2 सांद्रता",
+        "उच्च वायुमंडलीय O2 सांद्रता",
+        "कम रात्रिकालीन वायु तापमान"
+      ],
+      "a": 2,
+      "ee": "High O2 (21% vs 2%) competitively stimulates the oxygenase activity of RuBisCO over carboxylation, accelerating photorespiration and suppressing net C3 photosynthesis (Warburg effect).",
+      "eh": "उच्च ऑक्सीजन सांद्रता RuBisCO की ऑक्सीजिनेस क्रिया को बढ़ावा देकर प्रकाश-श्वसन बढ़ाती है और C3 प्रकाश-संश्लेषण को घटाती है (वारबर्ग प्रभाव)।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which herbicide class (e.g., DCMU / Diuron and Atrazine) kills broadleaf and grass weeds specifically by blocking electron transfer from QA to QB on the D1 protein of:",
+      "qh": "DCMU (डायूरॉन) और एट्राजीन जैसे शाकनाशी विशेष रूप से किस प्रकाश-तंत्र के D1 प्रोटीन पर QA से QB तक इलेक्ट्रॉन प्रवाह को अवरुद्ध करके खरपतवार नष्ट करते हैं?",
+      "oe": [
+        "PEP carboxylase",
+        "Photosystem I",
+        "Rubisco activase",
+        "Photosystem II"
+      ],
+      "oh": [
+        "PEP कार्बोक्सिलेस",
+        "प्रकाश-तंत्र I",
+        "रुबिस्को एक्टिवेस",
+        "प्रकाश-तंत्र II"
+      ],
+      "a": 3,
+      "ee": "Triazines (atrazine) and substituted ureas (diuron/DCMU) bind the QB site of PS-II, halting linear electron flow and generating destructive reactive oxygen species; Paraquat diverts electrons from PS-I.",
+      "eh": "एट्राजीन व डायूरॉन (DCMU) PS-II के QB स्थल पर इलेक्ट्रॉन परिवहन रोकते हैं, जबकि पैराक्वाट PS-I से इलेक्ट्रॉन विचलित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In Peter Mitchell's Chemiosmotic Hypothesis of photophosphorylation, ATP synthesis by chloroplast ATP synthase is driven directly by the proton motive force generated when H+ ions accumulate inside the:",
+      "qh": "पीटर मिशेल की रसोपरासरणी परिकल्पना के अनुसार, हरितलवक ATP सिंथेज़ द्वारा ATP संश्लेषण उस प्रोटॉन प्रवणता से चलता है जब H+ आयन कहाँ संचित होते हैं?",
+      "oe": [
+        "Thylakoid lumen",
+        "Chloroplast stroma",
+        "Outer envelope space",
+        "Cytosolic matrix"
+      ],
+      "oh": [
+        "थायलाकोइड ल्यूमेन में",
+        "हरितलवक स्ट्रोमा में",
+        "बाहरी आवरण स्थान में",
+        "कोशिकाद्रव्य मैट्रिक्स में"
+      ],
+      "a": 0,
+      "ee": "Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the stroma through CF0–CF1 drives ATP synthesis.",
+      "eh": "जल-अपघटन और प्लास्टोक्विनोन द्वारा H+ आयन थायलाकोइड ल्यूमेन में संचित होते हैं; उनके स्ट्रोमा में लौटने पर ATP सिंथेज़ ATP बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which crop belongs to the C4 photosynthetic group, alongside maize, sugarcane, sorghum, and pearl millet?",
+      "qh": "मक्का, गन्ना, ज्वार और बाजरा के साथ निम्नलिखित में से कौन सी फसल C4 प्रकाश-संश्लेषण समूह से संबंधित है?",
+      "oe": [
+        "Wheat (Triticum aestivum)",
+        "Amaranthus (Amaranthus spp.)",
+        "Soybean (Glycine max)",
+        "Rice (Oryza sativa)"
+      ],
+      "oh": [
+        "गेहूँ (Triticum aestivum)",
+        "चौलाई (Amaranthus spp.)",
+        "सोयाबीन (Glycine max)",
+        "धान (Oryza sativa)"
+      ],
+      "a": 1,
+      "ee": "Amaranthus (dicot C4), along with maize, sorghum, bajra, sugarcane, finger millet, and Bermuda grass, is a C4 plant; wheat, rice, barley, cotton, and soybean are C3 plants.",
+      "eh": "चौलाई (Amaranthus, एक द्विबीजपत्री C4 पौधा) C4 समूह में आती है, जबकि गेहूँ, धान, जौ, कपास और सोयाबीन C3 फसलें हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In the Hatch–Slack (C4) pathway, bundle sheath chloroplasts are characteristically distinct from mesophyll chloroplasts because bundle sheath chloroplasts are:",
+      "qh": "हैच-स्लैक (C4) पथ में बंडल शीथ के हरितलवक मीजोफिल के हरितलवकों से विशिष्ट रूप से भिन्न क्यों होते हैं?",
+      "oe": [
+        "Devoid of starch grains always",
+        "Granate with active PS-II only",
+        "Agranate with abundant RuBisCO",
+        "Smaller with high PEP carboxylase"
+      ],
+      "oh": [
+        "सदैव स्टार्च कणों से रहित",
+        "ग्रेनल व केवल सक्रिय PS-II युक्त",
+        "अग्रेनल व प्रचुर RuBisCO युक्त",
+        "छोटे व उच्च PEP कार्बोक्सिलेस युक्त"
+      ],
+      "a": 2,
+      "ee": "Dimorphic chloroplasts in C4 leaves: mesophyll chloroplasts are small with well-developed grana (PS-II active); bundle sheath chloroplasts are large, agranal (lacking PS-II so no O2 evolution), and rich in RuBisCO & starch.",
+      "eh": "C4 पत्तियों के बंडल शीथ हरितलवक बड़े, अग्रेनल (PS-II रहित, जिससे O2 नहीं बनती) तथा RuBisCO व स्टार्च से भरपूर होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In C3 plants, what is the primary physiological reason for the rapid decline in net photosynthesis above 30–35°C?",
+      "qh": "C3 पौधों में 30–35°C से अधिक तापमान पर शुद्ध प्रकाश-संश्लेषण में तीव्र गिरावट का प्रमुख दैहिक कारण क्या है?",
+      "oe": [
+        "Stomata stay locked wide open",
+        "Chlorophyll freezes in stroma",
+        "PEP carboxylase denatures at 30°C",
+        "CO2 solubility drops more than O2"
+      ],
+      "oh": [
+        "रंध्र पूर्णतः खुले रह जाते हैं",
+        "स्ट्रोमा में क्लोरोफिल जम जाता है",
+        "PEP कार्बोक्सिलेस 30°C पर नष्ट होता है",
+        "O2 की तुलना में CO2 घुलनशीलता अधिक घटती है"
+      ],
+      "a": 3,
+      "ee": "As temperature rises, the dissolved CO2/O2 ratio declines and RuBisCO's relative affinity for O2 rises, dramatically increasing photorespiratory carbon loss in C3 species.",
+      "eh": "तापमान बढ़ने पर जल में O2 की अपेक्षा CO2 की घुलनशीलता अधिक घटती है और RuBisCO की O2 बंधुता बढ़ती है, जिससे प्रकाश-श्वसन तेजी से बढ़ता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In the Calvin cycle, how many turns (CO2 molecules fixed) are required to export ONE net molecule of triose phosphate (Glyceraldehyde-3-phosphate, 3C) for sucrose/starch synthesis?",
+      "qh": "कैल्विन चक्र में सुक्रोज/स्टार्च संश्लेषण हेतु ट्रायोज फॉस्फेट (G3P, 3C) के एक शुद्ध अणु के निर्यात के लिए चक्र के कितने चक्कर (CO2 अणु) आवश्यक हैं?",
+      "oe": [
+        "3 turns (3 CO2)",
+        "1 turn (1 CO2)",
+        "6 turns (6 CO2)",
+        "12 turns (12 CO2)"
+      ],
+      "oh": [
+        "3 चक्कर (3 CO2)",
+        "1 चक्कर (1 CO2)",
+        "6 चक्कर (6 CO2)",
+        "12 चक्कर (12 CO2)"
+      ],
+      "a": 0,
+      "ee": "3 turns fix 3 CO2 into 6 G3P molecules: 1 G3P (3C) is exported as net gain, while 5 G3P (15C) regenerate 3 RuBP (15C). Exporting 1 hexose (6C) takes 6 turns.",
+      "eh": "3 चक्करों में 3 CO2 से 6 G3P बनते हैं, जिनमें से 1 G3P शुद्ध उत्पाद के रूप में बाहर जाता है और 5 G3P पुनः 3 RuBP बनाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The Quantum Requirement of photosynthesis—the minimum number of light photons needed to evolve ONE molecule of O2 (or fix one CO2)—is experimentally found to be:",
+      "qh": "प्रकाश-संश्लेषण की क्वांटम आवश्यकता—अर्थात् O2 के एक अणु के उत्सर्जन (या एक CO2 के स्थिरीकरण) हेतु आवश्यक न्यूनतम फोटॉन की संख्या—प्रायोगिक रूप से कितनी होती है?",
+      "oe": [
+        "2 to 4 quanta",
+        "8 to 10 quanta",
+        "16 to 20 quanta",
+        "24 to 30 quanta"
+      ],
+      "oh": [
+        "2 से 4 क्वांटा",
+        "8 से 10 क्वांटा",
+        "16 से 20 क्वांटा",
+        "24 से 30 क्वांटा"
+      ],
+      "a": 1,
+      "ee": "Transferring 4 electrons from 2 H2O through both PS-II and PS-I requires at least 8 photons (experimentally 8–10 quanta per O2); Quantum Yield = 1/8 = 0.125 (12.5%).",
+      "eh": "2 H2O से 4 इलेक्ट्रॉन को PS-II व PS-I दोनों से गुजारने में न्यूनतम 8–10 फोटॉन (क्वांटा) लगते हैं; क्वांटम लब्धि = 1/8 = 0.125 होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which accessory photosynthetic pigments protect chlorophyll a reaction centres from photo-oxidative damage (singlet oxygen quenching) under intense sunlight?",
+      "qh": "कौन से सहायक प्रकाश-संश्लेषी वर्णक तीव्र सूर्यप्रकाश में क्लोरोफिल-a प्रतिक्रिया केंद्रों की प्रकाश-ऑक्सीकरणीय क्षति से रक्षा करते हैं?",
+      "oe": [
+        "Anthocyanins",
+        "Phycobilins",
+        "Carotenoids",
+        "Leghaemoglobins"
+      ],
+      "oh": [
+        "एंथोसायनिन",
+        "फाइकोबिलिन्स",
+        "कैरोटीनॉइड्स",
+        "लेगहीमोग्लोबिन"
+      ],
+      "a": 2,
+      "ee": "Carotenoids (beta-carotene and xanthophylls like violaxanthin/zeaxanthin) harvest blue-green light and dissipate excess excitation energy as heat (non-photochemical quenching).",
+      "eh": "कैरोटीनॉइड्स (कैरोटीन व ज़ैंथोफिल) अतिरिक्त प्रकाश ऊर्जा को ऊष्मा के रूप में विसर्जित कर क्लोरोफिल-a को प्रकाश-ऑक्सीकरण से बचाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Who demonstrated using heavy oxygen isotope (18O) labeled water (H2¹⁸O) that the molecular oxygen evolved during photosynthesis originates exclusively from water and NOT from CO2?",
+      "qh": "भारी ऑक्सीजन समस्थानिक (18O) युक्त जल (H2¹⁸O) का उपयोग करके किसने सिद्ध किया कि प्रकाश-संश्लेषण में मुक्त O2 केवल जल से आती है, CO2 से नहीं?",
+      "oe": [
+        "Melvin Calvin and Benson",
+        "Robert Hill (1937)",
+        "Hatch and Slack (1966)",
+        "Ruben and Kamen (1941)"
+      ],
+      "oh": [
+        "मेल्विन कैल्विन और बेंसन",
+        "रॉबर्ट हिल (1937)",
+        "हैच और स्लैक (1966)",
+        "रुबेन और कामेन (1941)"
+      ],
+      "a": 3,
+      "ee": "Ruben, Randall, Kamen & Hyde (1941) used H2¹⁸O in Chlorella to prove O2 comes from H2O (confirming Van Niel's hypothesis); Robert Hill showed O2 evolution by isolated chloroplasts.",
+      "eh": "रुबेन और कामेन (1941) ने क्लोरेला में H2¹⁸O के प्रयोग से सिद्ध किया कि मुक्त ऑक्सीजन जल से आती है, CO2 से नहीं।"
+    }
+  ]
+}

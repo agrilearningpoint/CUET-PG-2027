@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 21 · Test 21B: N42 Insect Ecology & Pest Categories | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 21 · Test 21B: N42 Insect Ecology & Pest Categories", "nA": 20, "nB": 0, "dur": 1200, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "In Stern et al. (1959) pest management theory, the lowest pest population density that will cause economic damage (where cost of control equals value of crop loss prevented) is:", "qh": "स्टर्न एवं सहयोगियों (1959) के सिद्धांत में वह न्यूनतम कीट घनत्व जो आर्थिक क्षति पहुँचाता है (जहाँ नियंत्रण लागत = बचाई गई क्षति का मूल्य), क्या कहलाता है?", "oe": ["Economic Injury Level", "Economic Threshold Level", "General Equilibrium Position", "Damage Boundary"], "oh": ["आर्थिक क्षति स्तर (EIL)", "आर्थिक देहली स्तर (ETL)", "सामान्य संतुलन स्थिति (GEP)", "क्षति सीमा (DB)"], "a": 0, "ee": "Economic Injury Level (EIL) = C / (V × I × D × K), the break-even pest density where management cost equals the monetary loss prevented.", "eh": "आर्थिक क्षति स्तर (EIL) वह संतुलन बिंदु है जहाँ नियंत्रण का खर्च बचाई गई फसल क्षति के मूल्य के बराबर होता है।"}, {"s": "A", "qe": "Why is the Economic Threshold Level (ETL, also called Action Threshold) always established BELOW the Economic Injury Level (EIL)?", "qh": "आर्थिक देहली स्तर (ETL / क्रिया स्तर) को सदैव आर्थिक क्षति स्तर (EIL) से नीचे क्यों निर्धारित किया जाता है?", "oe": ["To ensure pest eradication", "To allow lead time for control", "To reduce pesticide resistance", "To raise general equilibrium"], "oh": ["कीट के पूर्ण उन्मूलन हेतु", "नियंत्रण क्रिया हेतु समय मिलने के लिए", "कीटनाशी प्रतिरोध घटाने हेतु", "सामान्य संतुलन बढ़ाने हेतु"], "a": 1, "ee": "ETL is the operational density at which control measures must be initiated so that the rising pest population is checked before it reaches EIL.", "eh": "ETL पर नियंत्रण शुरू करने से इतना समय मिल जाता है कि बढ़ती कीट संख्या EIL (आर्थिक क्षति) तक पहुँचने से पहले ही रुक जाए।"}, {"s": "A", "qe": "A pest whose General Equilibrium Position (GEP) lies persistently ABOVE the Economic Injury Level (EIL)—requiring regular intervention every season (e.g., cotton bollworm, DBM)—is a:", "qh": "ऐसा कीट जिसकी सामान्य संतुलन स्थिति (GEP) सदैव आर्थिक क्षति स्तर (EIL) से ऊपर रहती है और हर मौसम नियंत्रण मांगता है (जैसे कपास बॉलवर्म), क्या कहलाता है?", "oe": ["Major pest", "Sporadic pest", "Key pest", "Potential pest"], "oh": ["प्रमुख कीट (Major pest)", "छिटपुट कीट (Sporadic pest)", "मुख्य कीट (Key pest)", "संभावित कीट (Potential pest)"], "a": 2, "ee": "Key pests are the most severe, perennial pests with GEP permanently above EIL/DB; lowering their GEP via resistant cultivars or biocontrol is the core goal of IPM.", "eh": "मुख्य कीट (Key pests) वे स्थायी गंभीर कीट हैं जिनका GEP सदैव EIL से ऊपर रहता है; प्रतिरोधी किस्मों से इनका GEP नीचे लाना IPM का लक्ष्य है।"}, {"s": "A", "qe": "Which pest category has a General Equilibrium Position (GEP) normally well below EIL, yet erupts into severe outbreaks under unusual favorable weather (e.g., red hairy caterpillar, white grub)?", "qh": "किस कीट श्रेणी का GEP सामान्यतः EIL से काफी नीचे रहता है, परंतु असामान्य अनुकूल मौसम में यह अचानक भयंकर प्रकोप करता है (जैसे लाल रोएंदार सूँडी, सफेद लट)?", "oe": ["Key pest", "Potential pest", "Regular pest", "Sporadic pest"], "oh": ["मुख्य कीट", "संभावित कीट", "नियमित कीट", "छिटपुट कीट"], "a": 3, "ee": "Sporadic (occasional) pests cross EIL only in isolated years or localities when abiotic/biotic checks fail, e.g., Amsacta albistriga, Holotrichia, and locusts.", "eh": "छिटपुट कीट (Sporadic pests) केवल विशिष्ट अनुकूल वर्षों में EIL पार करते हैं, जैसे लाल रोएंदार सूँडी और सफेद लट।"}, {"s": "A", "qe": "In insect population ecology, the concept of 'Biotic Potential'—an organism's inherent maximum reproductive capacity under ideal unlimited conditions—was coined by:", "qh": "कीट समष्टि पारिस्थितिकी में 'जैविक क्षमता' (Biotic Potential—आदर्श परिस्थितियों में जीव की अधिकतम प्रजनन क्षमता) की अवधारणा किसने दी?", "oe": ["R.N. Chapman (1928)", "V.M. Stern (1959)", "A.J. Nicholson (1933)", "R.H. MacArthur (1967)"], "oh": ["आर.एन. चैपमैन (1928)", "वी.एम. स्टर्न (1959)", "ए.जे. निकोलसन (1933)", "आर.एच. मैकआर्थर (1967)"], "a": 0, "ee": "R.N. Chapman (1928) defined Biotic Potential (reproductive + survival potential) and Environmental Resistance (sum of biotic and abiotic limiting factors).", "eh": "आर.एन. चैपमैन (1928) ने जैविक क्षमता (Biotic Potential) और पर्यावरणीय प्रतिरोध (Environmental Resistance) की अवधारणा प्रस्तुत की।"}, {"s": "A", "qe": "In the r- and K-selection continuum (MacArthur & Wilson), aphids, thrips, and migratory locusts are classic r-strategist pests because they exhibit:", "qh": "r- और K-चयन सिद्धांत (मैकआर्थर व विल्सन) में माहूँ, थ्रिप्स और टिड्डियाँ आदर्श r-रणनीतिकार कीट क्यों माने जाते हैं?", "oe": ["Low fecundity and long life", "High fecundity and rapid dispersal", "Strong parental care and large size", "Stable density near carrying capacity"], "oh": ["कम प्रजनन व लंबा जीवन", "उच्च प्रजनन व तीव्र प्रसार", "मजबूत पैतृक देखभाल व बड़ा आकार", "वहन क्षमता के पास स्थिर संख्या"], "a": 1, "ee": "r-strategists have small body size, short generation time, high intrinsic rate of increase (rm), high dispersal, and boom-and-bust dynamics in ephemeral crop habitats.", "eh": "r-रणनीतिकार कीटों में छोटा आकार, अल्प जीवनचक्र, अत्यधिक प्रजनन दर (rm) और अस्थायी फसल आवासों में तीव्र प्रसार होता है।"}, {"s": "A", "qe": "How does true 'diapause' fundamentally differ from simple quiescence (hibernation or aestivation) in insect seasonal survival?", "qh": "कीटों के मौसमी उत्तरजीविता में वास्तविक 'डायपॉज' (Diapause) सामान्य सुषुप्तावस्था (हाइबरनेशन/एस्टिवेशन) से मूलतः कैसे भिन्न है?", "oe": ["Induced only by freezing cold", "Broken immediately by warm rain", "Triggered in advance by token stimuli", "Occurs only in adult beetles"], "oh": ["केवल हिमांक ठंड से प्रेरित", "गर्म वर्षा से तुरंत टूटने वाला", "संकेत उद्दीपनों द्वारा पूर्व-प्रेरित", "केवल वयस्क भृंगों में होने वाला"], "a": 2, "ee": "Diapause is neurohormonally programmed in advance by token stimuli (especially photoperiod/day length) before adverse weather arrives, and requires a specific cue to terminate.", "eh": "डायपॉज प्रतिकूल मौसम आने से पहले ही दीप्तिकाल जैसे संकेत उद्दीपनों से हार्मोन द्वारा पूर्व-निर्धारित होता है और तुरंत नहीं टूटता।"}, {"s": "A", "qe": "In the EIL formula EIL = C / (V × I × D × K), if the market price of the crop (V) doubles while management cost (C) remains constant, the EIL will:", "qh": "EIL सूत्र EIL = C / (V × I × D × K) में यदि फसल का बाजार मूल्य (V) दोगुना हो जाए और नियंत्रण लागत (C) स्थिर रहे, तो EIL पर क्या प्रभाव पड़ेगा?", "oe": ["Double", "Quadruple", "Remain unchanged", "Halve"], "oh": ["दोगुना हो जाएगा", "चार गुना हो जाएगा", "अपरिवर्तित रहेगा", "आधा हो जाएगा"], "a": 3, "ee": "EIL is inversely proportional to crop value (V); higher-value crops tolerate fewer pests before economic injury occurs, so EIL drops by half.", "eh": "EIL फसल के मूल्य (V) के व्युत्क्रमानुपाती होता है; मूल्य दोगुना होने पर कम कीट भी आर्थिक क्षति करेंगे, अतः EIL आधा हो जाएगा।"}, {"s": "A", "qe": "An insect species that currently causes no economic loss in an agro-ecosystem, but can escalate into a serious pest if natural enemies are wiped out by broad-spectrum sprays, is a:", "qh": "ऐसी कीट प्रजाति जो वर्तमान में आर्थिक क्षति नहीं करती, परंतु व्यापक कीटनाशी से प्राकृतिक शत्रु नष्ट होने पर गंभीर कीट बन सकती है, क्या कहलाती है?", "oe": ["Potential pest", "Key pest", "Migrant pest", "Regular pest"], "oh": ["संभावित कीट", "मुख्य कीट", "प्रवासी कीट", "नियमित कीट"], "a": 0, "ee": "Potential pests have GEP far below EIL under natural balance, but indiscriminate chemical spraying can trigger secondary pest outbreaks (e.g., red spider mites, whiteflies).", "eh": "संभावित कीट (Potential pests) सामान्य संतुलन में हानिरहित होते हैं, परंतु अंधाधुंध छिड़काव से प्राकृतिक शत्रु घटने पर प्रकोप कर बैठते हैं।"}, {"s": "A", "qe": "The average population density of an insect pest maintained over a long period of time in the absence of permanent environmental change is termed:", "qh": "स्थायी पर्यावरणीय परिवर्तन की अनुपस्थिति में लंबी अवधि तक बने रहने वाले किसी कीट के औसत जनसंख्या घनत्व को क्या कहते हैं?", "oe": ["Economic Injury Level", "General Equilibrium Position", "Damage Boundary", "Carrying Capacity"], "oh": ["आर्थिक क्षति स्तर", "सामान्य संतुलन स्थिति (GEP)", "क्षति सीमा (DB)", "वहन क्षमता (K)"], "a": 1, "ee": "General Equilibrium Position (GEP) is the long-term mean density around which a pest population fluctuates due to density-dependent and density-independent factors.", "eh": "सामान्य संतुलन स्थिति (GEP) वह दीर्घकालिक औसत घनत्व है जिसके इर्द-गिर्द कीट की आबादी घटती-बढ़ती रहती है।"}, {"s": "A", "qe": "Which abiotic ecological factor is considered the primary 'density-independent' mortality agent governing seasonal insect abundance in rainfed Indian agriculture?", "qh": "वर्षा आधारित भारतीय कृषि में मौसमी कीट संख्या को नियंत्रित करने वाला प्रमुख 'घनत्व-स्वतंत्र' (Density-independent) अजैविक कारक कौन सा है?", "oe": ["Parasitoid attack rate", "Intraspecific competition", "Weather extremes and rainfall", "Predator functional response"], "oh": ["परजीवी आक्रमण दर", "अंतर्जातीय प्रतिस्पर्धा", "मौसम की चरम सीमाएँ व वर्षा", "परभक्षी क्रियात्मक प्रतिक्रिया"], "a": 2, "ee": "Abiotic weather factors (temperature, heavy rain, humidity, drought) kill a similar proportion regardless of pest density (density-independent), whereas natural enemies and competition are density-dependent.", "eh": "तापमान, भारी वर्षा व सूखा जैसे अजैविक कारक कीट घनत्व से स्वतंत्र होकर मृत्यु दर तय करते हैं, जबकि परभक्षी घनत्व-निर्भर होते हैं।"}, {"s": "A", "qe": "In insect thermal ecology, the accumulated heat energy above the lower developmental threshold required to complete a life stage (measured in Degree-Days) is called the:", "qh": "कीट तापीय पारिस्थितिकी में किसी जीवन अवस्था को पूर्ण करने हेतु न्यूनतम विकास सीमा से ऊपर संचित ऊष्मा ऊर्जा (डिग्री-डे में) क्या कहलाती है?", "oe": ["Biotic potential", "Environmental resistance", "Photoperiodic cue", "Thermal constant"], "oh": ["जैविक क्षमता", "पर्यावरणीय प्रतिरोध", "दीप्तिकाल संकेत", "तापीय स्थिरांक"], "a": 3, "ee": "Thermal constant K = D × (T − t0), where D = days, T = ambient temperature, and t0 = developmental threshold; it predicts pest emergence and generation peaks.", "eh": "तापीय स्थिरांक K = D × (T − t0) डिग्री-डे में मापा जाता है और कीटों के प्रकोप व पीढ़ी पूर्वानुमान में उपयोग होता है।"}, {"s": "A", "qe": "In an insect life table, if the net reproductive rate (R0) of a pest population is strictly greater than 1.0 (R0 > 1), the population is:", "qh": "कीट जीवन सारणी (Life table) में यदि किसी कीट आबादी की शुद्ध प्रजनन दर (R0) 1.0 से अधिक (R0 > 1) है, तो आबादी की स्थिति क्या होगी?", "oe": ["Increasing exponentially", "Declining toward extinction", "Stationary at equilibrium", "Entering obligate diapause"], "oh": ["तेजी से बढ़ती हुई", "विलुप्ति की ओर घटती हुई", "संतुलन पर स्थिर", "अनिवार्य डायपॉज में प्रवेश"], "a": 0, "ee": "R0 = Σ(lx·mx) is the mean female offspring per female per generation: R0 > 1 means growing population (rm > 0), R0 = 1 means stationary, and R0 < 1 means declining.", "eh": "R0 > 1 का अर्थ बढ़ती हुई आबादी (rm > 0), R0 = 1 का अर्थ स्थिर आबादी और R0 < 1 का अर्थ घटती हुई आबादी है।"}, {"s": "A", "qe": "Which pest category describes non-resident insects like the desert locust (Schistocerca gregaria) that breed in distant desert belts and invade crop zones in swarms?", "qh": "रेगिस्तानी टिड्डी (Schistocerca gregaria) जैसे अनिवासी कीट जो दूरस्थ मरुस्थलीय क्षेत्रों में प्रजनन कर झुंड में फसल क्षेत्रों पर आक्रमण करते हैं, किस श्रेणी में आते हैं?", "oe": ["Persistent pest", "Migrant pest", "Minor pest", "Endemic pest"], "oh": ["स्थायी कीट", "प्रवासी कीट", "गौण कीट", "स्थानिक कीट"], "a": 1, "ee": "Migrant pests (desert locust, armyworm Spodoptera exempta) are non-resident species that travel long distances in swarms and cause sudden catastrophic crop loss.", "eh": "प्रवासी कीट (रेगिस्तानी टिड्डी, आर्मीवर्म) दूर से झुंड में आकर फसलों को अचानक भारी नुकसान पहुँचाते हैं।"}, {"s": "A", "qe": "The phenomenon where a single insect species (such as the desert locust) transforms from a solitary green form into a gregarious yellow-black swarming form at high density is:", "qh": "वह घटना जिसमें एक ही कीट प्रजाति (जैसे रेगिस्तानी टिड्डी) उच्च घनत्व पर एकाकी हरे रूप से झुंड बनाने वाले पीले-काले रूप में बदल जाती है, क्या कहलाती है?", "oe": ["Cyclomorphosis", "Parthenogenesis", "Phase polyphenism", "Hypermetamorphosis"], "oh": ["साइक्लोमॉर्फोसिस", "अनिषेकजनन", "फेज़ पॉलीफेनिज़्म", "हाइपरमेटामॉर्फोसिस"], "a": 2, "ee": "Phase polyphenism (Uvarov's Phase Theory, 1921) explains density-dependent transition between solitarious and gregarious phases in locusts, triggered by tactile crowding and serotonin.", "eh": "उवारोव के फेज़ सिद्धांत (1921) के अनुसार उच्च घनत्व व स्पर्श से टिड्डी एकाकी अवस्था से झुंड अवस्था (फेज़ पॉलीफेनिज़्म) में बदलती है।"}, {"s": "A", "qe": "In the Damage Boundary (DB) vs. EIL framework (Pedigo), what does the Damage Boundary specifically represent?", "qh": "पेडिगो के क्षति सीमा (DB) बनाम EIL ढाँचे में 'क्षति सीमा' (Damage Boundary) विशेष रूप से क्या दर्शाती है?", "oe": ["Maximum tolerable pesticide cost", "Point of total crop failure", "Peak adult pheromone trap catch", "Lowest injury causing yield loss"], "oh": ["अधिकतम सहनीय कीटनाशी खर्च", "पूर्ण फसल विफलता का बिंदु", "फेरोमोन ट्रैप में अधिकतम कीट संख्या", "मापने योग्य उपज हानि वाली न्यूनतम क्षति"], "a": 3, "ee": "Damage Boundary (DB) is the lowest level of injury where yield reduction can be statistically measured; EIL is always greater than or equal to DB.", "eh": "क्षति सीमा (DB) वह न्यूनतम आघात है जहाँ मापने योग्य उपज हानि शुरू होती है; EIL सदैव DB के बराबर या उससे अधिक होता है।"}, {"s": "A", "qe": "In Holling's functional response curves for insect predators, the sigmoid (S-shaped) Type III curve is ecologically most stabilizing because predators:", "qh": "कीट परभक्षियों के लिए हॉलिंग की क्रियात्मक प्रतिक्रिया वक्रों में S-आकार का टाइप-III वक्र पारिस्थितिक रूप से सर्वाधिक स्थिर क्यों होता है?", "oe": ["Increase attack at higher prey density", "Consume prey at a constant flat rate", "Stop feeding once prey density rises", "Attack only non-pest host plants"], "oh": ["उच्च शिकार घनत्व पर आक्रमण दर बढ़ाते हैं", "सदैव स्थिर दर से शिकार खाते हैं", "शिकार बढ़ने पर भोजन बंद करते हैं", "केवल गैर-कीट पौधों पर हमला करते हैं"], "a": 0, "ee": "Type III functional response shows positive density-dependent predation (prey switching / learning), which can regulate pest populations below EIL; Type II is hyperbolic.", "eh": "टाइप-III वक्र में परभक्षी अधिक घनत्व वाले शिकार की ओर मुड़कर (घनत्व-निर्भर) उसकी आबादी को EIL के नीचे नियंत्रित कर सकते हैं।"}, {"s": "A", "qe": "Which summer dormancy adaptation enables pests like the red hairy caterpillar pupa or cotton pink bollworm larva to survive extreme heat and drought?", "qh": "कौन सा ग्रीष्मकालीन सुषुप्तावस्था अनुकूलन लाल रोएंदार सूँडी के प्यूपा या कपास गुलाबी सुंडी के लार्वा को भीषण गर्मी व सूखे में जीवित रखता है?", "oe": ["Hibernation", "Aestivation", "Migration", "Parthenogenesis"], "oh": ["शीत निष्क्रियता (Hibernation)", "ग्रीष्म निष्क्रियता (Aestivation)", "प्रवासन (Migration)", "अनिषेकजनन"], "a": 1, "ee": "Aestivation is summer dormancy triggered by high temperature and desiccation; hibernation is winter dormancy triggered by low temperature.", "eh": "अत्यधिक गर्मी व सूखे से बचने की निष्क्रियता ग्रीष्म निष्क्रियता (एस्टिवेशन) और सर्दी से बचने की अवस्था शीत निष्क्रियता (हाइबरनेशन) है।"}, {"s": "A", "qe": "In Indian rice ecosystems, brown planthopper (BPH) populations often explode after repeated synthetic pyrethroid sprays against leaf folders; this ecological backlash is termed:", "qh": "भारतीय धान पारिस्थितिकी में लीफ फोल्डर के विरुद्ध सिंथेटिक पाइरेथ्रॉइड के बार-बार छिड़काव से भूरे फुदके (BPH) का अचानक विस्फोट क्या कहलाता है?", "oe": ["Pest exclusion", "Genetic drift", "Pest resurgence", "Cross-pollination"], "oh": ["कीट बहिष्करण", "आनुवंशिक विचलन", "कीट पुनरुत्थान", "पर-परागण"], "a": 2, "ee": "Pest resurgence occurs when insecticides eliminate natural predators (mirid bugs, spiders) and/or stimulate pest fecundity (hormoligosis), causing a rebound far above pre-spray levels.", "eh": "कीटनाशी से प्राकृतिक शत्रु नष्ट होने व कीट की प्रजनन क्षमता बढ़ने से आबादी पहले से अधिक बढ़ जाती है, जिसे कीट पुनरुत्थान (Resurgence) कहते हैं।"}, {"s": "A", "qe": "Which ecological rule explains why polyphagous pests (e.g., Helicoverpa armigera) achieve higher stability and survival across cropping seasons than monophagous pests?", "qh": "कौन सा पारिस्थितिक कारण स्पष्ट करता है कि बहुभक्षी कीट (जैसे Helicoverpa armigera) एकभक्षी कीटों की तुलना में सभी मौसमों में अधिक स्थायी क्यों रहते हैं?", "oe": ["Dependence on a single crop host", "Absence of adult flight dispersal", "Inability to undergo pupal diapause", "Continuous host switching across seasons"], "oh": ["एक ही फसल पर निर्भरता", "वयस्क उड़ान प्रसार का अभाव", "प्यूपा डायपॉज की असमर्थता", "मौसमों के बीच निरंतर पोषी बदलना"], "a": 3, "ee": "Polyphagous pests feed across multiple plant families (cotton, chickpea, pigeonpea, tomato, maize), maintaining year-round food continuity even when one crop is harvested.", "eh": "बहुभक्षी कीट कपास, चना, अरहर, टमाटर आदि विभिन्न फसलों पर वर्ष भर पोषी बदलते रहते हैं, जिससे उनका जीवनचक्र नहीं टूटता।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

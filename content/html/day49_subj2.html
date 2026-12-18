@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 49 · Subject Test 2 — Ag Engineering & Statistics Part B (Biostatistics, Probability, Tests of Significance & Experimental Designs) | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 49 · Subject Test 2 — Ag Engineering & Statistics Part B (Biostatistics, Probability, Tests of Significance & Experimental Designs)", "nA": 30, "nB": 0, "dur": 1800, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "Among the classical measures of central tendency, which average is mathematically mandatory when averaging rates, speeds, or ratios such as tractor field speed (km/h) over equal distances?", "qh": "केंद्रीय प्रवृत्ति के पारंपरिक मापों में, समान दूरी पर ट्रैक्टर की गति (किमी/घंटा) या दरों/अनुपातों का औसत निकालने हेतु कौन सा माध्य गणितीय रूप से अनिवार्य है?", "oe": ["Harmonic mean", "Arithmetic mean", "Geometric mean", "Quadratic mean"], "oh": ["हरात्मक माध्य", "समांतर माध्य", "गुणोत्तर माध्य", "वर्ग माध्य"], "a": 0, "ee": "Harmonic Mean (HM) is required for averaging rates/speeds with fixed numerator (distance); Geometric Mean (GM) is required for compound growth rates and index numbers; AM >= GM >= HM.", "eh": "निश्चित दूरी के लिए गति/दरों के औसत हेतु हरात्मक माध्य (HM) और चक्रवृद्धि वृद्धि दर हेतु गुणोत्तर माध्य (GM) प्रयुक्त होता है।"}, {"s": "A", "qe": "In a moderately asymmetrical (skewed) frequency distribution of crop yields across villages, Karl Pearson's empirical relationship linking Mean, Median, and Mode is:", "qh": "गांवों में फसल उपज के मध्यम विषम (Skewed) आवृत्ति वितरण में माध्य, माध्यिका और बहुलक को जोड़ने वाला कार्ल पियर्सन का आनुभविक संबंध क्या है?", "oe": ["Mode = 2 Median − 3 Mean", "Mode = 3 Median − 2 Mean", "Mean = 3 Median − 2 Mode", "Median = 3 Mode − 2 Mean"], "oh": ["बहुलक = 2 माध्यिका − 3 माध्य", "बहुलक = 3 माध्यिका − 2 माध्य", "माध्य = 3 माध्यिका − 2 बहुलक", "माध्यिका = 3 बहुलक − 2 माध्य"], "a": 1, "ee": "Karl Pearson's empirical relation: Mode = 3 Median − 2 Mean (or Mean − Mode = 3(Mean − Median)).", "eh": "कार्ल पियर्सन का आनुभविक संबंध: बहुलक (Mode) = 3 माध्यिका − 2 माध्य।"}, {"s": "A", "qe": "Which relative, unit-free measure of dispersion is universally used in agronomic field trials to compare experimental precision across crops with different yield units (e.g., sugarcane vs. sesame)?", "qh": "विभिन्न उपज इकाइयों वाली फसलों (जैसे गन्ना बनाम तिल) के क्षेत्र परीक्षणों की प्रयोगात्मक परिशुद्धता की तुलना हेतु कौन सा इकाई-मुक्त सापेक्ष प्रकीर्णन माप प्रयुक्त होता है?", "oe": ["Standard deviation", "Interquartile range", "Coefficient of variation", "Mean absolute deviation"], "oh": ["मानक विचलन", "अंतरचतुर्थक परास", "विचरण गुणांक (CV)", "माध्य निरपेक्ष विचलन"], "a": 2, "ee": "Coefficient of Variation CV (%) = (SD / Mean) × 100 is dimensionless; lower CV indicates greater uniformity and higher experimental precision.", "eh": "विचरण गुणांक CV (%) = (SD / माध्य) × 100 एक इकाई-रहित माप है; कम CV अधिक एकरूपता व उच्च प्रयोगात्मक सटीकता दर्शाता है।"}, {"s": "A", "qe": "In a Normal Probability Distribution N(μ, σ²), what percentage of observations falls within the interval μ ± 1.96σ (commonly used for 95% confidence limits)?", "qh": "प्रसामान्य प्रायिकता वितरण N(μ, σ²) में कितने प्रतिशत प्रेक्षण μ ± 1.96σ अंतराल (जो सामान्यतः 95% विश्वास सीमा हेतु प्रयुक्त होता है) के भीतर आते हैं?", "oe": ["68.27% of observations", "90.00% of observations", "99.73% of observations", "95.00% of observations"], "oh": ["68.27% प्रेक्षण", "90.00% प्रेक्षण", "99.73% प्रेक्षण", "95.00% प्रेक्षण"], "a": 3, "ee": "Normal distribution areas: μ ± 1σ = 68.27%, μ ± 1.96σ = 95.00%, μ ± 2σ = 95.45%, μ ± 2.58σ = 99.00%, μ ± 3σ = 99.73%.", "eh": "प्रसामान्य वक्र में: μ ± 1σ = 68.27%, μ ± 1.96σ = 95.00%, μ ± 2.58σ = 99.00% और μ ± 3σ = 99.73% क्षेत्रफल होता है।"}, {"s": "A", "qe": "In which discrete probability distribution—used to model rare events such as insect counts per leaf or mutated seeds per 10,000—is the Mean strictly EQUAL to the Variance (μ = σ² = λ)?", "qh": "किस असतत प्रायिकता वितरण (जो प्रति पत्ती दुर्लभ कीट गणना जैसे मॉडल हेतु प्रयुक्त होता है) में माध्य और प्रसरण ठीक बराबर (μ = σ² = λ) होते हैं?", "oe": ["Poisson distribution", "Binomial distribution", "Hypergeometric distribution", "Negative binomial distribution"], "oh": ["पॉइसन वितरण", "द्विपद वितरण", "हाइपरज्योमेट्रिक वितरण", "ऋणात्मक द्विपद वितरण"], "a": 0, "ee": "Poisson distribution: Mean = Variance = λ; Binomial distribution: Mean (np) > Variance (npq); Negative Binomial (clumped insect distribution): Mean < Variance.", "eh": "पॉइसन वितरण में माध्य = प्रसरण = λ; द्विपद में माध्य > प्रसरण और ऋणात्मक द्विपद में माध्य < प्रसरण होता है।"}, {"s": "A", "qe": "In hypothesis testing, rejecting a TRUE null hypothesis (H0)—for example, falsely claiming a new fertilizer increases wheat yield when it actually has no effect—constitutes:", "qh": "परिकल्पना परीक्षण में एक सत्य शून्य परिकल्पना (H0) को अस्वीकार कर देना—जैसे किसी अप्रभावी उर्वरक को गलत रूप से प्रभावी घोषित करना—क्या कहलाता है?", "oe": ["Type II error (β)", "Type I error (α)", "Sampling bias error", "Standard error of mean"], "oh": ["द्वितीय प्रकार की त्रुटि (β)", "प्रथम प्रकार की त्रुटि (α)", "प्रतिचयन पूर्वाग्रह त्रुटि", "माध्य की मानक त्रुटि"], "a": 1, "ee": "Type I error (α, Producer's risk / level of significance) = rejecting true H0; Type II error (β, Consumer's risk) = failing to reject false H0; Power of test = 1 − β.", "eh": "सत्य H0 को अस्वीकार करना प्रथम प्रकार की त्रुटि (α) है, जबकि असत्य H0 को स्वीकार करना द्वितीय प्रकार की त्रुटि (β) है।"}, {"s": "A", "qe": "Which test of significance—developed by W.S. Gosset ('Student')—is used to compare two sample means when the population variance is unknown and sample size is small (n < 30)?", "qh": "डब्ल्यू.एस. गोसेट ('स्टूडेंट') द्वारा विकसित कौन सा सार्थकता परीक्षण तब दो प्रतिदर्श माध्यों की तुलना करता है जब समष्टि प्रसरण अज्ञात और प्रतिदर्श आकार छोटा (n < 30) हो?", "oe": ["Z-test", "Chi-square test", "t-test", "F-test"], "oh": ["Z-परीक्षण", "काई-वर्ग परीक्षण", "t-परीक्षण", "F-परीक्षण"], "a": 2, "ee": "Student's t-test is used for small samples (n < 30) with unknown σ; Z-test for large samples (n >= 30); F-test for variance ratio / ANOVA; Chi-square for goodness of fit & independence.", "eh": "छोटे प्रतिदर्श (n < 30) व अज्ञात प्रसरण हेतु t-परीक्षण, बड़े प्रतिदर्श हेतु Z-परीक्षण और प्रसरण अनुपात/ANOVA हेतु F-परीक्षण प्रयुक्त होता है।"}, {"s": "A", "qe": "In genetics and agricultural statistics, Karl Pearson's Chi-square (χ²) test is specifically applied to test:", "qh": "आनुवंशिकी और कृषि सांख्यिकी में कार्ल पियर्सन का काई-वर्ग (χ²) परीक्षण विशेष रूप से किसकी जांच हेतु प्रयुक्त किया जाता है?", "oe": ["Equality of two means", "Homogeneity of three slopes", "Linearity of regression", "Goodness of fit of ratios"], "oh": ["दो माध्यों की समानता", "तीन ढालों की समरूपता", "प्रतिगमन की रैखिकता", "अनुपातों की समंजन सुष्ठुता"], "a": 3, "ee": "Chi-square tests goodness of fit (e.g., Mendelian 9:3:3:1 segregation ratios) and independence of attributes in contingency tables (df = (r−1)(c−1)).", "eh": "काई-वर्ग (χ²) परीक्षण मेंडेलियन अनुपातों की समंजन सुष्ठुता (Goodness of fit) और गुणों की स्वतंत्रता की जांच करता है।"}, {"s": "A", "qe": "If the regression coefficient of yield (Y) on fertilizer (X) is b_yx = 0.80 and the regression coefficient of X on Y is b_xy = 0.45, what is the exact Pearson correlation coefficient (r)?", "qh": "यदि उपज (Y) का उर्वरक (X) पर प्रतिगमन गुणांक b_yx = 0.80 और X का Y पर प्रतिगमन गुणांक b_xy = 0.45 है, तो पियर्सन सहसंबंध गुणांक (r) कितना होगा?", "oe": ["+0.60", "+0.36", "+0.625", "+0.72"], "oh": ["+0.60", "+0.36", "+0.625", "+0.72"], "a": 0, "ee": "Correlation coefficient r is the geometric mean of the two regression coefficients: r = sqrt(b_yx × b_xy) = sqrt(0.80 × 0.45) = sqrt(0.36) = +0.60 (same sign as b).", "eh": "सहसंबंध गुणांक r दोनों प्रतिगमन गुणांकों का गुणोत्तर माध्य होता है: r = sqrt(0.80 × 0.45) = sqrt(0.36) = +0.60।"}, {"s": "A", "qe": "In simple linear regression analysis, the Coefficient of Determination (R²) equals r² and directly quantifies:", "qh": "सरल रैखिक प्रतिगमन विश्लेषण में निर्धारण गुणांक (R² = r²) सीधे किसे मापता है?", "oe": ["Slope of regression line", "Proportion of Y variance explained", "Residual error degrees of freedom", "Ratio of sample means"], "oh": ["प्रतिगमन रेखा का ढाल", "X द्वारा व्याख्यायित Y प्रसरण का अनुपात", "अवशिष्ट त्रुटि स्वातंत्र्य कोटि", "प्रतिदर्श माध्यों का अनुपात"], "a": 1, "ee": "R² (0 to 1) gives the fraction (or %) of total variance in the dependent variable Y explained by the independent variable X (e.g., r = 0.8 -> R² = 64%).", "eh": "निर्धारण गुणांक R² (0 से 1) यह बताता है कि आश्रित चर Y के कुल प्रसरण का कितना भाग स्वतंत्र चर X द्वारा समझाया गया है।"}, {"s": "A", "qe": "In R.A. Fisher's three fundamental principles of Experimental Design, which principle is specifically responsible for providing a valid, unbiased estimate of Experimental Error?", "qh": "आर.ए. फिशर के प्रयोगात्मक अभिकल्पना के तीन मूल सिद्धांतों में से कौन सा सिद्धांत प्रयोगात्मक त्रुटि (Experimental error) का वैध व निष्पक्ष आकलन प्रदान करता है?", "oe": ["Randomization", "Local control", "Replication", "Stratification"], "oh": ["यादृच्छिकीकरण", "स्थानीय नियंत्रण", "पुनरावृत्ति (रेप्लिकेशन)", "स्तरीकरण"], "a": 2, "ee": "Replication provides an estimate of experimental error and increases precision; Randomization eliminates bias ensuring valid error estimate; Local control (blocking) reduces experimental error.", "eh": "पुनरावृत्ति (Replication) प्रयोगात्मक त्रुटि का आकलन देती है; यादृच्छिकीकरण पूर्वाग्रह हटाता है और स्थानीय नियंत्रण त्रुटि को घटाता है।"}, {"s": "A", "qe": "Which basic experimental design utilizes ONLY Randomization and Replication—WITHOUT Local Control—and is therefore strictly confined to homogeneous laboratory or greenhouse pot experiments?", "qh": "कौन सा मूल प्रयोगात्मक अभिकल्प स्थानीय नियंत्रण के बिना केवल यादृच्छिकीकरण और पुनरावृत्ति का उपयोग करता है, अतः समरूप प्रयोगशाला/गमला प्रयोगों तक सीमित है?", "oe": ["Randomized Block Design", "Split Plot Design", "Latin Square Design", "Completely Randomized Design"], "oh": ["यादृच्छिक ब्लॉक अभिकल्प (RBD)", "स्प्लिट प्लॉट अभिकल्प (SPD)", "लैटिन वर्ग अभिकल्प (LSD)", "पूर्णतः यादृच्छिक अभिकल्प (CRD)"], "a": 3, "ee": "CRD uses only 2 principles (Randomization + Replication) with maximum error df (N − t); RBD uses all 3 principles controlling 1-way fertility gradient; LSD controls 2-way gradients.", "eh": "CRD में स्थानीय नियंत्रण नहीं होता और यह समरूप प्रयोगशाला/गमला परीक्षणों हेतु उपयुक्त है; RBD एक-दिशा व LSD दो-दिशा प्रवणता नियंत्रित करता है।"}, {"s": "A", "qe": "In a Randomized Block Design (RBD) evaluating 8 wheat varieties across 4 replications (blocks), what are the exact Error Degrees of Freedom (Error df) in the ANOVA table?", "qh": "4 पुनरावृत्तियों (ब्लॉक) में 8 गेहूँ किस्मों का मूल्यांकन करने वाले यादृच्छिक ब्लॉक अभिकल्प (RBD) की ANOVA तालिका में त्रुटि स्वातंत्र्य कोटि (Error df) कितनी होगी?", "oe": ["21 degrees of freedom", "24 degrees of freedom", "28 degrees of freedom", "31 degrees of freedom"], "oh": ["21 स्वातंत्र्य कोटि", "24 स्वातंत्र्य कोटि", "28 स्वातंत्र्य कोटि", "31 स्वातंत्र्य कोटि"], "a": 0, "ee": "In RBD, Error df = (t − 1)(r − 1) = (8 − 1)(4 − 1) = 7 × 3 = 21 (Total df = 31, Treatment df = 7, Replication df = 3).", "eh": "RBD में त्रुटि स्वातंत्र्य कोटि = (t − 1)(r − 1) = (8 − 1)(4 − 1) = 7 × 3 = 21।"}, {"s": "A", "qe": "In a 5 × 5 Latin Square Design (LSD) controlling two perpendicular soil fertility gradients, what are the Error Degrees of Freedom?", "qh": "दो लंबवत मृदा उर्वरता प्रवणताओं को नियंत्रित करने वाले 5 × 5 लैटिन वर्ग अभिकल्प (LSD) में त्रुटि स्वातंत्र्य कोटि (Error df) कितनी होती है?", "oe": ["16 degrees of freedom", "12 degrees of freedom", "15 degrees of freedom", "20 degrees of freedom"], "oh": ["16 स्वातंत्र्य कोटि", "12 स्वातंत्र्य कोटि", "15 स्वातंत्र्य कोटि", "20 स्वातंत्र्य कोटि"], "a": 1, "ee": "In an m × m LSD, Error df = (m − 1)(m − 2) = (5 − 1)(5 − 2) = 4 × 3 = 12 (optimum treatments for LSD are 5 to 12).", "eh": "m × m लैटिन वर्ग अभिकल्प में त्रुटि स्वातंत्र्य कोटि = (m − 1)(m − 2) = (5 − 1)(5 − 2) = 12।"}, {"s": "A", "qe": "In a Split-Plot Design (SPD) testing Irrigation regimes (Main plots) and Fertilizer doses (Sub-plots), which factor is estimated with HIGHER statistical precision?", "qh": "सिंचाई स्तरों (मुख्य भूखंड) और उर्वरक खुराकों (उप-भूखंड) का परीक्षण करने वाले स्प्लिट-प्लॉट अभिकल्प (SPD) में किस कारक का आकलन अधिक सांख्यिकीय परिशुद्धता से होता है?", "oe": ["Main-plot factor only", "Replication block factor", "Sub-plot and interaction", "Main-plot error variance"], "oh": ["केवल मुख्य-भूखंड कारक", "पुनरावृत्ति ब्लॉक कारक", "उप-भूखंड और अन्योन्यक्रिया", "मुख्य-भूखंड त्रुटि प्रसरण"], "a": 2, "ee": "In Split-Plot Design, sub-plot treatments and Main × Sub interactions have smaller experimental error (Error b) and more error df, hence higher precision than main-plot factors.", "eh": "स्प्लिट-प्लॉट अभिकल्प में उप-भूखंड कारक और मुख्य × उप अन्योन्यक्रिया का आकलन मुख्य-भूखंड की तुलना में अधिक सटीकता से होता है।"}, {"s": "A", "qe": "In a Strip-Plot (Split-Block) Design, BOTH Factor A (e.g., tillage) and Factor B (e.g., irrigation) are laid out in perpendicular strips across each block specifically to maximize precision for:", "qh": "स्ट्रिप-प्लॉट (स्प्लिट-ब्लॉक) अभिकल्प में कारक A (जुताई) और कारक B (सिंचाई) दोनों को प्रत्येक ब्लॉक में लंबवत पट्टियों में क्यों लगाया जाता है?", "oe": ["Main effect of Factor A", "Block fertility variance", "Main effect of Factor B", "Interaction A × B effect"], "oh": ["कारक A के मुख्य प्रभाव हेतु", "ब्लॉक उर्वरता प्रसरण हेतु", "कारक B के मुख्य प्रभाव हेतु", "अन्योन्यक्रिया A × B प्रभाव हेतु"], "a": 3, "ee": "Strip-plot design sacrifices precision on both main effects (A and B) to achieve maximum precision on the A × B interaction.", "eh": "स्ट्रिप-प्लॉट अभिकल्प दोनों मुख्य प्रभावों की अपेक्षा A × B अन्योन्यक्रिया (Interaction) के सर्वाधिक सटीक आकलन हेतु बनाया जाता है।"}, {"s": "A", "qe": "Which data transformation is statistically required before running ANOVA when experimental observations are expressed as PERCENTAGES (such as % germination or % pest mortality) spanning 0–100%?", "qh": "जब प्रयोगात्मक प्रेक्षण 0–100% के बीच प्रतिशत में हों (जैसे % अंकुरण या % कीट मृत्यु दर), तो ANOVA चलाने से पहले कौन सा डेटा रूपांतरण अनिवार्य होता है?", "oe": ["Arc-sine angular transformation", "Square-root transformation", "Logarithmic transformation", "Reciprocal transformation"], "oh": ["आर्क-साइन कोणीय रूपांतरण", "वर्गमूल रूपांतरण", "लघुगणकीय रूपांतरण", "व्युत्क्रम रूपांतरण"], "a": 0, "ee": "Arc-sine (angular) transformation stabilizes binomial percentage variance; Square-root transformation is used for Poisson count data (insects/plant); Log transformation when SD is proportional to mean.", "eh": "प्रतिशत डेटा (द्विपद) हेतु आर्क-साइन रूपांतरण, गणना डेटा (कीट संख्या) हेतु वर्गमूल और प्रसरण-माध्य अनुपात हेतु लॉग रूपांतरण प्रयुक्त होता है।"}, {"s": "A", "qe": "In post-ANOVA mean separation, Critical Difference (CD / LSD) at 5% significance level is computed using the formula:", "qh": "ANOVA के बाद माध्य तुलना में 5% सार्थकता स्तर पर क्रांतिक अंतर (Critical Difference / CD) की गणना किस सूत्र से की जाती है?", "oe": ["t(0.05) × SE(m)", "t(0.05) × SE(d)", "F(0.05) × EMS", "Z(0.05) × CV%"], "oh": ["t(0.05) × SE(m)", "t(0.05) × SE(d)", "F(0.05) × EMS", "Z(0.05) × CV%"], "a": 1, "ee": "CD = t_(0.05, error df) × SE(d), where SE(d) = sqrt(2 × EMS / r) and SE(m) = sqrt(EMS / r).", "eh": "क्रांतिक अंतर CD = t(0.05, error df) × SE(d), जहाँ SE(d) = sqrt(2 × EMS / r) होता है।"}, {"s": "A", "qe": "In kurtosis classification of a frequency distribution, a distribution with a SHARPER, taller peak and heavier tails than the normal curve (β2 > 3, excess kurtosis > 0) is called:", "qh": "आवृत्ति वितरण के ककुदता (Kurtosis) वर्गीकरण में, प्रसामान्य वक्र की तुलना में अधिक नुकीले व ऊंचे शिखर वाले वितरण (β2 > 3) को क्या कहते हैं?", "oe": ["Platykurtic", "Mesokurtic", "Leptokurtic", "Bimodal"], "oh": ["चपटा-शिखर (प्लेटीकर्टिक)", "मध्यम-शिखर (मेसोकर्टिक)", "नुकीला-शिखर (लेप्टोकर्टिक)", "द्वि-बहुलक (बाइमोडल)"], "a": 2, "ee": "Mesokurtic = normal (β2 = 3); Leptokurtic = more peaked (β2 > 3); Platykurtic = flatter peak (β2 < 3).", "eh": "मेसोकर्टिक = सामान्य (β2 = 3), लेप्टोकर्टिक = अधिक नुकीला (β2 > 3) और प्लेटीकर्टिक = चपटा शिखर (β2 < 3)।"}, {"s": "A", "qe": "In a symmetrical normal curve, what is the exact value of Karl Pearson's skewness coefficient (β1) and the relationship among Mean, Median, and Mode?", "qh": "एक सममित प्रसामान्य वक्र (Symmetrical normal curve) में कार्ल पियर्सन विषमता गुणांक (β1) का मान और माध्य, माध्यिका व बहुलक का संबंध क्या होता है?", "oe": ["β1 = 1; Mean > Mode", "β1 = 0.5; Median > Mode", "β1 = 3; Mean < Median", "β1 = 0; Mean = Median = Mode"], "oh": ["β1 = 1; माध्य > बहुलक", "β1 = 0.5; माध्यिका > बहुलक", "β1 = 3; माध्य < माध्यिका", "β1 = 0; माध्य = माध्यिका = बहुलक"], "a": 3, "ee": "In a perfectly symmetrical normal distribution, skewness β1 = 0 and Mean = Median = Mode.", "eh": "पूर्णतः सममित प्रसामान्य वितरण में विषमता β1 = 0 होती है और माध्य = माध्यिका = बहुलक होता है।"}, {"s": "A", "qe": "Which probability sampling technique divides a heterogeneous district of farmers into homogeneous agro-climatic sub-groups (strata) and draws random samples from EACH stratum?", "qh": "कौन सी प्रायिकता प्रतिचयन तकनीक विषम कृषक समष्टि को समरूप कृषि-जलवायु उप-समूहों (स्तरों) में बांटकर प्रत्येक स्तर से यादृच्छिक नमूना लेती है?", "oe": ["Stratified random sampling", "Cluster sampling", "Systematic sampling", "Purposive sampling"], "oh": ["स्तरीकृत यादृच्छिक प्रतिचयन", "समूह (क्लस्टर) प्रतिचयन", "व्यवस्थित प्रतिचयन", "उद्देश्यपूर्ण प्रतिचयन"], "a": 0, "ee": "Stratified random sampling ensures representation of all homogeneous strata and minimizes sampling variance compared to simple random sampling.", "eh": "स्तरीकृत यादृच्छिक प्रतिचयन समष्टि को समरूप स्तरों में बांटकर प्रत्येक स्तर से नमूना लेता है जिससे प्रतिचयन त्रुटि घटती है।"}, {"s": "A", "qe": "In statistical quality control and sampling theory, as sample size (n) increases four-fold (from 25 to 100), the Standard Error of the Mean (SE = σ / √n) changes by:", "qh": "प्रतिचयन सिद्धांत में यदि प्रतिदर्श आकार (n) चार गुना बढ़ा दिया जाए (25 से 100), तो माध्य की मानक त्रुटि (SE = σ / √n) में क्या परिवर्तन होगा?", "oe": ["Reduces to one-fourth", "Reduces to one-half", "Doubles in magnitude", "Remains unchanged"], "oh": ["एक-चौथाई रह जाती है", "आधी (1/2) रह जाती है", "दोगुनी हो जाती है", "अपरिवर्तित रहती है"], "a": 1, "ee": "Since SE = σ / √n, quadrupling n (×4) increases √n by ×2, thereby cutting the Standard Error exactly in half.", "eh": "चूंकि SE = σ / √n है, अतः n को 4 गुना करने पर √n दोगुना हो जाता है और मानक त्रुटि ठीक आधी रह जाती है।"}, {"s": "A", "qe": "Which non-parametric rank correlation coefficient—devised by Charles Spearman—is used to assess monotonic association between two ranked variables (e.g., farmer preference rankings)?", "qh": "दो क्रमबद्ध चरों (जैसे किसानों की वरीयता रैंकिंग) के बीच एकदिष्ट संबंध मापने हेतु चार्ल्स स्पीयरमैन द्वारा विकसित कौन सा गैर-पैरामीट्रिक गुणांक प्रयुक्त होता है?", "oe": ["Pearson product-moment r", "Intraclass correlation", "Spearman rank correlation ρ", "Partial correlation"], "oh": ["पियर्सन गुणन-आघूर्ण r", "अंतःवर्ग सहसंबंध", "स्पीयरमैन कोटि सहसंबंध ρ", "आंशिक सहसंबंध"], "a": 2, "ee": "Spearman's rank correlation ρ = 1 − [6·Σd² / n(n² − 1)] evaluates ordinal/ranked data without assuming bivariate normality.", "eh": "स्पीयरमैन कोटि सहसंबंध ρ = 1 − [6·Σd² / n(n² − 1)] बिना प्रसामान्य वितरण की शर्त के क्रमबद्ध डेटा का सहसंबंध मापता है।"}, {"s": "A", "qe": "In factorial experiments (e.g., 2³ or 2⁴ designs) with a large number of treatment combinations, sacrificing precision on high-order interactions to keep block size small is called:", "qh": "बड़ी संख्या में उपचार संयोजनों वाले फैक्टोरियल प्रयोगों (जैसे 2³ या 2⁴) में ब्लॉक आकार छोटा रखने हेतु उच्च-क्रम अन्योन्यक्रियाओं की सटीकता का त्याग करना क्या कहलाता है?", "oe": ["Missing plot technique", "Bartlett's adjustment", "Split-plot nesting", "Confounding technique"], "oh": ["लुप्त भूखंड तकनीक", "बार्टलेट समायोजन", "स्प्लिट-प्लॉट नेस्टिंग", "कन्फाउंडिंग (संभ्रमण) तकनीक"], "a": 3, "ee": "Confounding deliberately merges a high-order interaction (e.g., ABC) with block differences so main effects and 2-factor interactions are estimated with higher precision in smaller blocks.", "eh": "कन्फाउंडिंग में उच्च-क्रम अन्योन्यक्रिया (जैसे ABC) को ब्लॉक अंतर के साथ मिला दिया जाता है ताकि छोटे ब्लॉकों में मुख्य प्रभाव सटीक मापे जा सकें।"}, {"s": "A", "qe": "Which fundamental property of Pearson's Correlation Coefficient (r) holds strictly true when both X and Y variables are subjected to linear change of origin and scale?", "qh": "जब X और Y दोनों चरों का मूल बिंदु (Origin) और पैमाना (Scale) रैखिक रूप से बदला जाए, तो पियर्सन सहसंबंध गुणांक (r) का कौन सा गुण सत्य रहता है?", "oe": ["Independent of origin and scale", "Changes with scale only", "Changes with origin only", "Becomes strictly positive"], "oh": ["मूल बिंदु व पैमाने से स्वतंत्र", "केवल पैमाने से बदलता है", "केवल मूल बिंदु से बदलता है", "सदैव धनात्मक हो जाता है"], "a": 0, "ee": "Correlation coefficient r is completely independent of change of origin and scale (except sign flips if one variable is multiplied by a negative constant); regression b depends on scale.", "eh": "सहसंबंध गुणांक r मूल बिंदु और पैमाने के परिवर्तन से पूर्णतः स्वतंत्र होता है, जबकि प्रतिगमन गुणांक पैमाने पर निर्भर करता है।"}, {"s": "A", "qe": "In Analysis of Variance (ANOVA), the F-statistic computed as Treatment Mean Square divided by Error Mean Square (TMS / EMS) strictly follows which range of values?", "qh": "प्रसरण विश्लेषण (ANOVA) में उपचार माध्य वर्ग और त्रुटि माध्य वर्ग के अनुपात (TMS / EMS) से प्राप्त F-सांख्यिकी की मान परास क्या होती है?", "oe": ["−infinity to +infinity", "0 to +infinity", "−1 to +1", "0 to 1"], "oh": ["−अनंत से +अनंत", "0 से +अनंत", "−1 से +1", "0 से 1"], "a": 1, "ee": "Since variance (mean square) is always non-negative, the F-ratio (and χ²) is strictly non-negative ranging from 0 to +∞.", "eh": "चूंकि प्रसरण सदैव अ-ऋणात्मक होता है, अतः F-अनुपात (तथा χ²) का मान सदैव 0 से +अनंत के बीच होता है।"}, {"s": "A", "qe": "Which statistical assumption MUST be verified (using Bartlett's or Levene's test) before pooling error variances across multiple locations or seasons in a combined ANOVA?", "qh": "कई स्थानों या मौसमों के संयुक्त ANOVA में त्रुटि प्रसरणों को मिलाने से पूर्व बार्टलेट या लेवीन परीक्षण से किस सांख्यिकीय मान्यता की जांच अनिवार्य है?", "oe": ["Linearity of means", "Zero skewness of blocks", "Homogeneity of variances", "Equal sample medians"], "oh": ["माध्यों की रैखिकता", "ब्लॉकों की शून्य विषमता", "प्रसरणों की समरूपता", "समान प्रतिदर्श माध्यिकाएं"], "a": 2, "ee": "Bartlett's test checks homogeneity of error variances (homoscedasticity) across experiments; if heterogeneous, weighted or transformed analysis is required.", "eh": "बार्टलेट परीक्षण विभिन्न प्रयोगों के त्रुटि प्रसरणों की समरूपता (Homogeneity of variances) की जांच करता है।"}, {"s": "A", "qe": "In a crop-cutting survey estimating district wheat yield, what is the primary advantage of 'Multi-stage Random Sampling' (Block -> Village -> Field -> Plot) over Simple Random Sampling?", "qh": "जिला स्तर पर गेहूँ उपज आकलन के फसल-कटाई सर्वेक्षण में सरल यादृच्छिक प्रतिचयन की तुलना में 'बहु-चरणीय प्रतिचयन' (ब्लॉक -> ग्राम -> खेत -> प्लॉट) का मुख्य लाभ क्या है?", "oe": ["Eliminates all sampling error", "Removes need for randomization", "Guarantees normal distribution", "Avoids complete farmer frame"], "oh": ["सभी प्रतिचयन त्रुटि समाप्त करता है", "यादृच्छिकीकरण की जरूरत हटाता है", "प्रसामान्य वितरण की गारंटी देता है", "संपूर्ण कृषक सूची की आवश्यकता नहीं"], "a": 3, "ee": "Multi-stage sampling avoids needing a massive complete sampling frame of every plot in a state—frames are constructed only within selected higher-stage units.", "eh": "बहु-चरणीय प्रतिचयन में पूरे राज्य के हर खेत की सूची नहीं बनानी पड़ती, बल्कि केवल चयनित गांवों के भीतर ही सूची बनाई जाती है।"}, {"s": "A", "qe": "If two independent events A (drought risk = 0.20) and B (pest outbreak = 0.30) occur independently in a season, what is the probability that BOTH occur simultaneously?", "qh": "यदि किसी मौसम में दो स्वतंत्र घटनाएं A (सूखा जोखिम = 0.20) और B (कीट प्रकोप = 0.30) स्वतंत्र रूप से घटती हैं, तो दोनों के एक साथ घटने की प्रायिकता क्या है?", "oe": ["0.06", "0.50", "0.10", "0.44"], "oh": ["0.06", "0.50", "0.10", "0.44"], "a": 0, "ee": "By the Multiplication Law for independent events: P(A ∩ B) = P(A) × P(B) = 0.20 × 0.30 = 0.06 (6%); P(A ∪ B) = 0.20 + 0.30 − 0.06 = 0.44.", "eh": "स्वतंत्र घटनाओं के गुणन नियम से: P(A ∩ B) = P(A) × P(B) = 0.20 × 0.30 = 0.06 (6%)।"}, {"s": "A", "qe": "Which graphical representation plots cumulative frequencies against upper class boundaries and allows direct visual determination of Median, Quartiles, and Percentiles?", "qh": "कौन सा आरेखीय निरूपण संचयी आवृत्तियों को ऊपरी वर्ग सीमाओं के विरुद्ध आलेखित करता है और माध्यिका, चतुर्थक व शतमक का प्रत्यक्ष निर्धारण कराता है?", "oe": ["Histogram", "Ogive curve", "Frequency polygon", "Scatter diagram"], "oh": ["आयतचित्र (हिस्टोग्राम)", "तोरण वक्र (ओजाइव)", "आवृत्ति बहुभुज", "प्रकीर्णन आरेख"], "a": 1, "ee": "An Ogive (cumulative frequency curve) directly yields Median (at N/2 or intersection of less-than & more-than ogives) and quartiles; a Histogram yields Mode.", "eh": "तोरण वक्र (Ogive) से माध्यिका, चतुर्थक व शतमक सीधे ज्ञात किए जाते हैं, जबकि आयतचित्र (Histogram) से बहुलक ज्ञात होता है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

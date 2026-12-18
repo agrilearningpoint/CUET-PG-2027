@@ -1,0 +1,431 @@
+{
+  "slug": "day14_test2",
+  "title": "Day 14 · Test 14B: N28 Plant-Water Relations, Absorption & Transpiration",
+  "day": 14,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N28",
+  "duration_seconds": 1200,
+  "contents_summary": "N28 Water Potential, Cohesion-Tension, Stomata & Antitranspirants (10 PDF + 10 New)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "A plant cell has an osmotic (solute) potential Ψs = −1.4 MPa and a turgor (pressure) potential Ψp = +0.6 MPa. What is its net Water Potential (Ψw), and in which direction will water flow if placed in a solution of Ψw = −0.5 MPa?",
+      "qh": "एक पादप कोशिका का परासरण विभव Ψs = −1.4 MPa और स्फीति विभव Ψp = +0.6 MPa है। इसका शुद्ध जल विभव (Ψw) क्या होगा, और Ψw = −0.5 MPa वाले विलयन में रखने पर जल किस दिशा में जाएगा?",
+      "oe": [
+        "−0.8 MPa; water enters cell",
+        "−0.8 MPa; water exits cell",
+        "−2.0 MPa; water exits cell",
+        "+0.8 MPa; water enters cell"
+      ],
+      "oh": [
+        "−0.8 MPa; जल कोशिका में घुसेगा",
+        "−0.8 MPa; जल कोशिका से निकलेगा",
+        "−2.0 MPa; जल कोशिका से निकलेगा",
+        "+0.8 MPa; जल कोशिका में घुसेगा"
+      ],
+      "a": 0,
+      "ee": "Ψw = Ψs + Ψp = −1.4 + 0.6 = −0.8 MPa. Water moves from higher Ψw (−0.5 MPa solution) to lower Ψw (−0.8 MPa cell), so water enters the cell (endosmosis).",
+      "eh": "Ψw = Ψs + Ψp = −1.4 + 0.6 = −0.8 MPa। जल उच्च जल विभव (−0.5 MPa) से निम्न जल विभव (−0.8 MPa) की ओर, अर्थात् कोशिका के भीतर प्रवेश करेगा।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "At incipient plasmolysis—the exact moment when the protoplast just begins to pull away from the cell wall—the turgor pressure (Ψp) of the plant cell equals:",
+      "qh": "प्रारंभिक जीवद्रव्यकुंचन (Incipient Plasmolysis) के ठीक उस क्षण जब जीवद्रव्य कोशिका भित्ति से अलग होना शुरू करता है, कोशिका का स्फीति दाब (Ψp) कितना होता है?",
+      "oe": [
+        "Equal to −Ψs (Ψw = 0)",
+        "Zero (Ψw = Ψs)",
+        "Maximum positive value",
+        "Half of osmotic potential"
+      ],
+      "oh": [
+        "−Ψs के बराबर (Ψw = 0)",
+        "शून्य (Ψw = Ψs)",
+        "अधिकतम धनात्मक मान",
+        "परासरण विभव का आधा"
+      ],
+      "a": 1,
+      "ee": "At incipient plasmolysis (flaccid state), Ψp = 0, so Ψw = Ψs. At full turgidity, Ψp = −Ψs and Ψw = 0.",
+      "eh": "प्रारंभिक जीवद्रव्यकुंचन (श्लथ अवस्था) में Ψp = 0 होता है, अतः Ψw = Ψs; पूर्ण स्फीति अवस्था में Ψw = 0 होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In radial water movement across the root cortex from epidermis to xylem, water moving via the non-living cell walls and intercellular spaces (Apoplast pathway) is strictly blocked at the endodermis by:",
+      "qh": "जड़ के वल्कुट से जाइलम तक जल के अरीय संचलन में, निर्जीव कोशिका भित्तियों (एपोप्लास्ट पथ) से जाने वाला जल अंतस्त्वचा (एंडोडर्मिस) पर किसके द्वारा रुक जाता है?",
+      "oe": [
+        "Cuticular epidermal wax",
+        "Lignified xylem vessels",
+        "Suberized Casparian strips",
+        "Pectin middle lamellae"
+      ],
+      "oh": [
+        "क्यूटिकल बाह्यत्वचा मोम द्वारा",
+        "लिग्निनयुक्त जाइलम वाहिकाओं द्वारा",
+        "सुबेरिनयुक्त कैस्पेरियन पट्टियों द्वारा",
+        "पेक्टिन मध्य पटलिका द्वारा"
+      ],
+      "a": 2,
+      "ee": "The hydrophobic suberin Casparian strip in endodermal radial/transverse walls blocks apoplastic flow, forcing water and solutes to cross the selectively permeable plasma membrane (symplast).",
+      "eh": "अंतस्त्वचा की सुबेरिनयुक्त कैस्पेरियन पट्टियाँ एपोप्लास्ट मार्ग को अवरुद्ध कर जल व आयनों को कोशिका झिल्ली (सिम्प्लास्ट पथ) से होकर गुजरने को बाध्य करती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The universally accepted Cohesion–Tension–Transpiration Pull theory explaining the ascent of sap in tall trees (>100 m) was proposed by:",
+      "qh": "ऊँचे वृक्षों (>100 मी.) में रसारोहण (Ascent of Sap) की व्याख्या करने वाला सर्वमान्य ससंजन-तनाव-वाष्पोत्सर्जन खिंचाव सिद्धांत किसने प्रतिपादित किया था?",
+      "oe": [
+        "J.C. Bose (1923)",
+        "Stephen Hales (1727)",
+        "Ernst Munch (1930)",
+        "Dixon and Joly (1894)"
+      ],
+      "oh": [
+        "जे.सी. बोस (1923)",
+        "स्टीफन हेल्स (1727)",
+        "अर्न्स्ट मुंच (1930)",
+        "डिक्सन और जोली (1894)"
+      ],
+      "a": 3,
+      "ee": "Dixon and Joly (1894) proposed the Cohesion-Tension theory based on H-bonding cohesion of water, adhesion to xylem walls, and negative transpirational pull; Munch gave Pressure Flow (phloem).",
+      "eh": "डिक्सन और जोली (1894) ने ससंजन-तनाव सिद्धांत दिया, जबकि मुंच (1930) ने फ्लोएम स्थानांतरण का दाब प्रवाह सिद्धांत दिया।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "According to Levitt's (1974) Active K+–Malate Ion Transport Theory, stomatal opening during daylight is driven directly by:",
+      "qh": "लेविट (1974) के सक्रिय K+–मैलेट आयन परिवहन सिद्धांत के अनुसार, दिन के समय रंध्रों का खुलना सीधे किसके द्वारा संचालित होता है?",
+      "oe": [
+        "K+ influx into guard cells",
+        "K+ efflux from guard cells",
+        "Starch synthesis in guard cells",
+        "Abscisic acid accumulation"
+      ],
+      "oh": [
+        "द्वार कोशिकाओं में K+ का अंतर्वाह",
+        "द्वार कोशिकाओं से K+ का बहिर्वाह",
+        "द्वार कोशिकाओं में स्टार्च संश्लेषण",
+        "एब्सिसिक अम्ल का संचयन"
+      ],
+      "a": 0,
+      "ee": "Blue light activates H+-ATPase proton pumps in guard cell membranes, driving active K+ uptake balanced by malate²⁻/Cl−, which lowers Ψs, draws water in, and increases turgor to open stomata.",
+      "eh": "प्रकाश में प्रोटॉन पंप सक्रिय होने से द्वार कोशिकाओं में K+ (तथा मैलेट/Cl−) प्रवेश करते हैं, जिससे परासरण विभव घटता है और स्फीति बढ़कर रंध्र खुलते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which plant hormone acts as the primary root-to-shoot drought stress signal that triggers rapid stomatal closure by inducing K+ efflux from guard cells?",
+      "qh": "कौन सा पादप हार्मोन सूखे के तनाव में जड़ से प्ररोह तक प्राथमिक संकेत का कार्य करता है और द्वार कोशिकाओं से K+ बहिर्वाह कर रंध्र बंद करता है?",
+      "oe": [
+        "Gibberellic acid (GA3)",
+        "Abscisic acid (ABA)",
+        "Indole acetic acid (IAA)",
+        "Cytokinin (Zeatin)"
+      ],
+      "oh": [
+        "जिबरेलिक अम्ल (GA3)",
+        "एब्सिसिक अम्ल (ABA)",
+        "इंडोल एसिटिक अम्ल (IAA)",
+        "साइटोकाइनिन (जिएटिन)"
+      ],
+      "a": 1,
+      "ee": "Abscisic acid (ABA, the stress hormone) opens Ca2+ and anion channels in guard cells, depolarizing the membrane and causing K+ efflux, loss of turgor, and stomatal closure.",
+      "eh": "एब्सिसिक अम्ल (ABA) सूखे की स्थिति में द्वार कोशिकाओं से K+ बाहर निकालकर स्फीति घटाता है और रंध्रों को तुरंत बंद कर देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In dryland agriculture, Kaolin (5% spray) reduces transpirational water loss from crop canopies specifically by acting as which class of antitranspirant?",
+      "qh": "शुष्क कृषि में केओलिन (5% छिड़काव) फसल वितान से वाष्पोत्सर्जन जल हानि को किस श्रेणी के वाष्पोत्सर्जन-रोधी (Antitranspirant) के रूप में कम करता है?",
+      "oe": [
+        "Stomatal closing type",
+        "Film-forming type",
+        "Reflectant type",
+        "Growth retardant type"
+      ],
+      "oh": [
+        "रंध्र बंद करने वाला प्रकार",
+        "परत (फिल्म) बनाने वाला प्रकार",
+        "परावर्तक (रिफ्लेक्टेंट) प्रकार",
+        "वृद्धि मंदक प्रकार"
+      ],
+      "a": 2,
+      "ee": "Antitranspirant classes: Reflectant = Kaolin, Lime water (reflects solar radiation, lowers leaf temp); Stomatal closing = PMA, Atrazine, ABA; Film-forming = Mobileaf, Silicone, Wax; Growth retardant = Cycocel (CCC).",
+      "eh": "केओलिन (5%) परावर्तक वाष्पोत्सर्जन-रोधी है जो सौर विकिरण को परावर्तित कर पत्ती का तापमान घटाता है; PMA रंध्र-रोधक व मोबिलीफ परत-निर्माता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Guttation—the exudation of liquid water droplets containing dissolved salts and sugars along leaf margins in cool humid mornings—occurs through specialized structures called:",
+      "qh": "ठंडी आर्द्र सुबह में पत्तियों के किनारों से घुले लवण व शर्करा युक्त द्रव जल की बूँदों का स्राव (बिंदुस्राव / Guttation) किन विशिष्ट संरचनाओं से होता है?",
+      "oe": [
+        "Stomata",
+        "Trichomes",
+        "Lenticels",
+        "Hydathodes"
+      ],
+      "oh": [
+        "रंध्र (स्टोमेटा)",
+        "रोम (ट्राइकोम्स)",
+        "वातरंध्र (लेंटिसेल्स)",
+        "जल-रंध्र (हाइडैथोड्स)"
+      ],
+      "a": 3,
+      "ee": "Guttation occurs through permanently open hydathodes (water stomata) backed by loose epithem tissue and is driven by positive root pressure when transpiration is minimal.",
+      "eh": "बिंदुस्राव स्थायी रूप से खुले जल-रंध्रों (हाइडैथोड्स) द्वारा होता है और यह धनात्मक मूल दाब (Root Pressure) के कारण होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which laboratory instrument is specifically designed to measure the rate of water uptake (and indirectly transpiration rate) of a cut leafy shoot?",
+      "qh": "कटी हुई पत्तीदार टहनी द्वारा जल अवशोषण की दर (तथा अप्रत्यक्ष रूप से वाष्पोत्सर्जन दर) मापने हेतु विशेष रूप से कौन सा उपकरण प्रयुक्त होता है?",
+      "oe": [
+        "Ganong's potometer",
+        "Porometer",
+        "Tensiometer",
+        "Psychrometer"
+      ],
+      "oh": [
+        "गैनॉन्ग पोटोमीटर",
+        "पोरोमीटर",
+        "टेंशियोमीटर",
+        "साइक्रोमीटर"
+      ],
+      "a": 0,
+      "ee": "Ganong's / Farmer's potometer measures water uptake rate (indirect transpiration); Porometer measures stomatal conductance/aperture; Lysimeter measures field evapotranspiration.",
+      "eh": "गैनॉन्ग पोटोमीटर जल अवशोषण/वाष्पोत्सर्जन दर मापता है, पोरोमीटर रंध्र चौड़ाई व लाइसिमीटर खेत में वाष्पीकरण-वाष्पोत्सर्जन (ET) मापता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Under normal daytime transpiring conditions, more than 95% of total water absorbed by field crops enters the root via which mechanism?",
+      "qh": "दिन के सामान्य वाष्पोत्सर्जन के समय, प्रक्षेत्र फसलों द्वारा अवशोषित कुल जल का 95% से अधिक भाग जड़ों में किस तंत्र द्वारा प्रवेश करता है?",
+      "oe": [
+        "Active osmotic absorption",
+        "Passive transpirational pull",
+        "Active non-osmotic pumping",
+        "Direct cuticular imbibition"
+      ],
+      "oh": [
+        "सक्रिय परासरणी अवशोषण",
+        "निष्क्रिय वाष्पोत्सर्जन खिंचाव",
+        "सक्रिय गैर-परासरणी पंपन",
+        "प्रत्यक्ष क्यूटिकल अंतःशोषण"
+      ],
+      "a": 1,
+      "ee": "Passive absorption (>95–98%) is driven by negative tension generated in leaves by transpiration and requires no direct root ATP; active absorption (~2–4%) relies on root pressure at night.",
+      "eh": "निष्क्रिय अवशोषण (>95%) पत्तियों में वाष्पोत्सर्जन से उत्पन्न ऋणात्मक तनाव द्वारा होता है; सक्रिय अवशोषण (2–4%) रात में मूल दाब से होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The 'Transpiration Ratio' (water requirement per unit dry matter) is typically lowest in CAM plants (50–100), intermediate in C4 plants (250–350), and highest in C3 plants (500–800) because:",
+      "qh": "वाष्पोत्सर्जन अनुपात CAM पौधों (50–100) में सबसे कम, C4 (250–350) में मध्यम और C3 (500–800) में सर्वाधिक क्यों होता है?",
+      "oe": [
+        "C3 plants lack leaf cuticles",
+        "CAM plants lack root xylem",
+        "C4/CAM fix CO2 with less H2O loss",
+        "C4 plants transpire only at night"
+      ],
+      "oh": [
+        "C3 पौधों में क्यूटिकल नहीं होता",
+        "CAM पौधों में जड़ जाइलम नहीं होता",
+        "C4/CAM कम जल हानि में CO2 स्थिर करते हैं",
+        "C4 पौधे केवल रात में वाष्पोत्सर्जन करते हैं"
+      ],
+      "a": 2,
+      "ee": "C4 (PEP carboxylase + Kranz CO2 concentration) and CAM (nocturnal stomatal opening) achieve much higher Water Use Efficiency (WUE), needing far less water per gram of dry matter produced.",
+      "eh": "C4 व CAM पौधों में PEP कार्बोक्सिलेस व जल-संरक्षी रंध्र तंत्र के कारण प्रति ग्राम शुष्क पदार्थ निर्माण में बहुत कम जल व्यय होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In classical plant-water terminology, the Diffusion Pressure Deficit (DPD) of a cell is numerically equal to which expression?",
+      "qh": "पारंपरिक पादप-जल शब्दावली में, किसी कोशिका का विसरण दाब न्यूनता (DPD) संख्यात्मक रूप से किस व्यंजक के बराबर होता है?",
+      "oe": [
+        "OP + TP",
+        "OP × TP",
+        "TP − OP",
+        "OP − TP"
+      ],
+      "oh": [
+        "OP + TP",
+        "OP × TP",
+        "TP − OP",
+        "OP − TP"
+      ],
+      "a": 3,
+      "ee": "DPD = OP − TP (or OP − WP). In modern thermodynamics, DPD corresponds to −Ψw, OP corresponds to −Ψs, and TP corresponds to +Ψp.",
+      "eh": "DPD = OP − TP (परासरण दाब − स्फीति दाब); आधुनिक जल विभव शब्दावली में DPD, −Ψw के समतुल्य होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which physiological phenomenon accounts for the tremendous swelling pressure developed by dry seeds (e.g., pea/gram) when soaked in water prior to germination?",
+      "qh": "अंकुरण से पूर्व सूखे बीजों (जैसे मटर/चना) को जल में भिगोने पर उत्पन्न होने वाला अत्यधिक स्फीति दाब किस दैहिक घटना के कारण होता है?",
+      "oe": [
+        "Imbibition",
+        "Endosmosis",
+        "Guttation",
+        "Plasmolysis"
+      ],
+      "oh": [
+        "अंतःशोषण",
+        "अंतःपरासरण",
+        "बिंदुस्राव",
+        "जीवद्रव्यकुंचन"
+      ],
+      "a": 0,
+      "ee": "Imbibition is adsorption of water by hydrophilic colloidal macromolecules (proteins > pectin > starch > cellulose) without forming a solution, generating huge matric potential (Ψm) pressure.",
+      "eh": "अंतःशोषण (Imbibition) बीज के जलस्नेही कोलाइड्स (प्रोटीन > पेक्टिन > स्टार्च) द्वारा जल का अधिशोषण है, जो अत्यधिक दाब उत्पन्न करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Why do submerged aquatic plants and seedlings grown in waterlogged anaerobic soil experience reduced water absorption even though soil water is abundant?",
+      "qh": "जलमग्न अवायवीय मृदा में प्रचुर जल उपलब्ध होने के बावजूद पौधों में जल अवशोषण कम क्यों हो जाता है ('दैहिक सूखा')?",
+      "oe": [
+        "Root xylem fills with solid wax",
+        "Low O2 impairs root permeability",
+        "High O2 kills root cap cells",
+        "Water potential becomes +10 MPa"
+      ],
+      "oh": [
+        "जड़ जाइलम ठोस मोम से भर जाता है",
+        "कम O2 से जड़ पारगम्यता घटती है",
+        "उच्च O2 से मूलगोप नष्ट होता है",
+        "जल विभव +10 MPa हो जाता है"
+      ],
+      "a": 1,
+      "ee": "Oxygen deficiency and elevated CO2 in waterlogged soil inhibit root respiration, reduce aquaporin/membrane permeability, and halt new root hair growth, causing physiological wilting.",
+      "eh": "जलभराव में ऑक्सीजन की कमी व अधिक CO2 से जड़ श्वसन बाधित होता है और झिल्ली की जल पारगम्यता घट जाती है, जिससे दैहिक म्लानि होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Transmembrane channel proteins that facilitate rapid, selective osmotic transport of water molecules across plant plasma membranes and tonoplasts are called:",
+      "qh": "पादप कोशिका झिल्ली और टोनोप्लास्ट के आर-पार जल अणुओं के तीव्र एवं चयनात्मक परिवहन में सहायक ट्रांसमेम्ब्रेन चैनल प्रोटीन क्या कहलाते हैं?",
+      "oe": [
+        "Porins",
+        "Permeases",
+        "Aquaporins",
+        "Carrier ATPases"
+      ],
+      "oh": [
+        "पोरिन्स",
+        "परमिएजेस",
+        "एक्वापोरिन्स",
+        "वाहक ATPases"
+      ],
+      "a": 2,
+      "ee": "Aquaporins (PIP in plasma membrane, TIP in tonoplast) are specialized water-channel proteins that drastically lower hydraulic resistance to transcellular water flow.",
+      "eh": "एक्वापोरिन्स (PIP व TIP) विशिष्ट जल-चैनल प्रोटीन हैं जो कोशिका झिल्ली के आर-पार जल के तीव्र परिवहन को सुगम बनाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The Permanent Wilting Point (PWP) of a soil—at which sunflower indicator plants fail to recover turgor even in a humid chamber—corresponds to a soil matric potential of:",
+      "qh": "मृदा का स्थायी म्लानि बिंदु (PWP)—जहाँ सूरजमुखी सूचक पौधा आर्द्र कक्ष में भी स्फीति पुनः प्राप्त नहीं कर पाता—किस मृदा मैट्रिक विभव के संगत है?",
+      "oe": [
+        "−0.033 MPa (−1/3 bar)",
+        "−0.1 MPa (−1 bar)",
+        "−3.1 MPa (−31 bar)",
+        "−1.5 MPa (−15 bar)"
+      ],
+      "oh": [
+        "−0.033 MPa (−1/3 बार)",
+        "−0.1 MPa (−1 बार)",
+        "−3.1 MPa (−31 बार)",
+        "−1.5 MPa (−15 बार)"
+      ],
+      "a": 3,
+      "ee": "Field Capacity = −0.033 MPa (−1/3 bar); Permanent Wilting Point = −1.5 MPa (−15 bar, dwarf sunflower indicator); Hygroscopic Coefficient = −3.1 MPa (−31 bar).",
+      "eh": "क्षेत्र क्षमता = −1/3 बार, स्थायी म्लानि बिंदु (PWP) = −15 बार (−1.5 MPa, सूरजमुखी सूचक पौधा) और आर्द्रताग्राही गुणांक = −31 बार।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which statement accurately explains why Curtis (1926) famously called transpiration a 'necessary evil' for terrestrial crop plants?",
+      "qh": "कौन सा कथन सटीक रूप से स्पष्ट करता है कि कर्टिस (1926) ने स्थलीय फसलों के लिए वाष्पोत्सर्जन को 'आवश्यक बुराई' क्यों कहा?",
+      "oe": [
+        "Stomata open for CO2 must lose H2O",
+        "Transpiration destroys leaf chlorophyll",
+        "Water vapour poisons root nodules",
+        "Closed stomata increase leaf growth"
+      ],
+      "oh": [
+        "CO2 हेतु खुले रंध्रों से जल हानि अनिवार्य है",
+        "वाष्पोत्सर्जन पत्ती का क्लोरोफिल नष्ट करता है",
+        "जल वाष्प जड़ ग्रंथियों को विषाक्त करती है",
+        "बंद रंध्र पत्तियों की वृद्धि बढ़ाते हैं"
+      ],
+      "a": 0,
+      "ee": "Leaves must keep stomata open to admit atmospheric CO2 for photosynthesis, inevitably losing >98% of absorbed water as vapour while gaining evaporative cooling and mineral ascent.",
+      "eh": "प्रकाश-संश्लेषण हेतु CO2 ग्रहण करने के लिए रंध्र खुलना अनिवार्य है, जिससे 98% से अधिक जल वाष्प रूप में उड़ जाता है; साथ ही यह पत्ती को ठंडा रखता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In the Pressure Flow (Mass Flow) hypothesis of phloem translocation proposed by Ernst Munch (1930), sucrose moves from source (leaf) to sink (grain/root) along a gradient of:",
+      "qh": "अर्न्स्ट मुंच (1930) की फ्लोएम स्थानांतरण की दाब प्रवाह परिकल्पना के अनुसार, सुक्रोज स्रोत (पत्ती) से सिंक (दाना/जड़) की ओर किस प्रवणता के सहारे चलता है?",
+      "oe": [
+        "Negative xylem tension",
+        "Hydrostatic turgor pressure",
+        "Root capillarity force",
+        "Atmospheric barometric pressure"
+      ],
+      "oh": [
+        "ऋणात्मक जाइलम तनाव",
+        "द्रवस्थैतिक स्फीति दाब",
+        "जड़ केशिकत्व बल",
+        "वायुमंडलीय बैरोमेट्रिक दाब"
+      ],
+      "a": 1,
+      "ee": "Active phloem loading of sucrose at the source lowers Ψw, drawing water from xylem to build high turgor pressure (Ψp); unloading at the sink lowers Ψp, driving bulk mass flow.",
+      "eh": "स्रोत पर सुक्रोज लदान से जल प्रवेश कर उच्च स्फीति दाब बनाता है और सिंक पर सुक्रोज उतरने से दाब घटता है, जिससे द्रवस्थैतिक दाब प्रवणता द्वारा प्रवाह होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "During severe midday drought stress, cavitation (formation of air/vapour bubbles) inside xylem vessels causes a blockage of the continuous water column known as:",
+      "qh": "दोपहर के भीषण सूखे तनाव के दौरान जाइलम वाहिकाओं के भीतर वायु/वाष्प बुलबुले बनने से निरंतर जल स्तंभ में उत्पन्न अवरोध क्या कहलाता है?",
+      "oe": [
+        "Guttation",
+        "Plasmolysis",
+        "Embolism",
+        "Imbibition"
+      ],
+      "oh": [
+        "बिंदुस्राव",
+        "जीवद्रव्यकुंचन",
+        "एम्बोलिज़्म",
+        "अंतःशोषण"
+      ],
+      "a": 2,
+      "ee": "Excessive xylem tension pulls air through pit membranes (cavitation), creating vapour-filled embolisms that break the water column and reduce hydraulic conductivity.",
+      "eh": "अत्यधिक जाइलम तनाव से वायु बुलबुले (कैविटेशन) बनकर जल स्तंभ को तोड़ देते हैं, इस अवरोध को एम्बोलिज़्म कहते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In monocot grasses (like wheat, rice, and maize), stomatal guard cells are uniquely shaped as:",
+      "qh": "एकबीजपत्री घासों (जैसे गेहूँ, धान और मक्का) में रंध्रों की द्वार कोशिकाओं (Guard Cells) का आकार विशिष्ट रूप से कैसा होता है?",
+      "oe": [
+        "Kidney or bean-shaped",
+        "Polygonal star-shaped",
+        "Spherical disc-shaped",
+        "Dumbbell-shaped"
+      ],
+      "oh": [
+        "वृक्काकार या सेम के आकार का",
+        "बहुभुजी तारे के आकार का",
+        "गोलाकार चकती के आकार का",
+        "डम्बल के आकार का"
+      ],
+      "a": 3,
+      "ee": "Grasses (Poaceae) possess dumbbell-shaped guard cells flanked by subsidiary cells, allowing faster stomatal opening/closing with smaller turgor changes than dicot kidney-shaped guard cells.",
+      "eh": "घास कुल (गेहूँ, धान, मक्का) में डम्बल के आकार की द्वार कोशिकाएँ होती हैं जो कम जल परिवर्तन में भी तेजी से खुलती-बंद होती हैं, जबकि द्विबीजपत्री में सेम के आकार की होती हैं।"
+    }
+  ]
+}

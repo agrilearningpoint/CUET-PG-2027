@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 47 · Subject Grand Test — Complete Ag Economics & Extension | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 47 · Subject Grand Test — Complete Ag Economics & Extension", "nA": 30, "nB": 0, "dur": 1800, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "When the price of wheat rises in the market, a farmer's movement UPWARD along the SAME supply curve represents:", "qh": "जब बाजार में गेहूँ की कीमत बढ़ती है, तो उसी पूर्ति वक्र पर ऊपर की ओर संचलन (Movement upward) आर्थिक रूप से क्या दर्शाता है?", "oe": ["Extension of supply", "Increase in supply", "Contraction of supply", "Shift in supply"], "oh": ["पूर्ति का विस्तार", "पूर्ति में वृद्धि", "पूर्ति का संकुचन", "पूर्ति में विवर्तन"], "a": 0, "ee": "Change in quantity supplied due to own-price change is Extension (upward) or Contraction (downward) along the same curve; non-price factors cause Increase/Decrease (shift).", "eh": "स्वयं की कीमत बढ़ने से उसी वक्र पर ऊपर जाना पूर्ति का विस्तार (Extension) कहलाता है; गैर-कीमत कारकों से वक्र खिसकने को वृद्धि कहते हैं।"}, {"s": "A", "qe": "Which elasticity value corresponds to a perfectly vertical supply curve—such as the market-day supply of fresh perishable milk or tomatoes already brought to a mandi?", "qh": "मंडी में लाए जा चुके ताजे शीघ्र नष्ट होने वाले दूध या टमाटर की दैनिक पूर्ति जैसे पूर्णतः ऊर्ध्वाधर पूर्ति वक्र की पूर्ति लोच (Es) कितनी होती है?", "oe": ["Es equals infinity", "Es equals zero", "Es equals one", "Es greater than one"], "oh": ["Es अनंत के बराबर", "Es शून्य के बराबर", "Es एक के बराबर", "Es एक से अधिक"], "a": 1, "ee": "A vertical supply curve is perfectly inelastic (Es = 0): quantity supplied cannot change instantaneously regardless of price.", "eh": "ऊर्ध्वाधर पूर्ति वक्र पूर्णतः बेलोचदार (Es = 0) होता है क्योंकि उस दिन मंडी में उपलब्ध मात्रा बदली नहीं जा सकती।"}, {"s": "A", "qe": "In the short run, the Marginal Cost (MC) curve intersects BOTH the Average Variable Cost (AVC) and Average Total Cost (ATC) curves specifically at their:", "qh": "अल्पकाल में सीमांत लागत (MC) वक्र, औसत परिवर्ती लागत (AVC) और औसत कुल लागत (ATC) दोनों वक्रों को ठीक उनके किस बिंदु पर काटता है?", "oe": ["Maximum points", "Inflection points", "Minimum points", "Starting points"], "oh": ["अधिकतम बिंदुओं पर", "नति-परिवर्तन बिंदुओं पर", "न्यूनतम बिंदुओं पर", "प्रारंभिक बिंदुओं पर"], "a": 2, "ee": "Whenever MC < AC, AC falls; whenever MC > AC, AC rises; therefore MC must intersect both AVC and ATC from below at their respective minimum points.", "eh": "जब MC < AC हो तो AC घटता है और जब MC > AC हो तो AC बढ़ता है, अतः MC हमेशा AVC और ATC को उनके न्यूनतम बिंदुओं पर काटता है।"}, {"s": "A", "qe": "Under the classical Law of Variable Proportions, the point on the Total Physical Product (TPP) curve where Marginal Physical Product (MPP) reaches its peak is called the:", "qh": "परिवर्ती अनुपात के नियम के अंतर्गत, कुल भौतिक उत्पाद (TPP) वक्र का वह बिंदु जहाँ सीमांत भौतिक उत्पाद (MPP) अपने शिखर पर होता है, क्या कहलाता है?", "oe": ["Point of satiety", "Shut-down point", "Break-even point", "Point of inflection"], "oh": ["तृप्ति बिंदु", "उत्पादन बंद बिंदु", "सम-विच्छेद बिंदु", "नति-परिवर्तन बिंदु"], "a": 3, "ee": "At the point of inflection on TPP, the curve shifts from increasing at an increasing rate to increasing at a decreasing rate, corresponding to maximum MPP.", "eh": "TPP के नति-परिवर्तन बिंदु (Point of inflection) पर MPP अधिकतम होता है और उसके बाद TPP घटती दर से बढ़ता है।"}, {"s": "A", "qe": "If a dairy farm has annual fixed costs of Rs 1,20,000, variable cost of Rs 30 per litre of milk, and sells milk at Rs 50 per litre, its break-even output is:", "qh": "यदि किसी डेयरी फार्म की वार्षिक स्थिर लागत 1,20,000 रुपये, परिवर्ती लागत 30 रुपये/लीटर और विक्रय मूल्य 50 रुपये/लीटर है, तो सम-विच्छेद (Break-even) उत्पादन कितना होगा?", "oe": ["6,000 litres", "4,000 litres", "2,400 litres", "8,000 litres"], "oh": ["6,000 लीटर", "4,000 लीटर", "2,400 लीटर", "8,000 लीटर"], "a": 0, "ee": "Break-even output = Fixed Cost / (Price − AVC) = 1,20,000 / (50 − 30) = 1,20,000 / 20 = 6,000 litres.", "eh": "सम-विच्छेद उत्पादन = स्थिर लागत / (कीमत − AVC) = 1,20,000 / (50 − 30) = 6,000 लीटर।"}, {"s": "A", "qe": "In agricultural taxation and public finance, a tax whose rate percentage increases as the taxpayer's taxable income rises (such as personal income tax) is called:", "qh": "कृषि कराधान एवं लोक वित्त में, वह कर जिसकी दर प्रतिशत करदाता की कर-योग्य आय बढ़ने के साथ बढ़ती जाती है, क्या कहलाता है?", "oe": ["Regressive tax", "Progressive tax", "Proportional tax", "Specific tax"], "oh": ["प्रतिगामी कर", "प्रगतिशील कर", "आनुपातिक कर", "विशिष्ट कर"], "a": 1, "ee": "Progressive tax rate increases with income (income tax); regressive tax takes a higher share of low incomes (flat indirect/sales taxes on necessities).", "eh": "प्रगतिशील कर की दर आय बढ़ने के साथ बढ़ती है, जबकि प्रतिगामी कर का बोझ निम्न आय वर्ग पर अनुपातिक रूप से अधिक पड़ता है।"}, {"s": "A", "qe": "Under the Reserve Bank of India's Priority Sector Lending (PSL) norms for domestic scheduled commercial banks, what percentage of Adjusted Net Bank Credit (ANBC) is mandated for Agriculture?", "qh": "भारतीय रिजर्व बैंक के प्राथमिकता क्षेत्र ऋण (PSL) मानदंडों के अंतर्गत घरेलू अनुसूचित वाणिज्यिक बैंकों को ANBC का कितना प्रतिशत कृषि क्षेत्र को देना अनिवार्य है?", "oe": ["12% of ANBC", "25% of ANBC", "18% of ANBC", "40% of ANBC"], "oh": ["ANBC का 12%", "ANBC का 25%", "ANBC का 18%", "ANBC का 40%"], "a": 2, "ee": "Total PSL target is 40% of ANBC, within which Agriculture has an 18% sub-target (including 10% specifically for Small and Marginal Farmers).", "eh": "कुल PSL लक्ष्य 40% है, जिसमें कृषि क्षेत्र का उप-लक्ष्य 18% (लघु व सीमांत किसानों हेतु 10% सहित) अनिवार्य है।"}, {"s": "A", "qe": "The Lead Bank Scheme—assigning a designated commercial bank to coordinate credit planning and branch expansion in each Indian district—was introduced in 1969 following:", "qh": "प्रत्येक जिले में ऋण नियोजन और शाखा विस्तार के समन्वय हेतु एक प्रमुख वाणिज्यिक बैंक नियुक्त करने वाली 'लीड बैंक योजना' (1969) किसकी सिफारिश पर शुरू हुई?", "oe": ["Dantwala Committee", "Khusro Committee", "Chakravarty Committee", "Gadgil Study Group"], "oh": ["दांतवाला समिति", "खुसरो समिति", "चक्रवर्ती समिति", "गाडगिल अध्ययन समूह"], "a": 3, "ee": "Lead Bank Scheme (1969) adopted the 'Area Approach' recommended by the Gadgil Study Group (1969) and refined by the Nariman Committee.", "eh": "लीड बैंक योजना (1969) गाडगिल अध्ययन समूह की 'क्षेत्र दृष्टिकोण' सिफारिश पर आधारित थी।"}, {"s": "A", "qe": "Which marketing function adds 'Time Utility' to seasonal agricultural produce like wheat and apples so they remain available throughout the year?", "qh": "कौन सा विपणन कार्य गेहूँ व सेब जैसी मौसमी कृषि उपज में 'समय उपयोगिता' (Time utility) जोड़ता है ताकि वे वर्ष भर उपलब्ध रहें?", "oe": ["Storage and warehousing", "Transportation", "Grading and standardization", "Processing and milling"], "oh": ["भंडारण और गोदाम व्यवस्था", "परिवहन", "श्रेणीकरण और मानकीकरण", "प्रसंस्करण और मिलिंग"], "a": 0, "ee": "Marketing utilities: Storage -> Time utility; Transportation -> Place utility; Processing -> Form utility; Buying & Selling -> Possession utility.", "eh": "विपणन उपयोगिताएं: भंडारण -> समय उपयोगिता, परिवहन -> स्थान उपयोगिता, प्रसंस्करण -> रूप उपयोगिता और क्रय-विक्रय -> स्वामित्व उपयोगिता।"}, {"s": "A", "qe": "The difference between the price paid by the final urban consumer and the net price received by the farmer-producer per quintal is termed:", "qh": "अंतिम शहरी उपभोक्ता द्वारा चुकाए गए मूल्य और किसान-उत्पादक को प्राप्त शुद्ध मूल्य के बीच प्रति क्विंटल अंतर को क्या कहते हैं?", "oe": ["Producer surplus", "Price spread", "Marketable surplus", "Basis margin"], "oh": ["उत्पादक अधिशेष", "मूल्य विस्तार (प्राइस स्प्रेड)", "विपणन योग्य अधिशेष", "बेसिस मार्जिन"], "a": 1, "ee": "Price Spread = Consumer Price − Producer's Net Price = Total Marketing Costs + Net Margins of all intermediaries.", "eh": "मूल्य विस्तार (Price Spread) = उपभोक्ता मूल्य − किसान का शुद्ध मूल्य = कुल विपणन लागत + मध्यस्थों का शुद्ध मार्जिन।"}, {"s": "A", "qe": "Which cooperative marketing federation serves as the national-level apex agency for procurement of oilseeds and pulses under the Price Support Scheme (PSS) in India?", "qh": "भारत में मूल्य समर्थन योजना (PSS) के अंतर्गत तिलहन और दलहन की खरीद हेतु राष्ट्रीय स्तर की शीर्ष सहकारी विपणन संस्था कौन सी है?", "oe": ["IFFCO", "NCDC", "NAFED", "KRIBHCO"], "oh": ["इफको (IFFCO)", "एनसीडीसी (NCDC)", "नेफेड (NAFED)", "कृभको (KRIBHCO)"], "a": 2, "ee": "NAFED (National Agricultural Cooperative Marketing Federation of India, est. 2 Oct 1958) is the central nodal agency for PSS procurement of pulses and oilseeds.", "eh": "नेफेड (स्थापना 2 अक्टूबर 1958) भारत में PSS के अंतर्गत दलहन व तिलहन की खरीद करने वाली शीर्ष सहकारी विपणन संस्था है।"}, {"s": "A", "qe": "Under the Warehousing (Development and Regulation) Act, 2007, what negotiable instrument issued by WDRA-registered warehouses allows farmers to pledge stored grain for low-interest bank loans?", "qh": "भंडारण (विकास एवं विनियमन) अधिनियम, 2007 के तहत WDRA पंजीकृत गोदामों द्वारा जारी कौन सा परक्राम्य प्रपत्र किसानों को भंडारित अनाज पर सस्ता बैंक ऋण दिलाता है?", "oe": ["Kisan Vikas Patra", "Mandi Gate Pass", "Promissory Crop Bond", "Electronic Negotiable Receipt"], "oh": ["किसान विकास प्रमाणपत्र", "मंडी प्रवेश पर्ची", "फसल वचन प्रतिज्ञापत्र", "परक्राम्य गोदाम रसीद"], "a": 3, "ee": "Electronic Negotiable Warehouse Receipt (e-NWR) issued by WDRA-accredited warehouses prevents distress sales by enabling pledge finance against stored produce.", "eh": "इलेक्ट्रॉनिक परक्राम्य गोदाम रसीद (e-NWR) किसानों को अनाज सस्ते में बेचे बिना उस पर बैंक से गिरवी ऋण लेने की सुविधा देती है।"}, {"s": "A", "qe": "The Rythu Bazaar (Andhra Pradesh/Telangana), Apni Mandi (Punjab), and Uzhavar Sandhai (Tamil Nadu) are pioneering Indian models of:", "qh": "आंध्र प्रदेश/तेलंगाना का रायथू बाजार, पंजाब की अपनी मंडी और तमिलनाडु का उझवर संधई भारत में किस विपणन प्रणाली के अग्रणी मॉडल हैं?", "oe": ["Direct farmers' markets", "Regulated wholesale markets", "Contract farming hubs", "Commodity futures exchanges"], "oh": ["प्रत्यक्ष किसान बाजार", "विनियमित थोक बाजार", "अनुबंध कृषि केंद्र", "वस्तु वायदा एक्सचेंज"], "a": 0, "ee": "These are direct-to-consumer farmers' markets eliminating middlemen so farmers capture a higher share of the consumer's rupee for fresh produce.", "eh": "ये प्रत्यक्ष किसान बाजार हैं जो बिचौलियों को हटाकर ताजी उपज पर किसान को उपभोक्ता के रुपये में अधिक हिस्सा दिलाते हैं।"}, {"s": "A", "qe": "Under the Modified Interest Subvention Scheme (MISS) for short-term KCC crop loans up to Rs 3 lakh, what is the effective annual interest rate for farmers who repay promptly?", "qh": "3 लाख रुपये तक के अल्पकालीन KCC फसल ऋणों के लिए संशोधित ब्याज अनुदान योजना (MISS) के तहत समय पर भुगतान करने वाले किसानों को प्रभावी वार्षिक ब्याज दर क्या पड़ती है?", "oe": ["7% per annum", "4% per annum", "5% per annum", "2% per annum"], "oh": ["7% प्रति वर्ष", "4% प्रति वर्ष", "5% प्रति वर्ष", "2% प्रति वर्ष"], "a": 1, "ee": "Short-term crop loans up to Rs 3 lakh carry 7% interest, with an additional 3% Prompt Repayment Incentive (PRI), reducing the effective rate to 4% per annum.", "eh": "3 लाख तक के फसल ऋण पर 7% ब्याज होता है और समय पर चुकौती पर 3% अतिरिक्त छूट मिलने से प्रभावी ब्याज दर 4% प्रति वर्ष रह जाती है।"}, {"s": "A", "qe": "In agricultural finance, the Self-Help Group (SHG)–Bank Linkage Programme—the world's largest microfinance initiative—was piloted in 1992 by:", "qh": "विश्व की सबसे बड़ी सूक्ष्म-वित्त पहल 'स्वयं सहायता समूह (SHG)–बैंक लिंकेज कार्यक्रम' 1992 में किस संस्था द्वारा प्रारंभ किया गया था?", "oe": ["SIDBI", "EXIM Bank", "NABARD", "NHB"], "oh": ["सिडबी (SIDBI)", "एक्जिम बैंक", "नाबार्ड (NABARD)", "राष्ट्रीय आवास बैंक"], "a": 2, "ee": "NABARD launched the SHG–Bank Linkage Programme as a pilot of 500 SHGs in 1992 to bring unbanked rural women and landless households into formal credit.", "eh": "नाबार्ड ने 1992 में 500 समूहों के पायलट प्रोजेक्ट के साथ SHG–बैंक लिंकेज कार्यक्रम शुरू किया था।"}, {"s": "A", "qe": "In farm business analysis, 'Operating Ratio' is calculated by dividing Total Operating Expenses by Gross Farm Income; a LOWER operating ratio indicates:", "qh": "फार्म व्यवसाय विश्लेषण में 'परिचालन अनुपात' (कुल परिचालन व्यय / सकल फार्म आय) का मान जितना कम होगा, वह क्या दर्शाता है?", "oe": ["Higher financial risk", "Higher fixed capital burden", "Lower net farm income", "Higher operational efficiency"], "oh": ["अधिक वित्तीय जोखिम", "अधिक स्थिर पूंजी भार", "कम शुद्ध फार्म आय", "अधिक परिचालन दक्षता"], "a": 3, "ee": "Operating Ratio = Operating Expenses / Gross Income; a lower ratio means a smaller fraction of gross income is consumed by variable expenses, leaving higher net margin.", "eh": "कम परिचालन अनुपात दर्शाता है कि सकल आय का कम हिस्सा परिचालन खर्च में जा रहा है, अर्थात फार्म की दक्षता अधिक है।"}, {"s": "A", "qe": "Which international trade concept under the WTO TRIPS agreement protects agricultural products whose unique quality or reputation stems from a specific geographical origin (e.g., Darjeeling Tea, Basmati)?", "qh": "WTO के TRIPS समझौते के अंतर्गत कौन सी बौद्धिक संपदा अवधारणा उन कृषि उत्पादों की रक्षा करती है जिनकी विशिष्ट गुणवत्ता किसी विशेष भौगोलिक क्षेत्र से जुड़ी है?", "oe": ["Geographical indication", "Utility patent", "Trade secret", "Industrial design"], "oh": ["भौगोलिक संकेतक (GI)", "यूटिलिटी पेटेंट", "व्यापार रहस्य", "औद्योगिक डिजाइन"], "a": 0, "ee": "Geographical Indication (GI, governed in India by GI of Goods Act, 1999) protects region-specific agro-products like Darjeeling Tea (first Indian GI, 2004), Basmati, and Alphonso.", "eh": "भौगोलिक संकेतक (GI) दार्जिलिंग चाय (भारत का पहला GI), बासमती व अल्फांसो जैसे क्षेत्र-विशिष्ट कृषि उत्पादों को कानूनी संरक्षण देता है।"}, {"s": "A", "qe": "In the philosophy of agricultural extension education, the core guiding principle that distinguishes extension from regulatory enforcement is:", "qh": "कृषि विस्तार शिक्षा के दर्शन में वह मूल सिद्धांत क्या है जो विस्तार कार्य को विनियामक प्रवर्तन से अलग करता है?", "oe": ["Mandatory top-down compliance", "Helping people help themselves", "Subsidy-only input distribution", "Centralized target imposition"], "oh": ["अनिवार्य शीर्ष-से-नीचे अनुपालन", "लोगों को स्वयं अपनी मदद करने में सहायता", "केवल सब्सिडी आगत वितरण", "केंद्रीकृत लक्ष्य थोपना"], "a": 1, "ee": "Extension education is an out-of-school, voluntary, democratic educational process aimed at 'helping people to help themselves' through behavioural change (KSA).", "eh": "विस्तार शिक्षा एक स्वैच्छिक लोकतांत्रिक प्रक्रिया है जिसका मूल दर्शन 'लोगों को स्वयं अपनी सहायता करने में सक्षम बनाना' है।"}, {"s": "A", "qe": "In extension programme planning, the systematic gap between 'What IS' (current farm productivity) and 'What OUGHT TO BE' (achievable potential) defines a farmer's:", "qh": "विस्तार कार्यक्रम नियोजन में 'वर्तमान स्थिति (What IS)' और 'वांछित स्थिति (What OUGHT TO BE)' के बीच का अंतर क्या परिभाषित करता है?", "oe": ["Extension objective", "Evaluation criterion", "Educational need", "Calendar of work"], "oh": ["विस्तार उद्देश्य", "मूल्यांकन मानदंड", "शैक्षणिक आवश्यकता (Need)", "कार्य कैलेंडर"], "a": 2, "ee": "A 'Need' (felt or unfelt) in extension planning is the gap between the present situation and the desired situation; objectives are formulated to bridge this gap.", "eh": "विस्तार नियोजन में 'आवश्यकता' (Need) वर्तमान स्थिति और वांछित आदर्श स्थिति के बीच का अंतर है।"}, {"s": "A", "qe": "Which extension contact category includes farm publications, radio broadcasts, television Krishi Darshan, and social media campaigns reaching thousands simultaneously?", "qh": "कृषि पत्रिकाएं, रेडियो प्रसारण, दूरदर्शन 'कृषि दर्शन' और सोशल मीडिया अभियान—जो एक साथ हजारों किसानों तक पहुँचते हैं—किस विस्तार संपर्क श्रेणी में आते हैं?", "oe": ["Individual contact method", "Interpersonal contact method", "Group contact method", "Mass contact method"], "oh": ["व्यक्तिगत संपर्क विधि", "अंतर्वैयक्तिक संपर्क विधि", "समूह संपर्क विधि", "जन संपर्क (मास) विधि"], "a": 3, "ee": "Mass contact methods create widespread awareness rapidly at low cost per person; group methods (demonstrations, tours) build conviction; individual methods (farm visits) handle specific problems.", "eh": "जन संपर्क (Mass contact) विधियां कम प्रति-व्यक्ति लागत पर बड़े पैमाने पर जागरूकता फैलाती हैं।"}, {"s": "A", "qe": "Which visual aid consists of a series of 10–12 illustrated cards flashed sequentially in front of a small group of 15–20 farmers to narrate a step-by-step agricultural story?", "qh": "15–20 किसानों के छोटे समूह के सामने चरणबद्ध कृषि कथा सुनाने के लिए क्रम से दिखाए जाने वाले 10–12 सचित्र कार्डों के सेट को क्या कहते हैं?", "oe": ["Flash cards", "Flannel graph", "Bulletin board", "Flip chart"], "oh": ["फ्लैश कार्ड्स", "फ्लैनल ग्राफ", "बुलेटिन बोर्ड", "फ्लिप चार्ट"], "a": 0, "ee": "Flash cards are compact (approx. 10×12 inch) illustrated cards flashed one by one to small groups (<30 people) with talking points written on the back.", "eh": "फ्लैश कार्ड्स 10–12 सचित्र कार्डों का सेट है जिसे 15–20 किसानों के समूह के सामने एक-एक कर दिखाकर कहानी सुनाई जाती है।"}, {"s": "A", "qe": "In India's landmark Panchayat Raj democratic decentralization introduced in Nagaur (Rajasthan) on 2 October 1959, the three-tier structure was recommended by which committee?", "qh": "2 अक्टूबर 1959 को नागौर (राजस्थान) से प्रारंभ हुई त्रि-स्तरीय पंचायती राज लोकतांत्रिक विकेंद्रीकरण व्यवस्था की सिफारिश किस समिति ने की थी?", "oe": ["Ashok Mehta Committee", "Balwant Rai Mehta Committee", "L.M. Singhvi Committee", "G.V.K. Rao Committee"], "oh": ["अशोक मेहता समिति", "बलवंत राय मेहता समिति", "एल.एम. सिंघवी समिति", "जी.वी.के. राव समिति"], "a": 1, "ee": "Balwant Rai Mehta Committee (1957) recommended the 3-tier Panchayati Raj (Gram Panchayat, Panchayat Samiti, Zila Parishad); Ashok Mehta Committee (1977) proposed 2-tier.", "eh": "बलवंत राय मेहता समिति (1957) ने त्रि-स्तरीय पंचायती राज (ग्राम पंचायत, पंचायत समिति, जिला परिषद) की सिफारिश की थी।"}, {"s": "A", "qe": "Which intensive agricultural district programme launched in 1960–61 across 7 selected districts (starting with Thanjavur) was popularly known as the 'Package Programme'?", "qh": "1960–61 में तंजावुर सहित 7 चयनित जिलों में शुरू किया गया कौन सा गहन कृषि कार्यक्रम 'पैकेज प्रोग्राम' के नाम से लोकप्रिय हुआ?", "oe": ["IAAP", "HYVP", "IADP", "IRDP"], "oh": ["आईएएपी (IAAP)", "एचवाईवीपी (HYVP)", "आईएडीपी (IADP)", "आईआरडीपी (IRDP)"], "a": 2, "ee": "Intensive Agricultural District Programme (IADP, 1960–61, Ford Foundation) provided a full package of improved seeds, fertilizers, credit, and extension; IAAP followed in 1964, HYVP in 1966.", "eh": "गहन कृषि जिला कार्यक्रम (IADP, 1960–61) को 'पैकेज प्रोग्राम' कहा गया; इसके बाद 1964 में IAAP और 1966 में HYVP आया।"}, {"s": "A", "qe": "In communication theory, the unwanted physical, psychological, or semantic interference that distorts a message between extension agent and farmer is called:", "qh": "संचार सिद्धांत में वह अवांछित भौतिक, मनोवैज्ञानिक या भाषायी बाधा जो विस्तार कार्यकर्ता और किसान के बीच संदेश को विकृत करती है, क्या कहलाती है?", "oe": ["Feedback", "Redundancy", "Encoding", "Noise"], "oh": ["प्रतिपुष्टि (फीडबैक)", "पुनरावृत्ति", "एन्कोडिंग", "शोर (नॉइज़)"], "a": 3, "ee": "Noise (physical, semantic/jargon, or psychological) reduces communication fidelity; feedback allows the communicator to verify comprehension and correct distortion.", "eh": "शोर (Noise—भौतिक, भाषायी या मनोवैज्ञानिक) संचार की स्पष्टता को घटाता है, जबकि फीडबैक से संदेश की समझ सत्यापित होती है।"}, {"s": "A", "qe": "The Farmer Field School (FFS) approach—popularized by FAO for rice Integrated Pest Management—centers on season-long experiential group learning using:", "qh": "चावल समेकित कीट प्रबंधन (IPM) के लिए FAO द्वारा लोकप्रिय 'फार्मर फील्ड स्कूल' (FFS) दृष्टिकोण पूरे मौसम के दौरान किस अनुभवात्मक विधि पर आधारित है?", "oe": ["Agro-ecosystem analysis", "Classroom lecture notes", "Radio quiz competitions", "Subsidy coupon distribution"], "oh": ["कृषि-पारिस्थितिकी विश्लेषण (AESA)", "कक्षा व्याख्यान नोट्स", "रेडियो प्रश्नोत्तरी प्रतियोगिता", "सब्सिडी कूपन वितरण"], "a": 0, "ee": "Farmer Field Schools (FFS, originated in Indonesia 1989) empower farmers to observe pests, natural enemies, crop growth, and weather weekly via Agro-Ecosystem Analysis (AESA).", "eh": "फार्मर फील्ड स्कूल (FFS) में किसान साप्ताहिक कृषि-पारिस्थितिकी तंत्र विश्लेषण (AESA) द्वारा स्वयं क्षेत्र में कीट व मित्र कीटों का अवलोकन करते हैं।"}, {"s": "A", "qe": "In the ICAR extension system, 'On-Farm Testing' (OFT) conducted by Krishi Vigyan Kendras specifically serves which technical mandate?", "qh": "ICAR विस्तार प्रणाली में कृषि विज्ञान केंद्रों (KVKs) द्वारा संचालित 'ऑन-फार्म टेस्टिंग' (OFT) का विशिष्ट तकनीकी उद्देश्य क्या है?", "oe": ["Mass seed multiplication", "Location-specific technology assessment", "Soil health card printing", "Pesticide residue enforcement"], "oh": ["व्यापक बीज गुणन", "स्थान-विशिष्ट तकनीक मूल्यांकन", "मृदा स्वास्थ्य कार्ड मुद्रण", "कीटनाशी अवशेष प्रवर्तन"], "a": 1, "ee": "KVK mandates include On-Farm Testing (OFT) to identify location-specificity of agricultural technologies under farmer conditions, and Frontline Demonstrations (FLD) to establish production potential.", "eh": "KVK में ऑन-फार्म टेस्टिंग (OFT) का उद्देश्य किसानों के खेतों पर तकनीक की स्थान-विशिष्ट उपयुक्तता का मूल्यांकन करना है।"}, {"s": "A", "qe": "Which ICT-based agricultural advisory toll-free helpline (1800-180-1551) launched in January 2004 provides real-time voice answers to Indian farmers in 22 local languages?", "qh": "जनवरी 2004 में प्रारंभ की गई कौन सी ICT-आधारित टोल-फ्री हेल्पलाइन (1800-180-1551) भारतीय किसानों को 22 स्थानीय भाषाओं में त्वरित सलाह देती है?", "oe": ["e-Choupal", "AGRISNET", "Kisan Call Centre", "Digital Mandi"], "oh": ["ई-चौपाल", "एग्रीसनेट", "किसान कॉल सेंटर (KCC)", "डिजिटल मंडी"], "a": 2, "ee": "Kisan Call Centres (KCC, launched 21 Jan 2004, toll-free 1800-180-1551) operate in 22 languages from 6 AM to 10 PM daily across India.", "eh": "किसान कॉल सेंटर (21 जनवरी 2004, टोल-फ्री 1800-180-1551) किसानों को 22 स्थानीय भाषाओं में कृषि परामर्श प्रदान करता है।"}, {"s": "A", "qe": "Under the Government of India's central sector scheme for Formation and Promotion of 10,000 Farmer Producer Organizations (FPOs), what is the primary economic advantage for small farmers?", "qh": "भारत सरकार की 10,000 कृषक उत्पादक संगठनों (FPOs) के गठन व संवर्धन योजना का लघु किसानों को प्रमुख आर्थिक लाभ क्या मिलता है?", "oe": ["Complete land nationalization", "Direct export tax exemption", "Free tractor ownership per farm", "Collective input buying and marketing"], "oh": ["पूर्ण भूमि राष्ट्रीयकरण", "प्रत्यक्ष निर्यात कर छूट", "प्रति फार्म निःशुल्क ट्रैक्टर स्वामित्व", "सामूहिक आगत क्रय और विपणन"], "a": 3, "ee": "FPOs aggregate smallholders to achieve economies of scale in bulk input procurement, value addition, credit access, and collective bargaining in output markets.", "eh": "FPO लघु किसानों को संगठित कर थोक में सस्ते आगत खरीदने, मूल्य संवर्धन और उपज के सामूहिक विपणन से पैमाने की मितव्ययिता प्रदान करते हैं।"}, {"s": "A", "qe": "In the evaluation of extension programmes, assessing whether a training workshop actually raised farmers' yield and income three years later is an example of:", "qh": "विस्तार कार्यक्रम मूल्यांकन में, यह आकलन करना कि क्या किसी प्रशिक्षण से तीन वर्ष बाद वास्तव में किसानों की उपज व आय बढ़ी, किस प्रकार का मूल्यांकन है?", "oe": ["Summative impact evaluation", "Formative evaluation", "Baseline bench-marking", "Diagnostic screening"], "oh": ["योगात्मक प्रभाव मूल्यांकन", "रचनात्मक मूल्यांकन", "आधारभूत बेंचमार्किंग", "नैदानिक जांच"], "a": 0, "ee": "Summative (ex-post / impact) evaluation measures end outcomes and socio-economic impact after completion; formative evaluation occurs during execution to refine delivery.", "eh": "योगात्मक (प्रभाव) मूल्यांकन कार्यक्रम समाप्ति के बाद अंतिम उपज व आय परिणामों को मापता है, जबकि रचनात्मक मूल्यांकन संचालन के दौरान होता है।"}, {"s": "A", "qe": "In rural social stratification, the upward or downward movement of an individual or farm family across socio-economic status levels is defined in sociology as:", "qh": "ग्रामीण सामाजिक स्तरीकरण में किसी व्यक्ति या कृषक परिवार का सामाजिक-आर्थिक स्तर पर ऊपर या नीचे की ओर संचलन समाजशास्त्र में क्या कहलाता है?", "oe": ["Social cohesion", "Social mobility", "Cultural lag", "Acculturation"], "oh": ["सामाजिक सामंजस्य", "सामाजिक गतिशीलता", "सांस्कृतिक विलंबन", "संस्कृति-ग्रहण"], "a": 1, "ee": "Social mobility is the shift in social status (vertical: upward/downward; horizontal: same status level); cultural lag (Ogburn) is the delay of non-material culture behind technology.", "eh": "सामाजिक गतिशीलता (Social mobility) सामाजिक स्तर में परिवर्तन है, जबकि सांस्कृतिक विलंबन तकनीक के मुकाबले संस्कृति का पिछड़ना है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

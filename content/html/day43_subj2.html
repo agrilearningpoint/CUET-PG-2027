@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 43 · Subject Test 2 — Soil Science Part B (pH/OM/Humus, Nutrients, Soil Testing, Fertilizers & Biofertilizers) | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 43 · Subject Test 2 — Soil Science Part B (pH/OM/Humus, Nutrients, Soil Testing, Fertilizers & Biofertilizers)", "nA": 30, "nB": 0, "dur": 1800, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "In the Walkley and Black rapid titration method for soil organic carbon (SOC), multiplying SOC (%) by the Van Bemmelen factor converts it to Soil Organic Matter (%). This factor is:", "qh": "मृदा जैविक कार्बन (SOC) की वॉकले-ब्लैक विधि में SOC (%) को किस वैन बेमेलेन गुणांक से गुणा करने पर मृदा जैविक पदार्थ (SOM %) प्राप्त होता है?", "oe": ["1.724", "1.324", "2.290", "6.250"], "oh": ["1.724", "1.324", "2.290", "6.250"], "a": 0, "ee": "Assuming SOM contains ~58% organic carbon, Van Bemmelen factor = 100 / 58 = 1.724 (SOM% = SOC% × 1.724).", "eh": "जैविक पदार्थ में लगभग 58% कार्बन मानकर वैन बेमेलेन गुणांक 100/58 = 1.724 होता है (SOM% = SOC% × 1.724)।"}, {"s": "A", "qe": "Which humic fraction of soil organic matter is soluble in BOTH dilute alkali (NaOH) and dilute acid (HCl), possessing the lowest molecular weight and highest acidity?", "qh": "मृदा जैविक पदार्थ का कौन सा ह्यूमिक अंश तनु क्षार (NaOH) और तनु अम्ल (HCl) दोनों में घुलनशील होता है तथा जिसका आणविक भार सबसे कम होता है?", "oe": ["Humic acid", "Fulvic acid", "Humin fraction", "Lignin residue"], "oh": ["ह्यूमिक अम्ल", "फुल्विक अम्ल", "ह्यूमिन अंश", "लिग्निन अवशेष"], "a": 1, "ee": "Fulvic acid: soluble in both acid & alkali (light yellow, lowest MW); Humic acid: soluble in alkali, insoluble in acid; Humin: insoluble in both.", "eh": "फुल्विक अम्ल अम्ल व क्षार दोनों में घुलनशील है; ह्यूमिक अम्ल केवल क्षार में घुलता है; ह्यूमिन दोनों में अघुलनशील है।"}, {"s": "A", "qe": "When raw cereal straw with a wide C:N ratio of 80:1 is incorporated directly into soil without extra nitrogen, soil microbes cause temporary crop nitrogen deficiency via:", "qh": "जब 80:1 जैसे चौड़े C:N अनुपात वाले अनाज के पुआल को बिना अतिरिक्त नाइट्रोजन के मृदा में मिलाया जाता है, तो सूक्ष्मजीव किस प्रक्रिया से फसल में N की कमी पैदा करते हैं?", "oe": ["Nitrification", "Mineralization", "Immobilization", "Volatilization"], "oh": ["नाइट्रीकरण", "खनिजीकरण (मिनरलाइजेशन)", "स्थिरीकरण (इमोबिलाइजेशन)", "वाष्पीकरण"], "a": 2, "ee": "C:N > 30:1 triggers net microbial immobilization (microbes tie up soil mineral N); C:N < 20:1 promotes net mineralization; humus has a stable C:N of ~10:1.", "eh": "30:1 से अधिक C:N अनुपात पर सूक्ष्मजीव मृदा का प्राप्य नाइट्रोजन स्वयं उपयोग कर लेते हैं, जिसे स्थिरीकरण (Immobilization) कहते हैं।"}, {"s": "A", "qe": "In the biological two-step nitrification process in aerated soils, which chemoautotrophic bacterium oxidizes ammonium (NH4+) specifically to nitrite (NO2-)?", "qh": "वायवीय मृदाओं में द्वि-चरणीय जैविक नाइट्रीकरण प्रक्रिया में कौन सा रसायनस्वपोषी जीवाणु अमोनियम (NH4+) को विशेष रूप से नाइट्राइट (NO2-) में ऑक्सीकृत करता है?", "oe": ["Clostridium", "Nitrobacter", "Pseudomonas", "Nitrosomonas"], "oh": ["क्लोस्ट्रीडियम", "नाइट्रोबैक्टर", "स्यूडोमोनास", "नाइट्रोसोमोनास"], "a": 3, "ee": "Step 1: NH4+ -> NO2- by Nitrosomonas; Step 2: NO2- -> NO3- by Nitrobacter; Pseudomonas/Bacillus carry out anaerobic denitrification.", "eh": "नाइट्रोसोमोनास अमोनियम (NH4+) को नाइट्राइट (NO2-) में तथा नाइट्रोबैक्टर नाइट्राइट को नाइट्रेट (NO3-) में बदलता है।"}, {"s": "A", "qe": "According to Arnon and Stout's (1939) criteria of essentiality (with Nickel added by Brown et al. 1987), how many mineral and non-mineral elements are recognized as essential for higher plants?", "qh": "आर्नोन व स्टाउट (1939) के अनिवार्यता मानदंड (1987 में निकेल जुड़ने सहित) के अनुसार उच्च पादपों के लिए कुल कितने आवश्यक पोषक तत्व मान्य हैं?", "oe": ["17 elements", "16 elements", "14 elements", "20 elements"], "oh": ["17 तत्व", "16 तत्व", "14 तत्व", "20 तत्व"], "a": 0, "ee": "17 essential elements: 3 structural (C, H, O), 3 primary macro (N, P, K), 3 secondary (Ca, Mg, S), and 8 micronutrients (Fe, Mn, Zn, Cu, B, Mo, Cl, Ni).", "eh": "कुल 17 आवश्यक पोषक तत्व हैं: 3 संरचनात्मक (C, H, O), 6 वृहद (N, P, K, Ca, Mg, S) और 8 सूक्ष्म (Fe, Mn, Zn, Cu, B, Mo, Cl, Ni)।"}, {"s": "A", "qe": "Because Calcium and Boron are virtually immobile in the plant phloem, their deficiency symptoms ALWAYS appear first on:", "qh": "चूँकि कैल्शियम और बोरॉन पौधे के फ्लोएम में लगभग अचल (Immobile) होते हैं, इसलिए इनकी कमी के लक्षण सदैव सर्वप्रथम कहाँ प्रकट होते हैं?", "oe": ["Oldest basal leaves", "Terminal growing buds", "Middle mature leaves", "Lower woody stems"], "oh": ["सबसे पुरानी निचली पत्तियों पर", "शीर्ष वृद्धि कलिकाओं पर", "मध्य परिपक्व पत्तियों पर", "निचले काष्ठीय तनों पर"], "a": 1, "ee": "Deficiency location rule: Old leaves = N, P, K, Mg, Mo (mobile); New leaves = Fe, Mn, Cu, S, Cl; Terminal buds = Ca, B (immobile); Both old & new = Zn.", "eh": "कैल्शियम व बोरॉन अचल तत्व हैं, अतः इनकी कमी सर्वप्रथम शीर्ष कलिकाओं पर दिखती है; N, P, K, Mg, Mo की कमी पुरानी पत्तियों पर दिखती है।"}, {"s": "A", "qe": "In the soil pH availability chart, phosphorus reaches its MAXIMUM plant availability across which narrow pH range before being fixed by Fe/Al (acid) or Ca (alkaline)?", "qh": "मृदा pH प्राप्यता चार्ट में अम्लीय (Fe/Al) व क्षारीय (Ca) स्थिरीकरण से बचकर फॉस्फोरस की अधिकतम प्राप्यता किस संकीर्ण pH सीमा में होती है?", "oe": ["4.5 to 5.5", "8.0 to 9.0", "6.5 to 7.5", "5.0 to 6.0"], "oh": ["4.5 से 5.5", "8.0 से 9.0", "6.5 से 7.5", "5.0 से 6.0"], "a": 2, "ee": "Phosphorus availability peaks at pH 6.5–7.5 (as H2PO4- and HPO4^2-); below pH 5.5 it precipitates as Fe/Al phosphates, and above pH 7.5 as insoluble Ca phosphates.", "eh": "फॉस्फोरस की अधिकतम प्राप्यता pH 6.5–7.5 पर होती है; कम pH पर यह Fe/Al और अधिक pH पर Ca के साथ स्थिर हो जाता है।"}, {"s": "A", "qe": "Which laboratory extraction method is the standard procedure for estimating available soil phosphorus in NEUTRAL to ALKALINE/CALCAREOUS Indian soils (pH > 6.5)?", "qh": "उदासीन से क्षारीय/चूनायुक्त भारतीय मृदाओं (pH > 6.5) में प्राप्य मृदा फॉस्फोरस ज्ञात करने की मानक प्रयोगशाला निष्कर्षण विधि कौन सी है?", "oe": ["DTPA chelate method", "Bray and Kurtz No. 1 method", "Subbiah and Asija method", "Olsen 0.5M NaHCO3 method"], "oh": ["DTPA कीलेट विधि", "ब्रे एवं कर्ट्ज़ नं. 1 विधि", "सुब्बैया एवं असिजा विधि", "ओल्सन 0.5M NaHCO3 विधि"], "a": 3, "ee": "Olsen's method (0.5 M NaHCO3 at pH 8.5) is used for neutral/alkaline/calcareous soils; Bray & Kurtz No. 1 (0.03 N NH4F + 0.025 N HCl) is used for acid soils.", "eh": "उदासीन/क्षारीय मृदाओं में प्राप्य P हेतु ओल्सन (0.5M NaHCO3, pH 8.5) तथा अम्लीय मृदाओं हेतु ब्रे-कर्ट्ज़ विधि प्रयुक्त होती है।"}, {"s": "A", "qe": "The standard Indian Soil Testing Laboratory method for available soil nitrogen (Subbiah and Asija, 1956) uses which oxidizing agent?", "qh": "भारतीय मृदा परीक्षण प्रयोगशालाओं में प्राप्य नाइट्रोजन की मानक सुब्बैया एवं असिजा (1956) विधि में किस ऑक्सीकारक का उपयोग किया जाता है?", "oe": ["Alkaline KMnO4", "Acidic K2Cr2O7", "Neutral NH4OAc", "Dilute H2SO4"], "oh": ["क्षारीय KMnO4", "अम्लीय K2Cr2O7", "उदासीन NH4OAc", "तनु H2SO4"], "a": 0, "ee": "Subbiah & Asija (1956) alkaline potassium permanganate (0.32% KMnO4 + 2.5% NaOH) method estimates mineralizable available N; Neutral 1N NH4OAc estimates available K.", "eh": "सुब्बैया एवं असिजा विधि में क्षारीय पोटैशियम परमैंगनेट (KMnO4) से प्राप्य नाइट्रोजन का आकलन किया जाता है।"}, {"s": "A", "qe": "Which micronutrient extracting reagent developed by Lindsay and Norvell (1978) simultaneously extracts available Zn, Fe, Cu, and Mn from neutral and alkaline soils?", "qh": "लिंडसे और नॉरवेल (1978) द्वारा विकसित कौन सा निष्कर्षक अभिकर्मक उदासीन व क्षारीय मृदाओं से एक साथ प्राप्य Zn, Fe, Cu और Mn निकालता है?", "oe": ["Hot water extract", "DTPA at pH 7.3", "Morgan acetate buffer", "Ammonium oxalate"], "oh": ["गर्म जल निष्कर्षण", "pH 7.3 पर DTPA", "मॉर्गन एसीटेट बफर", "अमोनियम ऑक्जेलेट"], "a": 1, "ee": "DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA at pH 7.3) is the universal extractant for cationic micronutrients (Zn, Fe, Cu, Mn); hot water extracts Boron.", "eh": "pH 7.3 पर DTPA अभिकर्मक Zn, Fe, Cu व Mn के एक साथ निष्कर्षण हेतु प्रयुक्त होता है; बोरॉन हेतु गर्म जल निष्कर्षण होता है।"}, {"s": "A", "qe": "What is the exact nutrient grade (% N – % P2O5 – % K2O) of Diammonium Phosphate (DAP), India's most widely used complex phosphatic fertilizer?", "qh": "भारत के सर्वाधिक प्रयुक्त जटिल फॉस्फेटिक उर्वरक डाइअमोनियम फॉस्फेट (DAP) का सटीक पोषक तत्व ग्रेड (% N – % P2O5 – % K2O) क्या है?", "oe": ["20 - 20 - 0", "12 - 32 - 16", "18 - 46 - 0", "16 - 20 - 0"], "oh": ["20 - 20 - 0", "12 - 32 - 16", "18 - 46 - 0", "16 - 20 - 0"], "a": 2, "ee": "DAP contains 18% N (ammoniacal) and 46% P2O5 (water-soluble ~41%), 0% K2O; Single Super Phosphate (SSP) contains 16% P2O5, 12% S, and 19% Ca.", "eh": "DAP में 18% नाइट्रोजन और 46% फॉस्फोरस (P2O5) होता है; सिंगल सुपर फॉस्फेट (SSP) में 16% P2O5 व 12% सल्फर होता है।"}, {"s": "A", "qe": "According to the Indian Fertilizer Control Order (FCO, 1985), the maximum permissible limit of toxic 'Biuret' content in commercial granular Urea for soil application is:", "qh": "भारतीय उर्वरक नियंत्रण आदेश (FCO, 1985) के अनुसार मृदा प्रयोग हेतु व्यावसायिक दानेदार यूरिया में विषाक्त 'बाययूरेट' की अधिकतम अनुमेय सीमा कितनी है?", "oe": ["0.5 percent", "3.5 percent", "2.5 percent", "1.5 percent"], "oh": ["0.5 प्रतिशत", "3.5 प्रतिशत", "2.5 प्रतिशत", "1.5 प्रतिशत"], "a": 3, "ee": "FCO limits biuret in soil-applied urea to <=1.5% by weight (and <=0.25–0.5% for foliar sprays on sensitive crops like citrus and pineapple).", "eh": "FCO के अनुसार मृदा प्रयोग हेतु यूरिया में बाययूरेट की अधिकतम सीमा 1.5% (पर्णीय छिड़काव हेतु <=0.5%) निर्धारित है।"}, {"s": "A", "qe": "Why is Muriate of Potash (KCl, 60% K2O) avoided in quality tobacco, potato, and grape cultivation, where Sulphate of Potash (K2SO4, 50% K2O) is preferred instead?", "qh": "उच्च गुणवत्ता वाले तंबाकू, आलू और अंगूर में म्यूरेट ऑफ पोटाश (KCl) के बजाय सल्फेट ऑफ पोटाश (K2SO4) क्यों पसंद किया जाता है?", "oe": ["Chloride impairs quality", "Potassium content is low", "It raises soil pH rapidly", "It fixes soil phosphorus"], "oh": ["क्लोराइड गुणवत्ता घटाता है", "पोटैशियम मात्रा कम होती है", "यह मृदा pH तेजी से बढ़ाता है", "यह फॉस्फोरस स्थिर करता है"], "a": 0, "ee": "Excess Cl- in KCl degrades burning quality of tobacco leaves, lowers starch/dry matter in potato tubers, and reduces sugar/keeping quality in grapes.", "eh": "KCl में उपस्थित क्लोराइड तंबाकू की ज्वलनशीलता, आलू में स्टार्च और अंगूर की गुणवत्ता को नुकसान पहुँचाता है।"}, {"s": "A", "qe": "Which nitrogenous fertilizer is chemically classified as 'neutral' in residual soil acidity (Equivalent Acidity = 0) and is popularly called 'Kisan Khad'?", "qh": "कौन सा नाइट्रोजनी उर्वरक मृदा अम्लता पर अवशिष्ट प्रभाव की दृष्टि से उदासीन (तुल्य अम्लता = 0) माना जाता है और 'किसान खाद' कहलाता है?", "oe": ["Ammonium Sulphate", "Calcium Ammonium Nitrate", "Anhydrous Ammonia", "Urea prills"], "oh": ["अमोनियम सल्फेट", "कैल्शियम अमोनियम नाइट्रेट", "निर्जल अमोनिया", "दानेदार यूरिया"], "a": 1, "ee": "CAN (25–26% N: half NH4+, half NO3-, blended with CaCO3) is physiologically neutral; Equivalent acidity: Anhydrous NH3 (148) > Ammonium chloride (128) > Ammonium sulphate (110) > Urea (80).", "eh": "कैल्शियम अमोनियम नाइट्रेट (CAN, 25–26% N) को किसान खाद कहते हैं और यह मृदा पर उदासीन प्रभाव रखता है।"}, {"s": "A", "qe": "To convert elemental Phosphorus (P) into oxide form (P2O5) for fertilizer calculations, you multiply P by which stoichiometric factor?", "qh": "उर्वरक गणना में तात्विक फॉस्फोरस (P) को ऑक्साइड रूप (P2O5) में परिवर्तित करने हेतु P को किस गुणांक से गुणा किया जाता है?", "oe": ["1.20", "1.72", "2.29", "0.43"], "oh": ["1.20", "1.72", "2.29", "0.43"], "a": 2, "ee": "P2O5 = P × 2.29 (and P = P2O5 × 0.436); similarly K2O = K × 1.20 (and K = K2O × 0.83).", "eh": "P2O5 = P × 2.29 (तथा P = P2O5 × 0.436); इसी प्रकार K2O = K × 1.20 होता है।"}, {"s": "A", "qe": "How many kilograms of Urea (46% N) are required to supply a recommended dose of 92 kg N/ha to a 1-hectare wheat field?", "qh": "1 हेक्टेयर गेहूँ के खेत में 92 किग्रा नाइट्रोजन/हेक्टेयर की अनुशंसित मात्रा देने के लिए कितने किलोग्राम यूरिया (46% N) की आवश्यकता होगी?", "oe": ["150 kg", "300 kg", "250 kg", "200 kg"], "oh": ["150 किग्रा", "300 किग्रा", "250 किग्रा", "200 किग्रा"], "a": 3, "ee": "Urea required = (92 × 100) / 46 = 200 kg/ha.", "eh": "आवश्यक यूरिया = (92 × 100) / 46 = 200 किग्रा प्रति हेक्टेयर।"}, {"s": "A", "qe": "Which biofertilizer is a free-living, associative nitrogen-fixing bacterium specifically recommended for non-leguminous C4 cereals like sorghum, pearl millet, maize, and sugarcane?", "qh": "कौन सा जैव उर्वरक एक सहचारी नाइट्रोजन-स्थिरीकरण जीवाणु है जो ज्वार, बाजरा, मक्का और गन्ना जैसी गैर-दलहनी C4 फसलों के लिए विशेष रूप से अनुशंसित है?", "oe": ["Azospirillum", "Rhizobium", "Frankia", "Azolla"], "oh": ["एजोस्पाइरिलम", "राइजोबियम", "फ्रैंकिया", "एजोला"], "a": 0, "ee": "Azospirillum brasilense/lipoferum forms associative symbiosis in roots of C4 cereals/sugarcane (fixing 20–40 kg N/ha); Azotobacter is free-living aerobic for C3 crops.", "eh": "एजोस्पाइरिलम ज्वार, बाजरा, मक्का व गन्ना जैसी C4 फसलों के लिए सर्वोत्तम सहचारी नाइट्रोजन-स्थिरीकरण जैव उर्वरक है।"}, {"s": "A", "qe": "Vesicular Arbuscular Mycorrhiza (VAM / Arbuscular Mycorrhizal Fungi like Glomus spp.) primarily enhances plant uptake of which immobile soil nutrient?", "qh": "वेसिकुलर आर्बस्कुलर माइकोराइज़ा (VAM / ग्लोमस कवक) मुख्यतः किस अचल मृदा पोषक तत्व के पादप अवशोषण को सर्वाधिक बढ़ाता है?", "oe": ["Nitrate nitrogen", "Phosphorus", "Chloride ions", "Sodium ions"], "oh": ["नाइट्रेट नाइट्रोजन", "फॉस्फोरस", "क्लोराइड आयन", "सोडियम आयन"], "a": 1, "ee": "VAM fungal hyphae extend far beyond the root depletion zone, dramatically improving mobilization and uptake of immobile Phosphorus (and Zn/Cu) and drought tolerance.", "eh": "VAM कवक के तंतु जड़ क्षेत्र से दूर जाकर अचल फॉस्फोरस (तथा Zn/Cu) का अवशोषण और सूखा सहनशीलता बढ़ाते हैं।"}, {"s": "A", "qe": "Under the Government of India's Soil Health Card (SHC) scheme launched in February 2015, how many soil parameters are tested and reported on each farmer's card?", "qh": "फरवरी 2015 में भारत सरकार द्वारा शुरू की गई मृदा स्वास्थ्य कार्ड (SHC) योजना के अंतर्गत प्रत्येक कार्ड में कुल कितने मृदा मापदंडों की जांच की जाती है?", "oe": ["6 parameters", "9 parameters", "12 parameters", "18 parameters"], "oh": ["6 मापदंड", "9 मापदंड", "12 मापदंड", "18 मापदंड"], "a": 2, "ee": "SHC tests 12 parameters: 3 physical/chemical (pH, EC, OC), 3 macro (N, P, K), 1 secondary (S), and 5 micronutrients (Zn, Fe, Cu, Mn, B).", "eh": "मृदा स्वास्थ्य कार्ड में 12 मापदंड जाँचे जाते हैं: pH, EC, जैविक कार्बन, N, P, K, S तथा 5 सूक्ष्म तत्व (Zn, Fe, Cu, Mn, B)।"}, {"s": "A", "qe": "Neem-Coated Urea (NCU), mandated at 100% of subsidized agricultural urea in India since 2015, improves Nitrogen Use Efficiency (NUE) primarily by acting as a:", "qh": "2015 से भारत में शत-प्रतिशत अनिवार्य नीम-लेपित यूरिया (NCU) मुख्यतः किस रूप में कार्य कर नाइट्रोजन उपयोग दक्षता (NUE) बढ़ाती है?", "oe": ["Root nodule inducer", "Phosphorus solubilizer", "Chelate complexing agent", "Nitrification inhibitor"], "oh": ["जड़ ग्रंथि प्रेरक", "फॉस्फोरस घुलनशीलक", "कीलेट संकुल कारक", "नाइट्रीकरण अवरोधक"], "a": 3, "ee": "Neem oil triterpenes (azadirachtin, nimbin) slow down Nitrosomonas activity, delaying rapid conversion of NH4+ to leachable NO3- and cutting leaching/denitrification losses.", "eh": "नीम का तेल नाइट्रोसोमोनास की गति धीमी कर नाइट्रीकरण अवरोधक के रूप में कार्य करता है, जिससे नाइट्रेट निक्षालन घटता है।"}, {"s": "A", "qe": "Which physiological deficiency symptom—'Whiptail' of cauliflower (reduced leaf lamina leaving only the midrib)—is a classic diagnostic indicator of which micronutrient deficiency?", "qh": "फूलगोभी का 'व्हिपटेल' (पर्ण फलक का अत्यंत सिकुड़कर केवल मध्यशिरा बचना) किस सूक्ष्म पोषक तत्व की कमी का प्रमुख नैदानिक लक्षण है?", "oe": ["Molybdenum", "Boron", "Manganese", "Copper"], "oh": ["मोलिब्डेनम", "बोरॉन", "मैंगनीज", "ताँबा (कॉपर)"], "a": 0, "ee": "Mo deficiency causes Whiptail of cauliflower (especially in acid soils); Boron causes Browning/hollow stem; Mn causes Marsh spot of pea & Grey speck of oats; Cu causes Dieback of citrus.", "eh": "मोलिब्डेनम की कमी से फूलगोभी में व्हिपटेल, बोरॉन से ब्राउनिंग, Mn से मटर का मार्श स्पॉट और Cu से नींबू का डाइबैक होता है।"}, {"s": "A", "qe": "In the 'Law of the Minimum' formulated by Justus von Liebig (1840), crop yield is strictly governed by the nutrient present in:", "qh": "जस्टस वॉन लीबिग (1840) के 'न्यूनतम के नियम' (Law of the Minimum) के अनुसार फसल की उपज किस पोषक तत्व द्वारा नियंत्रित होती है?", "oe": ["Highest total quantity", "Least relative quantity", "Equal balanced ratio", "Most soluble form"], "oh": ["सर्वाधिक कुल मात्रा", "सबसे कम सापेक्ष मात्रा", "समान संतुलित अनुपात", "सर्वाधिक घुलनशील रूप"], "a": 1, "ee": "Liebig's Barrel analogy: Yield is limited by the single most deficient essential nutrient, regardless of how abundantly all other nutrients are supplied.", "eh": "लीबिग के न्यूनतम नियम के अनुसार फसल की उपज उस एक आवश्यक पोषक तत्व द्वारा सीमित होती है जो सापेक्ष रूप से सबसे कम मात्रा में हो।"}, {"s": "A", "qe": "Which secondary nutrient forms the central metallic atom of the chlorophyll porphyrin ring, making its deficiency cause interveinal chlorosis on older leaves?", "qh": "कौन सा द्वितीयक पोषक तत्व क्लोरोफिल के पोरफाइरिन वलय का केंद्रीय धात्विक परमाणु बनाता है, जिसकी कमी से पुरानी पत्तियों में शिरा-मध्य हरिमाहीनता होती है?", "oe": ["Sulphur", "Calcium", "Magnesium", "Iron"], "oh": ["गंधक (सल्फर)", "कैल्शियम", "मैग्नीशियम", "लोहा (आयरन)"], "a": 2, "ee": "Magnesium (Mg2+) sits at the centre of the chlorophyll molecule and activates RuBisCO and ATPases; being mobile, its deficiency shows interveinal chlorosis on older leaves.", "eh": "मैग्नीशियम (Mg) क्लोरोफिल अणु का केंद्रीय परमाणु है; गतिशील होने के कारण इसकी कमी पुरानी पत्तियों में शिरा-मध्य पीलापन लाती है।"}, {"s": "A", "qe": "In submerged anaerobic rice soils, which chemical form of nitrogen fertilizer should be placed in the REDUCED subsurface zone (5–8 cm deep) to prevent denitrification loss?", "qh": "जलमग्न अवायवीय धान मृदाओं में विनाइट्रीकरण हानि रोकने हेतु किस प्रकार का नाइट्रोजन उर्वरक अपचयित उप-सतह क्षेत्र (5–8 सेमी गहराई) में डालना चाहिए?", "oe": ["Potassium nitrate", "Nitrate fertilizer", "Nitro-phosphate mix", "Ammoniacal fertilizer"], "oh": ["पोटैशियम नाइट्रेट", "नाइट्रेट उर्वरक", "नाइट्रो-फॉस्फेट मिश्रण", "अमोनिकल उर्वरक"], "a": 3, "ee": "Ammoniacal (NH4+) fertilizers (e.g., ammonium sulphate, urea supergranules) placed in the reduced zone stay stable and avoid nitrification-denitrification loss, unlike NO3- fertilizers.", "eh": "अमोनिकल उर्वरक (जैसे अमोनियम सल्फेट, यूरिया सुपरग्रेन्यूल) अपचयित क्षेत्र में स्थिर रहते हैं और विनाइट्रीकरण हानि से बचते हैं।"}, {"s": "A", "qe": "Which nutrient is classified as a 'beneficial element' (not strictly among the 17 essential elements) that dramatically strengthens rice stems against lodging and blast disease?", "qh": "कौन सा तत्व 'लाभकारी तत्व' (17 आवश्यक तत्वों से भिन्न) की श्रेणी में आता है जो धान के तने को मजबूत बनाकर गिरने व झोंका रोग से बचाता है?", "oe": ["Silicon", "Nickel", "Boron", "Chlorine"], "oh": ["सिलिकॉन", "निकेल", "बोरॉन", "क्लोरीन"], "a": 0, "ee": "Beneficial elements include Si, Na, Co, Se, Al, V. Silicon strengthens rice epidermal cell walls against lodging, stem borer, and Magnaporthe blast.", "eh": "सिलिकॉन एक लाभकारी तत्व है जो धान की कोशिका भित्ति को मजबूत कर फसल गिरने व झोंका (ब्लास्ट) रोग से सुरक्षा देता है।"}, {"s": "A", "qe": "In Phosphate Solubilizing Bacteria (PSB) biofertilizers such as Bacillus megaterium and Pseudomonas striata, insoluble soil phosphates are mobilized primarily by secreting:", "qh": "बैसिलस मेगाटेरियम और स्यूडोमोनास स्ट्राइएटा जैसे फॉस्फेट घुलनशील जीवाणु (PSB) जैव उर्वरक अघुलनशील मृदा फॉस्फेट को मुख्यतः क्या स्रावित कर प्राप्य बनाते हैं?", "oe": ["Alkaline salts", "Organic acids", "Nitrogenase enzyme", "Ethylene gas"], "oh": ["क्षारीय लवण", "कार्बनिक अम्ल", "नाइट्रोजनेज एंजाइम", "एथिलीन गैस"], "a": 1, "ee": "PSB secrete low-molecular-weight organic acids (gluconic, citric, oxalic, malic) that lower rhizosphere pH and chelate Ca/Fe/Al to release soluble orthophosphate.", "eh": "PSB जीवाणु ग्लूकोनिक, सिट्रिक व ऑक्जेलिक जैसे कार्बनिक अम्ल स्रावित कर अघुलनशील फॉस्फेट को घुलनशील बनाते हैं।"}, {"s": "A", "qe": "The phenomenon of 'Luxury Consumption' in plant nutrition, where crops absorb excessive amounts of a nutrient beyond yield requirement without toxicity, is most classic for:", "qh": "पादप पोषण में 'विलासिता उपभोग' (Luxury Consumption), जहाँ फसल बिना विषाक्तता के उपज आवश्यकता से अधिक पोषक तत्व सोख लेती है, किस तत्व हेतु सर्वाधिक प्रसिद्ध है?", "oe": ["Manganese", "Boron", "Potassium", "Copper"], "oh": ["मैंगनीज", "बोरॉन", "पोटैशियम", "ताँबा (कॉपर)"], "a": 2, "ee": "Potassium (K+) exhibits classic luxury consumption without toxicity, unlike Boron or Micronutrients which have a narrow margin between deficiency and toxicity.", "eh": "पोटैशियम (K) में विलासिता उपभोग (Luxury consumption) सर्वाधिक देखा जाता है, जिसमें अतिरिक्त अवशोषण से उपज नहीं बढ़ती।"}, {"s": "A", "qe": "Which iron-containing haemoprotein inside legume root nodules maintains low free-oxygen concentration so that the oxygen-sensitive nitrogenase enzyme can function?", "qh": "दलहनी पौधों की जड़ ग्रंथियों में पाया जाने वाला कौन सा लौह-युक्त हीमोप्रोटीन मुक्त ऑक्सीजन को कम रखकर ऑक्सीजन-संवेदनशील नाइट्रोजनेज एंजाइम की रक्षा करता है?", "oe": ["Plastocyanin", "Ferredoxin", "Cytochrome-c", "Leghaemoglobin"], "oh": ["प्लास्टोसायनिन", "फेरेडॉक्सिन", "साइटोक्रोम-सी", "लेगहीमोग्लोबिन"], "a": 3, "ee": "Leghaemoglobin (giving active nodules a pink-red interior) acts as an oxygen scavenger/buffer, protecting nitrogenase from irreversible O2 inactivation.", "eh": "लेगहीमोग्लोबिन (सक्रिय ग्रंथियों को गुलाबी रंग देने वाला) ऑक्सीजन नियंत्रक के रूप में नाइट्रोजनेज एंजाइम की रक्षा करता है।"}, {"s": "A", "qe": "In the Soil Test Crop Response (STCR) approach developed by ICAR (Ramamoorthy et al.), fertilizer doses are calculated precisely to achieve a pre-decided:", "qh": "ICAR (राममूर्ति आदि) द्वारा विकसित मृदा परीक्षण फसल प्रतिक्रिया (STCR) दृष्टिकोण में उर्वरक मात्रा की गणना किस पूर्व-निर्धारित लक्ष्य हेतु की जाती है?", "oe": ["Targeted grain yield", "Maximum soil pH", "Fixed organic carbon", "Zero water drainage"], "oh": ["लक्षित दाना उपज", "अधिकतम मृदा pH", "निश्चित जैविक कार्बन", "शून्य जल निकास"], "a": 0, "ee": "STCR (Inductive-cum-targeted yield approach) prescribes balanced fertilizer doses based on soil test values, nutrient contribution from soil/fertilizer, and a specific target yield.", "eh": "STCR दृष्टिकोण मृदा परीक्षण मान और उर्वरक दक्षता के आधार पर पूर्व-निर्धारित 'लक्षित उपज' (Targeted yield) हेतु संतुलित उर्वरक तय करता है।"}, {"s": "A", "qe": "Which organic manure has the highest average nitrogen concentration (~5–8% N) among traditional Indian bulky and concentrated organic manures?", "qh": "पारंपरिक भारतीय स्थूल और सांद्रित जैविक खादों में से किसमें औसत नाइट्रोजन प्रतिशत (~5–8% N) सर्वाधिक होता है?", "oe": ["Farmyard manure", "Groundnut cake", "Vermicompost", "Rural compost"], "oh": ["गोबर की खाद (FYM)", "मूंगफली की खली", "वर्मीकम्पोस्ट", "ग्रामीण कम्पोस्ट"], "a": 1, "ee": "Groundnut oilcake is a concentrated organic manure containing ~7.3% N, 1.5% P2O5, 1.3% K2O; FYM has ~0.5% N; Vermicompost has ~1.5–2.0% N.", "eh": "मूंगफली की खली सांद्रित जैविक खाद है जिसमें ~7.3% N होता है, जबकि FYM में ~0.5% तथा वर्मीकम्पोस्ट में ~1.5–2% N होता है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

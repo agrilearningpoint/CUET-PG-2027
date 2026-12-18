@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 18 · Test 18C: Combined Revision (N35 + N36) | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 18 · Test 18C: Combined Revision (N35 + N36)", "nA": 25, "nB": 0, "dur": 1500, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "Air layering—popularly known in India as 'Gootee' or 'Marcottage'—is the chief commercial method of vegetative propagation for which fruit crop?", "qh": "भारत में 'गूटी' या 'मार्कोटेज' के नाम से प्रसिद्ध वायु दाब कलम (Air layering) किस फल फसल के व्यावसायिक वानस्पतिक प्रवर्धन की प्रमुख विधि है?", "oe": ["Litchi", "Mango", "Apple", "Papaya"], "oh": ["लीची", "आम", "सेब", "पपीता"], "a": 0, "ee": "Air layering (Gootee) is the standard commercial propagation method for litchi (and widely used in pomegranate, kagzi lime, and guava).", "eh": "वायु दाब कलम (गूटी) लीची के व्यावसायिक प्रवर्धन की मुख्य विधि है (अनार, कागजी नींबू व अमरूद में भी प्रयुक्त)।"}, {"s": "A", "qe": "Stooling (mound layering)—heading back mother plants close to ground level and earthing up newly emerged shoots—is the chief commercial propagation method for:", "qh": "स्टूलिंग (माउंड लेयरिंग)—जिसमें मातृ पौधे को भूमि के निकट काटकर नए प्ररोहों पर मिट्टी चढ़ाई जाती है—किसकी प्रमुख व्यावसायिक प्रवर्धन विधि है?", "oe": ["Mango and cashew nut", "Guava and apple clonal stocks", "Coconut and arecanut", "Papaya and passion fruit"], "oh": ["आम एवं काजू वृक्ष", "अमरूद एवं सेब क्लोनल मूलवृंत", "नारियल एवं सुपारी", "पपीता एवं पैशन फ्रूट"], "a": 1, "ee": "Stooling (mound layering) is the cheapest, fastest commercial method for guava (standardized by Majumdar & Mukherjee) and clonal apple rootstocks (M-series, MM-series).", "eh": "स्टूलिंग (माउंड लेयरिंग) अमरूद तथा सेब के क्लोनल मूलवृंत (M व MM श्रेणी) तैयार करने की सबसे सरल व व्यावसायिक विधि है।"}, {"s": "A", "qe": "Veneer grafting—using a detached, defoliated scion stick inserted into a slanting cut on a 1-year-old seedling stock—is the standard commercial propagation method in North India for:", "qh": "वीनियर ग्राफ्टिंग—जिसमें पत्तियाँ हटाई हुई सांकुर डाली को 1-वर्षीय बीजू मूलवृंत के तिरछे चीरे में जोड़ा जाता है—उत्तर भारत में किसकी प्रमुख विधि है?", "oe": ["Grape", "Banana", "Mango", "Ber"], "oh": ["अंगूर", "केला", "आम", "बेर"], "a": 2, "ee": "Veneer grafting is the commercial standard for mango in North India; softwood grafting (Wedge) is preferred in Western/South India and cashew; epicotyl (stone) grafting is popular in Konkan.", "eh": "उत्तर भारत में आम के लिए वीनियर ग्राफ्टिंग प्रमुख है, जबकि पश्चिम/दक्षिण भारत में सॉफ्टवुड और कोंकण में एपिकोटाइल (स्टोन) ग्राफ्टिंग प्रचलित है।"}, {"s": "A", "qe": "Epicotyl grafting (stone grafting), performed on 10–15 day-old tender germinated seedlings with copper-colored leaves, is commercially practiced in the Konkan region for:", "qh": "10–15 दिन पुराने कोमल अंकुरित ताम्रवर्णी पौधों पर की जाने वाली एपिकोटाइल ग्राफ्टिंग (स्टोन ग्राफ्टिंग) कोंकण क्षेत्र में किसके लिए व्यावसायिक रूप से प्रचलित है?", "oe": ["Litchi", "Guava", "Citrus", "Mango"], "oh": ["लीची", "अमरूद", "नींबू", "आम"], "a": 3, "ee": "Epicotyl (stone) grafting allows rapid, inexpensive mass multiplication of mango (Alphonso, Kesar) during the humid monsoon season in Konkan, Maharashtra.", "eh": "एपिकोटाइल (स्टोन) ग्राफ्टिंग कोंकण (महाराष्ट्र) में वर्षा ऋतु के दौरान आम (अल्फांसो, केसर) के तीव्र व सस्ते प्रवर्धन हेतु प्रयुक्त होती है।"}, {"s": "A", "qe": "Patch budding—removing a rectangular patch of bark bearing a dormant bud and fitting it onto a matching cut on the rootstock—is the commercial propagation method for:", "qh": "पैच बडिंग (चश्मा चढ़ाना)—जिसमें छाल का आयताकार टुकड़ा कली सहित मूलवृंत के समान आकार के चीरे पर लगाया जाता है—किसकी प्रमुख व्यावसायिक विधि है?", "oe": ["Aonla and bael", "Banana and pineapple", "Grape and fig", "Strawberry and papaya"], "oh": ["आँवला एवं बेल", "केला एवं अनानास", "अंगूर एवं अंजीर", "स्ट्रॉबेरी एवं पपीता"], "a": 0, "ee": "Patch budding is commercial for thick-barked fruits like aonla, bael, jackfruit, walnut, and pecan; T-budding (shield budding) is standard for citrus, rose, ber, peach, and plum.", "eh": "मोटी छाल वाले आँवला, बेल, कटहल व अखरोट में पैच बडिंग, जबकि नींबू, गुलाब, बेर व आड़ू में टी-बडिंग (शील्ड बडिंग) प्रचलित है।"}, {"s": "A", "qe": "Which budding technique is commercially employed when bark does NOT slip easily (e.g., during dormant winter or in grapes and temperate fruits)?", "qh": "जब छाल आसानी से न उतरे (जैसे सुसुप्त शीतकाल या अंगूर व शीतोष्ण फलों में), तो कौन सी बडिंग तकनीक व्यावसायिक रूप से अपनाई जाती है?", "oe": ["T-budding", "Chip budding", "Ring budding", "Forkert budding"], "oh": ["टी-बडिंग", "चिप बडिंग", "रिंग बडिंग", "फोर्कर्ट बडिंग"], "a": 1, "ee": "Chip budding cuts a small wood chip with the bud and matches cambial layers without requiring bark slippage; T-budding and ring budding require active cambial bark slipping.", "eh": "चिप बडिंग में छाल उतरना आवश्यक नहीं होता क्योंकि कली के साथ काष्ठ का छोटा टुकड़ा लेकर कैम्बियम मिलाया जाता है।"}, {"s": "A", "qe": "Which citrus rootstock is India's most widely recommended choice for Mandarin (Nagpur Santra) and Sweet Orange (Mosambi) due to its tolerance to Tristeza virus and Phytophthora?", "qh": "ट्रिस्टेज़ा विषाणु और फाइटोफ्थोरा के प्रति सहिष्णुता के कारण भारत में संतरा (नागपुर संतरा) और मौसम्बी हेतु सर्वाधिक अनुशंसित नींबूवर्गीय मूलवृंत कौन सा है?", "oe": ["Trifoliate orange", "Sour orange", "Rangpur lime", "Citron seedling"], "oh": ["ट्राइफोलिएट ऑरेंज", "खट्टा संतरा", "रंगपुर लाइम", "सिट्रॉन बीजू"], "a": 2, "ee": "Rangpur lime (Citrus limonia) is resistant to Tristeza, drought, and salinity, making it the premier rootstock in India; Rough lemon (Jatti Khatti) is popular in Punjab; Sour orange is highly susceptible to Tristeza.", "eh": "रंगपुर लाइम ट्रिस्टेज़ा, सूखा व लवणता सहिष्णु होने से भारत का सर्वश्रेष्ठ मूलवृंत है; खट्टा संतरा ट्रिस्टेज़ा के प्रति अत्यंत संवेदनशील है।"}, {"s": "A", "qe": "In grape viticulture under Indian saline-sodic soils and drought conditions, which nematode- and salt-tolerant rootstock has revolutionized Thompson Seedless production in Maharashtra?", "qh": "भारतीय लवणीय-क्षारीय मृदा और सूखे की स्थिति में किस सूत्रकृमि एवं लवण-सहिष्णु मूलवृंत ने महाराष्ट्र में थॉम्पसन सीडलेस अंगूर उत्पादन में क्रांति ला दी है?", "oe": ["Rangpur lime", "Malling 9", "Kurukkan", "Dogridge"], "oh": ["रंगपुर लाइम", "मॉलिंग 9", "कुरुक्कन", "डॉगरिज"], "a": 3, "ee": "Dogridge (Vitis champinii) and 110R/Salt Creek impart strong salt, drought, and nematode tolerance in grapes; Kurukkan and Olour are polyembryonic mango rootstocks.", "eh": "डॉगरिज (Vitis champinii) अंगूर का प्रमुख लवण, सूखा व सूत्रकृमि-सहिष्णु मूलवृंत है; कुरुक्कन आम का बहुभ्रूणीय मूलवृंत है।"}, {"s": "A", "qe": "Why are polyembryonic mango varieties such as Olour, Bappakai, Kurukkan, and Vellaikolamban prized as clonal rootstocks over monoembryonic seedlings?", "qh": "ओलोर, बप्पाकाई, कुरुक्कन और वेल्लैकोलंबन जैसी बहुभ्रूणीय (Polyembryonic) आम किस्मों को एकभ्रूणीय बीजू पौधों की तुलना में मूलवृंत हेतु क्यों प्राथमिकता दी जाती है?", "oe": ["Nucellar embryos yield uniform true-to-type stocks", "Zygotic embryos grow twice as tall in nurseries", "They eliminate all need for scion grafting", "They flower within six months of sowing"], "oh": ["बीजांडकाय भ्रूण एकसमान मातृ-सदृश मूलवृंत देते हैं", "युग्मनज भ्रूण नर्सरी में दोगुनी लंबाई पाते हैं", "इनसे सांकुर ग्राफ्टिंग की आवश्यकता समाप्त होती है", "ये बुवाई के छह माह में ही फूल देने लगते हैं"], "a": 0, "ee": "Polyembryonic seeds produce apomictic nucellar seedlings genetically identical to the mother plant, ensuring uniform orchard vigor and performance; Vellaikolamban also imparts dwarfing.", "eh": "बहुभ्रूणीय बीजों से बने न्यूसेलर (अनिषेकजनित) पौधे आनुवंशिक रूप से मातृ-सदृश व एकसमान होते हैं; वेल्लैकोलंबन बौनापन भी देता है।"}, {"s": "A", "qe": "Commercial propagation of grape, pomegranate, fig, and mulberry using leafless 1-year-old dormant mature shoots (15–20 cm, 3–4 nodes) is termed:", "qh": "अंगूर, अनार, अंजीर और शहतूत में 1-वर्षीय पर्णरहित परिपक्व सुसुप्त शाखाओं (15–20 सेमी, 3–4 गांठें) द्वारा व्यावसायिक प्रवर्धन क्या कहलाता है?", "oe": ["Herbaceous tip cutting", "Hardwood stem cutting", "Leaf-bud micro cutting", "Root sucker division"], "oh": ["शाकीय शीर्ष कलम", "कठोरकाष्ठ तना कलम", "पर्ण-कलिका कलम", "जड़ सकर विभाजन"], "a": 1, "ee": "Hardwood cuttings taken during winter dormancy are the cheapest, easiest commercial propagation method for grape, pomegranate, fig, and mulberry.", "eh": "शीतकालीन सुसुप्तावस्था में ली गई कठोरकाष्ठ कलमें (Hardwood cuttings) अंगूर, अनार, अंजीर व शहतूत के प्रवर्धन की सरलतम विधि हैं।"}, {"s": "A", "qe": "Which apple rootstock series (e.g., MM-106, MM-111) was bred specifically to combine size control with resistance against Woolly Apple Aphid (Eriosoma lanigerum)?", "qh": "आकार नियंत्रण के साथ सेब के ऊनी माहूँ (Woolly Apple Aphid) के प्रति प्रतिरोधकता संयोजित करने हेतु कौन सी सेब मूलवृंत शृंखला विकसित की गई थी?", "oe": ["Geneva (G) dwarf series", "East Malling (M) series", "Malling-Merton (MM) series", "Budagovsky (B) series"], "oh": ["जिनेवा (G) बौनी शृंखला", "ईस्ट मॉलिंग (M) शृंखला", "मॉलिंग-मर्टन (MM) शृंखला", "बुडागोवस्की (B) शृंखला"], "a": 2, "ee": "The Malling-Merton (MM) series (crossed between Malling stocks and Northern Spy) introduced woolly apple aphid resistance; MM-106 is semi-dwarfing and MM-111 is drought-tolerant.", "eh": "मॉलिंग-मर्टन (MM) शृंखला (मॉलिंग × नॉर्दर्न स्पाई) सेब के ऊनी माहूँ प्रतिरोधी मूलवृंतों (MM-106, MM-111) हेतु विकसित की गई।"}, {"s": "A", "qe": "In the commercial propagation of banana (Musa spp.) when tissue-cultured plantlets are not used, which type of planting material is preferred over water suckers?", "qh": "ऊतक संवर्धित पौधों के अभाव में केले (Musa spp.) के व्यावसायिक प्रवर्धन हेतु वाटर सकर्स की तुलना में किस प्रकार की रोपण सामग्री श्रेष्ठ मानी जाती है?", "oe": ["Stem offsets", "Runner stolons", "Aerial bulbils", "Sword suckers"], "oh": ["तना ऑफसेट्स", "रनर स्टोलन्स", "वायवीय बुलबिल्स", "स्वॉर्ड सकर्स"], "a": 3, "ee": "Sword suckers have narrow sword-shaped leaves and a well-developed vigorous rhizome (corm), yielding faster and heavier bunches than broad-leaved, weak-rhizome water suckers.", "eh": "स्वॉर्ड सकर्स (संकीर्ण पत्तियाँ व सुविकसित प्रकंद) वाटर सकर्स की तुलना में तेजी से बढ़ते हैं और भारी घौंद (उपज) देते हैं।"}, {"s": "A", "qe": "Which tree training system combines the strong framework of the Central Leader with the well-lit open crown of the Open Centre, making it the BEST system for apple, pear, and mango?", "qh": "कौन सी वृक्ष सधाई (Training) प्रणाली सेंट्रल लीडर के मजबूत ढाँचे और ओपन सेंटर के खुले प्रकाशयुक्त छत्र को जोड़ती है, जो सेब, नाशपाती व आम हेतु सर्वश्रेष्ठ है?", "oe": ["Modified leader system", "Central leader system", "Open centre system", "Espalier cordon system"], "oh": ["संशोधित मुख्य तना प्रणाली", "केंद्रीय मुख्य तना प्रणाली", "खुला केंद्र प्रणाली", "एस्पालियर कॉर्डन प्रणाली"], "a": 0, "ee": "In the Modified Leader system, the central leader is allowed to grow for 4–5 years to build strong scaffold limbs, then headed back to open the top for sunlight and easy harvesting.", "eh": "संशोधित मुख्य तना (Modified leader) प्रणाली में 4–5 वर्ष बाद शीर्ष काट दिया जाता है, जिससे मजबूत ढाँचा व भरपूर सूर्यप्रकाश दोनों मिलते हैं।"}, {"s": "A", "qe": "In the Open Centre (Vase) training system—widely adopted for peach, plum, and Japanese apricot—the main trunk is headed back early to encourage:", "qh": "आड़ू, आलूबुखारा और जापानी खुबानी में प्रचलित 'ओपन सेंटर' (फूलदान) सधाई प्रणाली में मुख्य तने को प्रारंभ में ही काटकर किसे बढ़ावा दिया जाता है?", "oe": ["A single tall unbranched vertical central trunk", "4–5 outward scaffold limbs with an open center", "Horizontal fruiting wires along a flat wall", "A dense drooping umbrella canopy near soil"], "oh": ["एक अकेला ऊँचा अशाखित केंद्रीय मुख्य तना", "खुले केंद्र संग 4–5 बाहर फैलती मुख्य शाखाएँ", "सपाट दीवार पर क्षैतिज तारों वाली शाखाएँ", "मृदा के निकट घना झुका हुआ छतरी छत्र"], "a": 1, "ee": "Open centre removes the central leader early, leaving 4–5 wide-angled scaffold branches around a hollow center that maximizes sunlight penetration and fruit coloration in peaches.", "eh": "ओपन सेंटर प्रणाली में केंद्रीय तना हटाकर 4–5 पार्श्व शाखाएँ विकसित की जाती हैं, जिससे केंद्र खुला रहता है और आड़ू में रंग अच्छा आता है।"}, {"s": "A", "qe": "Among grape training systems in India, which system gives the HIGHEST yield per hectare in vigorous tropical cultivars like Anab-e-Shahi and Thompson Seedless despite high initial cost?", "qh": "भारत में अंगूर सधाई प्रणालियों में से कौन सी प्रणाली उच्च प्रारंभिक लागत के बावजूद अनाब-ए-शाही व थॉम्पसन सीडलेस जैसी प्रबल किस्मों में सर्वाधिक उपज देती है?", "oe": ["Single-wire Cordon system", "Head training system", "Bower (Pandal / Arbour) system", "Four-arm Kniffin system"], "oh": ["एकल-तार कॉर्डन प्रणाली", "हेड (शीर्ष) सधाई प्रणाली", "बावर (पंडाल / मंडप) प्रणाली", "चार-भुजा निफिन प्रणाली"], "a": 2, "ee": "The Bower (Pandal/Pergola) system gives the highest grape yield in India by maximizing canopy exposure, though it is expensive and prone to downy/powdery mildew in humid weather; Y-trellis is gaining popularity for mechanization.", "eh": "बावर (पंडाल) प्रणाली भारत में अंगूर की सर्वाधिक उपज देती है, हालांकि लागत अधिक है; आधुनिक यांत्रिकीकरण हेतु Y-ट्रेलिस प्रचलित हो रही है।"}, {"s": "A", "qe": "In pruning terminology, cutting back ONLY the terminal portion of a shoot (leaving its basal part intact to stimulate lateral branching) is strictly defined as:", "qh": "कटाई-छँटाई की शब्दावली में किसी शाखा का केवल अग्र भाग काटकर आधारीय भाग छोड़ना (जिससे पार्श्व शाखाएँ निकलें) क्या कहलाता है?", "oe": ["Girdling ring", "Thinning out", "Root pruning", "Heading back"], "oh": ["गर्डलिंग वलय", "थिनिंग आउट (विरलीकरण)", "जड़ कर्तन", "हेडिंग बैक (शीर्ष कर्तन)"], "a": 3, "ee": "Heading back removes apical dominance (terminal portion), encouraging bushy lateral growth; Thinning out removes an entire shoot/branch from its point of origin to improve light penetration.", "eh": "हेडिंग बैक में शाखा का शीर्ष भाग काटते हैं (पार्श्व वृद्धि हेतु), जबकि थिनिंग आउट में पूरी शाखा को जड़/आधार से हटाते हैं।"}, {"s": "A", "qe": "In Maharashtra and Gujarat, 'Bahar treatment' (withholding irrigation, root exposure, and pruning) is practiced in pomegranate, guava, and citrus primarily to:", "qh": "महाराष्ट्र व गुजरात में अनार, अमरूद और नींबू में 'बहार उपचार' (सिंचाई रोकना, जड़ खुला छोड़ना व छँटाई) मुख्यतः किस उद्देश्य से किया जाता है?", "oe": ["Regulate flowering to one profitable season", "Prevent all flowering for three full years", "Accelerate vegetative trunk height rapidly", "Eliminate rootstock-scion incompatibility"], "oh": ["पुष्पन को एक लाभदायक मौसम में नियंत्रित करना", "तीन वर्षों तक पुष्पन को पूर्णतः रोकना", "तने की वानस्पतिक ऊँचाई तेजी से बढ़ाना", "मूलवृंत-सांकुर असंगति को समाप्त करना"], "a": 0, "ee": "Bahar treatment forces resting followed by synchronized flowering in the preferred season: Ambe bahar (Jan–Feb), Mrig bahar (Jun–Jul), or Hasta bahar (Sep–Oct).", "eh": "बहार उपचार द्वारा पौधों को विश्राम देकर वांछित मौसम—अंबे (जन-फर), मृग (जून-जुल) या हस्त (सित-अक्टू)—में एकसमान फलन लिया जाता है।"}, {"s": "A", "qe": "In North Indian guava cultivation, which bahar (flowering season) produces the sweetest, best-quality fruits largely free from fruit fly infestation?", "qh": "उत्तर भारत में अमरूद की खेती में किस 'बहार' (पुष्पन ऋतु) से सर्वाधिक मीठे, उत्तम गुणवत्ता वाले और फल मक्खी से लगभग मुक्त फल प्राप्त होते हैं?", "oe": ["Ambe bahar (rainy-season crop)", "Mrig bahar (winter-maturing crop)", "Hasta bahar (summer-maturing crop)", "Baisakhi bahar (spring crop)"], "oh": ["अंबे बहार (वर्षाकालीन फसल)", "मृग बहार (शीतकालीन फसल)", "हस्त बहार (ग्रीष्मकालीन फसल)", "बैसाखी बहार (वसंत फसल)"], "a": 1, "ee": "Mrig bahar (flowers in June–July, harvests in Nov–Jan) yields superior, sweet, fruit-fly-free winter guavas; Ambe bahar (rainy season crop) is insipid and heavily infested by fruit flies.", "eh": "मृग बहार (जून-जुलाई पुष्पन, नवंबर-जनवरी कटाई) के शीतकालीन अमरूद सर्वाधिक मीठे व फल मक्खी मुक्त होते हैं, जबकि अंबे बहार के फीके।"}, {"s": "A", "qe": "Severe annual pruning (removing 50–75% of previous season's growth during April–May) is essential in Ber (Ziziphus mauritiana) because ber bears fruits strictly on:", "qh": "बेर (Ziziphus mauritiana) में प्रतिवर्ष अप्रैल–मई में कठोर छँटाई आवश्यक है क्योंकि बेर में फलन विशेष रूप से कहाँ होता है?", "oe": ["Three-year-old dormant basal spurs", "Old leafless main scaffold trunks", "Current season's newly emerged shoots", "Underground woody crown suckers"], "oh": ["तीन वर्ष पुराने सुसुप्त आधारीय स्पर पर", "पुरानी पर्णरहित मुख्य तना शाखाओं पर", "वर्तमान मौसम की नई निकली शाखाओं पर", "भूमिगत काष्ठीय क्राउन सकर्स पर"], "a": 2, "ee": "Ber, phalsa, and grape bear fruits on current season's new growth, requiring heavy annual pruning (April–May in ber) to induce vigorous new fruiting shoots.", "eh": "बेर, फालसा और अंगूर में फलन वर्तमान मौसम की नई वृद्धि पर होता है, अतः नई फलदायी शाखाओं हेतु कठोर वार्षिक छँटाई आवश्यक है।"}, {"s": "A", "qe": "In South Indian double-pruning viticulture (Maharashtra/Karnataka), 'Back pruning' (foundation pruning in April) and 'Forward pruning' (fruit pruning in October) serve respectively to:", "qh": "दक्षिण भारतीय द्वि-छँटाई अंगूर प्रणाली में अप्रैल की 'बैक प्रूनिंग' और अक्टूबर की 'फॉरवर्ड प्रूनिंग' क्रमशः किस उद्देश्य की पूर्ति करती हैं?", "oe": ["Induce winter dormancy; stop bud burst", "Harvest winter grapes; remove dead roots", "Control downy mildew; thin berry size", "Build vegetative canes; induce fruiting clusters"], "oh": ["शीत सुसुप्तावस्था लाना; कलिका फूटन रोकना", "शीतकालीन फल तोड़ना; मृत जड़ें हटाना", "डाउनी मिल्ड्यू रोकना; दाने विरल करना", "वानस्पतिक शाखाएँ बनाना; फलन गुच्छे प्रेरित करना"], "a": 3, "ee": "April back pruning (leaving 1–2 buds) builds healthy fruiting canes for the summer/monsoon; October forward pruning (leaving 5–8 buds) triggers reproductive flowering and winter harvest.", "eh": "अप्रैल की बैक प्रूनिंग नई स्वस्थ शाखाएँ (केन) बनाती है, जबकि अक्टूबर की फॉरवर्ड प्रूनिंग पुष्पन और फलन को प्रेरित करती है।"}, {"s": "A", "qe": "To prevent winter sunscald and summer sunburn bark cracking on exposed tree trunks in orchards, growers routinely coat the lower trunk with:", "qh": "बागों में वृक्षों के खुले तनों को शीतकालीन सनस्कैल्ड और ग्रीष्मकालीन सनबर्न से छाल फटने से बचाने हेतु निचले तने पर क्या लेप किया जाता है?", "oe": ["Whitewash (hydrated lime or Bordeaux paste)", "Black coal tar or crude diesel oil", "Concentrated urea slurry with molasses", "Dark bitumen asphalt sealant coating"], "oh": ["सफेद चूना पुताई या बोर्डो पेस्ट", "काला कोलतार या कच्चा डीजल तेल", "गुड़ मिश्रित सांद्र यूरिया घोल", "गहरा बिटुमेन एस्फाल्ट लेप"], "a": 0, "ee": "Whitewashing (lime + copper sulphate / Bordeaux paste) reflects direct solar radiation, preventing sharp daytime trunk heating and bark splitting, while also deterring trunk borers.", "eh": "सफेद चूना या बोर्डो पेस्ट सूर्य की किरणें परावर्तित कर तने को अधिक गर्म होने व छाल फटने से बचाता है तथा तना छेदक से सुरक्षा देता है।"}, {"s": "A", "qe": "Which frost-protection practice releases latent heat of fusion (80 cal/g) directly onto buds and leaves when water freezes continuously during sub-zero radiation frosts?", "qh": "शून्य से नीचे विकिरण पाले के दौरान कौन सी पाला-सुरक्षा विधि कलियों व पत्तियों पर जल जमने से गुप्त ऊष्मा (80 cal/g) मुक्त कर ऊतकों को बचाती है?", "oe": ["Dry straw mulching on soil", "Overhead sprinkler irrigation", "Deep summer moldboard plowing", "Heavy nitrogenous topdressing"], "oh": ["मृदा पर सूखी पुआल मल्चिंग", "ऊपरी छिड़काव (स्प्रिंकलर) सिंचाई", "ग्रीष्मकालीन गहरी हल जुताई", "अधिक नाइट्रोजन ऊपरी छिड़काव"], "a": 1, "ee": "Continuous overhead sprinkling keeps ice-coated plant tissue near 0°C via release of latent heat of fusion (334 J/g = 80 cal/g), protecting buds from lethal −2°C to −5°C injury.", "eh": "सतत स्प्रिंकलर सिंचाई से जल जमते समय 80 cal/g गुप्त ऊष्मा निकलती है, जिससे पौधे का ताप ~0°C बना रहता है और पाले से रक्षा होती है।"}, {"s": "A", "qe": "In the Kniffin system of grape training, vines are trained on a two-wire vertical trellis with four horizontal arms; this system is best suited for:", "qh": "अंगूर की निफिन (Kniffin) सधाई प्रणाली में लताओं को दो-तार ऊर्ध्वाधर ट्रेलिस पर चार क्षैतिज भुजाओं में सधाया जाता है; यह किसके लिए सर्वाधिक उपयुक्त है?", "oe": ["Non-climbing dwarf bush berry shrubs", "Extremely vigorous tropical table cultivars", "Moderately vigorous, fruitful basal-bud cultivars", "Unirrigated desert wild rootstock vines"], "oh": ["बिना चढ़ने वाली बौनी झाड़ीदार बेरी", "अत्यधिक प्रबल उष्णकटिबंधीय टेबल किस्में", "मध्यम प्रबल व आधारीय-कलिका फलदायी किस्में", "असिंचित मरुस्थलीय जंगली मूलवृंत लताएँ"], "a": 2, "ee": "Kniffin (4-arm) suits moderately vigorous varieties with fruitful basal buds (e.g., Beauty Seedless, Perlette, Bhokri); Head system suits very low-vigor bush types.", "eh": "निफिन प्रणाली मध्यम प्रबल और आधारीय कलिकाओं पर फलने वाली किस्मों (पर्लेट, ब्यूटी सीडलेस) के लिए उपयुक्त है।"}, {"s": "A", "qe": "The Espalier training system—shaping fruit trees (apple, pear) flat in a single vertical two-dimensional plane along wires or walls—is primarily employed to:", "qh": "एस्पालियर सधाई प्रणाली—जिसमें सेब व नाशपाती के वृक्षों को तारों या दीवार के सहारे एक ही ऊर्ध्वाधर तल में चपटा सधाया जाता है—मुख्यतः किस हेतु प्रयुक्त होती है?", "oe": ["Eliminate all annual winter pruning work", "Create tall shade canopies over cattle yards", "Promote deep taproot growth in sandy dunes", "Maximize light interception in high-density walls"], "oh": ["सभी वार्षिक शीतकालीन छँटाई समाप्त करना", "पशु बाड़ों के ऊपर ऊँची छाया छतरी बनाना", "रेतीले टीलों में गहरी मूसला जड़ बढ़ाना", "सघन पंक्तियों में अधिकतम प्रकाश अवशोषण"], "a": 3, "ee": "Espalier and Tatura/V-trellis create narrow 2D fruiting walls that maximize light exposure, fruit color, and ease of mechanical harvesting in ultra-high-density orchards.", "eh": "एस्पालियर प्रणाली संकरी द्विमीय फलदायी दीवार बनाती है, जिससे सघन बागों में सूर्यप्रकाश, फल का रंग व तुड़ाई सुगम होती है।"}, {"s": "A", "qe": "Ringing (girdling)—removing a narrow 3–5 mm strip of bark around a branch without injuring the xylem—promotes flowering and berry enlargement by:", "qh": "रिंगिंग (गर्डलिंग)—जिसमें जाइलम को क्षति पहुँचाए बिना शाखा के चारों ओर 3–5 मिमी छाल की पट्टी हटाई जाती है—पुष्पन व फल आकार कैसे बढ़ाती है?", "oe": ["Blocking downward phloem transport of sugars", "Stopping upward xylem transport of water", "Increasing root uptake of soil nitrogen", "Destroying apical meristem auxin synthesis"], "oh": ["फ्लोएम द्वारा शर्करा का नीचे संवहन रोककर", "जाइलम द्वारा जल का ऊपर संवहन रोककर", "जड़ों द्वारा मृदा नाइट्रोजन अवशोषण बढ़ाकर", "शीर्ष विभज्योतक में ऑक्सिन संश्लेषण रोककर"], "a": 0, "ee": "Girdling interrupts phloem transport while keeping xylem intact, accumulating carbohydrates and raising the C/N ratio above the ring to stimulate flower bud differentiation and fruit size.", "eh": "गर्डलिंग जाइलम को सुरक्षित रखते हुए फ्लोएम परिवहन रोकती है, जिससे वलय के ऊपर कार्बोहाइड्रेट व C/N अनुपात बढ़कर पुष्पन व फल आकार बढ़ता है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

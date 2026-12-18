@@ -1,0 +1,431 @@
+{
+  "slug": "day16_test1",
+  "title": "Day 16 · Test 16A: N31 Plant Growth Regulators & Practical Uses",
+  "day": 16,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N31",
+  "duration_seconds": 1200,
+  "contents_summary": "N31 Plant Growth Regulators & Practical Uses (10 PDF + 10 New)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Indole-3-acetic acid (IAA), the principal naturally occurring auxin in higher plants, is biosynthesized primarily from which amino acid precursor?",
+      "qh": "उच्च पौधों में प्राकृतिक रूप से पाया जाने वाला प्रमुख ऑक्सिन इंडोल-3-एसिटिक अम्ल (IAA) मुख्यतः किस अमीनो अम्ल पूर्वगामी से संश्लेषित होता है?",
+      "oe": [
+        "Tryptophan",
+        "Methionine",
+        "Phenylalanine",
+        "Glutamic acid"
+      ],
+      "oh": [
+        "ट्रिप्टोफैन",
+        "मेथियोनीन",
+        "फेनिलएलानीन",
+        "ग्लूटामिक अम्ल"
+      ],
+      "a": 0,
+      "ee": "IAA is synthesized from L-tryptophan (with Zn as a cofactor for tryptophan synthase); methionine is the precursor of ethylene.",
+      "eh": "IAA का संश्लेषण ट्रिप्टोफैन से (Zn सह-कारक की उपस्थिति में) होता है, जबकि मेथियोनीन एथिलीन का पूर्वगामी है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which synthetic auxin is commercially preferred as a rooting hormone for hard-to-root woody stem cuttings in guava, pomegranate, and rose nurseries?",
+      "qh": "अमरूद, अनार और गुलाब की नर्सरी में कठिनता से जड़ें निकालने वाली काष्ठीय कलमों हेतु कौन सा कृत्रिम ऑक्सिन सर्वाधिक उपयुक्त है?",
+      "oe": [
+        "2,4-Dichlorophenoxyacetic acid",
+        "Indole-3-butyric acid",
+        "Naphthalene acetamide",
+        "Para-chlorophenoxyacetic acid"
+      ],
+      "oh": [
+        "2,4-डाइक्लोरोफेनॉक्सीएसिटिक अम्ल",
+        "इंडोल-3-ब्यूटायरिक अम्ल",
+        "नेफ्थलीन एसिटामाइड",
+        "पैरा-क्लोरोफेनॉक्सीएसिटिक अम्ल"
+      ],
+      "a": 1,
+      "ee": "IBA (Indole-3-butyric acid) is the most effective rooting hormone because it resists enzymatic degradation by IAA oxidase and remains localized at the cut base.",
+      "eh": "IBA (इंडोल-3-ब्यूटायरिक अम्ल) जड़ें निकालने के लिए सर्वश्रेष्ठ है क्योंकि यह IAA ऑक्सीडेज द्वारा आसानी से नष्ट नहीं होता।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The Avena coleoptile curvature test, a classic quantitative bioassay sensitive to auxin concentrations, was developed by:",
+      "qh": "ऑक्सिन सांद्रता के मात्रात्मक आकलन हेतु प्रसिद्ध 'एविना प्रांकुरचोल वक्रता परीक्षण' (Avena coleoptile curvature test) किसने विकसित किया?",
+      "oe": [
+        "F. Skoog",
+        "E. Kurosawa",
+        "F.W. Went",
+        "P. Boysen-Jensen"
+      ],
+      "oh": [
+        "एफ. स्कूग",
+        "ई. कुरोसावा",
+        "एफ.डब्ल्यू. वेंट",
+        "पी. बॉयसेन-जेन्सन"
+      ],
+      "a": 2,
+      "ee": "F.W. Went (1928) standardized the Avena coleoptile curvature bioassay; Kurosawa discovered gibberellin in Gibberella fujikuroi; Skoog discovered kinetin.",
+      "eh": "एफ.डब्ल्यू. वेंट (1928) ने एविना प्रांकुरचोल वक्रता परीक्षण विकसित किया; कुरोसावा ने जिबरेलिन और स्कूग ने काइनेटिन खोजा।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "At low concentrations (<20 ppm), 2,4-D acts as a growth regulator preventing pre-harvest fruit drop in citrus, whereas above 500–1000 ppm it functions primarily as a:",
+      "qh": "कम सांद्रता (<20 ppm) पर 2,4-D नींबूवर्गीय फलों को झड़ने से रोकता है, जबकि 500–1000 ppm से अधिक सांद्रता पर यह मुख्यतः किस रूप में कार्य करता है?",
+      "oe": [
+        "Pre-emergence root stimulant",
+        "Non-selective grass herbicide",
+        "Systemic flowering inhibitor",
+        "Selective broadleaf herbicide"
+      ],
+      "oh": [
+        "अंकुरण-पूर्व जड़ उत्तेजक",
+        "अचयनात्मक घास शाकनाशी",
+        "प्रणालीगत पुष्पन अवरोधक",
+        "चयनात्मक चौड़ी-पत्ती शाकनाशी"
+      ],
+      "a": 3,
+      "ee": "2,4-D at herbicidal doses (>500 ppm) selectively kills dicot (broadleaf) weeds in cereal crops by inducing uncontrolled cell division and phloem plugging.",
+      "eh": "अधिक सांद्रता पर 2,4-D अनाज फसलों में चौड़ी पत्ती वाले द्विबीजपत्री खरपतवारों के लिए चयनात्मक शाकनाशी का काम करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In commercial Thompson Seedless viticulture, foliar application of GA3 at pre-bloom and berry-set stages primarily promotes:",
+      "qh": "व्यावसायिक थॉम्पसन सीडलेस अंगूर की खेती में पुष्पन-पूर्व और फल-धारण अवस्था पर GA3 का छिड़काव मुख्यतः किसे बढ़ावा देता है?",
+      "oe": [
+        "Rachis elongation and berry enlargement",
+        "Dormancy induction and cane hardening",
+        "Root initiation and collar thickening",
+        "Stomatal closure and sugar reduction"
+      ],
+      "oh": [
+        "गुच्छे की लंबाई और दाने का बड़ा होना",
+        "सुसुप्तावस्था प्रेरण और शाखा कठोरता",
+        "जड़ निर्माण और तना मोटा होना",
+        "रंध्र बंद होना और शर्करा में कमी"
+      ],
+      "a": 0,
+      "ee": "GA3 elongates grape clusters (reducing compactness and rot) and enlarges seedless berries via cell elongation and division.",
+      "eh": "GA3 अंगूर के गुच्छे को लंबा करता है तथा बीज-रहित दानों के आकार को कोशिका दीर्गीकरण द्वारा बढ़ाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "During cereal seed germination, gibberellin synthesized by the embryo diffuses to the aleurone layer to trigger de novo synthesis of which hydrolytic enzyme?",
+      "qh": "अनाज के बीजों के अंकुरण के दौरान भ्रूण द्वारा संश्लेषित जिबरेलिन एल्यूरोन परत में पहुँचकर किस जल-अपघटनी एंजाइम के संश्लेषण को प्रेरित करता है?",
+      "oe": [
+        "Nitrate reductase",
+        "Alpha-amylase",
+        "RuBisCO activase",
+        "Phenylalanine lyase"
+      ],
+      "oh": [
+        "नाइट्रेट रिडक्टेज",
+        "अल्फा-एमाइलेज",
+        "रुबिस्को एक्टिवेज",
+        "फेनिलएलानीन लायेज"
+      ],
+      "a": 1,
+      "ee": "GA stimulates the aleurone layer to synthesize and secrete alpha-amylase, which hydrolyzes endosperm starch into maltose and glucose for embryo growth.",
+      "eh": "जिबरेलिन एल्यूरोन परत से अल्फा-एमाइलेज का स्राव प्रेरित करता है, जो भ्रूणपोष के स्टार्च को शर्करा में तोड़ता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which plant hormone delays leaf senescence and chlorophyll degradation—a physiological phenomenon classically known as the Richmond-Lang effect?",
+      "qh": "कौन सा पादप हार्मोन पत्तियों की जीर्णता (Senescence) और क्लोरोफिल क्षरण को विलंबित करता है, जिसे रिचमंड-लैंग प्रभाव कहते हैं?",
+      "oe": [
+        "Gibberellic acid",
+        "Abscisic acid",
+        "Cytokinin",
+        "Brassinosteroid"
+      ],
+      "oh": [
+        "जिबरेलिक अम्ल",
+        "एब्सिसिक अम्ल",
+        "साइटोकाइनिन",
+        "ब्रासिनोस्टेरॉइड"
+      ],
+      "a": 2,
+      "ee": "Richmond and Lang (1957) showed that kinetin (cytokinin) delays chlorophyll breakdown and protein loss in detached Xanthium leaves by mobilizing nutrients.",
+      "eh": "रिचमंड और लैंग (1957) ने दर्शाया कि साइटोकाइनिन (काइनेटिन) पत्तियों में क्लोरोफिल और प्रोटीन के क्षरण को रोककर जीर्णता टालता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In plant tissue culture (Skoog and Miller, 1957), a nutrient medium containing a high Cytokinin-to-Auxin ratio selectively induces:",
+      "qh": "पादप ऊतक संवर्धन (स्कूग एवं मिलर, 1957) में उच्च साइटोकाइनिन-से-ऑक्सिन अनुपात वाला पोषक माध्यम चयनात्मक रूप से किसे प्रेरित करता है?",
+      "oe": [
+        "Somatic seed dormancy",
+        "Adventitious root formation",
+        "Undifferentiated callus growth",
+        "Adventitious shoot formation"
+      ],
+      "oh": [
+        "कायिक बीज सुसुप्तावस्था",
+        "अपस्थानिक जड़ निर्माण",
+        "अविभेदित कैलस वृद्धि",
+        "अपस्थानिक प्ररोह निर्माण"
+      ],
+      "a": 3,
+      "ee": "High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio maintains callus.",
+      "eh": "उच्च साइटोकाइनिन:ऑक्सिन अनुपात प्ररोह निर्माण (Caulogenesis) तथा उच्च ऑक्सिन:साइटोकाइनिन जड़ निर्माण (Rhizogenesis) प्रेरित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Abscisic acid (ABA), widely termed the 'stress hormone', is synthesized in plastids from carotenoids via the cleavage of which intermediate?",
+      "qh": "तनाव हार्मोन कहलाने वाला एब्सिसिक अम्ल (ABA) लवक (Plastids) में कैरोटीनॉयड से किस मध्यवर्ती के विखंडन द्वारा बनता है?",
+      "oe": [
+        "Violaxanthin",
+        "Chorismate",
+        "Mevalonate",
+        "Shikimate"
+      ],
+      "oh": [
+        "वायोलैक्सैंथिन",
+        "कोरिस्मेट",
+        "मेवालोनेट",
+        "शिकिमेट"
+      ],
+      "a": 0,
+      "ee": "ABA is synthesized via the indirect carotenoid pathway in plastids through cleavage of 9-cis-violaxanthin/neoxanthin to xanthoxin by NCED enzyme.",
+      "eh": "ABA का संश्लेषण प्लास्टिड में कैरोटीनॉयड पथ से वायोलैक्सैंथिन के विखंडन द्वारा जैन्थॉक्सिन के माध्यम से होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The classic 'Triple Response' bioassay in dark-grown pea seedlings (stem thickening, inhibited elongation, horizontal growth) is diagnostic of:",
+      "qh": "अंधेरे में उगाए गए मटर के नवोद्भिदों में 'ट्रिपल रिस्पॉन्स' (तने का मोटा होना, लंबाई रुकना, क्षैतिज वृद्धि) किस हार्मोन का विशिष्ट लक्षण है?",
+      "oe": [
+        "Gibberellin",
+        "Ethylene",
+        "Cytokinin",
+        "Jasmonate"
+      ],
+      "oh": [
+        "जिबरेलिन",
+        "एथिलीन",
+        "साइटोकाइनिन",
+        "जैस्मोनेट"
+      ],
+      "a": 1,
+      "ee": "Dimitry Neljubow (1901) observed the triple response caused by ethylene gas: reduced stem elongation, radial swelling, and diageotropic (horizontal) hook growth.",
+      "eh": "एथिलीन गैस से मटर के नवोद्भिदों में ट्रिपल रिस्पॉन्स (तना मोटा होना, लंबाई रुकना और क्षैतिज वृद्धि) उत्पन्न होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In cucurbits such as cucumber and bottle gourd, foliar spraying of Ethephon (2-chloroethyl phosphonic acid) at the 2–4 true-leaf stage shifts sex expression toward:",
+      "qh": "खीरा और लौकी जैसी कद्दूवर्गीय फसलों में 2–4 वास्तविक पत्ती अवस्था पर एथेफॉन के छिड़काव से लिंग अभिव्यक्ति किस ओर मुड़ती है?",
+      "oe": [
+        "Complete pollen sterility",
+        "Higher male flower ratio",
+        "Higher female flower ratio",
+        "Delayed vine flowering"
+      ],
+      "oh": [
+        "पूर्ण पराग बंध्यता",
+        "अधिक नर पुष्प अनुपात",
+        "अधिक मादा पुष्प अनुपात",
+        "विलंबित लता पुष्पन"
+      ],
+      "a": 2,
+      "ee": "Ethylene/Ethephon promotes femaleness (pistillate flowers) in cucurbits, thereby increasing fruit yield, whereas GA3 and silver nitrate promote maleness.",
+      "eh": "कद्दूवर्गीय फसलों में एथेफॉन मादा पुष्पों की संख्या बढ़ाता है (उपज वृद्धि), जबकि GA3 व सिल्वर नाइट्रेट नर पुष्प बढ़ाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Soil drenching of Paclobutrazol (Cultar) in Alphonso and Dashehari mango orchards effectively overcomes alternate bearing by:",
+      "qh": "अल्फांसो और दशहरी आम के बागों में पैक्लोब्यूट्राजोल (कल्टार) की मृदा ड्रेचिंग एकांतर फलन की समस्या कैसे दूर करती है?",
+      "oe": [
+        "Promoting cytokinin oxidation",
+        "Stimulating auxin translocation",
+        "Accelerating ethylene degradation",
+        "Inhibiting gibberellin biosynthesis"
+      ],
+      "oh": [
+        "साइटोकाइनिन ऑक्सीकरण बढ़ाकर",
+        "ऑक्सिन संवहन को उत्तेजित कर",
+        "एथिलीन क्षरण को तीव्र करके",
+        "जिबरेलिन जैव-संश्लेषण को रोककर"
+      ],
+      "a": 3,
+      "ee": "Paclobutrazol blocks ent-kaurene oxidase in the gibberellin pathway, curbing vegetative flush and inducing profuse, early, regular flowering in mango.",
+      "eh": "पैक्लोब्यूट्राजोल जिबरेलिन संश्लेषण रोककर वानस्पतिक वृद्धि नियंत्रित करता है और आम में नियमित व अगेती पुष्पन प्रेरित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which growth retardant is sprayed as a pre-harvest foliar treatment on onion and potato crops (2–3 weeks before harvest) to prevent sprouting in storage?",
+      "qh": "प्याज और आलू की फसल में भंडारण के दौरान अंकुरण रोकने हेतु कटाई से 2–3 सप्ताह पूर्व किस वृद्धि अवरोधक का छिड़काव किया जाता है?",
+      "oe": [
+        "Maleic hydrazide",
+        "Chlormequat chloride",
+        "Mepiquat chloride",
+        "Daminozide spray"
+      ],
+      "oh": [
+        "मैलिक हाइड्राजाइड",
+        "क्लोरमेक्वाट क्लोराइड",
+        "मेपिक्वाट क्लोराइड",
+        "डैमिनोजाइड स्प्रे"
+      ],
+      "a": 0,
+      "ee": "Maleic hydrazide (MH @ 2000–2500 ppm) acts as an anti-auxin/mitotic inhibitor that suppresses bud sprouting in stored onions and potatoes.",
+      "eh": "मैलिक हाइड्राजाइड (MH, 2000–2500 ppm) कोशिका विभाजन रोककर भंडारित प्याज व आलू में अंकुरण को नियंत्रित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Chlormequat chloride (CCC / Cycocel) is commercially applied in wheat and cotton primarily to:",
+      "qh": "गेहूँ और कपास में क्लोरमेक्वाट क्लोराइड (CCC / साइकोसेल) का व्यावसायिक उपयोग मुख्यतः किस उद्देश्य से किया जाता है?",
+      "oe": [
+        "Elongate stems and boost biomass",
+        "Shorten internodes and prevent lodging",
+        "Break dormancy and hasten emergence",
+        "Induce abscission and defoliate bolls"
+      ],
+      "oh": [
+        "तना लंबा कर जैवभार बढ़ाना",
+        "पर्व छोटा कर फसल गिरना रोकना",
+        "सुसुप्तावस्था तोड़कर अंकुरण बढ़ाना",
+        "पत्ती झड़ाकर गूलर पकाना"
+      ],
+      "a": 1,
+      "ee": "CCC (Cycocel) is an anti-gibberellin growth retardant that reduces internode length, thickens culms, and prevents lodging in high-input wheat and rank cotton.",
+      "eh": "CCC (साइकोसेल) जिबरेलिन-रोधी रसायन है जो पर्व की लंबाई घटाकर गेहूँ व कपास में फसल गिरने (Lodging) से बचाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which naturally occurring cytokinin was first isolated in crystalline form from immature maize kernels (Zea mays) by Letham (1963)?",
+      "qh": "लेथम (1963) द्वारा अपरिपक्व मक्का के दानों से क्रिस्टलीय रूप में पृथक किया गया प्रथम प्राकृतिक साइटोकाइनिन कौन सा था?",
+      "oe": [
+        "Kinetin",
+        "Benzyladenine",
+        "Zeatin",
+        "Thidiazuron"
+      ],
+      "oh": [
+        "काइनेटिन",
+        "बेंजाइलएडीनीन",
+        "जीटिन",
+        "थीडियाज़्यूरॉन"
+      ],
+      "a": 2,
+      "ee": "Zeatin is the first natural cytokinin isolated from immature maize endosperm (Letham, 1963); Kinetin was first isolated artificially from autoclaved herring sperm DNA.",
+      "eh": "जीटिन मक्का के अपरिपक्व दानों से पृथक प्रथम प्राकृतिक साइटोकाइनिन है, जबकि काइनेटिन कृत्रिम रूप से हेरिंग स्पर्म DNA से मिला था।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In pineapple cultivation, uniform off-season flower induction is achieved commercially by applying NAA or Ethephon because both act via:",
+      "qh": "अनानास की खेती में NAA या एथेफॉन के प्रयोग से एकसमान गैर-मौसमी पुष्पन किस साझा क्रियाविधि द्वारा प्रेरित होता है?",
+      "oe": [
+        "Direct abscisic acid synthesis",
+        "Endogenous cytokinin accumulation",
+        "Rapid gibberellin degradation",
+        "Endogenous ethylene production"
+      ],
+      "oh": [
+        "प्रत्यक्ष एब्सिसिक अम्ल निर्माण",
+        "अंतर्जात साइटोकाइनिन संचय",
+        "तीव्र जिबरेलिन विखंडन",
+        "अंतर्जात एथिलीन उत्पादन"
+      ],
+      "a": 3,
+      "ee": "In bromeliads like pineapple, NAA induces ACC synthase to produce endogenous ethylene, which triggers synchronous floral initiation; Ethephon releases ethylene directly.",
+      "eh": "अनानास में NAA अंतर्जात एथिलीन निर्माण को प्रेरित करता है और एथेफॉन सीधे एथिलीन मुक्त कर एकसमान पुष्पन कराता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which synthetic auxin is sprayed at 10–20 ppm on chilli and tomato crops to reduce flower drop and enhance fruit set under suboptimal temperatures?",
+      "qh": "मिर्च और टमाटर में प्रतिकूल तापमान के दौरान फूल झड़ने से रोकने और फल-धारण बढ़ाने हेतु 10–20 ppm पर कौन सा कृत्रिम ऑक्सिन छिड़का जाता है?",
+      "oe": [
+        "Naphthalene acetic acid",
+        "Maleic hydrazide",
+        "Abscisic acid",
+        "Paclobutrazol"
+      ],
+      "oh": [
+        "नेफ्थलीन एसिटिक अम्ल",
+        "मैलिक हाइड्राजाइड",
+        "एब्सिसिक अम्ल",
+        "पैक्लोब्यूट्राजोल"
+      ],
+      "a": 0,
+      "ee": "NAA (Planofix @ 10–20 ppm) prevents abscission layer formation at the pedicel base, reducing flower and young fruit drop in chilli, tomato, cotton, and mango.",
+      "eh": "NAA (प्लैनोफिक्स 10–20 ppm) विलगन परत बनने से रोककर मिर्च, टमाटर, कपास व आम में फूल व फल झड़ना कम करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In the ethylene biosynthesis pathway (Yang cycle), the rate-limiting step converting S-adenosylmethionine (SAM) to ACC is catalyzed by:",
+      "qh": "एथिलीन जैव-संश्लेषण पथ (यांग चक्र) में S-एडिनोसिलमेथियोनीन (SAM) को ACC में बदलने वाला दर-निर्धारक चरण किस एंजाइम द्वारा उत्प्रेरित होता है?",
+      "oe": [
+        "ACC oxidase",
+        "ACC synthase",
+        "IAA oxidase",
+        "NCED dioxygenase"
+      ],
+      "oh": [
+        "ACC ऑक्सीडेज",
+        "ACC सिंथेज",
+        "IAA ऑक्सीडेज",
+        "NCED डाइऑक्सीजिनेज"
+      ],
+      "a": 1,
+      "ee": "Methionine -> SAM -> ACC (via ACC synthase, rate-limiting) -> Ethylene (via ACC oxidase, requiring O2). AVG and AOA inhibit ACC synthase.",
+      "eh": "मेथियोनीन -> SAM -> ACC (ACC सिंथेज, दर-निर्धारक) -> एथिलीन (ACC ऑक्सीडेज, ऑक्सीजन आवश्यक)।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which compound acts as a competitive inhibitor of ethylene receptors, widely used in post-harvest storage to extend the vase life of cut flowers and shelf life of apples?",
+      "qh": "कौन सा यौगिक एथिलीन ग्राही का प्रतिस्पर्धी अवरोधक है, जिसका उपयोग कटे फूलों और सेब के भंडारण जीवन को बढ़ाने हेतु किया जाता है?",
+      "oe": [
+        "Indole-3-butyric acid",
+        "2-Chloroethyl phosphonic acid",
+        "1-Methylcyclopropene",
+        "Tri-iodobenzoic acid"
+      ],
+      "oh": [
+        "इंडोल-3-ब्यूटायरिक अम्ल",
+        "2-क्लोरोएथिल फॉस्फोनिक अम्ल",
+        "1-मेथिलसाइक्लोप्रोपीन",
+        "ट्राई-आयोडोबेंजोइक अम्ल"
+      ],
+      "a": 2,
+      "ee": "1-MCP (1-Methylcyclopropene) binds irreversibly to ethylene receptors, blocking ethylene signaling and delaying ripening/senescence; TIBA is a polar auxin transport inhibitor.",
+      "eh": "1-MCP एथिलीन ग्राही से जुड़कर एथिलीन प्रभाव रोकता है और सेब व फूलों की शेल्फ लाइफ बढ़ाता है; TIBA ऑक्सिन परिवहन अवरोधक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Bolting (rapid internode elongation prior to flowering) in biennial rosette plants like cabbage and sugar beet can be artificially induced without cold exposure by applying:",
+      "qh": "पत्तागोभी और चुकंदर जैसे द्विवर्षीय रोज़ेट पौधों में शीत उपचार के बिना कृत्रिम रूप से बोल्टिंग (तीव्र तना दीर्गीकरण) किसके प्रयोग से प्रेरित की जा सकती है?",
+      "oe": [
+        "Chlormequat",
+        "Abscisic acid",
+        "Kinetin spray",
+        "Gibberellic acid"
+      ],
+      "oh": [
+        "क्लोरमेक्वाट",
+        "एब्सिसिक अम्ल",
+        "काइनेटिन स्प्रे",
+        "जिबरेलिक अम्ल"
+      ],
+      "a": 3,
+      "ee": "GA3 substitutes for long-day and vernalization (cold) requirements in rosette plants, causing rapid sub-apical meristem elongation (bolting) and flowering.",
+      "eh": "जिबरेलिक अम्ल (GA3) शीत उपचार (वसंतीकरण) और दीर्घ-दिवस की आवश्यकता की पूर्ति कर रोज़ेट पौधों में बोल्टिंग प्रेरित करता है।"
+    }
+  ]
+}

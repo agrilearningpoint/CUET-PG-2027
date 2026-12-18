@@ -1,0 +1,431 @@
+{
+  "slug": "day09_test2",
+  "title": "Day 9 · Test 9B: N18 Seed Production Chain, Testing & Certification",
+  "day": 9,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N18",
+  "duration_seconds": 1200,
+  "contents_summary": "N18 Seed Chain, Tags, Isolation, TZ/GOT, Seed Act & ISTA (20 MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the Indian seed multiplication chain, what is the standard certification tag color assigned to Foundation Seed and Certified Seed, respectively?",
+      "qh": "भारतीय बीज गुणन शृंखला में आधार बीज (Foundation Seed) और प्रमाणित बीज (Certified Seed) को क्रमशः कौन से रंग का टैग दिया जाता है?",
+      "oe": [
+        "White and Azur blue",
+        "Golden yellow and White",
+        "Opal green and Purple",
+        "Azur blue and Golden yellow"
+      ],
+      "oh": [
+        "सफेद और एज़्योर नीला",
+        "सुनहरा पीला और सफेद",
+        "ओपल हरा और बैंगनी",
+        "एज़्योर नीला और सुनहरा पीला"
+      ],
+      "a": 0,
+      "ee": "Indian seed tag colors: Breeder seed = Golden yellow; Foundation seed = White; Certified seed = Azur blue; Truthfully labelled seed = Opal green.",
+      "eh": "भारतीय बीज टैग रंग: प्रजनक बीज = सुनहरा पीला, आधार बीज = सफेद, प्रमाणित बीज = एज़्योर नीला, और सत्यता लेबल बीज = ओपल हरा।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which class of seed in the Indian seed production chain is strictly monitored by a joint monitoring team (breeder, NSC, SSCA) rather than formal certification by a State Seed Certification Agency?",
+      "qh": "भारतीय बीज उत्पादन शृंखला में बीज के किस वर्ग की निगरानी राज्य बीज प्रमाणीकरण एजेंसी के औपचारिक प्रमाणीकरण के बजाय संयुक्त निगरानी दल द्वारा की जाती है?",
+      "oe": [
+        "Foundation seed",
+        "Breeder seed",
+        "Registered seed",
+        "Certified seed"
+      ],
+      "oh": [
+        "आधार बीज",
+        "प्रजनक बीज",
+        "पंजीकृत बीज",
+        "प्रमाणित बीज"
+      ],
+      "a": 1,
+      "ee": "Breeder seed (produced directly under the originating plant breeder's supervision) carries a golden yellow tag signed by the breeder and is inspected by a monitoring team, not certified by SSCA.",
+      "eh": "प्रजनक बीज (सुनहरा पीला टैग) का औपचारिक प्रमाणीकरण SSCA नहीं करती, बल्कि प्रजनक की देखरेख में संयुक्त निगरानी दल इसका निरीक्षण करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the Tetrazolium (TZ) biochemical seed viability test, living embryo tissues stain bright red/pink because dehydrogenase enzymes reduce colorless 2,3,5-triphenyl tetrazolium chloride into insoluble:",
+      "qh": "टेट्राज़ोलियम (TZ) जैव-रासायनिक बीज जीवनक्षमता परीक्षण में जीवित भ्रूण ऊतक चमकदार लाल/गुलाबी रंग के हो जाते हैं क्योंकि डीहाइड्रोजिनेज़ एंजाइम रंगहीन घोल को किस अघुलनशील यौगिक में अपचयित करते हैं?",
+      "oe": [
+        "Potassium permanganate",
+        "Indole acetic acid",
+        "Triphenyl formazan",
+        "Methylene blue dye"
+      ],
+      "oh": [
+        "पोटैशियम परमैंगनेट",
+        "इंडोल एसिटिक अम्ल",
+        "ट्राइफेनिल फॉर्मेज़ैन",
+        "मेथिलीन ब्लू रंजक"
+      ],
+      "a": 2,
+      "ee": "Active respiration dehydrogenase enzymes reduce colorless 2,3,5-triphenyl tetrazolium chloride (TTC) into red, water-insoluble formazan inside living embryo cells.",
+      "eh": "जीवित कोशिकाओं के डीहाइड्रोजिनेज़ एंजाइम रंगहीन टेट्राज़ोलियम क्लोराइड को लाल अघुलनशील ट्राइफेनिल फॉर्मेज़ैन में अपचयित करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "A seed lot has a physical purity of 96% and a germination percentage of 85%. What is its Real Value (RV) of seed, and does it meet the general 70% threshold for sowing?",
+      "qh": "एक बीज लॉट की भौतिक शुद्धता 96% और अंकुरण प्रतिशत 85% है। बीज का वास्तविक मान (Real Value) क्या होगा?",
+      "oe": [
+        "96.0 percent",
+        "85.0 percent",
+        "90.5 percent",
+        "81.6 percent"
+      ],
+      "oh": [
+        "96.0 प्रतिशत",
+        "85.0 प्रतिशत",
+        "90.5 प्रतिशत",
+        "81.6 प्रतिशत"
+      ],
+      "a": 3,
+      "ee": "Real Value (RV) = (Purity % × Germination %) / 100 = (96 × 85) / 100 = 81.6%. Seed lots with RV < 70% are generally not recommended for sowing.",
+      "eh": "बीज का वास्तविक मान = (भौतिक शुद्धता % × अंकुरण %) / 100 = (96 × 85) / 100 = 81.6%। 70% से कम मान वाले बीज बुवाई हेतु उपयुक्त नहीं माने जाते।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Under Indian Minimum Seed Certification Standards (IMSCS), what is the minimum isolation distance required for Foundation Seed and Certified Seed production of self-pollinated wheat, rice, and barley?",
+      "qh": "भारतीय न्यूनतम बीज प्रमाणीकरण मानकों (IMSCS) के अनुसार स्व-परागित गेहूँ, धान और जौ के आधार तथा प्रमाणित बीज उत्पादन हेतु न्यूनतम पृथक्करण दूरी क्या है?",
+      "oe": [
+        "3 m and 3 m",
+        "50 m and 25 m",
+        "200 m and 100 m",
+        "400 m and 200 m"
+      ],
+      "oh": [
+        "3 मी. और 3 मी.",
+        "50 मी. और 25 मी.",
+        "200 मी. और 100 मी.",
+        "400 मी. और 200 मी."
+      ],
+      "a": 0,
+      "ee": "Self-pollinated cereals (wheat, rice, barley, oats) require 3 m isolation for both Foundation and Certified seed (150 m in wheat if loose smut is present).",
+      "eh": "स्व-परागित अनाज फसलों (गेहूँ, धान, जौ) में आधार और प्रमाणित दोनों वर्गों हेतु 3 मीटर पृथक्करण दूरी आवश्यक है (लूज़ स्मट होने पर गेहूँ में 150 मी.)।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which field test is officially mandatory in India to verify the GENETIC PURITY of hybrid seed lots (such as cotton, bajra, sorghum, and rice hybrids) before certification?",
+      "qh": "भारत में प्रमाणीकरण से पूर्व संकर बीज लॉट (जैसे कपास, बाजरा, ज्वार, धान संकर) की आनुवंशिक शुद्धता सत्यापित करने हेतु कौन सा परीक्षण अनिवार्य है?",
+      "oe": [
+        "Tetrazolium viability test",
+        "Field grow-out test",
+        "Accelerated aging test",
+        "Oven-dry moisture test"
+      ],
+      "oh": [
+        "टेट्राज़ोलियम जीवनक्षमता परीक्षण",
+        "क्षेत्र ग्रो-आउट परीक्षण",
+        "त्वरित जरावस्था परीक्षण",
+        "ओवन-शुष्क नमी परीक्षण"
+      ],
+      "a": 1,
+      "ee": "The Grow-Out Test (GOT) raises a representative sample of the seed lot alongside an authentic control sample in the field to detect off-types and verify genetic purity.",
+      "eh": "ग्रो-आउट टेस्ट (GOT) में बीज लॉट के नमूने को मानक नियंत्रित किस्म के साथ खेत में उगाकर विजातीय पौधों की पहचान व आनुवंशिक शुद्धता की जाँच होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The Indian Seeds Act was enacted by Parliament in 1966, whereas it actually came into force across India on which date?",
+      "qh": "भारतीय बीज अधिनियम संसद द्वारा 1966 में पारित किया गया था, जबकि यह पूरे भारत में वास्तविक रूप से किस तिथि को लागू हुआ?",
+      "oe": [
+        "29 December 1966",
+        "15 August 1968",
+        "2 October 1969",
+        "1 January 1971"
+      ],
+      "oh": [
+        "29 दिसंबर 1966",
+        "15 अगस्त 1968",
+        "2 अक्टूबर 1969",
+        "1 जनवरी 1971"
+      ],
+      "a": 2,
+      "ee": "The Seeds Act was passed on 29 December 1966, Seeds Rules framed in 1968, and the Act came into force on 2 October 1969.",
+      "eh": "बीज अधिनियम 29 दिसंबर 1966 को पारित हुआ, बीज नियम 1968 में बने, और यह अधिनियम 2 अक्टूबर 1969 से लागू हुआ।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Under the Indian Seeds Act (1966), which of the following statements regarding seed certification and truthful labelling is legally accurate?",
+      "qh": "भारतीय बीज अधिनियम (1966) के अंतर्गत बीज प्रमाणीकरण और सत्यता लेबलिंग (Truthful Labelling) के संबंध में कौन सा कथन कानूनी रूप से सही है?",
+      "oe": [
+        "Only breeder seeds require compulsory labelling",
+        "Certification is compulsory; labelling is voluntary",
+        "Both certification and labelling are voluntary",
+        "Certification is voluntary; labelling is compulsory"
+      ],
+      "oh": [
+        "केवल प्रजनक बीज हेतु लेबलिंग अनिवार्य है",
+        "प्रमाणीकरण अनिवार्य है; लेबलिंग स्वैच्छिक है",
+        "प्रमाणीकरण और लेबलिंग दोनों स्वैच्छिक हैं",
+        "प्रमाणीकरण स्वैच्छिक है; लेबलिंग अनिवार्य है"
+      ],
+      "a": 3,
+      "ee": "Under the Seeds Act 1966, seed certification is voluntary, whereas truthful labelling of notified kind/variety seeds sold in the market is compulsory.",
+      "eh": "बीज अधिनियम 1966 के तहत बीज प्रमाणीकरण स्वैच्छिक है, जबकि अधिसूचित किस्मों के बीज की बिक्री हेतु सत्यता लेबलिंग अनिवार्य है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "According to IMSCS, what is the minimum isolation distance required for Foundation Seed production of cross-pollinated Pearl Millet (Bajra) and Hybrid Maize, respectively?",
+      "qh": "IMSCS के अनुसार पर-परागित बाजरा (Pearl Millet) और संकर मक्का के आधार बीज उत्पादन हेतु न्यूनतम पृथक्करण दूरी क्रमशः कितनी होती है?",
+      "oe": [
+        "1000 m and 400 m",
+        "400 m and 200 m",
+        "200 m and 100 m",
+        "100 m and 50 m"
+      ],
+      "oh": [
+        "1000 मी. और 400 मी.",
+        "400 मी. और 200 मी.",
+        "200 मी. और 100 मी.",
+        "100 मी. और 50 मी."
+      ],
+      "a": 0,
+      "ee": "Foundation seed isolation: Pearl millet (bajra) = 1000 m (Certified = 200 m); Maize (inbreds/foundation/OPV) = 400 m (Certified = 200 m).",
+      "eh": "आधार बीज पृथक्करण दूरी: बाजरा = 1000 मीटर (प्रमाणित 200 मी.); मक्का = 400 मीटर (प्रमाणित 200 मी.)।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "What is the minimum germination percentage prescribed by IMSCS for Certified Seed of Wheat, Rice, and Cotton, respectively?",
+      "qh": "IMSCS द्वारा गेहूँ, धान और कपास के प्रमाणित बीज हेतु निर्धारित न्यूनतम अंकुरण प्रतिशत क्रमशः कितना है?",
+      "oe": [
+        "90%, 85%, and 75%",
+        "85%, 80%, and 65%",
+        "80%, 75%, and 70%",
+        "75%, 70%, and 60%"
+      ],
+      "oh": [
+        "90%, 85%, और 75%",
+        "85%, 80%, और 65%",
+        "80%, 75%, और 70%",
+        "75%, 70%, और 60%"
+      ],
+      "a": 1,
+      "ee": "IMSCS minimum germination: Wheat = 85%, Rice = 80%, Maize = 90%, Groundnut/Soybean = 70%, Cotton = 65%.",
+      "eh": "IMSCS न्यूनतम अंकुरण मानक: गेहूँ 85%, धान 80%, मक्का 90%, मूँगफली/सोयाबीन 70%, और कपास 65%।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which international organization headquartered in Wallisellen (Zurich), Switzerland sets globally uniform rules for seed sampling, purity, germination, and vigor testing?",
+      "qh": "वालिसेलेन (ज्यूरिख), स्विट्ज़रलैंड में मुख्यालय वाला कौन सा अंतर्राष्ट्रीय संगठन बीज नमूनाकरण, शुद्धता, अंकुरण और ओज परीक्षण हेतु वैश्विक नियम बनाता है?",
+      "oe": [
+        "OECD (Seed Schemes Body)",
+        "UPOV (Plant Variety Union)",
+        "ISTA (Int. Seed Testing Assoc.)",
+        "IPGRI (Germplasm Institute)"
+      ],
+      "oh": [
+        "OECD (आर्थिक सहयोग बीज योजना)",
+        "UPOV (पादप किस्म संरक्षण संघ)",
+        "ISTA (अंतर्राष्ट्रीय बीज परीक्षण संघ)",
+        "IPGRI (जननद्रव्य अनुसंधान संस्थान)"
+      ],
+      "a": 2,
+      "ee": "ISTA (International Seed Testing Association, founded 1924, HQ Zurich) publishes the International Rules for Seed Testing and issues Orange/Blue International Certificates.",
+      "eh": "ISTA (अंतर्राष्ट्रीय बीज परीक्षण संघ, स्थापना 1924, ज्यूरिख) बीज परीक्षण के अंतर्राष्ट्रीय नियम और ऑरेंज/ब्लू प्रमाणपत्र जारी करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the Protection of Plant Varieties and Farmers' Rights (PPV&FR) Act, 2001, the mandatory registration criteria denoted by the acronym 'DUS' stand for:",
+      "qh": "पौधा किस्म और कृषक अधिकार संरक्षण (PPV&FR) अधिनियम, 2001 में पंजीकरण हेतु अनिवार्य 'DUS' मानदंड का पूर्ण रूप क्या है?",
+      "oe": [
+        "Density, Uniformity, and Sensitivity",
+        "Durability, Utility, and Sustainability",
+        "Diversity, Uniqueness, and Sterility",
+        "Distinctness, Uniformity, and Stability"
+      ],
+      "oh": [
+        "घनत्व, समरूपता और संवेदनशीलता",
+        "टिकाऊपन, उपयोगिता और संधारणीयता",
+        "विविधता, अद्वितीयता और बंध्यता",
+        "विशिष्टता, समरूपता और स्थिरता"
+      ],
+      "a": 3,
+      "ee": "Under PPV&FR Act 2001, a new variety must satisfy NDUS: Novelty, Distinctness, Uniformity, and Stability (extant/farmers' varieties need DUS).",
+      "eh": "PPV&FR अधिनियम 2001 के अनुसार नई किस्म हेतु नवीनता, विशिष्टता (Distinctness), समरूपता (Uniformity) और स्थिरता (Stability) अनिवार्य हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Under ISTA seed sampling terminology, the smaller homogeneous sample drawn from the Submitted Sample in the seed testing laboratory for actual purity and germination analysis is the:",
+      "qh": "ISTA बीज नमूनाकरण शब्दावली के अनुसार, बीज परीक्षण प्रयोगशाला में प्रस्तुत नमूने (Submitted Sample) से शुद्धता व अंकुरण विश्लेषण हेतु निकाला गया छोटा नमूना क्या कहलाता है?",
+      "oe": [
+        "Working sample",
+        "Composite sample",
+        "Primary sample",
+        "Check sample"
+      ],
+      "oh": [
+        "कार्यकारी नमूना (Working sample)",
+        "समेकित नमूना (Composite sample)",
+        "प्राथमिक नमूना (Primary sample)",
+        "नियंत्रक नमूना (Check sample)"
+      ],
+      "a": 0,
+      "ee": "Sampling hierarchy: Primary samples (from bags) -> Composite sample (mixed) -> Submitted sample (sent to lab) -> Working sample (analyzed in lab).",
+      "eh": "नमूना क्रम: प्राथमिक नमूना (बोरियों से) -> समेकित नमूना -> प्रस्तुत नमूना (प्रयोगशाला को) -> कार्यकारी नमूना (विश्लेषण हेतु)।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "According to Harrington's Thumb Rules for safe orthodox seed storage, reducing seed moisture content by 1% (within 5–14% range) or storage temperature by 5°C (within 0–50°C) approximately:",
+      "qh": "हैरिंगटन के सुरक्षित ऑर्थोडॉक्स बीज भंडारण नियमों के अनुसार, बीज नमी 1% घटाने (5–14% सीमा में) या तापमान 5°C घटाने (0–50°C में) पर बीज का भंडारण जीवन लगभग:",
+      "oe": [
+        "Halves seed storage life",
+        "Doubles seed storage life",
+        "Triples germination speed",
+        "Eliminates hard seed coat"
+      ],
+      "oh": [
+        "बीज का भंडारण जीवन आधा हो जाता है",
+        "बीज का भंडारण जीवन दोगुना हो जाता है",
+        "अंकुरण की गति तीन गुना बढ़ जाती है",
+        "कठोर बीज आवरण समाप्त हो जाता है"
+      ],
+      "a": 1,
+      "ee": "Harrington's Thumb Rules: Each 1% drop in moisture (5–14%) or 5°C drop in temperature (0–50°C) doubles seed longevity; also, Temp (°F) + RH (%) should be <= 100.",
+      "eh": "हैरिंगटन नियम: नमी में प्रत्येक 1% कमी या तापमान में 5°C कमी से ऑर्थोडॉक्स बीज का जीवनकाल लगभग दोगुना हो जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which pair of crops produces RECALCITRANT seeds that lose viability rapidly if dried below 20–30% moisture or stored at freezing temperatures?",
+      "qh": "निम्नलिखित में से कौन सा फसल युग्म 'रीकैल्सिट्रेंट' (Recalcitrant) बीज उत्पन्न करता है जो 20–30% से कम नमी या हिमीकरण तापमान पर शीघ्र जीवनक्षमता खो देते हैं?",
+      "oe": [
+        "Mustard and Rice",
+        "Wheat and Chickpea",
+        "Mango and Rubber",
+        "Maize and Soybean"
+      ],
+      "oh": [
+        "सरसों और धान",
+        "गेहूँ और चना",
+        "आम और रबर",
+        "मक्का और सोयाबीन"
+      ],
+      "a": 2,
+      "ee": "Recalcitrant (desiccation-sensitive) seeds include mango, rubber, cocoa, jackfruit, litchi, tea, and coconut; cereals, pulses, and oilseeds are orthodox.",
+      "eh": "आम, रबर, कोको, लीची और कटहल के बीज रीकैल्सिट्रेंट (शुष्कन-संवेदनशील) होते हैं, जबकि अनाज, दलहन व तिलहन ऑर्थोडॉक्स बीज होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which seed vigor test exposes seeds to high temperature (40–45°C) and ~100% relative humidity for 2–4 days before germination to predict field storage potential?",
+      "qh": "कौन सा बीज ओज (Vigor) परीक्षण अंकुरण से पूर्व बीजों को 2–4 दिन तक उच्च तापमान (40–45°C) और ~100% आर्द्रता में रखकर भंडारण क्षमता का आकलन करता है?",
+      "oe": [
+        "Electrical conductivity test",
+        "Cold germination test",
+        "Paper-piercing test",
+        "Accelerated Aging test"
+      ],
+      "oh": [
+        "विद्युत चालकता परीक्षण",
+        "शीत अंकुरण परीक्षण",
+        "पेपर-पियर्सिंग परीक्षण",
+        "त्वरित जरावस्था परीक्षण"
+      ],
+      "a": 3,
+      "ee": "Accelerated Aging (AA) simulates rapid natural deterioration under high heat and humidity; high-vigor lots retain high germination whereas low-vigor lots collapse.",
+      "eh": "त्वरित जरावस्था (Accelerated Aging) परीक्षण उच्च ताप व आर्द्रता में बीज के शीघ्र ह्रास का अनुकरण कर उसकी भंडारण व ओज क्षमता आँकता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "What is the validity period of a seed certification tag issued in India from the date of initial testing, and for how long can it be revalidated if it still meets standards?",
+      "qh": "भारत में प्रारंभिक परीक्षण तिथि से बीज प्रमाणीकरण टैग की वैधता अवधि कितनी होती है, और मानक पूर्ण करने पर इसे कितने समय हेतु पुनः वैध किया जा सकता है?",
+      "oe": [
+        "9 months; revalidated for 6 months",
+        "6 months; revalidated for 3 months",
+        "12 months; revalidated for 12 months",
+        "3 months; revalidated for 9 months"
+      ],
+      "oh": [
+        "9 माह; 6 माह हेतु पुनर्वैधीकरण",
+        "6 माह; 3 माह हेतु पुनर्वैधीकरण",
+        "12 माह; 12 माह हेतु पुनर्वैधीकरण",
+        "3 माह; 9 माह हेतु पुनर्वैधीकरण"
+      ],
+      "a": 0,
+      "ee": "Under Indian seed certification standards, a seed lot is valid for 9 months from the date of test, and can be revalidated for further 6-month periods if it passes re-testing.",
+      "eh": "भारत में बीज प्रमाणीकरण टैग परीक्षण तिथि से 9 माह तक वैध रहता है और पुनः परीक्षण में सफल होने पर 6 माह के लिए पुनर्वैध किया जा सकता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In the Electrical Conductivity (EC) test for seed vigor in legumes (like pea and soybean), a HIGH conductivity reading of seed-steep water indicates:",
+      "qh": "मटर और सोयाबीन जैसी दलहनी फसलों में बीज ओज के विद्युत चालकता (EC) परीक्षण में बीज-भिगोए जल की उच्च चालकता क्या दर्शाती है?",
+      "oe": [
+        "Intact cell membranes and high vigor",
+        "Damaged cell membranes and low vigor",
+        "Complete absence of seed dormancy",
+        "High oil content in the cotyledons"
+      ],
+      "oh": [
+        "सुरक्षित कोशिका झिल्ली व उच्च ओज",
+        "क्षतिग्रस्त कोशिका झिल्ली व निम्न ओज",
+        "बीज सुषुप्तावस्था का पूर्ण अभाव",
+        "बीजपत्रों में उच्च तेल की मात्रा"
+      ],
+      "a": 1,
+      "ee": "Deteriorated seeds have leaky plasma membranes that release electrolytes (K+, amino acids, sugars) into steep water, raising electrical conductivity (low vigor).",
+      "eh": "निम्न ओज वाले क्षतिग्रस्त बीजों की कोशिका झिल्ली से आयन व शर्करा जल में रिस जाते हैं, जिससे विद्युत चालकता बढ़ जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "When was the National Seeds Corporation (NSC) established by the Government of India to promote production and distribution of quality foundation and certified seeds?",
+      "qh": "भारत सरकार द्वारा गुणवत्तापूर्ण आधार एवं प्रमाणित बीजों के उत्पादन व वितरण को बढ़ावा देने हेतु राष्ट्रीय बीज निगम (NSC) की स्थापना कब की गई थी?",
+      "oe": [
+        "1969",
+        "1966",
+        "1963",
+        "1976"
+      ],
+      "oh": [
+        "1969",
+        "1966",
+        "1963",
+        "1976"
+      ],
+      "a": 2,
+      "ee": "National Seeds Corporation (NSC) was established in 1963 under the Ministry of Agriculture; Seeds Act was passed in 1966 and enforced in 1969.",
+      "eh": "राष्ट्रीय बीज निगम (NSC) की स्थापना 1963 में हुई थी; बीज अधिनियम 1966 में पारित और 1969 में लागू हुआ।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "During seed dormancy breaking, which treatment is specifically applied to overcome PHYSIOLOGICAL dormancy in temperate fruit and forest seeds by moist chilling at 0–5°C?",
+      "qh": "शीतोष्ण फल और वन बीजों की कार्यिकीय सुषुप्तावस्था (Physiological dormancy) तोड़ने हेतु 0–5°C पर नम शीतलन की विशेष प्रक्रिया क्या कहलाती है?",
+      "oe": [
+        "Pelleting",
+        "Scarification",
+        "Vernalization",
+        "Stratification"
+      ],
+      "oh": [
+        "पेलेटिंग (Pelleting)",
+        "खुरचन (Scarification)",
+        "वसंतीकरण (Vernalization)",
+        "स्तरीकरण (Stratification)"
+      ],
+      "a": 3,
+      "ee": "Cold stratification (moist chilling at 0–5°C) degrades ABA and increases GA to break physiological embryo dormancy; scarification abrades hard impermeable seed coats.",
+      "eh": "शीत स्तरीकरण (0–5°C पर नम शीतलन) कार्यिकीय सुषुप्तावस्था तोड़ता है, जबकि खुरचन (Scarification) कठोर बीजावरण को तोड़ती है।"
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "slug": "day09_test1",
+  "title": "Day 9 · Test 9A: N17 Backcross, Mutation & Polyploidy Breeding",
+  "day": 9,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N17",
+  "duration_seconds": 1200,
+  "contents_summary": "N17 Backcross, Mutation & Polyploidy Breeding (20 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In Backcross breeding, after 5 backcrosses (BC5) to the recurrent parent without phenotypic selection for background traits, what percentage of the recurrent parent genome is theoretically recovered?",
+      "qh": "प्रतीप संकरण (Backcross) प्रजनन में आवर्ती जनक के साथ 5 प्रतीप संकरणों (BC5) के बाद आवर्ती जनक के जीनोम का सैद्धांतिक रूप से कितना प्रतिशत पुनः प्राप्त होता है?",
+      "oe": [
+        "98.44 percent",
+        "96.88 percent",
+        "93.75 percent",
+        "99.22 percent"
+      ],
+      "oh": [
+        "98.44 प्रतिशत",
+        "96.88 प्रतिशत",
+        "93.75 प्रतिशत",
+        "99.22 प्रतिशत"
+      ],
+      "a": 0,
+      "ee": "Recurrent parent genome recovery after n backcrosses = [1 - (1/2)^(n+1)] × 100. For BC5 (n=5): [1 - 1/64] × 100 = 63/64 × 100 = 98.44%.",
+      "eh": "n प्रतीप संकरणों के बाद आवर्ती जनक का अंश = [1 - (1/2)^(n+1)] × 100। BC5 (n=5) हेतु: (63/64) × 100 = 98.44%।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "When transferring a RECESSIVE disease-resistance gene (rr) via backcross breeding, why is a selfing generation required after every backcross (or every two backcrosses)?",
+      "qh": "प्रतीप संकरण द्वारा अप्रभावी रोग-प्रतिरोधी जीन (rr) के स्थानांतरण में प्रत्येक प्रतीप संकरण (या हर दो संकरण) के बाद स्व-परागण पीढ़ी क्यों आवश्यक होती है?",
+      "oe": [
+        "Recurrent parent lacks dominant R alleles",
+        "Heterozygote Rr plants cannot be identified",
+        "Donor parent becomes male sterile in BC1",
+        "Recessive alleles mutate back to dominant"
+      ],
+      "oh": [
+        "आवर्ती जनक में प्रभावी R एलील नहीं होते",
+        "विषमयुग्मजी Rr पौधों की दृश्य पहचान नहीं होती",
+        "दाता जनक BC1 में नर-बंध्य हो जाता है",
+        "अप्रभावी एलील पुनः प्रभावी में बदल जाते हैं"
+      ],
+      "a": 1,
+      "ee": "Crossing Rr × RR yields 50% RR and 50% Rr—both phenotypically susceptible. Selfing BC progeny segregates 1/4 rr resistant plants, allowing identification of Rr carriers.",
+      "eh": "Rr × RR से बने RR और Rr दोनों रोगग्राही दिखते हैं; स्व-परागण से अप्रभावी प्रतिरोधी (rr) पौधे प्रकट होते हैं जिससे वाहक की पहचान होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "A major breeding drawback of transferring a gene from a wild donor via conventional backcrossing, where undesirable donor genes stay tightly linked to the target gene, is called:",
+      "qh": "पारंपरिक प्रतीप संकरण द्वारा जंगली दाता से जीन स्थानांतरण में लक्ष्य जीन के साथ अवांछित दाता जीनों का सहलग्न बने रहना क्या कहलाता है?",
+      "oe": [
+        "Pleiotropic shift",
+        "Genetic drift",
+        "Linkage drag",
+        "Founder effect"
+      ],
+      "oh": [
+        "बहुप्रभावी परिवर्तन",
+        "आनुवंशिक विचलन",
+        "सहलग्नता कर्षण",
+        "संस्थापक प्रभाव"
+      ],
+      "a": 2,
+      "ee": "Linkage drag refers to tightly linked deleterious chromosomal segments from the donor parent co-inherited with the target gene; marker-assisted background selection minimizes it.",
+      "eh": "सहलग्नता कर्षण (Linkage drag) में लक्ष्य जीन के निकट स्थित दाता के अवांछित जीन साथ चले आते हैं; मार्कर-सहायता चयन इसे कम करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In mutation breeding of self-pollinated crops, why are recessive macromutations NOT selected in the M1 generation but first screened in the M2 generation?",
+      "qh": "स्व-परागित फसलों के उत्परिवर्तन प्रजनन में अप्रभावी वृहत्-उत्परिवर्तनों का चयन M1 पीढ़ी में न करके सर्वप्रथम M2 पीढ़ी में क्यों किया जाता है?",
+      "oe": [
+        "Chromosomes double automatically in M2",
+        "Mutagens remain inactive until M2 germination",
+        "M1 plants fail to produce viable pollen",
+        "M1 mutations occur in heterozygous chimeric state"
+      ],
+      "oh": [
+        "M2 में गुणसूत्र स्वतः दोगुने हो जाते हैं",
+        "उत्परिवर्तक M2 अंकुरण तक निष्क्रिय रहते हैं",
+        "M1 पौधे जीवित परागकण नहीं बनाते हैं",
+        "M1 में उत्परिवर्तन विषमयुग्मजी काइमेरिक होते हैं"
+      ],
+      "a": 3,
+      "ee": "Induced mutations almost always affect only one allele (AA -> Aa) and one sector (chimera) in M1; selfing M1 yields homozygous recessive (aa) mutants phenotypically visible in M2.",
+      "eh": "प्रेरित उत्परिवर्तन M1 में विषमयुग्मजी (Aa) व काइमेरिक अवस्था में होते हैं; M1 के स्व-परागण से M2 में समयुग्मजी अप्रभावी (aa) उत्परिवर्ती प्रकट होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which radioisotope is the standard source of gamma rays used in India's Gamma Gardens (such as at IARI, New Delhi and BARC, Trombay) for crop mutation breeding?",
+      "qh": "भारत के गामा उद्यानों (जैसे IARI, नई दिल्ली व BARC, ट्रॉम्बे) में फसल उत्परिवर्तन प्रजनन हेतु गामा किरणों का मानक स्रोत कौन सा रेडियोसमस्थानिक है?",
+      "oe": [
+        "Cobalt-60 (60Co)",
+        "Carbon-14 (14C)",
+        "Phosphorus-32 (32P)",
+        "Nitrogen-15 (15N)"
+      ],
+      "oh": [
+        "कोबाल्ट-60 (60Co)",
+        "कार्बन-14 (14C)",
+        "फॉस्फोरस-32 (32P)",
+        "नाइट्रोजन-15 (15N)"
+      ],
+      "a": 0,
+      "ee": "Cobalt-60 (60Co) and Cesium-137 (137Cs) are primary ionizing gamma-ray sources used for seed and plant irradiation in mutation breeding.",
+      "eh": "कोबाल्ट-60 (60Co) तथा सीज़ियम-137 (137Cs) उत्परिवर्तन प्रजनन में प्रयुक्त प्रमुख आयनीकरण गामा किरण स्रोत हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The famous amber-grained Indian wheat mutant 'Sharbati Sonora' was developed at IARI by Dr. M.S. Swaminathan through gamma-ray irradiation of which red-grained variety?",
+      "qh": "प्रसिद्ध शरबती (एम्बर) दाने वाली भारतीय गेहूँ उत्परिवर्ती किस्म 'शरबती सोनोरा' डॉ. एम.एस. स्वामीनाथन द्वारा किस लाल दाने वाली किस्म के गामा विकिरण से विकसित की गई थी?",
+      "oe": [
+        "Lerma Rojo 64A",
+        "Sonora 64",
+        "Kalyan Sona",
+        "HD 2329"
+      ],
+      "oh": [
+        "लर्मा रोजो 64A",
+        "सोनोरा 64",
+        "कल्याण सोना",
+        "एचडी 2329"
+      ],
+      "a": 1,
+      "ee": "Sharbati Sonora was induced from red-grained Mexican wheat Sonora 64 using gamma rays, improving grain color and chapati-making quality.",
+      "eh": "शरबती सोनोरा को मैक्सिकन लाल दाने वाली किस्म सोनोरा 64 पर गामा किरणों के उपचार द्वारा विकसित किया गया था।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In mutation breeding dose standardization, the mutagen dose that kills 50% of treated seeds or seedlings (used as the optimum starting benchmark) is termed:",
+      "qh": "उत्परिवर्तन प्रजनन में खुराक मानकीकरण के दौरान वह उत्परिवर्तक मात्रा जो उपचारित बीजों या पौधों के 50% भाग को नष्ट कर दे, क्या कहलाती है?",
+      "oe": [
+        "MIC50 dose",
+        "GR90 dose",
+        "LD50 dose",
+        "ED10 dose"
+      ],
+      "oh": [
+        "MIC50 खुराक",
+        "GR90 खुराक",
+        "LD50 खुराक",
+        "ED10 खुराक"
+      ],
+      "a": 2,
+      "ee": "LD50 (Lethal Dose 50%) balances maximum mutation frequency against acceptable survival and fertility in M1 plants.",
+      "eh": "LD50 (घातक खुराक 50%) अधिकतम उत्परिवर्तन आवृत्ति और M1 पौधों की उत्तरजीविता के बीच सर्वोत्तम संतुलन प्रदान करती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which chemical mutagen is classified as a base analogue that pairs ambiguously during DNA replication to induce transition mutations?",
+      "qh": "कौन सा रासायनिक उत्परिवर्तक क्षार समरूप (Base analogue) की श्रेणी में आता है जो डीएनए प्रतिकृति के समय युग्मन त्रुटि द्वारा ट्रांज़िशन उत्परिवर्तन करता है?",
+      "oe": [
+        "Ethyl methane sulphonate",
+        "Sodium azide",
+        "Acridine orange",
+        "5-Bromouracil"
+      ],
+      "oh": [
+        "एथिल मीथेन सल्फोनेट",
+        "सोडियम एज़ाइड",
+        "एक्रिडीन ऑरेंज",
+        "5-ब्रोमोयूरेसिल"
+      ],
+      "a": 3,
+      "ee": "5-Bromouracil (5-BU, thymine analogue) and 2-Aminopurine (adenine analogue) are base analogues; EMS is an alkylating agent; acridine dyes cause frameshifts.",
+      "eh": "5-ब्रोमोयूरेसिल (थाइमीन समरूप) एक क्षार समरूप है; EMS एल्काइलेटिंग कारक और एक्रिडीन रंजक फ्रेमशिफ्ट उत्परिवर्तक हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Colchicine, extracted from the corms and seeds of Colchicum autumnale, induces polyploidy in dividing plant cells specifically by:",
+      "qh": "कोल्चिकम ऑटमनेल के घनकंद व बीजों से प्राप्त कोल्चिसिन विभाजित होती पादप कोशिकाओं में बहुगुणिता किस क्रियाविधि से प्रेरित करता है?",
+      "oe": [
+        "Inhibiting mitotic spindle microtubule formation",
+        "Breaking double-stranded DNA sugar backbones",
+        "Blocking S-phase chromatin replication enzymes",
+        "Fusing two haploid gametes prematurely"
+      ],
+      "oh": [
+        "समसूत्री तर्कु सूक्ष्मनलिकाओं के निर्माण को रोककर",
+        "द्वि-रज्जुक डीएनए शर्करा शृंखला को तोड़कर",
+        "S-अवस्था क्रोमैटिन प्रतिकृति एंजाइम रोककर",
+        "दो अगुणित युग्मकों का असमय संलयन कर"
+      ],
+      "a": 0,
+      "ee": "Colchicine binds tubulin dimers, preventing spindle fiber assembly at metaphase; replicated sister chromatids separate but fail to move to poles, doubling chromosome number.",
+      "eh": "कोल्चिसिन ट्यूबुलिन से जुड़कर मध्यावस्था में तर्कु तंतुओं का निर्माण रोकता है, जिससे गुणसूत्र विभाजित होकर भी ध्रुवों पर नहीं जाते और संख्या दोगुनी हो जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the Triangle of U (Nagaharu U, 1935), the allotetraploid Indian mustard (Brassica juncea, 2n = 36, AABB) originated from natural hybridization between:",
+      "qh": "यू के त्रिभुज (नागाहारू यू, 1935) के अनुसार, पर-चतुर्गुणित भारतीय सरसों (Brassica juncea, 2n = 36, AABB) का उद्भव किन दो द्विगुणित प्रजातियों के संकरण से हुआ?",
+      "oe": [
+        "Brassica rapa × Brassica oleracea",
+        "Brassica rapa × Brassica nigra",
+        "Brassica nigra × Brassica oleracea",
+        "Brassica carinata × Brassica napus"
+      ],
+      "oh": [
+        "ब्रैसिका रापा × ब्रैसिका ओलेरेसिया",
+        "ब्रैसिका रापा × ब्रैसिका नाइग्रा",
+        "ब्रैसिका नाइग्रा × ब्रैसिका ओलेरेसिया",
+        "ब्रैसिका कैरिनेटा × ब्रैसिका नैपस"
+      ],
+      "a": 1,
+      "ee": "U's triangle amphidiploids: B. juncea (AABB, 36) = B. rapa (AA, 20) × B. nigra (BB, 16); B. napus (AACC, 38) = AA × CC; B. carinata (BBCC, 34) = BB × CC.",
+      "eh": "यू का त्रिभुज: B. juncea (AABB) = B. rapa (AA) × B. nigra (BB); B. napus (AACC) = AA × CC; B. carinata (BBCC) = BB × CC।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Hexaploid Triticale (2n = 6x = 42, AABBRR), which is agronomically superior to octoploid Triticale, is synthesized by crossing:",
+      "qh": "षट्गुणित ट्रिटिकेल (2n = 6x = 42, AABBRR), जो अष्टगुणित ट्रिटिकेल से कृषि-दृष्टि से श्रेष्ठ है, किस संकरण से तैयार किया जाता है?",
+      "oe": [
+        "Einkorn wheat × Rye",
+        "Bread wheat × Rye",
+        "Durum wheat × Rye",
+        "Durum wheat × Barley"
+      ],
+      "oh": [
+        "आइनकॉर्न गेहूँ × राई",
+        "रोटी गेहूँ × राई",
+        "ड्यूरम गेहूँ × राई",
+        "ड्यूरम गेहूँ × जौ"
+      ],
+      "a": 2,
+      "ee": "Hexaploid Triticale (AABBRR) = Tetraploid durum wheat (T. durum, AABB) × Diploid rye (Secale cereale, RR), followed by chromosome doubling; Bread wheat × Rye gives octoploid (AABBDDRR).",
+      "eh": "षट्गुणित ट्रिटिकेल = चतुर्गुणित ड्यूरम गेहूँ (AABB) × द्विगुणित राई (RR) का एम्फीडिप्लॉइड है; रोटी गेहूँ × राई से अष्टगुणित बनता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Why is autopolyploidy (such as autotetraploidy, 4x) commercially far more successful in forage crops (berseem) and root/tuber crops than in seed-harvested cereal crops?",
+      "qh": "स्व-बहुगुणिता (जैसे स्व-चतुर्गुणिता, 4x) चारा फसलों (बरसीम) और कंद फसलों में अनाज फसलों की तुलना में व्यावसायिक रूप से अधिक सफल क्यों है?",
+      "oe": [
+        "Forage crops lack meiotic division",
+        "Autotetraploids fail to produce leaves",
+        "Seed crops cannot absorb colchicine",
+        "Multivalent pairing reduces seed fertility"
+      ],
+      "oh": [
+        "चारा फसलों में अर्धसूत्री विभाजन नहीं होता",
+        "स्व-चतुर्गुणितों में पत्तियाँ नहीं बनती हैं",
+        "अनाज फसलें कोल्चिसिन अवशोषित नहीं करतीं",
+        "बहुसंयोजक युग्मन से बीज उर्वरता घटती है"
+      ],
+      "a": 3,
+      "ee": "Autotetraploids show larger vegetative organs (gigas effect, e.g., Pusa Giant berseem) but irregular quadrivalent/trivalent meiotic pairing lowers pollen viability and seed set.",
+      "eh": "स्व-चतुर्गुणितों में कायिक वृद्धि अधिक (गीगास प्रभाव, जैसे पूसा जायंट बरसीम) होती है, किंतु अनियमित अर्धसूत्री युग्मन से बीज उर्वरता घट जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In Karpechenko's (1927) classic allopolyploid Raphanobrassica (Radish × Cabbage, 2n = 36), why did the amphidiploid fail commercially despite restored fertility?",
+      "qh": "कार्पेचेंको (1927) के प्रसिद्ध पर-बहुगुणित रैफेनोब्रैसिका (मूली × पत्तागोभी, 2n = 36) में उर्वरता बहाल होने के बावजूद यह व्यावसायिक रूप से असफल क्यों रहा?",
+      "oe": [
+        "It combined radish tops with cabbage roots",
+        "It remained completely sterile in F2",
+        "It required vernalization for ten years",
+        "It lost all chlorophyll in leaves"
+      ],
+      "oh": [
+        "इसमें मूली की पत्तियाँ और पत्तागोभी की जड़ थी",
+        "यह F2 पीढ़ी में पूर्णतः बंध्य बना रहा",
+        "इसमें दस वर्ष तक वसंतीकरण की आवश्यकता थी",
+        "इसकी पत्तियों का संपूर्ण क्लोरोफिल नष्ट हुआ"
+      ],
+      "a": 0,
+      "ee": "Instead of the desired cabbage head and radish taproot, Raphanobrassica inherited inedible radish foliage and fibrous cabbage roots.",
+      "eh": "वांछित पत्तागोभी के शीर्ष और मूली की जड़ के बजाय इसमें मूली की पत्तियाँ और पत्तागोभी की रेशेदार जड़ विकसित हुई।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Why is 'bridge crossing' (using an intermediate species) employed in interspecific gene transfer programs such as wheat and tobacco?",
+      "qh": "गेहूँ और तंबाकू जैसे अंतर्जातीय जीन स्थानांतरण कार्यक्रमों में 'ब्रिज क्रॉसिंग' (मध्यवर्ती प्रजाति का उपयोग) क्यों अपनाया जाता है?",
+      "oe": [
+        "Bridge species eliminates need for meiosis",
+        "Direct cross between two species fails",
+        "Direct hybrids always yield 100% seed",
+        "Bridge species doubles protein content"
+      ],
+      "oh": [
+        "मध्यवर्ती प्रजाति अर्धसूत्री विभाजन रोकती है",
+        "दोनों प्रजातियों का सीधा संकरण असफल होता है",
+        "सीधे संकर सदैव शत-प्रतिशत बीज देते हैं",
+        "मध्यवर्ती प्रजाति प्रोटीन की मात्रा दोगुनी करती है"
+      ],
+      "a": 1,
+      "ee": "When species A cannot cross directly with species C due to ploidy/incompatibility barriers, a compatible intermediate species B bridges gene transfer (A × B -> AB × C).",
+      "eh": "जब प्रजाति A और C में सीधा संकरण असंभव हो, तो दोनों से संगत मध्यवर्ती प्रजाति B के माध्यम से जीन स्थानांतरित किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The pioneering Indian rice mutant variety 'Jagannath' (derived from T141) and pulses mutant 'TAU-1' (blackgram) are landmark achievements of:",
+      "qh": "प्रमुख भारतीय धान उत्परिवर्ती किस्म 'जगन्नाथ' (T141 से विकसित) और उड़द उत्परिवर्ती 'TAU-1' किस प्रजनन दृष्टिकोण की ऐतिहासिक उपलब्धियाँ हैं?",
+      "oe": [
+        "Triploid seedless breeding",
+        "Reciprocal recurrent selection",
+        "Induced mutation breeding",
+        "Three-line CGMS hybridization"
+      ],
+      "oh": [
+        "त्रिगुणित बीज-रहित प्रजनन",
+        "व्युत्क्रम आवर्ती चयन",
+        "प्रेरित उत्परिवर्तन प्रजनन",
+        "तीन-वंश CGMS संकरण"
+      ],
+      "a": 2,
+      "ee": "Jagannath (semi-dwarf rice mutant from tall T141 via X-rays) and TAU-1 (BARC blackgram mutant) are iconic Indian induced-mutation varieties.",
+      "eh": "जगन्नाथ (X-किरणों से T141 का अर्ध-बौना धान उत्परिवर्ती) और TAU-1 (BARC उड़द उत्परिवर्ती) प्रेरित उत्परिवर्तन प्रजनन की प्रमुख उपलब्धियाँ हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In vegetatively propagated crops (like sugarcane, potato, or ornamentals), how is chimera dissolution achieved after mutagenic treatment of buds?",
+      "qh": "कायिक प्रवर्धित फसलों (जैसे गन्ना, आलू या सजावटी पौधे) में कलियों के उत्परिवर्तक उपचार के बाद काइमेरा (Chimera) पृथक्करण कैसे किया जाता है?",
+      "oe": [
+        "Treating mature tubers with gibberellin",
+        "Self-pollinating flowers for six cycles",
+        "Crossing treated plants with wild diploids",
+        "Repeated vegetative cutting back to vM3"
+      ],
+      "oh": [
+        "परिपक्व कंदों के जिबरेलिन उपचार द्वारा",
+        "छह चक्रों तक पुष्पों के स्व-परागण द्वारा",
+        "उपचारित पौधों का जंगली द्विगुणित से संकरण",
+        "vM3 तक बार-बार कायिक कटाई-प्रवर्धन द्वारा"
+      ],
+      "a": 3,
+      "ee": "In clonal crops, irradiated buds form mericlinal/sectorial chimeras; serial vegetative propagation (vM1 -> vM2 -> vM3) isolates solid homohistont mutant shoots.",
+      "eh": "क्लोनल फसलों में vM1 से vM3 तक क्रमिक कायिक प्रवर्धन और कटाई द्वारा काइमेरा से शुद्ध उत्परिवर्ती प्ररोह पृथक किए जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In bread wheat (Triticum aestivum, 2n = 42, AABBDD), the Ph1 gene located on chromosome 5BL is crucial for disomic inheritance because it:",
+      "qh": "रोटी गेहूँ (Triticum aestivum, 2n = 42, AABBDD) में गुणसूत्र 5BL पर स्थित Ph1 जीन द्विसूत्री वंशागति हेतु अत्यंत महत्वपूर्ण है क्योंकि यह:",
+      "oe": [
+        "Prevents homoeologous chromosome pairing",
+        "Promotes trivalent formation in meiosis",
+        "Induces spontaneous chromosome doubling",
+        "Blocks homologous bivalent synapsis"
+      ],
+      "oh": [
+        "समरूपीय गुणसूत्र युग्मन को रोकता है",
+        "अर्धसूत्री विभाजन में त्रिसंयोजक बनाता है",
+        "स्वतः गुणसूत्र द्विगुणन प्रेरित करता है",
+        "समजात द्विसंयोजक युग्मन को रोकता है"
+      ],
+      "a": 0,
+      "ee": "Ph1 (Pairing homoeologous 1 on 5BL) suppresses pairing between related A, B, and D chromosomes so bread wheat forms 21 regular bivalents like a diploid.",
+      "eh": "Ph1 जीन (5BL) A, B और D जीनोम के समरूपीय गुणसूत्रों का युग्मन रोककर 21 नियमित द्विसंयोजक (द्विगुणित समान व्यवहार) सुनिश्चित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which of the following is NOT an essential prerequisite for successfully applying the Backcross breeding method?",
+      "qh": "प्रतीप संकरण (Backcross) प्रजनन विधि के सफल अनुप्रयोग हेतु निम्नलिखित में से कौन सी शर्त अनिवार्य नहीं है?",
+      "oe": [
+        "Satisfactory recurrent parent must exist",
+        "Donor parent must have high grain yield",
+        "Target trait must have high heritability",
+        "Target trait must be retained across cycles"
+      ],
+      "oh": [
+        "संतोषजनक आवर्ती जनक उपलब्ध होना चाहिए",
+        "दाता जनक की दाना उपज उच्च होनी चाहिए",
+        "लक्ष्य लक्षण का वंशागतित्व उच्च होना चाहिए",
+        "लक्ष्य लक्षण सभी चक्रों में बना रहना चाहिए"
+      ],
+      "a": 1,
+      "ee": "The donor parent need NOT be high-yielding or agronomically superior (it can even be a wild relative), because its background genome is eliminated over 5–6 backcrosses.",
+      "eh": "दाता जनक का अधिक उपज वाला होना आवश्यक नहीं है (वह जंगली प्रजाति भी हो सकता है), क्योंकि उसका शेष जीनोम प्रतीप संकरणों में हट जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "What is the primary distinction between a 'Segmental Allopolyploid' and a 'Genomic (True) Allopolyploid'?",
+      "qh": "'खंडीय पर-बहुगुणित' (Segmental Allopolyploid) और 'जीनोमी (सत्य) पर-बहुगुणित' के बीच मुख्य अंतर क्या है?",
+      "oe": [
+        "True allopolyploids form only quadrivalents",
+        "Segmental genomes have zero homology",
+        "Segmental genomes share partial homology",
+        "True allopolyploids are always sterile"
+      ],
+      "oh": [
+        "सत्य पर-बहुगुणित केवल चतुर्संयोजक बनाते हैं",
+        "खंडीय जीनोम में शून्य समजातता होती है",
+        "खंडीय जीनोम में आंशिक समजातता होती है",
+        "सत्य पर-बहुगुणित सदैव बंध्य होते हैं"
+      ],
+      "a": 2,
+      "ee": "Segmental allopolyploids combine partially homologous genomes (forming some multivalents), whereas genomic/true allopolyploids combine completely distinct genomes forming bivalents.",
+      "eh": "खंडीय पर-बहुगुणित के जीनोम में आंशिक समजातता होती है, जबकि सत्य पर-बहुगुणित के जीनोम पूर्णतः भिन्न होकर नियमित द्विसंयोजक बनाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which breeding technique combines two separate backcross-improved versions of the same recurrent parent (each carrying a different target gene) into a single cultivar?",
+      "qh": "कौन सी प्रजनन तकनीक एक ही आवर्ती जनक के दो अलग-अलग प्रतीप-संकरित रूपांतरों (प्रत्येक में भिन्न लक्ष्य जीन) को एक ही किस्म में समाहित करती है?",
+      "oe": [
+        "Grid mass selection",
+        "Stepwise backcrossing",
+        "Composite crossing",
+        "Convergent improvement"
+      ],
+      "oh": [
+        "ग्रिड समूह चयन विधि",
+        "क्रमबद्ध प्रतीप संकरण",
+        "कम्पोजिट संकरण विधि",
+        "अभिसारी सुधार विधि"
+      ],
+      "a": 3,
+      "ee": "Convergent improvement (or simultaneous backcrossing followed by intercrossing the two improved lines) pyramids multiple traits into the same recurrent parent background.",
+      "eh": "अभिसारी सुधार या समानांतर प्रतीप संकरण में एक ही आवर्ती जनक में अलग-अलग स्थानांतरित जीनों को अंततः संकरण द्वारा एक किस्म में जोड़ा जाता है।"
+    }
+  ]
+}

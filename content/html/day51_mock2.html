@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>CUET PG SCQP01 Full-Length Mock #2 (75 Qs | 90 Min) | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "CUET PG SCQP01 Full-Length Mock #2 (75 Qs | 90 Min)", "nA": 75, "nB": 0, "dur": 5400, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "In wheat cultivation, the Crown Root Initiation (CRI) stage occurs around 20-25 days after sowing and is the single most critical irrigation stage because:", "qh": "गेहूँ की खेती में बुवाई के 20-25 दिन बाद आने वाली ताज जड़ निकलने की अवस्था (CRI) सिंचाई हेतु सर्वाधिक क्रांतिक क्यों मानी जाती है?", "oe": ["Permanent crown roots and tillers originate", "Seminal roots elongate to deepest subsoil", "Anthesis and pollen shedding commence", "Grain starch deposition reaches maximum"], "oh": ["स्थायी ताज जड़ें और कल्ले यहीं से निकलते हैं", "भ्रूणीय जड़ें गहरी अधोमृदा में फैलती हैं", "पुष्पन और परागकण विमोचन प्रारंभ होता है", "दाने में स्टार्च संचयन अधिकतम होता है"], "a": 0, "ee": "At CRI (21 DAS), permanent adventitious crown roots develop from the crown node just below the soil surface, supporting subsequent tillering and nutrient uptake.", "eh": "CRI अवस्था पर स्थायी ताज जड़ें और कल्ले विकसित होते हैं; इस समय नमी की कमी से कल्लों की संख्या और उपज में भारी गिरावट आती है।"}, {"s": "A", "qe": "Which crop-weed association is a classic example of 'mimicry weed' due to close morphological similarity at the seedling stage in transplanted rice?", "qh": "रोपित धान की पौध अवस्था में निकट आकारिकी समानता के कारण कौन सा खरपतवार 'अनुकारी खरपतवार' (Mimicry weed) का उत्कृष्ट उदाहरण है?", "oe": ["Cyperus rotundus sedge", "Echinochloa crus-galli", "Cynodon dactylon grass", "Parthenium hysterophorus"], "oh": ["साइपेरस रोटंडस", "इकाइनोक्लोआ क्रस-गैली", "साइनोडॉन डैक्टाइलोन", "पार्थेनियम हिस्टेरोफोरस"], "a": 1, "ee": "Barnyard grass (Echinochloa crus-galli) closely resembles rice seedlings in morphology, making manual hand weeding difficult (analogous to Phalaris minor in wheat).", "eh": "साँवा घास (Echinochloa crus-galli) पौध अवस्था में धान जैसी दिखती है, जिससे निराई कठिन होती है; गेहूँ में मंडूसी इसका उदाहरण है।"}, {"s": "A", "qe": "The cropping intensity of a 2-hectare farm where rice is grown on 2 ha in Kharif, wheat on 2 ha in Rabi, and greengram on 1 ha in Zaid is:", "qh": "2 हेक्टेयर के खेत में खरीफ में 2 हे. धान, रबी में 2 हे. गेहूँ और जायद में 1 हे. मूँग उगाने पर फसल सघनता (Cropping intensity) कितनी होगी?", "oe": ["300%", "200%", "250%", "150%"], "oh": ["300%", "200%", "250%", "150%"], "a": 2, "ee": "Cropping Intensity = (Gross Cropped Area / Net Cultivated Area) x 100 = [(2 + 2 + 1) / 2] x 100 = 250%.", "eh": "फसल सघनता = (सकल बोया क्षेत्र / शुद्ध बोया क्षेत्र) × 100 = (5 / 2) × 100 = 250%।"}, {"s": "A", "qe": "In direct-seeded upland rice, iron chlorosis frequently appears on young emerging leaves primarily because aerobic soil conditions:", "qh": "सीधी बुवाई वाले असिंचित धान में नई पत्तियों पर लौह क्लोरोसिस प्रायः क्यों दिखाई देता है?", "oe": ["Cause rapid iron leaching to subsoil", "Convert iron into toxic ferrous form", "Increase soil pH below 4.5 strongly", "Maintain iron in insoluble ferric form"], "oh": ["लौह का अधोमृदा में तीव्र निक्षालन करते हैं", "लौह को विषाक्त फेरस रूप में बदलते हैं", "मृदा pH को 4.5 से नीचे गिरा देते हैं", "लौह को अघुलनशील फेरिक रूप में रखते हैं"], "a": 3, "ee": "Under oxidized aerobic conditions, iron stays as insoluble Fe3+ (ferric) rather than plant-available Fe2+ (ferrous), inducing interveinal chlorosis in young leaves.", "eh": "वायवीय ऑक्सीकृत मृदा में लौह अघुलनशील Fe3+ (फेरिक) रूप में रहता है, जिससे पौधों को उपलब्ध Fe2+ नहीं मिलता और नई पत्तियाँ पीली पड़ती हैं।"}, {"s": "A", "qe": "Which irrigation method achieves the highest water application efficiency (90-95%) and is best suited for wide-spaced orchards and saline water?", "qh": "कौन सी सिंचाई विधि सर्वाधिक जल अनुप्रयोग दक्षता (90-95%) देती है और चौड़ी दूरी वाले बागों व लवणीय जल के लिए सर्वाधिक उपयुक्त है?", "oe": ["Drip irrigation", "Sprinkler irrigation", "Check basin method", "Border strip method"], "oh": ["टपक सिंचाई (ड्रिप)", "फव्वारा सिंचाई (स्प्रिंकलर)", "क्यारी (चेक बेसिन) विधि", "पट्टी (बॉर्डर स्ट्रिप) विधि"], "a": 0, "ee": "Drip irrigation delivers water directly to the root zone at low pressure, minimizing evaporation/runoff and pushing salts to the periphery of the wetting front.", "eh": "टपक सिंचाई सीधे जड़ क्षेत्र में जल पहुँचाकर 90-95% दक्षता देती है और लवणों को गीले क्षेत्र की परिधि पर धकेल देती है।"}, {"s": "A", "qe": "In chickpea (Cicer arietinum) cultivation, 'nipping' of terminal shoots at 30-40 days after sowing is practiced to:", "qh": "चना (Cicer arietinum) की खेती में बुवाई के 30-40 दिन बाद शीर्ष शाखाओं की 'निपिंग' (खुंटाई) किस उद्देश्य से की जाती है?", "oe": ["Suppress flowering during winter frost", "Encourage lateral branching and pod set", "Prevent wilt infection in main stem", "Reduce plant canopy moisture retention"], "oh": ["शीत पाले के दौरान पुष्पन रोकने हेतु", "पार्श्व शाखाएँ और फली संख्या बढ़ाने हेतु", "मुख्य तने में उकठा संक्रमण रोकने हेतु", "पौध छत्र में नमी संचयन घटाने हेतु"], "a": 1, "ee": "Nipping breaks apical dominance in chickpea, stimulating profuse secondary and tertiary branching, more flowers, and higher pod yield.", "eh": "चने में निपिंग शीर्ष प्रभाविता तोड़कर अधिक पार्श्व शाखाएँ, फूल और फलियाँ विकसित करने में सहायक होती है।"}, {"s": "A", "qe": "Which biofertilizer is a free-living aerobic nitrogen-fixing bacterium recommended specifically for non-leguminous cereals like wheat, maize, and sorghum?", "qh": "कौन सा जैव-उर्वरक एक स्वतंत्रजीवी वायवीय नाइट्रोजन-स्थिरीकरण जीवाणु है जो गेहूँ, मक्का और ज्वार जैसी गैर-दलहनी फसलों हेतु अनुशंसित है?", "oe": ["Bradyrhizobium japonicum", "Rhizobium leguminosarum", "Azotobacter chroococcum", "Frankia alni actinomycete"], "oh": ["ब्रैडीराइजोबियम जैपोनिकम", "राइजोबियम लेग्यूमिनोसेरम", "एज़ोटोबैक्टर क्रूकोकम", "फ्रैंकिया एल्नी एक्टिनोमाइसीट"], "a": 2, "ee": "Azotobacter is a free-living aerobic diazotroph for non-legumes (cereals, cotton, vegetables); Rhizobium/Bradyrhizobium are symbiotic with legumes.", "eh": "एज़ोटोबैक्टर गैर-दलहनी फसलों (अनाज, कपास, सब्जियों) के लिए स्वतंत्रजीवी वायवीय नाइट्रोजन-स्थिरीकरण जीवाणु है।"}, {"s": "A", "qe": "The moisture index (Im) proposed by Thornthwaite (1948) classifies a climate as 'arid' when the index value falls in the range:", "qh": "थॉर्नथ्वेट (1948) द्वारा प्रस्तावित नमी सूचकांक (Im) के अनुसार किस मान परास में जलवायु को 'शुष्क' (Arid) वर्गीकृत किया जाता है?", "oe": ["+20 to +100", "-33.3 to -66.7", "0 to -33.3", "-66.7 to -100"], "oh": ["+20 से +100", "-33.3 से -66.7", "0 से -33.3", "-66.7 से -100"], "a": 3, "ee": "Thornthwaite's moisture index (Im): Arid = -66.7 to -100 (or < -66.7 in revised 1955 scale), Semi-arid = -33.3 to -66.7, Dry sub-humid = 0 to -33.3.", "eh": "थॉर्नथ्वेट वर्गीकरण में शुष्क जलवायु का नमी सूचकांक -66.7 से -100 और अर्ध-शुष्क का -33.3 से -66.7 होता है।"}, {"s": "A", "qe": "In rapeseed-mustard (Brassica juncea), the pungency of mustard oil is caused by hydrolysis of glucosinolates releasing:", "qh": "सरसों (Brassica juncea) के तेल में तीखापन ग्लूकोसिनोलेट्स के जल-अपघटन से मुक्त होने वाले किस यौगिक के कारण होता है?", "oe": ["Allyl isothiocyanate", "Erucic fatty acid", "Gossypol pigment", "Hydrocyanic acid"], "oh": ["एलाइल आइसोथियोसाइनेट", "इरूसिक वसा अम्ल", "गॉसीपॉल वर्णक", "हाइड्रोसायनिक अम्ल"], "a": 0, "ee": "Myrosinase hydrolyzes sinigrin (a glucosinolate) into allyl isothiocyanate giving pungency; erucic acid is a long-chain fatty acid affecting oil quality.", "eh": "माइरोसिनेज़ एंजाइम सिनिग्रिन को एलाइल आइसोथियोसाइनेट में बदलता है जिससे सरसों तेल में तीखापन आता है; इरूसिक अम्ल एक वसा अम्ल है।"}, {"s": "A", "qe": "Which herbicide is a non-selective, foliar-applied, systemic inhibitor of the EPSPS enzyme in the shikimic acid pathway?", "qh": "कौन सा शाकनाशी गैर-चयनात्मक, पर्ण-अनुप्रयुक्त और शिकिमिक अम्ल पथ में EPSPS एंजाइम का प्रणालीगत अवरोधक है?", "oe": ["Paraquat", "Glyphosate", "Alachlor", "Fluchloralin"], "oh": ["पैराक्वाट", "ग्लाइफोसेट", "एलाक्लोर", "फ्लूक्लोरालिन"], "a": 1, "ee": "Glyphosate inhibits 5-enolpyruvylshikimate-3-phosphate synthase (EPSPS), blocking aromatic amino acid synthesis; paraquat is a non-selective contact PS-I diverter.", "eh": "ग्लाइफोसेट गैर-चयनात्मक प्रणालीगत शाकनाशी है जो EPSPS एंजाइम को रोककर एरोमैटिक अमीनो अम्ल संश्लेषण बंद करता है।"}, {"s": "A", "qe": "In potato cultivation, earthing up is normally performed at 30-35 days after planting mainly to:", "qh": "आलू की खेती में रोपाई के 30-35 दिन बाद मिट्टी चढ़ाना (Earthing up) मुख्य रूप से किस उद्देश्य से किया जाता है?", "oe": ["Increase stolon exposure to sunlight", "Stimulate aerial stem flowering early", "Prevent tuber greening and solanine build-up", "Reduce potassium uptake in tubers"], "oh": ["स्टोलॉन को सूर्य प्रकाश के संपर्क में लाना", "वायवीय तने में शीघ्र पुष्पन प्रेरित करना", "कंदों को हरा होने और सोलेनिन बनने से रोकना", "कंदों में पोटैशियम अवशोषण कम करना"], "a": 2, "ee": "Covering developing tubers with soil prevents sunlight exposure that turns tubers green and accumulates toxic glycoalkaloid solanine.", "eh": "मिट्टी चढ़ाने से विकसित होते आलू सूर्य की रोशनी से ढके रहते हैं, जिससे हरापन और विषाक्त सोलेनिन का निर्माण रुकता है।"}, {"s": "A", "qe": "The water use efficiency (WUE) of a crop producing 4,500 kg/ha of grain yield while consuming 450 mm of evapotranspiration water equals:", "qh": "यदि कोई फसल 450 मिमी वाष्पोत्सर्जन जल का उपयोग करके 4,500 किग्रा/हेक्टेयर दाना उपज देती है, तो उसकी जल उपयोग दक्षता (WUE) क्या होगी?", "oe": ["0.1 kg/ha-mm", "1.0 kg/ha-mm", "100.0 kg/ha-mm", "10.0 kg/ha-mm"], "oh": ["0.1 किग्रा/हे.-मिमी", "1.0 किग्रा/हे.-मिमी", "100.0 किग्रा/हे.-मिमी", "10.0 किग्रा/हे.-मिमी"], "a": 3, "ee": "Crop WUE = Economic Yield / Evapotranspiration = 4500 kg/ha / 450 mm = 10.0 kg/ha-mm.", "eh": "फसल जल उपयोग दक्षता = उपज / वाष्पोत्सर्जन = 4500 / 450 = 10.0 किग्रा/हे.-मिमी।"}, {"s": "A", "qe": "Which forage legume is widely termed the 'King of Fodder Crops' in North India due to its high protein content, multicut nature, and winter palatability?", "qh": "उत्तर भारत में उच्च प्रोटीन, बहु-कटाई प्रकृति और शीतकालीन स्वादिष्टता के कारण किस चारा दलहन को 'चारे की फसलों का राजा' कहा जाता है?", "oe": ["Berseem (Trifolium alexandrinum)", "Lucerne (Medicago sativa)", "Cowpea (Vigna unguiculata)", "Clusterbean (Cyamopsis tetragonoloba)"], "oh": ["बरसीम (Trifolium alexandrinum)", "रिजका (Medicago sativa)", "लोबिया (Vigna unguiculata)", "ग्वार (Cyamopsis tetragonoloba)"], "a": 0, "ee": "Berseem (Egyptian clover) is called the King of Fodder Crops (5-6 cuts, ~20% crude protein), whereas Lucerne (alfalfa) is called the Queen of Fodder Crops.", "eh": "बरसीम को चारे की फसलों का राजा और रिजका (ल्यूसर्न) को चारे की फसलों की रानी कहा जाता है।"}, {"s": "A", "qe": "In jute (Corchorus spp.) processing, the microbial process of steeping harvested stems in slow-moving water to separate bast fibers from woody core is:", "qh": "जूट (Corchorus spp.) प्रसंस्करण में कटे तनों को धीमे बहते जल में डुबोकर रेशों को काष्ठीय भाग से अलग करने की सूक्ष्मजीवी क्रिया क्या कहलाती है?", "oe": ["Ginning", "Retting", "Curing", "Stripping"], "oh": ["ओटाई (जिनिंग)", "सड़न (रेटिंग)", "क्योरिंग", "स्ट्रिपिंग"], "a": 1, "ee": "Retting uses pectinolytic bacteria (Clostridium spp.) to dissolve pectin cementing bast fibers to the woody stick; ginning is for cotton and curing for tobacco.", "eh": "रेटिंग में पेक्टिन-अपघटक जीवाणु रेशों को तने से अलग करते हैं; जिनिंग कपास और क्योरिंग तंबाकू से संबंधित है।"}, {"s": "A", "qe": "In a test cross of a dihybrid heterozygote (AaBb x aabb) where the two genes assort independently without epistasis, the expected phenotypic ratio is:", "qh": "जब दो जीन बिना किसी प्रबलता के स्वतंत्र अपव्यूहन करते हैं, तो द्विसंकर विषमयुग्मजी के परीक्षार्थ संकरण (AaBb × aabb) का दृश्यप्ररूप अनुपात क्या होगा?", "oe": ["3 : 1 : 3 : 1", "9 : 3 : 3 : 1", "1 : 1 : 1 : 1", "1 : 2 : 1 : 0"], "oh": ["3 : 1 : 3 : 1", "9 : 3 : 3 : 1", "1 : 1 : 1 : 1", "1 : 2 : 1 : 0"], "a": 2, "ee": "An unlinked dihybrid AaBb produces four gametes (AB, Ab, aB, ab) in equal 1:1:1:1 proportions, yielding a 1:1:1:1 test-cross ratio.", "eh": "स्वतंत्र अपव्यूहन में AaBb चार प्रकार के युग्मक बराबर अनुपात में बनाता है, जिससे परीक्षार्थ संकरण अनुपात 1:1:1:1 प्राप्त होता है।"}, {"s": "A", "qe": "Which chromosomal aberration causes a characteristic 'loop' configuration during pachytene pairing of homologous chromosomes in meiosis I?", "qh": "कौन सा गुणसूत्रीय विपथन अर्धसूत्री विभाजन-I की पैकीटीन अवस्था में समजात गुणसूत्रों के युग्मन के दौरान विशिष्ट 'लूप' संरचना बनाता है?", "oe": ["Centric fusion event", "Reciprocal translocation", "Autopolyploid pairing", "Inversion or deletion"], "oh": ["केंद्रीय संलयन घटना", "पारस्परिक स्थानांतरण", "स्व-बहुगुणित युग्मन", "प्रतिलोमन या विलोपन"], "a": 3, "ee": "Heterozygous inversions form an inversion loop and deletions form a deletion buckle during pachytene, whereas reciprocal translocations form a quadrivalent cross.", "eh": "विषमयुग्मजी प्रतिलोमन (Inversion) और विलोपन पैकीटीन में लूप बनाते हैं, जबकि पारस्परिक स्थानांतरण क्रॉस-आकार का चतुःसंयोजक बनाता है।"}, {"s": "A", "qe": "The concept of 'Centers of Origin of Cultivated Plants' identifying 8 primary centers of crop genetic diversity was formulated by:", "qh": "कृषि पौधों की आनुवंशिक विविधता के 8 प्राथमिक 'उत्पत्ति केंद्रों' (Centers of Origin) की अवधारणा किसने प्रतिपादित की थी?", "oe": ["N.I. Vavilov", "Charles Darwin", "G.L. Stebbins", "W. Johannsen"], "oh": ["एन.आई. वैविलोव", "चार्ल्स डार्विन", "जी.एल. स्टेबिन्स", "डब्ल्यू. जोहानसन"], "a": 0, "ee": "Nikolai Vavilov proposed 8 main centers (and 3 sub-centers) of origin of cultivated plants based on maximum diversity of wild relatives and landraces.", "eh": "एन.आई. वैविलोव ने जंगली संबंधियों व स्थानीय किस्मों की अधिकतम विविधता के आधार पर 8 मुख्य उत्पत्ति केंद्र प्रस्तावित किए।"}, {"s": "A", "qe": "In plant breeding, narrow-sense heritability (h²_ns) is defined specifically as the ratio of:", "qh": "पादप प्रजनन में संकीर्ण-अर्थ वंशागतित्व (Narrow-sense heritability) को विशेष रूप से किस अनुपात के रूप में परिभाषित किया जाता है?", "oe": ["Total genetic variance to phenotypic variance", "Additive genetic variance to phenotypic variance", "Dominance variance to environmental variance", "Epistatic variance to additive variance"], "oh": ["कुल आनुवंशिक प्रसरण व दृश्यप्ररूप प्रसरण", "योगात्मक आनुवंशिक प्रसरण व दृश्यप्ररूप प्रसरण", "प्रभाविता प्रसरण व पर्यावरणीय प्रसरण", "प्रबलता प्रसरण व योगात्मक प्रसरण"], "a": 1, "ee": "h²_ns = VA / VP measures the proportion of phenotypic variance due to fixable additive gene effects that respond directly to selection; broad-sense is VG / VP.", "eh": "संकीर्ण-अर्थ वंशागतित्व (VA / VP) केवल योगात्मक आनुवंशिक प्रसरण का अंश मापता है, जो चयन के प्रति सीधी प्रतिक्रिया देता है।"}, {"s": "A", "qe": "Which breeding procedure advances self-pollinated segregating generations rapidly by harvesting one random seed from each F2-F5 plant without early selection?", "qh": "कौन सी प्रजनन विधि प्रारंभिक चयन के बिना प्रत्येक F2-F5 पौधे से एक यादृच्छिक बीज लेकर स्व-परागित पीढ़ियों को तेजी से आगे बढ़ाती है?", "oe": ["Pure line selection method", "Pedigree selection method", "Single Seed Descent method", "Clonal selection method"], "oh": ["शुद्ध वंशक्रम चयन विधि", "वंशावली चयन (पेडिग्री) विधि", "एकल बीज वंशक्रम (SSD) विधि", "क्लोनल चयन विधि"], "a": 2, "ee": "Single Seed Descent (Goulden, 1939; Brim, 1966) preserves maximum F2 genetic diversity while rapidly achieving homozygosity in off-season nurseries/greenhouses.", "eh": "एकल बीज वंशक्रम (SSD) विधि प्रत्येक पौधे से एक बीज लेकर तेजी से समयुग्मजता और अधिकतम आनुवंशिक विविधता सुरक्षित रखती है।"}, {"s": "A", "qe": "In the genetic code, which three codons function exclusively as chain-terminating (nonsense / stop) codons during mRNA translation?", "qh": "आनुवंशिक कूट (Genetic code) में कौन से तीन कोडॉन mRNA अनुवाद के दौरान विशेष रूप से श्रृंखला-समापन (स्टॉप) कोडॉन का कार्य करते हैं?", "oe": ["UGG, UAG, and UAC", "AUG, GUG, and UUG", "UAA, AUG, and UGA", "UAA, UAG, and UGA"], "oh": ["UGG, UAG और UAC", "AUG, GUG और UUG", "UAA, AUG और UGA", "UAA, UAG और UGA"], "a": 3, "ee": "UAA (ochre), UAG (amber), and UGA (opal) signal translation termination via release factors; AUG is the start codon coding for methionine.", "eh": "UAA, UAG और UGA तीन समापन (स्टॉप) कोडॉन हैं; AUG प्रारंभ कोडॉन है जो मेथियोनीन को कूटबद्ध करता है।"}, {"s": "A", "qe": "Double-haploid (DH) lines produced through anther or microspore culture followed by colchicine treatment are valuable in crop breeding because they achieve:", "qh": "परागकोष संवर्धन के बाद कोल्चिसिन उपचार द्वारा बनाए गए द्विगुणित-अगुणित (DH) वंशक्रम प्रजनन में क्यों उपयोगी हैं?", "oe": ["Complete homozygosity in one generation", "Permanent heterozygosity across cycles", "High somatic chimerism in F1 hybrids", "Suppression of recessive mutant alleles"], "oh": ["एक ही पीढ़ी में पूर्ण समयुग्मजता प्राप्ति", "सभी चक्रों में स्थायी विषमयुग्मजता", "F1 संकरों में उच्च कायिक काइमेरिज्म", "अप्रभावी उत्परिवर्ती जीनों का दमन"], "a": 0, "ee": "Doubling the chromosome complement of haploid microspores yields 100% homozygous true-breeding lines in a single step, saving 5-6 generations of selfing.", "eh": "अगुणित परागकोष से गुणसूत्र द्विगुणन द्वारा एक ही पीढ़ी में 100% समयुग्मजी शुद्ध वंशक्रम मिल जाते हैं, जिससे 5-6 पीढ़ियाँ बचती हैं।"}, {"s": "A", "qe": "In gametophytic self-incompatibility (GSI) found in Solanaceae and Rosaceae, the incompatibility phenotype of a pollen grain is determined by:", "qh": "सोलेनेसी और रोज़ेसी कुल में पाई जाने वाली युग्मकोद्भिद स्व-असंगति (GSI) में परागकण का असंगति लक्षण किसके द्वारा निर्धारित होता है?", "oe": ["The diploid genotype of mother plant", "Its own haploid S-allele genotype", "Cytoplasmic factors of tapetum", "Environmental humidity at anthesis"], "oh": ["मातृ पौधे के द्विगुणित जीनप्ररूप से", "स्वयं के अगुणित S-युग्मविकल्पी जीनप्ररूप से", "टेपेटम के कोशिकाद्रव्यी कारकों से", "पुष्पन के समय वातावरणीय आर्द्रता से"], "a": 1, "ee": "In GSI, pollen incompatibility is controlled by the pollen's own haploid S-allele; in sporophytic SI (Brassicaceae), it is governed by the diploid maternal plant.", "eh": "GSI में परागकण की असंगति उसके स्वयं के अगुणित S-जीन से और SSI (ब्रैसिकेसी) में मातृ पौधे के द्विगुणित जीनप्ररूप से नियंत्रित होती है।"}, {"s": "A", "qe": "The first semi-dwarf high-yielding wheat varieties introduced into India during the Green Revolution (e.g., Lerma Rojo 64A, Sonora 64) derived their dwarfing genes from:", "qh": "हरित क्रांति के दौरान भारत में लाई गई प्रथम अर्ध-बौनी गेहूँ किस्मों (लर्मा रोजो 64A, सोनोरा 64) में बौनेपन का जीन किस स्रोत से प्राप्त हुआ था?", "oe": ["Tift 23A (ms1 gene)", "Dee-Geo-Woo-Gen (sd1)", "Norin 10 (Rht1 and Rht2)", "O2 mutant (opaque-2)"], "oh": ["टिफ्ट 23A (ms1 जीन)", "डी-जियो-वू-जेन (sd1)", "नोरिन 10 (Rht1 व Rht2)", "O2 उत्परिवर्ती (ओपेक-2)"], "a": 2, "ee": "Norin 10 contributed the GA-insensitive dwarfing genes Rht-B1b (Rht1) and Rht-D1b (Rht2) in wheat; Dee-Geo-Woo-Gen (sd1) was the dwarfing source for rice.", "eh": "गेहूँ में बौनेपन का स्रोत नोरिन-10 (Rht1/Rht2) था, जबकि धान में डी-जियो-वू-जेन (sd1) बौनेपन का स्रोत रहा।"}, {"s": "A", "qe": "Which Agrobacterium tumefaciens plasmid region is physically transferred and integrated into the host plant nuclear genome during genetic transformation?", "qh": "आनुवंशिक रूपांतरण के दौरान एग्रोबैक्टीरियम ट्यूमेफेसिएंस के Ti-प्लाज्मिड का कौन सा भाग परपोषी पादप केंद्रकीय जीनोम में समाकलित होता है?", "oe": ["Opine catabolism gene cluster", "Virulence (vir) operon region", "Origin of replication (oriV)", "T-DNA flanked by border repeats"], "oh": ["ओपाइन अपचय जीन समूह", "विषाणुता (vir) ओपेरॉन क्षेत्र", "प्रतिकृति उद्गम (oriV) स्थल", "सीमा पुनरावृत्ति मध्य T-DNA"], "a": 3, "ee": "Only the T-DNA segment bounded by 25-bp left and right border repeats is excised and integrated into plant chromosomal DNA, aided by trans-acting vir genes.", "eh": "Ti-प्लाज्मिड का केवल बाईं और दाईं सीमा के बीच स्थित T-DNA भाग ही पादप जीनोम में प्रवेश करता है; vir जीन इस प्रक्रिया में सहायता करते हैं।"}, {"s": "A", "qe": "In the Universal Soil Loss Equation (USLE: A = R x K x L x S x C x P), which factor represents the inherent susceptibility of a soil to detachment and transport by rain?", "qh": "सार्वभौमिक मृदा हानि समीकरण (USLE: A = R×K×L×S×C×P) में कौन सा कारक वर्षा द्वारा कटाव के प्रति मृदा की अंतर्निहित संवेदनशीलता दर्शाता है?", "oe": ["Soil erodibility factor (K)", "Rainfall erosivity factor (R)", "Cover management factor (C)", "Support practice factor (P)"], "oh": ["मृदा अपरदनीयता कारक (K)", "वर्षा अपरदनकारी कारक (R)", "फसल आवरण प्रबंधन कारक (C)", "संरक्षण क्रिया कारक (P)"], "a": 0, "ee": "K is soil erodibility (depends on texture, organic matter, structure, permeability); R is rainfall erosivity, LS is topography, C is cropping, P is conservation practices.", "eh": "K कारक मृदा की अंतर्निहित अपरदनीयता (कणाकार, संरचना व कार्बनिक पदार्थ पर निर्भर) को दर्शाता है, जबकि R वर्षा की अपरदन शक्ति है।"}, {"s": "A", "qe": "Which soil-forming process involves the leaching of iron and aluminum oxides along with humus from the E horizon into a spodic B horizon in cool humid climates?", "qh": "ठंडी आर्द्र जलवायु में E संस्तर से ह्यूमस सहित लौह व एल्युमीनियम ऑक्साइड का निक्षालन होकर स्पॉडिक B संस्तर में जमा होना क्या कहलाता है?", "oe": ["Laterization", "Podzolization", "Calcification", "Gleization"], "oh": ["लैटेराइज़ेशन", "पॉडज़ोलीकरण", "कैल्सीकरण", "ग्लेइज़ेशन"], "a": 1, "ee": "Podzolization removes sesquioxides and humus leaving a bleached silica-rich E horizon; laterization removes silica leaving sesquioxides behind in warm tropics.", "eh": "पॉडज़ोलीकरण में सेस्क्वीऑक्साइड व ह्यूमस नीचे निक्षालित होते हैं और सिलिका शेष रहती है; लैटेराइज़ेशन में इसके विपरीत सिलिका निक्षालित होती है।"}, {"s": "A", "qe": "Under neutral to alkaline soil pH (6.5-8.0), which ionic form of inorganic orthophosphate is predominantly absorbed by plant roots?", "qh": "उदासीन से क्षारीय मृदा pH (6.5-8.0) की स्थिति में पादप जड़ों द्वारा अकार्बनिक ऑर्थोफॉस्फेट का कौन सा आयनिक रूप मुख्यतः अवशोषित होता है?", "oe": ["H3PO4 molecule", "PO4³⁻ ion", "HPO4²⁻ ion", "P2O5 anhydride"], "oh": ["H3PO4 अणु", "PO4³⁻ आयन", "HPO4²⁻ आयन", "P2O5 एनहाइड्राइड"], "a": 2, "ee": "Below pH 7.2, H2PO4- dominates; above pH 7.2 (neutral-alkaline soils), HPO4^2- becomes the predominant plant-available orthophosphate species.", "eh": "pH 7.2 से कम पर H2PO4⁻ और pH 7.2 से अधिक (उदासीन-क्षारीय मृदा) पर HPO4²⁻ प्रमुख पादप-उपलब्ध रूप होता है।"}, {"s": "A", "qe": "Which nitrogenous fertilizer contains nitrogen in both ammoniacal (NH4+) and nitrate (NO3-) forms in equal proportion and is neutral in residual soil reaction?", "qh": "किस नाइट्रोजन उर्वरक में अमोनियाकल (NH4+) और नाइट्रेट (NO3-) दोनों रूप समान अनुपात में होते हैं और इसका मृदा पर अवशिष्ट प्रभाव उदासीन रहता है?", "oe": ["Diammonium Phosphate", "Ammonium Sulphate Nitrate", "Anhydrous Ammonia gas", "Calcium Ammonium Nitrate"], "oh": ["डाइअमोनियम फॉस्फेट (DAP)", "अमोनियम सल्फेट नाइट्रेट", "निर्जल अमोनिया गैस", "कैल्शियम अमोनियम नाइट्रेट (CAN)"], "a": 3, "ee": "CAN (Kisan Khad, 25-26% N) has half NH4+-N and half NO3--N with dolomitic limestone filler, giving a neutral residual effect on soil pH.", "eh": "CAN (किसान खाद, 25-26% N) में आधा अमोनियाकल और आधा नाइट्रेट नाइट्रोजन होता है तथा यह मृदा में उदासीन प्रभाव रखता है।"}, {"s": "A", "qe": "The gypsum requirement (GR) of a sodic soil is determined in the laboratory using Schoonover's method, which measures the replacement of:", "qh": "क्षारीय (सोडिक) मृदा की जिप्सम आवश्यकता (GR) प्रयोगशाला में शूनओवर विधि से ज्ञात की जाती है, जो किसके प्रतिस्थापन को मापती है?", "oe": ["Exchangeable Na+ by Ca2+ ions", "Soluble Cl- by SO4²- anions", "Exchangeable H+ by K+ ions", "Fixed P by HCO3- anions"], "oh": ["Ca2+ द्वारा विनिमयशील Na+ का", "SO4²⁻ द्वारा घुलनशील Cl⁻ का", "K+ द्वारा विनिमयशील H+ का", "HCO3⁻ द्वारा स्थिर P का"], "a": 0, "ee": "Schoonover's method shakes sodic soil with saturated CaSO4 solution and measures Ca2+ consumed to displace exchangeable Na+ from the clay complex.", "eh": "शूनओवर विधि संतृप्त जिप्सम घोल से Ca2+ द्वारा मृत्तिका संकुल पर स्थित विनिमयशील Na+ के प्रतिस्थापन की मात्रा मापती है।"}, {"s": "A", "qe": "In the Munsell Soil Color Chart notation '10YR 4/3', the numbers '4' and '3' respectively denote:", "qh": "मुन्सेल मृदा रंग चार्ट के संकेतन '10YR 4/3' में संख्या '4' और '3' क्रमशः किसे दर्शाती हैं?", "oe": ["Hue (spectrum) and Value (lightness)", "Value (lightness) and Chroma (purity)", "Chroma (purity) and Hue (spectrum)", "Brightness and Organic carbon level"], "oh": ["ह्यू (वर्ण) और वैल्यू (हल्कापन)", "वैल्यू (हल्कापन) और क्रोमा (शुद्धता)", "क्रोमा (शुद्धता) और ह्यू (वर्ण)", "चमक और कार्बनिक कार्बन स्तर"], "a": 1, "ee": "In Munsell notation Hue Value/Chroma (10YR 4/3), 10YR is Hue (dominant spectral color), 4 is Value (lightness/darkness), and 3 is Chroma (color strength/purity).", "eh": "मुन्सेल संकेतन में 10YR = ह्यू (रंग), 4 = वैल्यू (हल्कापन/गहरापन) और 3 = क्रोमा (रंग की शुद्धता/तीव्रता) होता है।"}, {"s": "A", "qe": "Which diagnostic nutrient deficiency symptom appears first on OLDER lower leaves as an inverted V-shaped yellowing starting from the leaf tip along the midrib in maize?", "qh": "मक्का की पुरानी निचली पत्तियों के सिरे से मध्यशिरा के साथ उल्टे 'V' आकार का पीलापन किस पोषक तत्व की कमी का विशिष्ट लक्षण है?", "oe": ["Magnesium deficiency", "Potassium deficiency", "Nitrogen deficiency", "Zinc deficiency"], "oh": ["मैग्नीशियम की कमी", "पोटैशियम की कमी", "नाइट्रोजन की कमी", "जिंक की कमी"], "a": 2, "ee": "Because N is highly mobile in phloem, deficiency manifests on older leaves as V-shaped chlorosis from tip down the midrib; K causes marginal scorching.", "eh": "नाइट्रोजन गतिशील तत्व है, अतः इसकी कमी पुरानी पत्तियों पर सिरे से मध्यशिरा की ओर V-आकार के पीलेपन के रूप में दिखती है।"}, {"s": "A", "qe": "The Walkley and Black rapid titration method estimates soil organic carbon by oxidizing organic matter with potassium dichromate in concentrated H2SO4, recovering approximately:", "qh": "वॉकली और ब्लैक तीव्र अनुमापन विधि सांद्र H2SO4 में पोटैशियम डाइक्रोमेट से ऑक्सीकरण द्वारा मृदा के कुल कार्बनिक कार्बन का लगभग कितना भाग मापती है?", "oe": ["58% of total organic carbon", "100% of total organic carbon", "45% of total organic carbon", "77% of total organic carbon"], "oh": ["कुल कार्बनिक कार्बन का 58%", "कुल कार्बनिक कार्बन का 100%", "कुल कार्बनिक कार्बन का 45%", "कुल कार्बनिक कार्बन का 77%"], "a": 3, "ee": "Walkley-Black oxidizes ~77% of organic carbon without external heat (correction factor 1.3); organic matter contains ~58% carbon (Van Bemmelen factor 1.724).", "eh": "वॉकली-ब्लैक विधि बिना बाहरी ऊष्मा के लगभग 77% कार्बनिक कार्बन का ऑक्सीकरण करती है; कार्बन से कार्बनिक पदार्थ हेतु 1.724 से गुणा करते हैं।"}, {"s": "A", "qe": "Which soil microbial group dominates the breakdown of recalcitrant woody lignin and cellulose in acidic forest soils where bacterial activity is restricted?", "qh": "अम्लीय वन मृदाओं में जहाँ जीवाणु सक्रियता सीमित होती है, कठोर काष्ठीय लिग्निन और सेल्यूलोज़ के अपघटन में कौन सा सूक्ष्मजीव समूह प्रमुख होता है?", "oe": ["Soil fungi (Basidiomycetes)", "Actinomycetes bacteria", "Cyanobacteria algae", "Nitrosomonas bacteria"], "oh": ["मृदा कवक (बेसीडियोमाइसीट्स)", "एक्टिनोमाइसीट्स जीवाणु", "सायनोबैक्टीरिया शैवाल", "नाइट्रोसोमोनास जीवाणु"], "a": 0, "ee": "Fungi (especially white-rot Basidiomycetes) tolerate acidic pH and produce ligninolytic enzymes (peroxidases, laccases) capable of degrading lignin.", "eh": "मृदा कवक (विशेषकर बेसीडियोमाइसीट्स) अम्लीय pH सहन करते हैं और लिग्निन-अपघटक एंजाइम स्रावित कर काष्ठीय पदार्थ को विघटित करते हैं।"}, {"s": "A", "qe": "According to the USDA Soil Taxonomy, black cotton soils of the Deccan Plateau characterized by >30% clay, deep wide cracks on drying, and slickensides belong to:", "qh": "USDA मृदा वर्गीकरण के अनुसार दक्कन पठार की काली कपास मृदाएँ जिनमें >30% मृत्तिका, सूखने पर गहरी दरारें और स्लिकेनसाइड्स होते हैं, किस गण में आती हैं?", "oe": ["Entisols", "Vertisols", "Aridisols", "Histosols"], "oh": ["एंटीसोल्स", "वर्टीसोल्स", "एरिडीसोल्स", "हिस्टोसोल्स"], "a": 1, "ee": "Vertisols (self-mulching black soils) have high smectite clay (>30%), gilgai microrelief, deep cracks when dry, and shiny pressure faces (slickensides).", "eh": "वर्टीसोल्स (काली कपास मृदाएँ) में >30% मोंटमोरिलोनाइट मृत्तिका, सूखने पर गहरी दरारें और स्लिकेनसाइड्स पाए जाते हैं।"}, {"s": "A", "qe": "In the photorespiratory C2 glycolate pathway of C3 plants, three cellular organelles act sequentially in which exact order?", "qh": "C3 पौधों के प्रकाश-श्वसन (C2 ग्लाइकोलेट) पथ में तीन कोशिकांग किस सटीक क्रम में क्रमिक रूप से कार्य करते हैं?", "oe": ["Peroxisome -> Chloroplast -> Mitochondrion", "Mitochondrion -> Chloroplast -> Peroxisome", "Chloroplast -> Peroxisome -> Mitochondrion", "Chloroplast -> Mitochondrion -> Peroxisome"], "oh": ["परॉक्सीसोम → हरितलवक → माइटोकॉन्ड्रिया", "माइटोकॉन्ड्रिया → हरितलवक → परॉक्सीसोम", "हरितलवक → परॉक्सीसोम → माइटोकॉन्ड्रिया", "हरितलवक → माइटोकॉन्ड्रिया → परॉक्सीसोम"], "a": 2, "ee": "Phosphoglycolate forms in chloroplasts, moves as glycolate to peroxisomes (converted to glycine), and then to mitochondria (two glycines form serine + CO2 + NH3).", "eh": "C2 पथ में ग्लाइकोलेट हरितलवक से परॉक्सीसोम (ग्लाइसीन निर्माण) और फिर माइटोकॉन्ड्रिया (सेरीन व CO2 विमोचन) में जाता है।"}, {"s": "A", "qe": "Which plant growth regulator induces de novo synthesis of alpha-amylase in the aleurone layer of germinating barley seeds to mobilize endosperm starch?", "qh": "अंकुरित होते जौ के बीजों की एल्यूरोन परत में भ्रूणपोष स्टार्च के अपघटन हेतु अल्फा-एमाइलेज़ का नव-संश्लेषण कौन सा पादप हार्मोन प्रेरित करता है?", "oe": ["Kinetin cytokinin", "Abscisic acid (ABA)", "Indole-3-butyric acid", "Gibberellic acid (GA3)"], "oh": ["काइनेटिन साइटोकाइनिन", "एब्सिसिक अम्ल (ABA)", "इंडोल-3-ब्यूटायरिक अम्ल", "जिबरेलिक अम्ल (GA3)"], "a": 3, "ee": "Embryo-secreted gibberellins trigger alpha-amylase transcription in aleurone cells to hydrolyze starch into sugars for seedling growth; ABA antagonizes this effect.", "eh": "भ्रूण से स्रावित जिबरेलिक अम्ल एल्यूरोन परत में अल्फा-एमाइलेज़ संश्लेषण प्रेरित कर स्टार्च को शर्करा में बदलता है।"}, {"s": "A", "qe": "In Crassulacean Acid Metabolism (CAM) plants such as pineapple and agave, nocturnal stomatal opening allows CO2 to be stored overnight in vacuoles as:", "qh": "अनानास और एगेव जैसे CAM पौधों में रात्रि के समय रंध्र खुलने पर स्थिर की गई CO2 रसधानियों में किस रूप में संचित होती है?", "oe": ["Malic acid", "Citric acid", "Pyruvic acid", "Glycolic acid"], "oh": ["मैलिक अम्ल", "सिट्रिक अम्ल", "पाइरुविक अम्ल", "ग्लाइकोलिक अम्ल"], "a": 0, "ee": "At night, PEP carboxylase fixes CO2 into OAA which is reduced to malic acid and stored in vacuoles; by day, stomata close and malate is decarboxylated for the Calvin cycle.", "eh": "रात्रि में PEP कार्बोक्सिलेज़ CO2 को मैलिक अम्ल के रूप में रसधानी में संचित करता है; दिन में बंद रंध्रों के बीच कैल्विन चक्र चलता है।"}, {"s": "A", "qe": "If a plant cell has an osmotic potential (Ψs) of -1.2 MPa and a turgor pressure potential (Ψp) of +0.5 MPa, its total water potential (Ψw) equals:", "qh": "यदि किसी पादप कोशिका का परासरण विभव (Ψs) -1.2 MPa और स्फीति दाब विभव (Ψp) +0.5 MPa है, तो उसका कुल जल विभव (Ψw) कितना होगा?", "oe": ["-1.7 MPa", "-0.7 MPa", "+0.7 MPa", "+1.7 MPa"], "oh": ["-1.7 MPa", "-0.7 MPa", "+0.7 MPa", "+1.7 MPa"], "a": 1, "ee": "Water potential Ψw = Ψs + Ψp = -1.2 + 0.5 = -0.7 MPa; water always moves passively from higher (less negative) to lower (more negative) Ψw.", "eh": "जल विभव Ψw = Ψs + Ψp = -1.2 + 0.5 = -0.7 MPa होता है।"}, {"s": "A", "qe": "In aerobic cellular respiration, complete oxidation of one molecule of glucose via glycolysis, link reaction, and the Krebs cycle yields how many net ATP equivalents (modern consensus)?", "qh": "वायवीय कोशिकीय श्वसन में ग्लाइकोलिसिस, लिंक अभिक्रिया और क्रेब्स चक्र द्वारा एक ग्लूकोज अणु के पूर्ण ऑक्सीकरण से आधुनिक मानक अनुसार कितने शुद्ध ATP बनते हैं?", "oe": ["38 to 44 ATP", "12 to 15 ATP", "30 to 32 ATP", "18 to 20 ATP"], "oh": ["38 से 44 ATP", "12 से 15 ATP", "30 से 32 ATP", "18 से 20 ATP"], "a": 2, "ee": "Modern bioenergetics (2.5 ATP/NADH and 1.5 ATP/FADH2) yields 30 ATP (glycerol-phosphate shuttle) to 32 ATP (malate-aspartate shuttle) per glucose molecule.", "eh": "आधुनिक जैव-ऊर्जाकी (2.5 ATP/NADH और 1.5 ATP/FADH2) के अनुसार एक ग्लूकोज अणु से कुल 30 से 32 ATP प्राप्त होते हैं।"}, {"s": "A", "qe": "Which enzyme catalyzes the rate-limiting irreversible step of glycolysis converting fructose-6-phosphate into fructose-1,6-bisphosphate?", "qh": "ग्लाइकोलिसिस के किस दर-निर्धारक अनुत्क्रमणीय चरण को फ्रक्टोज़-6-फॉस्फेट से फ्रक्टोज़-1,6-बिसफॉस्फेट में बदलने वाला एंजाइम उत्प्रेरित करता है?", "oe": ["Aldolase enzyme", "Hexokinase enzyme", "Pyruvate dehydrogenase", "Phosphofructokinase"], "oh": ["एल्डोलेज़ एंजाइम", "हेक्सोकाइनेज़ एंजाइम", "पाइरुवेट डिहाइड्रोजनेज़", "फॉस्फोफ्रक्टोकाइनेज़ (PFK)"], "a": 3, "ee": "Phosphofructokinase (PFK-1) is the primary allosteric pacemaker enzyme of glycolysis, inhibited by high ATP/citrate and activated by AMP/ADP.", "eh": "फॉस्फोफ्रक्टोकाइनेज़ (PFK-1) ग्लाइकोलिसिस का मुख्य दर-निर्धारक नियामक एंजाइम है।"}, {"s": "A", "qe": "The phenomenon of 'Richmond-Lang effect', observed in detached leaves treated with cytokinins, refers specifically to:", "qh": "साइटोकाइनिन से उपचारित अलग की गई पत्तियों में देखा जाने वाला 'रिचमंड-लैंग प्रभाव' विशेष रूप से किसे संदर्भित करता है?", "oe": ["Delay of chlorophyll degradation and senescence", "Rapid induction of adventitious root initials", "Suppression of lateral axillary bud outgrowth", "Promotion of fruit abscission zone formation"], "oh": ["क्लोरोफिल क्षरण और जीर्णता में देरी", "अपस्थानिक जड़ कलिकाओं का तीव्र प्रेरण", "पार्श्व कक्षीय कलिका वृद्धि का दमन", "फल विलगन परत निर्माण को बढ़ावा"], "a": 0, "ee": "Cytokinins mobilize nutrients to treated tissues and suppress protease/RNase activity, delaying leaf yellowing and senescence (Richmond-Lang effect).", "eh": "साइटोकाइनिन पत्तियों में क्लोरोफिल और प्रोटीन के क्षरण को रोककर जीर्णता (Senescence) में देरी करता है, जिसे रिचमंड-लैंग प्रभाव कहते हैं।"}, {"s": "A", "qe": "Which plant secondary metabolite class includes nicotine, caffeine, morphine, and quinine, characterized by nitrogen-containing heterocyclic rings?", "qh": "निकोटीन, कैफीन, मॉर्फीन और क्विनीन किस पादप द्वितीयक उपापचयज वर्ग में आते हैं, जिनमें नाइट्रोजन-युक्त विषमचक्रीय वलय पाए जाते हैं?", "oe": ["Terpenoids", "Alkaloids", "Phenolics", "Flavonoids"], "oh": ["टरपीनॉइड्स", "एल्कलॉइड्स", "फिनोलिक्स", "फ्लेवोनॉइड्स"], "a": 1, "ee": "Alkaloids are basic, nitrogen-containing secondary metabolites derived mainly from amino acids that act as chemical defenses against herbivores.", "eh": "एल्कलॉइड्स नाइट्रोजन-युक्त क्षारीय द्वितीयक उपापचयज हैं जो पौधों को शाकाहारियों से रासायनिक सुरक्षा प्रदान करते हैं।"}, {"s": "A", "qe": "Which mango variety developed at IARI, New Delhi from a cross of Neelum x Dashehari is a regular bearer and suitable for high-density planting (2.5 x 2.5 m)?", "qh": "IARI, नई दिल्ली द्वारा नीलम × दशहरी के संकरण से विकसित कौन सी आम की किस्म नियमित फलन देने वाली और उच्च-घनत्व रोपण (2.5 × 2.5 मी) हेतु उपयुक्त है?", "oe": ["Langra", "Mallika", "Amrapali", "Chausa"], "oh": ["लंगड़ा", "मल्लिका", "आम्रपाली", "चौसा"], "a": 2, "ee": "Amrapali (Dashehari x Neelum) is dwarf, regular-bearing, rich in beta-carotene, and ideal for HDP at 2.5 x 2.5 m (1600 plants/ha); Mallika is Neelum x Dashehari.", "eh": "आम्रपाली (दशहरी × नीलम) बौनी, नियमित फलन देने वाली और उच्च-घनत्व बागवानी (1600 पौधे/हे.) हेतु सर्वश्रेष्ठ किस्म है।"}, {"s": "A", "qe": "In papaya (Carica papaya), which cultivar is strictly gynodioecious (producing only female and hermaphrodite plants, requiring no separate male pollinator)?", "qh": "पपीता की कौन सी किस्म गायनोडायोसियस (केवल मादा और उभयलिंगी पौधे देने वाली, जिसमें अलग नर पौधे की आवश्यकता नहीं) है?", "oe": ["Pant Papaya-1", "Coimbatore-1", "Coimbatore-2", "Pusa Delicious"], "oh": ["पंत पपीता-1", "कोयंबटूर-1", "कोयंबटूर-2", "पूसा डिलीशियस"], "a": 3, "ee": "Pusa Delicious, Pusa Majesty, Coorg Honey Dew, Surya, and Red Lady are gynodioecious; Coimbatore-1 (CO-1), Coimbatore-2 (CO-2), and Pant Papaya-1 are dioecious.", "eh": "पूसा डिलीशियस और पूसा मेजेस्टी गायनोडायोसियस किस्में हैं; कोयंबटूर-1, कोयंबटूर-2 और पंत पपीता-1 डायोसियस (एकलिंगाश्रयी) किस्में हैं।"}, {"s": "A", "qe": "The physiological disorder 'hen and chicken' in grapes, characterized by small seedless berries mixed with normal berries on the same bunch, is caused by deficiency of:", "qh": "अंगूर के एक ही गुच्छे में सामान्य दानों के साथ छोटे बीज-रहित दाने बनने वाला 'हेन एंड चिकन' विकार किस पोषक तत्व की कमी से होता है?", "oe": ["Boron", "Zinc", "Iron", "Copper"], "oh": ["बोरॉन", "जिंक", "लौह", "ताँबा"], "a": 0, "ee": "Boron deficiency impairs pollen tube germination and fertilization in grapes, causing uneven berry set ('hen and chicken' disorder); spray 0.2% borax before bloom.", "eh": "अंगूर में बोरॉन की कमी से परागण व निषेचन बाधित होता है, जिससे एक ही गुच्छे में बड़े व छोटे दाने (हेन एंड चिकन विकार) बनते हैं।"}, {"s": "A", "qe": "In commercial rose production for export cut flowers, the practice of bending weak non-productive blind shoots downward into the canopy is done to:", "qh": "निर्यात योग्य कट-फ्लावर गुलाब उत्पादन में कमजोर अनुत्पादक शाखाओं को नीचे की ओर झुकाने (Bending) की क्रिया क्यों की जाती है?", "oe": ["Reduce stem vascular sap pressure", "Increase leaf area for photosynthesis", "Suppress basal shoot emergence", "Prevent spider mite colonization"], "oh": ["तने का संवहनी रस दाब घटाने के लिए", "प्रकाश संश्लेषण पर्ण क्षेत्र बढ़ाने हेतु", "आधार प्ररोह उद्भव को दबाने के लिए", "माइट के प्रकोप को रोकने के लिए"], "a": 1, "ee": "Shoot bending maintains a large photosynthetic 'lung canopy' below the harvestable stems while breaking apical dominance to trigger strong basal breaks.", "eh": "शाखा मोड़ने (बेंडिंग) से नीचे का पर्ण क्षेत्र बढ़ता है जो प्रकाश संश्लेषण द्वारा लंबे और मोटे फूलों वाले डंठल पैदा करने में मदद करता है।"}, {"s": "A", "qe": "Which chemical preservative is legally permitted and preferred for colorless or lightly colored fruit juices (like lime cordial and litchi squash) to avoid pigment bleaching?", "qh": "नींबू कॉर्डियल और लीची स्क्वैश जैसे रंगहीन या हल्के रंग के फल रसों हेतु कौन सा रासायनिक परिरक्षक सर्वाधिक उपयुक्त है?", "oe": ["Ascorbic acid powder", "Sodium benzoate crystal", "Potassium metabisulphite", "Citric acid monohydrate"], "oh": ["एस्कॉर्बिक अम्ल चूर्ण", "सोडियम बेंजोएट लवण", "पोटैशियम मेटाबाइसल्फाइट", "सिट्रिक अम्ल मोनोहाइड्रेट"], "a": 2, "ee": "KMS releases SO2 which preserves colorless juices and prevents browning; Sodium benzoate is used for colored anthocyanin-rich juices (jamun, phalsa, tomato) because SO2 bleaches anthocyanins.", "eh": "रंगहीन रसों हेतु KMS (SO2 मुक्त करता है) और रंगीन एंथोसायनिन युक्त रसों (जामुन, फालसा, टमाटर) हेतु सोडियम बेंजोएट प्रयुक्त होता है।"}, {"s": "A", "qe": "In tomato breeding, which gene confers determinate (bushy) growth habit that facilitates concentrated fruit maturity for processing cultivars?", "qh": "टमाटर प्रजनन में कौन सा जीन सीमित (झाड़ीनुमा) वृद्धि स्वभाव प्रदान करता है, जिससे प्रसंस्करण किस्मों में फल एक साथ पकते हैं?", "oe": ["High pigment (hp) gene", "Jointless (j) gene", "Ripening inhibitor (rin)", "Self-pruning (sp) gene"], "oh": ["हाई पिगमेंट (hp) जीन", "जॉइंटलेस (j) जीन", "राइपनिंग इनहिबिटर (rin)", "सेल्फ-प्रूनिंग (sp) जीन"], "a": 3, "ee": "The recessive self-pruning (sp) gene terminates sympodial shoot growth in a flower cluster, producing compact determinate plants with synchronized ripening.", "eh": "अप्रभावी सेल्फ-प्रूनिंग (sp) जीन सीमित (Determinate) झाड़ीनुमा वृद्धि और एक साथ फल परिपक्वता प्रदान करता है।"}, {"s": "A", "qe": "Which fruit crop is propagated commercially by 'sword suckers' weighing 500-750 g or through tissue-cultured micropropagated plantlets?", "qh": "किस फल फसल का व्यावसायिक प्रवर्धन 500-750 ग्राम के 'स्वॉर्ड सकर्स' या ऊतक संवर्धन पौधों द्वारा किया जाता है?", "oe": ["Banana (Musa spp.)", "Pineapple (Ananas comosus)", "Date palm (Phoenix dactylifera)", "Strawberry (Fragaria ananassa)"], "oh": ["केला (Musa spp.)", "अनानास (Ananas comosus)", "खजूर (Phoenix dactylifera)", "स्ट्रॉबेरी (Fragaria ananassa)"], "a": 0, "ee": "Banana is propagated using sword suckers (narrow leaves, vigorous corm) or virus-free tissue culture plantlets; pineapple uses slips/suckers/crowns and date palm uses offshoots.", "eh": "केले का व्यावसायिक प्रवर्धन स्वॉर्ड सकर्स (तलवारनुमा पत्ती वाले) या विषाणु-मुक्त टिश्यू कल्चर पौधों से किया जाता है।"}, {"s": "A", "qe": "According to FPO (Food Products Order) standards in India, a standard fruit jam must contain a minimum Total Soluble Solids (TSS) of:", "qh": "भारत में FPO मानकों के अनुसार एक मानक फल जैम (Jam) में न्यूनतम कुल घुलनशील ठोस (TSS) कितना होना चाहिए?", "oe": ["45% TSS", "68% TSS", "65% TSS", "25% TSS"], "oh": ["45% TSS", "68% TSS", "65% TSS", "25% TSS"], "a": 1, "ee": "FPO standards specify >=68% TSS and >=45% fruit pulp for jam, >=65% TSS for jelly and marmalade, and >=40% TSS for fruit squash.", "eh": "FPO मानकों के अनुसार जैम में न्यूनतम 68% TSS (और 45% गूदा), जेली/मार्मलेड में 65% TSS तथा स्क्वैश में 40% TSS होना चाहिए।"}, {"s": "A", "qe": "Which cucurbit vegetable exhibits 'gynoecious' sex lines that are extensively exploited in India for economical F1 hybrid seed production without hand emasculation?", "qh": "किस कद्दूवर्गीय सब्जी में 'गायनोसियस' (केवल मादा पुष्प वाली) लाइनों का उपयोग बिना हस्त-विपुंसन के सस्ते F1 संकर बीज उत्पादन में किया जाता है?", "oe": ["Pumpkin (Cucurbita moschata)", "Watermelon (Citrullus lanatus)", "Cucumber (Cucumis sativus)", "Bottle gourd (Lagenaria siceraria)"], "oh": ["कद्दू (Cucurbita moschata)", "तरबूज (Citrullus lanatus)", "खीरा (Cucumis sativus)", "लौकी (Lagenaria siceraria)"], "a": 2, "ee": "Gynoecious lines in cucumber (maintained by spraying silver nitrate or GA3 to induce staminate flowers) enable open-pollinated hybrid seed production.", "eh": "खीरे में गायनोसियस लाइनों (जिन्हें AgNO3 या GA3 से नर फूल बनाकर अनुरक्षित किया जाता है) से सस्ता F1 संकर बीज तैयार होता है।"}, {"s": "A", "qe": "The characteristic 'hopper burn' symptom (circular patches of dried, scorched rice plants) in lowland irrigated paddy is caused by:", "qh": "सिंचित धान के खेतों में गोलाकार सूखे झुलसे धब्बों वाला विशिष्ट 'हॉपर बर्न' (Hopper burn) लक्षण किस कीट से उत्पन्न होता है?", "oe": ["Dicladispa armigera", "Nephotettix virescens", "Leptocorisa acuta", "Nilaparvata lugens"], "oh": ["डाइक्लैडिस्पा आर्मीजेरा (हिस्पा)", "नेफोटेटिक्स वाइरेसेंस (GLH)", "लेप्टोकोरिसा एक्यूटा (गंधी बग)", "निलापरवता लुगेंस (BPH)"], "a": 3, "ee": "Brown Planthopper (Nilaparvata lugens) sucks phloem sap at the base of tillers, causing rapid drying ('hopper burn') and transmitting grassy stunt/ragged stunt viruses.", "eh": "भूरा फुदका (Nilaparvata lugens) कल्लों के आधार से रस चूसकर 'हॉपर बर्न' पैदा करता है और ग्रासी स्टंट विषाणु फैलाता है।"}, {"s": "A", "qe": "In cotton, the 'rosette flower' symptom where petals remain tightly twisted together and fail to open properly is diagnostic of infestation by:", "qh": "कपास में 'रोज़ेट पुष्प' लक्षण, जिसमें पंखुड़ियाँ आपस में लिपटी रहती हैं और फूल ठीक से नहीं खुलता, किस कीट के प्रकोप का सूचक है?", "oe": ["Pectinophora gossypiella", "Earias vittella borer", "Helicoverpa armigera", "Spodoptera litura moth"], "oh": ["पेक्टिनोफोरा गॉसीपिएला", "ईरियास विटेला", "हेलिकोवर्पा आर्मीजेरा", "स्पोडोप्टेरा लिटुरा"], "a": 0, "ee": "Pink bollworm (Pectinophora gossypiella) larvae web flower petals together forming 'rosette flowers' and later cause double-seed formation inside bolls.", "eh": "गुलाबी सुंडी (Pectinophora gossypiella) के लार्वा पंखुड़ियों को आपस में बुनकर रोज़ेट पुष्प बनाते हैं और टिंडों में डबल-सीड बनाते हैं।"}, {"s": "A", "qe": "Which insect order possesses 'tegmina' (leathery forewings), chewing mouthparts, and paurometabolous (gradual) metamorphosis?", "qh": "किस कीट गण में चर्मिल अग्रपंख (टेग्मिना), काटने-चबाने वाले मुखांग और क्रमिक कायांतरण (पॉरोमेटाबोलस) पाया जाता है?", "oe": ["Coleoptera", "Orthoptera", "Hemiptera", "Diptera"], "oh": ["कोलियोप्टेरा", "ऑर्थोप्टेरा", "हेमिप्टेरा", "डिप्टेरा"], "a": 1, "ee": "Orthoptera (grasshoppers, locusts, crickets) have leathery forewings (tegmina), hind jumping legs, and gradual metamorphosis; Coleoptera have hardened elytra.", "eh": "ऑर्थोप्टेरा (टिड्डी, झींगुर) में चर्मिल टेग्मिना और क्रमिक कायांतरण होता है; कोलियोप्टेरा में कठोर इलाइट्रा और हेमिप्टेरा में हेमीइलाइट्रा होते हैं।"}, {"s": "A", "qe": "Which entomopathogenic fungus causes 'white muscardine' disease in silkworms and is commercially formulated as a biopesticide against borers and white grubs?", "qh": "कौन सा कीट-रोगजनक कवक रेशमकीट में 'व्हाइट मस्कार्डिन' रोग करता है और छेदकों व सफेद लट के विरुद्ध जैव-कीटनाशी के रूप में प्रयुक्त होता है?", "oe": ["Nomuraea rileyi", "Metarhizium anisopliae", "Beauveria bassiana", "Verticillium lecanii"], "oh": ["नोम्यूरिया रिलेई", "मेटाराइज़ियम एनिसोप्ली", "ब्यूवेरिया बैसियाना", "वर्टिसिलियम लेकेनाई"], "a": 2, "ee": "Beauveria bassiana causes white muscardine; Metarhizium anisopliae causes green muscardine; Lecanicillium (Verticillium) lecanii targets sucking pests.", "eh": "ब्यूवेरिया बैसियाना सफेद मस्कार्डिन और मेटाराइज़ियम हरा मस्कार्डिन रोग उत्पन्न करता है; वर्टिसिलियम रस चूसने वाले कीटों हेतु प्रयुक्त है।"}, {"s": "A", "qe": "In lac cultivation in India, the superior-quality, light-colored 'Kusumi' lac strain is harvested primarily from which host tree?", "qh": "भारत में लाख की खेती में उच्च गुणवत्ता वाली हल्के रंग की 'कुसुमी' लाख प्रजाति मुख्यतः किस परपोषी वृक्ष से प्राप्त की जाती है?", "oe": ["Ficus religiosa (Peepal)", "Butea monosperma (Palas)", "Ziziphus mauritiana (Ber)", "Schleichera oleosa (Kusum)"], "oh": ["फाइकस रेलिजिओसा (पीपल)", "ब्यूटिया मोनोस्पर्मा (पलाश)", "ज़िज़िफस मॉरिशियाना (बेर)", "श्लिचेरा ओलियोसा (कुसुम)"], "a": 3, "ee": "Kerria lacca has two strains: Kusumi (reared on Kusum, Schleichera oleosa — superior quality) and Rangeeni (reared on Palas and Ber — higher total volume).", "eh": "लाख कीट (Kerria lacca) की कुसुमी नस्ल कुसुम वृक्ष पर पलती है और सर्वोत्तम गुणवत्ता की लाख देती है; रंगीनी नस्ल पलाश व बेर पर पलती है।"}, {"s": "A", "qe": "Which botanical insecticide derived from seeds of Azadirachta indica acts predominantly as an antifeedant, growth regulator, and ecdysis disruptor?", "qh": "नीम (Azadirachta indica) के बीजों से प्राप्त कौन सा वानस्पतिक कीटनाशी मुख्यतः भोजन-निरोधक, वृद्धि नियामक और निर्मोचन अवरोधक के रूप में कार्य करता है?", "oe": ["Azadirachtin", "Pyrethrin I", "Rotenone oil", "Nicotine oil"], "oh": ["एज़ाडिरेक्टिन", "पाइरेथ्रिन रस", "रोटेनोन रस", "निकोटीन रस"], "a": 0, "ee": "Azadirachtin (a limonoid tetranortriterpenoid from neem kernels) disrupts ecdysteroid/JH balance, causing antifeedancy and failed molting in insect pests.", "eh": "नीम की निंबोली से प्राप्त एज़ाडिरेक्टिन कीटों में भोजन-निरोधन और निर्मोचन (मोल्टिंग) अवरोध उत्पन्न करता है।"}, {"s": "A", "qe": "The pest 'Chilo partellus' causes dead hearts in early vegetative stage and stem tunneling in later stages of which major Kharif cereal crops?", "qh": "'काइलो पार्टेलस' (Chilo partellus) किन प्रमुख खरीफ अनाज फसलों की प्रारंभिक अवस्था में डेड हार्ट और बाद में तने में सुरंग बनाता है?", "oe": ["Rice and wheat", "Maize and sorghum", "Barley and oats", "Ragi and foxtail"], "oh": ["धान और गेहूँ", "मक्का और ज्वार", "जौ और जई", "रागी और कांगनी"], "a": 1, "ee": "Spotted stem borer (Chilo partellus) is the most destructive stem borer of maize and sorghum in India, causing shot-holes on leaves and dead hearts.", "eh": "धब्बेदार तना छेदक (Chilo partellus) मक्का और ज्वार का प्रमुख कीट है जो पत्तियों में शॉट-होल और तने में डेड हार्ट बनाता है।"}, {"s": "A", "qe": "In the Destructive Insects and Pests (DIP) Act, 1914 of India, 'domestic quarantine' regulations were historically enforced to restrict spread of which pest from Tamil Nadu hills?", "qh": "भारत के विनाशकारी कीट एवं पीड़क अधिनियम (1914) के अंतर्गत तमिलनाडु की पहाड़ियों से किस कीट के प्रसार को रोकने हेतु घरेलू संगरोध लगाया गया?", "oe": ["Cotton whitefly and Mealybug", "Desert locust and Fall armyworm", "San Jose scale and Golden nematode", "Mustard aphid and Sawfly"], "oh": ["कपास सफेद मक्खी और मिलीबग", "रेगिस्तानी टिड्डी और फॉल आर्मीवर्म", "सैन जोस स्केल और सुनहरा सूत्रकृमि", "सरसों माहूँ और आरा मक्खी"], "a": 2, "ee": "Domestic quarantine in India restricted movement of Potato Golden Nematode (Globodera rostochiensis) from Nilgiris, San Jose scale, Banana Bunchy Top, and Potato Wart.", "eh": "नीलगिरि से आलू के सुनहरे सूत्रकृमि (Globodera), सैन जोस स्केल, केला बंची टॉप व आलू मस्सा के प्रसार को रोकने हेतु घरेलू संगरोध लागू किया गया।"}, {"s": "A", "qe": "Late blight of potato, which triggered the historic Irish Famine of 1845, is caused by the Oomycete pathogen:", "qh": "आलू का पछेती झुलसा रोग, जिसके कारण 1845 का ऐतिहासिक आयरिश अकाल पड़ा, किस ओमाइसीट रोगजनक से होता है?", "oe": ["Ralstonia solanacearum", "Alternaria solani", "Synchytrium endobioticum", "Phytophthora infestans"], "oh": ["रैल्स्टोनिया सोलेनेसिएरम", "अल्टरनेरिया सोलेनाई", "सिंकिट्रियम एंडोबायोटिकम", "फाइटोफ्थोरा इन्फेस्टैंस"], "a": 3, "ee": "Phytophthora infestans (Stramenopila/Oomycota) causes late blight; Alternaria solani causes early blight (concentric target-board rings); Synchytrium causes wart.", "eh": "फाइटोफ्थोरा इन्फेस्टैंस पछेती झुलसा करता है; अल्टरनेरिया सोलेनाई अगेती झुलसा और सिंकिट्रियम आलू मस्सा रोग करता है।"}, {"s": "A", "qe": "Which disease of sugarcane is characterized by longitudinal reddening of internal split stalk tissues interrupted by white transverse bands and an alcoholic odor?", "qh": "गन्ने के किस रोग में तने को चीरने पर भीतर लाल ऊतकों के बीच सफेद अनुप्रस्थ पट्टियाँ और एल्कोहॉल जैसी गंध दिखाई देती है?", "oe": ["Red rot (Colletotrichum falcatum)", "Whip smut (Sporisorium scitamineum)", "Grassy shoot (Phytoplasma)", "Wilt disease (Fusarium sacchari)"], "oh": ["लाल सड़न (कोलेटोट्राइकम फाल्केटम)", "कंडुआ रोग (स्पोरीसोरियम)", "घास प्ररोह रोग (फाइटोप्लाज्मा)", "उकठा रोग (फ्यूजेरियम सैकेराई)"], "a": 0, "ee": "Red rot ('cancer of sugarcane'), caused by Colletotrichum falcatum, exhibits diagnostic white transverse patches inside reddened internodes and sour alcoholic smell.", "eh": "लाल सड़न (कोलेटोट्राइकम फाल्केटम) गन्ने का कैंसर कहलाता है; इसमें लाल गूदे में सफेद आड़ी पट्टियाँ व शराब जैसी गंध मिलती है।"}, {"s": "A", "qe": "Karnal bunt of wheat, first reported by Mitra (1931) from Karnal, imparts a distinct rotten-fish odor to infected grains due to production of trimethylamine by:", "qh": "मित्रा (1931) द्वारा करनाल में प्रथम बार खोजा गया गेहूँ का करनाल बंट रोग किस कवक द्वारा ट्राइमेथिलएमीन बनने से सड़ी मछली जैसी गंध देता है?", "oe": ["Ustilago tritici", "Tilletia indica", "Urocystis agropyri", "Puccinia striiformis"], "oh": ["अस्टिलागो ट्रिटिसाई", "टिलेशिया इंडिका", "युरोसिस्टिस एग्रोपायरी", "पक्सीनिया स्ट्राइफॉर्मिस"], "a": 1, "ee": "Tilletia indica (Neovossia indica) causes partial bunt (Karnal bunt) with fishy trimethylamine odor; it is soil-, seed-, and air-borne (floral infection at heading).", "eh": "टिलेशिया इंडिका (नियोवोसिया इंडिका) गेहूँ में करनाल बंट करता है जिसमें ट्राइमेथिलएमीन के कारण सड़ी मछली जैसी गंध आती है।"}, {"s": "A", "qe": "The classic 'gene-for-gene' hypothesis explaining specific host resistance and pathogen avirulence interactions (studied in flax rust, Melampsora lini) was proposed by:", "qh": "अलसी रतुआ (Melampsora lini) के अध्ययन से परपोषी प्रतिरोध और रोगजनक अविषाणुता हेतु 'जीन-फॉर-जीन' परिकल्पना किसने प्रस्तुत की?", "oe": ["Anton de Bary (1861)", "J.E. Vanderplank (1963)", "H.H. Flor (1946)", "E.J. Butler (1918)"], "oh": ["एंटन डी बैरी (1861)", "जे.ई. वेंडरप्लैंक (1963)", "एच.एच. फ्लोर (1946)", "ई.जे. बटलर (1918)"], "a": 2, "ee": "H.H. Flor formulated the gene-for-gene concept (each host R-gene matches a pathogen Avr-gene); Vanderplank introduced vertical vs. horizontal resistance concepts.", "eh": "एच.एच. फ्लोर ने जीन-फॉर-जीन परिकल्पना दी, जबकि वेंडरप्लैंक ने ऊर्ध्वाधर और क्षैतिज प्रतिरोध की अवधारणा प्रस्तुत की।"}, {"s": "A", "qe": "Citrus canker, producing raised corky crater-like lesions surrounded by a yellow halo on leaves, twigs, and fruits, is caused by:", "qh": "नींबूवर्गीय फलों, पत्तियों व टहनियों पर पीले घेरे से घिरे उभरे हुए कॉर्की धब्बे बनाने वाला सिट्रस कैंकर रोग किससे होता है?", "oe": ["Citrus tristeza closterovirus", "Candidatus Liberibacter asiaticus", "Phytophthora citrophthora", "Xanthomonas citri subsp. citri"], "oh": ["सिट्रस ट्रिस्टेज़ा क्लोस्टेरोवायरस", "कैंडिडेटस लिबरीबैक्टर एशियाटिकस", "फाइटोफ्थोरा सिट्रोफ्थोरा", "ज़ैंथोमोनास सिट्राई उपप्रजाति सिट्राई"], "a": 3, "ee": "Citrus canker is a bacterial disease caused by Xanthomonas citri (aggravated by citrus leaf miner wounds); Liberibacter causes citrus greening (HLB).", "eh": "सिट्रस कैंकर जीवाणु ज़ैंथोमोनास सिट्राई से होता है (पत्ती सुरंगक से बढ़ता है); लिबरीबैक्टर से सिट्रस ग्रीनिंग रोग होता है।"}, {"s": "A", "qe": "In biological control of soil-borne fungal wilts and root rots (Fusarium, Rhizoctonia, Pythium), the antagonistic fungus Trichoderma viride acts via:", "qh": "मृदा-जनित कवक उकठा और जड़ सड़न के जैविक नियंत्रण में प्रतिपक्षी कवक ट्राइकोडर्मा विरिडी किस क्रियाविधि से रोगजनकों को दबाता है?", "oe": ["Mycoparasitism, antibiosis, and competition", "Direct viral lysis of fungal hyphae", "Systemic stomatal closure in host", "Inhibition of soil nitrification"], "oh": ["कवक-परजीविता, प्रतिजीविता और प्रतिस्पर्धा", "कवक तंतुओं का प्रत्यक्ष विषाणु अपघटन", "परपोषी में प्रणालीगत रंध्र बंद करना", "मृदा नाइट्रीकरण प्रक्रिया अवरुद्ध करना"], "a": 0, "ee": "Trichoderma spp. coil around pathogen hyphae (mycoparasitism), secrete cell-wall lytic enzymes (chitinases, glucanases) and antibiotics (gliotoxin, viridin), and outcompete pathogens.", "eh": "ट्राइकोडर्मा कवक-परजीविता, काइटिनेज़/एंटीबायोटिक स्राव (प्रतिजीविता) और पोषक प्रतिस्पर्धा द्वारा मृदा-जनित रोगजनकों को नष्ट करता है।"}, {"s": "A", "qe": "Which plant-parasitic nematode causes 'Molya disease' of wheat and barley in Rajasthan and Haryana, leading to stunted patchy growth and bushy shallow roots?", "qh": "राजस्थान और हरियाणा में गेहूँ व जौ का 'मोल्या रोग' (बौनी धब्बेदार वृद्धि व झाड़ीनुमा उथली जड़ें) किस पादप-परजीवी सूत्रकृमि से होता है?", "oe": ["Meloidogyne graminicola", "Heterodera avenae", "Tylenchulus semipenetrans", "Aphelenchoides besseyi"], "oh": ["मेलॉइडोगाइन ग्रैमिनिकोला", "हेटेरोडेरा एवेनी", "टाइलेंकुलस सेमिपेनेट्रेंस", "एफेलेंकोइड्स बेसेई"], "a": 1, "ee": "Cereal cyst nematode (Heterodera avenae) causes Molya disease in wheat and barley; Tylenchulus causes citrus slow decline; Aphelenchoides besseyi causes white tip of rice.", "eh": "अनाज सिस्ट सूत्रकृमि (Heterodera avenae) गेहूँ व जौ में मोल्या रोग करता है; एफेलेंकोइड्स बेसेई धान में व्हाइट टिप रोग करता है।"}, {"s": "A", "qe": "The causal agent of 'Little leaf of brinjal', characterized by drastic reduction in leaf lamina size, bushy witches'-broom appearance, and floral virescence, is:", "qh": "बैंगन का 'लघु पर्ण' (Little leaf) रोग, जिसमें पत्तियाँ अत्यंत छोटी, पौधा झाड़ीनुमा और फूल हरे हो जाते हैं, किस रोगजनक से होता है?", "oe": ["Potyvirus transmitted by cotton aphid", "Viroid transmitted by mechanical sap", "Phytoplasma transmitted by leafhopper", "Fungus transmitted through soil debris"], "oh": ["कपास माहूँ द्वारा प्रसारित पॉटीवायरस", "यांत्रिक रस द्वारा प्रसारित वायरोइड", "फुदके द्वारा प्रसारित फाइटोप्लाज्मा", "मृदा अवशेष द्वारा प्रसारित कवक"], "a": 2, "ee": "Little leaf of brinjal is caused by a phloem-limited, cell-wall-less Phytoplasma transmitted by the leafhopper Hishimonus phycitis; tetracycline suppresses symptoms.", "eh": "बैंगन का लघु पर्ण रोग फाइटोप्लाज्मा (कोशिका भित्ति रहित) से होता है और इसका वाहक फुदका (Hishimonus phycitis) है।"}, {"s": "A", "qe": "If the price of onion rises by 20% and the quantity demanded declines by only 6%, the price elasticity of demand (|Ep|) is:", "qh": "यदि प्याज की कीमत में 20% की वृद्धि होने पर मांगी गई मात्रा केवल 6% घटती है, तो मांग की कीमत लोच (|Ep|) कितनी होगी?", "oe": ["0.06 (Perfectly inelastic)", "3.33 (Relatively elastic)", "1.00 (Unitary elastic)", "0.30 (Relatively inelastic)"], "oh": ["0.06 (पूर्णतः बेलोचदार)", "3.33 (सापेक्षतः लोचदार)", "1.00 (इकाई लोचदार)", "0.30 (सापेक्षतः बेलोचदार)"], "a": 3, "ee": "|Ep| = % change in Q / % change in P = 6% / 20% = 0.30 (< 1), indicating relatively inelastic demand typical of essential farm commodities.", "eh": "मांग की कीमत लोच = 6% / 20% = 0.30 (< 1), जो आवश्यक कृषि जिंसों की सापेक्षतः बेलोचदार मांग को दर्शाती है।"}, {"s": "A", "qe": "The National Bank for Agriculture and Rural Development (NABARD) was established on 12 July 1982 based on the recommendations of which committee?", "qh": "राष्ट्रीय कृषि और ग्रामीण विकास बैंक (NABARD) की स्थापना 12 जुलाई 1982 को किस समिति की सिफारिशों पर की गई थी?", "oe": ["B. Sivaraman Committee", "M. Narasimham Committee", "M.S. Swaminathan Commission", "Ashok Dalwai Committee"], "oh": ["बी. शिवरामन समिति", "एम. नरसिम्हम समिति", "एम.एस. स्वामीनाथन आयोग", "अशोक दलवई समिति"], "a": 0, "ee": "NABARD was set up in 1982 on the recommendation of the Sivaraman Committee (CRAFICARD); Narasimham led to RRBs (1975); Dalwai chaired Doubling Farmers' Income.", "eh": "नाबार्ड की स्थापना 1982 में शिवरामन समिति की सिफारिश पर हुई; नरसिम्हम समिति से RRB और दलवई समिति किसानों की आय दोगुनी करने से जुड़ी है।"}, {"s": "A", "qe": "In extension education, the five-step innovation-decision process defined by Rogers proceeds in which exact chronological sequence?", "qh": "प्रसार शिक्षा में रोजर्स द्वारा परिभाषित पाँच-चरणीय नवाचार-निर्णय प्रक्रिया किस सटीक कालानुक्रमिक क्रम में आगे बढ़ती है?", "oe": ["Awareness -> Interest -> Evaluation -> Trial -> Confirmation", "Knowledge -> Persuasion -> Decision -> Implementation -> Confirmation", "Persuasion -> Knowledge -> Trial -> Decision -> Adoption", "Knowledge -> Decision -> Persuasion -> Confirmation -> Action"], "oh": ["जागरूकता → रुचि → मूल्यांकन → परीक्षण → पुष्टिकरण", "ज्ञान → अनुनय → निर्णय → कार्यान्वयन → पुष्टिकरण", "अनुनय → ज्ञान → परीक्षण → निर्णय → अंगीकरण", "ज्ञान → निर्णय → अनुनय → पुष्टिकरण → क्रिया"], "a": 1, "ee": "Rogers' revised 5-stage Innovation-Decision Process: Knowledge -> Persuasion -> Decision -> Implementation -> Confirmation (earlier AIETA was Adoption Process).", "eh": "रोजर्स की संशोधित नवाचार-निर्णय प्रक्रिया का क्रम: ज्ञान → अनुनय → निर्णय → कार्यान्वयन → पुष्टिकरण है।"}, {"s": "A", "qe": "Which apex agricultural extension training system introduced in India during 1974 (World Bank funded, Daniel Benor) relied on fortnightly visits by Village Extension Workers?", "qh": "1974 में भारत में विश्व बैंक सहायता से (डेनियल बेनोर) प्रारंभ किस कृषि प्रसार प्रणाली में ग्राम प्रसार कार्यकर्ताओं के पाक्षिक दौरे होते थे?", "oe": ["National Agricultural Technology Project", "Intensive Agricultural District Programme", "Training and Visit (T&V) System", "Lab-to-Land Programme (ICAR)"], "oh": ["राष्ट्रीय कृषि प्रौद्योगिकी परियोजना", "सघन कृषि जिला कार्यक्रम (IADP)", "प्रशिक्षण एवं भ्रमण (T&V) प्रणाली", "प्रयोगशाला से खेत कार्यक्रम"], "a": 2, "ee": "The Training and Visit (T&V) system designed by Daniel Benor featured fixed fortnightly training of VEWs by Subject Matter Specialists and scheduled visits to contact farmers.", "eh": "डेनियल बेनोर द्वारा विकसित प्रशिक्षण एवं भ्रमण (T&V) प्रणाली में ग्राम प्रसार कार्यकर्ताओं के पाक्षिक प्रशिक्षण व निश्चित खेत भ्रमण होते थे।"}, {"s": "A", "qe": "In a mouldboard plough, the downward inclination of the share tip below the horizontal plane that ensures proper penetration into hard soil is called:", "qh": "मिट्टी पलटने वाले हल (Mouldboard plough) में कठोर मृदा में उचित धँसाव हेतु फाल की नोक का क्षैतिज तल से नीचे की ओर झुकाव क्या कहलाता है?", "oe": ["Tilt angle pitch", "Horizontal suction", "Throat clearance", "Vertical suction"], "oh": ["झुकाव कोण (Tilt angle)", "क्षैतिज चूषण (Horizontal suction)", "गला अंतराल (Throat clearance)", "ऊर्ध्वाधर चूषण (Vertical suction)"], "a": 3, "ee": "Vertical suction (downward bend of share point, 3-5 mm) controls ploughing depth/penetration, while horizontal suction controls width of cut.", "eh": "ऊर्ध्वाधर चूषण (3-5 मिमी) हल की गहराई में धँसाव नियंत्रित करता है, जबकि क्षैतिज चूषण कटाई की चौड़ाई नियंत्रित करता है।"}, {"s": "A", "qe": "For a centrifugal irrigation pump discharging 20 L/s against a total dynamic head of 15 m, the Water Horse Power (WHP) required equals (1 HP = 75 kg-m/s):", "qh": "15 मीटर कुल गतिशील शीर्ष के विरुद्ध 20 लीटर/सेकंड जल निस्सरण करने वाले अपकेंद्री पंप की जल अश्वशक्ति (WHP) कितनी होगी (1 HP = 75 किग्रा-मी/से)?", "oe": ["4.0 HP", "2.5 HP", "6.0 HP", "8.0 HP"], "oh": ["4.0 अश्वशक्ति", "2.5 अश्वशक्ति", "6.0 अश्वशक्ति", "8.0 अश्वशक्ति"], "a": 0, "ee": "WHP = (Q in L/s x H in m) / 75 = (20 x 15) / 75 = 300 / 75 = 4.0 HP.", "eh": "WHP = (निस्सरण × शीर्ष) / 75 = (20 × 15) / 75 = 4.0 अश्वशक्ति।"}, {"s": "A", "qe": "Which experimental design is statistically mandatory when there are TWO orthogonal fertility gradients (such as slope and irrigation channel direction) in a field?", "qh": "जब खेत में दो परस्पर लंबवत उर्वरता प्रवणताएँ (जैसे ढलान और सिंचाई नाली की दिशा) हों, तो कौन सी प्रयोगात्मक अभिकल्पना अनिवार्य होती है?", "oe": ["Completely Randomized Design", "Latin Square Design (LSD)", "Randomized Block Design", "Split-Plot Design"], "oh": ["पूर्णतः यादृच्छिक अभिकल्पना", "लैटिन वर्ग अभिकल्पना (LSD)", "यादृच्छिक खंड अभिकल्पना", "विभाजित भूखंड अभिकल्पना"], "a": 1, "ee": "Latin Square Design controls two-way heterogeneity (rows and columns) simultaneously, with r = c = t and Error df = (t - 1)(t - 2).", "eh": "लैटिन वर्ग अभिकल्पना (LSD) पंक्तियों और स्तंभों दोनों दिशाओं की मृदा विषमता को एक साथ नियंत्रित करती है।"}, {"s": "A", "qe": "In a Split-Plot Design with two factors (Irrigation regimes and Nitrogen levels), which factor is allocated to the sub-plots to achieve higher statistical precision?", "qh": "दो कारकों (सिंचाई स्तर और नाइट्रोजन मात्रा) वाले विभाजित भूखंड अभिकल्पना (Split-Plot) में अधिक सांख्यिकीय शुद्धता हेतु उप-भूखंड में किसे रखा जाता है?", "oe": ["Factor with fewer experimental levels", "Factor needing larger plot size (Irrigation)", "Factor needing higher precision (Nitrogen)", "Factor showing zero interaction effect"], "oh": ["कम प्रयोगात्मक स्तर वाला कारक", "बड़े भूखंड आकार वाला कारक (सिंचाई)", "अधिक शुद्धता अपेक्षित कारक (नाइट्रोजन)", "शून्य अंतःक्रिया प्रभाव वाला कारक"], "a": 2, "ee": "In Split-Plot designs, bulky/hard-to-apply factors (tillage, irrigation) go to main plots, while factors needing higher precision and interaction testing (nitrogen, varieties) go to sub-plots.", "eh": "विभाजित भूखंड अभिकल्पना में सिंचाई/जुताई जैसे कारक मुख्य भूखंड में और अधिक शुद्धता वाले कारक (नाइट्रोजन/किस्में) उप-भूखंड में रखे जाते हैं।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

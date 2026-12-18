@@ -1,0 +1,431 @@
+{
+  "slug": "day22_test1",
+  "title": "Day 22 · Test 22A: N43 Pests of Rice, Cotton & Sugarcane + Management",
+  "day": 22,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N43",
+  "duration_seconds": 1200,
+  "contents_summary": "N43 Pests of Rice, Cotton & Sugarcane (10 PDF + 10 New)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Infestation of rice by the yellow stem borer (Scirpophaga incertulas) produces 'deadheart' during the vegetative phase and which diagnostic symptom during the reproductive phase?",
+      "qh": "धान में पीले तना छेदक (Scirpophaga incertulas) के प्रकोप से वानस्पतिक अवस्था में 'डेडहार्ट' तथा प्रजनन अवस्था में कौन सा विशिष्ट लक्षण दिखता है?",
+      "oe": [
+        "White earhead",
+        "Silver shoot",
+        "Hopperburn",
+        "Leaf skeletonizing"
+      ],
+      "oh": [
+        "सफेद बाली",
+        "सिल्वर शूट",
+        "हॉपरबर्न",
+        "पत्ती का जालीदार होना"
+      ],
+      "a": 0,
+      "ee": "Yellow stem borer kills central shoots in young plants (deadheart) and severs panicle bases at flowering, leaving empty white chaffy panicles (white earheads).",
+      "eh": "पीला तना छेदक प्रारंभिक अवस्था में डेडहार्ट और बाली निकलने पर सफेद खोखली बाली (व्हाइट ईयर) बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The 'silver shoot' or 'onion leaf' malformation in transplanted rice—where the central leaf sheath transforms into a hollow silvery tubular gall—is caused by:",
+      "qh": "रोपित धान में 'सिल्वर शूट' या 'प्याज जैसी पत्ती' (केंद्रीय पत्ती का खोखली चाँदी जैसी नली में बदलना) किस कीट के कारण होता है?",
+      "oe": [
+        "Yellow stem borer",
+        "Rice gall midge",
+        "Brown planthopper",
+        "Rice leaf folder"
+      ],
+      "oh": [
+        "पीला तना छेदक",
+        "धान गॉल मिज",
+        "भूरा फुदका (BPH)",
+        "धान पत्ता लपेटक"
+      ],
+      "a": 1,
+      "ee": "Rice gall midge (Orseolia oryzae, Diptera: Cecidomyiidae) maggots feed at the apical meristem, secreting cecidogen that turns the tiller into a sterile silver shoot.",
+      "eh": "धान गॉल मिज (Orseolia oryzae) का मैगट शीर्ष वृद्धि बिंदु पर सेसिडोजेन स्रावित कर कल्ले को बंध्य सिल्वर शूट में बदल देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Brown planthopper (Nilaparvata lugens) causes circular patches of scorched, dried rice plants ('hopperburn') and also acts as the specific vector of:",
+      "qh": "भूरा फुदका (Nilaparvata lugens) धान में गोलाकार झुलसे धब्बे ('हॉपरबर्न') बनाता है और किस विषाणु रोग का विशिष्ट वाहक भी है?",
+      "oe": [
+        "Rice tungro virus",
+        "Rice stripe virus",
+        "Grassy and ragged stunt",
+        "Rice dwarf virus"
+      ],
+      "oh": [
+        "धान टुंगरो विषाणु",
+        "धान स्ट्राइप विषाणु",
+        "ग्रासी व रैग्ड स्टंट",
+        "धान ड्वार्फ विषाणु"
+      ],
+      "a": 2,
+      "ee": "BPH transmits Rice Grassy Stunt Virus (RGSV) and Rice Ragged Stunt Virus (RRSV); Rice Tungro Virus is transmitted by green leafhopper (Nephotettix virescens).",
+      "eh": "भूरा फुदका ग्रासी स्टंट व रैग्ड स्टंट विषाणु फैलाता है, जबकि हरा फुदका (Nephotettix) धान टुंगरो विषाणु का वाहक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which cultural practice in rice transplanting specifically removes egg masses of yellow stem borer laid near leaf tips before main-field establishment?",
+      "qh": "धान की रोपाई के समय कौन सी शस्य क्रिया मुख्य खेत में स्थापना से पहले पत्तियों के अग्रभाग पर दिए गए पीले तना छेदक के अंड-समूह को हटाती है?",
+      "oe": [
+        "Forming 30 cm alleyways",
+        "Deep summer ploughing",
+        "Alternate wetting and drying",
+        "Clipping seedling leaf tips"
+      ],
+      "oh": [
+        "30 सेमी गलियारे बनाना",
+        "गहरी ग्रीष्मकालीन जुताई",
+        "एकांतर सिंचाई व सुखाना",
+        "पौध की पत्तियों के सिरे काटना"
+      ],
+      "a": 3,
+      "ee": "Yellow stem borer females lay buff-colored hair-covered egg masses near leaf tips; clipping 2–3 cm of nursery seedling tips before transplanting removes them.",
+      "eh": "पीला तना छेदक पत्तियों के सिरों पर अंडे देता है; रोपाई से पहले पौध के ऊपरी सिरे काटने से अंड-समूह नष्ट हो जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Rice gundhi bug (Leptocorisa acuta) causes maximum economic damage at which exact crop phenological stage, leaving chaffy grains with brown puncture spots?",
+      "qh": "धान का गंधी बग (Leptocorisa acuta) किस विशिष्ट फसल अवस्था पर सर्वाधिक आर्थिक क्षति करता है, जिससे दाने खोखले व भूरे धब्बेदार हो जाते हैं?",
+      "oe": [
+        "Milky grain-filling stage",
+        "Active tillering stage",
+        "Nursery seedling stage",
+        "Hard dough maturity stage"
+      ],
+      "oh": [
+        "दुग्धावस्था",
+        "सक्रिय कल्ले अवस्था",
+        "नर्सरी पौध अवस्था",
+        "कठोर परिपक्वता अवस्था"
+      ],
+      "a": 0,
+      "ee": "Nymphs and adults of Leptocorisa acuta suck sap exclusively from developing grains during the milky stage, emitting a characteristic foul odor.",
+      "eh": "गंधी बग के निम्फ व वयस्क दुग्धावस्था में बनते दानों का रस चूसकर उन्हें खोखला कर देते हैं और तीव्र दुर्गंध छोड़ते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In cotton, 'rosette flowers' (interlocked petals) and 'double seeds' (two adjacent seeds hollowed and webbed together for diapause) are unmistakable field symptoms of:",
+      "qh": "कपास में 'रोसेट फूल' (आपस में लिपटी पंखुड़ियाँ) और 'डबल सीड' (दो बीजों का जुड़ना) किस प्रमुख कीट के स्पष्ट पहचान लक्षण हैं?",
+      "oe": [
+        "American bollworm",
+        "Pink bollworm",
+        "Spotted bollworm",
+        "Cotton whitefly"
+      ],
+      "oh": [
+        "अमेरिकन बॉलवर्म",
+        "गुलाबी सुंडी",
+        "चित्तीदार सुंडी",
+        "कपास सफेद मक्खी"
+      ],
+      "a": 1,
+      "ee": "Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bolls where mature larvae diapause.",
+      "eh": "गुलाबी सुंडी (Pectinophora gossypiella) फूलों को रोसेट बनाती है और टिंडों में दो बीजों को जोड़कर डबल सीड में सुषुप्त रहती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which bollworm pest of cotton is uniquely identified in the field by larvae feeding with their head thrust inside a circular boll bore-hole while the rest of the body hangs outside?",
+      "qh": "कपास की किस सुंडी की पहचान खेत में इस बात से होती है कि लार्वा गोलाकार छेद में केवल सिर अंदर डालकर खाता है और शेष शरीर बाहर लटका रहता है?",
+      "oe": [
+        "Pink bollworm",
+        "Spotted bollworm",
+        "American bollworm",
+        "Tobacco caterpillar"
+      ],
+      "oh": [
+        "गुलाबी सुंडी",
+        "चित्तीदार सुंडी",
+        "अमेरिकन बॉलवर्म",
+        "तम्बाकू इल्ली"
+      ],
+      "a": 2,
+      "ee": "Helicoverpa armigera (American bollworm) makes clean circular holes in squares and bolls with its anterior body inside and posterior outside, causing flared squares.",
+      "eh": "अमेरिकन बॉलवर्म (Helicoverpa armigera) टिंडे में गोल छेद कर केवल सिर अंदर डालता है और शेष शरीर बाहर रहता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Cotton whitefly (Bemisia tabaci, Aleyrodidae) causes direct sap depletion, honeydew-induced sooty mold on lint, and transmits which devastating viral disease of North Indian cotton?",
+      "qh": "कपास की सफेद मक्खी (Bemisia tabaci) रस चूसने व काली फफूँद के अतिरिक्त उत्तर भारतीय कपास में किस विनाशकारी विषाणु रोग की वाहक है?",
+      "oe": [
+        "Cotton stenosis virus",
+        "Cotton yellow vein virus",
+        "Cotton mosaic virus",
+        "Cotton leaf curl virus"
+      ],
+      "oh": [
+        "कपास स्टेनोसिस विषाणु",
+        "कपास पीत शिरा विषाणु",
+        "कपास मोज़ेक विषाणु",
+        "कपास पर्ण कुंचन विषाणु"
+      ],
+      "a": 3,
+      "ee": "Bemisia tabaci is the sole vector of Cotton Leaf Curl Virus (CLCuV, a begomovirus) causing vein thickening, upward leaf curling, and enations.",
+      "eh": "सफेद मक्खी कपास पर्ण कुंचन विषाणु (CLCuV) की वाहक है जिससे पत्तियाँ मुड़ जाती हैं और शिराएँ मोटी हो जाती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In sugarcane, rows of parallel 'shot holes' across unfurling leaves followed by a 'bunchy top' appearance from side-shoot sprouting are diagnostic of:",
+      "qh": "गन्ने में खुलती पत्तियों पर समानांतर 'शॉट होल' और पार्श्व कल्लों से 'बंची टॉप' (गुच्छेदार शीर्ष) लक्षण किस कीट की स्पष्ट पहचान है?",
+      "oe": [
+        "Top shoot borer",
+        "Early shoot borer",
+        "Internode borer",
+        "Root borer"
+      ],
+      "oh": [
+        "शीर्ष तना छेदक (Top borer)",
+        "अगेती तना छेदक",
+        "पोर छेदक (Internode)",
+        "जड़ छेदक (Root borer)"
+      ],
+      "a": 0,
+      "ee": "Top shoot borer (Scirpophaga excerptalis) kills the apical growing point of mature canes, triggering lateral bud sprouting into a characteristic bunchy top.",
+      "eh": "शीर्ष तना छेदक (Scirpophaga excerptalis) गन्ने का शीर्ष वृद्धि बिंदु नष्ट कर देता है जिससे पार्श्व कलियाँ फूटकर बंची टॉप बनाती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which classical Indian biological control success utilizes the lepidopteran ectoparasitoid Epiricania melanoleuca to suppress outbreaks of sugarcane leafhopper?",
+      "qh": "भारत की किस प्रसिद्ध जैविक नियंत्रण सफलता में गन्ना पायरिला (लीफहॉपर) के प्रकोप को दबाने हेतु लेपिडोप्टेरान बाह्य-परजीवी Epiricania melanoleuca का उपयोग होता है?",
+      "oe": [
+        "Sugarcane woolly aphid",
+        "Sugarcane pyrilla",
+        "Sugarcane scale insect",
+        "Sugarcane whitefly"
+      ],
+      "oh": [
+        "गन्ना ऊनी माहूँ",
+        "गन्ना पायरिला",
+        "गन्ना शल्क कीट",
+        "गन्ना सफेद मक्खी"
+      ],
+      "a": 1,
+      "ee": "Releasing 4,000–5,000 cocoons or 4–5 lakh eggs/ha of Epiricania melanoleuca provides complete biological control of Pyrilla perpusilla without chemical sprays.",
+      "eh": "प्रति हेक्टेयर 4,000–5,000 कोकून या 4–5 लाख अंडे Epiricania melanoleuca छोड़ने से गन्ना पायरिला का पूर्ण जैविक नियंत्रण होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Early shoot borer of sugarcane (Chilo infuscatellus) causes deadhearts in 1–3 month old crops that emit a foul odor when pulled; which cultural operation best checks it?",
+      "qh": "गन्ने का अगेती तना छेदक (Chilo infuscatellus) 1–3 माह की फसल में दुर्गंधयुक्त डेडहार्ट बनाता है; कौन सी शस्य क्रिया इसे सर्वोत्तम नियंत्रित करती है?",
+      "oe": [
+        "Clipping leaf tips",
+        "Flooding for 10 days",
+        "Trash mulching and earthing up",
+        "Detrashing mature canes"
+      ],
+      "oh": [
+        "पत्तियों के सिरे काटना",
+        "10 दिन जलभराव करना",
+        "पत्ती मल्चिंग व मिट्टी चढ़ाना",
+        "परिपक्व गन्ने की सूखी पत्ती हटाना"
+      ],
+      "a": 2,
+      "ee": "Trash mulching (10–15 cm thick) conserves moisture and lowers soil temperature, while timely earthing up and frequent irrigation prevent Chilo infuscatellus buildup.",
+      "eh": "10–15 सेमी सूखी पत्ती की मल्चिंग, समय पर मिट्टी चढ़ाना और नियमित सिंचाई अगेती तना छेदक को प्रभावी ढंग से रोकती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which specific cultural layout in transplanted rice fields creates microclimate ventilation and spray access to prevent brown planthopper (BPH) hopperburn?",
+      "qh": "रोपित धान के खेतों में कौन सी शस्य व्यवस्था सूक्ष्म-जलवायु में वायु संचार बढ़ाकर और छिड़काव सुलभ बनाकर भूरे फुदके (BPH) से बचाती है?",
+      "oe": [
+        "Zero-tillage dry seeding",
+        "Double nitrogen top-dressing",
+        "Continuous deep standing water",
+        "30 cm alleyways every 2 m"
+      ],
+      "oh": [
+        "शून्य-जुताई सूखी बुवाई",
+        "दोगुनी नाइट्रोजन टॉप-ड्रेसिंग",
+        "निरंतर गहरा खड़ा पानी",
+        "प्रत्येक 2 मी पर 30 सेमी गलियारा"
+      ],
+      "a": 3,
+      "ee": "Leaving 30 cm wide alleyways after every 2 meters of rice rows lowers canopy humidity, lets sunlight reach the plant base where BPH feeds, and allows targeted spraying.",
+      "eh": "प्रत्येक 2 मीटर पर 30 सेमी गलियारा छोड़ने से पौधों के आधार पर धूप व हवा पहुँचती है जिससे BPH की वृद्धि रुकती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Sugarcane woolly aphid (Ceratovacuna lanigera), which forms dense white cottony colonies on leaf undersides and reduces sucrose recovery, is naturally controlled by:",
+      "qh": "गन्ने का ऊनी माहूँ (Ceratovacuna lanigera), जो पत्तियों की निचली सतह पर सफेद रूई जैसी कॉलोनी बनाकर शर्करा घटाता है, का प्रमुख जैविक परभक्षी कौन है?",
+      "oe": [
+        "Dipha aphidivora",
+        "Rodolia cardinalis",
+        "Trichogramma japonicum",
+        "Bracon hebetor"
+      ],
+      "oh": [
+        "डिफा एफिडीवोरा",
+        "रोडोलिया कार्डिनैलिस",
+        "ट्राइकोग्रामा जैपोनिकम",
+        "ब्रैकॉन हेबेटर"
+      ],
+      "a": 0,
+      "ee": "Dipha aphidivora (pyralid predator) and Micromus igorotus (brown lacewing) @ 1,000 larvae/ha effectively suppress sugarcane woolly aphid across Maharashtra and Karnataka.",
+      "eh": "डिफा एफिडीवोरा और माइक्रोमस आइगोरोटस परभक्षी गन्ने के ऊनी माहूँ का अत्यंत प्रभावी जैविक नियंत्रण करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "During the early vegetative stage of cotton (before flowering), drooping and drying of terminal shoots with bore holes plugged by excreta is specifically caused by:",
+      "qh": "कपास की प्रारंभिक वानस्पतिक अवस्था (फूल आने से पूर्व) में शीर्ष प्ररोह का मुरझाना और मल से बंद छेद विशेष रूप से किस कीट के कारण होते हैं?",
+      "oe": [
+        "Pink bollworm",
+        "Spotted bollworm",
+        "American bollworm",
+        "Cotton jassid"
+      ],
+      "oh": [
+        "गुलाबी सुंडी",
+        "चित्तीदार सुंडी",
+        "अमेरिकन बॉलवर्म",
+        "कपास जैसिड"
+      ],
+      "a": 1,
+      "ee": "Spotted bollworms (Earias vittella and E. insulana) bore into tender terminal shoots during pre-flowering (causing drooping/wilting) and later attack squares and bolls.",
+      "eh": "चित्तीदार सुंडी (Earias spp.) फूल आने से पहले कोमल शीर्ष तनों में छेद कर उन्हें मुरझा देती है और बाद में टिंडों को नुकसान पहुँचाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Cotton jassid (Amrasca biguttula biguttula) causes downward curling of leaf margins turning yellow, brick-red, and dry ('hopperburn'); which morphological trait confers host resistance?",
+      "qh": "कपास का जैसिड पत्तियों के किनारों को नीचे मोड़कर पीला-लाल ('हॉपरबर्न') कर देता है; पौधे का कौन सा आकारिकीय लक्षण इसके विरुद्ध प्रतिरोधकता देता है?",
+      "oe": [
+        "Glabrous smooth leaves",
+        "High gossypol glands",
+        "Dense long leaf trichomes",
+        "Nectariless leaf midrib"
+      ],
+      "oh": [
+        "चिकनी रोम-रहित पत्तियाँ",
+        "उच्च गॉसीपोल ग्रंथियाँ",
+        "घने लंबे पत्ती रोम",
+        "मकरंद-रहित मध्यशिरा"
+      ],
+      "a": 2,
+      "ee": "Long, dense trichomes (hairiness) on the abaxial leaf surface physically impede jassid oviposition and feeding; however, excessive hairiness can favor whitefly.",
+      "eh": "पत्तियों की निचली सतह पर घने लंबे रोम (ट्राइकोम) जैसिड के अंडे देने व रस चूसने में बाधा डालकर प्रतिरोधकता प्रदान करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Rice hispa (Dicladispa armigera, Coleoptera) produces parallel white membranous streaks along the leaf blade through which dual-stage feeding mechanism?",
+      "qh": "धान का हिस्पा (Dicladispa armigera) पत्ती के फलक पर समानांतर सफेद झिल्लीदार धारियाँ किस दोहरी भक्षण क्रिया द्वारा उत्पन्न करता है?",
+      "oe": [
+        "Nymphs suck phloem at stem base",
+        "Caterpillars fold leaf margins",
+        "Maggots form hollow apical galls",
+        "Adults scrape chlorophyll and grubs mine"
+      ],
+      "oh": [
+        "निम्फ तने के आधार से रस चूसते हैं",
+        "इल्ली पत्तियों के किनारे लपेटती है",
+        "मैगट खोखले शीर्ष गॉल बनाते हैं",
+        "वयस्क पर्णहरित खुरचते व ग्रब सुरंग बनाते हैं"
+      ],
+      "a": 3,
+      "ee": "Spiny blue-black adult beetles scrape upper leaf chlorophyll leaving parallel white streaks, while grubs mine between epidermal layers creating white blotches.",
+      "eh": "धान हिस्पा के वयस्क पत्ती का पर्णहरित खुरचकर सफेद समानांतर धारियाँ बनाते हैं और ग्रब पत्ती के भीतर सुरंग बनाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In cotton, red cotton bug (Dysdercus koenigii) degrades lint quality primarily by introducing which lint-staining fungus into green bolls during feeding?",
+      "qh": "कपास में रेड कॉटन बग (Dysdercus koenigii) रस चूसते समय हरे टिंडों में किस रेशा-धब्बा कारक कवक को प्रविष्ट कर रुई की गुणवत्ता गिराता है?",
+      "oe": [
+        "Nematospora gossypii",
+        "Fusarium oxysporum",
+        "Alternaria macrospora",
+        "Verticillium dahliae"
+      ],
+      "oh": [
+        "निमैटोस्पोरा गॉसीपी",
+        "फ्यूजेरियम ऑक्सीस्पोरम",
+        "ऑल्टरनेरिया मैक्रोस्पोरा",
+        "वर्टिसिलियम डेलियाई"
+      ],
+      "a": 0,
+      "ee": "Red cotton bug punctures seeds and injects Nematospora gossypii fungus, which stains lint yellowish-brown and lowers seed germination and oil content.",
+      "eh": "रेड कॉटन बग टिंडों में निमैटोस्पोरा गॉसीपी कवक फैलाकर रुई पर पीले-भूरे धब्बे डाल देता है और बीज अंकुरण घटाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "To manage Bt-cotton pink bollworm resistance in India, which mandatory post-harvest cultural measure breaks its diapause carryover to the next season?",
+      "qh": "भारत में बीटी-कपास में गुलाबी सुंडी के प्रतिरोध प्रबंधन हेतु कौन सा फसल-उपरांत शस्य उपाय अगली ऋतु में इसके डायपॉज संचरण को तोड़ता है?",
+      "oe": [
+        "Ratooning cotton stalks",
+        "Timely termination and stalk destruction",
+        "Leaving unopened bolls on field",
+        "Delaying sowing to August"
+      ],
+      "oh": [
+        "कपास की पेड़ी (Ratooning) रखना",
+        "समय पर फसल समाप्ति व डंठल नष्ट करना",
+        "बिना खुले टिंडे खेत में छोड़ना",
+        "बुवाई अगस्त तक टालना"
+      ],
+      "a": 1,
+      "ee": "Terminating the crop by December (avoiding extended ratoon growth), grazing sheep/goats on leftover bolls, and destroying stalks eliminates diapausing pink bollworm larvae.",
+      "eh": "दिसंबर तक फसल समाप्त करना, पेड़ी न लेना और बचे टिंडों व डंठलों को नष्ट करना गुलाबी सुंडी के सुषुप्त लार्वा का चक्र तोड़ देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In rice leaf folder (Cnaphalocrocis medinalis), larvae fold single leaves longitudinally with silk and scrape green mesophyll; which practice significantly aggravates outbreaks?",
+      "qh": "धान पत्ता लपेटक (Cnaphalocrocis medinalis) रेशम से पत्ती मोड़कर पर्णहरित खुरचता है; कौन सी कृषि क्रिया इसके प्रकोप को अत्यधिक बढ़ाती है?",
+      "oe": [
+        "Passing thorny rope over canopy",
+        "Balanced potash and wider spacing",
+        "Excessive nitrogen and shaded fields",
+        "Draining excess standing water"
+      ],
+      "oh": [
+        "फसल पर काँटेदार रस्सी चलाना",
+        "संतुलित पोटाश व चौड़ी दूरी",
+        "अत्यधिक नाइट्रोजन व छायादार खेत",
+        "अतिरिक्त खड़ा पानी निकालना"
+      ],
+      "a": 2,
+      "ee": "Excessive nitrogen fertilization produces lush succulent foliage under humid/shaded canopies that strongly favors rice leaf folder and BPH buildup.",
+      "eh": "अत्यधिक नाइट्रोजन उर्वरक और छायादार आर्द्र वातावरण से कोमल पत्तियाँ बनती हैं, जिससे पत्ता लपेटक व BPH का प्रकोप बढ़ता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which sucking pest of sugarcane encrusts mature cane internodes with greyish-black waxy scales, severely depressing Brix and sucrose recovery in ratoon crops?",
+      "qh": "गन्ने का कौन सा रस-चूषक कीट परिपक्व पोरियों पर धूसर-काली मोमी पपड़ी जमाकर पेड़ी फसल में ब्रिक्स व शर्करा प्राप्ति को भारी घटाता है?",
+      "oe": [
+        "Sugarcane pyrilla",
+        "Sugarcane mealybug",
+        "Sugarcane black bug",
+        "Sugarcane scale insect"
+      ],
+      "oh": [
+        "गन्ना पायरिला",
+        "गन्ना मिलीबग",
+        "गन्ना ब्लैक बग",
+        "गन्ना शल्क कीट"
+      ],
+      "a": 3,
+      "ee": "Sugarcane scale (Melanaspis glomerata) thrives in waterlogged/ratoon fields; detrashing, avoiding infected setts, and releasing Chilocorus nigrita manage it.",
+      "eh": "गन्ना शल्क कीट (Melanaspis glomerata) पेड़ी व जलभराव वाले खेतों में पोरियों पर पपड़ी बनाकर रस व शर्करा घटाता है।"
+    }
+  ]
+}

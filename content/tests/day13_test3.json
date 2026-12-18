@@ -1,0 +1,536 @@
+{
+  "slug": "day13_test3",
+  "title": "Day 13 · Test 13C: Combined Revision (N25 + N26)",
+  "day": 13,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N25+N26",
+  "duration_seconds": 1500,
+  "contents_summary": "Combined Revision — Soil Fertility & Integrated Nutrient Management (25 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "For estimating available phosphorus in neutral to alkaline and calcareous Indian soils (pH > 6.5), the standard laboratory extractant developed by Olsen (1954) is:",
+      "qh": "उदासीन से क्षारीय एवं चूनायुक्त भारतीय मृदाओं (pH > 6.5) में उपलब्ध फॉस्फोरस के आकलन हेतु ओल्सन (1954) द्वारा विकसित मानक निष्कर्षक है:",
+      "oe": [
+        "0.5 M NaHCO3 at pH 8.5",
+        "0.03 N NH4F + 0.025 N HCl",
+        "1 N Neutral NH4OAc pH 7.0",
+        "0.005 M DTPA at pH 7.3"
+      ],
+      "oh": [
+        "pH 8.5 पर 0.5 M NaHCO3",
+        "0.03 N NH4F + 0.025 N HCl",
+        "pH 7.0 पर 1 N NH4OAc",
+        "pH 7.3 पर 0.005 M DTPA"
+      ],
+      "a": 0,
+      "ee": "Olsen's method uses 0.5 M NaHCO3 (pH 8.5) for neutral/alkaline/calcareous soils; Bray & Kurtz No. 1 (0.03 N NH4F + 0.025 N HCl) is used for acid soils.",
+      "eh": "क्षारीय व चूनायुक्त मृदाओं के लिए ओल्सन विधि (0.5 M NaHCO3, pH 8.5) और अम्लीय मृदाओं के लिए ब्रे-1 विधि (NH4F + HCl) प्रयुक्त होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "In the Subbiah and Asija (1956) method widely used across Indian Soil Testing Laboratories to estimate available soil nitrogen, soil is distilled with:",
+      "qh": "भारतीय मृदा परीक्षण प्रयोगशालाओं में उपलब्ध नाइट्रोजन के आकलन हेतु प्रयुक्त सुब्बैया और असीजा (1956) विधि में मृदा का आसवन किसके साथ किया जाता है?",
+      "oe": [
+        "Concentrated H2SO4 + CuSO4",
+        "Alkaline 0.32% KMnO4",
+        "1 N K2Cr2O7 + H2SO4",
+        "2 M KCl shaking extract"
+      ],
+      "oh": [
+        "सांद्र H2SO4 + CuSO4",
+        "क्षारीय 0.32% KMnO4",
+        "1 N K2Cr2O7 + H2SO4",
+        "2 M KCl निष्कर्षण घोल"
+      ],
+      "a": 1,
+      "ee": "Subbiah & Asija (1956) uses alkaline 0.32% KMnO4 + 2.5% NaOH to oxidize easily mineralizable organic N to NH3; Kjeldahl measures total N.",
+      "eh": "सुब्बैया और असीजा विधि में क्षारीय 0.32% KMnO4 और 2.5% NaOH द्वारा आसानी से खनिजीकृत होने वाली उपलब्ध नाइट्रोजन मापी जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "In the Walkley–Black wet oxidation method for soil organic carbon, the oxidizing agent (1 N K2Cr2O7 + conc. H2SO4) recovers approximately what percentage of total organic carbon?",
+      "qh": "मृदा जैविक कार्बन की वॉकले-ब्लैक आर्द्र ऑक्सीकरण विधि में ऑक्सीकारक (1 N K2Cr2O7 + सांद्र H2SO4) कुल जैविक कार्बन का लगभग कितना प्रतिशत ऑक्सीकृत करता है?",
+      "oe": [
+        "58 percent",
+        "95 percent",
+        "77 percent",
+        "45 percent"
+      ],
+      "oh": [
+        "58 प्रतिशत",
+        "95 प्रतिशत",
+        "77 प्रतिशत",
+        "45 प्रतिशत"
+      ],
+      "a": 2,
+      "ee": "Walkley-Black oxidizes about 77% of total organic carbon using heat of dilution alone, so a recovery correction factor of 100/77 = 1.30 (often 1.33) is applied.",
+      "eh": "वॉकले-ब्लैक विधि कुल जैविक कार्बन का लगभग 77% ही ऑक्सीकृत करती है, अतः पूर्ण मान हेतु 1.30 (या 1.33) का सुधार गुणांक लगाया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "Which extractant developed by Lindsay and Norvell (1978) is the universal standard for simultaneously extracting available Zn, Fe, Cu, and Mn from near-neutral and calcareous soils?",
+      "qh": "लिंडसे और नॉरवेल (1978) द्वारा विकसित कौन सा निष्कर्षक उदासीन व चूनायुक्त मृदाओं से एक साथ उपलब्ध Zn, Fe, Cu व Mn निकालने का मानक है?",
+      "oe": [
+        "Hot water extraction",
+        "Acid ammonium oxalate",
+        "0.15% CaCl2 solution",
+        "0.005 M DTPA (pH 7.3)"
+      ],
+      "oh": [
+        "गर्म जल निष्कर्षण विधि",
+        "अम्लीय अमोनियम ऑक्सालेट",
+        "0.15% CaCl2 विलयन",
+        "0.005 M DTPA (pH 7.3)"
+      ],
+      "a": 3,
+      "ee": "DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA, pH 7.3) extracts Zn, Fe, Cu, Mn; hot water extracts B; 0.15% CaCl2 extracts S; acid ammonium oxalate extracts Mo.",
+      "eh": "DTPA (pH 7.3) से Zn, Fe, Cu, Mn; गर्म जल से बोरॉन; 0.15% CaCl2 से सल्फर तथा अम्लीय अमोनियम ऑक्सालेट से मोलिब्डेनम निकाला जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "According to Indian Soil Testing Laboratory rating limits, a soil is classified as 'Low' in available Nitrogen (Subbiah–Asija) when the value is below:",
+      "qh": "भारतीय मृदा परीक्षण प्रयोगशाला के मानकों के अनुसार, उपलब्ध नाइट्रोजन (सुब्बैया-असीजा) का मान किस सीमा से कम होने पर मृदा 'निम्न' श्रेणी में आती है?",
+      "oe": [
+        "280 kg/ha",
+        "140 kg/ha",
+        "420 kg/ha",
+        "560 kg/ha"
+      ],
+      "oh": [
+        "280 किग्रा/हेक्टेयर",
+        "140 किग्रा/हेक्टेयर",
+        "420 किग्रा/हेक्टेयर",
+        "560 किग्रा/हेक्टेयर"
+      ],
+      "a": 0,
+      "ee": "Indian STL N ratings: Low < 280 kg/ha, Medium 280–560 kg/ha, High > 560 kg/ha. (Organic carbon: Low < 0.5%, Medium 0.5–0.75%, High > 0.75%).",
+      "eh": "भारतीय मानक: उपलब्ध N < 280 किग्रा/हे. निम्न, 280–560 मध्यम तथा > 560 उच्च; जैविक कार्बन < 0.5% निम्न होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "The Diagnosis and Recommendation Integrated System (DRIS) developed by Beaufils (1973) evaluates plant nutritional status uniquely by using:",
+      "qh": "ब्यूफिल्स (1973) द्वारा विकसित DRIS प्रणाली पौधे की पोषण स्थिति का मूल्यांकन विशिष्ट रूप से किसके उपयोग द्वारा करती है?",
+      "oe": [
+        "Single critical nutrient thresholds",
+        "Dual nutrient concentration ratios",
+        "Soil pH and EC correlations",
+        "Root cation exchange values"
+      ],
+      "oh": [
+        "एकल क्रांतिक पोषक सीमाएँ",
+        "द्वैत पोषक सांद्रता अनुपात",
+        "मृदा pH व EC सहसंबंध",
+        "जड़ धनायन विनिमय मान"
+      ],
+      "a": 1,
+      "ee": "DRIS uses dual nutrient ratios (e.g., N/P, N/K, P/K) rather than absolute concentrations, making diagnosis relatively independent of plant age and sampling stage.",
+      "eh": "DRIS प्रणाली निरपेक्ष सांद्रता के बजाय पोषक तत्वों के युग्म अनुपात (जैसे N/P, N/K) का उपयोग करती है, जिससे यह फसल की अवस्था से काफी हद तक स्वतंत्र रहती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "In the Soil Test Crop Response (STCR) targeted yield concept developed by Ramamoorthy (1967), fertilizer doses are calculated by integrating:",
+      "qh": "राममूर्ति (1967) द्वारा विकसित STCR लक्षित उपज अवधारणा में उर्वरक मात्रा की गणना किन्हें एकीकृत करके की जाती है?",
+      "oe": [
+        "Seed rate, irrigation interval & tillage depth",
+        "Rainfall index, soil texture & crop duration",
+        "Crop nutrient need, soil & fertilizer efficiency",
+        "Market price, subsidy rate & labor cost"
+      ],
+      "oh": [
+        "बीज दर, सिंचाई अंतराल व जुताई गहराई",
+        "वर्षा सूचकांक, कणाकार व फसल अवधि",
+        "फसल मांग, मृदा व उर्वरक दक्षता",
+        "बाजार मूल्य, सब्सिडी व श्रम लागत"
+      ],
+      "a": 2,
+      "ee": "STCR targeted yield equation uses Nutrient Requirement (NR, kg/q), Soil Efficiency (%Cs), and Fertilizer Efficiency (%Cf) to prescribe precise doses for a target yield.",
+      "eh": "STCR समीकरण में प्रति क्विंटल पोषक आवश्यकता (NR), मृदा योगदान (%Cs) और उर्वरक दक्षता (%Cf) को मिलाकर लक्षित उपज हेतु उर्वरक मात्रा तय की जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "The '4R Nutrient Stewardship' framework for sustainable fertilizer management stands for applying nutrients at the:",
+      "qh": "टिकाऊ उर्वरक प्रबंधन के लिए '4R पोषक तत्व प्रबंधन' ढाँचे का तात्पर्य उर्वरक को किस प्रकार देने से है?",
+      "oe": [
+        "Right Size, Ratio, Tone, Price",
+        "Right Seed, Row, Tillage, Pest",
+        "Right Soil, Rain, Temp, Plant",
+        "Right Source, Rate, Time, Place"
+      ],
+      "oh": [
+        "सही आकार, अनुपात, रंग, मूल्य",
+        "सही बीज, कतार, जुताई, कीट",
+        "सही मृदा, वर्षा, ताप, पौधा",
+        "सही स्रोत, मात्रा, समय, स्थान"
+      ],
+      "a": 3,
+      "ee": "4R Nutrient Stewardship (IPNI): Right Source, Right Rate, Right Time, and Right Place—maximizing Nutrient Use Efficiency (NUE) and minimizing environmental losses.",
+      "eh": "4R सिद्धांत का अर्थ है: सही स्रोत (Right Source), सही मात्रा (Right Rate), सही समय (Right Time) और सही स्थान (Right Place)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "Which mathematical law proposed by E.A. Mitscherlich (1909) states that crop yield increases with each unit of a limiting nutrient at a rate proportional to the decrement from maximum yield?",
+      "qh": "ई.ए. मिट्शेरलिच (1909) का कौन सा नियम कहता है कि सीमित पोषक तत्व की प्रत्येक इकाई से उपज वृद्धि, अधिकतम उपज से शेष अंतर के समानुपाती होती है?",
+      "oe": [
+        "Law of Diminishing Returns",
+        "Law of the Minimum",
+        "Law of Constant Proportions",
+        "Inverse Yield-Nitrogen Law"
+      ],
+      "oh": [
+        "ह्रासमान प्रतिफल का नियम",
+        "न्यूनतम का नियम",
+        "स्थिर अनुपात का नियम",
+        "व्युत्क्रम उपज-नाइट्रोजन नियम"
+      ],
+      "a": 0,
+      "ee": "Mitscherlich's Law of Diminishing Returns: dy/dx = (A − y)c, introducing Baule units (1 Baule = 50% of maximum yield; 2 = 75%; 3 = 87.5%). Liebig gave the Law of the Minimum.",
+      "eh": "मिट्शेरलिच का ह्रासमान प्रतिफल नियम: dy/dx = (A − y)c; इसमें बॉल इकाई (1 Baule = 50% अधिकतम उपज) प्रयुक्त होती है। लीबिग ने न्यूनतम का नियम दिया।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "In the Cate and Nelson (1965) graphical scatter-plot procedure for soil test calibration, the critical soil test level is identified by:",
+      "qh": "मृदा परीक्षण अंशांकन की केट और नेल्सन (1965) ग्राफीय विधि में क्रांतिक मृदा परीक्षण स्तर की पहचान कैसे की जाती है?",
+      "oe": [
+        "Fitting a cubic polynomial curve",
+        "Maximizing points in opposite quadrants",
+        "Averaging all zero-fertilizer plots",
+        "Selecting the highest soil pH plot"
+      ],
+      "oh": [
+        "त्रिघात बहुपद वक्र फिट करके",
+        "विपरीत चतुर्थांशों में अधिकतम बिंदु रखकर",
+        "शून्य-उर्वरक भूखंडों का औसत निकालकर",
+        "उच्चतम pH वाला भूखंड चुनकर"
+      ],
+      "a": 1,
+      "ee": "Cate-Nelson partitions a scatter plot (Relative Yield vs Soil Test Value) into 4 quadrants so that the maximum number of points fall in the lower-left (responsive) and upper-right (non-responsive) quadrants.",
+      "eh": "केट-नेल्सन विधि में ग्राफ को चार चतुर्थांशों में बाँटकर निचले-बाएँ (प्रतिक्रियाशील) और ऊपरी-दाएँ (अप्रतिक्रियाशील) चतुर्थांश में अधिकतम बिंदु रखे जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "According to Indian STL norms, available Potassium extracted by 1 N neutral ammonium acetate (pH 7.0) is rated 'Medium' when it falls between:",
+      "qh": "भारतीय मृदा परीक्षण मानकों के अनुसार, 1 N उदासीन अमोनियम एसीटेट द्वारा निष्कर्षित उपलब्ध पोटैशियम किस परास में 'मध्यम' माना जाता है?",
+      "oe": [
+        "10 to 25 kg K/ha",
+        "280 to 560 kg K/ha",
+        "108 to 280 kg K/ha",
+        "50 to 100 kg K/ha"
+      ],
+      "oh": [
+        "10 से 25 किग्रा K/हे.",
+        "280 से 560 किग्रा K/हे.",
+        "108 से 280 किग्रा K/हे.",
+        "50 से 100 किग्रा K/हे."
+      ],
+      "a": 2,
+      "ee": "Available K ratings (as elemental K): Low < 108 kg/ha (or < 118/120 kg K2O/ha), Medium 108–280 kg K/ha, High > 280 kg K/ha. Available P (elemental): Low < 10, Medium 10–25, High > 25 kg/ha.",
+      "eh": "उपलब्ध पोटैशियम (K): निम्न < 108, मध्यम 108–280 तथा उच्च > 280 किग्रा/हे.; उपलब्ध फॉस्फोरस (P): निम्न < 10, मध्यम 10–25 तथा उच्च > 25 किग्रा/हे.।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "The Leaf Colour Chart (LCC) and SPAD chlorophyll meter are rapid field tools developed primarily for real-time management of:",
+      "qh": "पर्ण रंग चार्ट (LCC) और SPAD क्लोरोफिल मीटर मुख्य रूप से किस पोषक तत्व के वास्तविक समय प्रबंधन हेतु विकसित त्वरित प्रक्षेत्र उपकरण हैं?",
+      "oe": [
+        "Basal phosphorus placement",
+        "Gypsum lime requirement",
+        "Foliar boron application",
+        "Split nitrogen top-dressing"
+      ],
+      "oh": [
+        "आधार फॉस्फोरस स्थापन",
+        "जिप्सम चूना आवश्यकता",
+        "पर्णीय बोरॉन छिड़काव",
+        "विभाजित नाइट्रोजन टॉप-ड्रेसिंग"
+      ],
+      "a": 3,
+      "ee": "LCC (IRRI) and SPAD meter track leaf greenness (strongly correlated with leaf N content) to time split urea top-dressings in rice, wheat, and maize, improving N use efficiency.",
+      "eh": "LCC और SPAD मीटर पत्ती के हरेपन (क्लोरोफिल/नाइट्रोजन) को मापकर धान, गेहूँ व मक्का में यूरिया की टॉप-ड्रेसिंग का सही समय तय करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "Under India's Fertilizer Control Order (FCO), the maximum permissible limit of biuret in urea is 1.5% for soil application, whereas for foliar spraying it must not exceed:",
+      "qh": "भारत के उर्वरक नियंत्रण आदेश (FCO) के तहत मृदा प्रयोग हेतु यूरिया में बाइयूरेट की अधिकतम सीमा 1.5% है, जबकि पर्णीय छिड़काव हेतु यह किससे अधिक नहीं होनी चाहिए?",
+      "oe": [
+        "0.50 percent",
+        "0.25 percent",
+        "1.00 percent",
+        "2.00 percent"
+      ],
+      "oh": [
+        "0.50 प्रतिशत",
+        "0.25 प्रतिशत",
+        "1.00 प्रतिशत",
+        "2.00 प्रतिशत"
+      ],
+      "a": 0,
+      "ee": "Biuret (NH2-CO-NH-CO-NH2) forms when urea is heated above 140–170°C during prilling and is phytotoxic; FCO caps it at 1.5% for soil and 0.5% for foliar sprays (0.25% in sensitive citrus).",
+      "eh": "बाइयूरेट पौधों के लिए विषाक्त होता है; FCO मानक के अनुसार मृदा प्रयोग में अधिकतम 1.5% और पर्णीय छिड़काव में अधिकतम 0.5% बाइयूरेट अनुमत है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "Mandatory Neem-Coating of all subsidized urea in India (since 2015) increases Nitrogen Use Efficiency primarily because neem triterpenes (azadirachtin/epinimbin) act as:",
+      "qh": "भारत में सभी सब्सिडीयुक्त यूरिया की अनिवार्य नीम-कोटिंग से नाइट्रोजन उपयोग दक्षता मुख्यतः इसलिए बढ़ती है क्योंकि नीम के ट्राइटरपीन किस रूप में कार्य करते हैं?",
+      "oe": [
+        "Urease activators",
+        "Nitrification inhibitors",
+        "Denitrification catalysts",
+        "Phosphate solubilizers"
+      ],
+      "oh": [
+        "यूरिएज़ उत्प्रेरक",
+        "नाइट्रीकरण अवरोधक",
+        "विनाइट्रीकरण उत्प्रेरक",
+        "फॉस्फेट घुलनशीलक"
+      ],
+      "a": 1,
+      "ee": "Neem oil coating slows down the microbial oxidation of NH4+ to NO2−/NO3− (nitrification inhibitor), reducing nitrate leaching and denitrification losses while curbing industrial diversion.",
+      "eh": "नीम लेपन अमोनियम (NH4+) के नाइट्रेट (NO3−) में ऑक्सीकरण (नाइट्रीकरण) को धीमा कर देता है, जिससे निक्षालन व गैसीय हानि कम होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "Single Super Phosphate (SSP), a major multi-nutrient phosphatic fertilizer, supplies approximately which combination of P2O5, Sulphur (S), and Calcium (Ca)?",
+      "qh": "सिंगल सुपर फॉस्फेट (SSP), एक प्रमुख बहु-पोषक फॉस्फेटिक उर्वरक, लगभग किस अनुपात में P2O5, सल्फर (S) और कैल्शियम (Ca) प्रदान करता है?",
+      "oe": [
+        "20% P2O5, 20% N, 13% S",
+        "46% P2O5, 18% N, 0% S",
+        "16% P2O5, 12% S, 19% Ca",
+        "32% P2O5, 12% N, 16% K"
+      ],
+      "oh": [
+        "20% P2O5, 20% N, 13% S",
+        "46% P2O5, 18% N, 0% S",
+        "16% P2O5, 12% S, 19% Ca",
+        "32% P2O5, 12% N, 16% K"
+      ],
+      "a": 2,
+      "ee": "SSP is manufactured by treating rock phosphate with H2SO4 and contains 16% water-soluble P2O5, ~12% S, and ~19–21% Ca—ideal for oilseeds and pulses.",
+      "eh": "रॉक फॉस्फेट पर सल्फ्यूरिक अम्ल की क्रिया से बना SSP लगभग 16% P2O5, 12% सल्फर और 19–21% कैल्शियम देता है, जो तिलहन व दलहन के लिए सर्वोत्तम है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "Which nitrogenous fertilizer has the highest Equivalent Acidity (148 kg CaCO3 required to neutralize the acidity produced by 100 kg of fertilizer)?",
+      "qh": "किस नाइट्रोजनयुक्त उर्वरक की समतुल्य अम्लता (Equivalent Acidity) सर्वाधिक (148 किग्रा CaCO3 प्रति 100 किग्रा उर्वरक) होती है?",
+      "oe": [
+        "Urea (80)",
+        "Ammonium sulphate (110)",
+        "Ammonium chloride (128)",
+        "Anhydrous ammonia (148)"
+      ],
+      "oh": [
+        "यूरिया (80)",
+        "अमोनियम सल्फेट (110)",
+        "अमोनियम क्लोराइड (128)",
+        "निर्जल अमोनिया (148)"
+      ],
+      "a": 3,
+      "ee": "Equivalent acidity values: Anhydrous ammonia = 148, Ammonium chloride = 128, Ammonium sulphate = 110, Urea = 80, DAP = 77; Calcium nitrate has equivalent basicity of 21.",
+      "eh": "समतुल्य अम्लता: निर्जल अमोनिया (148) > अमोनियम क्लोराइड (128) > अमोनियम सल्फेट (110) > यूरिया (80) > DAP (77)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "For chloride-sensitive quality crops such as flue-cured tobacco, potato, and grapes, Sulphate of Potash (SOP, K2SO4) is preferred over Muriate of Potash (MOP, KCl) because SOP provides:",
+      "qh": "क्लोराइड-संवेदनशील फसलों जैसे तंबाकू, आलू व अंगूर के लिए म्यूरेट ऑफ पोटाश (MOP) के बजाय सल्फेट ऑफ पोटाश (SOP) को प्राथमिकता क्यों दी जाती है?",
+      "oe": [
+        "50% K2O and 18% sulphur",
+        "60% K2O and 48% chloride",
+        "46% N and 12% sulphur",
+        "18% N and 46% P2O5"
+      ],
+      "oh": [
+        "50% K2O और 18% सल्फर",
+        "60% K2O और 48% क्लोराइड",
+        "46% N और 12% सल्फर",
+        "18% N और 46% P2O5"
+      ],
+      "a": 0,
+      "ee": "SOP (K2SO4) supplies 48–50% K2O and ~17.5–18% S without chloride; MOP (60% K2O, ~47% Cl) impairs burning quality in tobacco and starch accumulation in potato.",
+      "eh": "SOP में 50% K2O व 18% सल्फर होता है और क्लोराइड नहीं होता; MOP (60% K2O) का क्लोराइड तंबाकू की ज्वलनशीलता व आलू में स्टार्च घटाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "Which nitrogenous fertilizer is classified as 'Kisan Khad' (neutral fertilizer, 25–26% N) because it leaves neither acidic nor alkaline residual effect in soil?",
+      "qh": "किस नाइट्रोजनयुक्त उर्वरक को 'किसान खाद' (उदासीन उर्वरक, 25–26% N) कहा जाता है क्योंकि यह मृदा में न तो अम्लीय और न ही क्षारीय अवशिष्ट प्रभाव छोड़ता है?",
+      "oe": [
+        "Ammonium sulphate",
+        "Calcium Ammonium Nitrate",
+        "Sodium nitrate",
+        "Calcium cyanamide"
+      ],
+      "oh": [
+        "अमोनियम सल्फेट",
+        "कैल्शियम अमोनियम नाइट्रेट",
+        "सोडियम नाइट्रेट",
+        "कैल्शियम सायनामाइड"
+      ],
+      "a": 1,
+      "ee": "CAN (Calcium Ammonium Nitrate, 25–26% N—half as NH4+ and half as NO3−, mixed with dolomitic limestone) is a neutral fertilizer called Kisan Khad.",
+      "eh": "कैल्शियम अमोनियम नाइट्रेट (CAN, 25–26% N) को किसान खाद कहते हैं क्योंकि इसमें आधा NH4+ और आधा NO3− होने से इसका मृदा पर उदासीन प्रभाव रहता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "In the NADEP composting method developed by Narayan Deorao Pandharipande in Maharashtra, the brick tank is constructed with perforated side walls specifically to ensure:",
+      "qh": "महाराष्ट्र में नारायण देवराव पंढरीपांडे द्वारा विकसित नाडेप (NADEP) कंपोस्टिंग विधि में ईंट के टैंक की दीवारों में छिद्र मुख्यतः क्या सुनिश्चित करने हेतु बनाए जाते हैं?",
+      "oe": [
+        "Strict anaerobic fermentation",
+        "Rapid rainwater leaching",
+        "Continuous aerobic aeration",
+        "Earthworm migration entry"
+      ],
+      "oh": [
+        "पूर्ण अवायवीय किण्वन",
+        "तीव्र वर्षा जल निक्षालन",
+        "निरंतर वायवीय वायु संचार",
+        "केंचुओं का बाहरी प्रवेश"
+      ],
+      "a": 2,
+      "ee": "NADEP composting uses an above-ground perforated brick tank (10 × 6 × 3 ft) filled in one go with organic waste, cow dung slurry, and soil for aerobic decomposition in 90–120 days.",
+      "eh": "नाडेप टैंक की छिद्रयुक्त दीवारें निरंतर वायु संचार (वायवीय अपघटन) सुनिश्चित करती हैं, जिससे 90–120 दिनों में उच्च गुणवत्ता की कंपोस्ट तैयार होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "Which epigeic (surface-dwelling) earthworm species is most widely recommended for commercial vermicomposting in India due to its high reproduction rate and voracious organic feeding?",
+      "qh": "उच्च प्रजनन दर और तीव्र जैविक अपशिष्ट भक्षण क्षमता के कारण भारत में व्यावसायिक वर्मीकंपोस्टिंग हेतु सर्वाधिक अनुशंसित सतही केंचुआ प्रजाति कौन सी है?",
+      "oe": [
+        "Pheretima posthuma",
+        "Metaphire houlleti",
+        "Lumbricus terrestris",
+        "Eisenia fetida"
+      ],
+      "oh": [
+        "फेरेटिमा पोस्थुमा",
+        "मेटाफायर हॉलेटी",
+        "लुम्ब्रिकस टेरेस्ट्रिस",
+        "आइसीनिया फेटिडा"
+      ],
+      "a": 3,
+      "ee": "Eisenia fetida (red wiggler), along with Eudrilus eugeniae and Perionyx excavatus, are epigeic composting worms; Pheretima posthuma is an endogeic/anecic soil burrowing worm.",
+      "eh": "आइसीनिया फेटिडा (लाल केंचुआ) तथा यूड्रिलस यूजीनियाई सतही (एपिजीइक) केंचुए हैं जो वर्मीकंपोस्टिंग के लिए सर्वोत्तम हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "Which cross-inoculation species of Rhizobium forms effective nitrogen-fixing root nodules specifically on soybean (Glycine max)?",
+      "qh": "राइजोबियम की कौन सी विशिष्ट प्रजाति सोयाबीन (Glycine max) की जड़ों में प्रभावी नाइट्रोजन-स्थिरीकरण ग्रंथियाँ बनाती है?",
+      "oe": [
+        "Bradyrhizobium japonicum",
+        "Rhizobium leguminosarum",
+        "Sinorhizobium meliloti",
+        "Rhizobium phaseoli"
+      ],
+      "oh": [
+        "ब्रैडीराइजोबियम जैपोनिकम",
+        "राइजोबियम लेग्युमिनोसेरम",
+        "साइनोराइजोबियम मेलिलोटी",
+        "राइजोबियम फैसिओली"
+      ],
+      "a": 0,
+      "ee": "Bradyrhizobium japonicum nodulates soybean; R. leguminosarum nodulates pea/lentil/vetch; S. meliloti nodulates lucerne/berseem/fenugreek; R. phaseoli nodulates French bean.",
+      "eh": "ब्रैडीराइजोबियम जैपोनिकम सोयाबीन में, R. leguminosarum मटर/मसूर में और S. meliloti रिजका/मेथी में ग्रंथियाँ बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "Which biofertilizer is an associative symbiotic nitrogen fixer specifically recommended for C4 cereal and grass crops like sorghum, pearl millet, maize, and sugarcane?",
+      "qh": "कौन सा जैव-उर्वरक सहचारी सहजीवी (Associative Symbiotic) नाइट्रोजन स्थिरीकरणकर्ता है जो ज्वार, बाजरा, मक्का और गन्ने जैसी C4 फसलों हेतु अनुशंसित है?",
+      "oe": [
+        "Azotobacter chroococcum",
+        "Azospirillum lipoferum",
+        "Anabaena azollae",
+        "Frankia alni"
+      ],
+      "oh": [
+        "एजोटोबैक्टर क्रोकोकम",
+        "एजोस्पाइरिलम लिपोफेरम",
+        "एनाबीना एजोला",
+        "फ्रैंकिया अल्नी"
+      ],
+      "a": 1,
+      "ee": "Azospirillum is an associative microaerophilic N-fixer ideal for C4 cereals (sorghum, bajra, maize, sugarcane); Azotobacter is free-living aerobic (wheat, cotton, vegetables).",
+      "eh": "एजोस्पाइरिलम ज्वार, बाजरा, मक्का व गन्ने हेतु सहचारी नाइट्रोजन स्थिरीकरणकर्ता है, जबकि एजोटोबैक्टर गेहूँ व कपास हेतु मुक्त-जीवी स्थिरीकरणकर्ता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "Vesicular Arbuscular Mycorrhiza (VAM, e.g., Glomus species) enhances crop nutrition primarily by:",
+      "qh": "वेसिकुलर आर्बस्कुलर माइकोराइजा (VAM, जैसे ग्लोमस प्रजाति) फसलों के पोषण को मुख्यतः किस प्रक्रिया द्वारा बढ़ाता है?",
+      "oe": [
+        "Fixing atmospheric N2 in roots",
+        "Oxidizing elemental sulphur",
+        "Expanding root zone for P & Zn",
+        "Solubilizing potash feldspar"
+      ],
+      "oh": [
+        "जड़ों में वायुमंडलीय N2 स्थिर कर",
+        "तात्विक सल्फर का ऑक्सीकरण कर",
+        "P व Zn हेतु जड़ क्षेत्र विस्तार कर",
+        "पोटाश फेल्डस्पार को घोलकर"
+      ],
+      "a": 2,
+      "ee": "VAM fungi form extraradical hyphal networks that dramatically increase root exploration volume for immobile nutrients like Phosphorus (P), Zinc (Zn), and Copper (Cu) as well as water.",
+      "eh": "VAM कवक के तंतु जड़ क्षेत्र का विस्तार करके फॉस्फोरस (P), जिंक (Zn) और कॉपर (Cu) जैसे अचल पोषक तत्वों व जल का अवशोषण बढ़ाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "In flooded lowland rice ecosystems, the water fern Azolla fixes 30–60 kg N/ha primarily through its symbiotic association with the cyanobacterium:",
+      "qh": "जलमग्न धान पारिस्थितिकी तंत्र में जलीय फर्न एजोला (Azolla) किस साइनोबैक्टीरियम के साथ सहजीवन द्वारा 30–60 किग्रा N/हे. स्थिर करता है?",
+      "oe": [
+        "Nostoc commune",
+        "Tolypothrix tenuis",
+        "Aulosira fertilissima",
+        "Anabaena azollae"
+      ],
+      "oh": [
+        "नोस्टॉक कम्यून",
+        "टोलीपोथ्रिक्स टेनुइस",
+        "ऑलोसिरा फर्टिलिसिमा",
+        "एनाबीना एजोला"
+      ],
+      "a": 3,
+      "ee": "Anabaena azollae resides in the dorsal leaf cavities of Azolla pinnata, fixing atmospheric N2 inside specialized thick-walled cells called heterocysts.",
+      "eh": "एनाबीना एजोला साइनोबैक्टीरिया एजोला की पत्तियों की गुहाओं में रहकर हेटेरोसिस्ट कोशिकाओं के माध्यम से वायुमंडलीय नाइट्रोजन स्थिर करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N25_N26",
+      "qe": "Which green manure crop is uniquely capable of bearing nitrogen-fixing nodules on BOTH its roots and stems, making it superior for waterlogged alkaline soils?",
+      "qh": "कौन सी हरी खाद फसल अपनी जड़ों और तने दोनों पर नाइट्रोजन-स्थिरीकरण ग्रंथियाँ बनाने में सक्षम है, जिससे यह जलभराव वाली क्षारीय मृदाओं के लिए श्रेष्ठ है?",
+      "oe": [
+        "Sesbania rostrata",
+        "Crotalaria juncea (Sunnhemp)",
+        "Vigna unguiculata (Cowpea)",
+        "Cyamopsis tetragonoloba (Guar)"
+      ],
+      "oh": [
+        "सेसबेनिया रोस्ट्रेटा",
+        "सनई (Crotalaria juncea)",
+        "लोबिया (Vigna unguiculata)",
+        "ग्वार (Cyamopsis tetragonoloba)"
+      ],
+      "a": 0,
+      "ee": "Sesbania rostrata forms stem nodules with Azorhizobium caulinodans in addition to root nodules, allowing high N fixation even under flooded/waterlogged conditions.",
+      "eh": "सेसबेनिया रोस्ट्रेटा में एजोरहाइजोबियम कॉलीनोडैन्स के साथ तने व जड़ दोनों पर ग्रंथियाँ बनती हैं, जिससे यह जलभराव में भी उच्च N स्थिरीकरण करती है।"
+    }
+  ]
+}

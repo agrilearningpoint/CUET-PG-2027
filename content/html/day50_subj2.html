@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 50 · Mixed Grand Test 2 — Horticulture, Entomology & Plant Pathology | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 50 · Mixed Grand Test 2 — Horticulture, Entomology & Plant Pathology", "nA": 30, "nB": 0, "dur": 1800, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "In mango (Mangifera indica), the popular high-density dwarf hybrid 'Amrapali'—suitable for 2.5 × 2.5 m spacing (1,600 trees/ha) with regular bearing—was bred at IARI by crossing:", "qh": "IARI में विकसित आम की प्रसिद्ध बौनी नियमित फलने वाली संकर किस्म 'आम्रपाली' (2.5 × 2.5 मी सघन रोपण हेतु) किन दो किस्मों के संकरण से बनाई गई है?", "oe": ["Dashehari × Neelum", "Neelum × Dashehari", "Alphonso × Banganapalli", "Neelum × Alphonso"], "oh": ["दशहरी × नीलम", "नीलम × दशहरी", "अल्फांसो × बंगनपल्ली", "नीलम × अल्फांसो"], "a": 0, "ee": "DNA mnemonic: Dashehari × Neelum = Amrapali; Neelum × Dashehari = Mallika; Neelum × Alphonso = Ratna; Ratna × Alphonso = Sindhu (seedless).", "eh": "DNA सूत्र: दशहरी × नीलम = आम्रपाली; नीलम × दशहरी = मल्लिका; नीलम × अल्फांसो = रत्ना; रत्ना × अल्फांसो = सिंधु।"}, {"s": "A", "qe": "Which physiological disorder of mango—causing a corky, sour, white-to-yellowish spongy patch inside ripe Alphonso flesh—is linked to convective soil heat and cured by sod culture/mulching?", "qh": "अल्फांसो आम के पके गूदे के भीतर सफेद-पीला खट्टा स्पंजी धब्बा बनाने वाला कौन सा कार्यिकीय विकार मृदा ऊष्मा संवहन से जुड़ा है और पलवार से कम होता है?", "oe": ["Internal fruit necrosis", "Spongy tissue disorder", "Jelly seed breakdown", "Soft nose disorder"], "oh": ["आंतरिक फल क्षय", "स्पंजी ऊतक विकार", "जेली सीड विघटन", "सॉफ्ट नोज़ विकार"], "a": 1, "ee": "Spongy tissue severely affects Alphonso due to convective heat from bare soil during ripening; Ratna and Arka Puneet are resistant hybrids; sod culture and mulching reduce incidence.", "eh": "स्पंजी ऊतक विकार अल्फांसो में मृदा ऊष्मा के कारण होता है; रत्ना व अर्का पुनीत इसकी प्रतिरोधी किस्में हैं।"}, {"s": "A", "qe": "Which commercial vegetative propagation technique is universally practiced for true-to-type multiplication of Litchi (Litchi chinensis) and Guava in humid Indian nurseries?", "qh": "आर्द्र भारतीय नर्सरियों में लीची (Litchi chinensis) और अमरूद के शुद्ध प्रवर्धन हेतु कौन सी व्यावसायिक वानस्पतिक प्रसारण विधि सर्वाधिक प्रचलित है?", "oe": ["Shield T-budding", "Veneer grafting", "Air layering (Gootee)", "Hardwood stem cutting"], "oh": ["शील्ड टी-कलिकायन", "विनियर ग्राफ्टिंग", "वायु दाब (गूटी बांधना)", "काष्ठीय तना कलम"], "a": 2, "ee": "Air layering (Gootee / Marcottage) treated with IBA (2,500–5,000 ppm) is standard for litchi (and stooling/air layering for guava); veneer/softwood grafting for mango; T-budding for citrus/rose.", "eh": "लीची के व्यावसायिक प्रवर्धन हेतु वायु दाब (गूटी/एयर लेयरिंग) और आम हेतु विनियर/सॉफ्टवुड ग्राफ्टिंग मानक विधियां हैं।"}, {"s": "A", "qe": "In pomegranate and guava cultivation in Maharashtra and Gujarat, regulating flowering by withholding irrigation before monsoon so trees crop in October–November (highest quality, least pest load) is:", "qh": "महाराष्ट्र व गुजरात में अनार व अमरूद में मानसून से पहले सिंचाई रोककर पुष्पन नियंत्रित करने की वह बहार प्रणाली कौन सी है जिसमें सर्वोत्तम गुणवत्ता के फल मिलते हैं?", "oe": ["Ambe bahar", "Sharad bahar", "Hasta bahar", "Mrig bahar"], "oh": ["अंबे बहार", "शरद बहार", "हस्त बहार", "मृग बहार"], "a": 3, "ee": "Mrig bahar (flowering June–July, harvest Nov–Jan) avoids summer drought and fruit-fly peaks; Ambe bahar flowers Jan–Feb; Hasta bahar flowers Sept–Oct.", "eh": "मृग बहार (पुष्पन जून–जुलाई, तुड़ाई नवंबर–जनवरी) में सर्वोत्तम गुणवत्ता व न्यूनतम फल मक्खी प्रकोप होता है।"}, {"s": "A", "qe": "Which fruit group is classified as NON-CLIMACTERIC—meaning fruits show NO post-harvest ethylene/respiration surge and must be harvested fully ripe on the plant for sweet flavour?", "qh": "कौन सा फल समूह अ-क्लाइमेक्टेरिक (Non-climacteric) है—अर्थात तुड़ाई के बाद उनमें एथिलीन/श्वसन उछाल नहीं होता और मिठास हेतु पेड़ पर ही पकाकर तोड़ना पड़ता है?", "oe": ["Grape, citrus, pineapple", "Mango, banana, papaya", "Apple, pear, sapota", "Guava, avocado, tomato"], "oh": ["अंगूर, नींबूवर्गीय, अनानास", "आम, केला, पपीता", "सेब, नाशपाती, चीकू", "अमरूद, एवोकाडो, टमाटर"], "a": 0, "ee": "Non-climacteric fruits: Grape, Citrus, Pineapple, Litchi, Pomegranate, Strawberry, Ber; Climacteric fruits: Mango, Banana, Apple, Papaya, Guava, Sapota, Tomato.", "eh": "अ-क्लाइमेक्टेरिक फल: अंगूर, नींबूवर्गीय, अनानास, लीची, अनार, स्ट्रॉबेरी, बेर; क्लाइमेक्टेरिक फल: आम, केला, सेब, पपीता, अमरूद, टमाटर।"}, {"s": "A", "qe": "In cole crops (cauliflower), 'Browning' (hollow stem with rusty-brown curds) and 'Whiptail' (strap-like distorted leaf blades) are physiological disorders caused respectively by deficiencies of:", "qh": "फूलगोभी में 'ब्राउनिंग' (खोखला तना व भूरा कर्ड) और 'व्हिपटेल' (चाबुक जैसी पतली पत्तियां) विकार क्रमशः किन पोषक तत्वों की कमी से होते हैं?", "oe": ["Calcium and Zinc", "Boron and Molybdenum", "Nitrogen and Potassium", "Iron and Magnesium"], "oh": ["कैल्शियम और जिंक", "बोरॉन और मॉलिब्डेनम", "नाइट्रोजन और पोटैशियम", "लौह और मैग्नीशियम"], "a": 1, "ee": "Cauliflower disorders: Browning/Hollow stem = Boron deficiency; Whiptail = Molybdenum deficiency (acid soils); Buttoning = Nitrogen deficiency/over-aged seedlings.", "eh": "फूलगोभी में ब्राउनिंग बोरॉन की कमी से, व्हिपटेल मॉलिब्डेनम की कमी से और बटनिंग नाइट्रोजन की कमी से होता है।"}, {"s": "A", "qe": "In post-harvest fruit preservation (FSSAI/FPO specifications), what are the minimum Total Soluble Solids (TSS) and fruit-juice/pulp percentage standards for commercial Jam?", "qh": "कटाई-पश्चात फल परिरक्षण (FPO/FSSAI मानक) के अनुसार, व्यावसायिक जैम (Jam) के लिए न्यूनतम कुल घुलनशील ठोस (TSS) और फल गूदा प्रतिशत कितना निर्धारित है?", "oe": ["45% TSS and 25% fruit", "65% TSS and 25% fruit", "68% TSS and 45% fruit", "55% TSS and 45% fruit"], "oh": ["45% TSS और 25% फल", "65% TSS और 25% फल", "68% TSS और 45% फल", "55% TSS और 45% फल"], "a": 2, "ee": "FPO standards: Jam = >=68% TSS, >=45% fruit; Jelly/Marmalade = >=65% TSS, >=45% fruit extract; Squash = >=40% TSS, >=25% juice; RTS = >=10% TSS, >=10% juice.", "eh": "FPO मानक: जैम = 68% TSS, 45% फल; जेली = 65% TSS, 45% रस; स्क्वैश = 40% TSS, 25% रस; RTS = 10% TSS, 10% रस।"}, {"s": "A", "qe": "In commercial vegetable seed production of cabbage and cauliflower, why is 'Blanching' (tying outer leaves over developing cauliflower curds) practiced?", "qh": "फूलगोभी की व्यावसायिक खेती में विकसित होते कर्ड को बाहरी पत्तियों से ढकने की क्रिया 'ब्लांचिंग' (Blanching) क्यों की जाती है?", "oe": ["To accelerate flowering", "To increase boron uptake", "To control diamondback moth", "To prevent sun yellowing"], "oh": ["पुष्पन तेज करने हेतु", "बोरॉन अवशोषण बढ़ाने हेतु", "डायमंडबैक मॉथ नियंत्रण हेतु", "धूप से पीलापन रोकने हेतु"], "a": 3, "ee": "Blanching shields snow-white cauliflower curds from direct sunlight, preventing chlorophyll synthesis and yellowish-brown discolouration that lowers market grade.", "eh": "ब्लांचिंग फूलगोभी के सफेद कर्ड को सीधी धूप से बचाकर पीला पड़ने से रोकती है जिससे बाजार गुणवत्ता बनी रहती है।"}, {"s": "A", "qe": "In tomato fruit ripening and quality, the red pigment Lycopene develops optimally at 21–24°C and is strongly inhibited above 30°C; blossom-end rot (dark leathery sunken patch at fruit base) results from:", "qh": "टमाटर में लाइकोपीन 21–24°C पर सर्वाधिक बनता है; टमाटर के निचले सिरे पर काला चमड़े जैसा धँसा धब्बा ('ब्लॉसम-एंड रॉट') किसकी कमी से होता है?", "oe": ["Calcium deficiency", "Boron deficiency", "Potassium deficiency", "Phosphorus deficiency"], "oh": ["कैल्शियम की कमी", "बोरॉन की कमी", "पोटैशियम की कमी", "फॉस्फोरस की कमी"], "a": 0, "ee": "Blossom-end rot (BER) of tomato and capsicum is caused by localized Calcium deficiency aggravated by irregular soil moisture fluctuations.", "eh": "टमाटर व शिमला मिर्च में ब्लॉसम-एंड रॉट असमान सिंचाई से बढ़ी कैल्शियम की कमी के कारण होता है।"}, {"s": "A", "qe": "In commercial rose floriculture for export cut-flowers, what is the optimal harvest stage for Hybrid Tea roses to ensure maximum vase life and controlled bud opening?", "qh": "निर्यात कट-फ्लावर गुलाब उत्पादन में अधिकतम फूलदान जीवन (Vase life) हेतु हाइब्रिड टी गुलाब की तुड़ाई किस आदर्श अवस्था पर की जाती है?", "oe": ["Full open bloom stage", "Tight bud calyx-reflexed stage", "Green closed sepal stage", "Petal drop onset stage"], "oh": ["पूर्ण खिले पुष्प चरण पर", "कसी कली व बाह्यदल मुड़ने पर", "हरे बंद बाह्यदल चरण पर", "पंखुड़ी झड़ने के प्रारंभ पर"], "a": 1, "ee": "Hybrid Tea roses are harvested at the tight-bud stage when 1–2 outer petals begin unfurling and sepals reflex downward; pulsing with 2–4% sucrose + 8-HQC extends vase life.", "eh": "हाइब्रिड टी गुलाब को कसी कली अवस्था (जब बाह्यदल नीचे मुड़ें व 1–2 पंखुड़ियां खुलने लगें) पर काटकर सुक्रोज़ पल्सिंग दी जाती है।"}, {"s": "A", "qe": "In rice pest ecology, the Asian rice gall midge (Orseolia oryzae) converts developing vegetative tillers into hollow tubular pale-white structures known as:", "qh": "धान कीट पारिस्थितिकी में एशियाई धान गॉल मिज (Orseolia oryzae) बढ़ते हुए कल्लों को खोखली नलिकाकार सफेद संरचनाओं में बदल देता है, जिन्हें क्या कहते हैं?", "oe": ["Dead heart", "Hopper burn", "Silver shoot", "White earhead"], "oh": ["डेड हार्ट", "हॉपर बर्न", "सिल्वर शूट", "सफेद बाली"], "a": 2, "ee": "Gall midge maggot feeding induces hypertrophy of the leaf sheath into a hollow 'silver shoot' or 'onion leaf' that never bears a panicle.", "eh": "गॉल मिज मैगट के भक्षण से पर्ण आच्छद खोखले 'सिल्वर शूट' या प्याजी पत्ती में बदल जाता है जिसमें बाली नहीं बनती।"}, {"s": "A", "qe": "Which insect order includes the major vector of Tomato Spotted Wilt Virus (TSWV) and groundnut bud necrosis virus—possessing fringed wings and asymmetrical mouthparts?", "qh": "टमाटर स्पॉटेड विल्ट वायरस और मूंगफली बड नेक्रोसिस वायरस का प्रमुख वाहक—जिसमें झालरदार पंख व विषम मुखांग होते हैं—किस कीट गण से संबंधित है?", "oe": ["Hemiptera", "Homoptera", "Diptera", "Thysanoptera"], "oh": ["हेमिप्टेरा", "होमोप्टेरा", "डिप्टेरा", "थाइसैनोप्टेरा"], "a": 3, "ee": "Thrips (Thysanoptera, e.g., Thrips palmi, Frankliniella occidentalis) vector tospoviruses like Peanut Bud Necrosis Virus (PBNV) and TSWV.", "eh": "थ्रिप्स (थाइसैनोप्टेरा) मूंगफली बड नेक्रोसिस और टमाटर स्पॉटेड विल्ट जैसे टोस्पोवायरस के प्रमुख वाहक हैं।"}, {"s": "A", "qe": "In stored-grain entomology, the pulse beetle (Callosobruchus chinensis)—the most destructive storage pest of chickpea, mungbean, and pigeonpea—lays translucent dome-shaped eggs directly on:", "qh": "भंडारित दलहन (चना, मूंग, अरहर) का सर्वाधिक विनाशकारी कीट दाल भृंग (Callosobruchus chinensis) पारदर्शी गुंबदनुमा अंडे सीधे कहाँ देता है?", "oe": ["Smooth pulse seed coats", "Godown brick walls", "Gunny bag stitches", "Loose grain dust"], "oh": ["दाल के चिकने बीज आवरण पर", "गोदाम की ईंट दीवारों पर", "जूट बोरी की सिलाई पर", "अनाज की धूल में"], "a": 0, "ee": "Bruchids (Callosobruchus spp.) glue white eggs directly onto intact pulse seeds (and green pods in the field); edible oil smearing (neem/mustard oil 1%) suffocates eggs.", "eh": "दाल भृंग (ब्रूकिड्स) सफेद अंडे सीधे साबुत दाल के दानों पर चिपकाते हैं; 1% खाद्य तेल/नीम तेल लेपन से अंडे नष्ट हो जाते हैं।"}, {"s": "A", "qe": "In insect physiology, the endocrine gland located in the thorax that secretes the moulting hormone Ecdysone (20-hydroxyecdysone precursor) in response to PTTH is the:", "qh": "कीट कार्यिकी में वक्ष में स्थित कौन सी अंतःस्रावी ग्रंथि PTTH के संकेत पर निर्मोचन हार्मोन एक्डाइसोन (Ecdysone) का स्राव करती है?", "oe": ["Corpora allata", "Prothoracic gland", "Corpora cardiaca", "Suboesophageal ganglion"], "oh": ["कॉर्पोरा एलाटा", "प्रोथोरेसिक ग्रंथि", "कॉर्पोरा कार्डियाका", "सब-ईसोफेजियल गैंग्लियन"], "a": 1, "ee": "Brain neurosecretory cells -> PTTH (via corpora cardiaca) -> stimulates Prothoracic gland to secrete Ecdysone; Corpora allata secretes Juvenile Hormone.", "eh": "मस्तिष्क का PTTH प्रोथोरेसिक ग्रंथि को एक्डाइसोन स्रावित करने हेतु प्रेरित करता है, जबकि कॉर्पोरा एलाटा जुवेनाइल हार्मोन बनाती है।"}, {"s": "A", "qe": "Which systemic neonicotinoid seed-treatment insecticide (e.g., Gaucho 600 FS) protects young cotton and okra seedlings for 30–40 days against aphids, jassids, and whiteflies?", "qh": "कौन सा सर्वांगी नियोनिकोटिनॉइड बीजोपचार कीटनाशी (जैसे गौचो) कपास व भिंडी के नवजात पौधों को 30–40 दिनों तक माहू, जैसिड व सफेद मक्खी से सुरक्षित रखता है?", "oe": ["Quinalphos", "Malathion", "Imidacloprid", "Deltamethrin"], "oh": ["क्विनलफॉस", "मैलाथियान", "इमिडाक्लोप्रिड", "डेल्टामेथ्रिन"], "a": 2, "ee": "Imidacloprid (70 WS / 600 FS) and thiamethoxam are systemic neonicotinoids absorbed through emerging roots to protect early vegetative growth against sucking pests.", "eh": "इमिडाक्लोप्रिड और थायमेथोक्सम सर्वांगी नियोनिकोटिनॉइड हैं जो बीजोपचार द्वारा 30–40 दिन तक रस चूसक कीटों से सुरक्षा देते हैं।"}, {"s": "A", "qe": "In apiculture, which worker-bee secretion produced by the hypopharyngeal and mandibular glands of young nurse bees (6–12 days old) is fed continuously to develop a diploid larva into a Queen?", "qh": "मधुमक्खी पालन में 6–12 दिन की युवा नर्स श्रमिक मक्खियों की ग्रंथियों से स्रावित कौन सा पदार्थ द्विगुणित लार्वा को लगातार खिलाने पर उसे 'रानी मक्खी' बना देता है?", "oe": ["Propolis resin", "Comb beeswax", "Bee bread", "Royal jelly"], "oh": ["प्रोपोलिस रेज़िन", "मधुमक्खी मोम", "बी ब्रेड", "रॉयल जेली"], "a": 3, "ee": "Worker and queen larvae are genetically identical diploid females; feeding Royal Jelly exclusively throughout larval life triggers queen differentiation.", "eh": "रॉयल जेली (नर्स मक्खियों की हाइपोफैरिंजियल ग्रंथि से स्रावित) लगातार खिलाने पर द्विगुणित मादा लार्वा रानी मक्खी में विकसित हो जाती है।"}, {"s": "A", "qe": "Which predatory bug or beetle is mass-reared and released in orchards to suppress mealybugs (Planococcus citri, Maconellicoccus hirsutus) in grapevine, custard apple, and guava?", "qh": "अंगूर, शरीफा व अमरूद के बागों में मिलीबग (Planococcus citri, Maconellicoccus hirsutus) के जैविक नियंत्रण हेतु किस शिकारी भृंग का व्यापक विमोचन किया जाता है?", "oe": ["Cryptolaemus montrouzieri", "Rodolia cardinalis", "Chilocorus nigrita", "Zygogramma bicolorata"], "oh": ["क्रिप्टोलीमस मॉन्ट्रोज़िएरी", "रोडोलिया कार्डिनैलिस", "काइलोकोरस नाइग्रिटा", "ज़ाइगोग्रामा बाइकलरेटा"], "a": 0, "ee": "Cryptolaemus montrouzieri (Australian mealybug destroyer) is mass-reared on pumpkin mealybugs and released at 1,500–5,000 beetles/ha in vineyards and orchards.", "eh": "क्रिप्टोलीमस मॉन्ट्रोज़िएरी (ऑस्ट्रेलियाई मिलीबग भक्षक) को अंगूर व अमरूद बागों में मिलीबग नियंत्रण हेतु छोड़ा जाता है।"}, {"s": "A", "qe": "Which pesticide mode-of-action class—exemplified by Spinosad (derived from soil actinomycete Saccharopolyspora spinosa)—combines high efficacy on thrips/caterpillars with low mammalian toxicity?", "qh": "मृदा एक्टिनोमाइसीट Saccharopolyspora spinosa से प्राप्त स्पिनोसैड (Spinosad) किस कीटनाशी समूह का उदाहरण है जो थ्रिप्स व इल्लियों पर अत्यंत प्रभावी व स्तनधारियों हेतु सुरक्षित है?", "oe": ["Organochlorines", "Spinosyns", "Pyrethroids", "Carbamates"], "oh": ["ऑर्गेनोक्लोरिन्स", "स्पिनोसिन्स", "पाइरेथ्रॉइड्स", "कार्बामेट्स"], "a": 1, "ee": "Spinosyns (spinosad, spinetoram) are bio-fermentation insecticides allosterically activating nAChR and GABA receptors with green-chemistry selectivity.", "eh": "स्पिनोसिन्स (स्पिनोसैड, स्पिनेटोराम) जैव-किण्वन कीटनाशी हैं जो थ्रिप्स व इल्लियों पर प्रभावी और पर्यावरण के अनुकूल हैं।"}, {"s": "A", "qe": "In the biological control of Parthenium hysterophorus (Congress grass / Gajar ghas), which Mexican chrysomelid defoliating beetle was introduced into India in 1983 by IIHR Bengaluru?", "qh": "गाजरघास (Parthenium hysterophorus) के जैविक नियंत्रण हेतु 1983 में IIHR बेंगलुरु द्वारा भारत में किस मैक्सिकन पर्ण-भक्षक भृंग को लाया गया था?", "oe": ["Neochetina bruchi", "Teleonemia scrupulosa", "Zygogramma bicolorata", "Dactylopius tomentosus"], "oh": ["नियोचेटिना ब्रुचाई", "टेलियोनीमिया स्क्रुपुलोसा", "ज़ाइगोग्रामा बाइकलरेटा", "डैक्टाइलोपियस टोमेंटोसस"], "a": 2, "ee": "Zygogramma bicolorata controls Parthenium; Teleonemia scrupulosa controls Lantana camara; Dactylopius tomentosus controls prickly pear (Opuntia).", "eh": "ज़ाइगोग्रामा बाइकलरेटा गाजरघास, टेलियोनीमिया लैंटाना और डैक्टाइलोपियस नागफनी (Opuntia) के जैविक नियंत्रण हेतु प्रयुक्त होते हैं।"}, {"s": "A", "qe": "In cotton IPM, installing bird perches (T-shaped sticks at 20–25/ha) and sowing 2–3 rows of marigold or okra along borders primarily aids control of:", "qh": "कपास के समेकित कीट प्रबंधन में पक्षी बैठने हेतु T-आकार की खूंटियां (20–25/हे) और मेड़ पर गेंदा/भिंडी लगाना मुख्यतः किसके नियंत्रण में सहायक है?", "oe": ["Cotton aphid colonies", "Two-spotted spider mites", "Red cotton stainer bugs", "Helicoverpa and Earias bollworms"], "oh": ["कपास माहू कॉलोनियां", "दो-धब्बा मकड़ी माइट", "लाल कपास बग", "हेलिकोवर्पा व ईरियास सुंडियां"], "a": 3, "ee": "Bird perches invite insectivorous birds (drongos, mynas) to pick exposed bollworm larvae, while marigold/okra act as trap crops for Helicoverpa and Earias.", "eh": "पक्षी खूंटियों पर बैठकर सुंडियां खाते हैं और मेड़ पर गेंदा/भिंडी हेलिकोवर्पा व ईरियास के लिए ट्रैप फसल का कार्य करती हैं।"}, {"s": "A", "qe": "In plant pathology, which historic event of 1885 proved that a viral disease (Tobacco Mosaic) could pass through bacteria-proof porcelain filters (Chamberland filters), leading to the term 'Contagium vivum fluidum'?", "qh": "पादप रोग विज्ञान में किस वैज्ञानिक ने 1898 में तंबाकू मोज़ेक के जीवाणु-रोधी फिल्टर से गुजरने वाले संक्रामक द्रव को 'Contagium vivum fluidum' (जीवित संक्रामक द्रव) नाम दिया?", "oe": ["M.W. Beijerinck", "Adolf Mayer", "W.M. Stanley", "Dmitri Ivanovsky"], "oh": ["एम.डब्ल्यू. बेजेरिंक", "एडॉल्फ मेयर", "डब्ल्यू.एम. स्टैनली", "दिमित्री इवानोवस्की"], "a": 0, "ee": "Ivanovsky (1892) showed TMV passes bacteria-proof filters; Beijerinck (1898) coined 'Contagium vivum fluidum' & 'virus' (Father of Virology); Stanley (1935) crystallized TMV.", "eh": "बेजेरिंक (1898) ने इसे 'Contagium vivum fluidum' व 'वायरस' नाम दिया; इवानोवस्की (1892) ने फिल्टर प्रयोग किया और स्टैनली (1935) ने TMV का क्रिस्टलीकरण किया।"}, {"s": "A", "qe": "Which major fungal disease of maize—producing elongated, cigar-shaped greyish-green necrotic lesions on lower leaves moving upward—is caused by Exserohilum turcicum?", "qh": "मक्का का कौन सा प्रमुख कवक रोग निचली पत्तियों पर सिगार के आकार के लंबे भूरे-धूसर धब्बे बनाता है और एक्सरोहिलम टर्सिकम द्वारा होता है?", "oe": ["Maydis leaf blight", "Turcicum leaf blight", "Banded leaf blight", "Charcoal stalk rot"], "oh": ["मेडिस पर्ण झुलसा", "टर्सिकम पर्ण झुलसा", "बैंडेड पर्ण झुलसा", "चारकोल तना सड़न"], "a": 1, "ee": "Turcicum (Northern) leaf blight (Exserohilum turcicum) forms long cigar-shaped lesions; Maydis (Southern) leaf blight (Bipolaris maydis) forms smaller rectangular parallel-sided lesions.", "eh": "टर्सिकम (उत्तरी) पर्ण झुलसा सिगार के आकार के लंबे धब्बे बनाता है, जबकि मेडिस पर्ण झुलसा छोटे आयताकार धब्बे बनाता है।"}, {"s": "A", "qe": "In sorghum, 'Grain Smut' (covered smut, Sphacelotheca sorghi) transforms individual grains into oval sori filled with black teliospores; because it is EXTERNALLY seed-borne, it is easily controlled by:", "qh": "ज्वार का दाना कंडुआ (Sphacelotheca sorghi) बाह्य बीज-जनित रोग है जो दानों को काले बीजाणु थैलों में बदल देता है; इसे सरलता से किससे नियंत्रित किया जाता है?", "oe": ["Hot water at 54°C", "Foliar copper oxychloride", "Sulphur or thiram seed dressing", "Soil solarization only"], "oh": ["54°C पर गर्म जल उपचार", "पर्ण कॉपर ऑक्सीक्लोराइड", "गंधक या थायरम बीजोपचार", "केवल मृदा सौरीकरण"], "a": 2, "ee": "Externally seed-borne smuts (sorghum grain smut, barley covered smut, wheat stinking smut) are cheaply controlled by dry seed dressing with fine sulphur (4 g/kg) or thiram/captan (2–3 g/kg).", "eh": "बाह्य बीज-जनित कंडुआ रोगों को 4 ग्राम/किग्रा गंधक चूर्ण या 2–3 ग्राम/किग्रा थायरम से शुष्क बीजोपचार द्वारा नियंत्रित किया जाता है।"}, {"s": "A", "qe": "In sesame (til), the 'Phyllody' disease—converting floral petals and stamens into green leafy clusters and rendering plants completely sterile—is caused by a phytoplasma vectored by:", "qh": "तिल का 'फाइलोडी' रोग (फूलों का हरी पत्तियों के गुच्छे में बदलकर बंध्य हो जाना) फाइटोप्लाज्मा द्वारा होता है जिसका कीट वाहक कौन है?", "oe": ["Bemisia tabaci", "Scirtothrips dorsalis", "Aphis gossypii", "Orosius albicinctus"], "oh": ["बेमिसिया टैबैसी", "सिर्टोथ्रिप्स डॉर्सेलिस", "एफिस गॉसिपी", "ओरोसियस एल्बिसिंक्टस"], "a": 3, "ee": "Sesame phyllody phytoplasma is transmitted persistently by the brown leafhopper Orosius albicinctus; Hishimonus phycitis vectors brinjal little leaf.", "eh": "तिल का फाइलोडी फाइटोप्लाज्मा भूरे फुदके (Orosius albicinctus) द्वारा और बैंगन लिटिल लीफ हिशिमोनस फाइसिटिस द्वारा फैलता है।"}, {"s": "A", "qe": "In chilli (Capsicum annuum), 'Dieback and Fruit Rot' (anthracnose)—causing concentric rings of black acervuli on ripe red fruits and drying twigs from the tip downward—is caused by:", "qh": "मिर्च में 'डाईबैक एवं फल सड़न' (एन्थ्रेक्नोज़—पकी लाल मिर्च पर काले संकेंद्रित छल्ले और टहनियों का ऊपर से सूखना) किस कवक से होता है?", "oe": ["Colletotrichum capsici", "Leveillula taurica", "Cercospora capsici", "Phytophthora capsici"], "oh": ["कोलेटोट्राइकम कैप्सिसी", "लेविलुला टॉरिका", "सर्कोस्पोरा कैप्सिसी", "फाइटोफ्थोरा कैप्सिसी"], "a": 0, "ee": "Colletotrichum capsici (syn. C. truncatum) causes chilli dieback and ripe fruit rot; Leveillula taurica causes internal powdery mildew of chilli.", "eh": "कोलेटोट्राइकम कैप्सिसी मिर्च का डाईबैक व फल सड़न रोग करता है, जबकि लेविलुला टॉरिका चूर्णिल आसिता फैलाता है।"}, {"s": "A", "qe": "In soybean cultivation, 'Yellow Mosaic Disease'—causing bright yellow mottling on trifoliate leaves and heavy pod loss—is caused by a Begomovirus transmitted by:", "qh": "सोयाबीन में 'पीत मोज़ेक रोग' (पत्तियों पर चमकीले पीले चकत्ते व फली हानि) किस वाहक द्वारा फैलने वाले बेगोमोवायरस से होता है?", "oe": ["Myzus persicae", "Bemisia tabaci", "Thrips tabaci", "Empoasca kerri"], "oh": ["माइज़स पर्सिकी", "बेमिसिया टैबैसी", "थ्रिप्स टैबैसी", "एम्पोआस्का केरी"], "a": 1, "ee": "Mungbean Yellow Mosaic India Virus (MYMIV, Begomovirus) affects soybean, mungbean, and urdbean, vectored persistently by whitefly (Bemisia tabaci).", "eh": "सोयाबीन, मूंग व उड़द का पीत मोज़ेक विषाणु सफेद मक्खी (Bemisia tabaci) द्वारा स्थायी रूप से फैलता है।"}, {"s": "A", "qe": "In onion and garlic, 'Purple Blotch'—starting as small sunken whitish lesions on leaves/seed stalks that enlarge into purplish-brown zonate blotches—is caused by:", "qh": "प्याज व लहसुन का 'पर्पल ब्लॉच' (बैंगनी धब्बा रोग—पत्तियों व डंठलों पर धँसे बैंगनी-भूरे धब्बे) किस कवक द्वारा उत्पन्न होता है?", "oe": ["Stemphylium vesicarium", "Peronospora destructor", "Alternaria porri", "Sclerotium cepivorum"], "oh": ["स्टेम्फाइलियम वेसिकैरियम", "पेरोनोस्पोरा डिस्ट्रक्टर", "ऑल्टरनेरिया पोराई", "स्क्लेरोशियम सेपिवोरम"], "a": 2, "ee": "Alternaria porri causes purple blotch of onion/garlic (often aggravated by thrips injury); Peronospora destructor causes downy mildew; Stemphylium causes Stemphylium blight.", "eh": "ऑल्टरनेरिया पोराई प्याज व लहसुन का बैंगनी धब्बा (Purple blotch) रोग करता है जो थ्रिप्स क्षति से और बढ़ता है।"}, {"s": "A", "qe": "In potato pathology, 'Black Scurf' (hard black soil-like sclerotia clinging to tuber skin that do NOT wash off in water) is caused by which basidiomycete soil fungus?", "qh": "आलू का 'ब्लैक स्कर्फ' रोग (कंद की त्वचा पर मिट्टी जैसे काले कठोर स्क्लेरोशिया जो पानी से धोने पर नहीं छूटते) किस मृदा कवक द्वारा होता है?", "oe": ["Streptomyces scabies", "Fusarium oxysporum", "Ralstonia solanacearum", "Rhizoctonia solani"], "oh": ["स्ट्रेप्टोमाइसीज़ स्कैबीज़", "फ्यूजेरियम ऑक्सीस्पोरम", "राल्स्टोनिया सोलानेसियरम", "राइज़ोक्टोनिया सोलानाई"], "a": 3, "ee": "Rhizoctonia solani (perfect stage: Thanatephorus cucumeris) causes black scurf of potato (managed by 3% boric acid tuber dip); Streptomyces scabies causes common scab.", "eh": "राइज़ोक्टोनिया सोलानाई आलू का ब्लैक स्कर्फ रोग करता है (3% बोरिक अम्ल उपचार); स्ट्रेप्टोमाइसीज़ कॉमन स्कैब करता है।"}, {"s": "A", "qe": "In nematode-fungus disease complexes, infection of tomato or cotton roots by Root-Knot Nematode (Meloidogyne incognita) dramatically breaks genetic resistance to Fusarium wilt primarily because:", "qh": "सूत्रकृमि-कवक रोग संकुल में जड़-गांठ सूत्रकृमि (Meloidogyne incognita) का संक्रमण टमाटर या कपास में फ्यूजेरियम उकठा की आनुवंशिक प्रतिरोधकता क्यों तोड़ देता है?", "oe": ["Giant cells alter host physiology", "Nematodes carry fungal spores", "Nematodes raise soil pH sharply", "Stylets neutralize fungicides"], "oh": ["जायंट कोशिकाएं पोषी कार्यिकी बदलती हैं", "सूत्रकृमि कवक बीजाणु ढोते हैं", "सूत्रकृमि मृदा pH तेजी से बढ़ाते हैं", "स्टाइलट कवकनाशी निष्क्रिय करते हैं"], "a": 0, "ee": "Beyond creating mechanical entry wounds, Meloidogyne giant-cell formation induces profound biochemical/physiological breakdown of wilt resistance in host roots (synergistic interaction).", "eh": "यांत्रिक घावों के अतिरिक्त मेलॉइडोगाइन द्वारा बनी जायंट कोशिकाएं जड़ की जैव-रासायनिक प्रतिरोध प्रणाली को भंग कर फ्यूजेरियम को सुगम बनाती हैं।"}, {"s": "A", "qe": "Which systemic fungicide group—discovered in the 1970s (e.g., Fosetyl-Al)—is uniquely ambimobile, translocating BOTH upward in xylem AND downward in phloem to control Phytophthora root rot?", "qh": "कौन सा सर्वांगी कवकनाशी (जैसे फॉसेटिल-एल) अद्वितीय रूप से द्विदिश गतिशील (जाइलम में ऊपर व फ्लोएम में नीचे दोनों ओर) होकर फाइटोफ्थोरा जड़ सड़न को नियंत्रित करता है?", "oe": ["Benzimidazoles", "Ethyl phosphonates", "Morpholines", "Dicarboximides"], "oh": ["बेंज़िमिडाजोल्स", "एथिल फॉस्फोनेट्स", "मॉर्फोलिन्स", "डाइकार्बॉक्सिमाइड्स"], "a": 1, "ee": "Fosetyl-Al (Aliette, an ethyl phosphonate) is symplastically (phloem + xylem) mobile, so foliar sprays move down to roots to suppress Phytophthora gummosis/root rot in citrus and avocado.", "eh": "फॉसेटिल-एल (एथिल फॉस्फोनेट) जाइलम व फ्लोएम दोनों में गतिशील है, अतः पर्ण छिड़काव से यह जड़ों तक पहुँचकर फाइटोफ्थोरा जड़ सड़न रोकता है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

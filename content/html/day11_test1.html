@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 11 · Test 11A: N21 Soil Water, Soil Air & Soil Temperature | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 11 · Test 11A: N21 Soil Water, Soil Air & Soil Temperature", "nA": 20, "nB": 0, "dur": 1200, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "According to Schofield's (1935) pF scale of soil water energy, what are the standard pF values corresponding to Field Capacity (−0.33 bar) and Permanent Wilting Point (−15 bar), respectively?", "qh": "स्कोफील्ड (1935) के मृदा जल ऊर्जा के pF पैमाने के अनुसार, क्षेत्र क्षमता (−0.33 बार) और स्थायी म्लानि बिंदु (−15 बार) के मानक pF मान क्रमशः क्या हैं?", "oe": ["2.53 and 4.18", "1.00 and 2.53", "4.18 and 7.00", "0.00 and 4.50"], "oh": ["2.53 और 4.18", "1.00 और 2.53", "4.18 और 7.00", "0.00 और 4.50"], "a": 0, "ee": "pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5; Oven-dry = 7.0.", "eh": "pF = log10(जल स्तंभ की ऊँचाई सेमी में)। क्षेत्र क्षमता = 2.53, स्थायी म्लानि बिंदु = 4.18, आर्द्रताग्राही गुणांक = 4.5 और ओवन-शुष्क = 7.0।"}, {"s": "A", "qe": "A 50 cm deep root-zone soil layer has a Field Capacity of 28%, Permanent Wilting Point of 12% (gravimetric basis), and a Bulk Density of 1.50 g/cm³. Calculate its Available Water Capacity in cm:", "qh": "50 सेमी गहरी जड़-क्षेत्र मृदा परत की क्षेत्र क्षमता 28%, स्थायी म्लानि बिंदु 12% (भार आधार पर) और स्थूल घनत्व 1.50 g/cm³ है। उपलब्ध जल क्षमता (सेमी में) ज्ञात करें:", "oe": ["8.0 cm", "12.0 cm", "16.0 cm", "21.0 cm"], "oh": ["8.0 सेमी", "12.0 सेमी", "16.0 सेमी", "21.0 सेमी"], "a": 1, "ee": "Available Water Depth = [(FC − PWP) / 100] × BD × Depth = [(28 − 12) / 100] × 1.50 × 50 = 0.16 × 75 = 12.0 cm (120 mm).", "eh": "उपलब्ध जल गहराई = [(FC − PWP) / 100] × BD × गहराई = (16 / 100) × 1.50 × 50 = 12.0 सेमी (120 मिमी)।"}, {"s": "A", "qe": "Which soil textural class holds the MAXIMUM amount of plant-available water (between −0.33 bar and −15 bar)?", "qh": "कौन सा मृदा गठन वर्ग पौधों के लिए सर्वाधिक मात्रा में उपलब्ध जल (−0.33 बार से −15 बार के बीच) धारण करता है?", "oe": ["Heavy clay", "Coarse sand", "Silt loam", "Gravelly sand"], "oh": ["भारी मृत्तिका (Heavy clay)", "मोटी बलुई (Coarse sand)", "गाद दोमट (Silt loam)", "कंकरीली बलुई"], "a": 2, "ee": "Although heavy clay holds the highest total water at FC, a large share remains tightly bound below PWP; silt loam / loam provides the widest gap between FC and PWP.", "eh": "भारी मृत्तिका में कुल जल अधिक होता है पर उसका बड़ा भाग म्लानि बिंदु के नीचे अनुपलब्ध रहता है; गाद दोमट में FC और PWP का अंतर सर्वाधिक होता है।"}, {"s": "A", "qe": "A Tensiometer (irrometer) directly measures soil matric tension reliably only up to −0.85 bar (85 kPa) primarily because beyond this suction:", "qh": "टेंसियोमीटर (Tensiometer) मृदा मैट्रिक तनाव को केवल −0.85 बार (85 kPa) तक ही विश्वसनीय रूप से माप पाता है, क्योंकि इस चूषण से आगे:", "oe": ["Matric potential becomes positive above 1 bar", "Mercury freezes inside the manometer tube", "Soil salts dissolve the ceramic porous tip", "Air enters the porous cup breaking water column"], "oh": ["1 बार से ऊपर मैट्रिक विभव धनात्मक होता है", "मैनोमीटर नली के भीतर पारा जम जाता है", "मृदा लवण सिरेमिक सिरे को घोल देते हैं", "छिद्रयुक्त कप में हवा घुसकर जल स्तंभ तोड़ देती है"], "a": 3, "ee": "Above ~0.85 bar tension, dissolved air comes out of solution (cavitation) and air enters the ceramic cup, breaking the continuous water column; hence tensiometers suit sandy soils.", "eh": "0.85 बार से अधिक तनाव पर सिरेमिक कप में वायु प्रवेश (कैविटेशन) से जल स्तंभ टूट जाता है; अतः यह बलुई मृदा व सिंचित सब्जियों हेतु सर्वोत्तम है।"}, {"s": "A", "qe": "Why are Bouyoucos gypsum (electrical resistance) blocks NOT recommended for scheduling irrigation in saline soils or freshly irrigated wet soils?", "qh": "लवणीय मृदाओं या ताज़ा सिंचित अत्यधिक गीली मृदाओं में सिंचाई निर्धारण हेतु बाउयूकोस जिप्सम (विद्युत प्रतिरोध) ब्लॉक की अनुशंसा क्यों नहीं की जाती?", "oe": ["Soluble salts distort electrical conductivity readings", "Gypsum dissolves instantly in dry soil", "Blocks operate only above zero bar tension", "Gypsum reacts explosively with soil nitrogen"], "oh": ["घुलनशील लवण विद्युत चालकता पाठ्यांक बिगाड़ते हैं", "शुष्क मृदा में जिप्सम तुरंत घुल जाता है", "ब्लॉक केवल शून्य बार से ऊपर कार्य करते हैं", "जिप्सम मृदा नाइट्रोजन से तीव्र क्रिया करता है"], "a": 0, "ee": "Gypsum blocks are buffered only for low salinity and are insensitive in wet range (0 to −1 bar); high soil salts alter electrical resistance, giving falsely wet readings.", "eh": "अधिक लवणता विद्युत प्रतिरोध को बदलकर गलत नमी पाठ्यांक देती है, और ये ब्लॉक मुख्यतः −1 से −15 बार की शुष्क सीमा में ही सटीक कार्य करते हैं।"}, {"s": "A", "qe": "In the Neutron Moisture Meter used for rapid in-situ soil moisture estimation, fast neutrons emitted by an Am-Be source are slowed down (thermalized) predominantly by colliding with:", "qh": "मृदा नमी के त्वरित क्षेत्रीय मापन हेतु प्रयुक्त न्यूट्रॉन नमी मीटर में Am-Be स्रोत से उत्सर्जित तीव्र न्यूट्रॉन मुख्यतः किसके नाभिक से टकराकर मंदित होते हैं?", "oe": ["Silicon nuclei in quartz", "Hydrogen nuclei in water", "Oxygen nuclei in soil air", "Calcium nuclei in clay"], "oh": ["क्वार्ट्ज़ में स्थित सिलिकॉन नाभिक", "जल में स्थित हाइड्रोजन नाभिक", "मृदा वायु में ऑक्सीजन नाभिक", "मृत्तिका में कैल्शियम नाभिक"], "a": 1, "ee": "Hydrogen nuclei have nearly the same mass as neutrons, making them uniquely effective at thermalizing fast neutrons; count of slow neutrons correlates directly with volumetric moisture.", "eh": "हाइड्रोजन नाभिक का द्रव्यमान न्यूट्रॉन के लगभग बराबर होता है, अतः वे तीव्र न्यूट्रॉनों को सर्वाधिक प्रभावी ढंग से मंदित करते हैं।"}, {"s": "A", "qe": "Darcy's Law (1856), expressed as Q = K · A · (ΔH / L), fundamentally describes which mode of water movement in soils?", "qh": "डार्सी का नियम (1856), जिसे Q = K · A · (ΔH / L) के रूप में व्यक्त किया जाता है, मूलतः मृदा में जल संचलन के किस प्रकार का वर्णन करता है?", "oe": ["Turbulent overland runoff flow", "Unsaturated vapor phase diffusion", "Saturated laminar water flow", "Osmotic root xylem translocation"], "oh": ["अशांत सतही अपवाह प्रवाह", "असंतृप्त वाष्प अवस्था विसरण", "संतृप्त स्तरीय जल प्रवाह", "परासरणी जड़ ज़ाइलम संचलन"], "a": 2, "ee": "Darcy's Law applies to steady-state saturated laminar flow where hydraulic conductivity K is constant; unsaturated flow requires Buckingham-Darcy / Richards equation where K varies with moisture.", "eh": "डार्सी का नियम संतृप्त स्तरीय जल प्रवाह पर लागू होता है जहाँ जलीय चालकता K स्थिर रहती है; असंतृप्त प्रवाह हेतु रिचर्ड्स समीकरण प्रयुक्त होता है।"}, {"s": "A", "qe": "In the Soil Moisture Characteristic Curve (SMCC), the phenomenon of 'Hysteresis' refers to the fact that at any given matric potential, a soil retains:", "qh": "मृदा नमी अभिलाक्षणिक वक्र (SMCC) में 'हिस्टेरेसिस' (Hysteresis) की घटना का अर्थ है कि किसी समान मैट्रिक विभव पर मृदा:", "oe": ["Zero water below field capacity", "More water during wetting than drying", "Equal water during wetting and drying", "More water during drying than wetting"], "oh": ["क्षेत्र क्षमता से नीचे शून्य जल रखती है", "सूखने की अपेक्षा गीले होते समय अधिक जल रखती है", "गीले होने व सूखने दोनों में समान जल रखती है", "गीले होने की अपेक्षा सूखते समय अधिक जल रखती है"], "a": 3, "ee": "Due to the ink-bottle pore geometry, contact-angle differences, and entrapped air during wetting, a soil holds higher water content on the desorption (drying) curve than on sorption (wetting).", "eh": "इंक-बॉटल रंध्र प्रभाव, संपर्क कोण अंतर और फंसी वायु के कारण समान तनाव पर मृदा सूखने (Desorption) के दौरान अधिक नमी धारण करती है।"}, {"s": "A", "qe": "In an unsaturated, non-saline soil profile, which component of Total Soil Water Potential (Ψt) is ALWAYS negative and acts as the primary force holding water in soil micropores?", "qh": "असंतृप्त, अलवणीय मृदा परिच्छेदिका में कुल मृदा जल विभव (Ψt) का कौन सा घटक सदैव ऋणात्मक होता है और सूक्ष्मरंध्रों में जल को बाँधे रखता है?", "oe": ["Matric potential (Ψm)", "Gravitational potential (Ψg)", "Submergence pressure potential (Ψp)", "Thermal vapor potential (Ψth)"], "oh": ["मैट्रिक विभव (Ψm)", "गुरुत्वाकर्षण विभव (Ψg)", "जलमग्न दाब विभव (Ψp)", "तापीय वाष्प विभव (Ψth)"], "a": 0, "ee": "Adhesion and capillarity lower the free energy of water in unsaturated soil pores relative to free water, producing a negative matric potential (Ψm < 0).", "eh": "आसंजन और केशिकात्व के कारण असंतृप्त मृदा रंध्रों में जल की मुक्त ऊर्जा घट जाती है, जिससे मैट्रिक विभव (Ψm) सदैव ऋणात्मक होता है।"}, {"s": "A", "qe": "Which laboratory apparatus developed by L.A. Richards is used to establish the complete Soil Moisture Characteristic Curve from −0.1 bar up to −15 bar (PWP)?", "qh": "एल.ए. रिचर्ड्स द्वारा विकसित कौन सा प्रयोगशाला उपकरण −0.1 बार से −15 बार (स्थायी म्लानि बिंदु) तक संपूर्ण मृदा नमी वक्र ज्ञात करने हेतु प्रयुक्त होता है?", "oe": ["Yoder wet-sieving apparatus", "Pressure plate membrane apparatus", "Double-ring infiltrometer", "Constant-head permeameter"], "oh": ["योडर आर्द्र-चालनी उपकरण", "प्रेशर प्लेट मेम्ब्रेन उपकरण", "डबल-रिंग इन्फिल्ट्रोमीटर", "कॉन्स्टेंट-हेड परमियोमीटर"], "a": 1, "ee": "Richards' pressure plate (0–1 bar) and pressure membrane (1–15 bar) extractors apply controlled air pressure to equilibrate soil samples at target matric potentials.", "eh": "रिचर्ड्स का प्रेशर प्लेट एवं प्रेशर मेम्ब्रेन उपकरण नियंत्रित वायु दाब द्वारा क्षेत्र क्षमता (−0.33 बार) व म्लानि बिंदु (−15 बार) ज्ञात करता है।"}, {"s": "A", "qe": "How does the typical carbon dioxide (CO₂) concentration of well-aerated agricultural soil air compare with that of ambient atmospheric air (~0.04%)?", "qh": "सुवातित कृषि मृदा की वायु में कार्बन डाइऑक्साइड (CO₂) की सामान्य सांद्रता वायुमंडलीय हवा (~0.04%) की तुलना में कैसी होती है?", "oe": ["Identical at 0.04 percent", "About 10 to 100 times lower", "About 10 to 100 times higher", "Completely absent below 10 cm"], "oh": ["0.04 प्रतिशत के बिल्कुल समान", "लगभग 10 से 100 गुना कम", "लगभग 10 से 100 गुना अधिक", "10 सेमी से नीचे पूर्णतः अनुपस्थित"], "a": 2, "ee": "Root and microbial respiration elevate soil air CO2 to ~0.3–3.0% (roughly 10–100× higher than ~0.04% in atmosphere), while O2 drops slightly to ~18–20%.", "eh": "जड़ और सूक्ष्मजीव श्वसन के कारण मृदा वायु में CO2 ~0.3–3.0% (वायुमंडल से 10–100 गुना अधिक) होती है, जबकि O2 थोड़ी घटकर ~18–20% रह जाती है।"}, {"s": "A", "qe": "More than 90% of gas exchange (O₂ entry and CO₂ exit) between soil pores and the atmosphere occurs through which physical mechanism?", "qh": "मृदा रंध्रों और वायुमंडल के बीच 90% से अधिक गैसीय विनिमय (O₂ का प्रवेश और CO₂ का निकास) किस भौतिक क्रियाविधि द्वारा होता है?", "oe": ["Capillary water suction", "Barometric mass flow", "Thermal convective uplift", "Molecular gas diffusion"], "oh": ["केशिका जल चूषण", "वायुदाबीय द्रव्यमान प्रवाह", "तापीय संवहन उत्थान", "आणविक गैसीय विसरण"], "a": 3, "ee": "Gaseous diffusion driven by partial-pressure gradients (governed by Fick's First Law) accounts for >90% of soil aeration; mass flow from wind/barometric changes is minor.", "eh": "आंशिक दाब प्रवणता द्वारा संचालित विसरण (फिक का प्रथम नियम) मृदा वातन का 90% से अधिक भाग पूरा करता है।"}, {"s": "A", "qe": "Using a platinum microelectrode (Lemon & Erickson, 1952), root growth of most upland field crops virtually ceases when the Oxygen Diffusion Rate (ODR) drops below:", "qh": "प्लैटिनम सूक्ष्म-इलेक्ट्रोड (लेमन और एरिकसन, 1952) से मापने पर अधिकांश असिंचित फसलों की जड़ वृद्धि किस ऑक्सीजन विसरण दर (ODR) से नीचे लगभग रुक जाती है?", "oe": ["20 × 10⁻⁸ g cm⁻² min⁻¹", "60 × 10⁻⁸ g cm⁻² min⁻¹", "90 × 10⁻⁸ g cm⁻² min⁻¹", "150 × 10⁻⁸ g cm⁻² min⁻¹"], "oh": ["20 × 10⁻⁸ ग्रा सेमी⁻² मिनट⁻¹", "60 × 10⁻⁸ ग्रा सेमी⁻² मिनट⁻¹", "90 × 10⁻⁸ ग्रा सेमी⁻² मिनट⁻¹", "150 × 10⁻⁸ ग्रा सेमी⁻² मिनट⁻¹"], "a": 0, "ee": "Critical ODR for most upland crop roots is 20 × 10⁻⁸ g cm⁻² min⁻¹ (0.20 µg cm⁻² min⁻¹); optimal aeration occurs above 40 × 10⁻⁸ g cm⁻² min⁻¹.", "eh": "अधिकांश फसलों की जड़ों हेतु क्रांतिक ODR 20 × 10⁻⁸ ग्रा सेमी⁻² मिनट⁻¹ है, जिसके नीचे जड़ वृद्धि लगभग रुक जाती है।"}, {"s": "A", "qe": "When an aerated upland soil is submerged for rice cultivation, what is the thermodynamically correct sequence of microbial electron-acceptor reduction as Redox Potential (Eh) declines?", "qh": "जब वातित मृदा को धान की खेती हेतु जलमग्न किया जाता है, तो रेडॉक्स विभव (Eh) घटने के साथ सूक्ष्मजीवी इलेक्ट्रॉन-ग्राही अपचयन का ऊष्मागतिकी रूप से सही क्रम क्या है?", "oe": ["O₂ → SO₄²⁻ → Fe³⁺ → NO₃⁻ → Mn⁴⁺", "O₂ → NO₃⁻ → Mn⁴⁺ → Fe³⁺ → SO₄²⁻", "NO₃⁻ → O₂ → Fe³⁺ → Mn⁴⁺ → SO₄²⁻", "Fe³⁺ → O₂ → NO₃⁻ → SO₄²⁻ → Mn⁴⁺"], "oh": ["O₂ → SO₄²⁻ → Fe³⁺ → NO₃⁻ → Mn⁴⁺", "O₂ → NO₃⁻ → Mn⁴⁺ → Fe³⁺ → SO₄²⁻", "NO₃⁻ → O₂ → Fe³⁺ → Mn⁴⁺ → SO₄²⁻", "Fe³⁺ → O₂ → NO₃⁻ → SO₄²⁻ → Mn⁴⁺"], "a": 1, "ee": "Sequential anaerobic reduction follows standard redox potentials: O2 (~+400 mV) -> NO3- (+220 mV) -> Mn4+ (+200 mV) -> Fe3+ (+120 mV) -> SO4^2- (−150 mV) -> CO2/CH4 (−250 mV).", "eh": "अवायवीय अपचयन का मानक रेडॉक्स क्रम: O2 -> NO3- -> Mn4+ -> Fe3+ -> SO4^2- -> CO2 (मीथेन) होता है।"}, {"s": "A", "qe": "Why do wet, poorly drained clay soils ('cold soils') warm up much more slowly in spring than dry sandy soils?", "qh": "गीली, कम जल-निकास वाली मृत्तिका मृदाएँ ('ठंडी मृदाएँ') बसंत ऋतु में शुष्क बलुई मृदाओं की तुलना में बहुत धीमी गति से क्यों गर्म होती हैं?", "oe": ["Sandy soils reflect all incoming solar radiation", "Water has zero thermal conductivity in soil", "Specific heat of water is five times mineral soil", "Clay minerals absorb cold air from atmosphere"], "oh": ["बलुई मृदाएँ संपूर्ण सौर विकिरण परावर्तित करती हैं", "मृदा में जल की तापीय चालकता शून्य होती है", "जल की विशिष्ट ऊष्मा खनिज मृदा से पाँच गुना है", "मृत्तिका खनिज वायुमंडल से ठंडी हवा सोखते हैं"], "a": 2, "ee": "Specific heat of water is 1.0 cal g⁻¹ °C⁻¹ vs ~0.2 cal g⁻¹ °C⁻¹ for dry mineral solids; thus wet soils require far more heat energy per degree of temperature rise (plus evaporative cooling).", "eh": "जल की विशिष्ट ऊष्मा (1.0 cal/g/°C) शुष्क खनिज मृदा (~0.2) से 5 गुना अधिक होती है, जिससे गीली मृदा को गर्म होने में अधिक ऊर्जा लगती है।"}, {"s": "A", "qe": "Arrange the following soil types at equivalent moisture status in DECREASING order of Thermal Conductivity (k):", "qh": "समान नमी अवस्था में निम्नलिखित मृदा प्रकारों को तापीय चालकता (Thermal Conductivity, k) के घटते क्रम में व्यवस्थित करें:", "oe": ["Loam > Sand > Peat > Clay", "Peat > Clay > Loam > Sand", "Clay > Loam > Sand > Peat", "Sand > Loam > Clay > Peat"], "oh": ["दोमट > बलुई > पीट > मृत्तिका", "पीट > मृत्तिका > दोमट > बलुई", "मृत्तिका > दोमट > बलुई > पीट", "बलुई > दोमट > मृत्तिका > पीट"], "a": 3, "ee": "Quartz (sand) has much higher thermal conductivity than clay minerals or organic matter (peat), and larger particle contacts reduce air gaps: Sand > Loam > Clay > Peat.", "eh": "क्वार्ट्ज़ (रेत) की तापीय चालकता मृत्तिका और कार्बनिक पीट से अधिक होती है, अतः घटता क्रम: बलुई > दोमट > मृत्तिका > पीट है।"}, {"s": "A", "qe": "Heat transfer downward from the warmed soil surface into deeper soil horizons occurs predominantly by which mechanism, governed by Fourier's Law?", "qh": "गर्म मृदा सतह से निचले मृदा संस्तरों की ओर ऊष्मा का संचरण मुख्यतः किस क्रियाविधि द्वारा होता है, जो फूरियर के नियम (Fourier's Law) से संचालित है?", "oe": ["Thermal conduction", "Thermal radiation", "Mass convection", "Latent sublimation"], "oh": ["तापीय चालन (Conduction)", "तापीय विकिरण (Radiation)", "द्रव्यमान संवहन (Convection)", "गुप्त ऊर्ध्वपातन (Sublimation)"], "a": 0, "ee": "Fourier's Law (q = −k · dT/dz) governs conductive heat flow through solid soil particles and water films, the primary mode of subsurface soil heat transport.", "eh": "फूरियर का नियम (q = −k · dT/dz) ठोस कणों व जल परतों से होने वाले तापीय चालन (Conduction) को नियंत्रित करता है।"}, {"s": "A", "qe": "As soil depth increases from the surface down to 50 cm during a clear sunny day, how do the amplitude and timing of the diurnal soil temperature wave change?", "qh": "एक स्वच्छ धूप वाले दिन मृदा सतह से 50 सेमी गहराई की ओर जाने पर दैनिक मृदा तापमान तरंग के आयाम (Amplitude) और समय-अंतराल में क्या परिवर्तन होता है?", "oe": ["Amplitude increases; peak time lag decreases", "Amplitude decreases; peak time lag increases", "Both amplitude and time lag stay constant", "Amplitude drops to zero at 5 cm depth"], "oh": ["आयाम बढ़ता है; शिखर समय-अंतराल घटता है", "आयाम घटता है; शिखर समय-अंतराल बढ़ता है", "आयाम व समय-अंतराल दोनों स्थिर रहते हैं", "5 सेमी गहराई पर आयाम शून्य हो जाता है"], "a": 1, "ee": "Soil thermal damping causes diurnal temperature amplitude to decay exponentially with depth while the maximum temperature occurs progressively later (phase lag).", "eh": "गहराई बढ़ने के साथ दैनिक तापमान का उतार-चढ़ाव (आयाम) चरघातांकी रूप से घटता है और अधिकतम तापमान का समय (Phase lag) पीछे खिसकता जाता है।"}, {"s": "A", "qe": "Why is transparent (clear) polyethylene sheet preferred over black polyethylene or straw mulch for Soil Solarization to control soil-borne nematodes and pathogens?", "qh": "मृदा-जनित सूत्रकृमि व रोगजनकों के नियंत्रण हेतु मृदा सौरीकरण (Soil Solarization) में काले प्लास्टिक या पुआल की अपेक्षा पारदर्शी पॉलीथीन शीट को प्राथमिकता क्यों दी जाती है?", "oe": ["Releases toxic chlorine gas into soil pores", "Reflects all solar rays to cool the topsoil", "Transmits shortwave sunlight and traps longwave heat", "Absorbs rainwater to flood weed seeds"], "oh": ["मृदा रंध्रों में विषैली क्लोरीन गैस छोड़ती है", "शीर्ष मृदा को ठंडा करने हेतु किरणें परावर्तित करती है", "लघुतरंग धूप अंदर भेजकर दीर्घतरंग ऊष्मा रोकती है", "खरपतवार बीजों को डुबाने हेतु वर्षा जल सोखती है"], "a": 2, "ee": "Clear polyethylene creates a greenhouse effect by transmitting shortwave solar radiation directly to the soil surface while trapping outgoing longwave heat and moisture.", "eh": "पारदर्शी पॉलीथीन लघुतरंग सौर विकिरण को सीधे मृदा तक पहुँचने देती है और बाहर निकलने वाली दीर्घतरंग ऊष्मा को रोककर तापमान 50–55°C तक बढ़ाती है।"}, {"s": "A", "qe": "The downward entry of water through the soil surface is termed 'Infiltration', whereas the downward movement of water through a saturated soil profile is specifically termed:", "qh": "मृदा की सतह से जल के नीचे प्रवेश को 'अंतःस्यंदन' (Infiltration) कहते हैं, जबकि संतृप्त मृदा परिच्छेदिका में जल की नीचे की ओर गति क्या कहलाती है?", "oe": ["Evaporation", "Seepage", "Capillary rise", "Percolation"], "oh": ["वाष्पीकरण (Evaporation)", "रिसन (Seepage)", "केशिका आरोहण (Capillary rise)", "अंतःस्रवण (Percolation)"], "a": 3, "ee": "Infiltration = entry at soil surface; Percolation = vertical downward flow through saturated soil layers; Seepage = lateral water movement (e.g., from canals/bunds).", "eh": "अंतःस्यंदन सतह से प्रवेश है, अंतःस्रवण (Percolation) संतृप्त मृदा में ऊर्ध्वाधर नीचे प्रवाह है, और रिसन (Seepage) पार्श्व जल संचलन है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

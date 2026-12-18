@@ -1,0 +1,431 @@
+{
+  "slug": "day23_test1",
+  "title": "Day 23 · Test 23A: N45 Integrated Pest Management & Biological Control",
+  "day": 23,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N45",
+  "duration_seconds": 1200,
+  "contents_summary": "N45 IPM & Biological Control (10 PDF + 10 New)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "What is the foundational ecological philosophy of Integrated Pest Management (IPM) that distinguishes it from calendar-based chemical pest eradication?",
+      "qh": "एकीकृत कीट प्रबंधन (IPM) का मूलभूत पारिस्थितिक सिद्धांत क्या है जो इसे कैलेंडर-आधारित रासायनिक कीट उन्मूलन से अलग करता है?",
+      "oe": [
+        "Maintaining pest populations below EIL",
+        "Total pest eradication at zero cost",
+        "Banning all synthetic chemical inputs",
+        "Eliminating every insect in the field"
+      ],
+      "oh": [
+        "कीट आबादी को EIL से नीचे रखना",
+        "शून्य लागत पर पूर्ण कीट उन्मूलन",
+        "सभी सिंथेटिक रसायनों पर प्रतिबंध",
+        "खेत से हर कीट को समाप्त करना"
+      ],
+      "a": 0,
+      "ee": "IPM harmonizes cultural, biological, mechanical, and need-based chemical tactics to keep pest densities below the Economic Injury Level (EIL) while conserving natural enemies.",
+      "eh": "IPM का लक्ष्य कीट का पूर्ण उन्मूलन नहीं, बल्कि विभिन्न उपायों के समन्वय से कीट घनत्व को आर्थिक क्षति स्तर (EIL) के नीचे रखना है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which historic classical biological control triumph (1888–89) saved the California citrus industry—and later Indian Nilgiris wattle/citrus—from cottony cushion scale (Icerya purchasi)?",
+      "qh": "1888–89 की किस ऐतिहासिक शास्त्रीय जैविक नियंत्रण सफलता ने कैलिफ़ोर्निया (व बाद में नीलगिरी) के नींबू उद्योग को कॉटनी कुशन स्केल से बचाया?",
+      "oe": [
+        "Chrysoperla carnea",
+        "Rodolia cardinalis",
+        "Trichogramma chilonis",
+        "Cryptolaemus montrouzieri"
+      ],
+      "oh": [
+        "क्राइसोपर्ला कार्निया",
+        "रोडोलिया कार्डिनैलिस",
+        "ट्राइकोग्रामा काइलोनिस",
+        "क्रिप्टोलैमस मॉन्ट्रौज़िरी"
+      ],
+      "a": 1,
+      "ee": "The Australian Vedalia ladybird beetle (Rodolia cardinalis) imported by Albert Koebele completely suppressed Icerya purchasi within 18 months—the gold standard of classical biocontrol.",
+      "eh": "ऑस्ट्रेलिया से आयातित वेडालिया भृंग (Rodolia cardinalis) ने कॉटनी कुशन स्केल को पूर्णतः नियंत्रित कर शास्त्रीय जैविक नियंत्रण का इतिहास रचा।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Trichogramma chilonis (for cotton bollworms and sugarcane borers) and Trichogramma japonicum (for rice yellow stem borer) belong to which functional category of biocontrol agents?",
+      "qh": "ट्राइकोग्रामा काइलोनिस (कपास व गन्ना छेदक हेतु) और ट्राइकोग्रामा जैपोनिकम (धान पीले तना छेदक हेतु) जैविक नियंत्रण के किस वर्ग में आते हैं?",
+      "oe": [
+        "Larval ectoparasitoids",
+        "Generalist predators",
+        "Egg endoparasitoids",
+        "Pupal endoparasitoids"
+      ],
+      "oh": [
+        "लार्वा बाह्य-परजीवी",
+        "सामान्य परभक्षी",
+        "अंड अंतः-परजीवी",
+        "प्यूपा अंतः-परजीवी"
+      ],
+      "a": 2,
+      "ee": "Trichogramma spp. (Hymenoptera: Trichogrammatidae) are tiny wasp egg parasitoids mass-reared on Corcyra cephalonica eggs and distributed as Tricho-cards.",
+      "eh": "ट्राइकोग्रामा सूक्ष्म अंड परजीवी ततैया हैं जिन्हें कॉर्सायरा अंडों पर पालकर ट्राइको-कार्ड के रूप में खेत में छोड़ा जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In Bacillus thuringiensis (Bt) microbial insecticides, the ingested Cry delta-endotoxin crystals are solubilized and proteolytically activated specifically inside an insect's:",
+      "qh": "बैसिलस थुरिंजिएंसिस (Bt) सूक्ष्मजैविक कीटनाशी में निगले गए Cry डेल्टा-एंडोटॉक्सिन क्रिस्टल कीट के किस अंग व pH पर सक्रिय होते हैं?",
+      "oe": [
+        "Acidic foregut (pH 3–4)",
+        "Haemolymph cavity (pH 6.8)",
+        "Neutral hindgut (pH 7)",
+        "Alkaline midgut (pH > 9)"
+      ],
+      "oh": [
+        "अम्लीय अग्रांत्र (pH 3–4)",
+        "हीमोलिम्फ गुहा (pH 6.8)",
+        "उदासीन पश्चांत्र (pH 7)",
+        "क्षारीय मध्यांत्र (pH > 9)"
+      ],
+      "a": 3,
+      "ee": "Bt Cry protoxins dissolve in the alkaline midgut (pH 9–11) of susceptible larvae, bind to brush-border receptors, form pores causing osmotic lysis, and are safe to mammals (acidic stomach).",
+      "eh": "Bt के Cry प्रोटॉक्सिन लार्वा की क्षारीय मध्यांत्र (pH > 9) में घुलकर सक्रिय होते हैं और कोशिका झिल्ली में छिद्र कर देते हैं; स्तनधारियों में यह सुरक्षित है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Caterpillars infected by Nuclear Polyhedrosis Virus (NPV, e.g., HaNPV/SlNPV) exhibit a classic diagnostic symptom known as 'tree-top disease', where dead larvae:",
+      "qh": "न्यूक्लियर पॉलीहेड्रोसिस वायरस (NPV) से संक्रमित इल्लियों में 'ट्री-टॉप रोग' (Tree-top disease) का कौन सा विशिष्ट लक्षण दिखाई देता है?",
+      "oe": [
+        "Hang head-down from plant tops",
+        "Turn chalky white and mummified",
+        "Burrow deeply into dry soil",
+        "Spin thick double cocoons"
+      ],
+      "oh": [
+        "पौधे के शीर्ष से उल्टी लटक जाती हैं",
+        "चॉक जैसी सफेद व कठोर हो जाती हैं",
+        "सूखी मिट्टी में गहराई तक धँस जाती हैं",
+        "मोटा दोहरा कोकून बुनती हैं"
+      ],
+      "a": 0,
+      "ee": "NPV-infected larvae climb to the top of host plants, die hanging upside down by their prolegs, and liquefy into fragile sacs releasing viral polyhedra (OBs).",
+      "eh": "NPV संक्रमित लार्वा पौधे के शीर्ष पर चढ़कर पिछले पैरों से उल्टे लटककर मर जाते हैं और उनका शरीर तरल होकर विषाणु फैलाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which entomopathogenic fungus causes 'white muscardine' disease in lepidopteran larvae and coleopteran grubs, whereas Metarhizium anisopliae causes 'green muscardine'?",
+      "qh": "कौन सा कीट-रोगजनक कवक लार्वा व ग्रब में 'सफेद मस्कार्डाइन' रोग उत्पन्न करता है, जबकि मेटाराइज़ियम एनिसोप्ली 'हरा मस्कार्डाइन' करता है?",
+      "oe": [
+        "Trichoderma viride",
+        "Beauveria bassiana",
+        "Lecanicillium lecanii",
+        "Nomuraea rileyi"
+      ],
+      "oh": [
+        "ट्राइकोडर्मा विरिडी",
+        "ब्यूवेरिया बैसियाना",
+        "लेकैनिसिलियम लेकानी",
+        "नोम्यूरिया रिलेई"
+      ],
+      "a": 1,
+      "ee": "Beauveria bassiana produces white powdery conidia on cadavers (white muscardine); Metarhizium anisopliae produces olive-green spores (green muscardine); Lecanicillium targets sucking pests.",
+      "eh": "ब्यूवेरिया बैसियाना सफेद मस्कार्डाइन और मेटाराइज़ियम एनिसोप्ली हरा मस्कार्डाइन रोग पैदा करता है; लेकैनिसिलियम रस-चूषक कीटों पर प्रभावी है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the 'Push-Pull' habitat management strategy developed by ICIPE (Zeyaur Khan) for cereal stem borers, which intercrop 'pushes' moths away while also suppressing Striga weed?",
+      "qh": "ICIPE द्वारा अनाज तना छेदक हेतु विकसित 'पुश-पुल' रणनीति में कौन सी अंतरफसल पतंगों को दूर भगाती ('पुश') है और स्ट्राइगा खरपतवार भी दबाती है?",
+      "oe": [
+        "Napier grass",
+        "Sudan grass",
+        "Desmodium",
+        "Indian mustard"
+      ],
+      "oh": [
+        "नेपियर घास",
+        "सूडान घास",
+        "डेस्मोडियम",
+        "भारतीय सरसों"
+      ],
+      "a": 2,
+      "ee": "Desmodium intercrop emits repellent volatiles ('push') and allelopathic root exudates causing suicidal germination of Striga, while border Napier/Brachiaria grass ('pull') traps moths.",
+      "eh": "डेस्मोडियम अंतरफसल विकर्षक गंध से तना छेदक भगाती ('पुश') व स्ट्राइगा रोकती है, जबकि मेड़ पर नेपियर घास कीटों को आकर्षित ('पुल') करती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which mechanical control barrier is tied around mango tree trunks in December–January to stop newly hatched nymphs of mango mealybug (Drosicha mangiferae) from ascending?",
+      "qh": "दिसंबर–जनवरी में आम के तनों पर कौन सा यांत्रिक अवरोध बाँधा जाता है ताकि आम के मिलीबग (Drosicha mangiferae) के निम्फ पेड़ पर न चढ़ सकें?",
+      "oe": [
+        "Pheromone delta trap",
+        "Bordeaux paste band",
+        "Yellow sticky sheet",
+        "Alkathene slippery band"
+      ],
+      "oh": [
+        "फेरोमोन डेल्टा ट्रैप",
+        "बोर्डो पेस्ट पट्टी",
+        "पीली चिपचिपी शीट",
+        "अल्काथीन फिसलन पट्टी"
+      ],
+      "a": 3,
+      "ee": "A 25–30 cm wide 400-gauge alkathene sheet tied snugly around the trunk (with mud/grease below) physically blocks crawling mealybug nymphs from reaching inflorescences.",
+      "eh": "तने पर 25–30 सेमी चौड़ी 400-गेज अल्काथीन पट्टी व ग्रीस बाँधने से मिट्टी से निकले मिलीबग निम्फ पेड़ पर नहीं चढ़ पाते।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Cryptolaemus montrouzieri—popularly called the 'Australian ladybird beetle'—is mass-multiplied on pumpkin-reared hosts specifically as a specialist predator of:",
+      "qh": "'ऑस्ट्रेलियाई लेडीबर्ड भृंग' कहलाने वाला क्रिप्टोलैमस मॉन्ट्रौज़िरी विशेष रूप से किस कीट समूह के जैविक नियंत्रण हेतु बड़े पैमाने पर पाला जाता है?",
+      "oe": [
+        "Mealybugs",
+        "Stem borers",
+        "Root grubs",
+        "Fruit flies"
+      ],
+      "oh": [
+        "मिलीबग",
+        "तना छेदक",
+        "जड़ ग्रब",
+        "फल मक्खी"
+      ],
+      "a": 0,
+      "ee": "Cryptolaemus montrouzieri (Coccinellidae) larvae mimic mealybugs with waxy filaments and voraciously devour grape, citrus, guava, and papaya mealybugs.",
+      "eh": "क्रिप्टोलैमस मॉन्ट्रौज़िरी के लार्वा मोमी धागों के कारण मिलीबग जैसे दिखते हैं और अंगूर, नींबू व पपीता के मिलीबग को तेजी से खाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which mirid bug predator is a keystone natural enemy in Indian rice paddies that specifically preys on eggs and nymphs of brown planthopper (BPH) and green leafhopper?",
+      "qh": "भारतीय धान के खेतों में कौन सा मिरिड बग परभक्षी विशेष रूप से भूरे फुदके (BPH) और हरे फुदके के अंडों व निम्फ का भक्षण करता है?",
+      "oe": [
+        "Chrysoperla carnea",
+        "Cyrtorhinus lividipennis",
+        "Coccinella septempunctata",
+        "Bracon hebetor"
+      ],
+      "oh": [
+        "क्राइसोपर्ला कार्निया",
+        "सर्टोराइनस लिविडिपेनिस",
+        "कॉक्सिनेला सेप्टेम्पंक्टाटा",
+        "ब्रैकॉन हेबेटर"
+      ],
+      "a": 1,
+      "ee": "Green mirid bug (Cyrtorhinus lividipennis) tracks BPH populations closely; a ratio of 1 mirid bug per 2–5 BPH often eliminates the need for chemical sprays.",
+      "eh": "हरा मिरिड बग (Cyrtorhinus lividipennis) धान में BPH के अंडों व निम्फ का प्रमुख परभक्षी है; इसका संरक्षण हॉपरबर्न रोकता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which subspecies/strain of Bacillus thuringiensis is specifically active against dipteran larvae (mosquitoes and blackflies) rather than lepidopteran caterpillars?",
+      "qh": "बैसिलस थुरिंजिएंसिस (Bt) की कौन सी उप-प्रजाति लेपिडोप्टेरा इल्लियों के बजाय विशेष रूप से डिप्टेरा लार्वा (मच्छर व ब्लैकफ्लाई) के विरुद्ध सक्रिय है?",
+      "oe": [
+        "Bt var. kurstaki",
+        "Bt var. tenebrionis",
+        "Bt var. israelensis",
+        "Bt var. aizawai"
+      ],
+      "oh": [
+        "Bt var. कुर्स्ताकी",
+        "Bt var. टेनेब्रियोनिस",
+        "Bt var. इज़रायलेंसिस",
+        "Bt var. ऐज़ावाई"
+      ],
+      "a": 2,
+      "ee": "Bt host specificity: var. kurstaki & aizawai -> Lepidoptera; var. israelensis (Bti) -> Diptera (mosquitoes); var. tenebrionis (san diego) -> Coleoptera (beetles).",
+      "eh": "Bt कुर्स्ताकी लेपिडोप्टेरा पर, Bt इज़रायलेंसिस मच्छरों (डिप्टेरा) पर और Bt टेनेब्रियोनिस भृंगों (कोलिऑप्टेरा) पर प्रभावी होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In pheromone-based IPM, what is the critical difference in trap density between 'monitoring' and 'mass trapping' for lepidopteran pests like Helicoverpa or pink bollworm?",
+      "qh": "फेरोमोन-आधारित IPM में लेपिडोप्टेरा कीटों के लिए 'निगरानी' (Monitoring) और 'सामूहिक ट्रैपिंग' (Mass trapping) के बीच ट्रैप घनत्व का क्या अंतर है?",
+      "oe": [
+        "Monitoring uses female lures; mass trapping uses light",
+        "Monitoring uses 50/ha; mass trapping uses 2/ha",
+        "Both always require exactly 100 traps/ha",
+        "Monitoring uses 5/ha; mass trapping uses 15–25+/ha"
+      ],
+      "oh": [
+        "निगरानी में मादा ल्योर व मास ट्रैपिंग में प्रकाश",
+        "निगरानी हेतु 50/हेक्टेयर; मास ट्रैपिंग हेतु 2/हेक्टेयर",
+        "दोनों में सदैव ठीक 100 ट्रैप/हेक्टेयर लगते हैं",
+        "निगरानी हेतु 5/हेक्टेयर; मास ट्रैपिंग हेतु 15–25+/हेक्टेयर"
+      ],
+      "a": 3,
+      "ee": "Pheromone monitoring requires ~5 traps/ha to detect ETL catches, whereas mass trapping requires 15–25+ (up to 100 for brinjal borer) traps/ha to deplete the male population.",
+      "eh": "निगरानी हेतु लगभग 5 फेरोमोन ट्रैप/हेक्टेयर पर्याप्त हैं, जबकि सामूहिक ट्रैपिंग हेतु 15–25 या अधिक ट्रैप/हेक्टेयर लगाए जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Azadirachtin, the principal limonoid triterpenoid extracted from neem (Azadirachta indica) seed kernels, acts primarily against insect pests as a:",
+      "qh": "नीम (Azadirachta indica) की निंबोली से प्राप्त प्रमुख सक्रिय यौगिक एज़ाडिरेक्टिन कीटों के विरुद्ध मुख्यतः किस रूप में कार्य करता है?",
+      "oe": [
+        "Antifeedant and ecdysone antagonist",
+        "Rapid nerve-gas fumigant",
+        "Broad-spectrum AChE blocker",
+        "Contact desiccant dust"
+      ],
+      "oh": [
+        "भोजन-रोधी व एकडाइसोन विरोधी",
+        "तीव्र तंत्रिका-गैस धूमक",
+        "व्यापक AChE अवरोधक",
+        "संपर्क शुष्कन चूर्ण"
+      ],
+      "a": 0,
+      "ee": "Azadirachtin acts as a potent antifeedant, repellent, oviposition deterrent, and insect growth regulator (IGR) that disrupts ecdysone release and moulting without harming most predators.",
+      "eh": "एज़ाडिरेक्टिन भोजन-रोधी (एंटीफीडेंट), विकर्षक व कीट वृद्धि नियामक (एकडाइसोन अवरोधक) के रूप में कार्य करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Entomopathogenic nematodes (EPNs) of genera Steinernema and Heterorhabditis kill soil-dwelling white grubs and cutworms within 24–48 hours by releasing symbiotic bacteria from their gut:",
+      "qh": "स्टाइनरनीमा और हेटेरोरैब्डाइटिस वंश के कीट-रोगजनक सूत्रकृमि (EPN) मिट्टी के कीटों को 24–48 घंटे में किन सहजीवी जीवाणुओं को छोड़कर मारते हैं?",
+      "oe": [
+        "Rhizobium and Azotobacter",
+        "Xenorhabdus and Photorhabdus",
+        "Agrobacterium and Erwinia",
+        "Pseudomonas and Bacillus"
+      ],
+      "oh": [
+        "राइजोबियम और एज़ोटोबैक्टर",
+        "ज़ीनोरैब्डस और फोटोरैब्डस",
+        "एग्रोबैक्टीरियम और इरविनिया",
+        "स्यूडोमोनास और बैसिलस"
+      ],
+      "a": 1,
+      "ee": "Infective juveniles (IJs) enter insect spiracles/anus and release Xenorhabdus (Steinernema) or Photorhabdus (Heterorhabditis), causing rapid septicaemia.",
+      "eh": "EPN कीट के शरीर में प्रवेश कर ज़ीनोरैब्डस (स्टाइनरनीमा) या फोटोरैब्डस (हेटेरोरैब्डाइटिस) जीवाणु छोड़ते हैं जिससे तीव्र सेप्टीसीमिया होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In Host Plant Resistance (Painter, 1951), the mechanism where a resistant crop variety adversely affects pest biology (reduced survival, fecundity, or slower growth) after feeding is:",
+      "qh": "पोषी पादप प्रतिरोधकता (पेंटर, 1951) में वह तंत्र जिसमें प्रतिरोधी किस्म खाने के बाद कीट की उत्तरजीविता, प्रजनन या वृद्धि घटती है, क्या कहलाता है?",
+      "oe": [
+        "Antixenosis",
+        "Tolerance",
+        "Antibiosis",
+        "Pseudo-resistance"
+      ],
+      "oh": [
+        "एंटीज़ीनोसिस (अनाकर्षण)",
+        "सहिष्णुता (Tolerance)",
+        "एंटीबायोसिस (प्रतिजीविता)",
+        "छद्म प्रतिरोधकता"
+      ],
+      "a": 2,
+      "ee": "Painter's three mechanisms: Non-preference/Antixenosis (host avoided for feeding/oviposition), Antibiosis (adverse effect on pest biology), and Tolerance (plant recovers despite injury).",
+      "eh": "एंटीबायोसिस में पौधे के रसायन कीट की वृद्धि व प्रजनन घटाते हैं, एंटीज़ीनोसिस में कीट पौधे से बचता है, और सहिष्णुता में पौधा क्षति झेल लेता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The Sterile Insect Technique (SIT)—pioneered by E.F. Knipling (1955) to eradicate the screwworm fly (Cochliomyia hominivorax)—relies on inundative release of:",
+      "qh": "ई.एफ. निपलिंग (1955) द्वारा स्क्रूवर्म मक्खी के उन्मूलन हेतु विकसित बंध्य कीट तकनीक (SIT) किसके व्यापक विमोचन पर आधारित है?",
+      "oe": [
+        "Virus-infected female moths",
+        "Chemical-sterilized host plants",
+        "Genetically modified predators",
+        "Gamma-sterilized male insects"
+      ],
+      "oh": [
+        "विषाणु-संक्रमित मादा पतंगे",
+        "रासायनिक बंध्य पोषी पौधे",
+        "आनुवंशिक रूप से रूपांतरित परभक्षी",
+        "गामा-किरण बंध्य नर कीट"
+      ],
+      "a": 3,
+      "ee": "Mass-reared males sterilized by Cobalt-60 gamma irradiation compete with wild males to mate with wild females (especially monogamous species), producing unviable eggs and crashing populations.",
+      "eh": "कोबाल्ट-60 गामा किरणों से बंध्य बनाए गए नर कीटों को बड़ी संख्या में छोड़ने पर जंगली मादाएँ अनुर्वर अंडे देती हैं और कीट आबादी समाप्त होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In augmentative biological control, 'inoculative release' differs from 'inundative release' because inoculative release relies primarily on:",
+      "qh": "संवर्धित जैविक नियंत्रण में 'इनोकुलेटिव विमोचन' 'इनंडेटिव विमोचन' से कैसे भिन्न है?",
+      "oe": [
+        "Multiplication of progeny over several generations",
+        "Immediate kill by released individuals only",
+        "Single permanent introduction from abroad",
+        "Eliminating all native natural enemies"
+      ],
+      "oh": [
+        "कई पीढ़ियों तक संतति गुणन द्वारा नियंत्रण",
+        "केवल छोड़े गए कीटों द्वारा तत्काल नियंत्रण",
+        "विदेश से एक बार स्थायी परिचय",
+        "सभी देशी प्राकृतिक शत्रुओं का उन्मूलन"
+      ],
+      "a": 0,
+      "ee": "Inundative release acts like a biotic pesticide (control by released individuals themselves, e.g., Trichogramma); inoculative release releases smaller numbers early in the season to multiply over generations.",
+      "eh": "इनोकुलेटिव विमोचन में मौसम की शुरुआत में कम संख्या में परभक्षी छोड़े जाते हैं जो पीढ़ी-दर-पीढ़ी बढ़कर कीट रोकते हैं; इनंडेटिव में तत्काल भारी संख्या छोड़ी जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Yellow sticky traps installed in vegetable and polyhouse crops (at canopy height) are specifically effective for monitoring and mass-trapping which pest group?",
+      "qh": "सब्जी और पॉलीहाउस फसलों में कैनोपी की ऊँचाई पर लगाए गए पीले चिपचिपे ट्रैप विशेष रूप से किस कीट समूह को आकर्षित कर फँसाते हैं?",
+      "oe": [
+        "Nocturnal bollworm moths",
+        "Whiteflies, aphids, and leafminers",
+        "Soil-dwelling white grubs",
+        "Stored-grain pulse beetles"
+      ],
+      "oh": [
+        "निशाचर बॉलवर्म पतंगे",
+        "सफेद मक्खी, माहूँ व लीफमाइनर",
+        "मृदावासी सफेद लट",
+        "भंडारण दलहन भृंग"
+      ],
+      "a": 1,
+      "ee": "Yellow sticky traps attract phototactic whiteflies, winged aphids, jassids, and serpentine leafminers, whereas blue sticky traps specifically attract thrips.",
+      "eh": "पीले चिपचिपे ट्रैप सफेद मक्खी, माहूँ व लीफमाइनर को आकर्षित करते हैं, जबकि नीले चिपचिपे ट्रैप विशेष रूप से थ्रिप्स के लिए उपयोगी हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which solitary larval endoparasitoid (Ichneumonidae) is the most important natural regulator of early-instar Helicoverpa armigera larvae in Indian chickpea fields?",
+      "qh": "भारतीय चना के खेतों में चना फली छेदक (Helicoverpa armigera) के प्रारंभिक लार्वा का सबसे महत्वपूर्ण प्राकृतिक एकाकी परजीवी कौन सा है?",
+      "oe": [
+        "Rodolia cardinalis",
+        "Epiricania melanoleuca",
+        "Campoletis chlorideae",
+        "Encarsia formosa"
+      ],
+      "oh": [
+        "रोडोलिया कार्डिनैलिस",
+        "एपिरीकैनिया मेलानोल्यूका",
+        "कैम्पोलेटिस क्लोरिडी",
+        "एन्कार्सिया फॉर्मोसा"
+      ],
+      "a": 2,
+      "ee": "Campoletis chlorideae parasitizes 2nd–3rd instar Helicoverpa larvae in chickpea and cotton; conserving it via bird perches and avoiding early broad-spectrum sprays is key to chickpea IPM.",
+      "eh": "कैम्पोलेटिस क्लोरिडी चने में हेलिकोवर्पा के छोटे लार्वा पर परजीविता करता है; इसका संरक्षण चना IPM का महत्वपूर्ण अंग है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Deep summer ploughing of fallow fields in May–June is a cornerstone cultural IPM practice primarily because it:",
+      "qh": "मई–जून में खाली खेतों की गहरी ग्रीष्मकालीन जुताई शस्य IPM की आधारशिला क्यों मानी जाती है?",
+      "oe": [
+        "Increases soil moisture for larvae",
+        "Stimulates diapause in bollworms",
+        "Attracts migratory locust swarms",
+        "Exposes resting pupae to sun and birds"
+      ],
+      "oh": [
+        "लार्वा हेतु मृदा नमी बढ़ाती है",
+        "बॉलवर्म में डायपॉज प्रेरित करती है",
+        "प्रवासी टिड्डी झुंडों को आकर्षित करती है",
+        "सुषुप्त प्यूपा को धूप व पक्षियों के सामने लाती है"
+      ],
+      "a": 3,
+      "ee": "Deep ploughing turns up soil-hibernating pupae (Helicoverpa, Spodoptera, red hairy caterpillar) and white grub stages, exposing them to lethal summer heat and avian predators.",
+      "eh": "गहरी जुताई से मिट्टी में छिपे प्यूपा व लट ऊपर आ जाते हैं और तेज धूप तथा कीटभक्षी पक्षियों द्वारा नष्ट हो जाते हैं।"
+    }
+  ]
+}

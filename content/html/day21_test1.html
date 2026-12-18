@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 21 · Test 21A: N41 Insect Classification up to Order & Mouth Parts | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 21 · Test 21A: N41 Insect Classification up to Order & Mouth Parts", "nA": 20, "nB": 0, "dur": 1200, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "Which insect order is the largest in the animal kingdom (accounting for ~40% of all described insect species) and is distinguished by hardened forewings called elytra?", "qh": "कौन सा कीट गण (Order) प्राणी जगत में सबसे बड़ा (~40% कीट प्रजातियाँ) है और जिसकी पहचान कठोर अग्र-पंख 'एलिट्रा' से होती है?", "oe": ["Coleoptera", "Lepidoptera", "Hymenoptera", "Diptera"], "oh": ["कोलिऑप्टेरा", "लेपिडोप्टेरा", "हाइमेनोप्टेरा", "डिप्टेरा"], "a": 0, "ee": "Coleoptera (beetles and weevils) is the largest order (~350,000+ species), characterized by chitinized elytra meeting in a straight mid-dorsal line.", "eh": "कोलिऑप्टेरा (भृंग व घुन) सबसे बड़ा कीट गण है जिसमें कठोर एलिट्रा पीठ पर सीधी रेखा में मिलते हैं।"}, {"s": "A", "qe": "In the order Thysanoptera (thrips), the feeding apparatus is uniquely asymmetrical rasping-sucking because which specific mouthpart structure is completely absent?", "qh": "थाइसैनोप्टेरा गण (थ्रिप्स) में मुखांग अनोखे रूप से असममित रेतन-चूषक (Rasping-sucking) होते हैं क्योंकि उनमें कौन सा अंग पूर्णतः अनुपस्थित होता है?", "oe": ["Left mandible", "Right mandible", "Labrum", "Hypopharynx"], "oh": ["बायाँ मैंडिबल", "दायाँ मैंडिबल", "लेब्रम", "हाइपोफैरिंक्स"], "a": 1, "ee": "Thrips possess only three piercing stylets—the left mandible and two maxillary laciniae—as the right mandible is completely absent; they also have fringed wings.", "eh": "थ्रिप्स में दायाँ मैंडिबल पूर्णतः अनुपस्थित होता है और केवल बायाँ मैंडिबल व दो मैक्सिलरी स्टाइलेट भोजन खुरचकर रस चूसते हैं।"}, {"s": "A", "qe": "The coiled tubular proboscis (siphoning mouthparts) of adult butterflies and moths (Lepidoptera) is anatomically formed by the elongated interlocking:", "qh": "वयस्क तितलियों और पतंगों (लेपिडोप्टेरा) की कुंडलित नलिकाकार सूँड़ (साइफनिंग मुखांग) शरीर रचना की दृष्टि से किसके जुड़ने से बनती है?", "oe": ["Mandibles", "Labial palps", "Maxillary galeae", "Labrum and clypeus"], "oh": ["मैंडिबल्स", "लेबियल पैल्प्स", "मैक्सिलरी गैलिया", "लेब्रम और क्लाइपियस"], "a": 2, "ee": "In Lepidoptera, the galeae of the two maxillae are greatly elongated and interlocked to form the coiled suctorial proboscis; mandibles are vestigial or absent.", "eh": "लेपिडोप्टेरा में दोनों मैक्सिला की गैलिया लंबी होकर आपस में जुड़ती हैं और कुंडलित सूँड़ बनाती हैं; मैंडिबल अनुपस्थित होते हैं।"}, {"s": "A", "qe": "Which insect order possesses leathery forewings (tegmina), membranous fan-folded hindwings, saltatorial hindlegs, and biting-chewing mouthparts?", "qh": "किस कीट गण में चर्मिल अग्र-पंख (टेगमिना), पंखे की तरह मुड़ने वाले पश्च-पंख, कूदने वाले पश्च-पाद और काटने-चबाने वाले मुखांग होते हैं?", "oe": ["Hemiptera", "Neuroptera", "Isoptera", "Orthoptera"], "oh": ["हेमीप्टेरा", "न्यूरोप्टेरा", "आइसोप्टेरा", "ऑर्थोप्टेरा"], "a": 3, "ee": "Orthoptera (grasshoppers, locusts, crickets) feature tegmina, enlarged saltatorial hind femora, cerci, and acoustic stridulation organs.", "eh": "ऑर्थोप्टेरा (टिड्डे, टिड्डियाँ, झींगुर) में टेगमिना, कूदने वाले पश्च-पाद और ध्वनि उत्पन्न करने वाले अंग पाए जाते हैं।"}, {"s": "A", "qe": "Within order Hemiptera, true bugs of suborder Heteroptera (e.g., red cotton bug, gundhi bug) are separated from Homoptera by possessing:", "qh": "हेमीप्टेरा गण के अंतर्गत हेटेरोप्टेरा उपगण (जैसे रेड कॉटन बग, गंधी बग) को होमोप्टेरा से किस विशिष्ट लक्षण द्वारा अलग किया जाता है?", "oe": ["Hemelytra with scutellum", "Uniform scaly wings", "Fringed narrow wings", "Club-shaped halteres"], "oh": ["हेमीएलिट्रा व स्कूटेलम", "समान शल्कदार पंख", "झालरदार संकरे पंख", "मुगदरनुमा हॉल्टियर्स"], "a": 0, "ee": "Heteroptera have hemelytra (leathery basal corium + membranous apical zone) overlapping flat on the back with a prominent triangular scutellum; Homoptera hold uniform wings roof-like.", "eh": "हेटेरोप्टेरा में हेमीएलिट्रा (आधा चर्मिल, आधा झिल्लीदार) और त्रिकोणीय स्कूटेलम होता है, जबकि होमोप्टेरा में एकसमान पंख छत की तरह रहते हैं।"}, {"s": "A", "qe": "The sponging mouthparts of the housefly (Musca domestica, Diptera) feature a fleshy terminal labellum traversed by fine food channels called:", "qh": "घरेलू मक्खी (Musca domestica, डिप्टेरा) के स्पंजिंग मुखांग के मांसल लेबेलम में भोजन चूसने वाली सूक्ष्म नालियों को क्या कहते हैं?", "oe": ["Stylets", "Pseudotracheae", "Galeae", "Laciniae"], "oh": ["स्टाइलेट्स", "स्यूडोट्रैकिया", "गैलिया", "लैसिनिया"], "a": 1, "ee": "Houseflies regurgitate saliva to liquefy solid food and draw it up through capillary grooves called pseudotracheae on the spongy labellum.", "eh": "घरेलू मक्खी ठोस भोजन को लार से घोलती है और लेबेलम पर स्थित केशिका नालियों (स्यूडोट्रैकिया) द्वारा सोख लेती है।"}, {"s": "A", "qe": "Which insect order combines chewing-lapping mouthparts (in bees), membranous wings linked by hamuli, a constricted waist (petiole), and haplodiploid sex determination?", "qh": "किस कीट गण में चबाने-चाटने वाले मुखांग, हैमुली से जुड़े झिल्लीदार पंख, संकरी कमर (पेटिओल) और हैप्लोडिप्लॉइड लिंग निर्धारण पाया जाता है?", "oe": ["Diptera", "Neuroptera", "Hymenoptera", "Mecoptera"], "oh": ["डिप्टेरा", "न्यूरोप्टेरा", "हाइमेनोप्टेरा", "मेकोप्टेरा"], "a": 2, "ee": "Hymenoptera (bees, wasps, ants, sawflies) are the most beneficial insect order (pollinators + parasitoids) with hamuli and haplodiploid reproduction.", "eh": "हाइमेनोप्टेरा (मधुमक्खी, ततैया, चींटी) परागण व परजीविता के कारण सर्वाधिक लाभकारी गण है जिसमें हैमुली व हैप्लोडिप्लॉइडी होती है।"}, {"s": "A", "qe": "Termites (Isoptera / Blattodea: Epifamily Termitoidae) are uniquely distinguished from ants (Hymenoptera) by having:", "qh": "दीमक (आइसोप्टेरा) को चींटियों (हाइमेनोप्टेरा) से किस बाह्य शारीरिक लक्षण द्वारा स्पष्ट रूप से पहचाना जाता है?", "oe": ["Elbowed antennae and narrow waist", "Plumose antennae and elytra", "Clubbed antennae and sting", "Moniliform antennae and broad waist"], "oh": ["कोहनीदार श्रृंगिका व संकरी कमर", "पंखदार श्रृंगिका व एलिट्रा", "गदाकार श्रृंगिका व डंक", "मोनिलीफॉर्म श्रृंगिका व चौड़ी कमर"], "a": 3, "ee": "Termites have beaded (moniliform) antennae, broadly joined thorax–abdomen, and two pairs of equal wings; ants have geniculate antennae and a narrow petiole.", "eh": "दीमक में मोती जैसी (मोनिलीफॉर्म) श्रृंगिका, चौड़ी कमर व समान पंख होते हैं, जबकि चींटी में कोहनीदार श्रृंगिका व संकरी कमर होती है।"}, {"s": "A", "qe": "In the piercing-sucking mouthparts of plant bugs and aphids (Hemiptera), the four needle-like piercing stylets housed inside the grooved labial rostrum consist of:", "qh": "पादप बग और माहूँ (हेमीप्टेरा) के वेधक-चूषक मुखांग में लेबियल रोस्ट्रम के भीतर स्थित चार सुई जैसी स्टाइलेट किन अंगों से बनती हैं?", "oe": ["Two mandibles and two maxillae", "Labrum, hypopharynx, two mandibles", "Two maxillae and two labial palps", "Labrum, epipharynx, two maxillae"], "oh": ["दो मैंडिबल और दो मैक्सिला", "लेब्रम, हाइपोफैरिंक्स, दो मैंडिबल", "दो मैक्सिला और दो लेबियल पैल्प", "लेब्रम, एपिफैरिंक्स, दो मैक्सिला"], "a": 0, "ee": "Hemipteran piercing-sucking mouthparts contain 4 stylets (2 outer mandibular + 2 inner maxillary forming food and salivary canals) sheathed by the segmented labium.", "eh": "हेमीप्टेरा में 4 स्टाइलेट (2 मैंडिबल + 2 मैक्सिला) होते हैं जो भोजन व लार नलिका बनाते हैं, जबकि मादा मच्छर में 6 स्टाइलेट होते हैं।"}, {"s": "A", "qe": "Which insect order comprises soft-bodied, minute insects with two pairs of narrow fringed wings and bladder-like pretarsal arolia that act as vectors of tospoviruses (e.g., GBNV)?", "qh": "किस कीट गण में कोमल शरीर, दो जोड़ी झालरदार पंख और गुब्बारेनुमा एरोलियम होते हैं तथा ये टॉस्पोवायरस (जैसे GBNV) के वाहक हैं?", "oe": ["Hemiptera", "Thysanoptera", "Psocoptera", "Strepsiptera"], "oh": ["हेमीप्टेरा", "थाइसैनोप्टेरा", "सोकोप्टेरा", "स्ट्रेप्सिप्टेरा"], "a": 1, "ee": "Thysanoptera (thrips; 'thysano' = fringe, 'ptera' = wing) are called fringe-winged or bladder-footed insects and transmit Groundnut Bud Necrosis Virus (GBNV).", "eh": "थाइसैनोप्टेरा (थ्रिप्स) में झालरदार पंख व थैलीनुमा पाद होते हैं; ये मूंगफली बड नेक्रोसिस वायरस (GBNV) फैलाते हैं।"}, {"s": "A", "qe": "How many piercing stylets are present in the haematophagous piercing-sucking mouthparts of a female mosquito (Diptera: Culicidae) compared to a hemipteran bug?", "qh": "हेमीप्टेरा बग (4 स्टाइलेट) की तुलना में रक्त-चूषक मादा मच्छर (डिप्टेरा) के वेधक-चूषक मुखांग में कुल कितने स्टाइलेट होते हैं?", "oe": ["Three stylets", "Four stylets", "Six stylets", "Two stylets"], "oh": ["तीन स्टाइलेट", "चार स्टाइलेट", "छह स्टाइलेट", "दो स्टाइलेट"], "a": 2, "ee": "Female mosquitoes have 6 stylets: labrum-epipharynx, hypopharynx, 2 mandibles, and 2 maxillae; male mosquitoes lack functional mandibles and feed on nectar.", "eh": "मादा मच्छर में 6 स्टाइलेट (लेब्रम-एपिफैरिंक्स, हाइपोफैरिंक्स, 2 मैंडिबल, 2 मैक्सिला) होते हैं; नर मच्छर केवल रस पीते हैं।"}, {"s": "A", "qe": "Eruciform larvae (caterpillars) of Lepidoptera are reliably distinguished from superficially similar sawfly larvae (Hymenoptera: Tenthredinidae) by:", "qh": "लेपिडोप्टेरा के इल्ली लार्वा (कैटरपिलर) को समान दिखने वाले सॉफ्लाई लार्वा (हाइमेनोप्टेरा) से किस लक्षण द्वारा स्पष्ट पहचाना जाता है?", "oe": ["Absence of thoracic legs", "Complete absence of head capsule", "Eight proleg pairs lacking crochets", "Five or fewer proleg pairs with crochets"], "oh": ["वक्षीय पैरों की अनुपस्थिति", "सिर के आवरण की अनुपस्थिति", "क्रॉशेट-रहित 8 प्रोलेग जोड़े", "क्रॉशेट सहित 5 या कम प्रोलेग जोड़े"], "a": 3, "ee": "Lepidopteran caterpillars have 2–5 pairs of abdominal prolegs bearing tiny hooks (crochets); sawfly larvae have 6–8 pairs of prolegs WITHOUT crochets.", "eh": "लेपिडोप्टेरा कैटरपिलर में हुक (क्रॉशेट) सहित अधिकतम 5 जोड़ी प्रोलेग होते हैं, जबकि सॉफ्लाई लार्वा में 6–8 जोड़ी क्रॉशेट-रहित प्रोलेग होते हैं।"}, {"s": "A", "qe": "Which division of Pterygota (winged insects) develops wings EXTERNALLY as wing pads in nymphs and undergoes incomplete metamorphosis (e.g., Orthoptera, Hemiptera, Thysanoptera)?", "qh": "पंखयुक्त कीटों (टेरीगोटा) का कौन सा प्रभाग निम्फ में बाह्य पंख-कलिकाएँ (Wing pads) विकसित करता है और अपूर्ण कायांतरण दर्शाता है?", "oe": ["Exopterygota", "Apterygota", "Endopterygota", "Paleoptera"], "oh": ["एक्सोप्टेरीगोटा", "एपटेरीगोटा", "एंडोप्टेरीगोटा", "पैलियोप्टेरा"], "a": 0, "ee": "Exopterygota (Hemimetabola) develop wing pads externally (Orthoptera, Hemiptera, Isoptera, Thysanoptera); Endopterygota (Holometabola) develop wings internally during pupation.", "eh": "एक्सोप्टेरीगोटा में पंख बाहर से विकसित होते हैं (अपूर्ण कायांतरण), जबकि एंडोप्टेरीगोटा में प्यूपा के भीतर (पूर्ण कायांतरण)।"}, {"s": "A", "qe": "Green lacewing larvae ('aphid lions', Chrysoperla carnea) belong to order Neuroptera and kill soft-bodied pests using which specialized mouthpart type?", "qh": "ग्रीन लेसविंग लार्वा ('एफिड लायन', Chrysoperla carnea) न्यूरोप्टेरा गण से संबंधित हैं और कोमल कीटों का शिकार किस विशिष्ट मुखांग से करते हैं?", "oe": ["Sponging mouthparts", "Mandibulo-suctorial mouthparts", "Siphoning mouthparts", "Chewing-lapping mouthparts"], "oh": ["स्पंजिंग मुखांग", "मैंडिबुलो-सक्टोरियल मुखांग", "साइफनिंग मुखांग", "चबाने-चाटने वाले मुखांग"], "a": 1, "ee": "Neuropteran larvae have sickle-shaped hollow jaws formed by grooved mandibles and maxillae (mandibulo-suctorial) that inject digestive enzymes and suck out prey fluids.", "eh": "न्यूरोप्टेरा लार्वा में हँसियाकार खोखले जबड़े (मैंडिबुलो-सक्टोरियल) होते हैं जिनसे वे शिकार का रस चूस लेते हैं।"}, {"s": "A", "qe": "In Diptera, the legless (apodous), headless (acephalous) larval stage of fruit flies, stem flies, and houseflies is specifically designated as a:", "qh": "डिप्टेरा गण की फल मक्खी, तना मक्खी व घरेलू मक्खी की पैर-रहित (एपोडस) और शीर्ष-रहित लार्वा अवस्था क्या कहलाती है?", "oe": ["Grub", "Wireworm", "Maggot", "Looper"], "oh": ["ग्रब", "वायरवर्म", "मैगट", "लूपर"], "a": 2, "ee": "Dipteran larvae (Cyclorrhapha) are acephalous, apodous maggots bearing anterior mouth hooks; Coleopteran larvae are grubs, and Lepidopteran larvae are caterpillars/loopers.", "eh": "डिप्टेरा के पैर-रहित व सिर-रहित लार्वा को मैगट कहते हैं; भृंग के लार्वा को ग्रब और पतंगों के लार्वा को कैटरपिलर कहते हैं।"}, {"s": "A", "qe": "Which primitive wingless insect order (Apterygota) possesses a ventral springing organ (furcula) and ventral tube (collophore), playing a major role in soil organic decomposition?", "qh": "किस आदिम अपंखी कीट गण में उदरीय उछलने का अंग (फर्कुला) और कोलोफोर होता है, जो मृदा कार्बनिक अपघटन में प्रमुख भूमिका निभाता है?", "oe": ["Thysanura", "Diplura", "Protura", "Collembola"], "oh": ["थाइसैन्यूरा", "डिप्लूरा", "प्रोट्यूरा", "कोलेम्बोला"], "a": 3, "ee": "Collembola (springtails) are entognathous hexapods with a 6-segmented abdomen, ventral collophore (water balance), and furcula (leaping organ).", "eh": "कोलेम्बोला (स्प्रिंगटेल) में 6-खंडीय उदर, कोलोफोर और फर्कुला होता है; ये मृदा अपघटन के प्रमुख सूक्ष्म-जीव हैं।"}, {"s": "A", "qe": "In honeybee chewing-lapping mouthparts, the mandibles are retained for moulding wax and kneading pollen, whereas liquid nectar is drawn up mainly by the elongated:", "qh": "मधुमक्खी के चबाने-चाटने वाले मुखांग में मैंडिबल मोम गढ़ने के काम आते हैं, जबकि तरल मकरंद मुख्यतः किस लंबे अंग से चाटा जाता है?", "oe": ["Glossa", "Labrum", "Galea", "Maxillary palp"], "oh": ["ग्लॉसा", "लेब्रम", "गैलिया", "मैक्सिलरी पैल्प"], "a": 0, "ee": "The glossa (part of the labium) forms a hairy retractable tongue tipped by a spoon-like flabellum that laps nectar inside a tube formed by galeae and labial palps.", "eh": "लेबियम का ग्लॉसा भाग रोमदार जीभ (फ्लैबेलम युक्त) बनाता है जो फूलों से मकरंद चाटने का मुख्य कार्य करता है।"}, {"s": "A", "qe": "Which insect order is strictly carnivorous in both aquatic naiad (with an extensible prehensile labial mask) and aerial adult stages, acting as valuable crop-field predators?", "qh": "कौन सा कीट गण जलीय नैयैड (प्रसारणीय लेबियल मास्क युक्त) और वयस्क दोनों अवस्थाओं में पूर्णतः मांसाहारी व फसल-क्षेत्र का उपयोगी परभक्षी है?", "oe": ["Ephemeroptera", "Odonata", "Plecoptera", "Trichoptera"], "oh": ["एफिमेरोप्टेरा", "ओडोनेटा", "प्लेकोप्टेरा", "ट्राइकोप्टेरा"], "a": 1, "ee": "Odonata (dragonflies and damselflies) have large compound eyes, nodus in wings, and predatory aquatic naiads with a hinged labial mask.", "eh": "ओडोनेटा (ड्रैगनफ्लाई व डैम्सलफ्लाई) के नैयैड में शिकार पकड़ने हेतु लेबियल मास्क होता है और वयस्क उड़ते कीटों के उत्कृष्ट परभक्षी हैं।"}, {"s": "A", "qe": "Weevils (Curculionidae, e.g., rice weevil Sitophilus oryzae and mango stone weevil) are placed under Coleoptera and feature a prolonged snout (rostrum) bearing:", "qh": "घुन (कर्कुलियोनिडी, जैसे धान घुन व आम गुठली घुन) कोलिऑप्टेरा में आते हैं; इनके लंबे थूथन (रोस्ट्रम) के सिरे पर कौन से मुखांग होते हैं?", "oe": ["Piercing-sucking stylets", "Siphoning proboscis", "Biting-chewing mouthparts", "Rasping-sucking cone"], "oh": ["वेधक-चूषक स्टाइलेट", "साइफनिंग सूँड़", "काटने-चबाने वाले मुखांग", "रेतन-चूषक शंकु"], "a": 2, "ee": "Unlike hemipteran bugs whose beak is a sucking labium, a weevil's rostrum is an elongation of the head carrying tiny biting-chewing mandibles at its tip.", "eh": "बग के विपरीत, घुन का रोस्ट्रम सिर का बढ़ा हुआ भाग है जिसके अग्र सिरे पर छोटे काटने-चबाने वाले मैंडिबल होते हैं।"}, {"s": "A", "qe": "In the order Lepidoptera, butterflies (Rhopalocera) are generally distinguished from moths (Heterocera) by having:", "qh": "लेपिडोप्टेरा गण में तितलियों (रोपैलोसेरा) को सामान्यतः पतंगों (हेटेरोसेरा) से किस लक्षण के आधार पर अलग किया जाता है?", "oe": ["Pectinate antennae and frenulum", "Plumose antennae and thick body", "Filiform antennae and nocturnal habit", "Clubbed antennae and diurnal habit"], "oh": ["कंघीनुमा श्रृंगिका व फ्रेनुलम", "पंखदार श्रृंगिका व मोटा शरीर", "धागेनुमा श्रृंगिका व निशाचर स्वभाव", "गदाकार श्रृंगिका व दिवाचर स्वभाव"], "a": 3, "ee": "Butterflies are mostly diurnal with slender bodies, clubbed (clavate) antennae, and wings held vertically at rest; moths are mostly nocturnal with pectinate/filiform antennae and frenulum.", "eh": "तितलियाँ दिवाचर होती हैं, इनकी श्रृंगिका गदाकार होती है और विश्राम में पंख सीधे ऊपर रहते हैं; पतंगे प्रायः निशाचर होते हैं।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 45 · Subject Grand Test — Complete Horticulture | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 45 · Subject Grand Test — Complete Horticulture", "nA": 30, "nB": 0, "dur": 1800, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "Which Indian horticultural research institute located in Bengaluru (Hessaraghatta) is the premier ICAR centre for fruits, vegetables, and ornamental crops ('Arka' series varieties)?", "qh": "बेंगलुरु (हेसरघट्टा) में स्थित कौन सा प्रमुख ICAR संस्थान फल, सब्जी और अलंकृत फसलों ('अर्का' श्रृंखला किस्मों) के अनुसंधान का शीर्ष केंद्र है?", "oe": ["ICAR-IIHR", "ICAR-IIVR", "ICAR-CISH", "ICAR-NRCB"], "oh": ["ICAR-IIHR", "ICAR-IIVR", "ICAR-CISH", "ICAR-NRCB"], "a": 0, "ee": "ICAR-IIHR (Bengaluru, 'Arka' varieties); ICAR-IIVR (Varanasi, 'Kashi' varieties); ICAR-CISH (Lucknow, subtropical fruits); ICAR-NRCB (Trichy, Banana).", "eh": "ICAR-IIHR बेंगलुरु ('अर्का' किस्में), ICAR-IIVR वाराणसी ('काशी' किस्में), CISH लखनऊ और NRCB त्रिची में स्थित हैं।"}, {"s": "A", "qe": "Which plantation crop is universally acclaimed as the 'King of Spices' and is natively grown in the Western Ghats of Kerala and Karnataka?", "qh": "केरल और कर्नाटक के पश्चिमी घाट में मूल रूप से उगाई जाने वाली किस मसाला फसल को सार्वभौम रूप से 'मसालों का राजा' कहा जाता है?", "oe": ["Small cardamom", "Black pepper", "Clove", "Cinnamon"], "oh": ["छोटी इलायची", "काली मिर्च", "लौंग", "दालचीनी"], "a": 1, "ee": "Black pepper (Piper nigrum, 'Black Gold') = King of Spices; Small Cardamom (Elettaria cardamomum) = Queen of Spices.", "eh": "काली मिर्च (Piper nigrum) को मसालों का राजा तथा छोटी इलायची (Elettaria cardamomum) को मसालों की रानी कहा जाता है।"}, {"s": "A", "qe": "The characteristic yellow pigment and anti-inflammatory bioactive compound present in Turmeric (Curcuma longa) rhizomes is:", "qh": "हल्दी (Curcuma longa) के प्रकंदों में पाया जाने वाला विशिष्ट पीला वर्णक और सूजन-रोधी जैव-सक्रिय यौगिक कौन सा है?", "oe": ["Eugenol", "Piperine", "Curcumin", "Cineole"], "oh": ["यूजेनॉल", "पाइपेरिन", "करक्यूमिन", "सिनियोल"], "a": 2, "ee": "Curcumin gives turmeric its yellow colour (3–6% in elite varieties like IISR Pratibha and Lakadong); Piperine is in black pepper; Eugenol is in clove.", "eh": "करक्यूमिन हल्दी का पीला वर्णक है; पाइपेरिन काली मिर्च में और यूजेनॉल लौंग में पाया जाता है।"}, {"s": "A", "qe": "In Tea (Camellia sinensis) processing, what is the single critical biochemical difference between 'Green Tea' and 'Black Tea' manufactured from identical fresh leaves?", "qh": "एक ही ताजी चाय पत्तियों से बनने वाली 'ग्रीन टी' और 'ब्लैक टी' के प्रसंस्करण के बीच एकमात्र प्रमुख जैव-रासायनिक अंतर क्या है?", "oe": ["Black tea is sun-bleached", "Black tea skips withering", "Green tea adds extra tannin", "Green tea skips fermentation"], "oh": ["ब्लैक टी को धूप में सुखाते हैं", "ब्लैक टी में मुरझाना नहीं होता", "ग्रीन टी में टैनिन मिलाते हैं", "ग्रीन टी में किण्वन नहीं होता"], "a": 3, "ee": "Green tea leaves are immediately steamed/pan-fired to inactivate polyphenol oxidase (unfermented); Black tea undergoes full enzymatic oxidation/fermentation turning catechins into theaflavins/thearubigins.", "eh": "ग्रीन टी में भाप द्वारा एंजाइम निष्क्रिय कर किण्वन (ऑक्सीकरण) रोका जाता है, जबकि ब्लैक टी पूर्णतः किण्वित होती है।"}, {"s": "A", "qe": "In Cashew (Anacardium occidentale), the true botanical fruit (nut) develops outside the swollen fleshy pedicel (cashew apple) and is propagated commercially in India by:", "qh": "काजू (Anacardium occidentale) में वास्तविक वानस्पतिक फल (नट) गूदेदार पुष्पवृंत (काजू सेब) के बाहर बनता है; भारत में इसका व्यावसायिक प्रवर्धन किससे होता है?", "oe": ["Softwood grafting", "Air layering", "Whip grafting", "Root cutting"], "oh": ["सॉफ्टवुड ग्राफ्टिंग", "हवाई दाब विधि", "व्हिप ग्राफ्टिंग", "जड़ कलम"], "a": 0, "ee": "Softwood grafting (on 45–60 day old seedlings) is the universally standardized commercial propagation method for Cashew in India.", "eh": "भारत में काजू का मानक व्यावसायिक प्रवर्धन 45–60 दिन के बीजू पौधों पर सॉफ्टवुड ग्राफ्टिंग द्वारा किया जाता है।"}, {"s": "A", "qe": "In Coconut (Cocos nucifera), Tall × Dwarf (T × D) hybrids like 'Chandrasankara' (COD × WCT) are commercially superior to traditional tall palms primarily because they combine:", "qh": "नारियल में 'चंद्रशंकरा' जैसे टॉल × ड्वार्फ संकर पारंपरिक लंबे वृक्षों की तुलना में व्यावसायिक रूप से श्रेष्ठ क्यों हैं?", "oe": ["Zero water requirement in summer", "Early bearing and high copra yield", "Complete immunity to all beetles", "Single-stem dwarf height under 2 m"], "oh": ["गर्मी में शून्य जल आवश्यकता", "अगेती फलन एवं उच्च कोपरा उपज", "सभी भृंगों से पूर्ण प्रतिरक्षा", "2 मीटर से कम बौनी ऊँचाई"], "a": 1, "ee": "T × D and D × T hybrids combine precocity (bearing in 3.5–4 years vs 7–8 years for talls) with high nut count and superior copra/oil content.", "eh": "नारियल के टॉल × ड्वार्फ संकरों में अगेती फलन (3.5–4 वर्ष) और उच्च कोपरा व तेल उपज दोनों गुण एक साथ मिलते हैं।"}, {"s": "A", "qe": "Which vegetable crop belongs to the family Malvaceae and possesses the highest chromosome number (2n = 130) among major cultivated Indian vegetables?", "qh": "कौन सी प्रमुख भारतीय सब्जी मालवेसी (Malvaceae) कुल से संबंधित है और प्रमुख सब्जियों में सर्वाधिक गुणसूत्र संख्या (2n = 130) रखती है?", "oe": ["Bitter gourd", "Brinjal", "Okra", "Cluster bean"], "oh": ["करेला", "बैंगन", "भिंडी", "ग्वार फली"], "a": 2, "ee": "Okra (Abelmoschus esculentus, family Malvaceae) is an amphidiploid with 2n = 130 chromosomes, the highest among common vegetable crops.", "eh": "भिंडी (मालवेसी कुल) में 2n = 130 गुणसूत्र होते हैं, जो प्रमुख भारतीय सब्जियों में सर्वाधिक हैं।"}, {"s": "A", "qe": "In Cole crops (cabbage, cauliflower, knol-khol), which unique physiological mechanism enables commercial F1 hybrid seed production WITHOUT manual emasculation?", "qh": "गोभीवर्गीय फसलों (पत्तागोभी, फूलगोभी) में कौन सी प्राकृतिक कायिकीय व्यवस्था बिना हस्त विपुंसन के व्यावसायिक F1 संकर बीज उत्पादन संभव बनाती है?", "oe": ["Apomictic seed formation", "Cleistogamous flower closing", "Parthenocarpic fruit setting", "Sporophytic self-incompatibility"], "oh": ["असंगजनन बीज निर्माण", "निमीलित पुष्प संरचना", "अनिषेक फलन प्रणाली", "बीजाणुद्भिदी स्व-असंगति"], "a": 3, "ee": "Sporophytic Self-Incompatibility (SSI) and Ogura CMS are used commercially in cabbage and cauliflower for large-scale F1 hybrid seed production.", "eh": "गोभीवर्गीय फसलों में बीजाणुद्भिदी स्व-असंगति (SSI) व ओगुरा CMS का उपयोग व्यावसायिक F1 संकर बीज उत्पादन में होता है।"}, {"s": "A", "qe": "Which melon/cucurbit crop is specifically known as 'Vegetable of Immense Medicinal Value' because its bitter principle 'Momordicin' and 'Charantin' help regulate blood glucose?", "qh": "किस कद्दूवर्गीय सब्जी में उपस्थित कड़वे यौगिक 'मोमोर्डिसिन' और 'कैरैंटिन' रक्त शर्करा नियंत्रित करने में सहायक होते हैं?", "oe": ["Bitter gourd", "Bottle gourd", "Pointed gourd", "Ridge gourd"], "oh": ["करेला", "लौकी", "परवल", "तोरी"], "a": 0, "ee": "Bitter gourd (Momordica charantia) contains momordicin, charantin, and polypeptide-p (plant insulin), prized for antidiabetic medicinal value.", "eh": "करेला (Momordica charantia) में मोमोर्डिसिन व कैरैंटिन होते हैं जो मधुमेह (रक्त शर्करा) नियंत्रण में सहायक हैं।"}, {"s": "A", "qe": "In Pointed Gourd (Parwal, Trichosanthes dioica), what is the recommended female-to-male plant ratio in a commercial field to ensure adequate pollination and fruit set?", "qh": "परवल (Trichosanthes dioica) के व्यावसायिक खेत में पर्याप्त परागण और फलन सुनिश्चित करने हेतु मादा और नर पौधों का अनुशंसित अनुपात कितना रखा जाता है?", "oe": ["1 female : 1 male", "10 female : 1 male", "2 female : 1 male", "50 female : 1 male"], "oh": ["1 मादा : 1 नर", "10 मादा : 1 नर", "2 मादा : 1 नर", "50 मादा : 1 नर"], "a": 1, "ee": "Pointed gourd (Parwal) is dioecious and vegetatively propagated via vine cuttings; maintaining ~10% male plants (10:1 female:male ratio) ensures optimum fruit set.", "eh": "परवल एकलिंगाश्रयी फसल है; पर्याप्त परागण हेतु खेत में लगभग 10 मादा : 1 नर पौधे (10% नर) का अनुपात रखा जाता है।"}, {"s": "A", "qe": "In Papaya (Carica papaya), commercial dioecious orchards (like Pusa Dwarf, Pusa Giant) similarly maintain what percentage of male plants as pollenizers?", "qh": "पूसा ड्वार्फ और पूसा जायंट जैसी एकलिंगाश्रयी पपीता किस्मों के व्यावसायिक बागों में परागण हेतु कितने प्रतिशत नर पौधे रखे जाते हैं?", "oe": ["40 percent", "25 percent", "10 percent", "50 percent"], "oh": ["40 प्रतिशत", "25 प्रतिशत", "10 प्रतिशत", "50 प्रतिशत"], "a": 2, "ee": "In dioecious papaya, 1 male tree for every 10 female trees (10% males) is retained at flowering; gynodioecious cultivars (Red Lady, Coorg Honey Dew) need no separate males.", "eh": "एकलिंगाश्रयी पपीता बागों में प्रति 10 मादा पौधों पर 1 नर पौधा (10% नर) परागण हेतु रखा जाता है।"}, {"s": "A", "qe": "Which physiological disorder of banana—characterized by uneven ripening where the peel stays green while the pulp softens and turns mushy—occurs when fruits are ripened above 25°C?", "qh": "केले को 25°C से अधिक तापमान पर पकाने से छिलका हरा रह जाना जबकि अंदर का गूदा मुलायम व पिलपिला हो जाना किस नाम से जाना जाता है?", "oe": ["Neer vazhai disorder", "Choke throat disorder", "Finger drop disorder", "Green ripe disorder"], "oh": ["नीर वाझाई विकार", "चोक थ्रोट विकार", "फिंगर ड्रॉप विकार", "ग्रीन राइप विकार"], "a": 3, "ee": "Ripening banana above 24–25°C prevents chlorophyll breakdown in the peel while pulp softens ('green ripe' / boiled banana); optimal ripening temperature is 16–20°C.", "eh": "25°C से अधिक तापमान पर पकाने से केले का छिलका हरा रह जाता है और गूदा गल जाता है (ग्रीन राइप); आदर्श तापमान 16–20°C है।"}, {"s": "A", "qe": "In Guava (Psidium guajava), which famous red-fleshed variety developed by CISH Lucknow (popularly known as 'Lalit') is prized both for table use and pink-coloured nectar/jelly processing?", "qh": "CISH लखनऊ द्वारा विकसित अमरूद की कौन सी प्रसिद्ध लाल-गूदे वाली किस्म ताजा खाने के साथ-साथ गुलाबी नेक्टर व जेली प्रसंस्करण हेतु सर्वश्रेष्ठ है?", "oe": ["Lalit", "Allahabad Safeda", "Lucknow-49", "Shweta"], "oh": ["ललित", "इलाहाबाद सफेदा", "लखनऊ-49", "श्वेता"], "a": 0, "ee": "Lalit (CISH Lucknow) has attractive saffron-yellow skin and firm pink pulp ideal for processing; Allahabad Safeda and L-49 (Sardar) are premier white-fleshed cultivars.", "eh": "ललित (CISH लखनऊ) गुलाबी-लाल गूदे वाली उच्च उपज अमरूद किस्म है जो प्रसंस्करण हेतु सर्वोत्तम है; इलाहाबाद सफेदा व L-49 सफेद गूदे वाली हैं।"}, {"s": "A", "qe": "In Potato seed production in North Indian plains, the 'Seed Plot Technique' developed by Dr. Pushkarnath (1967) produces virus-free seed tubers by growing the crop during:", "qh": "डॉ. पुष्करनाथ (1967) द्वारा विकसित 'सीड प्लॉट तकनीक' में उत्तर भारत के मैदानों में विषाणु-मुक्त आलू बीज उत्पादन कब किया जाता है?", "oe": ["Peak-aphid period (Feb–Apr)", "Low-aphid period (Oct–Dec)", "Monsoon rainy season", "Peak summer May–June"], "oh": ["उच्च-माहू अवधि (फर–अप्रै)", "कम-माहू अवधि (अक्टू–दिसं)", "मानसून वर्षा ऋतु", "तीव्र ग्रीष्म मई–जून"], "a": 1, "ee": "Seed Plot Technique plants seed potatoes in Oct–Dec when aphid vectors (Myzus persicae) are below critical threshold (<20/100 leaves), followed by dehaulming in late December.", "eh": "सीड प्लॉट तकनीक (पुष्करनाथ, 1967) में कम माहू (Myzus persicae) अवधि अक्टूबर–दिसंबर में फसल उगाकर पत्तियाँ काट (Dehaulming) दी जाती हैं।"}, {"s": "A", "qe": "Which post-harvest operation in Onion and Garlic involves drying harvested bulbs in shade/windrows for 7–10 days to tighten outer dry scales and seal the neck against storage rots?", "qh": "प्याज व लहसुन की कटाई के बाद 7–10 दिन छाया में सुखाकर बाहरी सूखी परत मजबूत करने और गर्दन बंद करने की कटाई-उपरांत क्रिया क्या कहलाती है?", "oe": ["Waxing", "Pre-cooling", "Curing", "Degreening"], "oh": ["वैक्सिंग", "प्री-कूलिंग", "क्योरिंग", "डीग्रीनिंग"], "a": 2, "ee": "Curing heals harvest wounds, dries outer papery skins, and closes the neck in onion, garlic, potato, and sweet potato, drastically reducing microbial storage losses.", "eh": "क्योरिंग से प्याज-लहसुन के बाहरी छिलके मजबूत होते हैं और गर्दन बंद होकर भंडारण सड़न से बचाव होता है।"}, {"s": "A", "qe": "In Post-Harvest Technology, 'Pre-cooling' immediately after harvesting perishable fruits and vegetables (grapes, strawberries, cut roses) is carried out specifically to remove:", "qh": "अंगूर, स्ट्रॉबेरी और कट गुलाब जैसी शीघ्र खराब होने वाली उपज की तुड़ाई के तुरंत बाद 'प्री-कूलिंग' मुख्यतः क्या हटाने के लिए की जाती है?", "oe": ["Seed moisture", "Surface wax", "Internal pectin", "Field heat"], "oh": ["बीज की नमी", "सतही मोम", "आंतरिक पेक्टिन", "खेत की ऊष्मा"], "a": 3, "ee": "Rapid removal of field heat (via forced-air cooling, hydro-cooling, or vacuum cooling for leafy greens) cuts respiration rate, water loss, and ethylene production immediately.", "eh": "प्री-कूलिंग तुड़ाई के तुरंत बाद खेत की ऊष्मा (Field heat) निकालकर श्वसन दर और भार हानि को तेजी से घटाती है।"}, {"s": "A", "qe": "Which specialized pre-cooling method is fastest and best suited for high surface-area leafy vegetables like lettuce, spinach, and mushrooms?", "qh": "लेट्यूस, पालक और मशरूम जैसी अधिक सतह क्षेत्र वाली पत्तेदार सब्जियों के लिए कौन सी प्री-कूलिंग विधि सबसे तेज और सर्वोत्तम है?", "oe": ["Vacuum cooling", "Room cooling", "Top icing", "Pit cooling"], "oh": ["वैक्यूम कूलिंग", "रूम कूलिंग", "टॉप आइसिंग", "पिट कूलिंग"], "a": 0, "ee": "Vacuum cooling lowers atmospheric pressure to ~4.6 mm Hg so water boils/evaporates at 0°C, cooling leafy produce uniformly in 20–30 minutes.", "eh": "वैक्यूम कूलिंग कम दाब पर जल वाष्पीकरण से पत्तेदार सब्जियों व मशरूम को मात्र 20–30 मिनट में एकसमान ठंडा कर देती है।"}, {"s": "A", "qe": "In Citrus post-harvest handling, exposing mature green-skinned oranges or mandarins to 5–10 ppm ethylene at 25–27°C to break down peel chlorophyll and reveal yellow-orange carotenoids is called:", "qh": "परिपक्व हरे छिलके वाले संतरे को 5–10 ppm एथिलीन उपचार देकर क्लोरोफिल तोड़ने और पीला-नारंगी रंग उभारने की कटाई-उपरांत प्रक्रिया क्या कहलाती है?", "oe": ["Blanching", "Degreening", "Sulphuring", "Pasteurization"], "oh": ["ब्लांचिंग", "डीग्रीनिंग", "सल्फरिंग", "पाश्चुरीकरण"], "a": 1, "ee": "Degreening removes green chlorophyll from the rind of internally mature citrus (non-climacteric, so internal sweetness does not change), improving market appeal.", "eh": "डीग्रीनिंग में परिपक्व नींबूवर्गीय फलों का हरा क्लोरोफिल हटाकर आकर्षक नारंगी रंग लाया जाता है; इससे आंतरिक मिठास नहीं बदलती।"}, {"s": "A", "qe": "In the preservation of Tomato Sauce / Ketchup under FSSAI standards, the minimum Total Soluble Solids (TSS) and minimum acidity (as acetic acid) must be:", "qh": "FSSAI मानकों के अनुसार टमाटर सॉस / केचप के परिरक्षण में न्यूनतम कुल घुलनशील ठोस (TSS) और न्यूनतम अम्लता (एसिटिक अम्ल रूप में) कितनी होनी चाहिए?", "oe": ["12 percent TSS, 2.5 percent acid", "68 percent TSS, 0.5 percent acid", "25 percent TSS, 1.0 percent acid", "45 percent TSS, 0.2 percent acid"], "oh": ["12 प्रतिशत TSS, 2.5 प्रतिशत अम्ल", "68 प्रतिशत TSS, 0.5 प्रतिशत अम्ल", "25 प्रतिशत TSS, 1.0 प्रतिशत अम्ल", "45 प्रतिशत TSS, 0.2 प्रतिशत अम्ल"], "a": 2, "ee": "Tomato ketchup/sauce requires >=25% TSS and >=1.0% acidity (tomato puree >=9% TSS; tomato paste >=25% TSS without added sugar/spices).", "eh": "टमाटर केचप/सॉस में न्यूनतम 25% TSS तथा 1.0% अम्लता (टमाटर प्यूरी में >=9% TSS) अनिवार्य मानक है।"}, {"s": "A", "qe": "Which medicinal plant cultivated widely in Madhya Pradesh and Rajasthan is famous as 'Indian Ginseng' due to its steroidal lactones (withanolides) in roots?", "qh": "मध्य प्रदेश और राजस्थान में बड़े पैमाने पर उगाए जाने वाले किस औषधीय पौधे की जड़ों में विथेनोलाइड्स होने के कारण इसे 'भारतीय जिनसेंग' कहा जाता है?", "oe": ["Safed musli", "Sarpagandha", "Isabgol", "Ashwagandha"], "oh": ["सफेद मूसली", "सर्पगंधा", "इसबगोल", "अश्वगंधा"], "a": 3, "ee": "Ashwagandha (Withania somnifera, family Solanaceae) contains withanolides/withaferin-A; Sarpagandha (Rauvolfia serpentina) yields reserpine for hypertension.", "eh": "अश्वगंधा (Withania somnifera) को भारतीय जिनसेंग कहते हैं; सर्पगंधा से उच्च रक्तचाप की दवा रेसरपिन मिलती है।"}, {"s": "A", "qe": "Which aromatic crop is India's leading essential-oil earner in Uttar Pradesh (Barabanki–Rampur–Budaun belt), yielding menthol crystals via steam distillation of herbage?", "qh": "उत्तर प्रदेश (बाराबंकी–रामपुर–बदायूँ क्षेत्र) की कौन सी सुगंधित फसल भाप आसवन द्वारा मेंथॉल क्रिस्टल देकर भारत में अग्रणी सुगंधित तेल उत्पादक है?", "oe": ["Japanese mint (Mentha arvensis)", "Lemongrass (Cymbopogon)", "Citronella (Java grass)", "Vetiver (Khus root)"], "oh": ["जापानी पुदीना", "लेमनग्रास", "सिट्रोनेला घास", "खस घास"], "a": 0, "ee": "Mentha arvensis (Japanese mint, e.g., CIM-Kranti, Kosi) makes India the world's largest producer and exporter of natural menthol.", "eh": "जापानी पुदीना (Mentha arvensis) की खेती से भारत विश्व में प्राकृतिक मेंथॉल का सबसे बड़ा उत्पादक व निर्यातक है।"}, {"s": "A", "qe": "In Cauliflower, 'Riceyness' (velvety granular elongation of floral pedicels) and 'Fuzziness' are quality-degrading curd disorders primarily induced by:", "qh": "फूलगोभी में कर्ड की गुणवत्ता घटाने वाले 'राइसीनेस' (मखमली दानेदार सतह) और 'फज़ीनेस' विकार मुख्यतः किस कारण उत्पन्न होते हैं?", "oe": ["Molybdenum toxicity", "Fluctuating high temperatures", "Excessive boron spray", "Severe soil salinity"], "oh": ["मोलिब्डेनम विषाक्तता", "उच्च व अस्थिर तापमान", "अत्यधिक बोरॉन छिड़काव", "गंभीर मृदा लवणता"], "a": 1, "ee": "Temperature fluctuations (too warm or sudden cold during curd initiation) and poor-quality seed induce riceyness, fuzziness, and leafy bracts in cauliflower.", "eh": "कर्ड निर्माण के समय तापमान में उतार-चढ़ाव (अधिक गर्मी) व निम्न गुणवत्ता के बीज से फूलगोभी में राइसीनेस व फज़ीनेस होती है।"}, {"s": "A", "qe": "In Cabbage (Brassica oleracea var. capitata), which cultivar is the classic early-maturing round-headed variety (60–70 days) widely grown across India?", "qh": "पत्तागोभी (Brassica oleracea var. capitata) की कौन सी किस्म 60–70 दिनों में पकने वाली प्रमुख अगेती गोल-शीर्ष किस्म है?", "oe": ["Late Flat Dutch", "Pusa Drumhead", "Golden Acre", "Red Acre"], "oh": ["लेट फ्लैट डच", "पूसा ड्रमहेड", "गोल्डन एकर", "रेड एकर"], "a": 2, "ee": "Golden Acre and Pride of India are premier early round-headed cabbages; Pusa Drumhead is a late, large flat-headed black-leg-tolerant variety.", "eh": "गोल्डन एकर व प्राइड ऑफ इंडिया अगेती गोल किस्में हैं, जबकि पूसा ड्रमहेड पछेती चपटे शीर्ष वाली किस्म है।"}, {"s": "A", "qe": "In Rose (Rosa hybrida) classification, which group produces large, high-centred single exhibition blooms borne on long stiff stems, dominating the global cut-flower trade?", "qh": "गुलाब (Rosa hybrida) वर्गीकरण में कौन सा समूह लंबे मजबूत डंठल पर बड़े, ऊँचे केंद्र वाले एकल पुष्प देता है और वैश्विक कट-फ्लावर व्यापार में अग्रणी है?", "oe": ["Miniature roses", "Floribunda roses", "Polyantha roses", "Hybrid Tea roses"], "oh": ["मिनिएचर गुलाब", "फ्लोरीबंडा गुलाब", "पॉलीएंथा गुलाब", "हाइब्रिड टी गुलाब"], "a": 3, "ee": "Hybrid Tea (HT) roses bear large solitary blooms on long stems (e.g., First Red, Taj Mahal, Gladiator); Floribunda (HT × Polyantha) bears clusters for bedding.", "eh": "हाइब्रिड टी (HT) गुलाब लंबे डंठल पर एकल बड़े पुष्प देते हैं जो कट-फ्लावर हेतु सर्वश्रेष्ठ हैं; फ्लोरीबंडा गुच्छों में खिलते हैं।"}, {"s": "A", "qe": "In cut-flower post-harvest handling (rose, gladiolus, gerbera), immersing freshly cut stems in a high-sugar (10–20% sucrose) + germicide solution for 12–24 hours before transport is called:", "qh": "ताजे कटे गुलाब, ग्लेडियोलस या जरबेरा के डंठलों को परिवहन से पहले 12–24 घंटे उच्च शर्करा (10–20% सुक्रोज) व रोगाणुनाशी घोल में रखना क्या कहलाता है?", "oe": ["Pulsing", "Conditioning", "Hardening", "Grading"], "oh": ["पल्सिंग", "कंडीशनिंग", "कठोरीकरण", "ग्रेडिंग"], "a": 0, "ee": "Pulsing loads cut stems with high sucrose (plus silver thiosulphate/8-HQC to block ethylene and bacteria), dramatically extending vase life and bud opening.", "eh": "पल्सिंग में कटे पुष्प डंठलों को उच्च सुक्रोज व जीवाणुनाशी घोल में रखकर उनकी वेस-लाइफ (ताजगी आयु) बढ़ाई जाती है।"}, {"s": "A", "qe": "In the classification of fruit types, the edible juicy portion of Litchi (Litchi chinensis) is botanically derived from the:", "qh": "फलों के वानस्पतिक वर्गीकरण में लीची (Litchi chinensis) का खाने योग्य रसदार सफेद भाग किस संरचना से विकसित होता है?", "oe": ["Juicy placental hair", "Fleshy aril", "Fleshy thalamus", "Swollen mesocarp"], "oh": ["रसदार प्लेसेंटल रोम", "गूदेदार एरिल", "गूदेदार पुष्पासन", "फूला मध्यफलभित्ति"], "a": 1, "ee": "Edible parts: Litchi = Fleshy aril; Citrus = Juicy placental hairs; Apple/Pear = Fleshy thalamus; Mango/Papaya = Mesocarp; Pomegranate = Juicy seed coat (testa).", "eh": "लीची का खाने योग्य भाग एरिल, नींबू का रसदार रोम, सेब का पुष्पासन (थैलेमस), आम का मध्यफलभित्ति तथा अनार का रसदार बीजावरण है।"}, {"s": "A", "qe": "Which physiological disorder of Watermelon and Tomato causes concentric or radial splitting of the fruit skin when heavy rain or irrigation follows a prolonged dry spell?", "qh": "लंबे शुष्क अंतराल के बाद अचानक भारी वर्षा या सिंचाई होने पर तरबूज और टमाटर के छिलके में दरारें पड़ने का विकार क्या कहलाता है?", "oe": ["Puffiness disorder", "Catface disorder", "Fruit cracking", "Sunscald injury"], "oh": ["पफीनेस विकार", "कैटफेस विकार", "फल चटकना", "सनस्काल्ड क्षति"], "a": 2, "ee": "Sudden water influx after moisture stress plus Boron deficiency causes rapid internal turgor expansion that splits the skin (fruit cracking); Catface is due to abnormal pollination/low temp.", "eh": "लंबे सूखे के बाद अचानक अधिक सिंचाई व बोरॉन की कमी से टमाटर व तरबूज में फल चटकने (Fruit cracking) की समस्या होती है।"}, {"s": "A", "qe": "In India, the 'National Horticulture Board' (NHB) established in 1984 to promote integrated development of hi-tech commercial horticulture and cold chains is headquartered at:", "qh": "हाई-टेक व्यावसायिक उद्यानिकी और कोल्ड चेन के विकास हेतु 1984 में स्थापित 'राष्ट्रीय बागवानी बोर्ड' (NHB) का मुख्यालय कहाँ स्थित है?", "oe": ["Lucknow, Uttar Pradesh", "Bengaluru, Karnataka", "Pune, Maharashtra", "Gurugram, Haryana"], "oh": ["लखनऊ, उत्तर प्रदेश", "बेंगलुरु, कर्नाटक", "पुणे, महाराष्ट्र", "गुरुग्राम, हरियाणा"], "a": 3, "ee": "National Horticulture Board (NHB, established 1984) is headquartered in Gurugram, Haryana under the Ministry of Agriculture & Farmers Welfare.", "eh": "राष्ट्रीय बागवानी बोर्ड (NHB, स्थापना 1984) का मुख्यालय गुरुग्राम (हरियाणा) में स्थित है।"}, {"s": "A", "qe": "Which vegetable crop is specifically known as 'King of Temperate Vegetables' and exhibits the highest storage longevity among cole/bulb crops when cured properly?", "qh": "शीतोष्ण व बल्ब फसलों में से किस सब्जी में सबसे कम श्वसन दर होती है और उचित क्योरिंग के बाद जिसे बिना कोल्ड स्टोरेज के भी कई माह तक रखा जा सकता है?", "oe": ["Onion", "Spinach", "Sweet corn", "Pea pods"], "oh": ["प्याज", "पालक", "स्वीट कॉर्न", "मटर फली"], "a": 0, "ee": "Cured dormant onion bulbs (and garlic/potato) have very low respiration rates, allowing 4–6 months ventilated ambient storage; spinach, peas, and sweet corn respire very rapidly.", "eh": "क्योरिंग किए गए सुषुप्त प्याज की श्वसन दर अत्यंत कम होने से इसे सामान्य हवादार भंडार में भी 4–6 माह तक रखा जा सकता है।"}, {"s": "A", "qe": "In the 'Edible Mushroom' cultivation industry in India, which species accounts for >75% of total commercial production and requires pasteurized wheat/paddy straw compost at 14–18°C for fruiting?", "qh": "भारत के व्यावसायिक खाद्य मशरूम उद्योग में किस प्रजाति का हिस्सा >75% है और जिसके फलन हेतु 14–18°C तापमान व पाश्चुरीकृत कम्पोस्ट आवश्यक है?", "oe": ["Oyster mushroom (Pleurotus)", "Button mushroom (Agaricus)", "Paddy straw (Volvariella)", "Milky mushroom (Calocybe)"], "oh": ["ऑयस्टर मशरूम", "बटन मशरूम", "धान पुआल मशरूम", "दूधिया मशरूम"], "a": 1, "ee": "White Button mushroom (Agaricus bisporus) dominates India's mushroom output (>75%) at 14–18°C fruiting; Oyster (Pleurotus) grows at 20–28°C; Paddy straw (Volvariella) & Milky (Calocybe) are tropical (30–35°C).", "eh": "बटन मशरूम (Agaricus bisporus) भारत के कुल मशरूम उत्पादन में >75% हिस्सेदारी रखता है और 14–18°C पर फलता है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

@@ -1,0 +1,641 @@
+{
+  "slug": "day42_subj1",
+  "title": "Day 42 · Subject Test 1 — Genetics & Plant Breeding Part A (Cell Division, Mendelian/Non-Mendelian, Linkage, Mutations)",
+  "day": 42,
+  "phase": "Phase 3: Subject-Wise Tests",
+  "note_id": "N11-N14",
+  "duration_seconds": 1800,
+  "contents_summary": "Genetics & Plant Breeding Part A: Cell Division, Mendelian/Non-Mendelian, Linkage, Mutations (30 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "During Prophase-I of meiosis, physical exchange of genetic segments (crossing over) between non-sister chromatids of homologous chromosomes occurs at:",
+      "qh": "अर्धसूत्री विभाजन के प्रोफेज़-I में समजात गुणसूत्रों के गैर-सह क्रोमैटिड्स के बीच आनुवंशिक खंडों का आदान-प्रदान (क्रॉसिंग ओवर) किस उप-अवस्था में होता है?",
+      "oe": [
+        "Pachytene stage",
+        "Zygotene stage",
+        "Diplotene stage",
+        "Diakinesis stage"
+      ],
+      "oh": [
+        "पैकीटीन अवस्था",
+        "जाइगोटीन अवस्था",
+        "डिप्लोटीन अवस्था",
+        "डायकाइनेसिस अवस्था"
+      ],
+      "a": 0,
+      "ee": "Synapsis occurs in Zygotene; crossing over (recombination nodules) in Pachytene; chiasmata become visible in Diplotene; terminalization completes in Diakinesis.",
+      "eh": "जाइगोटीन में युग्मन, पैकीटीन में क्रॉसिंग ओवर, डिप्लोटीन में काइऐज्मेटा दर्शन और डायकाइनेसिस में अंत्यीकरण होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "At which stage of mitosis are chromosomes maximally condensed and aligned along the equatorial plate, making it ideal for karyotype analysis?",
+      "qh": "समसूत्री विभाजन की किस अवस्था में गुणसूत्र सर्वाधिक संघनित होकर भूमध्यरेखीय पट्टिका पर व्यवस्थित होते हैं, जो कैरियोटाइप अध्ययन हेतु सर्वोत्तम है?",
+      "oe": [
+        "Prophase",
+        "Metaphase",
+        "Anaphase",
+        "Telophase"
+      ],
+      "oh": [
+        "प्रोफेज़",
+        "मेटाफेज़",
+        "एनाफेज़",
+        "टीलोफेज़"
+      ],
+      "a": 1,
+      "ee": "Metaphase chromosomes show maximum condensation and clear centromere morphology, making it the standard stage for karyotyping (often arrested using colchicine).",
+      "eh": "मेटाफेज़ में गुणसूत्र सर्वाधिक स्पष्ट व संघनित होते हैं, इसलिए कैरियोटाइप अध्ययन इसी अवस्था में किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In a dihybrid cross (AaBb × AaBb) exhibiting complementary gene action (as in sweet pea flower colour, Bateson & Punnett), the F2 phenotypic ratio is:",
+      "qh": "मीठी मटर के पुष्प रंग (बेटसन व पनेट) जैसी पूरक जीन क्रिया (Complementary gene action) वाले द्विसंकर क्रॉस (AaBb × AaBb) में F2 लक्षणप्ररूप अनुपात क्या होता है?",
+      "oe": [
+        "12 : 3 : 1",
+        "9 : 3 : 4",
+        "9 : 7",
+        "15 : 1"
+      ],
+      "oh": [
+        "12 : 3 : 1",
+        "9 : 3 : 4",
+        "9 : 7",
+        "15 : 1"
+      ],
+      "a": 2,
+      "ee": "Complementary genes = 9:7; Supplementary/Recessive epistasis = 9:3:4; Dominant epistasis = 12:3:1; Duplicate dominant genes = 15:1.",
+      "eh": "पूरक जीन अनुपात 9:7, अप्रभावी एपिस्टैसिस 9:3:4, प्रभावी एपिस्टैसिस 12:3:1 और डुप्लीकेट जीन 15:1 होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In summer squash (Cucurbita pepo), fruit colour segregates in a 12 White : 3 Yellow : 1 Green ratio in F2, demonstrating which type of gene interaction?",
+      "qh": "समर स्क्वैश (Cucurbita pepo) में F2 पीढ़ी में फल का रंग 12 सफेद : 3 पीला : 1 हरा अनुपात में पृथक होता है, जो किस जीन अन्योन्यक्रिया को दर्शाता है?",
+      "oe": [
+        "Polymeric gene action",
+        "Recessive epistasis",
+        "Duplicate epistasis",
+        "Dominant epistasis"
+      ],
+      "oh": [
+        "पॉलीमेरिक जीन क्रिया",
+        "अप्रभावी एपिस्टैसिस",
+        "डुप्लीकेट एपिस्टैसिस",
+        "प्रभावी एपिस्टैसिस"
+      ],
+      "a": 3,
+      "ee": "Dominant epistasis (12:3:1) occurs when a dominant allele (W) at one locus masks expression of both dominant and recessive alleles at the second locus (Y/y).",
+      "eh": "प्रभावी एपिस्टैसिस (12:3:1) में एक लोकस का प्रभावी अलील दूसरे लोकस के सभी अलीलों की अभिव्यक्ति को ढँक देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "If a single gene simultaneously influences multiple seemingly unrelated phenotypic traits (e.g., white-eye gene in Drosophila also affecting spermatheca shape), this is called:",
+      "qh": "जब एक अकेला जीन एक साथ अनेक असंबद्ध प्रतीत होने वाले लक्षणों को प्रभावित करता है, तो इस घटना को क्या कहा जाता है?",
+      "oe": [
+        "Pleiotropy",
+        "Epistasis",
+        "Penetrance",
+        "Expressivity"
+      ],
+      "oh": [
+        "प्लियोट्रॉपी",
+        "एपिस्टैसिस",
+        "पेनेट्रेंस",
+        "एक्सप्रेसिविटी"
+      ],
+      "a": 0,
+      "ee": "Pleiotropy is a single gene governing multiple traits (e.g., sickle-cell anaemia, phenylketonuria, pea seed coat + flower colour).",
+      "eh": "जब एक जीन एक से अधिक लक्षणों को नियंत्रित करता है, तो उसे प्लियोट्रॉपी (बहुप्रभाविता) कहते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In a test cross involving two linked genes (AaBb × aabb) in coupling phase, if 1000 progeny contain 410 AB, 410 ab, 90 Ab, and 90 aB, the map distance between A and B is:",
+      "qh": "युग्मन अवस्था में दो सहलग्न जीनों के परीक्षण क्रॉस (AaBb × aabb) की 1000 संततियों में 410 AB, 410 ab, 90 Ab और 90 aB मिलें, तो A व B के बीच मानचित्र दूरी क्या होगी?",
+      "oe": [
+        "9 cM",
+        "18 cM",
+        "41 cM",
+        "82 cM"
+      ],
+      "oh": [
+        "9 cM",
+        "18 cM",
+        "41 cM",
+        "82 cM"
+      ],
+      "a": 1,
+      "ee": "Recombination frequency = (Recombinants / Total) × 100 = ((90 + 90) / 1000) × 100 = 18% = 18 centiMorgans (cM).",
+      "eh": "पुनर्संयोजन आवृत्ति = ((90 + 90) / 1000) × 100 = 18% अर्थात 18 सेंटीमॉर्गन (cM)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In a three-point test cross, if the observed double crossovers are 6 and the expected double crossovers are 15, the Coefficient of Coincidence (CoC) and Interference (I) are:",
+      "qh": "तीन-बिंदु परीक्षण क्रॉस में यदि प्रेक्षित दोहरे क्रॉसओवर 6 और अपेक्षित 15 हैं, तो संयोग गुणांक (CoC) और व्यतिकरण (Interference) क्रमशः क्या होंगे?",
+      "oe": [
+        "0.25 and 0.75",
+        "0.60 and 0.40",
+        "0.40 and 0.60",
+        "0.75 and 0.25"
+      ],
+      "oh": [
+        "0.25 तथा 0.75",
+        "0.60 तथा 0.40",
+        "0.40 तथा 0.60",
+        "0.75 तथा 0.25"
+      ],
+      "a": 2,
+      "ee": "CoC = Observed DCO / Expected DCO = 6 / 15 = 0.40. Interference (I) = 1 − CoC = 1 − 0.40 = 0.60 (60% interference).",
+      "eh": "संयोग गुणांक = 6/15 = 0.40 तथा व्यतिकरण (I) = 1 − 0.40 = 0.60।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In cytoplasmic inheritance (e.g., Mirabilis jalapa leaf variegation discovered by Carl Correns), reciprocal crosses yield:",
+      "qh": "कोशिकाद्रव्यी वंशागति (जैसे कार्ल कोरेंस द्वारा खोजी गई मिराबिलिस जलापा पर्ण चितकबरापन) में व्युत्क्रम संकरण (Reciprocal cross) से क्या परिणाम मिलता है?",
+      "oe": [
+        "Identical F1 progeny",
+        "Strictly paternal progeny",
+        "3 : 1 F2 segregation",
+        "Strictly maternal progeny"
+      ],
+      "oh": [
+        "समान F1 संतति",
+        "केवल पितृ संतति",
+        "3 : 1 F2 पृथक्करण",
+        "केवल मातृ संतति"
+      ],
+      "a": 3,
+      "ee": "Cytoplasmic (plastid/mitochondrial) genes are transmitted almost exclusively via egg cytoplasm, producing strictly maternal effects and differing reciprocal crosses.",
+      "eh": "कोशिकाद्रव्यी जीन अंड कोशिकाद्रव्य से स्थानांतरित होते हैं, अतः व्युत्क्रम क्रॉस में संतति सदैव मातृ जनक के समान होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which chromosomal structural aberration involves a 180-degree reversal of a chromosome segment that INCLUDES the centromere?",
+      "qh": "किस गुणसूत्रीय संरचनात्मक विचलन में गुणसूत्र खंड का 180 डिग्री उलटाव होता है जिसमें सेंट्रोमीयर भी शामिल रहता है?",
+      "oe": [
+        "Pericentric inversion",
+        "Paracentric inversion",
+        "Reciprocal translocation",
+        "Terminal deletion"
+      ],
+      "oh": [
+        "पेरिसेंट्रिक व्युत्क्रमण",
+        "पैरासेंट्रिक व्युत्क्रमण",
+        "पारस्परिक स्थानांतरण",
+        "अंतिम विलोपन"
+      ],
+      "a": 0,
+      "ee": "Pericentric inversion includes the centromere (often altering arm ratio); paracentric inversion excludes the centromere (forming dicentric bridges and acentric fragments).",
+      "eh": "पेरिसेंट्रिक व्युत्क्रमण में सेंट्रोमीयर शामिल होता है, जबकि पैरासेंट्रिक में सेंट्रोमीयर बाहर रहता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "A mutation that changes a sense codon (coding for an amino acid) into a premature stop codon (UAA, UAG, or UGA) is precisely known as:",
+      "qh": "वह उत्परिवर्तन जो किसी अमीनो अम्ल कोडॉन को समय-पूर्व स्टॉप कोडॉन (UAA, UAG या UGA) में बदल देता है, सटीक रूप से क्या कहलाता है?",
+      "oe": [
+        "Missense mutation",
+        "Nonsense mutation",
+        "Silent mutation",
+        "Neutral mutation"
+      ],
+      "oh": [
+        "मिससेंस उत्परिवर्तन",
+        "नॉनसेंस उत्परिवर्तन",
+        "साइलेंट उत्परिवर्तन",
+        "उदासीन उत्परिवर्तन"
+      ],
+      "a": 1,
+      "ee": "Nonsense mutations create premature termination codons (UAA ochre, UAG amber, UGA opal), producing truncated non-functional polypeptides.",
+      "eh": "नॉनसेंस उत्परिवर्तन एक सक्रिय कोडॉन को स्टॉप कोडॉन में बदलकर अधूरी प्रोटीन श्रृंखला बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In DNA replication, which enzyme synthesizes the new DNA strand discontinuously as Okazaki fragments on the lagging strand in the 5' → 3' direction?",
+      "qh": "DNA प्रतिकृति में कौन सा एंजाइम लैगिंग स्ट्रैंड पर 5' → 3' दिशा में ओकाज़ाकी खंडों के रूप में नई DNA श्रृंखला का संश्लेषण करता है?",
+      "oe": [
+        "RNA primase enzyme",
+        "DNA ligase enzyme",
+        "DNA polymerase III",
+        "DNA topoisomerase"
+      ],
+      "oh": [
+        "RNA प्राइमेज़ एंजाइम",
+        "DNA लाइगेज़ एंजाइम",
+        "DNA पॉलीमरेज़ III",
+        "DNA टोपोआइसोमरेज़"
+      ],
+      "a": 2,
+      "ee": "In prokaryotes, DNA Polymerase III is the main replicative enzyme (leading & lagging strands); DNA Pol I removes RNA primers; Ligase seals nicks.",
+      "eh": "प्रोकैरियोट्स में DNA पॉलीमरेज़ III मुख्य प्रतिकृति एंजाइम है जो लैगिंग स्ट्रैंड पर ओकाज़ाकी खंड बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the lac operon model of E. coli (Jacob & Monod, 1961), allolactose acts as an inducer by binding directly to which component?",
+      "qh": "ई. कोलाई के लैक ओपेरॉन मॉडल (जैकब व मोनोड, 1961) में एलोलैक्टोज सीधे किस घटक से जुड़कर प्रेरक (Inducer) का कार्य करता है?",
+      "oe": [
+        "RNA polymerase",
+        "Promoter region",
+        "Operator sequence",
+        "Repressor protein"
+      ],
+      "oh": [
+        "RNA पॉलीमरेज़",
+        "प्रमोटर क्षेत्र",
+        "ऑपरेटर अनुक्रम",
+        "दमनकारी प्रोटीन"
+      ],
+      "a": 3,
+      "ee": "Allolactose binds to the lac repressor protein (encoded by lacI), causing a conformational change that prevents it from binding the operator, enabling transcription.",
+      "eh": "एलोलैक्टोज दमनकारी (Repressor) प्रोटीन से जुड़कर उसे निष्क्रिय कर देता है जिससे ऑपरेटर मुक्त होकर अनुलेखन शुरू करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Hardy-Weinberg equilibrium for a biallelic locus, if the frequency of the recessive phenotype (aa) in a large random-mating population is 0.09, the frequency of heterozygotes (Aa) is:",
+      "qh": "एक बड़े यादृच्छिक संभोग वाले समुदाय में यदि अप्रभावी लक्षणप्ररूप (aa) की आवृत्ति 0.09 है, तो हार्डी-वाइनबर्ग संतुलन के अनुसार विषमयुग्मज (Aa) की आवृत्ति क्या होगी?",
+      "oe": [
+        "0.42",
+        "0.30",
+        "0.21",
+        "0.49"
+      ],
+      "oh": [
+        "0.42",
+        "0.30",
+        "0.21",
+        "0.49"
+      ],
+      "a": 0,
+      "ee": "q² = 0.09 -> q = 0.30 -> p = 1 − 0.30 = 0.70. Heterozygote frequency 2pq = 2 × 0.70 × 0.30 = 0.42 (42%).",
+      "eh": "q² = 0.09 अतः q = 0.30, p = 0.70; विषमयुग्मज (2pq) = 2 × 0.70 × 0.30 = 0.42।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Narrow-sense heritability (h²_ns) is mathematically defined as the ratio of which genetic variance component to total phenotypic variance (Vp)?",
+      "qh": "संकीर्ण-अर्थ वंशागतित्व (Narrow-sense heritability, h²_ns) को गणितीय रूप से किस आनुवंशिक प्रसरण घटक और कुल लक्षणप्ररूप प्रसरण (Vp) के अनुपात से परिभाषित किया जाता है?",
+      "oe": [
+        "Dominance variance",
+        "Additive variance",
+        "Epistatic variance",
+        "Total genetic variance"
+      ],
+      "oh": [
+        "प्रभाविता प्रसरण (VD)",
+        "योज्य प्रसरण (VA)",
+        "एपिस्टैटिक प्रसरण (VI)",
+        "कुल आनुवंशिक प्रसरण (VG)"
+      ],
+      "a": 1,
+      "ee": "Narrow-sense heritability h² = VA / VP (predicts response to selection R = h²S); Broad-sense heritability H² = VG / VP.",
+      "eh": "संकीर्ण-अर्थ वंशागतित्व = VA / VP (योज्य प्रसरण / कुल लक्षणप्ररूप प्रसरण), जो चयन प्रतिक्रिया का सटीक अनुमान देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the Chi-square (χ²) goodness-of-fit test for a standard 9:3:3:1 dihybrid F2 segregation ratio, how many degrees of freedom (df) are used?",
+      "qh": "मानक 9:3:3:1 द्विसंकर F2 पृथक्करण अनुपात के लिए काई-स्क्वायर (χ²) समंजन-सुष्ठुता परीक्षण में स्वतंत्रता की कोटि (df) कितनी होती है?",
+      "oe": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "oh": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "a": 2,
+      "ee": "Degrees of freedom df = k − 1, where k is the number of phenotypic classes (4 classes in 9:3:3:1 -> df = 4 − 1 = 3).",
+      "eh": "स्वतंत्रता की कोटि df = वर्गों की संख्या − 1 = 4 − 1 = 3 होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which specialized giant chromosomes, found in the salivary glands of Drosophila larvae, exhibit distinct dark bands and transcriptionally active 'puffs' (Balbiani rings)?",
+      "qh": "ड्रोसोफिला लार्वा की लार ग्रंथियों में पाए जाने वाले वे विशिष्ट महा-गुणसूत्र कौन से हैं जो गहरी पट्टियाँ और सक्रिय 'पफ्स' (बालबियानी वलय) दर्शाते हैं?",
+      "oe": [
+        "Holocentric chromosomes",
+        "Lampbrush chromosomes",
+        "B-accessory chromosomes",
+        "Polytene chromosomes"
+      ],
+      "oh": [
+        "होलोसेंट्रिक गुणसूत्र",
+        "लैम्पब्रश गुणसूत्र",
+        "B-सहायक गुणसूत्र",
+        "पॉलीटीन गुणसूत्र"
+      ],
+      "a": 3,
+      "ee": "Polytene chromosomes (Balbiani, 1881) arise by endoreduplication without cell division; Lampbrush chromosomes occur in amphibian oocytes during diplotene.",
+      "eh": "पॉलीटीन गुणसूत्र ड्रोसोफिला की लार ग्रंथियों में मिलते हैं और इनमें RNA संश्लेषण स्थलों पर बालबियानी वलय बनते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In eukaryotic pre-mRNA processing, the removal of non-coding introns and joining of coding exons is carried out by a ribonucleoprotein complex called the:",
+      "qh": "यूकैरियोटिक प्री-mRNA प्रसंस्करण में गैर-कोडिंग इंट्रॉन को हटाने और कोडिंग एक्सॉन को जोड़ने का कार्य किस राइबोन्यूक्लियोप्रोटीन संकुल द्वारा होता है?",
+      "oe": [
+        "Spliceosome",
+        "Ribosome",
+        "Proteasome",
+        "Nucleosome"
+      ],
+      "oh": [
+        "स्प्लाइसियोसोम",
+        "राइबोसोम",
+        "प्रोटियासोम",
+        "न्यूक्लियोसोम"
+      ],
+      "a": 0,
+      "ee": "The spliceosome (composed of snRNAs U1, U2, U4, U5, U6 + proteins) catalyzes intron excision and exon ligation in eukaryotic nuclei.",
+      "eh": "स्प्लाइसियोसोम (snRNP संकुल) यूकैरियोटिक केंद्रक में इंट्रॉन हटाकर एक्सॉन जोड़ने (स्प्लाइसिंग) का कार्य करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Benzer's fine-structure genetic analysis of the rII locus in T4 bacteriophage, the smallest unit of DNA capable of undergoing recombination is termed:",
+      "qh": "T4 बैक्टीरियोफेज के rII लोकस के बेंजर सूक्ष्म-संरचना विश्लेषण में पुनर्संयोजन (Recombination) करने में सक्षम DNA की सबसे छोटी इकाई क्या कहलाती है?",
+      "oe": [
+        "Cistron",
+        "Recon",
+        "Muton",
+        "Operon"
+      ],
+      "oh": [
+        "सिस्ट्रॉन",
+        "रीकॉन",
+        "म्यूटॉन",
+        "ओपेरॉन"
+      ],
+      "a": 1,
+      "ee": "Seymour Benzer coined Cistron (unit of function), Recon (unit of recombination), and Muton (unit of mutation).",
+      "eh": "बेंजर के अनुसार सिस्ट्रॉन कार्य की इकाई, रीकॉन पुनर्संयोजन की इकाई और म्यूटॉन उत्परिवर्तन की सबसे छोटी इकाई है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which classical experiment by Meselson and Stahl (1958) using heavy nitrogen (15N) and CsCl density gradient centrifugation proved that DNA replication is:",
+      "qh": "मेसेल्सन और स्टाल (1958) के भारी नाइट्रोजन (15N) और CsCl घनत्व प्रवणता प्रयोग ने सिद्ध किया कि DNA प्रतिकृति किस प्रकार की होती है?",
+      "oe": [
+        "Conservative mode",
+        "Dispersive mode",
+        "Semi-conservative mode",
+        "Rolling-circle mode"
+      ],
+      "oh": [
+        "संरक्षी विधि",
+        "परिक्षेपी विधि",
+        "अर्ध-संरक्षी विधि",
+        "रोलिंग-सर्कल विधि"
+      ],
+      "a": 2,
+      "ee": "After one generation in 14N medium, all DNA formed a single intermediate hybrid band (15N/14N), proving Watson & Crick's semi-conservative replication model.",
+      "eh": "14N माध्यम में पहली पीढ़ी के बाद मध्यम घनत्व की संकर पट्टी मिलने से DNA की अर्ध-संरक्षी (Semi-conservative) प्रतिकृति सिद्ध हुई।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the genetic code, the property whereby multiple codons can specify the exact same amino acid (e.g., 6 codons for Leucine) is formally called:",
+      "qh": "आनुवंशिक कूट (Genetic code) का वह गुण जिसके अंतर्गत एक ही अमीनो अम्ल के लिए एक से अधिक कोडॉन होते हैं (जैसे ल्यूसीन के 6 कोडॉन), क्या कहलाता है?",
+      "oe": [
+        "Ambiguity",
+        "Universality",
+        "Collinearity",
+        "Degeneracy"
+      ],
+      "oh": [
+        "अस्पष्टता",
+        "सार्वभौमिकता",
+        "संरेखता",
+        "अपह्रासिता (डीजेनरेसी)"
+      ],
+      "a": 3,
+      "ee": "Degeneracy (redundancy) means 61 sense codons code for 20 amino acids, explained largely by Crick's Wobble Hypothesis at the 3rd codon base.",
+      "eh": "अपह्रासिता (Degeneracy) के कारण 61 कोडॉन 20 अमीनो अम्लों को कूटबद्ध करते हैं; यह तीसरे क्षार पर वॉबल युग्मन से समझाया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which transposable genetic elements ('jumping genes') in maize were first discovered by Barbara McClintock (1983 Nobel Prize) through variegated kernel colour?",
+      "qh": "मक्का के दानों के चितकबरे रंग के अध्ययन से बारबरा मैक्लिंटॉक (1983 नोबेल) ने सर्वप्रथम किन ट्रांसपोजेबल तत्वों ('जंपिंग जीन्स') की खोज की थी?",
+      "oe": [
+        "Ac and Ds elements",
+        "IS1 and IS2 elements",
+        "P and I elements",
+        "Ty1 and Ty2 elements"
+      ],
+      "oh": [
+        "Ac एवं Ds तत्व",
+        "IS1 एवं IS2 तत्व",
+        "P एवं I तत्व",
+        "Ty1 एवं Ty2 तत्व"
+      ],
+      "a": 0,
+      "ee": "Barbara McClintock discovered Activator (Ac, autonomous) and Dissociation (Ds, non-autonomous) controlling elements in maize chromosomes.",
+      "eh": "बारबरा मैक्लिंटॉक ने मक्का में Ac (Activator) और Ds (Dissociation) ट्रांसपोजेबल तत्वों की खोज की थी।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In pedigree analysis and population genetics, the probability that two alleles at a locus in an individual are identical by descent from a common ancestor is called:",
+      "qh": "वंशावली व समष्टि आनुवंशिकी में किसी जीव के एक लोकस पर स्थित दोनों अलीलों के एक ही पूर्वज से प्राप्त होने की प्रायिकता क्या कहलाती है?",
+      "oe": [
+        "Selection differential",
+        "Inbreeding coefficient",
+        "Correlation coefficient",
+        "Heritability estimate"
+      ],
+      "oh": [
+        "चयन अंतराल",
+        "अंतःप्रजनन गुणांक",
+        "सहसंबंध गुणांक",
+        "वंशागतित्व अनुमान"
+      ],
+      "a": 1,
+      "ee": "Wright's Inbreeding Coefficient (F) quantifies the probability of autozygosity (alleles identical by descent), ranging from 0 (random mating) to 1 (complete homozygosity).",
+      "eh": "राइट का अंतःप्रजनन गुणांक (F) एक ही पूर्वज से समान अलील (Identity by descent) आने की प्रायिकता मापता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "If a diploid plant species has 2n = 14 chromosomes, how many linkage groups will it normally possess?",
+      "qh": "यदि किसी द्विगुणित पादप प्रजाति में गुणसूत्रों की संख्या 2n = 14 है, तो उसमें सामान्यतः कितने सहलग्नता समूह (Linkage groups) होंगे?",
+      "oe": [
+        "21",
+        "14",
+        "7",
+        "28"
+      ],
+      "oh": [
+        "21",
+        "14",
+        "7",
+        "28"
+      ],
+      "a": 2,
+      "ee": "The number of linkage groups equals the haploid chromosome number (n); for 2n = 14 (e.g., Pisum sativum, Hordeum vulgare), n = 7 linkage groups.",
+      "eh": "सहलग्नता समूहों की संख्या अगुणित गुणसूत्र संख्या (n) के बराबर होती है; अतः 2n = 14 होने पर 7 सहलग्नता समूह होंगे।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which chemical agent is applied to dividing meristems to inhibit spindle fibre polymerization, thereby doubling chromosome number to create polyploids?",
+      "qh": "विभाजित हो रहे विभज्योतक में तर्कू तंतु निर्माण को रोककर गुणसूत्र संख्या दोगुनी करने (बहुगुणिता निर्माण) हेतु किस रसायन का प्रयोग किया जाता है?",
+      "oe": [
+        "Gibberellin",
+        "Formalin",
+        "Acridine dye",
+        "Colchicine"
+      ],
+      "oh": [
+        "जिबरेलिन",
+        "फॉर्मेलिन",
+        "एक्रिडीन रंजक",
+        "कोल्चिसिन"
+      ],
+      "a": 3,
+      "ee": "Colchicine (alkaloid from Colchicum autumnale) binds tubulin dimers, preventing mitotic spindle assembly at metaphase and inducing chromosome doubling.",
+      "eh": "कोल्चिसिन (Colchicum autumnale से प्राप्त) ट्यूबुलिन से जुड़कर तर्कू तंतु बनने से रोकता है, जिससे गुणसूत्र संख्या दोगुनी हो जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the molecular structure of B-DNA proposed by Watson and Crick (1953), the pitch of one complete helical turn containing 10 base pairs measures:",
+      "qh": "वाटसन और क्रिक (1953) द्वारा प्रस्तावित B-DNA की आणविक संरचना में 10 क्षार युग्मों वाले एक पूर्ण कुंडली चक्र की लंबाई (पिच) कितनी होती है?",
+      "oe": [
+        "34 Angstroms",
+        "20 Angstroms",
+        "45 Angstroms",
+        "54 Angstroms"
+      ],
+      "oh": [
+        "34 एंगस्ट्रॉम",
+        "20 एंगस्ट्रॉम",
+        "45 एंगस्ट्रॉम",
+        "54 एंगस्ट्रॉम"
+      ],
+      "a": 0,
+      "ee": "B-DNA has a diameter of 20 Å, 10 base pairs per turn, rise of 3.4 Å per base pair, and total helical pitch of 34 Å (3.4 nm).",
+      "eh": "B-DNA का व्यास 20 Å, प्रति क्षार युग्म दूरी 3.4 Å और 10 क्षार युग्मों के एक पूर्ण चक्र की लंबाई 34 Å होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which chromosomal mechanism explains why human X-linked recessive traits appear far more frequently in males than in females?",
+      "qh": "कौन सी गुणसूत्रीय स्थिति बताती है कि मानव में X-सहलग्न अप्रभावी लक्षण स्त्रियों की तुलना में पुरुषों में कहीं अधिक बार क्यों प्रकट होते हैं?",
+      "oe": [
+        "Female heterogamety",
+        "Male hemizygosity",
+        "Autosomal dominance",
+        "Y-linked suppression"
+      ],
+      "oh": [
+        "मादा विषमयुग्मकता",
+        "नर अर्धयुग्मजता",
+        "अलिंगी प्रभाविता",
+        "Y-सहलग्न दमन"
+      ],
+      "a": 1,
+      "ee": "Males (XY) are hemizygous for X-linked genes, so a single recessive allele on their lone X chromosome is immediately expressed phenotypically.",
+      "eh": "पुरुष (XY) X-सहलग्न जीनों के लिए अर्धयुग्मज (Hemizygous) होते हैं, इसलिए एक अकेला अप्रभावी अलील भी तुरंत प्रकट हो जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Nilsson-Ehle's classic experiment on wheat kernel colour controlled by two independent additive polygene pairs (R1r1R2r2 × R1r1R2r2), the F2 colour intensity ratio is:",
+      "qh": "नील्सन-एहले के दो स्वतंत्र योज्य पॉलीजीन जोड़ों द्वारा नियंत्रित गेहूँ के दाने के रंग प्रयोग (R1r1R2r2 × R1r1R2r2) में F2 रंग तीव्रता अनुपात क्या होता है?",
+      "oe": [
+        "9 : 3 : 3 : 1",
+        "1 : 2 : 1 : 2 : 1",
+        "1 : 4 : 6 : 4 : 1",
+        "1 : 6 : 15 : 20 : 1"
+      ],
+      "oh": [
+        "9 : 3 : 3 : 1",
+        "1 : 2 : 1 : 2 : 1",
+        "1 : 4 : 6 : 4 : 1",
+        "1 : 6 : 15 : 20 : 1"
+      ],
+      "a": 2,
+      "ee": "For 2 additive gene pairs (4 alleles), binomial expansion (1+1)^4 gives 5 phenotypic classes in the ratio 1:4:6:4:1 (for 3 pairs: 1:6:15:20:15:6:1).",
+      "eh": "दो योज्य जीन जोड़ों के लिए द्विपद विस्तार से 5 रंग श्रेणियाँ 1 : 4 : 6 : 4 : 1 अनुपात में प्राप्त होती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In bacterial genetics, the transfer of naked extracellular DNA directly from the surrounding medium into a competent recipient bacterium is termed:",
+      "qh": "जीवाणु आनुवंशिकी में बाहरी माध्यम से मुक्त DNA का सीधे एक सक्षम ग्राही जीवाणु कोशिका में प्रवेश करना क्या कहलाता है?",
+      "oe": [
+        "Transposition",
+        "Transduction",
+        "Conjugation",
+        "Transformation"
+      ],
+      "oh": [
+        "स्थानांतरण",
+        "पारक्रमण (ट्रांसडक्शन)",
+        "संयुग्मन (कंजुगेशन)",
+        "रूपांतरण (ट्रांसफॉर्मेशन)"
+      ],
+      "a": 3,
+      "ee": "Transformation (Griffith, 1928) = uptake of naked DNA; Transduction (Zinder & Lederberg) = phage-mediated; Conjugation (Lederberg & Tatum) = F-pilus contact.",
+      "eh": "मुक्त DNA ग्रहण करना रूपांतरण (ग्रिफिथ), फेज द्वारा पारक्रमण तथा सीधे संपर्क से संयुग्मन कहलाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The 'One Gene–One Enzyme' hypothesis, later refined to 'One Gene–One Polypeptide', was formulated using auxotrophic mutants of Neurospora crassa by:",
+      "qh": "न्यूरोस्पोरा क्रैसा के ऑक्सोट्रॉफिक उत्परिवर्तितों पर प्रयोग कर 'एक जीन–एक एंजाइम' परिकल्पना किसने प्रतिपादित की थी?",
+      "oe": [
+        "Beadle and Tatum",
+        "Hershey and Chase",
+        "Avery and MacLeod",
+        "Sutton and Boveri"
+      ],
+      "oh": [
+        "बीडल एवं टैटम",
+        "हर्षे एवं चेज़",
+        "एवरी एवं मैकलियॉड",
+        "सटन एवं बोवेरी"
+      ],
+      "a": 0,
+      "ee": "George Beadle and Edward Tatum (1941) used X-ray-induced nutritional mutants of pink bread mould (Neurospora crassa) to prove genes specify enzymes.",
+      "eh": "जॉर्ज बीडल और एडवर्ड टैटम (1941) ने न्यूरोस्पोरा क्रैसा पर प्रयोग कर एक जीन–एक एंजाइम सिद्धांत दिया था।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In quantitative genetics, when the F1 hybrid mean falls strictly midway between the two parental means, the degree of dominance is:",
+      "qh": "मात्रात्मक आनुवंशिकी में जब F1 संकर का माध्य मान ठीक दोनों जनकों के माध्य के बीच में आता है, तो प्रभाविता की कोटि क्या होती है?",
+      "oe": [
+        "Partial dominance",
+        "Zero dominance",
+        "Complete dominance",
+        "Over-dominance"
+      ],
+      "oh": [
+        "आंशिक प्रभाविता",
+        "शून्य प्रभाविता",
+        "पूर्ण प्रभाविता",
+        "अति-प्रभाविता"
+      ],
+      "a": 1,
+      "ee": "When F1 = mid-parent value (d = 0), gene action is purely additive with zero dominance; d = a is complete dominance; d > a is over-dominance.",
+      "eh": "जब F1 माध्य दोनों जनकों के ठीक मध्य (मध्य-जनक मान) पर हो, तो प्रभाविता शून्य होती है और जीन क्रिया पूर्णतः योज्य होती है।"
+    }
+  ]
+}

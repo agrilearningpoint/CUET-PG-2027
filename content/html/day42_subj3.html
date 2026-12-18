@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 42 · Subject Grand Test — Complete Genetics & Plant Breeding | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 42 · Subject Grand Test — Complete Genetics & Plant Breeding", "nA": 30, "nB": 0, "dur": 1800, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "In a cross between two heterozygous parents (AaBbCc × AaBbCc) with independent assortment and complete dominance, what fraction of progeny will be homozygous recessive (aabbcc)?", "qh": "स्वतंत्र अपव्यूहन व पूर्ण प्रभाविता वाले त्रिसंकर क्रॉस (AaBbCc × AaBbCc) में संततियों का कितना अंश पूर्णतः समयुग्मज अप्रभावी (aabbcc) होगा?", "oe": ["1 / 64", "1 / 32", "1 / 16", "1 / 128"], "oh": ["1 / 64", "1 / 32", "1 / 16", "1 / 128"], "a": 0, "ee": "For n heterozygous loci, the probability of the all-recessive genotype is (1/4)^n = (1/4)^3 = 1/64.", "eh": "n विषमयुग्मज जोड़ों के लिए समयुग्मज अप्रभावी की प्रायिकता (1/4)^n = (1/4)^3 = 1/64 होती है।"}, {"s": "A", "qe": "After 4 consecutive generations of self-pollination starting from a single heterozygous F1 plant (Aa), what percentage of the population will be homozygous (AA + aa)?", "qh": "एकल विषमयुग्मज F1 पौधे (Aa) से लगातार 4 पीढ़ियों तक स्व-परागण कराने के बाद समष्टि का कितने प्रतिशत भाग समयुग्मज (AA + aa) हो जाएगा?", "oe": ["75.00 percent", "93.75 percent", "87.50 percent", "96.88 percent"], "oh": ["75.00 प्रतिशत", "93.75 प्रतिशत", "87.50 प्रतिशत", "96.88 प्रतिशत"], "a": 1, "ee": "Homozygosity after m generations of selfing = [1 − (1/2)^m] × 100 = [1 − 1/16] × 100 = 93.75% (heterozygosity drops to 6.25%).", "eh": "m पीढ़ी स्व-परागण के बाद समयुग्मजता = [1 − (1/2)^4] × 100 = 93.75% होती है।"}, {"s": "A", "qe": "Which hypothesis explaining heterosis was proposed independently by Davenport (1908), Bruce (1910), and Jones (1917), attributing hybrid vigour to masking of deleterious recessives?", "qh": "डैवनपोर्ट (1908), ब्रूस (1910) और जोन्स (1917) द्वारा स्वतंत्र रूप से प्रस्तावित कौन सी परिकल्पना संकर ओज को हानिकारक अप्रभावी जीनों के ढँकने से जोड़ती है?", "oe": ["Epistasis hypothesis", "Over-dominance hypothesis", "Dominance hypothesis", "Cytoplasmic hypothesis"], "oh": ["एपिस्टैसिस परिकल्पना", "अति-प्रभाविता परिकल्पना", "प्रभाविता परिकल्पना", "कोशिकाद्रव्यी परिकल्पना"], "a": 2, "ee": "Dominance hypothesis (Davenport, Bruce, Jones — linked dominant genes) attributes heterosis to dominant alleles masking deleterious recessives; Shull & East proposed Over-dominance.", "eh": "प्रभाविता परिकल्पना के अनुसार प्रभावी जीन हानिकारक अप्रभावी जीनों को ढँककर संकर ओज पैदा करते हैं; शल व ईस्ट ने अति-प्रभाविता दी।"}, {"s": "A", "qe": "In the Mating Design classification of biometrical genetics, which design crosses a set of 'p' inbred lines in all possible pairwise combinations to estimate GCA and SCA?", "qh": "जैवसांख्यिकीय आनुवंशिकी में कौन सा संकरण अभिकल्प (Mating design) 'p' अंतःप्रजात पंक्तियों का सभी संभावित जोड़ों में संकरण कर GCA और SCA का आकलन करता है?", "oe": ["Polycross design", "Line × Tester design", "North Carolina I", "Diallel cross design"], "oh": ["पॉलीक्रॉस अभिकल्प", "लाइन × टेस्टर अभिकल्प", "नॉर्थ कैरोलिना I", "डायलील क्रॉस अभिकल्प"], "a": 3, "ee": "Diallel cross (Griffing, 1956; Hayman, 1954) crosses p parents in all possible pairs (p(p−1)/2 without reciprocals) to estimate GCA, SCA, and genetic components.", "eh": "डायलील क्रॉस (ग्रिफिंग, 1956) में सभी p जनकों का परस्पर संकरण कर GCA, SCA और आनुवंशिक घटक ज्ञात किए जाते हैं।"}, {"s": "A", "qe": "In the CRISPR-Cas9 genome editing system, which short 20-nucleotide RNA sequence directs the Cas9 endonuclease to create a precise double-strand break at the target plant gene?", "qh": "CRISPR-Cas9 जीनोम संपादन प्रणाली में कौन सा छोटा 20-न्यूक्लियोटाइड RNA अनुक्रम Cas9 एंडोन्यूक्लिएज़ को लक्षित पादप जीन पर सटीक कट लगाने हेतु निर्देशित करता है?", "oe": ["Single guide RNA", "Transfer RNA", "Small nuclear RNA", "Ribosomal RNA"], "oh": ["सिंगल गाइड RNA", "ट्रांसफर RNA", "स्मॉल न्यूक्लियर RNA", "राइबोसोमल RNA"], "a": 0, "ee": "Single guide RNA (sgRNA) hybridizes with the complementary 20-bp target DNA adjacent to a PAM sequence (5'-NGG-3' for SpCas9), guiding Cas9 cleavage.", "eh": "सिंगल गाइड RNA (sgRNA) PAM अनुक्रम के समीप लक्षित DNA से जुड़कर Cas9 एंजाइम को सटीक कट लगाने का निर्देश देता है।"}, {"s": "A", "qe": "In Agrobacterium tumefaciens-mediated plant transformation, which specific segment of the Ti plasmid is physically excised and integrated into the host plant nuclear genome?", "qh": "एग्रोबैक्टीरियम ट्यूमीफेसिएंस द्वारा पादप रूपांतरण में Ti प्लाज्मिड का कौन सा विशिष्ट खंड कटकर परपोषी पादप के केंद्रकीय जीनोम में समाकलित होता है?", "oe": ["Virulence region", "T-DNA region", "Opine catabolism", "Origin of replication"], "oh": ["विरुलेंस (vir) क्षेत्र", "T-DNA क्षेत्र", "ओपाइन अपचय क्षेत्र", "प्रतिकृति उद्गम स्थल"], "a": 1, "ee": "The T-DNA (Transfer DNA), flanked by 25-bp left and right border repeats, is transferred into the plant nucleus with the help of vir gene products.", "eh": "25-bp बाईं व दाईं सीमा से घिरा T-DNA खंड vir जीनों की सहायता से पादप केंद्रक जीनोम में समाकलित होता है।"}, {"s": "A", "qe": "Which Indian mustard hybrid (DMH-11), developed by Delhi University's CGMCP team using the barnase-barstar transgenic pollination control system, was approved for environmental release?", "qh": "दिल्ली विश्वविद्यालय की CGMCP टीम द्वारा बार्नेज़-बार्स्टार ट्रांसजेनिक परागण नियंत्रण प्रणाली से विकसित किस भारतीय सरसों संकर को पर्यावरणीय विमोचन की अनुमति मिली?", "oe": ["NRCHB-506 Hybrid", "Pusa Mustard Hybrid-25", "Dhara Mustard Hybrid-11", "Varuna Hybrid-11"], "oh": ["NRCHB-506 हाइब्रिड", "पूसा मस्टर्ड हाइब्रिड-25", "धारा मस्टर्ड हाइब्रिड-11", "वरुणा हाइब्रिड-11"], "a": 2, "ee": "DMH-11 (Varuna bn 3.6 × Early Heera-2 bs 2.99) uses barnase (causes male sterility in tapetum) and barstar (restores fertility) from Bacillus amyloliquefaciens.", "eh": "धारा मस्टर्ड हाइब्रिड-11 (DMH-11) में बार्नेज़ (नर बंध्यता) और बार्स्टार (उर्वरता पुनर्स्थापन) जीन प्रणाली प्रयुक्त हुई है।"}, {"s": "A", "qe": "The genetic distance between two closely linked genes is routinely underestimated in two-point test crosses unless corrected by mapping functions because of undetected:", "qh": "दो-बिंदु परीक्षण क्रॉस में दो सहलग्न जीनों के बीच की आनुवंशिक दूरी सामान्यतः वास्तविक से कम आंकी जाती है क्योंकि इसमें कौन सी घटना अनदेखी रह जाती है?", "oe": ["Somatic deletions", "Single crossovers", "Point mutations", "Double crossovers"], "oh": ["कायिक विलोपन", "एकल क्रॉसओवर", "बिंदु उत्परिवर्तन", "दोहरे क्रॉसओवर"], "a": 3, "ee": "An even number of crossovers (double crossovers) between two markers restores parental allele combinations, masking recombination unless an intermediate marker is scored.", "eh": "दो जीनों के बीच दोहरा क्रॉसओवर (Double crossover) पुनः पैतृक संयोजन बना देता है, जिससे दूरी कम आंकी जाती है।"}, {"s": "A", "qe": "In the Gene-for-Gene hypothesis (H.H. Flor, 1942) established in flax rust (Melampsora lini), an incompatible (resistant) host reaction occurs ONLY when:", "qh": "अलसी के रतुआ (H.H. Flor, 1942) पर आधारित 'जीन-फॉर-जीन' परिकल्पना के अनुसार परपोषी में रोग-प्रतिरोधी (असंगत) प्रतिक्रिया केवल तब होती है जब:", "oe": ["Dominant R meets Avr", "Recessive r meets avr", "Dominant R meets avr", "Recessive r meets Avr"], "oh": ["प्रभावी R व Avr मिलें", "अप्रभावी r व avr मिलें", "प्रभावी R व avr मिलें", "अप्रभावी r व Avr मिलें"], "a": 0, "ee": "Resistance (incompatibility) requires matching a dominant host Resistance gene (R) with the corresponding dominant pathogen Avirulence gene (Avr); all other 3 combinations are susceptible.", "eh": "प्रतिरोधकता केवल तब उत्पन्न होती है जब परपोषी का प्रभावी प्रतिरोधी जीन (R) रोगजनक के संगत प्रभावी अविरुलेंस जीन (Avr) से मिलता है।"}, {"s": "A", "qe": "In the Indian Seed Act of 1966 (enforced from October 1969), seed certification in India is legally classified as:", "qh": "भारतीय बीज अधिनियम, 1966 (अक्टूबर 1969 से लागू) के अंतर्गत भारत में बीज प्रमाणीकरण कानूनी रूप से किस प्रकार का है?", "oe": ["Mandatory for all farm seeds", "Voluntary while labelling mandatory", "Compulsory only for cereals", "Optional for both tag and label"], "oh": ["सभी खेत बीजों हेतु अनिवार्य", "स्वैच्छिक जबकि लेबलिंग अनिवार्य", "केवल अनाज फसलों हेतु अनिवार्य", "टैग व लेबल दोनों स्वैच्छिक"], "a": 1, "ee": "Under the Seeds Act 1966, seed certification is voluntary, whereas truthful labelling (minimum germination & purity standards) is mandatory for notified varieties.", "eh": "बीज अधिनियम 1966 के अंतर्गत भारत में बीज प्रमाणीकरण स्वैच्छिक है, किंतु अधिसूचित किस्मों की सत्यता लेबलिंग अनिवार्य है।"}, {"s": "A", "qe": "Which Indian apex institution located in New Delhi is the national nodal authority for plant germplasm collection, introduction, quarantine, and ex-situ conservation?", "qh": "नई दिल्ली में स्थित कौन सा शीर्ष भारतीय संस्थान पादप जननद्रव्य संग्रहण, आयात, संगरोध और बाह्य-स्थाने संरक्षण का राष्ट्रीय नोडल प्राधिकरण है?", "oe": ["ICAR-NBAIR", "ICAR-IISS", "ICAR-NBPGR", "ICAR-NCIPM"], "oh": ["ICAR-NBAIR", "ICAR-IISS", "ICAR-NBPGR", "ICAR-NCIPM"], "a": 2, "ee": "ICAR-National Bureau of Plant Genetic Resources (NBPGR), New Delhi manages India's National Gene Bank and plant germplasm quarantine.", "eh": "ICAR-NBPGR (राष्ट्रीय पादप आनुवंशिक संसाधन ब्यूरो), नई दिल्ली भारत के राष्ट्रीय जीन बैंक और जननद्रव्य संगरोध का प्रमुख संस्थान है।"}, {"s": "A", "qe": "Which physiological condition prevents viable seeds from germinating even under optimal moisture, temperature, and oxygen, often broken by cold moist stratification?", "qh": "वह कौन सी कायिकीय अवस्था है जो अनुकूल नमी, तापमान व ऑक्सीजन होने पर भी जीवित बीजों को अंकुरित होने से रोकती है और शीत-आर्द्र स्तरीकरण से टूटती है?", "oe": ["Seed recalcitrance", "Seed quiescence", "Seed vivipary", "Seed dormancy"], "oh": ["बीज असहिष्णुता", "बीज निष्क्रियता", "बीज जरायुजता", "बीज सुषुप्तावस्था"], "a": 3, "ee": "Dormancy is an internal block to germination despite favourable conditions; Quiescence is mere resting due to lack of water/warmth; Vivipary is premature germination on mother plant.", "eh": "अनुकूल परिस्थितियों के बावजूद आंतरिक अवरोध से अंकुरण न होना बीज सुषुप्तावस्था (Dormancy) कहलाता है।"}, {"s": "A", "qe": "When an elite rice variety is crossed with a wild relative (Oryza nivara) to transfer grassy stunt virus resistance, how many backcrosses are typically needed to recover ~98.4% of the elite genome?", "qh": "घासीय स्तंभ विषाणु प्रतिरोधकता हेतु जब उत्कृष्ट धान किस्म का जंगली प्रजाति (Oryza nivara) से संकरण हो, तो ~98.4% उत्कृष्ट जीनोम पुनः पाने हेतु कितने प्रतीप संकरण लगेंगे?", "oe": ["5 backcrosses", "3 backcrosses", "8 backcrosses", "10 backcrosses"], "oh": ["5 प्रतीप संकरण", "3 प्रतीप संकरण", "8 प्रतीप संकरण", "10 प्रतीप संकरण"], "a": 0, "ee": "Recurrent parent genome recovery after n backcrosses = [1 − (1/2)^(n+1)] × 100. For BC5 (n=5): 1 − (1/2)^6 = 63/64 = 98.44%.", "eh": "n प्रतीप संकरण के बाद आवर्ती जनक जीनोम = [1 − (1/2)^(n+1)] × 100; BC5 पर यह 63/64 = 98.44% हो जाता है।"}, {"s": "A", "qe": "In hybrid seed production of rice using TGMS (Thermo-sensitive Genetic Male Sterility), how many parental lines are required compared to the conventional CGMS system?", "qh": "TGMS (ताप-संवेदनशील आनुवंशिक नर बंध्यता) का उपयोग कर धान संकर बीज उत्पादन में पारंपरिक CGMS प्रणाली की तुलना में कितनी जनक पंक्तियों की आवश्यकता होती है?", "oe": ["Three lines", "Two lines", "Four lines", "Five lines"], "oh": ["तीन पंक्तियाँ", "दो पंक्तियाँ", "चार पंक्तियाँ", "पाँच पंक्तियाँ"], "a": 1, "ee": "EGMS (TGMS/PGMS) uses a Two-line system (no B-line maintainer needed): the sterile line self-multiplies under permissive cool temperatures and becomes male-sterile under high temperatures.", "eh": "TGMS एक द्वि-पंक्ति (Two-line) प्रणाली है जिसमें B-लाइन की आवश्यकता नहीं होती; कम तापमान पर यह स्वतः गुणित हो जाती है।"}, {"s": "A", "qe": "In chromosomal nomenclature, a chromosome whose centromere is positioned precisely at the midpoint, dividing it into two equal arms (V-shaped at anaphase), is termed:", "qh": "गुणसूत्र नामकरण में वह गुणसूत्र जिसका सेंट्रोमीयर ठीक मध्य में स्थित होकर इसे दो समान भुजाओं (एनाफेज़ में V-आकार) में बाँटता है, क्या कहलाता है?", "oe": ["Acrocentric", "Sub-metacentric", "Metacentric", "Telocentric"], "oh": ["एक्रोसेंट्रिक", "सब-मेटासेंट्रिक", "मेटासेंट्रिक", "टीलोटसेंट्रिक"], "a": 2, "ee": "Metacentric = V-shaped (equal arms); Sub-metacentric = L-shaped; Acrocentric = J-shaped; Telocentric = I-shaped (rod).", "eh": "मेटासेंट्रिक (V-आकार), सब-मेटासेंट्रिक (L-आकार), एक्रोसेंट्रिक (J-आकार) और टीलोसेंट्रिक (I-आकार) होते हैं।"}, {"s": "A", "qe": "Which genetic phenomenon causes an individual possessing a specific dominant disease-causing genotype to completely FAIL to express the expected phenotype?", "qh": "किस आनुवंशिक घटना के कारण एक विशिष्ट प्रभावी जीनप्ररूप धारण करने वाला जीव भी अपेक्षित लक्षणप्ररूप प्रकट करने में पूर्णतः विफल रहता है?", "oe": ["Genetic anticipation", "Variable expressivity", "Codominant expression", "Incomplete penetrance"], "oh": ["आनुवंशिक प्रत्याशा", "परिवर्ती एक्सप्रेसिविटी", "सह-प्रभावी अभिव्यक्ति", "अपूर्ण पेनेट्रेंस"], "a": 3, "ee": "Penetrance is the percentage of individuals with a given genotype who show the associated phenotype (<100% = incomplete penetrance); Expressivity is the degree/severity of expression.", "eh": "जब किसी जीनप्ररूप वाले कुछ जीवों में लक्षण बिल्कुल प्रकट न हो, तो उसे अपूर्ण पेनेट्रेंस कहते हैं।"}, {"s": "A", "qe": "In breeding clonally propagated crops like potato, sugarcane, and banana, what is the primary advantage of selecting a superior single F1 hybrid plant?", "qh": "आलू, गन्ना और केला जैसी कायिक प्रवर्धित फसलों में एक उत्कृष्ट एकल F1 संकर पौधे के चयन का मुख्य लाभ क्या है?", "oe": ["Immediate fixation of heterosis", "Elimination of viral diseases", "Reduction of chromosome count", "Induction of seed dormancy"], "oh": ["संकर ओज का तत्काल स्थिरीकरण", "विषाणु रोगों का उन्मूलन", "गुणसूत्र संख्या में कमी", "बीज सुषुप्तावस्था का प्रेरण"], "a": 0, "ee": "Clonal propagation reproduces the exact heterozygous F1 genotype mitotically without segregation, permanently fixing maximum heterosis in a single step.", "eh": "कायिक प्रवर्धन द्वारा उत्कृष्ट विषमयुग्मज F1 का बिना पृथक्करण के गुणन होता है, जिससे संकर ओज तुरंत स्थायी हो जाता है।"}, {"s": "A", "qe": "Which biometrical parameter indicates that simple phenotypic selection will be highly effective because most observed trait variation is heritable and additive?", "qh": "कौन सा जैवसांख्यिकीय संयोजन दर्शाता है कि सरल लक्षणप्ररूप चयन अत्यंत प्रभावी होगा क्योंकि अधिकांश विविधता वंशागत और योज्य है?", "oe": ["High heritability and low GAM", "High heritability and high GAM", "Low heritability and high GAM", "Low heritability and low GAM"], "oh": ["उच्च वंशागतित्व व निम्न GAM", "उच्च वंशागतित्व व उच्च GAM", "निम्न वंशागतित्व व उच्च GAM", "निम्न वंशागतित्व व निम्न GAM"], "a": 1, "ee": "High heritability coupled with high Genetic Advance as % of Mean (GAM) indicates predominance of additive gene action, responding strongly to simple selection.", "eh": "उच्च वंशागतित्व के साथ उच्च आनुवंशिक प्रगति (GAM) योज्य जीन क्रिया दर्शाती है, जहाँ सरल चयन सर्वाधिक प्रभावी होता है।"}, {"s": "A", "qe": "In the history of Indian plant breeding, 'Ganga-1' (released in 1961) holds the landmark distinction of being India's first commercial:", "qh": "भारतीय पादप प्रजनन के इतिहास में 1961 में विमोचित 'गंगा-1' को भारत की पहली व्यावसायिक किस किस्म का गौरव प्राप्त है?", "oe": ["Sorghum single-cross hybrid", "Pearl millet CMS hybrid", "Maize double-cross hybrid", "Rice three-line hybrid"], "oh": ["ज्वार एकल-संकर किस्म", "बाजरा CMS संकर किस्म", "मक्का द्वि-संकर किस्म", "धान त्रि-पंक्ति संकर किस्म"], "a": 2, "ee": "Ganga-1, Ganga-101, Ranjit, and Deccan (1961) were India's first maize hybrids; CSH-1 (1964) was first sorghum hybrid; HB-1 (1965) was first bajra hybrid.", "eh": "गंगा-1 (1961) भारत का पहला मक्का संकर था; CSH-1 (1964) पहला ज्वार संकर और HB-1 (1965) पहला बाजरा संकर था।"}, {"s": "A", "qe": "Which type of apomixis occurs when a diploid embryo develops directly from unreduced nucellar or integumentary somatic cells (common in citrus and mango)?", "qh": "नींबू और आम में पाया जाने वाला वह असंगजनन (Apomixis) कौन सा है जिसमें द्विगुणित भ्रूण सीधे बीजांडकाय या अध्यावरण की कायिक कोशिकाओं से बनता है?", "oe": ["Parthenogenesis", "Diplospory", "Apospory", "Adventive embryony"], "oh": ["अनिषेकजनन", "डिप्लोस्पोरी", "एपोस्पोरी", "अपस्थानिक भ्रूणता"], "a": 3, "ee": "Adventive embryony (nucellar polyembryony) produces genetically uniform maternal seedlings directly from nucellus/integument cells in Citrus and Mango.", "eh": "अपस्थानिक भ्रूणता (न्यूसेलर पॉलीएम्ब्रियोनी) में बीजांडकाय कोशिकाओं से सीधे मातृ-समान भ्रूण बनते हैं (नींबू, आम)।"}, {"s": "A", "qe": "In polyploidy breeding, an organism having three or more complete sets of chromosomes derived from the SAME diploid species (AAAA) is specifically termed:", "qh": "बहुगुणिता प्रजनन में एक ही द्विगुणित प्रजाति से उत्पन्न तीन या अधिक पूर्ण गुणसूत्र सेटों (AAAA) वाले जीव को विशेष रूप से क्या कहा जाता है?", "oe": ["Autopolyploid", "Allopolyploid", "Segmental polyploid", "Aneuploid"], "oh": ["स्व-बहुगुणित", "पर-बहुगुणित", "खंडीय बहुगुणित", "असुगुणित"], "a": 0, "ee": "Autopolyploids (e.g., potato 4x, banana 3x, berseem Pusa Giant 4x) multiply genomes of a single species; Allopolyploids combine distinct species' genomes (wheat, Brassica juncea).", "eh": "स्व-बहुगुणित (Autopolyploid) में एक ही प्रजाति के गुणसूत्र सेट गुणित होते हैं (आलू, केला, पूसा जायंट बरसीम)।"}, {"s": "A", "qe": "The world's first cytoplasmic male sterile hybrid in pearl millet, 'HB-1' (Tift 23A × BIL 3B), was developed in 1965 at PAU Ludhiana by:", "qh": "1965 में PAU लुधियाना में विकसित विश्व का पहला कोशिकाद्रव्यी नर बंध्य बाजरा संकर 'HB-1' (Tift 23A × BIL 3B) किसने विकसित किया था?", "oe": ["B.P. Pal", "D.S. Athwal", "T.S. Venkataraman", "N.G.P. Rao"], "oh": ["बी.पी. पाल", "डी.एस. अटवाल", "टी.एस. वेंकटरमन", "एन.जी.पी. राव"], "a": 1, "ee": "Dr. Dilbagh Singh Athwal developed HB-1 (1965) in pearl millet; Dr. T.S. Venkataraman pioneered sugarcane nobilization; Dr. N.G.P. Rao bred CSH-1 sorghum.", "eh": "डॉ. डी.एस. अटवाल ने बाजरे का पहला संकर HB-1 (1965) विकसित किया था; एन.जी.पी. राव ने CSH-1 ज्वार संकर बनाया।"}, {"s": "A", "qe": "In the Bulk Method of breeding self-pollinated crops, natural selection operates most strongly during F2 to F5 generations, making it ideal for:", "qh": "स्व-परागित फसलों की बल्क प्रजनन विधि में F2 से F5 पीढ़ियों के दौरान प्राकृतिक चयन प्रबल होता है, जिससे यह किसके लिए सर्वाधिक उपयुक्त है?", "oe": ["Hybrid vegetable seed", "Fruit tree orchards", "Small-grain cereals", "Clonal rootstocks"], "oh": ["संकर सब्जी बीज", "फल वृक्ष बागान", "लघु-दाना अनाज फसलें", "कायिक मूलवृंत"], "a": 2, "ee": "Bulk method (Nilsson-Ehle, 1908) is inexpensive and well suited to closely spaced small grains (wheat, barley, oats) where natural selection eliminates weak/winter-killed genotypes.", "eh": "बल्क विधि (नील्सन-एहले, 1908) सस्ती है और गेहूँ, जौ, जई जैसी सघन लघु-दाना अनाज फसलों हेतु सर्वाधिक उपयुक्त है।"}, {"s": "A", "qe": "Which seed moisture content (%) is generally considered the maximum safe threshold for hermetically sealed moisture-proof storage of orthodox cereal seeds?", "qh": "ऑर्थोडॉक्स अनाज बीजों के वायुरुद्ध नमी-रोधी भंडारण के लिए अधिकतम सुरक्षित बीज नमी प्रतिशत सामान्यतः कितना माना जाता है?", "oe": ["20 to 22 percent", "12 to 14 percent", "16 to 18 percent", "6 to 8 percent"], "oh": ["20 से 22 प्रतिशत", "12 से 14 प्रतिशत", "16 से 18 प्रतिशत", "6 से 8 प्रतिशत"], "a": 3, "ee": "Per Harrington's Thumb Rule, moisture-proof sealed containers require <=6–8% moisture (open ordinary storage allows ~10–12% for cereals, ~8–9% for oilseeds).", "eh": "वायुरुद्ध नमी-रोधी भंडारण हेतु अनाज बीजों में 6–8% नमी (सामान्य भंडारण में 10–12%) सुरक्षित सीमा मानी जाती है।"}, {"s": "A", "qe": "According to Harrington's Thumb Rule of seed storage longevity, every 1% decrease in seed moisture content (between 5% and 14%) approximately:", "qh": "बीज भंडारण आयु के हैरिंगटन अंगूठा नियम के अनुसार, 5% से 14% के बीच बीज नमी में प्रत्येक 1% की कमी से बीज की भंडारण आयु लगभग:", "oe": ["Doubles storage life", "Halves storage life", "Triples storage life", "Keeps life unchanged"], "oh": ["दोगुनी हो जाती है", "आधी हो जाती है", "तिगुनी हो जाती है", "अपरिवर्तित रहती है"], "a": 0, "ee": "Harrington's rules: (1) Every 1% drop in moisture (5–14%) doubles seed life; (2) Every 5°C drop in temperature (0–50°C) doubles seed life.", "eh": "हैरिंगटन नियम के अनुसार नमी में 1% कमी या तापमान में 5°C कमी होने पर बीज की भंडारण आयु लगभग दोगुनी हो जाती है।"}, {"s": "A", "qe": "Which cytogenetic stock in hexaploid bread wheat was painstakingly developed by E.R. Sears (1954) to locate genes onto specific individual chromosomes?", "qh": "षट्गुणित रोटी गेहूँ में विशिष्ट गुणसूत्रों पर जीनों का स्थान ज्ञात करने हेतु ई.आर. सीयर्स (1954) ने कौन सा कोशिकानुवंशिक स्टॉक विकसित किया था?", "oe": ["Autotriploid series", "Complete monosomic series", "Inversion tester series", "Haploid anther series"], "oh": ["स्व-त्रिगुणित श्रृंखला", "पूर्ण मोनोसोमिक श्रृंखला", "व्युत्क्रमण परीक्षक श्रृंखला", "अगुणित परागकोष श्रृंखला"], "a": 1, "ee": "E.R. Sears developed all 21 monosomics (2n−1 = 41) and nullisomics in 'Chinese Spring' wheat, enabling precise chromosome-level gene mapping.", "eh": "ई.आर. सीयर्स ने 'चाइनीज स्प्रिंग' गेहूँ में सभी 21 मोनोसोमिक (2n−1) श्रृंखला विकसित कर गुणसूत्र मानचित्रण संभव बनाया।"}, {"s": "A", "qe": "In mutation breeding of self-pollinated crops, recessive macro-mutations induced by EMS or gamma rays first express phenotypically and are selected in which generation?", "qh": "स्व-परागित फसलों के उत्परिवर्तन प्रजनन में EMS या गामा किरणों से प्रेरित अप्रभावी उत्परिवर्तन सर्वप्रथम किस पीढ़ी में प्रकट होकर चयनित किए जाते हैं?", "oe": ["M1 generation", "M4 generation", "M2 generation", "M6 generation"], "oh": ["M1 पीढ़ी", "M4 पीढ़ी", "M2 पीढ़ी", "M6 पीढ़ी"], "a": 2, "ee": "Most induced mutations are recessive (Aa in M1) and therefore remain masked in M1; segregation in M2 produces homozygous recessive mutants (aa) for selection.", "eh": "अधिकांश प्रेरित उत्परिवर्तन अप्रभावी होने के कारण M1 में छिपे रहते हैं और M2 पीढ़ी में समयुग्मज होकर प्रकट होते हैं।"}, {"s": "A", "qe": "Which international organization headquartered in Zurich establishes globally uniform rules and methods for seed sampling, purity, and germination testing?", "qh": "ज्यूरिख में मुख्यालय वाला कौन सा अंतर्राष्ट्रीय संगठन बीज नमूनाकरण, शुद्धता और अंकुरण परीक्षण हेतु विश्वव्यापी मानक नियम निर्धारित करता है?", "oe": ["IPPC", "UPOV", "CGIAR", "ISTA"], "oh": ["IPPC", "UPOV", "CGIAR", "ISTA"], "a": 3, "ee": "International Seed Testing Association (ISTA, founded 1924) sets international seed testing rules; UPOV handles plant variety protection; IPPC handles phytosanitary standards.", "eh": "अंतर्राष्ट्रीय बीज परीक्षण संघ (ISTA) बीज नमूनाकरण, शुद्धता और अंकुरण परीक्षण के वैश्विक मानक निर्धारित करता है।"}, {"s": "A", "qe": "In the genetic improvement of sugarcane at SBI Coimbatore, crossing noble cane (Saccharum officinarum) with wild hardy cane (Saccharum spontaneum) followed by backcrossing to noble cane is called:", "qh": "SBI कोयंबटूर में नोबल गन्ने (S. officinarum) का जंगली गन्ने (S. spontaneum) से संकरण कर पुनः नोबल गन्ने से प्रतीप संकरण करने की प्रक्रिया क्या कहलाती है?", "oe": ["Nobilization of cane", "Vernalization of cane", "Ratooning of cane", "Polyploidization of cane"], "oh": ["गन्ने का नोबिलाइजेशन", "गन्ने का वसंतीकरण", "गन्ने की पेड़ी खेती", "गन्ने का बहुगुणीकरण"], "a": 0, "ee": "Nobilization (pioneered by Barber & Venkataraman) transferred disease/stress hardiness from S. spontaneum into high-sugar S. officinarum (producing Co 205, Co 419).", "eh": "नोबिलाइजेशन (बार्बर व वेंकटरमन) द्वारा जंगली गन्ने से कठोरता व रोग प्रतिरोधकता को उच्च शर्करा वाले नोबल गन्ने में लाया गया।"}, {"s": "A", "qe": "When two parental inbred lines are crossed to produce an F1 hybrid (A × B), and that F1 is subsequently crossed with an open-pollinated variety or a third inbred (C), the resulting hybrid is:", "qh": "जब दो अंतःप्रजात पंक्तियों के F1 संकर (A × B) का संकरण तीसरी अंतःप्रजात पंक्ति (C) से किया जाता है, तो प्राप्त संकर क्या कहलाता है?", "oe": ["Double-cross hybrid", "Three-way cross hybrid", "Single-cross hybrid", "Top-cross hybrid"], "oh": ["द्वि-संकर किस्म", "त्रि-मार्गी संकर", "एकल-संकर किस्म", "टॉप-क्रॉस संकर"], "a": 1, "ee": "(A × B) × C = Three-way cross hybrid; (A × B) × (C × D) = Double cross; A × OPV = Top cross; A × B = Single cross.", "eh": "(A × B) × C को त्रि-मार्गी संकर (Three-way cross) कहते हैं, जबकि (A × B) × (C × D) द्वि-संकर कहलाता है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 47 · Subject Test 2 — Ag Economics Part B (Ag Marketing, MSP/CACP, Finance/NABARD/PMFBY, WTO & Extension) | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 47 · Subject Test 2 — Ag Economics Part B (Ag Marketing, MSP/CACP, Finance/NABARD/PMFBY, WTO & Extension)", "nA": 30, "nB": 0, "dur": 1800, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "In agricultural marketing efficiency analysis, Shepherd's Index of Marketing Efficiency (ME) is defined as the ratio of:", "qh": "कृषि विपणन दक्षता विश्लेषण में शेफर्ड के विपणन दक्षता सूचकांक (ME) को किस अनुपात के रूप में परिभाषित किया जाता है?", "oe": ["Consumer price to marketing cost", "Farmer price to consumer price", "Marketing margin to farm cost", "Wholesale price to retail price"], "oh": ["उपभोक्ता मूल्य बटा विपणन लागत", "किसान मूल्य बटा उपभोक्ता मूल्य", "विपणन मार्जिन बटा फार्म लागत", "थोक मूल्य बटा खुदरा मूल्य"], "a": 0, "ee": "Shepherd's formula: ME = (V / I) − 1 (or V / I), where V = value of goods sold (consumer price) and I = total marketing cost; Acharya's formula = FP / (MC + MM).", "eh": "शेफर्ड सूत्र में उपभोक्ता मूल्य (V) और कुल विपणन लागत (I) का अनुपात लिया जाता है, जबकि आचार्य सूत्र में FP / (MC + MM) होता है।"}, {"s": "A", "qe": "When a farmer sells freshly harvested paddy immediately after harvest in the village to repay urgent debt at depressed prices—and later buys grain for consumption—this is:", "qh": "जब कोई किसान तत्काल ऋण चुकाने हेतु कटाई के तुरंत बाद गांव में कम कीमत पर धान बेचता है और बाद में उपभोग हेतु अनाज खरीदता है, तो यह क्या कहलाता है?", "oe": ["Marketable surplus", "Distress sale", "Forward trading", "Hedging sale"], "oh": ["विपणन योग्य अधिशेष", "मजबूरी बिक्री (डिस्ट्रेस सेल)", "अग्रिम व्यापार", "हेजिंग बिक्री"], "a": 1, "ee": "Distress sale occurs when marketed surplus exceeds marketable surplus (MS < Marketed) due to urgent cash needs and lack of storage/credit.", "eh": "मजबूरी बिक्री (Distress sale) तब होती है जब नकदी संकट के कारण विपणित अधिशेष, विपणन योग्य अधिशेष से अधिक हो जाता है।"}, {"s": "A", "qe": "Which apex statutory body recommends Minimum Support Prices (MSP) for 22 mandated agricultural crops (plus Fair and Remunerative Price for sugarcane) to the Government of India?", "qh": "भारत सरकार को 22 अनिवार्य कृषि फसलों हेतु न्यूनतम समर्थन मूल्य (MSP) और गन्ने हेतु उचित एवं लाभकारी मूल्य (FRP) की सिफारिश कौन सी संस्था करती है?", "oe": ["NAFED", "FCI", "CACP", "APEDA"], "oh": ["नेफेड (NAFED)", "भारतीय खाद्य निगम (FCI)", "कृषि लागत और मूल्य आयोग (CACP)", "एपीडा (APEDA)"], "a": 2, "ee": "Commission for Agricultural Costs and Prices (CACP, originally Agricultural Prices Commission 1965, renamed 1985) recommends MSPs; CCEA takes the final decision.", "eh": "कृषि लागत और मूल्य आयोग (CACP, पूर्व नाम APC 1965) MSP की सिफारिश करता है और आर्थिक मामलों की मंत्रिमंडलीय समिति अंतिम मंजूरी देती है।"}, {"s": "A", "qe": "The AGMARK quality certification mark for graded agricultural and allied food commodities in India is legally enforced under which Act administered by DMI?", "qh": "भारत में श्रेणीबद्ध कृषि एवं संबद्ध खाद्य वस्तुओं के लिए 'एगमार्क' (AGMARK) गुणवत्ता प्रमाणन चिह्न DMI द्वारा किस अधिनियम के अंतर्गत लागू किया जाता है?", "oe": ["Food Safety Act, 2006", "Warehousing Act, 2007", "Essential Commodities Act, 1955", "Agricultural Produce Act, 1937"], "oh": ["खाद्य सुरक्षा अधिनियम, 2006", "भंडारण अधिनियम, 2007", "आवश्यक वस्तु अधिनियम, 1955", "कृषि उपज (ग्रेडिंग) अधिनियम, 1937"], "a": 3, "ee": "AGMARK is administered by the Directorate of Marketing and Inspection (DMI, HQ Faridabad; Central AGMARK Lab at Nagpur) under the Agricultural Produce (Grading and Marking) Act, 1937.", "eh": "एगमार्क का संचालन विपणन और निरीक्षण निदेशालय (DMI) द्वारा कृषि उपज (श्रेणीकरण और चिह्नांकन) अधिनियम, 1937 के तहत किया जाता है।"}, {"s": "A", "qe": "Which pan-India electronic trading portal launched in April 2016 networks existing APMC mandis to create a unified national market with transparent online bidding?", "qh": "अप्रैल 2016 में प्रारंभ किया गया कौन सा अखिल भारतीय इलेक्ट्रॉनिक व्यापार पोर्टल पारदर्शी ऑनलाइन बोली हेतु मौजूदा APMC मंडियों को जोड़ता है?", "oe": ["e-NAM", "AGMARKNET", "mKisan", "ENWR"], "oh": ["ई-नाम (e-NAM)", "एगमार्कनेट", "एम-किसान", "ई-एनडब्ल्यूआर"], "a": 0, "ee": "Electronic National Agriculture Market (e-NAM), implemented by SFAC (Small Farmers' Agribusiness Consortium), integrates APMC mandis for transparent e-auctioning.", "eh": "राष्ट्रीय कृषि बाजार (e-NAM), SFAC द्वारा संचालित एक ऑनलाइन ट्रेडिंग पोर्टल है जो APMC मंडियों को एकीकृत करता है।"}, {"s": "A", "qe": "In agricultural futures markets, a farmer or grain processor who takes an opposite position in the futures market to protect against adverse price swings in the physical spot market is performing:", "qh": "कृषि वायदा बाजार में जब कोई किसान या अनाज प्रसंस्करणकर्ता हाजिर बाजार के मूल्य उतार-चढ़ाव के जोखिम से बचने हेतु वायदा बाजार में विपरीत सौदा करता है, तो इसे क्या कहते हैं?", "oe": ["Speculation", "Hedging", "Arbitrage", "Hoarding"], "oh": ["सट्टेबाजी", "हेजिंग (जोखिम बचाव)", "आर्बिट्राज", "जमाखोरी"], "a": 1, "ee": "Hedging shifts price risk from physical commodity holders to speculators by holding equal and opposite positions in spot and futures markets.", "eh": "हेजिंग में हाजिर और वायदा बाजार में विपरीत स्थिति लेकर मूल्य उतार-चढ़ाव के जोखिम से सुरक्षा प्राप्त की जाती है।"}, {"s": "A", "qe": "NABARD (National Bank for Agriculture and Rural Development) was established on 12 July 1982 based on the recommendations of which landmark committee?", "qh": "राष्ट्रीय कृषि और ग्रामीण विकास बैंक (नाबार्ड) की स्थापना 12 जुलाई 1982 को किस प्रमुख समिति की सिफारिशों के आधार पर की गई थी?", "oe": ["Narasimham Committee", "All India Credit Committee", "B. Sivaraman Committee", "Ashok Dalwai Committee"], "oh": ["नरसिम्हम समिति", "अखिल भारतीय ऋण समिति", "बी. शिवरामन समिति", "अशोक दलवई समिति"], "a": 2, "ee": "NABARD was created on 12 July 1982 via the NABARD Act 1981 on the recommendation of the CRAFICARD committee chaired by B. Sivaraman.", "eh": "नाबार्ड की स्थापना 12 जुलाई 1982 को बी. शिवरामन की अध्यक्षता वाली CRAFICARD समिति की सिफारिश पर हुई थी।"}, {"s": "A", "qe": "In institutional agricultural credit appraisal, the '3 Rs of Credit' evaluated by banks to judge loan viability consist of:", "qh": "संस्थागत कृषि ऋण मूल्यांकन में, ऋण की व्यवहार्यता जांचने हेतु बैंकों द्वारा परखे जाने वाले 'ऋण के 3 R' (3 Rs of Credit) क्या हैं?", "oe": ["Rate, Reserve, Recovery", "Resources, Rent, Reliability", "Revenue, Rebate, Refinance", "Returns, Repayment, Risk-bearing"], "oh": ["दर, आरक्षित निधि, वसूली", "संसाधन, किराया, विश्वसनीयता", "राजस्व, छूट, पुनर्वित्त", "प्रतिफल, पुनर्भुगतान, जोखिम-वहन"], "a": 3, "ee": "The 3 Rs of Credit are Returns from the investment, Repayment capacity, and Risk-bearing ability; the 3 Cs (or 5 Cs) are Character, Capacity, Capital (+ Condition, Collateral).", "eh": "ऋण के 3 R हैं: निवेश से प्रतिफल (Returns), पुनर्भुगतान क्षमता (Repayment capacity) और जोखिम-वहन क्षमता (Risk-bearing ability)।"}, {"s": "A", "qe": "Under the Pradhan Mantri Fasal Bima Yojana (PMFBY), what are the uniform maximum actuarial premium rates payable by farmers for Kharif, Rabi, and Commercial/Horticultural crops respectively?", "qh": "प्रधानमंत्री फसल बीमा योजना (PMFBY) के अंतर्गत किसानों द्वारा खरीफ, रबी और वाणिज्यिक/बागवानी फसलों के लिए देय अधिकतम प्रीमियम दरें क्रमशः क्या हैं?", "oe": ["2.0%, 1.5% and 5.0%", "1.5%, 2.0% and 5.0%", "2.5%, 1.5% and 4.0%", "2.0%, 2.0% and 5.0%"], "oh": ["2.0%, 1.5% और 5.0%", "1.5%, 2.0% और 5.0%", "2.5%, 1.5% और 4.0%", "2.0%, 2.0% और 5.0%"], "a": 0, "ee": "Under PMFBY (launched 2016), farmer premium is capped at 2% for Kharif, 1.5% for Rabi, and 5% for annual commercial/horticultural crops; the balance is subsidized by Centre & States.", "eh": "PMFBY में किसान प्रीमियम खरीफ के लिए 2%, रबी के लिए 1.5% और वाणिज्यिक/बागवानी फसलों के लिए 5% निर्धारित है।"}, {"s": "A", "qe": "The Kisan Credit Card (KCC) scheme was introduced in 1998 on the recommendations of which committee to provide timely revolving short-term crop credit?", "qh": "किसानों को समय पर अल्पकालीन फसल ऋण उपलब्ध कराने हेतु 1998 में किसान क्रेडिट कार्ड (KCC) योजना किस समिति की सिफारिश पर शुरू की गई थी?", "oe": ["M.S. Swaminathan Committee", "R.V. Gupta Committee", "Vyas Committee", "Kelkar Committee"], "oh": ["एम.एस. स्वामीनाथन समिति", "आर.वी. गुप्ता समिति", "व्यास समिति", "केलकर समिति"], "a": 1, "ee": "KCC was launched in August 1998 by NABARD/RBI based on the R.V. Gupta Committee report; later extended to animal husbandry and fisheries.", "eh": "किसान क्रेडिट कार्ड (KCC) योजना अगस्त 1998 में आर.वी. गुप्ता समिति की सिफारिश पर शुरू की गई थी।"}, {"s": "A", "qe": "In the WTO Agreement on Agriculture (AoA), which subsidy category covers trade-distorting price support (like MSP procurement and input subsidies) subject to reduction commitments (AMS)?", "qh": "विश्व व्यापार संगठन के कृषि समझौते (AoA) में कौन सी सब्सिडी श्रेणी व्यापार-विकृत करने वाले मूल्य समर्थन और आगत सब्सिडी (AMS) को शामिल करती है?", "oe": ["Green Box subsidies", "Blue Box subsidies", "Amber Box subsidies", "Red Box subsidies"], "oh": ["ग्रीन बॉक्स सब्सिडी", "ब्लू बॉक्स सब्सिडी", "एम्बर बॉक्स सब्सिडी", "रेड बॉक्स सब्सिडी"], "a": 2, "ee": "Amber Box covers trade-distorting domestic support (capped at 10% de minimis for developing nations); Green Box covers non-distorting R&D/extension; Blue Box covers production-limiting payments.", "eh": "एम्बर बॉक्स व्यापार-विकृत करने वाली सब्सिडी (MSP, खाद सब्सिडी) को, ग्रीन बॉक्स अनुसंधान/विस्तार को और ब्लू बॉक्स उत्पादन-सीमित भुगतानों को दर्शाता है।"}, {"s": "A", "qe": "Which Regional Rural Bank (RRB) structural reform feature—established following the Narasimham Working Group in 1975—defines the shareholding ratio among Central Govt, State Govt, and Sponsor Bank?", "qh": "1975 में नरसिम्हम कार्य समूह की सिफारिश पर स्थापित क्षेत्रीय ग्रामीण बैंकों (RRBs) में केंद्र सरकार, राज्य सरकार और प्रायोजक बैंक की हिस्सेदारी का अनुपात क्या है?", "oe": ["50 : 25 : 25", "60 : 20 : 20", "40 : 20 : 40", "50 : 15 : 35"], "oh": ["50 : 25 : 25", "60 : 20 : 20", "40 : 20 : 40", "50 : 15 : 35"], "a": 3, "ee": "RRB equity capital is shared in the ratio 50% Central Government : 15% State Government : 35% Sponsor Commercial Bank (first RRB: Prathama Bank, Moradabad, 2 Oct 1975).", "eh": "क्षेत्रीय ग्रामीण बैंकों में पूंजी अनुपात 50% केंद्र सरकार : 15% राज्य सरकार : 35% प्रायोजक बैंक है।"}, {"s": "A", "qe": "In cooperative credit architecture in India, which three-tier federal structure handles SHORT-TERM and MEDIUM-TERM agricultural credit from state down to village level?", "qh": "भारत की सहकारी ऋण संरचना में राज्य से गांव स्तर तक अल्पकालीन और मध्यकालीन कृषि ऋण कौन सी त्रि-स्तरीय प्रणाली संचालित करती है?", "oe": ["SCB – DCCB – PACS", "SCARDB – PCARDB – PACS", "NABARD – RRB – SHG", "RBI – SBI – LDB"], "oh": ["SCB – DCCB – PACS", "SCARDB – PCARDB – PACS", "NABARD – RRB – SHG", "RBI – SBI – LDB"], "a": 0, "ee": "Short/medium-term cooperative credit is 3-tier: State Cooperative Bank (SCB) -> District Central Cooperative Bank (DCCB) -> Primary Agricultural Credit Society (PACS); long-term is 2-tier (SCARDB–PCARDB).", "eh": "अल्प/मध्यकालीन सहकारी ऋण त्रि-स्तरीय (SCB – DCCB – PACS) है, जबकि दीर्घकालीन ऋण द्वि-स्तरीय (SCARDB – PCARDB) होता है।"}, {"s": "A", "qe": "In agricultural extension education, the five-stage Innovation-Decision Process proposed by Everett M. Rogers (1983) follows which exact chronological sequence?", "qh": "कृषि विस्तार शिक्षा में एवरेट एम. रोजर्स (1983) द्वारा प्रस्तावित पांच-चरणीय नवाचार-निर्णय प्रक्रिया का सही कालानुक्रमिक क्रम क्या है?", "oe": ["Awareness–Interest–Trial–Evaluation–Adoption", "Knowledge–Persuasion–Decision–Implementation–Confirmation", "Attention–Interest–Desire–Conviction–Action", "Perception–Motivation–Testing–Adoption–Diffusion"], "oh": ["जागरूकता–रुचि–परीक्षण–मूल्यांकन–अंगीकरण", "ज्ञान–अनुनय–निर्णय–क्रियान्वयन–पुष्टिकरण", "ध्यान–रुचि–इच्छा–विश्वास–क्रिया", "धारणा–प्रेरणा–परीक्षण–अंगीकरण–प्रसार"], "a": 1, "ee": "Rogers' 1983 Innovation-Decision Process: Knowledge -> Persuasion -> Decision -> Implementation -> Confirmation; AIETA is the earlier 1955 adoption model; AIDCAS is Wilson & Gallup's teaching steps.", "eh": "रोजर्स (1983) की नवाचार-निर्णय प्रक्रिया: ज्ञान -> अनुनय -> निर्णय -> क्रियान्वयन -> पुष्टिकरण; जबकि AIETA पुराना अंगीकरण मॉडल है।"}, {"s": "A", "qe": "According to Everett Rogers' normal bell-curve distribution of adopter categories, which two categories together constitute 68% of the farming community (one standard deviation around the mean)?", "qh": "एवरेट रोजर्स के सामान्य घंटी-वक्र अंगीकरण वर्गीकरण के अनुसार, कौन सी दो श्रेणियां मिलकर कृषक समुदाय का 68% (माध्य के एक मानक विचलन भीतर) बनाती हैं?", "oe": ["Innovators and Early Adopters", "Early Adopters and Early Majority", "Early Majority and Late Majority", "Late Majority and Laggards"], "oh": ["नवप्रवर्तक और प्रारंभिक अंगीकर्ता", "प्रारंभिक अंगीकर्ता और प्रारंभिक बहुमत", "प्रारंभिक बहुमत और विलंबित बहुमत", "विलंबित बहुमत और पिछड़े"], "a": 2, "ee": "Rogers adopter shares: Innovators (2.5%), Early Adopters (13.5%), Early Majority (34%), Late Majority (34%), Laggards (16%). Early + Late Majority = 68%.", "eh": "रोजर्स श्रेणियां: नवप्रवर्तक (2.5%), प्रारंभिक अंगीकर्ता (13.5%), प्रारंभिक बहुमत (34%), विलंबित बहुमत (34%) और पिछड़े (16%); दोनों बहुमत = 68%।"}, {"s": "A", "qe": "Which extension teaching method is specifically designed to show farmers 'HOW' to perform a new manual skill step-by-step (such as grafting or calibrating a sprayer) in a short group session?", "qh": "कौन सी विस्तार शिक्षण विधि किसानों को एक छोटे समूह सत्र में किसी नए कौशल (जैसे कलम बांधना या स्प्रेयर कैलिब्रेशन) को 'कैसे करें' चरणबद्ध ढंग से सिखाती है?", "oe": ["Result demonstration", "Farm and home visit", "Frontline demonstration", "Method demonstration"], "oh": ["परिणाम प्रदर्शन", "फार्म एवं गृह भ्रमण", "अग्रिम पंक्ति प्रदर्शन", "विधि प्रदर्शन"], "a": 3, "ee": "Method demonstration teaches 'how to do' a skill (learning by doing; introduced by Seaman Knapp); Result demonstration proves 'worth/value' of an improved practice over a full crop season.", "eh": "विधि प्रदर्शन (Method demonstration) किसी कौशल को 'कैसे करें' सिखाता है, जबकि परिणाम प्रदर्शन पूरी फसल अवधि में श्रेष्ठता सिद्ध करता है।"}, {"s": "A", "qe": "In Edgar Dale's 'Cone of Experience' used to select audio-visual extension aids, which learning activity sits at the VERY BASE providing maximum concrete retention?", "qh": "श्रव्य-दृश्य विस्तार साधनों के चयन हेतु एडगर डेल के 'अनुभव शंकु' (Cone of Experience) में सबसे निचले आधार पर सर्वाधिक ठोस अधिगम गतिविधि कौन सी है?", "oe": ["Direct purposeful experiences", "Contrived experiences", "Dramatized experiences", "Demonstrations and exhibits"], "oh": ["प्रत्यक्ष उद्देश्यपूर्ण अनुभव", "कृत्रिम अनुभव", "नाटकीय अनुभव", "प्रदर्शन और प्रदर्शनी"], "a": 0, "ee": "Direct purposeful experiences (doing the real task oneself) sit at the base of Dale's Cone (highest retention), whereas verbal symbols sit at the apex (most abstract).", "eh": "डेल के अनुभव शंकु के आधार पर प्रत्यक्ष उद्देश्यपूर्ण अनुभव (स्वयं कार्य करना) होता है, जबकि शीर्ष पर मौखिक प्रतीक होते हैं।"}, {"s": "A", "qe": "The Training and Visit (T&V) System of agricultural extension—introducing fortnightly training of Village Extension Workers and Contact Farmers—was developed by:", "qh": "कृषि विस्तार की प्रशिक्षण एवं भ्रमण (T&V) प्रणाली—जिसमें ग्राम विस्तार कार्यकर्ताओं का पाक्षिक प्रशिक्षण और संपर्क किसान शामिल थे—किसके द्वारा विकसित की गई थी?", "oe": ["Albert Mayer", "Daniel Benor", "Spencer Hatch", "F.L. Brayne"], "oh": ["अल्बर्ट मेयर", "डेनियल बेनोर", "स्पेंसर हैच", "एफ.एल. ब्रेन"], "a": 1, "ee": "T&V System was formulated by Daniel Benor (World Bank, 1974; piloted in Rajasthan Canal & Chambal command areas); Albert Mayer led Etawah Pilot Project (1948).", "eh": "T&V प्रणाली डेनियल बेनोर (1974) द्वारा विकसित की गई; अल्बर्ट मेयर ने इटावा पायलट प्रोजेक्ट और स्पेंसर हैच ने मार्थंडम प्रोजेक्ट चलाया।"}, {"s": "A", "qe": "India's very first Krishi Vigyan Kendra (KVK), established in 1974 under the administrative control of TNAU following the Mohan Singh Mehta Committee report, was located at:", "qh": "मोहन सिंह मेहता समिति की रिपोर्ट के आधार पर 1974 में TNAU के प्रशासनिक नियंत्रण में भारत का पहला कृषि विज्ञान केंद्र (KVK) कहाँ स्थापित किया गया था?", "oe": ["Ludhiana", "Pantnagar", "Puducherry", "Hyderabad"], "oh": ["लुधियाना", "पंतनगर", "पुदुच्चेरी", "हैदराबाद"], "a": 2, "ee": "The first KVK was established in 1974 at Puducherry (Pondicherry) under TNAU Coimbatore based on the Mohan Singh Mehta Committee (1974).", "eh": "भारत का प्रथम कृषि विज्ञान केंद्र (KVK) 1974 में मोहन सिंह मेहता समिति की सिफारिश पर पुदुच्चेरी में स्थापित हुआ था।"}, {"s": "A", "qe": "Which decentralized, district-level autonomous registered society—operating under the National Mission on Agricultural Extension and Technology (NMAET)—coordinates public-private extension at district level?", "qh": "राष्ट्रीय कृषि विस्तार एवं प्रौद्योगिकी मिशन (NMAET) के अंतर्गत कौन सी जिला-स्तरीय स्वायत्त पंजीकृत संस्था जिला स्तर पर सार्वजनिक-निजी विस्तार का समन्वय करती है?", "oe": ["IVLP", "TAR-IVLP", "NATP", "ATMA"], "oh": ["आईवीएलपी (IVLP)", "टीएआर-आईवीएलपी", "एनएटीपी (NATP)", "आत्मा (ATMA)"], "a": 3, "ee": "Agricultural Technology Management Agency (ATMA) is a registered society at district level integrating line departments, KVKs, NGOs, and Farmer Interest Groups (FIGs).", "eh": "कृषि प्रौद्योगिकी प्रबंधन अभिकरण (ATMA) जिला-स्तरीय पंजीकृत समिति है जो विभिन्न विभागों, KVK और कृषक समूहों का समन्वय करती है।"}, {"s": "A", "qe": "In Berlo's SMCR model of communication used in extension psychology, the four core elements governing message fidelity are:", "qh": "विस्तार मनोविज्ञान में प्रयुक्त बर्लो के SMCR संचार मॉडल के चार मूल तत्व कौन से हैं जो संदेश की विश्वसनीयता को नियंत्रित करते हैं?", "oe": ["Source, Message, Channel, Receiver", "Sender, Medium, Code, Response", "Stimulus, Motive, Context, Reaction", "Speaker, Method, Content, Result"], "oh": ["स्रोत, संदेश, माध्यम (चैनल), ग्राही", "प्रेषक, माध्यम, कोड, प्रतिक्रिया", "उद्दीपक, अभिप्रेरणा, संदर्भ, प्रतिक्रिया", "वक्ता, विधि, विषयवस्तु, परिणाम"], "a": 0, "ee": "Berlo's SMCR model (1960) comprises Source, Message, Channel, and Receiver; Leagans' model adds Treatment of message and Audience Response (CMCTAR).", "eh": "बर्लो के SMCR मॉडल (1960) के चार तत्व स्रोत (Source), संदेश (Message), चैनल (Channel) और ग्राही (Receiver) हैं।"}, {"s": "A", "qe": "Which pre-independence rural reconstruction project was launched in 1921 by Rabindranath Tagore with Leonard Elmhirst in Bengal, emphasizing self-help, craft, and village welfare?", "qh": "1921 में बंगाल में रवींद्रनाथ टैगोर और लियोनार्ड एल्महर्स्ट द्वारा स्वावलंबन, हस्तशिल्प और ग्राम कल्याण पर आधारित कौन सी स्वतंत्रता-पूर्व परियोजना शुरू की गई थी?", "oe": ["Gurgaon Experiment", "Sriniketan Project", "Marthandam Project", "Sevagram Project"], "oh": ["गुड़गांव प्रयोग", "श्रीनिकेतन परियोजना", "मार्थंडम परियोजना", "सेवाग्राम परियोजना"], "a": 1, "ee": "Sriniketan (1921) by Rabindranath Tagore & L. Elmhirst; Gurgaon (1920) by F.L. Brayne; Marthandam (1921/1928) by Spencer Hatch; Sevagram (1920/1936) by Mahatma Gandhi.", "eh": "श्रीनिकेतन (1921) रवींद्रनाथ टैगोर, गुड़गांव एफ.एल. ब्रेन, मार्थंडम स्पेंसर हैच और सेवाग्राम महात्मा गांधी द्वारा शुरू किया गया था।"}, {"s": "A", "qe": "Which PRA (Participatory Rural Appraisal) tool is constructed collaboratively with villagers to understand historical shifts in rainfall, cropping patterns, and local crises over decades?", "qh": "दशकों में वर्षा, फसल प्रणाली और स्थानीय संकटों में ऐतिहासिक बदलावों को समझने हेतु ग्रामीणों के साथ मिलकर कौन सा PRA उपकरण बनाया जाता है?", "oe": ["Transect walk", "Venn diagram", "Time line", "Seasonal calendar"], "oh": ["ट्रांसेक्ट वॉक", "वेन आरेख", "टाइम लाइन (कालक्रम)", "मौसमी कैलेंडर"], "a": 2, "ee": "Time line captures historical chronology of village events; Seasonal calendar maps monthly crop/labour/rainfall cycles; Venn (chapati) diagram maps institutional relationships.", "eh": "टाइम लाइन गांव की ऐतिहासिक घटनाओं का क्रम दर्शाती है; मौसमी कैलेंडर मासिक चक्र और वेन आरेख संस्थागत संबंध दिखाता है।"}, {"s": "A", "qe": "In the Community Development Programme (CDP) launched on 2 October 1952, the multi-purpose village-level grassroots functionary appointed as the bridge to farmers was called:", "qh": "2 अक्टूबर 1952 को शुरू किए गए सामुदायिक विकास कार्यक्रम (CDP) में किसानों से जुड़ने वाले बहुउद्देशीय ग्राम-स्तरीय कार्यकर्ता को क्या कहा जाता था?", "oe": ["Block Development Officer", "Assistant Agriculture Officer", "Subject Matter Specialist", "Village Level Worker"], "oh": ["खंड विकास अधिकारी", "सहायक कृषि अधिकारी", "विषय वस्तु विशेषज्ञ", "ग्राम सेवक (VLW)"], "a": 3, "ee": "Village Level Worker (VLW / Gram Sevak) was the grassroots multi-purpose agent under CDP (1952) and National Extension Service (NES, 1953).", "eh": "सामुदायिक विकास कार्यक्रम (1952) में ग्राम सेवक (VLW) किसानों के साथ सीधे कार्य करने वाला बहुउद्देशीय कार्यकर्ता था।"}, {"s": "A", "qe": "Which ICAR frontline extension programme launched in 1979 on ICAR's Golden Jubilee transferred proven agricultural technologies directly from research labs to small and marginal farmers?", "qh": "1979 में ICAR की स्वर्ण जयंती पर शुरू किए गए किस अग्रिम पंक्ति विस्तार कार्यक्रम ने शोध प्रयोगशालाओं की सिद्ध तकनीकों को सीधे लघु व सीमांत किसानों तक पहुँचाया?", "oe": ["Lab to Land Programme", "National Demonstration", "Operational Research Project", "Farmer FIRST Programme"], "oh": ["लैब टू लैंड कार्यक्रम", "राष्ट्रीय प्रदर्शन", "संचालन अनुसंधान परियोजना", "फार्मर फर्स्ट कार्यक्रम"], "a": 0, "ee": "Lab to Land Programme (LLP, 1979) targeted 50,000 small/marginal farm families on ICAR's Golden Jubilee; National Demonstration started in 1964–65; ORP in 1974–75.", "eh": "लैब टू लैंड कार्यक्रम (1979) ICAR की स्वर्ण जयंती पर लघु व सीमांत किसानों हेतु शुरू किया गया था।"}, {"s": "A", "qe": "In rural sociology, a person who is NOT necessarily a formal elected official but informally influences other farmers' attitudes and adoption of new seeds is known as:", "qh": "ग्रामीण समाजशास्त्र में वह व्यक्ति जो औपचारिक निर्वाचित पदाधिकारी न होते हुए भी अन्य किसानों के दृष्टिकोण और नए बीजों के अंगीकरण को अनौपचारिक रूप से प्रभावित करता है, क्या कहलाता है?", "oe": ["Autocratic leader", "Opinion leader", "Institutional leader", "Bureaucratic leader"], "oh": ["निरंकुश नेता", "ओपिनियन लीडर", "संस्थागत नेता", "नौकरशाही नेता"], "a": 1, "ee": "Opinion leaders (key communicators) possess high homophily, credibility, and technical competence among peers and are identified using sociometry.", "eh": "ओपिनियन लीडर (मत निर्माता) साथियों में उच्च विश्वसनीयता रखते हैं और समाजमिति (Sociometry) द्वारा पहचाने जाते हैं।"}, {"s": "A", "qe": "Which agricultural export promotion authority under the Ministry of Commerce and Industry handles registration, quality standards, and exports of fresh fruits, vegetables, and Basmati rice?", "qh": "वाणिज्य और उद्योग मंत्रालय के अंतर्गत कौन सा कृषि निर्यात संवर्धन प्राधिकरण ताजे फल, सब्जियों और बासमती चावल के निर्यात व गुणवत्ता मानकों का संचालन करता है?", "oe": ["MPEDA", "TRIFED", "APEDA", "NAFED"], "oh": ["एमपीडा (MPEDA)", "ट्राइफेड (TRIFED)", "एपीडा (APEDA)", "नेफेड (NAFED)"], "a": 2, "ee": "APEDA (Agricultural and Processed Food Products Export Development Authority, est. 1986) promotes scheduled agro-exports; MPEDA handles marine products; TRIFED handles tribal produce.", "eh": "एपीडा (1986) कृषि व प्रसंस्कृत खाद्य उत्पादों के निर्यात को बढ़ावा देता है, जबकि एमपीडा समुद्री उत्पादों हेतु है।"}, {"s": "A", "qe": "Which type of agricultural market operates ONLY on specific days of the week in rural areas (e.g., Haats and Shandies), serving mainly direct producer-to-consumer retail trade?", "qh": "ग्रामीण क्षेत्रों में सप्ताह के केवल निश्चित दिनों में लगने वाले बाजार (जैसे हाट व पैठ), जो मुख्यतः प्रत्यक्ष उत्पादक-से-उपभोक्ता खुदरा व्यापार करते हैं, क्या कहलाते हैं?", "oe": ["Terminal markets", "Seaboard markets", "Secular markets", "Periodic markets"], "oh": ["टर्मिनल बाजार", "तटीय बाजार", "दीर्घकालीन बाजार", "आवधिक (पीरियोडिक) बाजार"], "a": 3, "ee": "Periodic markets (Haats/Shandies) convene once or twice a week in rural hubs; Terminal markets assemble produce for final consumption or export in metropolitan centres.", "eh": "हाट व पैठ आवधिक (Periodic) बाजार हैं जो सप्ताह में एक या दो दिन लगते हैं, जबकि टर्मिनल बाजार बड़े महानगरों में होते हैं।"}, {"s": "A", "qe": "In agricultural price policy, the Price Stabilization Fund (PSF) operated by the Government of India primarily intervenes to curb extreme retail price volatility in:", "qh": "कृषि मूल्य नीति में भारत सरकार द्वारा संचालित मूल्य स्थिरीकरण कोष (PSF) मुख्यतः किन वस्तुओं के खुदरा मूल्यों में अत्यधिक उतार-चढ़ाव को रोकने हेतु हस्तक्षेप करता है?", "oe": ["Pulses and key vegetables", "Major cereal foodgrains", "Natural fibre cash crops", "Plantation industrial crops"], "oh": ["दलहन और प्रमुख सब्जियां", "प्रमुख अनाज खाद्यान्न", "प्रमुख रेशेदार नकदी फसलें", "रोपण औद्योगिक फसलें"], "a": 0, "ee": "PSF (est. 2014–15, now under Dept of Consumer Affairs) builds strategic buffer stocks of pulses, onion, potato, and tomato to moderate price spikes.", "eh": "मूल्य स्थिरीकरण कोष (PSF) दालों, प्याज, आलू और टमाटर का बफर स्टॉक बनाकर खुदरा मूल्य उछाल को नियंत्रित करता है।"}, {"s": "A", "qe": "In the Diffusion of Innovations, which attribute of an agricultural technology measures how easily a farmer can test it on a small plot before committing the entire farm?", "qh": "नवाचार के प्रसार में किसी कृषि तकनीक का कौन सा गुण यह दर्शाता है कि किसान पूरे खेत पर अपनाने से पहले उसे छोटे भूखंड पर कितनी आसानी से परख सकता है?", "oe": ["Compatibility", "Trialability", "Observability", "Relative advantage"], "oh": ["अनुकूलता (कॉम्पैटिबिलिटी)", "परीक्षणीयता (ट्रायलेबिलिटी)", "अवलोकनीयता (ऑब्जर्वेबिलिटी)", "सापेक्ष लाभ"], "a": 1, "ee": "Rogers' 5 perceived attributes: Relative advantage, Compatibility, Complexity (negatively related), Trialability (small-scale testing), and Observability (visible results).", "eh": "रोजर्स के 5 गुण: सापेक्ष लाभ, अनुकूलता, जटिलता (ऋणात्मक), परीक्षणीयता (छोटे स्तर पर जांच) और अवलोकनीयता।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

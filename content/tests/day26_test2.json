@@ -1,0 +1,431 @@
+{
+  "slug": "day26_test2",
+  "title": "Day 26 · Test 26B: N52 International Trade, WTO & Agri-Policy Basics",
+  "day": 26,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N52",
+  "duration_seconds": 1200,
+  "contents_summary": "N52 International Trade, WTO & Agri-Policy Basics (10 PDF + 10 New)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The World Trade Organization (WTO), which replaced GATT following the Uruguay Round (Marrakesh Agreement), officially commenced operations on:",
+      "qh": "उरुग्वे दौर (मराकेश समझौते) के बाद GATT का स्थान लेने वाले विश्व व्यापार संगठन (WTO) ने आधिकारिक रूप से अपना कार्य कब प्रारंभ किया?",
+      "oe": [
+        "1 January 1995",
+        "1 January 1991",
+        "1 July 1997",
+        "1 January 2001"
+      ],
+      "oh": [
+        "1 जनवरी 1995",
+        "1 जनवरी 1991",
+        "1 जुलाई 1997",
+        "1 जनवरी 2001"
+      ],
+      "a": 0,
+      "ee": "WTO began functioning on 1 January 1995 (HQ Geneva, Switzerland) under the Marrakesh Agreement signed in April 1994, incorporating the Agreement on Agriculture (AoA).",
+      "eh": "विश्व व्यापार संगठन (WTO, मुख्यालय जिनेवा) ने अप्रैल 1994 के मराकेश समझौते के तहत 1 जनवरी 1995 से कार्य प्रारंभ किया।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Under the WTO Agreement on Agriculture (AoA), domestic agricultural subsidies that directly distort production and trade—such as Minimum Support Prices (MSP) and fertilizer/power input subsidies—are placed in the:",
+      "qh": "WTO के कृषि समझौते (AoA) के अंतर्गत वे घरेलू कृषि सब्सिडी जो उत्पादन व व्यापार को सीधे विकृत करती हैं—जैसे MSP और उर्वरक/बिजली सब्सिडी—किस बॉक्स में रखी जाती हैं?",
+      "oe": [
+        "Green Box",
+        "Amber Box",
+        "Blue Box",
+        "Red Box"
+      ],
+      "oh": [
+        "ग्रीन बॉक्स",
+        "एम्बर बॉक्स",
+        "ब्लू बॉक्स",
+        "रेड बॉक्स"
+      ],
+      "a": 1,
+      "ee": "Amber Box = trade-distorting subsidies (measured by Aggregate Measurement of Support, AMS, subject to reduction); Green Box = non-distorting (R&D, extension, food aid, decoupled income support); Blue Box = production-limiting subsidies.",
+      "eh": "एम्बर बॉक्स में व्यापार-विकृत करने वाली सब्सिडी (MSP, उर्वरक/बिजली), ग्रीन बॉक्स में गैर-विकृतकारी (शोध, प्रसार) और ब्लू बॉक्स में उत्पादन-सीमित करने वाली सब्सिडी आती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Under the WTO AoA 'De Minimis' clause, what is the permissible ceiling on Amber Box (trade-distorting) domestic agricultural support as a percentage of total value of agricultural production for Developing Countries vs. Developed Countries respectively?",
+      "qh": "WTO के कृषि समझौते की 'डी मिनिमिस' (De Minimis) सीमा के तहत विकासशील देशों और विकसित देशों के लिए कुल कृषि उत्पादन मूल्य के प्रतिशत के रूप में अनुमत एम्बर बॉक्स सब्सिडी सीमा क्रमशः क्या है?",
+      "oe": [
+        "15% and 5%",
+        "5% and 10%",
+        "10% and 5%",
+        "10% and 2%"
+      ],
+      "oh": [
+        "15% और 5%",
+        "5% और 10%",
+        "10% और 5%",
+        "10% और 2%"
+      ],
+      "a": 2,
+      "ee": "De Minimis ceiling on Amber Box AMS: 10% of total value of agricultural production for Developing Countries (like India) and 5% for Developed Countries.",
+      "eh": "एम्बर बॉक्स हेतु डी मिनिमिस सीमा विकासशील देशों (जैसे भारत) के लिए कुल कृषि उत्पादन मूल्य का 10% और विकसित देशों के लिए 5% है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which WTO subsidy category covers government expenditure on agricultural research, pest and disease control, extension services, rural infrastructure, and public stockholding for food security—with NO upper financial cap?",
+      "qh": "WTO की कौन सी सब्सिडी श्रेणी कृषि अनुसंधान, कीट-रोग नियंत्रण, प्रसार सेवाएँ, ग्रामीण ढांचा और खाद्य सुरक्षा हेतु सार्वजनिक भंडारण पर सरकारी व्यय को बिना किसी ऊपरी वित्तीय सीमा के अनुमति देती है?",
+      "oe": [
+        "Amber Box",
+        "Blue Box",
+        "S&D Box",
+        "Green Box"
+      ],
+      "oh": [
+        "एम्बर बॉक्स",
+        "ब्लू बॉक्स",
+        "एस एंड डी बॉक्स",
+        "ग्रीन बॉक्स"
+      ],
+      "a": 3,
+      "ee": "Green Box subsidies are deemed non- or minimally trade-distorting and are exempt from reduction commitments with no ceiling (Annex 2 of WTO AoA).",
+      "eh": "ग्रीन बॉक्स सब्सिडी को गैर-विकृतकारी माना जाता है और इन पर कोई कटौती या ऊपरी वित्तीय सीमा लागू नहीं होती।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In WTO international agri-trade disputes, which specific agreement empowers member nations to enforce science-based quarantine, pesticide MRL, and food-safety standards to protect human, animal, and plant health?",
+      "qh": "WTO के अंतर्राष्ट्रीय कृषि व्यापार में कौन सा समझौता सदस्य देशों को मानव, पशु और पादप स्वास्थ्य की रक्षा हेतु विज्ञान-आधारित संगरोध (Quarantine), कीटनाशक MRL और खाद्य सुरक्षा मानक लागू करने का अधिकार देता है?",
+      "oe": [
+        "SPS Agreement",
+        "TBT Agreement",
+        "TRIPS Agreement",
+        "TRIMS Agreement"
+      ],
+      "oh": [
+        "SPS समझौता",
+        "TBT समझौता",
+        "TRIPS समझौता",
+        "TRIMS समझौता"
+      ],
+      "a": 0,
+      "ee": "SPS (Agreement on the Application of Sanitary and Phytosanitary Measures) governs food safety and plant/animal health standards (referencing Codex, IPPC, WOAH); TBT covers technical regulations, packaging, and labeling.",
+      "eh": "SPS (स्वच्छता एवं पादप-स्वच्छता उपाय समझौता) खाद्य सुरक्षा, कीटनाशक MRL व पादप संगरोध से संबंधित है, जबकि TBT पैकेजिंग व तकनीकी मानकों से जुड़ा है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "To comply with WTO TRIPS Article 27.3(b) requiring sui generis protection for plant varieties while simultaneously safeguarding Indian farmers' rights to save, reuse, and exchange farm-saved seed, India enacted the:",
+      "qh": "WTO के TRIPS अनुच्छेद 27.3(b) के अनुपालन में पादप किस्मों के संरक्षण और किसानों के बीज सहेजने व विनिमय के अधिकारों की रक्षा हेतु भारत ने कौन सा अधिनियम पारित किया?",
+      "oe": [
+        "Seeds Act, 1966",
+        "PPV&FR Act, 2001",
+        "Biological Diversity Act, 2002",
+        "Geographical Indications Act, 1999"
+      ],
+      "oh": [
+        "बीज अधिनियम, 1966",
+        "PPV&FR अधिनियम, 2001",
+        "जैव विविधता अधिनियम, 2002",
+        "भौगोलिक संकेतक अधिनियम, 1999"
+      ],
+      "a": 1,
+      "ee": "Protection of Plant Varieties and Farmers' Rights (PPV&FR) Act, 2001 (Authority est. 2005, New Delhi) uniquely protects both plant breeders' rights and farmers' rights (including Plant Genome Saviour Awards).",
+      "eh": "पौधा किस्म और कृषक अधिकार संरक्षण (PPV&FR) अधिनियम, 2001 प्रजनक अधिकारों के साथ-साथ किसानों के बीज अधिकारों की रक्षा करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which statutory export-promotion body under the Ministry of Commerce & Industry (est. 1985/1986) is responsible for promoting exports of scheduled agricultural products such as Basmati rice, fresh fruits, vegetables, and floriculture from India?",
+      "qh": "वाणिज्य एवं उद्योग मंत्रालय के अधीन 1985/1986 में स्थापित कौन सा वैधानिक निकाय भारत से बासमती चावल, ताजे फल, सब्जियाँ और पुष्प-उत्पादों के निर्यात को बढ़ावा देता है?",
+      "oe": [
+        "MPEDA",
+        "NAFED",
+        "APEDA",
+        "TRIFED"
+      ],
+      "oh": [
+        "एमपीडा (MPEDA)",
+        "नेफेड (NAFED)",
+        "एपीडा (APEDA)",
+        "ट्राइफेड (TRIFED)"
+      ],
+      "a": 2,
+      "ee": "APEDA (Agricultural and Processed Food Products Export Development Authority, HQ New Delhi) promotes scheduled agri/processed exports and accredits organic NPOP certification; MPEDA handles marine exports.",
+      "eh": "एपीडा (APEDA, मुख्यालय नई दिल्ली) बासमती चावल, फल-सब्जी व प्रसंस्कृत कृषि उत्पादों के निर्यात को बढ़ावा देता है; MPEDA समुद्री उत्पादों हेतु है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Under the Pradhan Mantri Kisan Samman Nidhi (PM-KISAN, launched February 2019), eligible landholding farmer families receive direct income support transferred via DBT equal to:",
+      "qh": "प्रधानमंत्री किसान सम्मान निधि (PM-KISAN, फरवरी 2019 से प्रारंभ) योजना के अंतर्गत पात्र भूमिधारक किसान परिवारों को DBT के माध्यम से कितनी प्रत्यक्ष आय सहायता दी जाती है?",
+      "oe": [
+        "Rs 4,000/year in 2 installments",
+        "Rs 10,000/year in 2 installments",
+        "Rs 8,000/year in 4 installments",
+        "Rs 6,000/year in 3 installments"
+      ],
+      "oh": [
+        "₹4,000/वर्ष (2 किस्तों में)",
+        "₹10,000/वर्ष (2 किस्तों में)",
+        "₹8,000/वर्ष (4 किस्तों में)",
+        "₹6,000/वर्ष (3 किस्तों में)"
+      ],
+      "a": 3,
+      "ee": "PM-KISAN is a 100% Central Sector Scheme providing Rs 6,000 per year in three equal four-monthly installments of Rs 2,000 directly into farmers' Aadhaar-seeded bank accounts.",
+      "eh": "PM-KISAN शत-प्रतिशत केंद्रीय क्षेत्र की योजना है, जिसमें प्रतिवर्ष ₹6,000 (₹2,000 की तीन समान किस्तों में) सीधे किसानों के बैंक खाते में भेजे जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The Mission for Integrated Development of Horticulture (MIDH), launched in 2014–15 for holistic growth of fruits, vegetables, root/tuber crops, spices, flowers, and plantation crops, subsumed NHM, HMNEH, NHB, CDB, and:",
+      "qh": "फल, सब्जी, मसाले, फूल व बागान फसलों के समग्र विकास हेतु 2014–15 में प्रारंभ 'एकीकृत बागवानी विकास मिशन' (MIDH) में NHM, HMNEH, NHB, CDB के साथ किसे समाहित किया गया?",
+      "oe": [
+        "Central Institute for Horticulture",
+        "National Dairy Development Board",
+        "Small Farmers Agribusiness Consortium",
+        "National Seed Corporation"
+      ],
+      "oh": [
+        "केंद्रीय बागवानी संस्थान",
+        "राष्ट्रीय डेयरी विकास बोर्ड",
+        "लघु कृषक कृषि-व्यापार संघ",
+        "राष्ट्रीय बीज निगम"
+      ],
+      "a": 0,
+      "ee": "MIDH subsumed 5 major horticulture schemes/bodies: NHM, HMNEH, National Horticulture Board (NHB), Coconut Development Board (CDB), and Central Institute for Horticulture (CIH, Nagaland).",
+      "eh": "MIDH में 5 प्रमुख उप-योजनाएँ/संस्थान शामिल हैं: NHM, HMNEH, राष्ट्रीय बागवानी बोर्ड (NHB), नारियल विकास बोर्ड (CDB) और केंद्रीय बागवानी संस्थान (CIH)।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Rashtriya Krishi Vikas Yojana (RKVY), launched in 2007–08 to incentivize states to increase public investment in agriculture and later revamped as RKVY-RAFTAAR (2017–18), primarily focuses on:",
+      "qh": "कृषि में सार्वजनिक निवेश बढ़ाने हेतु 2007–08 में प्रारंभ और 2017–18 में RKVY-RAFTAAR के रूप में पुनर्गठित 'राष्ट्रीय कृषि विकास योजना' मुख्य रूप से किस पर केंद्रित है?",
+      "oe": [
+        "Free tractor distribution",
+        "Agri-infrastructure & startups",
+        "Mandatory export tariffs",
+        "Direct MSP cash transfer"
+      ],
+      "oh": [
+        "निःशुल्क ट्रैक्टर वितरण",
+        "कृषि ढांचा और कृषि-उद्यमिता",
+        "अनिवार्य निर्यात शुल्क",
+        "प्रत्यक्ष MSP नकद हस्तांतरण"
+      ],
+      "a": 1,
+      "ee": "RKVY-RAFTAAR (Remunerative Approaches for Agriculture and Allied Sector Rejuvenation) funds state-specific agricultural infrastructure, value chains, and agri-startup/agripreneurship incubation.",
+      "eh": "RKVY-RAFTAAR राज्य-विशिष्ट कृषि बुनियादी ढांचा निर्माण, मूल्य श्रृंखला और कृषि-स्टार्टअप एवं उद्यमिता को बढ़ावा देने पर केंद्रित है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Under the WTO Bali Ministerial Decision (2013), India secured an interim protection mechanism—shielding its MSP-based public stockholding food security programmes from legal challenge even if Amber Box limits are breached—popularly called the:",
+      "qh": "WTO के बाली मंत्रिस्तरीय सम्मेलन (2013) में भारत ने अपने MSP-आधारित सार्वजनिक खाद्य भंडारण कार्यक्रमों को एम्बर बॉक्स सीमा पार होने पर भी कानूनी चुनौती से बचाने हेतु कौन सा संरक्षण तंत्र प्राप्त किया?",
+      "oe": [
+        "Green Clause",
+        "Safeguard Clause",
+        "Peace Clause",
+        "Waiver Clause"
+      ],
+      "oh": [
+        "ग्रीन खंड (Green Clause)",
+        "सुरक्षा खंड (Safeguard Clause)",
+        "शांति खंड (Peace Clause)",
+        "छूट खंड (Waiver Clause)"
+      ],
+      "a": 2,
+      "ee": "The Bali 'Peace Clause' (made perpetual in 2014 until a permanent solution is agreed) protects developing countries' public stockholding food security programs from WTO dispute challenges.",
+      "eh": "बाली 'शांति खंड' (Peace Clause) विकासशील देशों के खाद्य सुरक्षा हेतु सार्वजनिक भंडारण कार्यक्रमों को WTO विवाद कार्यवाही से संरक्षण प्रदान करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Darjeeling Tea (2004–05) became the very first Indian agricultural product to receive Geographical Indication (GI) registration. Under India's GI Act, 1999, an initial GI registration remains valid for:",
+      "qh": "दार्जिलिंग चाय (2004–05) भौगोलिक संकेतक (GI) टैग पाने वाला भारत का प्रथम कृषि उत्पाद था। भारत के GI अधिनियम, 1999 के तहत प्रारंभिक GI पंजीकरण कितने वर्षों के लिए वैध होता है?",
+      "oe": [
+        "5 years (renewable)",
+        "20 years (non-renewable)",
+        "15 years (non-renewable)",
+        "10 years (renewable)"
+      ],
+      "oh": [
+        "5 वर्ष (नवीकरणीय)",
+        "20 वर्ष (गैर-नवीकरणीय)",
+        "15 वर्ष (गैर-नवीकरणीय)",
+        "10 वर्ष (नवीकरणीय)"
+      ],
+      "a": 3,
+      "ee": "Under the Geographical Indications of Goods (Registration and Protection) Act, 1999 (Registry at Chennai), a GI tag is valid for 10 years and can be renewed indefinitely every 10 years.",
+      "eh": "GI अधिनियम, 1999 (रजिस्ट्री चेन्नई) के अंतर्गत GI टैग प्रारंभ में 10 वर्षों के लिए वैध होता है और इसे हर 10 वर्ष पर अनंत काल तक नवीनीकृत किया जा सकता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In international trade accounting, the difference between the monetary value of a country's merchandise (visible) exports and merchandise imports during a financial year is specifically defined as:",
+      "qh": "अंतर्राष्ट्रीय व्यापार लेखांकन में किसी वित्तीय वर्ष के दौरान किसी देश के दृश्य वस्तु निर्यात और दृश्य वस्तु आयात के मौद्रिक मूल्य के अंतर को विशेष रूप से क्या कहा जाता है?",
+      "oe": [
+        "Balance of Trade",
+        "Balance of Payments",
+        "Current Account Balance",
+        "Terms of Trade"
+      ],
+      "oh": [
+        "व्यापार संतुलन",
+        "भुगतान संतुलन",
+        "चालू खाता संतुलन",
+        "व्यापार की शर्तें"
+      ],
+      "a": 0,
+      "ee": "Balance of Trade (BoT) covers only visible goods (exports − imports); Balance of Payments (BoP) is broader, encompassing goods, services (invisibles), transfers, and capital flows.",
+      "eh": "व्यापार संतुलन (BoT) केवल दृश्य वस्तुओं के निर्यात व आयात का अंतर है, जबकि भुगतान संतुलन (BoP) में वस्तुएँ, सेवाएँ और पूंजी प्रवाह सभी शामिल हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The WTO Agreement on Agriculture (AoA) stands on three foundational pillars. Which combination accurately lists all three pillars of AoA?",
+      "qh": "WTO का कृषि समझौता (AoA) तीन मूलभूत स्तंभों पर टिका है। निम्नलिखित में से कौन सा समूह AoA के तीनों स्तंभों को सही रूप से दर्शाता है?",
+      "oe": [
+        "Tariffs, Patents, Phytosanitary Rules",
+        "Market Access, Domestic Support, Export Competition",
+        "Quotas, Minimum Prices, Credit Subsidies",
+        "Green Box, SPS, Geographical Indications"
+      ],
+      "oh": [
+        "शुल्क, पेटेंट, पादप-स्वच्छता नियम",
+        "बाजार पहुँच, घरेलू समर्थन, निर्यात",
+        "कोटा, न्यूनतम मूल्य, ऋण सब्सिडी",
+        "ग्रीन बॉक्स, SPS, भौगोलिक संकेतक"
+      ],
+      "a": 1,
+      "ee": "The three pillars of WTO AoA are: (1) Market Access (tariffication & tariff reduction), (2) Domestic Support (Amber/Blue/Green boxes), and (3) Export Competition (phasing out export subsidies).",
+      "eh": "WTO कृषि समझौते के तीन स्तंभ हैं: (1) बाजार पहुँच (Market Access), (2) घरेलू समर्थन (Domestic Support) और (3) निर्यात प्रतिस्पर्धा (Export Competition)।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Under the WTO AoA Market Access pillar, the process of converting all non-tariff import barriers (like quantitative quotas, import licensing, and variable levies) into equivalent customs duties is termed:",
+      "qh": "WTO कृषि समझौते के 'बाजार पहुँच' स्तंभ के तहत सभी गैर-शुल्क आयात बाधाओं (जैसे कोटा, आयात लाइसेंस आदि) को समतुल्य सीमा शुल्क (Tariff) में बदलने की प्रक्रिया क्या कहलाती है?",
+      "oe": [
+        "Devaluation",
+        "Dumping",
+        "Tariffication",
+        "Quotaization"
+      ],
+      "oh": [
+        "अवमूल्यन",
+        "डंपिंग",
+        "टैरिफिकेशन",
+        "कोटाकरण"
+      ],
+      "a": 2,
+      "ee": "Tariffication converted non-tariff barriers into transparent bound tariffs so they could be systematically reduced over the implementation period.",
+      "eh": "टैरिफिकेशन के अंतर्गत गैर-शुल्क आयात प्रतिबंधों को पारदर्शी सीमा शुल्क में परिवर्तित किया गया ताकि उनमें क्रमिक कटौती की जा सके।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "When an exporting country sells an agricultural commodity in a foreign market at a price BELOW its domestic market price or below its cost of production to capture market share, the unfair trade practice is called:",
+      "qh": "जब कोई निर्यातक देश विदेशी बाजार पर कब्जा करने के लिए किसी कृषि उत्पाद को अपने घरेलू बाजार मूल्य या उत्पादन लागत से भी कम कीमत पर बेचता है, तो इस अनुचित व्यापार प्रथा को क्या कहते हैं?",
+      "oe": [
+        "Arbitrage",
+        "Counter-trade",
+        "Hedging",
+        "Dumping"
+      ],
+      "oh": [
+        "आर्बिट्राज",
+        "काउंटर-ट्रेड",
+        "हेजिंग",
+        "डंपिंग"
+      ],
+      "a": 3,
+      "ee": "Dumping is predatory below-cost or below-domestic-price export; importing nations may legally impose Anti-Dumping Duties under WTO rules to protect domestic producers.",
+      "eh": "डंपिंग घरेलू मूल्य या लागत से कम कीमत पर निर्यात करने की अनुचित प्रथा है, जिसके विरुद्ध आयातक देश WTO नियमों के तहत एंटी-डंपिंग शुल्क लगा सकता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which international food standards body—jointly established in 1963 by FAO and WHO—sets the global food safety and pesticide Maximum Residue Limit (MRL) benchmarks recognized by the WTO SPS Agreement?",
+      "qh": "FAO और WHO द्वारा 1963 में संयुक्त रूप से स्थापित कौन सा अंतर्राष्ट्रीय खाद्य मानक निकाय WTO के SPS समझौते द्वारा मान्य वैश्विक खाद्य सुरक्षा व कीटनाशक MRL मानक निर्धारित करता है?",
+      "oe": [
+        "Codex Alimentarius Commission",
+        "International Plant Protection Convention",
+        "World Organisation for Animal Health",
+        "International Organization for Standardization"
+      ],
+      "oh": [
+        "कोडेक्स एलिमेंटेरियस कमीशन",
+        "अंतर्राष्ट्रीय पादप संरक्षण कन्वेंशन",
+        "विश्व पशु स्वास्थ्य संगठन",
+        "अंतर्राष्ट्रीय मानकीकरण संगठन"
+      ],
+      "a": 0,
+      "ee": "WTO SPS recognizes three 'Three Sisters' standard-setting bodies: Codex Alimentarius (food safety/MRLs), IPPC (plant health/quarantine), and WOAH/OIE (animal health).",
+      "eh": "WTO SPS के तीन मानक निकाय: कोडेक्स एलिमेंटेरियस (खाद्य सुरक्षा/MRL), IPPC (पादप स्वास्थ्य) और WOAH (पशु स्वास्थ्य)।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Under the PPV&FR Act, 2001, what is the maximum total duration of statutory protection granted to newly registered varieties of (a) Trees and Vines versus (b) Field Crops respectively?",
+      "qh": "PPV&FR अधिनियम, 2001 के अंतर्गत नव-पंजीकृत (क) वृक्ष व बेल किस्मों तथा (ख) अन्य क्षेत्र फसलों को दी जाने वाली अधिकतम वैधानिक संरक्षण अवधि क्रमशः कितनी है?",
+      "oe": [
+        "20 years and 10 years",
+        "18 years and 15 years",
+        "15 years and 12 years",
+        "25 years and 15 years"
+      ],
+      "oh": [
+        "20 वर्ष और 10 वर्ष",
+        "18 वर्ष और 15 वर्ष",
+        "15 वर्ष और 12 वर्ष",
+        "25 वर्ष और 15 वर्ष"
+      ],
+      "a": 1,
+      "ee": "Under PPV&FR Act 2001: Trees & Vines get max 18 years (9 + 9 renewal); Field/other crops get max 15 years (6 + 9 renewal); Extant varieties get 15 years from notification.",
+      "eh": "PPV&FR अधिनियम 2001 में वृक्ष व बेलों को अधिकतम 18 वर्ष और क्षेत्र फसलों को अधिकतम 15 वर्ष का संरक्षण मिलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In the WTO Agreement on Agriculture, subsidies directly tied to land-set-aside or herd-reduction programs that aim to limit agricultural production (common in the EU) are categorized under the:",
+      "qh": "WTO कृषि समझौते में वे सब्सिडी जो कृषि उत्पादन को सीमित करने वाले कार्यक्रमों (जैसे भूमि खाली छोड़ना या पशु संख्या सीमित करना) से जुड़ी होती हैं, किस श्रेणी में रखी जाती हैं?",
+      "oe": [
+        "Amber Box",
+        "Green Box",
+        "Blue Box",
+        "Special Box"
+      ],
+      "oh": [
+        "एम्बर बॉक्स",
+        "ग्रीन बॉक्स",
+        "ब्लू बॉक्स",
+        "स्पेशल बॉक्स"
+      ],
+      "a": 2,
+      "ee": "Blue Box = 'Amber Box with conditions' designed to reduce distortion by capping production (payments based on fixed area/yield or fixed livestock numbers).",
+      "eh": "ब्लू बॉक्स वे शर्त-युक्त सब्सिडी हैं जो उत्पादन सीमित करने वाले कार्यक्रमों (निश्चित क्षेत्र/उपज या पशु संख्या) से जुड़ी होती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which flagship Government of India scheme—launched in 2015 with the motto 'Har Khet Ko Pani' and 'Per Drop More Crop'—integrates watershed development, micro-irrigation, and assured irrigation infrastructure?",
+      "qh": "'हर खेत को पानी' और 'प्रति बूंद अधिक फसल' के ध्येय वाक्य के साथ 2015 में प्रारंभ भारत सरकार की कौन सी प्रमुख योजना जलग्रहण विकास, सूक्ष्म सिंचाई व सिंचाई ढांचे को एकीकृत करती है?",
+      "oe": [
+        "Soil Health Card Scheme",
+        "Paramparagat Krishi Vikas Yojana",
+        "National Food Security Mission",
+        "Pradhan Mantri Krishi Sinchayee Yojana"
+      ],
+      "oh": [
+        "मृदा स्वास्थ्य कार्ड योजना",
+        "परंपरागत कृषि विकास योजना",
+        "राष्ट्रीय खाद्य सुरक्षा मिशन",
+        "प्रधानमंत्री कृषि सिंचाई योजना"
+      ],
+      "a": 3,
+      "ee": "PMKSY (launched July 2015) integrates AIBP, Har Khet Ko Pani, Per Drop More Crop (micro-irrigation), and Watershed Development; PKVY promotes organic farming.",
+      "eh": "प्रधानमंत्री कृषि सिंचाई योजना (PMKSY, 2015) 'हर खेत को पानी' और 'प्रति बूंद अधिक फसल' (सूक्ष्म सिंचाई) को एकीकृत करती है।"
+    }
+  ]
+}

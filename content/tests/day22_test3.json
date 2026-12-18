@@ -1,0 +1,536 @@
+{
+  "slug": "day22_test3",
+  "title": "Day 22 · Test 22C: Combined Revision (N43 + N44)",
+  "day": 22,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N43+N44",
+  "duration_seconds": 1500,
+  "contents_summary": "Combined Revision of N43 & N44 (25 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Infestation of rice by the yellow stem borer (Scirpophaga incertulas) produces 'deadheart' during the vegetative phase and which diagnostic symptom during the reproductive phase?",
+      "qh": "धान में पीले तना छेदक (Scirpophaga incertulas) के प्रकोप से वानस्पतिक अवस्था में 'डेडहार्ट' तथा प्रजनन अवस्था में कौन सा विशिष्ट लक्षण दिखता है?",
+      "oe": [
+        "White earhead",
+        "Silver shoot",
+        "Hopperburn",
+        "Leaf skeletonizing"
+      ],
+      "oh": [
+        "सफेद बाली",
+        "सिल्वर शूट",
+        "हॉपरबर्न",
+        "पत्ती का जालीदार होना"
+      ],
+      "a": 0,
+      "ee": "Yellow stem borer kills central shoots in young plants (deadheart) and severs panicle bases at flowering, leaving empty white chaffy panicles (white earheads).",
+      "eh": "पीला तना छेदक प्रारंभिक अवस्था में डेडहार्ट और बाली निकलने पर सफेद खोखली बाली (व्हाइट ईयर) बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "The 'silver shoot' or 'onion leaf' malformation in transplanted rice—where the central leaf sheath transforms into a hollow silvery tubular gall—is caused by:",
+      "qh": "रोपित धान में 'सिल्वर शूट' या 'प्याज जैसी पत्ती' (केंद्रीय पत्ती का खोखली चाँदी जैसी नली में बदलना) किस कीट के कारण होता है?",
+      "oe": [
+        "Yellow stem borer",
+        "Rice gall midge",
+        "Brown planthopper",
+        "Rice leaf folder"
+      ],
+      "oh": [
+        "पीला तना छेदक",
+        "धान गॉल मिज",
+        "भूरा फुदका (BPH)",
+        "धान पत्ता लपेटक"
+      ],
+      "a": 1,
+      "ee": "Rice gall midge (Orseolia oryzae, Diptera: Cecidomyiidae) maggots feed at the apical meristem, secreting cecidogen that turns the tiller into a sterile silver shoot.",
+      "eh": "धान गॉल मिज (Orseolia oryzae) का मैगट शीर्ष वृद्धि बिंदु पर सेसिडोजेन स्रावित कर कल्ले को बंध्य सिल्वर शूट में बदल देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Brown planthopper (Nilaparvata lugens) causes circular patches of scorched, dried rice plants ('hopperburn') and also acts as the specific vector of:",
+      "qh": "भूरा फुदका (Nilaparvata lugens) धान में गोलाकार झुलसे धब्बे ('हॉपरबर्न') बनाता है और किस विषाणु रोग का विशिष्ट वाहक भी है?",
+      "oe": [
+        "Rice tungro virus",
+        "Rice stripe virus",
+        "Grassy and ragged stunt",
+        "Rice dwarf virus"
+      ],
+      "oh": [
+        "धान टुंगरो विषाणु",
+        "धान स्ट्राइप विषाणु",
+        "ग्रासी व रैग्ड स्टंट",
+        "धान ड्वार्फ विषाणु"
+      ],
+      "a": 2,
+      "ee": "BPH transmits Rice Grassy Stunt Virus (RGSV) and Rice Ragged Stunt Virus (RRSV); Rice Tungro Virus is transmitted by green leafhopper (Nephotettix virescens).",
+      "eh": "भूरा फुदका ग्रासी स्टंट व रैग्ड स्टंट विषाणु फैलाता है, जबकि हरा फुदका (Nephotettix) धान टुंगरो विषाणु का वाहक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Which cultural practice in rice transplanting specifically removes egg masses of yellow stem borer laid near leaf tips before main-field establishment?",
+      "qh": "धान की रोपाई के समय कौन सी शस्य क्रिया मुख्य खेत में स्थापना से पहले पत्तियों के अग्रभाग पर दिए गए पीले तना छेदक के अंड-समूह को हटाती है?",
+      "oe": [
+        "Forming 30 cm alleyways",
+        "Deep summer ploughing",
+        "Alternate wetting and drying",
+        "Clipping seedling leaf tips"
+      ],
+      "oh": [
+        "30 सेमी गलियारे बनाना",
+        "गहरी ग्रीष्मकालीन जुताई",
+        "एकांतर सिंचाई व सुखाना",
+        "पौध की पत्तियों के सिरे काटना"
+      ],
+      "a": 3,
+      "ee": "Yellow stem borer females lay buff-colored hair-covered egg masses near leaf tips; clipping 2–3 cm of nursery seedling tips before transplanting removes them.",
+      "eh": "पीला तना छेदक पत्तियों के सिरों पर अंडे देता है; रोपाई से पहले पौध के ऊपरी सिरे काटने से अंड-समूह नष्ट हो जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Rice gundhi bug (Leptocorisa acuta) causes maximum economic damage at which exact crop phenological stage, leaving chaffy grains with brown puncture spots?",
+      "qh": "धान का गंधी बग (Leptocorisa acuta) किस विशिष्ट फसल अवस्था पर सर्वाधिक आर्थिक क्षति करता है, जिससे दाने खोखले व भूरे धब्बेदार हो जाते हैं?",
+      "oe": [
+        "Milky grain-filling stage",
+        "Active tillering stage",
+        "Nursery seedling stage",
+        "Hard dough maturity stage"
+      ],
+      "oh": [
+        "दुग्धावस्था",
+        "सक्रिय कल्ले अवस्था",
+        "नर्सरी पौध अवस्था",
+        "कठोर परिपक्वता अवस्था"
+      ],
+      "a": 0,
+      "ee": "Nymphs and adults of Leptocorisa acuta suck sap exclusively from developing grains during the milky stage, emitting a characteristic foul odor.",
+      "eh": "गंधी बग के निम्फ व वयस्क दुग्धावस्था में बनते दानों का रस चूसकर उन्हें खोखला कर देते हैं और तीव्र दुर्गंध छोड़ते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "In cotton, 'rosette flowers' (interlocked petals) and 'double seeds' (two adjacent seeds hollowed and webbed together for diapause) are unmistakable field symptoms of:",
+      "qh": "कपास में 'रोसेट फूल' (आपस में लिपटी पंखुड़ियाँ) और 'डबल सीड' (दो बीजों का जुड़ना) किस प्रमुख कीट के स्पष्ट पहचान लक्षण हैं?",
+      "oe": [
+        "American bollworm",
+        "Pink bollworm",
+        "Spotted bollworm",
+        "Cotton whitefly"
+      ],
+      "oh": [
+        "अमेरिकन बॉलवर्म",
+        "गुलाबी सुंडी",
+        "चित्तीदार सुंडी",
+        "कपास सफेद मक्खी"
+      ],
+      "a": 1,
+      "ee": "Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bolls where mature larvae diapause.",
+      "eh": "गुलाबी सुंडी (Pectinophora gossypiella) फूलों को रोसेट बनाती है और टिंडों में दो बीजों को जोड़कर डबल सीड में सुषुप्त रहती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Which bollworm pest of cotton is uniquely identified in the field by larvae feeding with their head thrust inside a circular boll bore-hole while the rest of the body hangs outside?",
+      "qh": "कपास की किस सुंडी की पहचान खेत में इस बात से होती है कि लार्वा गोलाकार छेद में केवल सिर अंदर डालकर खाता है और शेष शरीर बाहर लटका रहता है?",
+      "oe": [
+        "Pink bollworm",
+        "Spotted bollworm",
+        "American bollworm",
+        "Tobacco caterpillar"
+      ],
+      "oh": [
+        "गुलाबी सुंडी",
+        "चित्तीदार सुंडी",
+        "अमेरिकन बॉलवर्म",
+        "तम्बाकू इल्ली"
+      ],
+      "a": 2,
+      "ee": "Helicoverpa armigera (American bollworm) makes clean circular holes in squares and bolls with its anterior body inside and posterior outside, causing flared squares.",
+      "eh": "अमेरिकन बॉलवर्म (Helicoverpa armigera) टिंडे में गोल छेद कर केवल सिर अंदर डालता है और शेष शरीर बाहर रहता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Cotton whitefly (Bemisia tabaci, Aleyrodidae) causes direct sap depletion, honeydew-induced sooty mold on lint, and transmits which devastating viral disease of North Indian cotton?",
+      "qh": "कपास की सफेद मक्खी (Bemisia tabaci) रस चूसने व काली फफूँद के अतिरिक्त उत्तर भारतीय कपास में किस विनाशकारी विषाणु रोग की वाहक है?",
+      "oe": [
+        "Cotton stenosis virus",
+        "Cotton yellow vein virus",
+        "Cotton mosaic virus",
+        "Cotton leaf curl virus"
+      ],
+      "oh": [
+        "कपास स्टेनोसिस विषाणु",
+        "कपास पीत शिरा विषाणु",
+        "कपास मोज़ेक विषाणु",
+        "कपास पर्ण कुंचन विषाणु"
+      ],
+      "a": 3,
+      "ee": "Bemisia tabaci is the sole vector of Cotton Leaf Curl Virus (CLCuV, a begomovirus) causing vein thickening, upward leaf curling, and enations.",
+      "eh": "सफेद मक्खी कपास पर्ण कुंचन विषाणु (CLCuV) की वाहक है जिससे पत्तियाँ मुड़ जाती हैं और शिराएँ मोटी हो जाती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "In sugarcane, rows of parallel 'shot holes' across unfurling leaves followed by a 'bunchy top' appearance from side-shoot sprouting are diagnostic of:",
+      "qh": "गन्ने में खुलती पत्तियों पर समानांतर 'शॉट होल' और पार्श्व कल्लों से 'बंची टॉप' (गुच्छेदार शीर्ष) लक्षण किस कीट की स्पष्ट पहचान है?",
+      "oe": [
+        "Top shoot borer",
+        "Early shoot borer",
+        "Internode borer",
+        "Root borer"
+      ],
+      "oh": [
+        "शीर्ष तना छेदक (Top borer)",
+        "अगेती तना छेदक",
+        "पोर छेदक (Internode)",
+        "जड़ छेदक (Root borer)"
+      ],
+      "a": 0,
+      "ee": "Top shoot borer (Scirpophaga excerptalis) kills the apical growing point of mature canes, triggering lateral bud sprouting into a characteristic bunchy top.",
+      "eh": "शीर्ष तना छेदक (Scirpophaga excerptalis) गन्ने का शीर्ष वृद्धि बिंदु नष्ट कर देता है जिससे पार्श्व कलियाँ फूटकर बंची टॉप बनाती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Which classical Indian biological control success utilizes the lepidopteran ectoparasitoid Epiricania melanoleuca to suppress outbreaks of sugarcane leafhopper?",
+      "qh": "भारत की किस प्रसिद्ध जैविक नियंत्रण सफलता में गन्ना पायरिला (लीफहॉपर) के प्रकोप को दबाने हेतु लेपिडोप्टेरान बाह्य-परजीवी Epiricania melanoleuca का उपयोग होता है?",
+      "oe": [
+        "Sugarcane woolly aphid",
+        "Sugarcane pyrilla",
+        "Sugarcane scale insect",
+        "Sugarcane whitefly"
+      ],
+      "oh": [
+        "गन्ना ऊनी माहूँ",
+        "गन्ना पायरिला",
+        "गन्ना शल्क कीट",
+        "गन्ना सफेद मक्खी"
+      ],
+      "a": 1,
+      "ee": "Releasing 4,000–5,000 cocoons or 4–5 lakh eggs/ha of Epiricania melanoleuca provides complete biological control of Pyrilla perpusilla without chemical sprays.",
+      "eh": "प्रति हेक्टेयर 4,000–5,000 कोकून या 4–5 लाख अंडे Epiricania melanoleuca छोड़ने से गन्ना पायरिला का पूर्ण जैविक नियंत्रण होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Early shoot borer of sugarcane (Chilo infuscatellus) causes deadhearts in 1–3 month old crops that emit a foul odor when pulled; which cultural operation best checks it?",
+      "qh": "गन्ने का अगेती तना छेदक (Chilo infuscatellus) 1–3 माह की फसल में दुर्गंधयुक्त डेडहार्ट बनाता है; कौन सी शस्य क्रिया इसे सर्वोत्तम नियंत्रित करती है?",
+      "oe": [
+        "Clipping leaf tips",
+        "Flooding for 10 days",
+        "Trash mulching and earthing up",
+        "Detrashing mature canes"
+      ],
+      "oh": [
+        "पत्तियों के सिरे काटना",
+        "10 दिन जलभराव करना",
+        "पत्ती मल्चिंग व मिट्टी चढ़ाना",
+        "परिपक्व गन्ने की सूखी पत्ती हटाना"
+      ],
+      "a": 2,
+      "ee": "Trash mulching (10–15 cm thick) conserves moisture and lowers soil temperature, while timely earthing up and frequent irrigation prevent Chilo infuscatellus buildup.",
+      "eh": "10–15 सेमी सूखी पत्ती की मल्चिंग, समय पर मिट्टी चढ़ाना और नियमित सिंचाई अगेती तना छेदक को प्रभावी ढंग से रोकती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Which specific cultural layout in transplanted rice fields creates microclimate ventilation and spray access to prevent brown planthopper (BPH) hopperburn?",
+      "qh": "रोपित धान के खेतों में कौन सी शस्य व्यवस्था सूक्ष्म-जलवायु में वायु संचार बढ़ाकर और छिड़काव सुलभ बनाकर भूरे फुदके (BPH) से बचाती है?",
+      "oe": [
+        "Zero-tillage dry seeding",
+        "Double nitrogen top-dressing",
+        "Continuous deep standing water",
+        "30 cm alleyways every 2 m"
+      ],
+      "oh": [
+        "शून्य-जुताई सूखी बुवाई",
+        "दोगुनी नाइट्रोजन टॉप-ड्रेसिंग",
+        "निरंतर गहरा खड़ा पानी",
+        "प्रत्येक 2 मी पर 30 सेमी गलियारा"
+      ],
+      "a": 3,
+      "ee": "Leaving 30 cm wide alleyways after every 2 meters of rice rows lowers canopy humidity, lets sunlight reach the plant base where BPH feeds, and allows targeted spraying.",
+      "eh": "प्रत्येक 2 मीटर पर 30 सेमी गलियारा छोड़ने से पौधों के आधार पर धूप व हवा पहुँचती है जिससे BPH की वृद्धि रुकती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Gram pod borer (Helicoverpa armigera) is the key pest of chickpea and pigeonpea; what is the recommended field dose of HaNPV for its microbial management?",
+      "qh": "चना फली छेदक (Helicoverpa armigera) चना व अरहर का प्रमुख कीट है; इसके सूक्ष्मजैविक प्रबंधन हेतु HaNPV की अनुशंसित मात्रा प्रति हेक्टेयर कितनी है?",
+      "oe": [
+        "250 LE per hectare",
+        "50 LE per hectare",
+        "1000 LE per hectare",
+        "25 LE per hectare"
+      ],
+      "oh": [
+        "250 LE प्रति हेक्टेयर",
+        "50 LE प्रति हेक्टेयर",
+        "1000 LE प्रति हेक्टेयर",
+        "25 LE प्रति हेक्टेयर"
+      ],
+      "a": 0,
+      "ee": "Spraying HaNPV @ 250 LE/ha (1.5 × 10¹² POBs) during evening hours with UV protectant (Robin blue/jaggery) effectively controls young Helicoverpa larvae.",
+      "eh": "सायं काल UV-रक्षक (गुड़/नील) के साथ 250 LE/हेक्टेयर HaNPV का छिड़काव चना फली छेदक के छोटे लार्वा को प्रभावी ढंग से नियंत्रित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Which concealed pod pest of pigeonpea belongs to order Diptera (Agromyzidae), where maggots feed inside developing seeds without external symptoms until a pin-hole exit appears?",
+      "qh": "अरहर का कौन सा छिपा हुआ फली कीट डिप्टेरा (एग्रोमाइजिडी) गण का है, जिसका मैगट बिना बाहरी लक्षण के बीज खाता है और अंत में पिन-जैसा छेद दिखता है?",
+      "oe": [
+        "Gram pod borer",
+        "Pigeonpea pod fly",
+        "Tur plume moth",
+        "Spotted pod borer"
+      ],
+      "oh": [
+        "चना फली छेदक",
+        "अरहर फली मक्खी",
+        "तूर प्लूम मॉथ",
+        "चित्तीदार फली छेदक"
+      ],
+      "a": 1,
+      "ee": "Pigeonpea pod fly (Melanagromyza obtusa) lays eggs inside tender pod walls; maggots mine seeds internally and pupate inside, leaving tiny exit holes.",
+      "eh": "अरहर फली मक्खी (Melanagromyza obtusa) फली के भीतर अंडे देती है; मैगट बीज खोखला कर पिन-जैसे छेद से बाहर निकलते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Mustard sawfly (Athalia lugens proxima) is a destructive seedling pest of rapeseed-mustard; which unusual combination of order and larval behavior distinguishes it?",
+      "qh": "सरसों की आरा मक्खी (Athalia lugens proxima) सरसों का घातक पौध कीट है; किस गण व लार्वा व्यवहार से इसकी विशिष्ट पहचान होती है?",
+      "oe": [
+        "Lepidoptera; webs leaves with silk",
+        "Coleoptera; jumps when disturbed",
+        "Hymenoptera; feigns death when touched",
+        "Diptera; mines inside leaf petioles"
+      ],
+      "oh": [
+        "लेपिडोप्टेरा; रेशम से पत्तियाँ बुनता है",
+        "कोलिऑप्टेरा; छूने पर उछलता है",
+        "हाइमेनोप्टेरा; छूने पर मृत जैसा गिरता है",
+        "डिप्टेरा; डंठल में सुरंग बनाता है"
+      ],
+      "a": 2,
+      "ee": "Mustard sawfly belongs to Hymenoptera (Tenthredinidae); its greenish-black larva has 8 pairs of abdominal prolegs (no crochets) and curls up feigning death when disturbed.",
+      "eh": "सरसों की आरा मक्खी हाइमेनोप्टेरा गण की है; इसके लार्वा में 8 जोड़ी प्रोलेग होते हैं और छूने पर यह मृत होने का नाटक कर गिर जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Which single cultural practice in North India is most effective in escaping severe mustard aphid (Lipaphis erysimi) outbreaks during cloudy winter weather?",
+      "qh": "उत्तर भारत में बादल भरे शीत मौसम के दौरान सरसों माहूँ (Lipaphis erysimi) के गंभीर प्रकोप से बचने हेतु सबसे प्रभावी शस्य उपाय कौन सा है?",
+      "oe": [
+        "Late sowing in December",
+        "Intercropping with potato",
+        "Heavy urea top-dressing",
+        "Timely early sowing by mid-October"
+      ],
+      "oh": [
+        "दिसंबर में पछेती बुवाई",
+        "आलू के साथ अंतरफसल",
+        "अधिक यूरिया टॉप-ड्रेसिंग",
+        "मध्य अक्टूबर तक अगेती बुवाई"
+      ],
+      "a": 3,
+      "ee": "Sowing mustard before 15–20 October ensures the crop completes flowering and pod formation before the peak aphid population builds up in January–February.",
+      "eh": "15–20 अक्टूबर तक सरसों की समय पर अगेती बुवाई करने से जनवरी–फरवरी के माहूँ प्रकोप से पहले ही फली बन जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "White grub (Holotrichia consanguinea) causes wilting of groundnut and bajra plants in patches; what is the most targeted community-level management strategy against its adults?",
+      "qh": "सफेद लट (Holotrichia consanguinea) मूंगफली व बाजरा के पौधों को टुकड़ों में सुखा देती है; इसके वयस्क भृंगों के विरुद्ध सबसे लक्षित सामुदायिक उपाय क्या है?",
+      "oe": [
+        "Spraying host trees after first monsoon",
+        "Foliar spray on standing crop",
+        "Flooding sandy soils in May",
+        "Clipping leaf tips at sowing"
+      ],
+      "oh": [
+        "पहली मानसून वर्षा पर पोषी पेड़ों पर छिड़काव",
+        "खड़ी फसल पर पर्णीय छिड़काव",
+        "मई में रेतीली मिट्टी में जलभराव",
+        "बुवाई पर पत्तियों के सिरे काटना"
+      ],
+      "a": 0,
+      "ee": "Adult chafer beetles emerge en masse from soil immediately after the first monsoon shower and congregate at dusk on neem, ber, and babul trees—spraying/shaking these trees breaks the cycle.",
+      "eh": "पहली मानसून वर्षा के बाद वयस्क भृंग नीम, बेर व बबूल के पेड़ों पर एकत्र होते हैं; इन पेड़ों पर छिड़काव या भृंग इकट्ठा करना सर्वोत्तम उपाय है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Diamondback moth (Plutella xylostella), a notorious insecticide-resistant pest of cabbage and cauliflower, is effectively managed by an IIHR-developed trap cropping system using:",
+      "qh": "पत्तागोभी व फूलगोभी के कीटनाशी-प्रतिरोधी कीट डायमंडबैक मॉथ (Plutella xylostella) के नियंत्रण हेतु IIHR द्वारा विकसित ट्रैप फसल प्रणाली में किसका उपयोग होता है?",
+      "oe": [
+        "Marigold (1:16 rows)",
+        "Indian mustard (2:25 rows)",
+        "Castor (1:10 rows)",
+        "Okra (2:20 rows)"
+      ],
+      "oh": [
+        "गेंदा (1:16 कतारें)",
+        "भारतीय सरसों (2:25 कतारें)",
+        "अरंडी (1:10 कतारें)",
+        "भिंडी (2:20 कतारें)"
+      ],
+      "a": 1,
+      "ee": "Planting 2 rows of bold-seeded Indian mustard (one sown 15 days before, one 25 days after cabbage planting) for every 25 rows of cabbage traps >80% of DBM larvae.",
+      "eh": "पत्तागोभी की प्रत्येक 25 कतारों पर 2 कतार भारतीय सरसों (ट्रैप फसल) लगाने से 80% से अधिक डायमंडबैक मॉथ आकर्षित होकर नष्ट हो जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Brinjal shoot and fruit borer (Leucinodes orbonalis, Crambidae) causes 40–60% yield loss; which integrated practice forms the foundation of its IPM?",
+      "qh": "बैंगन का तना एवं फल छेदक (Leucinodes orbonalis) 40–60% उपज हानि करता है; इसके IPM की आधारशिला कौन सा एकीकृत उपाय है?",
+      "oe": [
+        "Mustard trap crop plus neem cake",
+        "Deep flooding plus sulfur dusting",
+        "Clipped withered shoots plus leucilure",
+        "Early sowing plus clipping tips"
+      ],
+      "oh": [
+        "सरसों ट्रैप फसल व नीम खली",
+        "गहरा जलभराव व गंधक बुरकाव",
+        "प्ररोह कटाई व ल्यूसील्योर ट्रैप",
+        "अगेती बुवाई व सिरे काटना"
+      ],
+      "a": 2,
+      "ee": "Weekly mechanical clipping and destruction of drooping shoots/bored fruits combined with sex pheromone traps (leucilure @ 100/ha for mass trapping) sharply curbs L. orbonalis.",
+      "eh": "साप्ताहिक रूप से मुरझाए तने व छेद वाले फल नष्ट करना तथा ल्यूसील्योर फेरोमोन ट्रैप लगाना बैंगन छेदक प्रबंधन की नींव है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Melon / cucurbit fruit fly (Bactrocera cucurbitae) is most efficiently monitored and mass-trapped using which specific male parapheromone lure?",
+      "qh": "कद्दूवर्गीय फल मक्खी (Bactrocera cucurbitae) की निगरानी और सामूहिक ट्रैपिंग किस विशिष्ट नर पैराफेरोमोन ल्योर से की जाती है?",
+      "oe": [
+        "Methyl eugenol",
+        "Helilure",
+        "Gossyplure",
+        "Cue-lure"
+      ],
+      "oh": [
+        "मिथाइल यूजीनॉल",
+        "हेलील्योर",
+        "गॉसीप्ल्योर",
+        "क्यू-ल्योर"
+      ],
+      "a": 3,
+      "ee": "Cue-lure attracts male Bactrocera cucurbitae (melon fly); Methyl eugenol attracts male Bactrocera dorsalis (Oriental/mango fruit fly).",
+      "eh": "क्यू-ल्योर कद्दूवर्गीय फल मक्खी (B. cucurbitae) को और मिथाइल यूजीनॉल आम फल मक्खी (B. dorsalis) के नर को आकर्षित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "In tomato, interplanting African tall marigold (Tagetes erecta) as a trap crop (1 row marigold : 16 rows tomato, with marigold transplanted 15 days earlier) specifically targets:",
+      "qh": "टमाटर में अफ्रीकन गेंदा (1 कतार गेंदा : 16 कतार टमाटर) को ट्रैप फसल के रूप में लगाने से विशेष रूप से किस कीट का नियंत्रण होता है?",
+      "oe": [
+        "Tomato fruit borer",
+        "Tomato whitefly",
+        "Serpentine leaf miner",
+        "Red spider mite"
+      ],
+      "oh": [
+        "टमाटर फल छेदक",
+        "टमाटर सफेद मक्खी",
+        "सर्पेन्टाइन लीफ माइनर",
+        "लाल मकड़ी"
+      ],
+      "a": 0,
+      "ee": "Srinivasan et al. (IIHR) showed synchronized flowering of African marigold attracts female Helicoverpa armigera moths to lay eggs on marigold buds instead of tomato.",
+      "eh": "अफ्रीकन गेंदे के फूल टमाटर फल छेदक (Helicoverpa armigera) की मादाओं को अंडे देने हेतु आकर्षित करते हैं, जिससे टमाटर सुरक्षित रहता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Chilli thrips (Scirtothrips dorsalis) causes characteristic 'upward boat-shaped leaf curling' (Chilli leaf curl / Murda complex), whereas broad mite (Polyphagotarsonemus latus) causes:",
+      "qh": "मिर्च थ्रिप्स (Scirtothrips dorsalis) पत्तियों में 'ऊपर की ओर नाव जैसा मुड़ाव' करता है, जबकि पीली मकड़ी (Polyphagotarsonemus latus) कौन सा लक्षण उत्पन्न करती है?",
+      "oe": [
+        "Upward leaf rolling",
+        "Downward leaf curling",
+        "Shot-hole leaf feeding",
+        "White powdery blisters"
+      ],
+      "oh": [
+        "ऊपर की ओर पत्ती मुड़ना",
+        "नीचे की ओर पत्ती मुड़ना",
+        "पत्ती में गोल छेद होना",
+        "सफेद चूर्णी फफोले"
+      ],
+      "a": 1,
+      "ee": "In chilli Murda complex: Thrips -> upward curling (boat-shaped) + elongated petioles; Broad/yellow mite -> downward curling (inverted boat) + bronzing.",
+      "eh": "मिर्च में थ्रिप्स से पत्तियाँ ऊपर की ओर मुड़ती हैं, जबकि पीली मकड़ी (माइट) से पत्तियाँ नीचे की ओर मुड़ती हैं और डंठल लंबे हो जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Which pulse storage pest (Coleoptera: Bruchidae) begins infestation in the field on maturing pods and continues breeding in stored grains, leaving circular exit holes with papery caps?",
+      "qh": "कौन सा दलहन भंडारण कीट (ब्रूकिडी) खेत में पकती फलियों से ही संक्रमण शुरू कर भंडार में प्रजनन करता है और बीजों पर गोल निकास छिद्र छोड़ता है?",
+      "oe": [
+        "Sitophilus oryzae",
+        "Tribolium castaneum",
+        "Callosobruchus chinensis",
+        "Rhyzopertha dominica"
+      ],
+      "oh": [
+        "सिटोफिलस ओराइजी",
+        "ट्राइबोलियम कैस्टैनियम",
+        "कैलोसोब्रूकस चाइनेंसिस",
+        "राइज़ोपर्था डोमिनिका"
+      ],
+      "a": 2,
+      "ee": "Pulse beetle (Callosobruchus chinensis / C. maculatus) lays white oval eggs glued to pulse seeds; grubs hollow out cotyledons and adults emerge through neat circular holes.",
+      "eh": "दलहन भृंग (Callosobruchus chinensis) दलहन बीजों पर सफेद अंडे चिपकाता है और वयस्क गोल छिद्र बनाकर बाहर निकलते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "In pigeonpea, webbing together of flowers, buds, and tender pods with silken threads and dark frass pellets is the diagnostic field symptom of:",
+      "qh": "अरहर में फूलों, कलियों और कोमल फलियों को रेशमी धागों व काले मल के साथ आपस में जाले में बाँधना किस कीट का विशिष्ट लक्षण है?",
+      "oe": [
+        "Pigeonpea pod fly",
+        "Gram pod borer",
+        "Tur plume moth",
+        "Spotted pod borer"
+      ],
+      "oh": [
+        "अरहर फली मक्खी",
+        "चना फली छेदक",
+        "तूर प्लूम मॉथ",
+        "चित्तीदार फली छेदक"
+      ],
+      "a": 3,
+      "ee": "Spotted pod borer (Maruca vitrata, Crambidae) feeds concealed inside webbed floral clusters and pods, making contact insecticides less effective unless sprayed at bud initiation.",
+      "eh": "चित्तीदार फली छेदक (Maruca vitrata) फूलों व फलियों का जाला बनाकर भीतर छिपकर खाता है, जिससे सामान्य छिड़काव कम प्रभावी होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N43_N44",
+      "qe": "Groundnut leaf miner (Aproaerema modicella, Gelechiidae) gives severely infested rainfed groundnut fields a characteristic 'burnt' appearance from a distance because larvae:",
+      "qh": "मूंगफली लीफ माइनर (Aproaerema modicella) के गंभीर प्रकोप में खेत दूर से 'जला हुआ' प्रतीत होता है क्योंकि इसके लार्वा:",
+      "oe": [
+        "Mine leaflets and web dried folds",
+        "Sever roots below soil surface",
+        "Bore into developing pegs and pods",
+        "Suck phloem from main stems"
+      ],
+      "oh": [
+        "पर्णकों में सुरंग व सूखे जाले बनाते हैं",
+        "मिट्टी के नीचे जड़ें काटते हैं",
+        "बनती खूँटियों व फलियों में छेद करते हैं",
+        "मुख्य तने से रस चूसते हैं"
+      ],
+      "a": 0,
+      "ee": "Young Aproaerema modicella larvae mine into leaflets forming brown blotches, while older larvae web adjacent leaflets together, turning the whole canopy brown and scorched.",
+      "eh": "मूंगफली लीफ माइनर के छोटे लार्वा पत्तियों में सुरंग बनाते हैं और बड़े लार्वा पत्तियों को जाले में लपेटकर पूरी फसल को झुलसा देते हैं।"
+    }
+  ]
+}

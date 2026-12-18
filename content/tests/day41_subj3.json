@@ -1,0 +1,641 @@
+{
+  "slug": "day41_subj3",
+  "title": "Day 41 · Subject Grand Test — Complete Agronomy (Mixed High-Yield IBPS AFO & CUET PG)",
+  "day": 41,
+  "phase": "Phase 3: Subject-Wise Tests",
+  "note_id": "N01-N10",
+  "duration_seconds": 1800,
+  "contents_summary": "Complete Agronomy Subject Grand Test — Mixed High-Yield IBPS AFO & CUET PG (30 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In rice-wheat cropping systems of North India, continuous puddling creates a dense subsurface plough pan at 15–20 cm depth that primarily harms the succeeding wheat crop by:",
+      "qh": "उत्तर भारत के धान-गेहूँ फसल चक्र में निरंतर पड्लिंग से 15–20 सेमी गहराई पर बनी सख्त परत अगली गेहूँ फसल को मुख्यतः कैसे नुकसान पहुँचाती है?",
+      "oe": [
+        "Restricting root penetration",
+        "Raising soil pH",
+        "Increasing weed seeds",
+        "Accelerating drainage"
+      ],
+      "oh": [
+        "जड़ प्रवेश बाधित करके",
+        "मृदा pH बढ़ाकर",
+        "खरपतवार बीज बढ़ाकर",
+        "जल निकास तेज करके"
+      ],
+      "a": 0,
+      "ee": "Puddling destroys soil aggregates and forms a compacted plough pan, causing poor aeration, waterlogging after winter rain, and restricted wheat rooting.",
+      "eh": "पड्लिंग से बनी सख्त उप-सतह परत गेहूँ की जड़ों का फैलाव रोकती है और शीतकालीन वर्षा के बाद जलभराव पैदा करती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which physiological disorder of flooded rice is characterized by rusty-brown spots on older leaves, stunted growth, and is corrected by zinc sulphate application?",
+      "qh": "जलमग्न धान का कौन सा कायिकीय विकार पुरानी पत्तियों पर जंग-जैसे भूरे धब्बों से पहचाना जाता है और जिंक सल्फेट से ठीक होता है?",
+      "oe": [
+        "Akiochi disease",
+        "Khaira disease",
+        "Pansukh disease",
+        "Straighthead disease"
+      ],
+      "oh": [
+        "अकियोची रोग",
+        "खैरा रोग",
+        "पनसुख विकार",
+        "स्ट्रेटहेड विकार"
+      ],
+      "a": 1,
+      "ee": "Khaira disease (discovered by Y.L. Nene, Pantnagar 1966) is caused by Zn deficiency; Akiochi is caused by H2S toxicity in Fe-deficient degraded paddy soils.",
+      "eh": "खैरा रोग (वाई.एल. नेने, 1966) जिंक की कमी से होता है, जबकि अकियोची रोग H2S विषाक्तता के कारण होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In direct-seeded rice (DSR), which pre-emergence herbicide is specifically recommended within 0–3 DAS to selectively control grassy weeds like Echinochloa spp.?",
+      "qh": "सीधी बुवाई वाले धान (DSR) में इकाइनोक्लोआ जैसे घासीय खरपतवारों के चयनात्मक नियंत्रण हेतु बुवाई के 0–3 दिन भीतर कौन सा शाकनाशी अनुशंसित है?",
+      "oe": [
+        "Glyphosate",
+        "Paraquat",
+        "Pendimethalin",
+        "Metribuzin"
+      ],
+      "oh": [
+        "ग्लाइफोसेट",
+        "पैराक्वाट",
+        "पेंडीमेथालिन",
+        "मेट्रिब्यूजिन"
+      ],
+      "a": 2,
+      "ee": "Pendimethalin (1.0 kg a.i./ha PE) or Pretilachlor with safener is widely used in DSR; Bispyribac-sodium (25 g a.i./ha) is the standard post-emergence herbicide.",
+      "eh": "सीधी बुवाई वाले धान में अंकुरण-पूर्व पेंडीमेथालिन तथा अंकुरण-पश्चात बिस्पाइरीबैक-सोडियम का प्रयोग किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "What is the optimum plant population per hectare for Kharif hybrid maize sown at a recommended spacing of 60 cm × 20 cm?",
+      "qh": "60 सेमी × 20 सेमी की अनुशंसित दूरी पर बोई गई खरीफ संकर मक्का के लिए प्रति हेक्टेयर आदर्श पौध संख्या कितनी होगी?",
+      "oe": [
+        "55,555 plants",
+        "66,666 plants",
+        "1,11,111 plants",
+        "83,333 plants"
+      ],
+      "oh": [
+        "55,555 पौधे",
+        "66,666 पौधे",
+        "1,11,111 पौधे",
+        "83,333 पौधे"
+      ],
+      "a": 3,
+      "ee": "Plant population = 10,000 m² / (0.60 m × 0.20 m) = 10,000 / 0.12 = 83,333 plants/ha.",
+      "eh": "पौध संख्या = 10,000 / (0.60 × 0.20) = 83,333 पौधे प्रति हेक्टेयर।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which crop exhibits the highest Water Use Efficiency (WUE, kg grain per ha-mm of water) among major Indian cereal crops under rainfed conditions?",
+      "qh": "वर्षाधीन परिस्थितियों में भारत की प्रमुख अनाज फसलों में किस फसल की जल उपयोग दक्षता (किग्रा दाना/हेक्टेयर-मिमी जल) सर्वाधिक होती है?",
+      "oe": [
+        "Finger millet",
+        "Lowland rice",
+        "Bread wheat",
+        "Spring barley"
+      ],
+      "oh": [
+        "रागी (मडुआ)",
+        "निचली भूमि धान",
+        "रोटी गेहूँ",
+        "वसंत जौ"
+      ],
+      "a": 0,
+      "ee": "Finger millet (Eleusine coracana, WUE ~13.4 kg/ha-mm) has the highest WUE among cereals, whereas lowland rice (~3.7 kg/ha-mm) has the lowest.",
+      "eh": "अनाज फसलों में रागी की जल उपयोग दक्षता सर्वाधिक (~13.4 किग्रा/हेक्टेयर-मिमी) तथा धान की सबसे कम (~3.7) होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the Penman-Monteith method recommended by FAO-56, which parameter is calculated as the standard baseline for crop water requirement estimation?",
+      "qh": "FAO-56 द्वारा अनुशंसित पेनमैन-मोंटीथ विधि में फसल जल आवश्यकता के मानक आधार के रूप में किस मापदंड की गणना की जाती है?",
+      "oe": [
+        "Effective rainfall depth",
+        "Reference evapotranspiration",
+        "Deep percolation loss",
+        "Soil infiltration rate"
+      ],
+      "oh": [
+        "प्रभावी वर्षा गहराई",
+        "संदर्भ वाष्पन-वाष्पोत्सर्जन",
+        "गहरा रिसाव हानि",
+        "मृदा अंतःस्रवण दर"
+      ],
+      "a": 1,
+      "ee": "FAO-56 Penman-Monteith computes Reference Evapotranspiration (ETo) for a hypothetical grass surface; Crop ETc = Kc × ETo.",
+      "eh": "FAO-56 पेनमैन-मोंटीथ विधि संदर्भ वाष्पन-वाष्पोत्सर्जन (ETo) की गणना करती है, जिससे फसल ETc = Kc × ETo निकलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which index proposed by Thornthwaite uses precipitation and potential evapotranspiration to classify climatic moisture regimes of agricultural regions?",
+      "qh": "थॉर्नथ्वेट द्वारा प्रस्तावित कौन सा सूचकांक वर्षा और संभावित वाष्पन-वाष्पोत्सर्जन के आधार पर कृषि क्षेत्रों की जलवायु नमी श्रेणियों को वर्गीकृत करता है?",
+      "oe": [
+        "Relative crowding",
+        "Harvest index",
+        "Moisture index",
+        "Crop stability"
+      ],
+      "oh": [
+        "सापेक्ष संकुलन",
+        "कटाई सूचकांक",
+        "नमी सूचकांक",
+        "फसल स्थिरता"
+      ],
+      "a": 2,
+      "ee": "Thornthwaite's Moisture Index (Im = [(P - PET) / PET] × 100) classifies climates from Arid to Per-humid.",
+      "eh": "थॉर्नथ्वेट का नमी सूचकांक (Im) वर्षा (P) और संभावित वाष्पन-वाष्पोत्सर्जन (PET) से जलवायु का वर्गीकरण करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "If 1 cusec (cubic foot per second) of irrigation water flows continuously into a field for 1 hour, approximately how many litres of water are delivered?",
+      "qh": "यदि 1 क्यूसेक (घन फुट प्रति सेकंड) सिंचाई जल 1 घंटे तक लगातार खेत में बहता है, तो लगभग कितने लीटर जल की आपूर्ति होती है?",
+      "oe": [
+        "28,300 litres",
+        "56,600 litres",
+        "2,40,000 litres",
+        "1,01,880 litres"
+      ],
+      "oh": [
+        "28,300 लीटर",
+        "56,600 लीटर",
+        "2,40,000 लीटर",
+        "1,01,880 लीटर"
+      ],
+      "a": 3,
+      "ee": "1 cusec = 28.3 litres/second. In 1 hour (3,600 seconds), total water delivered = 28.3 × 3,600 = 1,01,880 litres (~102 m³).",
+      "eh": "1 क्यूसेक = 28.3 लीटर/सेकंड; 1 घंटे (3600 सेकंड) में 28.3 × 3600 = 1,01,880 लीटर जल मिलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the 'Aerobic Rice' cultivation system, rice is grown like an upland crop without standing water primarily to save what percentage of irrigation water?",
+      "qh": "'एरोबिक धान' खेती प्रणाली में खड़े पानी के बिना ऊँची भूमि की फसल की तरह धान उगाकर मुख्यतः कितने प्रतिशत सिंचाई जल की बचत की जाती है?",
+      "oe": [
+        "40 to 50 percent",
+        "20 to 25 percent",
+        "10 to 15 percent",
+        "75 to 85 percent"
+      ],
+      "oh": [
+        "40 से 50 प्रतिशत",
+        "20 से 25 प्रतिशत",
+        "10 से 15 प्रतिशत",
+        "75 से 85 प्रतिशत"
+      ],
+      "a": 0,
+      "ee": "Aerobic rice uses specially bred varieties in non-puddled, non-saturated soils, saving 40–50% water compared to conventional flooded transplanted paddy.",
+      "eh": "एरोबिक धान बिना पड्लिंग और खड़े पानी के उगाया जाता है, जिससे पारंपरिक धान की तुलना में 40–50% जल बचता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which pulse crop fixes the lowest amount of atmospheric nitrogen due to poor nodulation and is often termed a 'shy nodulator' requiring higher starter N?",
+      "qh": "कौन सी दलहन फसल कमजोर ग्रंथि निर्माण के कारण सबसे कम वायुमंडलीय नाइट्रोजन स्थिर करती है और इसे अधिक प्रारंभिक नाइट्रोजन की आवश्यकता होती है?",
+      "oe": [
+        "Blackgram",
+        "French bean",
+        "Chickpea",
+        "Cowpea"
+      ],
+      "oh": [
+        "उड़द",
+        "राजमा",
+        "चना",
+        "लोबिया"
+      ],
+      "a": 1,
+      "ee": "French bean / Rajmash (Phaseolus vulgaris) is a shy nodulator in Indian plains and requires 100–120 kg N/ha unlike other pulses (20 kg N/ha starter).",
+      "eh": "राजमा (Phaseolus vulgaris) में नाइट्रोजन ग्रंथियां बहुत कम बनती हैं, इसलिए इसमें 100–120 किग्रा N/हेक्टेयर देना पड़ता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In sugarcane, the 'Trench method' of planting (30 cm deep trenches) is specially adopted in coastal cyclonic belts like Tamil Nadu and Andhra Pradesh to:",
+      "qh": "तमिलनाडु और आंध्र प्रदेश जैसे तटीय चक्रवाती क्षेत्रों में गन्ने की 'ट्रेंच विधि' (30 सेमी गहरी खाई) विशेष रूप से किसके लिए अपनाई जाती है?",
+      "oe": [
+        "Eliminate weeding",
+        "Reduce seed rate",
+        "Prevent wind lodging",
+        "Advance germination"
+      ],
+      "oh": [
+        "निराई समाप्त करना",
+        "बीज दर कम करना",
+        "हवा से गिरना रोकना",
+        "अंकुरण तेज करना"
+      ],
+      "a": 2,
+      "ee": "Deep trench planting anchors the root system firmly and facilitates earthing up, minimizing lodging during coastal cyclones.",
+      "eh": "गहरी खाई (ट्रेंच) विधि जड़ों को मजबूत सहारा देती है जिससे तटीय चक्रवाती हवाओं में गन्ना गिरने से बचता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which herbicide is a selective post-emergence graminicide (ACCase inhibitor) widely used to control grassy weeds in broadleaf crops like soybean and groundnut?",
+      "qh": "सोयाबीन और मूंगफली जैसी चौड़ी पत्ती वाली फसलों में घासीय खरपतवारों के चयनात्मक अंकुरण-पश्चात नियंत्रण हेतु कौन सा ACCase अवरोधक शाकनाशी प्रयुक्त होता है?",
+      "oe": [
+        "Carfentrazone-ethyl",
+        "Metsulfuron-methyl",
+        "2,4-D sodium salt",
+        "Quizalofop-ethyl"
+      ],
+      "oh": [
+        "कार्फेंट्राजोन-एथिल",
+        "मेटसल्फ्यूरॉन-मेथिल",
+        "2,4-D सोडियम लवण",
+        "क्विज़ालोफॉप-एथिल"
+      ],
+      "a": 3,
+      "ee": "Quizalofop-ethyl and Fenoxaprop-p-ethyl inhibit ACCase, selectively killing grassy weeds in broadleaf crops; 2,4-D and Metsulfuron target broadleaves.",
+      "eh": "क्विज़ालोफॉप-एथिल एक ACCase अवरोधक है जो चौड़ी पत्ती वाली फसलों में घासीय खरपतवारों को चयनात्मक रूप से नष्ट करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "When 2,4-D is accidentally drifted onto a standing cotton field, which characteristic symptom immediately develops on newly emerging cotton leaves?",
+      "qh": "यदि 2,4-D शाकनाशी का छिड़काव हवा से उड़कर खड़ी कपास फसल पर पड़ जाए, तो नई पत्तियों पर तुरंत कौन सा विशिष्ट लक्षण प्रकट होता है?",
+      "oe": [
+        "Finger-like strapping",
+        "Interveinal chlorosis",
+        "Marginal leaf scorch",
+        "Powdery white coating"
+      ],
+      "oh": [
+        "उँगली-नुमा पर्ण संकुचन",
+        "शिरा-मध्य हरिमाहीनता",
+        "पर्ण किनारा झुलसन",
+        "सफेद चूर्णिल आवरण"
+      ],
+      "a": 0,
+      "ee": "Cotton is extremely sensitive to auxin-type 2,4-D drift, developing severe epinasty, cupping, and finger-like (shoe-string/strapping) leaf malformation.",
+      "eh": "कपास 2,4-D के प्रति अत्यंत संवेदनशील है; इसके संपर्क से नई पत्तियाँ सिकुड़कर उँगली-नुमा (Strapping) हो जाती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Bt cotton (Bollgard-II), which two Cry protein genes from Bacillus thuringiensis provide dual-gene resistance against American and spotted bollworms?",
+      "qh": "बीटी कपास (बोलगार्ड-II) में बैसिलस थुरिंजिएंसिस के कौन से दो क्राई (Cry) प्रोटीन जीन अमेरिकन और चित्तीदार सुंडी के विरुद्ध दोहरा प्रतिरोध देते हैं?",
+      "oe": [
+        "Cry1Ab and Cry3Aa",
+        "Cry1Ac and Cry2Ab",
+        "Cry2Aa and Cry9C",
+        "Cry1Fa and Cry3Bb"
+      ],
+      "oh": [
+        "Cry1Ab एवं Cry3Aa",
+        "Cry1Ac एवं Cry2Ab",
+        "Cry2Aa एवं Cry9C",
+        "Cry1Fa एवं Cry3Bb"
+      ],
+      "a": 1,
+      "ee": "Bollgard-I had single gene Cry1Ac; Bollgard-II stacks Cry1Ac + Cry2Ab for broader lepidopteran control and delayed resistance.",
+      "eh": "बोलगार्ड-I में केवल Cry1Ac था, जबकि बोलगार्ड-II में दोहरे प्रतिरोध हेतु Cry1Ac और Cry2Ab दोनों जीन शामिल हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The practice of planting 5 rows of non-Bt cotton around the border (or 5% RIB seed mix) of a Bt cotton field is mandated primarily to:",
+      "qh": "बीटी कपास के खेत के चारों ओर गैर-बीटी कपास की 5 पंक्तियाँ (या 5% RIB मिश्रण) बोना मुख्यतः किस उद्देश्य से अनिवार्य किया गया है?",
+      "oe": [
+        "Improve lint length",
+        "Increase cross pollination",
+        "Delay pest resistance",
+        "Prevent soil erosion"
+      ],
+      "oh": [
+        "रेशे की लंबाई बढ़ाना",
+        "पर-परागण को बढ़ाना",
+        "कीट प्रतिरोधकता रोकना",
+        "मृदा अपरदन रोकना"
+      ],
+      "a": 2,
+      "ee": "Refugia (non-Bt plants) maintain susceptible bollworm populations that mate with any rare resistant moths, delaying evolution of Bt resistance.",
+      "eh": "रेफ्यूजिया (गैर-बीटी कपास) संवेदनशील कीटों की संख्या बनाए रखकर बीटी के प्रति कीट प्रतिरोधकता के विकास को रोकता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the cropping system of Eastern India, 'Boro' rice is uniquely grown during which season to escape monsoon flood damage and achieve high yields?",
+      "qh": "पूर्वी भारत की फसल प्रणाली में मानसूनी बाढ़ से बचने और उच्च उपज प्राप्त करने हेतु 'बोरो' धान विशेष रूप से किस मौसम में उगाया जाता है?",
+      "oe": [
+        "August to December",
+        "June to October",
+        "April to August",
+        "November to May"
+      ],
+      "oh": [
+        "अगस्त से दिसंबर",
+        "जून से अक्टूबर",
+        "अप्रैल से अगस्त",
+        "नवंबर से मई"
+      ],
+      "a": 3,
+      "ee": "Eastern India's three rice seasons: Aus (autumn, May–Sept), Aman (winter/Kharif, June–Dec), and Boro (summer/spring, Nov–May under high solar radiation).",
+      "eh": "बोरो धान नवंबर–दिसंबर में बोकर अप्रैल–मई में काटा जाता है; अधिक सूर्यप्रकाश के कारण इसकी उत्पादकता सर्वाधिक होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which crop is classified as a 'day-neutral' crop among the following, allowing its cultivation across Kharif, Rabi, and Zaid seasons in India?",
+      "qh": "निम्नलिखित में से कौन सी फसल 'दिवस-उदासीन' (Day-neutral) श्रेणी में आती है, जिससे इसकी खेती खरीफ, रबी और जायद तीनों मौसमों में संभव है?",
+      "oe": [
+        "Sunflower",
+        "Soybean",
+        "Bread wheat",
+        "Chickpea"
+      ],
+      "oh": [
+        "सूरजमुखी",
+        "सोयाबीन",
+        "रोटी गेहूँ",
+        "चना"
+      ],
+      "a": 0,
+      "ee": "Sunflower (and maize, cotton, tomato) is photo-insensitive (day-neutral); Soybean is short-day; Wheat and Chickpea are long-day plants.",
+      "eh": "सूरजमुखी दिवस-उदासीन फसल है जिसे तीनों मौसमों में उगाया जा सकता है; सोयाबीन अल्प-दिवसीय और गेहूँ/चना दीर्घ-दिवसीय हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The concept of 'Leaf Colour Chart' (LCC) developed by IRRI is utilized in rice and wheat fields primarily to optimize the timing of:",
+      "qh": "IRRI द्वारा विकसित 'लीफ कलर चार्ट' (LCC) का उपयोग धान और गेहूँ के खेतों में मुख्यतः किसके अनुप्रयोग समय को अनुकूलित करने हेतु किया जाता है?",
+      "oe": [
+        "Basal phosphorus application",
+        "Split nitrogen top-dressing",
+        "Potash foliar spraying",
+        "Zinc soil incorporation"
+      ],
+      "oh": [
+        "आधार फॉस्फोरस प्रयोग",
+        "नाइट्रोजन टॉप-ड्रेसिंग",
+        "पोटाश पर्णीय छिड़काव",
+        "जिंक मृदा निगमन"
+      ],
+      "a": 1,
+      "ee": "LCC measures leaf greenness (chlorophyll index); when readings drop below threshold (4 for rice/wheat, 3 for Basmati), real-time N top-dressing is applied, saving 15–20% urea.",
+      "eh": "लीफ कलर चार्ट पत्तियों के हरेपन के आधार पर वास्तविक समय में नाइट्रोजन टॉप-ड्रेसिंग तय करता है, जिससे 15–20% यूरिया बचता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In soybean cultivation, applying Rhizobium inoculation along with which micronutrient markedly enhances nitrogenase enzyme activity in root nodules?",
+      "qh": "सोयाबीन की खेती में राइजोबियम टीकाकरण के साथ किस सूक्ष्म पोषक तत्व का प्रयोग जड़ ग्रंथियों में नाइट्रोजनेज एंजाइम की सक्रियता को बढ़ाता है?",
+      "oe": [
+        "Chlorine",
+        "Boron",
+        "Molybdenum",
+        "Sodium"
+      ],
+      "oh": [
+        "क्लोरीन",
+        "बोरॉन",
+        "मोलिब्डेनम",
+        "सोडियम"
+      ],
+      "a": 2,
+      "ee": "Molybdenum (Mo) is an essential structural component of the Fe-Mo cofactor of nitrogenase enzyme responsible for biological N2 fixation.",
+      "eh": "मोलिब्डेनम नाइट्रोजनेज एंजाइम के Fe-Mo सहकारक का अनिवार्य घटक है जो जैविक नाइट्रोजन स्थिरीकरण को बढ़ाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which tillage system leaves the entire soil undisturbed except a narrow 5–10 cm slot opened solely for seed and fertilizer placement?",
+      "qh": "कौन सी भूपरिष्करण प्रणाली केवल बीज और उर्वरक डालने के लिए 5–10 सेमी संकीर्ण खाँचा खोलकर शेष पूरी मृदा को बिना छेड़े छोड़ देती है?",
+      "oe": [
+        "Ridge tillage",
+        "Conventional tillage",
+        "Subsoil tillage",
+        "Zero tillage"
+      ],
+      "oh": [
+        "मेड़ भूपरिष्करण",
+        "पारंपरिक भूपरिष्करण",
+        "उप-मृदा भूपरिष्करण",
+        "शून्य भूपरिष्करण"
+      ],
+      "a": 3,
+      "ee": "Zero tillage (No-till, pioneered by Jethro Tull's antithesis / Triplett) eliminates primary tillage, opening only a narrow slit for seed/fertilizer.",
+      "eh": "शून्य भूपरिष्करण में प्राथमिक जुताई के बिना केवल बीज व उर्वरक के लिए संकीर्ण खाँचा खोला जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which crop rotation is scientifically classified as an 'exhaustive-restorative' sequence that naturally replenishes soil nitrogen and breaks cereal pest cycles?",
+      "qh": "कौन सा फसल चक्र वैज्ञानिक रूप से 'शोषक-पुनर्स्थापक' क्रम है जो प्राकृतिक रूप से मृदा नाइट्रोजन की पूर्ति करता है और अनाज कीट चक्र तोड़ता है?",
+      "oe": [
+        "Maize followed by Chickpea",
+        "Rice followed by Wheat",
+        "Sorghum followed by Barley",
+        "Cotton followed by Sugarcane"
+      ],
+      "oh": [
+        "मक्का के बाद चना",
+        "धान के बाद गेहूँ",
+        "ज्वार के बाद जौ",
+        "कपास के बाद गन्ना"
+      ],
+      "a": 0,
+      "ee": "Pairing an exhaustive cereal (maize) with a restorative legume (chickpea) balances nutrient removal, fixes atmospheric N, and disrupts pest/weed carryover.",
+      "eh": "अनाज फसल (मक्का) के बाद दलहन (चना) उगाने से नाइट्रोजन स्थिरीकरण होता है और कीट-खरपतवार चक्र टूटता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In dryland contingency planning, if monsoon onset is delayed by 4–6 weeks (late July), which agronomic adjustment is most effective for Kharif fields?",
+      "qh": "शुष्कभूमि आकस्मिक योजना में यदि मानसून 4–6 सप्ताह देर (जुलाई अंत) से आए, तो खरीफ खेतों के लिए कौन सा सस्य समायोजन सर्वाधिक प्रभावी है?",
+      "oe": [
+        "Increase nitrogen dose by half",
+        "Switch to short-duration pulses",
+        "Keep land fallow until winter",
+        "Double the irrigation depth"
+      ],
+      "oh": [
+        "नाइट्रोजन मात्रा आधी बढ़ाना",
+        "कम अवधि की दलहन अपनाना",
+        "खेत को शीतकाल तक परती रखना",
+        "सिंचाई गहराई दोगुनी करना"
+      ],
+      "a": 1,
+      "ee": "Under delayed monsoon onset, replacing long-duration cereals/cotton with short-duration pulses (moong, urad, cowpea, horsegram) or oilseeds (sesame) ensures assured harvest.",
+      "eh": "मानसून में देरी होने पर लंबी अवधि की फसलों के स्थान पर कम अवधि की दलहन (मूंग, उड़द, लोबिया) अपनाना सर्वोत्तम आकस्मिक उपाय है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which metric evaluates the fraction of total biological dry matter (above-ground biomass) partitioned into economically harvestable grain yield?",
+      "qh": "कौन सा मापदंड कुल जैविक शुष्क पदार्थ (भूमि के ऊपर का बायोमास) के आर्थिक रूप से उपयोगी दाना उपज में विभाजन को दर्शाता है?",
+      "oe": [
+        "Crop growth rate",
+        "Leaf area index",
+        "Harvest index",
+        "Net assimilation rate"
+      ],
+      "oh": [
+        "फसल वृद्धि दर",
+        "पर्ण क्षेत्र सूचकांक",
+        "कटाई सूचकांक",
+        "शुद्ध स्वांगीकरण दर"
+      ],
+      "a": 2,
+      "ee": "Harvest Index (Donald, 1962) = (Economic yield / Biological yield) × 100. Modern dwarf wheat and rice achieve HI of 45–50%.",
+      "eh": "कटाई सूचकांक (डोनाल्ड, 1962) = (आर्थिक उपज / जैविक उपज) × 100; आधुनिक बौने गेहूँ व धान में यह 45–50% होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In groundnut, which botanical growth habit type has a shorter duration (95–105 days), lacks seed dormancy, and matures synchronously at the plant base?",
+      "qh": "मूंगफली का कौन सा वानस्पतिक वृद्धि प्रकार कम अवधि (95–105 दिन) का होता है, जिसमें बीज सुषुप्तावस्था नहीं होती और फलियां जड़ के पास एक साथ पकती हैं?",
+      "oe": [
+        "Trailing wild type",
+        "Spreading type",
+        "Semi-spreading type",
+        "Bunch type"
+      ],
+      "oh": [
+        "लता जंगली प्रकार",
+        "फैलने वाला प्रकार",
+        "अर्ध-फैलने वाला प्रकार",
+        "गुच्छेदार प्रकार"
+      ],
+      "a": 3,
+      "ee": "Bunch (erect/Spanish-Valencia, Arachis hypogaea ssp. fastigiata) matures in 95–105 days with no seed dormancy; Virginia spreading types (ssp. hypogaea) take 125–140 days with dormancy.",
+      "eh": "गुच्छेदार (Bunch) मूंगफली 95–105 दिन में पकती है और इसमें बीज सुषुप्तावस्था नहीं होती, जबकि फैलने वाली किस्मों में सुषुप्तावस्था होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In irrigated wheat, applying 'Sulfosulfuron' (25 g a.i./ha at 30–35 DAS) is widely recommended, yet it must be avoided if the farmer plans to grow which crop immediately after wheat?",
+      "qh": "सिंचित गेहूँ में सल्फोसल्फ्यूरॉन (25 ग्राम सक्रिय तत्व/हेक्टेयर) अनुशंसित है, परंतु यदि गेहूँ के तुरंत बाद कौन सी फसल लेनी हो तो इसका प्रयोग नहीं करना चाहिए?",
+      "oe": [
+        "Sorghum or Maize",
+        "Transplanted Rice",
+        "Pigeonpea crop",
+        "Sugarcane ratoon"
+      ],
+      "oh": [
+        "ज्वार या मक्का",
+        "रोपाई वाला धान",
+        "अरहर की फसल",
+        "गन्ने की पेड़ी"
+      ],
+      "a": 0,
+      "ee": "Sulfosulfuron has residual soil persistence that causes severe phytotoxicity to succeeding sensitive crops like sorghum and maize.",
+      "eh": "सल्फोसल्फ्यूरॉन का अवशिष्ट प्रभाव मृदा में रहता है, जो गेहूँ के बाद बोई जाने वाली ज्वार और मक्का को गंभीर क्षति पहुँचाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which seed rate (kg/ha) is standard for timely-sown irrigated dwarf bread wheat using a seed-cum-fertilizer drill in North Indian plains?",
+      "qh": "उत्तर भारत के मैदानी क्षेत्रों में समय पर बोए गए सिंचित बौने गेहूँ के लिए सीड-ड्रिल द्वारा मानक बीज दर (किग्रा/हेक्टेयर) कितनी है?",
+      "oe": [
+        "50 kg/ha",
+        "100 kg/ha",
+        "150 kg/ha",
+        "200 kg/ha"
+      ],
+      "oh": [
+        "50 किग्रा/हेक्टेयर",
+        "100 किग्रा/हेक्टेयर",
+        "150 किग्रा/हेक्टेयर",
+        "200 किग्रा/हेक्टेयर"
+      ],
+      "a": 1,
+      "ee": "Timely sown irrigated wheat uses 100 kg/ha (late sown or bold-seeded uses 125 kg/ha; dibbling uses 25–30 kg/ha).",
+      "eh": "समय पर बुवाई हेतु गेहूँ की मानक बीज दर 100 किग्रा/हेक्टेयर तथा पछेती बुवाई हेतु 125 किग्रा/हेक्टेयर होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In sugarbeet and mustard, which mineral element is essential for oil synthesis and amino acid (cysteine, methionine) formation, giving best response when supplied via gypsum or SSP?",
+      "qh": "सरसों जैसी तिलहनी फसलों में तेल संश्लेषण और सल्फर-युक्त अमीनो अम्ल (सिस्टीन, मेथियोनीन) निर्माण हेतु कौन सा तत्व अनिवार्य है?",
+      "oe": [
+        "Cobalt",
+        "Silicon",
+        "Sulphur",
+        "Chlorine"
+      ],
+      "oh": [
+        "कोबाल्ट",
+        "सिलिकॉन",
+        "गंधक (सल्फर)",
+        "क्लोरीन"
+      ],
+      "a": 2,
+      "ee": "Sulphur (20–40 kg S/ha via gypsum or SSP) directly boosts oil percentage, glucosinolate balance, and seed yield in brassicas and groundnut.",
+      "eh": "तिलहनी फसलों (सरसों, मूंगफली) में तेल संश्लेषण व उपज बढ़ाने हेतु गंधक (सल्फर) अत्यंत आवश्यक तत्व है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The phenomenon where a crop releases allelochemicals into the soil that inhibit germination or growth of neighboring weeds or succeeding crops (e.g., sorgoleone in sorghum) is:",
+      "qh": "वह घटना जिसमें कोई फसल मृदा में ऐसे रसायन छोड़ती है जो आसपास के खरपतवारों या अगली फसल के अंकुरण को रोकते हैं (जैसे ज्वार में सोर्गोलिओन), क्या कहलाती है?",
+      "oe": [
+        "Thigmotropism",
+        "Autotoxicity",
+        "Phototropism",
+        "Allelopathy"
+      ],
+      "oh": [
+        "स्पर्शानुवर्तन",
+        "स्व-विषाक्तता",
+        "प्रकाशानुवर्तन",
+        "एलेलोपैथी"
+      ],
+      "a": 3,
+      "ee": "Allelopathy (coined by Hans Molisch, 1937) involves biochemical inhibition via root exudates or residue leachates (e.g., sorgoleone in sorghum, parthenin in Parthenium).",
+      "eh": "एलेलोपैथी (मोलिश, 1937) में पौधे द्वारा स्रावित रसायन अन्य पौधों/खरपतवारों की वृद्धि को अवरुद्ध करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In sprinkler irrigation design, operating under wind speeds exceeding 15 km/h primarily reduces irrigation performance by:",
+      "qh": "फव्वारा (स्प्रिंकलर) सिंचाई प्रणाली में 15 किमी/घंटा से अधिक हवा की गति पर संचालन करने से सिंचाई प्रदर्शन मुख्यतः कैसे प्रभावित होता है?",
+      "oe": [
+        "Distorting spray uniformity",
+        "Increasing pipe pressure",
+        "Blocking nozzle filters",
+        "Causing deep percolation"
+      ],
+      "oh": [
+        "छिड़काव एकरूपता बिगड़कर",
+        "पाइप दबाव बढ़ाकर",
+        "नोजल फिल्टर बंद करके",
+        "गहरा रिसाव बढ़ाकर"
+      ],
+      "a": 0,
+      "ee": "High winds (>15 km/h) cause drift and uneven water distribution (low Christiansen's Uniformity Coefficient) plus higher evaporation losses.",
+      "eh": "15 किमी/घंटा से तेज हवा में फव्वारे की बूंदें उड़ने से जल वितरण की एकरूपता (Uniformity) बिगड़ जाती है और वाष्पीकरण हानि बढ़ती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the classification of Indian agricultural droughts, when seasonal rainfall deficiency exceeds 25% of the normal long-period average over a region, it is defined as:",
+      "qh": "भारतीय कृषि सूखे के वर्गीकरण में जब किसी क्षेत्र में मौसमी वर्षा की कमी दीर्घकालिक सामान्य औसत से 25% से अधिक होती है, तो इसे क्या कहा जाता है?",
+      "oe": [
+        "Hydrological drought",
+        "Meteorological drought",
+        "Physiological drought",
+        "Socioeconomic drought"
+      ],
+      "oh": [
+        "जल-वैज्ञानिक सूखा",
+        "मौसम संबंधी सूखा",
+        "कायिकीय सूखा",
+        "सामाजिक-आर्थिक सूखा"
+      ],
+      "a": 1,
+      "ee": "IMD defines Meteorological drought when seasonal rainfall is <75% of normal (deficit >25%); severe drought is deficit >50%.",
+      "eh": "IMD के अनुसार सामान्य वर्षा से 25% से अधिक की कमी 'मौसम संबंधी सूखा' (Meteorological drought) तथा >50% कमी गंभीर सूखा कहलाती है।"
+    }
+  ]
+}

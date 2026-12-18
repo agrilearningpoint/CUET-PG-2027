@@ -1,0 +1,641 @@
+{
+  "slug": "day49_subj3",
+  "title": "Day 49 · Subject Grand Test — Complete Ag Engineering, Statistics & Extension",
+  "day": 49,
+  "phase": "Phase 3: Subject-Wise Tests",
+  "note_id": "N56-N60",
+  "duration_seconds": 1800,
+  "contents_summary": "Subject Grand Test: Complete Ag Engineering, Statistics & Extension (30 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In a 4-stroke tractor engine, which component stores rotational kinetic energy during the power stroke and releases it during the three idle strokes to keep crankshaft speed uniform?",
+      "qh": "4-स्ट्रोक ट्रैक्टर इंजन में कौन सा पुर्जा पावर स्ट्रोक के दौरान घूर्णी गतिज ऊर्जा संग्रहित करता है और शेष तीन निष्क्रिय स्ट्रोक में क्रैंकशाफ्ट की गति एकसमान रखता है?",
+      "oe": [
+        "Flywheel",
+        "Camshaft",
+        "Carburettor",
+        "Connecting rod"
+      ],
+      "oh": [
+        "फ्लाईव्हील (गतिपालक चक्र)",
+        "कैमशाफ्ट",
+        "कार्ब्यूरेटर",
+        "कनेक्टिंग रॉड"
+      ],
+      "a": 0,
+      "ee": "The heavy cast-iron flywheel smooths cyclic torque pulses across the four strokes; the camshaft opens and closes intake/exhaust valves at half crankshaft speed.",
+      "eh": "भारी फ्लाईव्हील पावर स्ट्रोक की ऊर्जा संचित कर शेष तीन स्ट्रोक में क्रैंकशाफ्ट को एकसमान गति से घुमाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In a diesel tractor's fuel-injection system, what is the specific function of the Governor?",
+      "qh": "डीजल ट्रैक्टर की ईंधन-इंजेक्शन प्रणाली में गवर्नर (Governor) का विशिष्ट कार्य क्या होता है?",
+      "oe": [
+        "Filtering water from diesel",
+        "Maintaining constant engine speed",
+        "Increasing compression ratio",
+        "Cooling engine lubricant oil"
+      ],
+      "oh": [
+        "डीजल से पानी छानना",
+        "स्थिर इंजन गति बनाए रखना",
+        "संपीड़न अनुपात बढ़ाना",
+        "इंजन स्नेहक तेल ठंडा करना"
+      ],
+      "a": 1,
+      "ee": "The governor automatically adjusts fuel delivery to the injectors whenever field draft load fluctuates, keeping engine RPM steady at the throttle setting.",
+      "eh": "गवर्नर खेत में भार (लोड) घटने-बढ़ने पर ईंधन आपूर्ति को स्वचालित रूप से नियंत्रित कर इंजन की गति (RPM) स्थिर रखता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which tillage system—widely promoted in the Indo-Gangetic rice–wheat belt to stop stubble burning—sows wheat directly into standing paddy residue using inverted-T furrow openers?",
+      "qh": "पराली जलाने से रोकने हेतु गंगा के मैदानों की धान-गेहूँ प्रणाली में कौन सी जुताई तकनीक उल्टे-T (Inverted-T) कूड़ ओपनर से खड़ी पराली में सीधे गेहूँ बोती है?",
+      "oe": [
+        "Conventional mouldboard tillage",
+        "Deep subsoiler ripping",
+        "Happy Seeder zero tillage",
+        "Cross-harrow ridge tillage"
+      ],
+      "oh": [
+        "पारंपरिक मोल्डबोर्ड जुताई",
+        "गहरी सबसॉइलर जुताई",
+        "हैप्पी सीडर शून्य जुताई",
+        "क्रॉस-हैरो मेड़ जुताई"
+      ],
+      "a": 2,
+      "ee": "Happy Seeder (developed by PAU Ludhiana & ACIAR) cuts and lifts paddy straw as surface mulch while sowing wheat directly into undisturbed soil with inverted-T openers.",
+      "eh": "हैप्पी सीडर (PAU लुधियाना) धान के अवशेषों को पलवार के रूप में बिछाते हुए बिना जुताई सीधे गेहूँ की बुवाई करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In farm tractor tyre maintenance, 'Ballasting' (filling rear tractor tyres 75% with water/calcium chloride solution or adding cast-iron wheel weights) is performed primarily to:",
+      "qh": "ट्रैक्टर टायर प्रबंधन में 'बैलास्टिंग' (पिछले टायरों में 75% जल/CaCl2 भरना या लोहे के भार लगाना) मुख्य रूप से किस उद्देश्य से किया जाता है?",
+      "oe": [
+        "Increase highway road speed",
+        "Lower hydraulic oil temperature",
+        "Decrease soil compaction depth",
+        "Reduce wheel slip and raise traction"
+      ],
+      "oh": [
+        "सड़क पर गति बढ़ाने हेतु",
+        "हाइड्रोलिक तेल तापमान कम करने हेतु",
+        "मृदा संघनन गहराई घटाने हेतु",
+        "पहिया फिसलन घटाकर कर्षण बढ़ाने हेतु"
+      ],
+      "a": 3,
+      "ee": "Ballasting increases weight on the drive wheels, minimizing wheel slippage (target 10–15% in tilled soil) and improving drawbar pull and fuel economy.",
+      "eh": "बैलास्टिंग से पिछले पहियों पर भार बढ़ता है जिससे पहियों की फिसलन घटती है और कर्षण शक्ति व ईंधन दक्षता बढ़ती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In a solar photovoltaic (SPV) agricultural water pumping system, which semiconductor device converts incident sunlight directly into direct current (DC) electricity?",
+      "qh": "सौर फोटोवोल्टिक (SPV) कृषि जल पंपिंग प्रणाली में कौन सा अर्धचालक उपकरण सूर्य के प्रकाश को सीधे दिष्ट धारा (DC) विद्युत में परिवर्तित करता है?",
+      "oe": [
+        "Silicon solar cell",
+        "Thermocouple junction",
+        "Piezoelectric crystal",
+        "Induction alternator"
+      ],
+      "oh": [
+        "सिलिकॉन सौर सेल",
+        "थर्मोकपल जंक्शन",
+        "पीज़ोइलेक्ट्रिक क्रिस्टल",
+        "इंडक्शन ऑल्टरनेटर"
+      ],
+      "a": 0,
+      "ee": "Crystalline silicon photovoltaic cells convert solar photons directly into DC electricity via the photovoltaic effect (typically 15–22% commercial efficiency).",
+      "eh": "सिलिकॉन फोटोवोल्टिक सेल प्रकाश-विद्युत प्रभाव द्वारा सौर विकिरण को सीधे DC बिजली में परिवर्तित करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In irrigation scheduling and conveyance, 'Conveyance Efficiency' (Ec) specifically measures water losses occurring between:",
+      "qh": "सिंचाई अभियांत्रिकी में 'वहन दक्षता' (Conveyance Efficiency, Ec) विशेष रूप से किन दो बिंदुओं के बीच होने वाली जल हानि को मापती है?",
+      "oe": [
+        "Root zone and deep aquifer",
+        "Water source and field turnout",
+        "Field turnout and plant canopy",
+        "Leaf stomata and atmosphere"
+      ],
+      "oh": [
+        "जड़-क्षेत्र और गहरे जलभृत",
+        "जल स्रोत और खेत के प्रवेश बिंदु",
+        "खेत प्रवेश और फसल छत्र",
+        "पर्ण रंध्र और वायुमंडल"
+      ],
+      "a": 1,
+      "ee": "Ec = (Wf / Wd) × 100, where Wf is water delivered to the field and Wd is water diverted from the canal/pump source (lining canals raises Ec).",
+      "eh": "वहन दक्षता Ec = (खेत तक पहुँचा जल / स्रोत से छोड़ा गया जल) × 100; पक्की नालियों से यह दक्षता बढ़ती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which drip irrigation filtration unit is specifically installed at the head control assembly when pumping pond or canal water heavily loaded with algae and organic suspended matter?",
+      "qh": "शैवाल और जैविक निलंबित कणों से युक्त तालाब या नहर के पानी से ड्रिप सिंचाई करते समय हेड यूनिट पर कौन सा विशिष्ट फिल्टर लगाया जाता है?",
+      "oe": [
+        "Hydrocyclone sand separator",
+        "Screen mesh filter only",
+        "Sand media gravel filter",
+        "Venturi fertilizer injector"
+      ],
+      "oh": [
+        "हाइड्रोसाइक्लोन बालू पृथक्कारक",
+        "केवल स्क्रीन जाली फिल्टर",
+        "सैंड मीडिया (ग्रेवल) फिल्टर",
+        "वेंचुरी उर्वरक इंजेक्टर"
+      ],
+      "a": 2,
+      "ee": "Sand/media filters trap algae and organic debris from surface water; hydrocyclone separators remove heavy sand/silt from borewells; screen/disc filters serve as secondary fine filtration.",
+      "eh": "सैंड मीडिया फिल्टर तालाब/नहर के पानी से शैवाल व जैविक कचरा छानता है, जबकि हाइड्रोसाइक्लोन बोरवेल की रेत अलग करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the design of a Parshall Flume used to measure open-channel irrigation water flow, its major advantage over standard sharp-crested weirs in flat Indian command areas is:",
+      "qh": "खुली नहरों में सिंचाई जल मापन हेतु पार्शल फ्लूम (Parshall flume) का समतल भारतीय कमांड क्षेत्रों में सामान्य वियर की तुलना में प्रमुख लाभ क्या है?",
+      "oe": [
+        "Zero construction cost",
+        "Requires no calibration chart",
+        "Works in pressurized pipes",
+        "Minimal head loss and self-cleaning"
+      ],
+      "oh": [
+        "शून्य निर्माण लागत",
+        "कैलिब्रेशन चार्ट की आवश्यकता नहीं",
+        "दाबयुक्त पाइपों में कार्यशील",
+        "न्यूनतम शीर्ष हानि और स्वतः सफाई"
+      ],
+      "a": 3,
+      "ee": "Parshall flumes operate with very small head loss (suitable for flat grades) and high throat velocity prevents silt deposition (self-cleaning).",
+      "eh": "पार्शल फ्लूम में शीर्ष हानि (Head loss) बहुत कम होती है और तेज वेग के कारण गाद नहीं जमती (स्वतः सफाई)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In post-harvest engineering, what is the standard psychometric property measured by the difference between Dry-Bulb Temperature and Wet-Bulb Temperature of drying air?",
+      "qh": "कटाई-पश्चात अभियांत्रिकी में, शुष्कन वायु के शुष्क-बल्ब तापमान (DBT) और आर्द्र-बल्ब तापमान (WBT) के अंतर से किस मानक गुण का प्रत्यक्ष संकेत मिलता है?",
+      "oe": [
+        "Relative humidity and drying potential",
+        "Air barometric pressure",
+        "Grain specific heat capacity",
+        "Angle of repose of grain"
+      ],
+      "oh": [
+        "सापेक्ष आर्द्रता और शुष्कन क्षमता",
+        "वायु बैरोमीट्रिक दाब",
+        "दाने की विशिष्ट ऊष्मा",
+        "दाने का विश्राम कोण"
+      ],
+      "a": 0,
+      "ee": "Larger wet-bulb depression (DBT − WBT) indicates lower relative humidity and higher moisture-absorbing (drying) capacity of air; at 100% RH, DBT = WBT.",
+      "eh": "शुष्क-बल्ब और आर्द्र-बल्ब तापमान का अधिक अंतर कम सापेक्ष आर्द्रता और हवा की उच्च शुष्कन क्षमता को दर्शाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In agricultural food processing, 'HTST Pasteurization' of fluid milk destroys pathogenic bacteria like Mycobacterium tuberculosis by heating milk to:",
+      "qh": "कृषि खाद्य प्रसंस्करण में तरल दूध का 'HTST पाश्चुरीकरण' रोगजनक जीवाणुओं को नष्ट करने हेतु दूध को किस तापमान व समय तक गर्म करता है?",
+      "oe": [
+        "63°C for 30 minutes",
+        "72°C for 15 seconds",
+        "135°C for 2 seconds",
+        "100°C for 10 minutes"
+      ],
+      "oh": [
+        "63°C पर 30 मिनट",
+        "72°C पर 15 सेकंड",
+        "135°C पर 2 सेकंड",
+        "100°C पर 10 मिनट"
+      ],
+      "a": 1,
+      "ee": "LTLT (batch) = 63°C for 30 min; HTST (High-Temperature Short-Time) = 72°C for 15 sec; UHT (Ultra-High Temp) = 135–150°C for 2–4 sec (verified by negative alkaline phosphatase test).",
+      "eh": "LTLT = 63°C (30 मिनट), HTST = 72°C (15 सेकंड) और UHT = 135°C (2 सेकंड); पाश्चुरीकरण की पुष्टि फॉस्फेटेज़ परीक्षण से होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In biostatistics, if EVERY yield observation in a wheat trial is multiplied by a constant factor of 2, how do the Variance (σ²) and Standard Deviation (σ) change?",
+      "qh": "जैव-सांख्यिकी में यदि गेहूँ परीक्षण के प्रत्येक उपज प्रेक्षण को 2 से गुणा कर दिया जाए, तो प्रसरण (σ²) और मानक विचलन (σ) में क्या परिवर्तन होगा?",
+      "oe": [
+        "Both multiply by 2",
+        "Variance ×2, SD ×4",
+        "Variance ×4, SD ×2",
+        "Both remain unchanged"
+      ],
+      "oh": [
+        "दोनों 2 गुना होंगे",
+        "प्रसरण 2 गुना, SD 4 गुना",
+        "प्रसरण 4 गुना, SD 2 गुना",
+        "दोनों अपरिवर्तित रहेंगे"
+      ],
+      "a": 2,
+      "ee": "Adding/subtracting a constant leaves SD and variance unchanged; multiplying by constant k multiplies SD by |k| and variance by k² (here 2² = 4).",
+      "eh": "स्थिरांक k से गुणा करने पर मानक विचलन (SD) k गुना (2×) और प्रसरण (σ²) k² गुना (4×) हो जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which measure of central tendency is LEAST affected by extreme outlier observations (such as a single unusually high or zero-yield plot) in a skewed dataset?",
+      "qh": "विषम (Skewed) डेटा में अत्यधिक चरम प्रेक्षणों (Outliers—जैसे किसी एक भूखंड की असामान्य उपज) से केंद्रीय प्रवृत्ति का कौन सा माप सबसे कम प्रभावित होता है?",
+      "oe": [
+        "Arithmetic mean",
+        "Harmonic mean",
+        "Geometric mean",
+        "Median"
+      ],
+      "oh": [
+        "समांतर माध्य",
+        "हरात्मक माध्य",
+        "गुणोत्तर माध्य",
+        "माध्यिका"
+      ],
+      "a": 3,
+      "ee": "Median (positional average at the 50th percentile) is robust against extreme outliers and open-ended class intervals, unlike arithmetic mean.",
+      "eh": "माध्यिका (स्थितिगत औसत) चरम मानों (Outliers) और खुले सिरे वाले वर्गों से सबसे कम प्रभावित होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In a 2 × 2 contingency table (2 varieties × 2 disease outcomes: Resistant/Susceptible) tested via Chi-square, what is the exact Degrees of Freedom (df)?",
+      "qh": "काई-वर्ग परीक्षण द्वारा जांची जाने वाली 2 × 2 आसंग तालिका (2 किस्में × 2 रोग परिणाम: प्रतिरोधी/संवेदनशील) में स्वातंत्र्य कोटि (df) कितनी होती है?",
+      "oe": [
+        "1 degree of freedom",
+        "4 degrees of freedom",
+        "2 degrees of freedom",
+        "3 degrees of freedom"
+      ],
+      "oh": [
+        "1 स्वातंत्र्य कोटि",
+        "4 स्वातंत्र्य कोटि",
+        "2 स्वातंत्र्य कोटि",
+        "3 स्वातंत्र्य कोटि"
+      ],
+      "a": 0,
+      "ee": "For an r × c contingency table, df = (r − 1)(c − 1) = (2 − 1)(2 − 1) = 1 (Yates' continuity correction is applied when expected cell frequency < 5).",
+      "eh": "r × c आसंग तालिका में df = (r − 1)(c − 1) = (2 − 1)(2 − 1) = 1।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In experimental design, when evaluating a very large number of newly bred germplasm lines (e.g., 200 lines) with limited seed quantity alongside a few replicated check varieties, which design is ideal?",
+      "qh": "सीमित बीज मात्रा वाली 200 नई जर्मप्लाज्म लाइनों का कुछ पुनरावृत्त चेक किस्मों के साथ मूल्यांकन करने हेतु कौन सा प्रयोगात्मक अभिकल्प आदर्श है?",
+      "oe": [
+        "Latin Square Design",
+        "Augmented Block Design",
+        "Split-Plot Design",
+        "Completely Randomized Design"
+      ],
+      "oh": [
+        "लैटिन वर्ग अभिकल्प",
+        "ऑगमेंटेड ब्लॉक अभिकल्प",
+        "स्प्लिट-प्लॉट अभिकल्प",
+        "पूर्णतः यादृच्छिक अभिकल्प"
+      ],
+      "a": 1,
+      "ee": "Federer's Augmented Block Design (1956) replicates only the standard check varieties across blocks to estimate block effects and error, while testing unreplicated new germplasm lines.",
+      "eh": "फेडरर का ऑगमेंटेड ब्लॉक अभिकल्प (1956) केवल मानक चेक किस्मों की पुनरावृत्ति कर सैकड़ों अपुनरावृत्त नई लाइनों का सटीक मूल्यांकन करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In a Paired t-test comparing soil organic carbon BEFORE and AFTER 5 years of green manuring on the SAME 12 farm plots, the test degrees of freedom equal:",
+      "qh": "उन्हीं 12 खेत भूखंडों पर हरी खाद से पहले और 5 वर्ष बाद मृदा जैविक कार्बन की तुलना करने वाले युग्मित t-परीक्षण (Paired t-test) की स्वातंत्र्य कोटि कितनी होगी?",
+      "oe": [
+        "22 degrees of freedom",
+        "12 degrees of freedom",
+        "11 degrees of freedom",
+        "23 degrees of freedom"
+      ],
+      "oh": [
+        "22 स्वातंत्र्य कोटि",
+        "12 स्वातंत्र्य कोटि",
+        "11 स्वातंत्र्य कोटि",
+        "23 स्वातंत्र्य कोटि"
+      ],
+      "a": 2,
+      "ee": "In a Paired t-test on n matched pairs, df = n − 1 = 12 − 1 = 11 (whereas an independent two-sample t-test has df = n1 + n2 − 2 = 22).",
+      "eh": "n युग्मित जोड़ों पर युग्मित t-परीक्षण में df = n − 1 = 12 − 1 = 11 होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In multiple linear regression modeling wheat yield against rainfall, nitrogen, and sowing date, why is 'Adjusted R²' preferred over ordinary R² when comparing models with different predictor counts?",
+      "qh": "वर्षा, नाइट्रोजन व बुवाई तिथि के आधार पर गेहूँ उपज के बहु-रैखिक प्रतिगमन मॉडल में भिन्न चरों वाले मॉडलों की तुलना हेतु सामान्य R² की बजाय 'समायोजित R²' क्यों बेहतर है?",
+      "oe": [
+        "Adjusted R² always exceeds 1",
+        "Eliminates multicollinearity completely",
+        "Ignores residual error variance",
+        "Penalizes irrelevant extra predictors"
+      ],
+      "oh": [
+        "समायोजित R² सदैव 1 से अधिक होता है",
+        "बहु-संरेखता पूर्णतः समाप्त करता है",
+        "अवशिष्ट त्रुटि प्रसरण को नकारता है",
+        "अप्रासंगिक अतिरिक्त चरों पर दंड लगाता है"
+      ],
+      "a": 3,
+      "ee": "Ordinary R² never decreases when adding even useless variables; Adjusted R² penalizes loss of degrees of freedom and increases only if a new predictor genuinely improves fit.",
+      "eh": "सामान्य R² बेकार चर जोड़ने पर भी बढ़ता है, जबकि समायोजित R² स्वातंत्र्य कोटि की हानि पर दंड लगाकर केवल उपयोगी चरों को ही महत्व देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In agricultural statistics, a non-parametric alternative to the one-way ANOVA F-test when yield data severely violate normality assumptions even after transformation is the:",
+      "qh": "जब उपज डेटा रूपांतरण के बाद भी प्रसामान्य वितरण की शर्त का गंभीर उल्लंघन करे, तो एक-तरफा ANOVA के गैर-पैरामीट्रिक विकल्प के रूप में कौन सा परीक्षण प्रयुक्त होता है?",
+      "oe": [
+        "Kruskal–Wallis H-test",
+        "Student's t-test",
+        "Duncan's MRT",
+        "Tukey's HSD test"
+      ],
+      "oh": [
+        "क्रुस्कल–वैलिस H-परीक्षण",
+        "स्टूडेंट का t-परीक्षण",
+        "डंकन MRT परीक्षण",
+        "टकी HSD परीक्षण"
+      ],
+      "a": 0,
+      "ee": "Kruskal–Wallis H-test is the rank-based non-parametric counterpart of one-way ANOVA; Mann–Whitney U-test is the counterpart of two-sample t-test.",
+      "eh": "क्रुस्कल–वैलिस H-परीक्षण एक-तरफा ANOVA का गैर-पैरामीट्रिक विकल्प है, जबकि मैन-व्हिटनी U-परीक्षण दो-प्रतिदर्श t-परीक्षण का विकल्प है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In post-harvest value addition, the 'Angle of Repose' of a cereal grain (typically 23–28° for wheat, 30–36° for paddy) is a vital physical property used specifically to design:",
+      "qh": "कटाई-पश्चात अभियांत्रिकी में अनाज का 'विश्राम कोण' (Angle of repose—गेहूँ हेतु 23–28°, धान हेतु 30–36°) विशेष रूप से किसके डिजाइन में प्रयुक्त होता है?",
+      "oe": [
+        "Diesel engine fuel injectors",
+        "Storage hoppers and conveyors",
+        "Sprinkler riser heights",
+        "Tractor drawbar hitches"
+      ],
+      "oh": [
+        "डीजल इंजन ईंधन इंजेक्टर",
+        "भंडारण हॉपर और कन्वेयर",
+        "स्प्रिंकलर राइज़र ऊंचाई",
+        "ट्रैक्टर ड्रॉबार हिच"
+      ],
+      "a": 1,
+      "ee": "Angle of repose is the steepest slope angle at which heaped grain rests without sliding; hopper walls and gravity chutes must be steeper than the angle of repose for smooth discharge.",
+      "eh": "विश्राम कोण अनाज के ढेर का अधिकतम स्थिर ढाल है; साइलो हॉपर व शूट का ढाल इससे अधिक रखा जाता है ताकि अनाज सुगमता से फिसल सके।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In agricultural extension statistics, the 'Reliability' of a farmer-attitude questionnaire (measuring internal consistency across items) is most commonly quantified using:",
+      "qh": "कृषि विस्तार सांख्यिकी में किसी कृषक-अभिवृत्ति प्रश्नावली की आंतरिक संगति (विश्वसनीयता/Reliability) को मापने हेतु सर्वाधिक प्रयुक्त सूचकांक कौन सा है?",
+      "oe": [
+        "Durbin–Watson statistic",
+        "Gini index",
+        "Cronbach's alpha",
+        "Shapiro–Wilk W"
+      ],
+      "oh": [
+        "डर्बिन–वॉटसन सांख्यिकी",
+        "गिनी सूचकांक",
+        "क्रॉनबैक का अल्फा",
+        "शैपिरो–विल्क W"
+      ],
+      "a": 2,
+      "ee": "Cronbach's alpha (0 to 1; >=0.70 acceptable) measures internal consistency reliability of psychometric scales; Durbin–Watson tests autocorrelation; Shapiro–Wilk tests normality.",
+      "eh": "क्रॉनबैक का अल्फा (Cronbach's alpha >= 0.70) प्रश्नावली की आंतरिक विश्वसनीयता मापता है; डर्बिन-वॉटसन स्वतःसहसंबंध और शैपिरो-विल्क प्रसामान्यता जांचता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In psychometric scaling used in extension research, the 'Method of Summated Ratings'—where respondents rate agreement on a 5-point scale from Strongly Agree to Strongly Disagree—was developed by:",
+      "qh": "विस्तार शोध में प्रयुक्त 'योगात्मक निर्धारण विधि' (5-बिंदु पैमाना: पूर्णतः सहमत से पूर्णतः असहमत) किस मनोवैज्ञानिक द्वारा विकसित की गई थी?",
+      "oe": [
+        "L.L. Thurstone",
+        "Emory Bogardus",
+        "Louis Guttman",
+        "Rensis Likert"
+      ],
+      "oh": [
+        "एल.एल. थर्स्टन",
+        "एमोरी बोगार्डस",
+        "लुई गटमैन",
+        "रेन्सिस लिकर्ट"
+      ],
+      "a": 3,
+      "ee": "Rensis Likert (1932) developed the Method of Summated Ratings (5-point Likert scale); Thurstone developed Equal-Appearing Intervals; Guttman developed Scalogram analysis.",
+      "eh": "रेन्सिस लिकर्ट (1932) ने 5-बिंदु योगात्मक निर्धारण पैमाना (लिकर्ट स्केल) विकसित किया, जबकि थर्स्टन ने समान-अंतराल विधि दी।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In extension communication planning, a 'Campaign' differs from routine demonstrations because it is an intensive, time-bound multi-media activity focused on:",
+      "qh": "विस्तार संचार नियोजन में 'अभियान' (Campaign) नियमित प्रदर्शनों से भिन्न है क्योंकि यह एक सघन, समयबद्ध बहु-माध्यम गतिविधि है जो किस पर केंद्रित होती है?",
+      "oe": [
+        "Single urgent community problem",
+        "Long-term degree education",
+        "Individual farm bookkeeping",
+        "Laboratory germplasm testing"
+      ],
+      "oh": [
+        "एकल तात्कालिक सामुदायिक समस्या",
+        "दीर्घकालीन डिग्री शिक्षा",
+        "व्यक्तिगत फार्म बहीखाता",
+        "प्रयोगशाला जर्मप्लाज्म जांच"
+      ],
+      "a": 0,
+      "ee": "An extension campaign (e.g., rat eradication, locust control, stubble management) mobilizes multiple channels intensively for a short period to solve one urgent widespread problem.",
+      "eh": "विस्तार अभियान (जैसे चूहा उन्मूलन या पराली प्रबंधन) किसी एक तात्कालिक व्यापक सामुदायिक समस्या के समाधान हेतु अल्पकाल में बहु-माध्यम से चलाया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the National Agriculture Extension architecture, the 'Extension Education Institute' (EEI) first established in India in 1959 to train middle-level extension functionaries is located at:",
+      "qh": "मध्यम-स्तरीय विस्तार कार्यकर्ताओं के प्रशिक्षण हेतु 1959 में स्थापित भारत का प्रथम विस्तार शिक्षा संस्थान (EEI) कहाँ स्थित है?",
+      "oe": [
+        "Anand (Gujarat)",
+        "Nilokheri (Haryana)",
+        "Rajendranagar (Hyderabad)",
+        "Jorhat (Assam)"
+      ],
+      "oh": [
+        "आणंद (गुजरात)",
+        "नीलोखेड़ी (हरियाणा)",
+        "राजेंद्रनगर (हैदराबाद)",
+        "जोरहाट (असम)"
+      ],
+      "a": 1,
+      "ee": "India's first EEI was established at Nilokheri (Haryana, 1959), followed by Anand (1962), Rajendranagar Hyderabad (1962), and Jorhat (1987); MANAGE is the national apex institute at Hyderabad.",
+      "eh": "भारत का प्रथम विस्तार शिक्षा संस्थान (EEI) 1959 में नीलोखेड़ी (हरियाणा) में स्थापित हुआ; राष्ट्रीय शीर्ष संस्थान MANAGE हैदराबाद में है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In farm mechanization economics, which cost component of owning a tractor is classified strictly as a FIXED cost (incurred even when the tractor sits idle in the shed)?",
+      "qh": "कृषि यंत्रीकरण अर्थशास्त्र में ट्रैक्टर स्वामित्व का कौन सा लागत घटक पूर्णतः स्थिर लागत (Fixed cost—शेड में खड़े रहने पर भी देय) माना जाता है?",
+      "oe": [
+        "Diesel fuel consumption",
+        "Engine lubricating oil",
+        "Depreciation and insurance",
+        "Operator hourly wages"
+      ],
+      "oh": [
+        "डीजल ईंधन खपत",
+        "इंजन स्नेहक तेल",
+        "मूल्यह्रास और बीमा",
+        "चालक की प्रति-घंटा मजदूरी"
+      ],
+      "a": 2,
+      "ee": "Fixed machinery costs (DIRTI-5: Depreciation, Interest, Repairs-fixed/Housing, Taxes, Insurance) occur regardless of hours used; fuel, lubricants, and operator wages are variable operating costs.",
+      "eh": "मूल्यह्रास, ब्याज, कर, बीमा व आवास स्थिर लागतें हैं, जबकि डीजल, स्नेहक तेल व चालक मजदूरी परिवर्ती परिचालन लागतें हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In watershed hydrology, the 'Rational Formula' (Q = C·I·A / 360 in m³/s) is widely applied to estimate peak runoff rate for designing small farm spillways and grassed waterways; here 'I' denotes:",
+      "qh": "जलग्रहण जलविज्ञान में फार्म स्पिलवे व घासयुक्त जलमार्ग डिजाइन करने के लिए प्रयुक्त रैशनल सूत्र (Q = C·I·A / 360) में 'I' किसे दर्शाता है?",
+      "oe": [
+        "Infiltration rate (mm/h)",
+        "Impervious area ratio",
+        "Irrigation interval (days)",
+        "Rainfall intensity (mm/h)"
+      ],
+      "oh": [
+        "अंतःस्यंदन दर (मिमी/घंटा)",
+        "अभेद्य क्षेत्र अनुपात",
+        "सिंचाई अंतराल (दिन)",
+        "वर्षा तीव्रता (मिमी/घंटा)"
+      ],
+      "a": 3,
+      "ee": "In Rational Formula Q = CIA/360: C = runoff coefficient, I = rainfall intensity (mm/h) for duration equal to time of concentration (Tc), A = watershed area (ha).",
+      "eh": "रैशनल सूत्र Q = CIA/360 में C = अपवाह गुणांक, I = संकेंद्रण समय के बराबर वर्षा तीव्रता (मिमी/घंटा) और A = जलग्रहण क्षेत्रफल (हेक्टेयर) है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In a solar greenhouse or cold storage design, 'Controlled Atmosphere (CA) Storage' extends the shelf life of apples and pears for 6–9 months primarily by:",
+      "qh": "शीतगृह अभियांत्रिकी में 'नियंत्रित वायुमंडल (CA) भंडारण' सेब और नाशपाती की भंडारण अवधि 6–9 महीने तक मुख्यतः कैसे बढ़ाता है?",
+      "oe": [
+        "Lowering O2 and raising CO2",
+        "Raising O2 and lowering CO2",
+        "Eliminating nitrogen completely",
+        "Raising humidity to 100% only"
+      ],
+      "oh": [
+        "O2 घटाकर और CO2 बढ़ाकर",
+        "O2 बढ़ाकर और CO2 घटाकर",
+        "नाइट्रोजन पूर्णतः हटाकर",
+        "केवल 100% आर्द्रता रखकर"
+      ],
+      "a": 0,
+      "ee": "CA storage maintains low temperature with reduced O2 (1–3%) and elevated CO2 (2–5%) (balance N2), suppressing respiration rate and ethylene-mediated ripening.",
+      "eh": "CA भंडारण में कम तापमान के साथ O2 (1–3%) घटाई और CO2 (2–5%) बढ़ाई जाती है जिससे श्वसन दर व पकने की गति धीमी हो जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In statistical hypothesis testing, the 'p-value' reported by R/SAS/SPSS software represents:",
+      "qh": "सांख्यिकीय परिकल्पना परीक्षण में सॉफ्टवेयर द्वारा दर्शाया जाने वाला 'p-मान' (p-value) सटीक रूप से किसे व्यक्त करता है?",
+      "oe": [
+        "Probability that H0 is true",
+        "Probability of data assuming H0 true",
+        "Power of the statistical test",
+        "Confidence interval width"
+      ],
+      "oh": [
+        "H0 के सत्य होने की प्रायिकता",
+        "H0 सत्य मानकर ऐसे डेटा की प्रायिकता",
+        "सांख्यिकीय परीक्षण की शक्ति",
+        "विश्वास अंतराल की चौड़ाई"
+      ],
+      "a": 1,
+      "ee": "The p-value is the probability of obtaining a test statistic at least as extreme as observed, assuming the null hypothesis H0 is true; if p < α (0.05), reject H0.",
+      "eh": "p-मान शून्य परिकल्पना (H0) को सत्य मानते हुए प्रेक्षित या उससे अधिक चरम परिणाम मिलने की प्रायिकता है; p < 0.05 होने पर H0 अस्वीकृत होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Principal Component Analysis (PCA) used for multivariate germplasm divergence analysis, the FIRST principal component (PC1) is mathematically constructed to:",
+      "qh": "बहुचर जर्मप्लाज्म विविधता विश्लेषण हेतु प्रयुक्त प्रमुख घटक विश्लेषण (PCA) में प्रथम प्रमुख घटक (PC1) गणितीय रूप से किस प्रकार निर्मित होता है?",
+      "oe": [
+        "Minimize total trait variance",
+        "Equal the smallest eigenvalue",
+        "Capture maximum total variance",
+        "Correlate perfectly with PC2"
+      ],
+      "oh": [
+        "कुल लक्षण प्रसरण न्यूनतम करे",
+        "न्यूनतम आइगेनमान के बराबर हो",
+        "अधिकतम कुल प्रसरण ग्रहण करे",
+        "PC2 से पूर्णतः सहसंबंधित हो"
+      ],
+      "a": 2,
+      "ee": "PCA transforms correlated traits into orthogonal (uncorrelated) principal components ordered by decreasing eigenvalues; PC1 explains the largest share of total variance.",
+      "eh": "PCA सहसंबंधित लक्षणों को असहसंबंधित घटकों में बदलता है जहाँ PC1 कुल प्रसरण का सर्वाधिक हिस्सा (सबसे बड़ा आइगेनमान) व्याख्यायित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In crop-weather relationship analysis, Growing Degree Days (GDD)—used to predict phenological stages like flowering and maturity—is calculated daily as:",
+      "qh": "फसल-मौसम विश्लेषण में पुष्पन व परिपक्वता जैसी अवस्थाओं की भविष्यवाणी हेतु प्रयुक्त ग्रोइंग डिग्री डेज़ (GDD) की दैनिक गणना कैसे की जाती है?",
+      "oe": [
+        "(Tmax − Tmin) − Tbase",
+        "(Tmax + Tmin) − 2·Tbase",
+        "(Tmax × Tmin) / Tbase",
+        "[(Tmax + Tmin)/2] − Tbase"
+      ],
+      "oh": [
+        "(Tmax − Tmin) − Tbase",
+        "(Tmax + Tmin) − 2·Tbase",
+        "(Tmax × Tmin) / Tbase",
+        "[(Tmax + Tmin)/2] − Tbase"
+      ],
+      "a": 3,
+      "ee": "Daily GDD = [(Tmax + Tmin) / 2] − Tbase (base temperature is typically 4–5°C for wheat/barley and 10°C for rice/maize/sorghum).",
+      "eh": "दैनिक GDD = [(Tmax + Tmin) / 2] − Tbase (आधार तापमान गेहूँ हेतु ~5°C और धान/मक्का हेतु ~10°C होता है)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Indian agricultural research and extension history, the 'National Academy of Agricultural Research Management' (NAARM), which trains ARS scientists, is located at:",
+      "qh": "कृषि अनुसंधान सेवा (ARS) के वैज्ञानिकों को प्रशिक्षित करने वाली राष्ट्रीय कृषि अनुसंधान प्रबंधन अकादमी (NAARM) भारत में कहाँ स्थित है?",
+      "oe": [
+        "Hyderabad",
+        "New Delhi",
+        "Bengaluru",
+        "Karnal"
+      ],
+      "oh": [
+        "हैदराबाद",
+        "नई दिल्ली",
+        "बेंगलुरु",
+        "करनाल"
+      ],
+      "a": 0,
+      "ee": "NAARM (est. 1976 under ICAR) and MANAGE (est. 1987 under Ministry of Agriculture) are both located at Rajendranagar, Hyderabad.",
+      "eh": "NAARM (1976) और MANAGE (1987) दोनों राजेंद्रनगर, हैदराबाद में स्थित हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In precision agriculture, Variable Rate Technology (VRT) integrated with GPS and NDVI optical sensors (e.g., GreenSeeker) optimizes nitrogen top-dressing primarily by:",
+      "qh": "सटीक कृषि में GPS और NDVI ऑप्टिकल सेंसर (जैसे ग्रीनसीकर) से जुड़ी वेरिएबल रेट टेक्नोलॉजी (VRT) नाइट्रोजन टॉप-ड्रेसिंग को मुख्यतः कैसे इष्टतम बनाती है?",
+      "oe": [
+        "Applying uniform maximum dose",
+        "Matching dose to real-time canopy vigor",
+        "Replacing urea with gypsum",
+        "Eliminating basal phosphorus completely"
+      ],
+      "oh": [
+        "एकसमान अधिकतम खुराक डालकर",
+        "वास्तविक फसल हरियाली अनुसार खुराक देकर",
+        "यूरिया को जिप्सम से बदलकर",
+        "आधारभूत फॉस्फोरस पूर्णतः हटाकर"
+      ],
+      "a": 1,
+      "ee": "NDVI optical sensors measure canopy reflectance (NIR vs Red) in real time so VRT applicators vary N fertilizer rates spatially according to actual crop demand, boosting NUE.",
+      "eh": "NDVI सेंसर वास्तविक समय में फसल की हरियाली मापते हैं जिससे VRT यंत्र खेत के प्रत्येक हिस्से की वास्तविक आवश्यकतानुसार नाइट्रोजन डालते हैं।"
+    }
+  ]
+}

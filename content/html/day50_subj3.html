@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 50 · Mixed Grand Test 3 — Physiology, Economics, Engineering & Statistics | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 50 · Mixed Grand Test 3 — Physiology, Economics, Engineering & Statistics", "nA": 30, "nB": 0, "dur": 1800, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "In C4 crops (maize, sugarcane, sorghum), spatial separation of initial CO2 fixation (PEP carboxylase in mesophyll) and Calvin cycle (RuBisCO in bundle sheath) virtually eliminates photorespiration because:", "qh": "C4 फसलों (मक्का, गन्ना, ज्वार) में प्रारंभिक CO2 स्थिरीकरण (मीसोफिल) और कैल्विन चक्र (बंडल शीथ) के स्थानिक पृथक्करण से प्रकाश-श्वसन लगभग समाप्त क्यों हो जाता है?", "oe": ["High CO2 pumps into bundle sheath", "RuBisCO lacks oxygenase site", "Stomata stay closed all day", "ATP is not consumed in cycle"], "oh": ["बंडल शीथ में उच्च CO2 सांद्रता रहती है", "RuBisCO में ऑक्सीजनेज़ स्थल नहीं होता", "रंध्र पूरे दिन बंद रहते हैं", "चक्र में ATP खर्च नहीं होता"], "a": 0, "ee": "C4 Kranz anatomy actively concentrates CO2 around RuBisCO in bundle-sheath cells, suppressing RuBisCO's oxygenase activity and achieving a near-zero CO2 compensation point (0–10 ppm).", "eh": "क्रैंज़ शरीररचना बंडल शीथ कोशिकाओं में RuBisCO के चारों ओर CO2 सांद्रता अत्यधिक बढ़ा देती है जिससे प्रकाश-श्वसन रुक जाता है।"}, {"s": "A", "qe": "In CAM (Crassulacean Acid Metabolism) crops like pineapple and agave, stomata open exclusively at NIGHT to fix atmospheric CO2 into malic acid stored in vacuoles primarily to achieve:", "qh": "अनानास व एगेव जैसी CAM फसलों में रंध्र केवल रात में खुलकर CO2 को मैलिक अम्ल के रूप में रसधानी में संग्रहित करते हैं; इसका मुख्य लाभ क्या है?", "oe": ["Maximum biomass growth rate", "Extreme water-use efficiency", "Lowest leaf respiration rate", "Highest chlorophyll concentration"], "oh": ["अधिकतम जैवभार वृद्धि दर", "अत्यधिक जल-उपयोग दक्षता", "न्यूनतम पर्ण श्वसन दर", "उच्चतम पर्णहरित सांद्रता"], "a": 1, "ee": "Opening stomata during cool humid nights slashes transpirational water loss, giving CAM plants the highest Water Use Efficiency (50–100 g water/g dry matter vs 400–500 in C3).", "eh": "ठंडी आर्द्र रात में रंध्र खुलने से वाष्पोत्सर्जन हानि न्यूनतम होती है, जिससे CAM पौधों की जल-उपयोग दक्षता (WUE) सर्वाधिक होती है।"}, {"s": "A", "qe": "Which plant hormone acts as the rapid root-to-shoot chemical drought signal closing stomata by triggering K+ and Cl− efflux from guard cells during soil water deficit?", "qh": "मृदा जल की कमी होने पर कौन सा पादप हार्मोन जड़-से-प्ररोह संकेत के रूप में द्वार कोशिकाओं से K+ व Cl− बहिर्वाह प्रेरित कर रंध्रों को तेजी से बंद करता है?", "oe": ["Indole-3-acetic acid", "Zeatin cytokinin", "Abscisic acid (ABA)", "Gibberellic acid"], "oh": ["इंडोल-3-एसिटिक अम्ल", "ज़ियाटिन साइटोकाइनिन", "एब्सिसिक अम्ल (ABA)", "जिबरेलिक अम्ल"], "a": 2, "ee": "Abscisic acid (ABA, the 'stress hormone') triggers Ca2+ influx and K+/anion efflux from guard cells, causing loss of turgor and rapid stomatal closure.", "eh": "एब्सिसिक अम्ल (ABA, तनाव हार्मोन) द्वार कोशिकाओं से K+ व आयनों का बहिर्वाह कर स्फीति दाब घटाता है और रंध्र बंद कर देता है।"}, {"s": "A", "qe": "During cereal seed germination (e.g., barley/wheat), which phytohormone secreted by the hydrated embryo diffuses to the aleurone layer to induce de novo synthesis of alpha-amylase?", "qh": "अनाज (जौ/गेहूँ) के बीज अंकुरण के दौरान भ्रूण से स्रावित कौन सा पादप हार्मोन एल्यूरोन परत में पहुँचकर अल्फा-एमाइलेज़ एंजाइम के संश्लेषण को प्रेरित करता है?", "oe": ["Ethylene", "Brassinosteroid", "Abscisic acid", "Gibberellic acid"], "oh": ["एथिलीन", "ब्रैसिनोस्टेरॉइड", "एब्सिसिक अम्ल (ABA)", "जिबरेलिक अम्ल (GA)"], "a": 3, "ee": "Embryo-derived Gibberellin (GA) activates alpha-amylase transcription in aleurone cells to hydrolyze endosperm starch into maltose/glucose; ABA antagonizes this process.", "eh": "भ्रूण से स्रावित जिबरेलिक अम्ल एल्यूरोन कोशिकाओं में अल्फा-एमाइलेज़ बनाता है जो भ्रूणपोष के स्टार्च को शर्करा में तोड़ता है।"}, {"s": "A", "qe": "In photoperiodism, flowering of Short-Day Plants (such as rice, soybean, and chrysanthemum) is actually governed NOT by short light periods, but by an UNINTERRUPTED dark period; a brief flash of Red light (660 nm) during night:", "qh": "दीप्तिकालिता में अल्प-दिवसीय पौधों (धान, सोयाबीन) में पुष्पन वास्तव में अबाधित अंधकार अवधि से नियंत्रित होता है; रात के बीच लाल प्रकाश (660 nm) की संक्षिप्त चमक क्या करती है?", "oe": ["Inhibits flowering completely", "Accelerates flowering", "Has zero flowering effect", "Induces male sterility"], "oh": ["पुष्पन को पूर्णतः रोक देती है", "पुष्पन को तेज करती है", "पुष्पन पर कोई प्रभाव नहीं डालती", "नर बंध्यता प्रेरित करती है"], "a": 0, "ee": "A night-break flash of Red light (660 nm) converts Pr -> Pfr, inhibiting flowering in Short-Day Plants (reversible by immediate Far-Red light at 730 nm) while promoting flowering in Long-Day Plants.", "eh": "रात के बीच लाल प्रकाश (660 nm) Pr को Pfr में बदलकर अल्प-दिवसीय पौधों में पुष्पन रोक देता है (जिसे 730 nm सुदूर-लाल प्रकाश उलट सकता है)।"}, {"s": "A", "qe": "Under severe water-deficit or salinity stress, crop plants accumulate compatible osmolytes in the cytoplasm to maintain cell turgor without disrupting enzyme activity (Osmotic Adjustment); the most classic amino-acid osmolyte is:", "qh": "गंभीर सूखा या लवणता तनाव में फसल पौधे एंजाइमों को बाधित किए बिना कोशिका स्फीति बनाए रखने हेतु किस प्रमुख अमीनो-अम्ल ऑस्मोलाइट का संचय करते हैं?", "oe": ["Tryptophan", "Proline", "Phenylalanine", "Histidine"], "oh": ["ट्रिप्टोफैन", "प्रोलाइन", "फेनिलएलनिन", "हिस्टिडीन"], "a": 1, "ee": "Proline and glycine betaine are key compatible osmolytes accumulated during drought/salinity stress for osmotic adjustment and ROS scavenging.", "eh": "प्रोलाइन और ग्लाइसिन बीटेन प्रमुख संगत ऑस्मोलाइट हैं जो सूखा/लवणता तनाव में परासरणी समायोजन द्वारा कोशिका स्फीति बचाते हैं।"}, {"s": "A", "qe": "In crop growth analysis, Net Assimilation Rate (NAR, in g/m²/day)—measuring physiological photosynthetic efficiency per unit leaf area—equals Crop Growth Rate (CGR) divided by:", "qh": "फसल वृद्धि विश्लेषण में शुद्ध स्वांगीकरण दर (NAR, ग्राम/मी²/दिन—प्रति इकाई पर्ण क्षेत्रफल प्रकाश-संश्लेषण दक्षता) फसल वृद्धि दर (CGR) को किससे भाग देने पर प्राप्त होती है?", "oe": ["Harvest Index (HI)", "Relative Growth Rate (RGR)", "Leaf Area Index (LAI)", "Leaf Area Duration (LAD)"], "oh": ["कटाई सूचकांक (HI)", "सापेक्ष वृद्धि दर (RGR)", "पर्ण क्षेत्रफल सूचकांक (LAI)", "पर्ण क्षेत्रफल अवधि (LAD)"], "a": 2, "ee": "Fundamental growth identity: CGR = NAR × LAI, therefore NAR = CGR / LAI; Harvest Index (HI) = (Economic yield / Biological yield) × 100.", "eh": "मूल वृद्धि समीकरण: CGR = NAR × LAI, अतः NAR = CGR / LAI होता है।"}, {"s": "A", "qe": "In cellular respiration of one molecule of glucose under complete aerobic oxidation via glycolysis, Krebs cycle, and oxidative phosphorylation, the Respiratory Quotient (RQ = CO2 released / O2 consumed) equals:", "qh": "ग्लाइकोलाइसिस, क्रेब्स चक्र और ऑक्सीडेटिव फॉस्फोरिलेशन द्वारा एक ग्लूकोज अणु के पूर्ण वायवीय श्वसन में श्वसन गुणांक (RQ = CO2 / O2) कितना होता है?", "oe": ["0.70", "Infinity", "1.33", "1.00"], "oh": ["0.70", "अनंत", "1.33", "1.00"], "a": 3, "ee": "RQ values: Carbohydrates = 1.0; Fats/oils (germinating castor/mustard) = ~0.7; Proteins = ~0.8–0.9; Organic acids (malic/oxalic) = >1.0 (1.33–4.0); Anaerobic respiration = ∞.", "eh": "श्वसन गुणांक (RQ): कार्बोहाइड्रेट = 1.0, वसा/तेल = ~0.7, प्रोटीन = ~0.8–0.9, कार्बनिक अम्ल = >1.0 और अवायवीय श्वसन = अनंत।"}, {"s": "A", "qe": "In mineral nutrition physiology, which essential element forms the central metallic core of the porphyrin ring in Chlorophyll a and Chlorophyll b molecules and also bridges ribosomal subunits?", "qh": "खनिज पोषण कार्यिकी में कौन सा अनिवार्य तत्व क्लोरोफिल-a व क्लोरोफिल-b के पोर्फिरिन वलय का केंद्रीय धात्विक केंद्र बनाता है और राइबोसोम उप-इकाइयों को जोड़ता है?", "oe": ["Magnesium (Mg)", "Iron (Fe)", "Manganese (Mn)", "Calcium (Ca)"], "oh": ["मैग्नीशियम (Mg)", "लौह (Fe)", "मैंगनीज (Mn)", "कैल्शियम (Ca)"], "a": 0, "ee": "Magnesium (Mg2+) is the central atom of chlorophyll and activates RuBisCO & ATPases; Iron is required for chlorophyll synthesis (not part of the ring); Manganese splits water in PS-II.", "eh": "मैग्नीशियम (Mg2+) क्लोरोफिल वलय का केंद्रीय परमाणु है; लौह संश्लेषण हेतु आवश्यक है और मैंगनीज PS-II में जल का प्रकाश-अपघटन करता है।"}, {"s": "A", "qe": "The physiological requirement of a prolonged low-temperature chilling exposure (0–5°C) for winter wheat or biennial cabbage to acquire competence to flower is termed:", "qh": "शीतकालीन गेहूँ या द्विवर्षीय पत्तागोभी में पुष्पन की क्षमता अर्जित करने हेतु दीर्घकालीन निम्न तापमान शीत उपचार (0–5°C) की आवश्यकता को क्या कहते हैं?", "oe": ["Stratification", "Vernalization", "Scarification", "Phototropism"], "oh": ["स्तरीकरण (स्ट्रैटिफिकेशन)", "वसंतीकरण (वर्नलाइज़ेशन)", "खुरचन (स्केरिफिकेशन)", "प्रकाशानुवर्तन"], "a": 1, "ee": "Vernalization (term by Lysenko, 1928; perceived by shoot apical meristem via vernalin/FLC repression) induces flowering competence; stratification breaks seed dormancy with moist cold.", "eh": "वसंतीकरण (Vernalization) शीत उपचार द्वारा पुष्पन क्षमता प्रेरित करता है, जबकि स्तरीकरण नम शीत से बीज सुप्तावस्था तोड़ता है।"}, {"s": "A", "qe": "In agricultural production economics, when Marginal Physical Product (MPP) is GREATER than Average Physical Product (APP), what is the exact value of Elasticity of Production (Ep) and the stage of production?", "qh": "कृषि उत्पादन अर्थशास्त्र में जब सीमांत भौतिक उत्पाद (MPP) औसत भौतिक उत्पाद (APP) से अधिक होता है, तो उत्पादन की लोच (Ep) और उत्पादन का चरण क्या होता है?", "oe": ["Ep < 1, Stage II", "Ep < 0, Stage III", "Ep > 1, Stage I", "Ep = 0, Stage II"], "oh": ["Ep < 1, चरण II", "Ep < 0, चरण III", "Ep > 1, चरण I", "Ep = 0, चरण II"], "a": 2, "ee": "Elasticity of production Ep = MPP / APP. When MPP > APP, Ep > 1 (Stage I, irrational); at APP max, Ep = 1; in Stage II (rational), 0 < Ep < 1; in Stage III, Ep < 0.", "eh": "उत्पादन लोच Ep = MPP / APP; जब MPP > APP हो तो Ep > 1 (चरण I, अतार्किक क्षेत्र) होता है।"}, {"s": "A", "qe": "For an agricultural staple with INELASTIC demand (|Ep| < 1), a bumper harvest causing a 20% fall in market price results in Total Farm Revenue:", "qh": "बेलोचदार मांग (|Ep| < 1) वाले कृषि खाद्यान्न में बंपर फसल से बाजार मूल्य 20% गिरने पर कुल फार्म आय (Total Revenue) पर क्या प्रभाव पड़ता है?", "oe": ["Rising significantly", "Doubling immediately", "Remaining constant", "Falling significantly"], "oh": ["काफी बढ़ जाती है", "तुरंत दोगुनी हो जाती है", "बिल्कुल स्थिर रहती है", "काफी घट जाती है"], "a": 3, "ee": "This is the 'King's Law' / Paradox of Plenty: under inelastic demand (|Ep| < 1), percentage price drop exceeds percentage quantity sold increase, so Total Revenue (P × Q) falls.", "eh": "बेलोचदार मांग (|Ep| < 1) में कीमत गिरने से कुल आय घट जाती है—यही कृषि में 'प्रचुरता का विरोधाभास' (Paradox of Plenty) है।"}, {"s": "A", "qe": "Under the Government of India's MSP pricing formula announced since Union Budget 2018–19, MSP is fixed at a minimum of 1.5 times (50% return over) which CACP cost concept?", "qh": "केंद्रीय बजट 2018–19 के बाद से भारत सरकार के MSP निर्धारण सूत्र के तहत, MSP को किस CACP लागत अवधारणा के न्यूनतम 1.5 गुना (50% लाभ) पर तय किया जाता है?", "oe": ["Cost A2 + FL", "Cost A1 only", "Cost B1 + FL", "Cost C3 only"], "oh": ["लागत A2 + FL", "केवल लागत A1", "लागत B1 + FL", "केवल लागत C3"], "a": 0, "ee": "MSP is set at >= 1.5 × (Cost A2 + FL), where A2 covers all paid-out cash/kind costs + leased-in land rent and FL is imputed value of unpaid family labour.", "eh": "MSP को कम से कम 1.5 × (लागत A2 + FL) अर्थात सभी भुगतान लागतों व पारिवारिक श्रम के आरोपित मूल्य के डेढ़ गुना पर तय किया जाता है।"}, {"s": "A", "qe": "Which national scheme launched in February 2019 provides direct income support of Rs 6,000 per year (in three equal Rs 2,000 instalments via DBT) to eligible landholding farmer families?", "qh": "फरवरी 2019 में प्रारंभ की गई कौन सी राष्ट्रीय योजना पात्र भूमिधारक कृषक परिवारों को DBT द्वारा प्रतिवर्ष 6,000 रुपये (तीन किस्तों में) प्रत्यक्ष आय सहायता देती है?", "oe": ["PM-FBY", "PM-KISAN", "PM-KUSUM", "PM-AASHA"], "oh": ["पीएम-एफबीवाई", "पीएम-किसान", "पीएम-कुसुम", "पीएम-आशा"], "a": 1, "ee": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN, launched 24 Feb 2019 at Gorakhpur) transfers Rs 6,000/year directly into Aadhaar-seeded farmer bank accounts.", "eh": "प्रधानमंत्री किसान सम्मान निधि (PM-KISAN, 24 फरवरी 2019) पात्र किसान परिवारों को तीन किस्तों में 6,000 रुपये प्रतिवर्ष DBT से देती है।"}, {"s": "A", "qe": "In the WTO Agreement on Agriculture, the special provision allowing developing countries like India to hold public food-security grain stocks (PDS/FCI) without immediate legal challenge is called:", "qh": "WTO कृषि समझौते में भारत जैसे विकासशील देशों को खाद्य सुरक्षा हेतु सार्वजनिक अनाज भंडारण (PDS/FCI) पर कानूनी चुनौती से बचाने वाला विशेष प्रावधान क्या कहलाता है?", "oe": ["Blue Box clause", "Green Box clause", "Peace Clause (Bali)", "Most Favoured clause"], "oh": ["ब्लू बॉक्स प्रावधान", "ग्रीन बॉक्स प्रावधान", "शांति खंड (बाली पीस क्लॉज़)", "सर्वाधिक तरजीही खंड"], "a": 2, "ee": "The Bali Peace Clause (2013, made indefinite in 2014) shields developing countries' public stockholding programmes for food security from WTO dispute challenges pending a permanent solution.", "eh": "बाली पीस क्लॉज़ (शांति खंड, 2013) विकासशील देशों के सार्वजनिक खाद्य भंडारण कार्यक्रमों को WTO कानूनी चुनौतियों से सुरक्षा देता है।"}, {"s": "A", "qe": "In extension education, which group-discussion format features a small team of 3–5 subject experts seated on stage discussing a farm topic conversationally before an audience, followed by Q&A?", "qh": "विस्तार शिक्षा में किस समूह-चर्चा प्रारूप में 3–5 विषय विशेषज्ञ मंच पर बैठकर श्रोताओं के सामने किसी कृषि विषय पर संवादात्मक चर्चा करते हैं और फिर प्रश्नोत्तर होता है?", "oe": ["Symposium", "Brainstorming", "Buzz session", "Panel discussion"], "oh": ["संगोष्ठी (सिम्पोज़ियम)", "मंथन (ब्रेनस्टॉर्मिंग)", "बज़ सत्र", "पैनल चर्चा"], "a": 3, "ee": "Panel discussion is an informal conversational exchange among 3–5 experts guided by a moderator; Symposium consists of formal sequential speeches by experts on different facets of one theme.", "eh": "पैनल चर्चा में 3–5 विशेषज्ञ संचालक के साथ अनौपचारिक संवाद करते हैं, जबकि सिम्पोज़ियम में क्रमिक औपचारिक भाषण होते हैं।"}, {"s": "A", "qe": "In the 'Etawah Pilot Project' (1948) in Uttar Pradesh—which later inspired the nationwide Community Development Programme—the American town-planner who served as chief architect was:", "qh": "उत्तर प्रदेश के 'इटावा पायलट प्रोजेक्ट' (1948)—जिसने बाद में राष्ट्रव्यापी सामुदायिक विकास कार्यक्रम को प्रेरित किया—के मुख्य सूत्रधार कौन थे?", "oe": ["Albert Mayer", "F.L. Brayne", "Daniel Benor", "S.K. Dey"], "oh": ["अल्बर्ट मेयर", "एफ.एल. ब्रेन", "डेनियल बेनोर", "एस.के. डे"], "a": 0, "ee": "Albert Mayer led the Etawah Pilot Project (1948, Mahewa village); S.K. Dey led the Nilokheri Project ('Mazdoor Manzil', 1948) and became India's first Community Development Minister.", "eh": "अल्बर्ट मेयर ने इटावा पायलट प्रोजेक्ट (1948) और एस.के. डे ने नीलोखेड़ी परियोजना (मजदूर मंजिल) का नेतृत्व किया था।"}, {"s": "A", "qe": "Which audio-visual aid—effective in rural villages without electricity—uses sandpaper-backed cut-outs placed dynamically onto a rough woollen cloth stretched over a wooden board?", "qh": "बिना बिजली वाले ग्रामीण क्षेत्रों में प्रभावी किस दृश्य साधन में लकड़ी के बोर्ड पर खिंचे खुरदुरे ऊनी कपड़े पर सैंडपेपर लगे कट-आउट्स चिपकाकर कथा समझाई जाती है?", "oe": ["Magnetic board", "Flannel graph", "Overhead projector", "Filmstrip viewer"], "oh": ["चुंबकीय बोर्ड", "फ्लैनल ग्राफ", "ओवरहेड प्रोजेक्टर", "फिल्मस्ट्रिप व्यूअर"], "a": 1, "ee": "Flannel graph (khaddargraph) uses friction between flannel/khaddar cloth and sandpaper/felt-backed visuals to build dynamic step-by-step agricultural stories without power.", "eh": "फ्लैनल ग्राफ (खद्दरग्राफ) बिना बिजली के ऊनी/खद्दर कपड़े पर सैंडपेपर लगे चित्र चिपकाकर चरणबद्ध कहानी समझाने का प्रभावी साधन है।"}, {"s": "A", "qe": "In farm power engineering, one Metric Horsepower (HP) is defined mechanically as the rate of doing work equal to:", "qh": "कृषि शक्ति अभियांत्रिकी में एक मीट्रिक हॉर्सपावर (HP) को यांत्रिक रूप से कितने कार्य-दर के बराबर परिभाषित किया जाता है?", "oe": ["55 kg·m/s (540 W)", "100 kg·m/s (981 W)", "75 kg·m/s (735.5 W)", "45 kg·m/s (441 W)"], "oh": ["55 किग्रा·मी/से (540 W)", "100 किग्रा·मी/से (981 W)", "75 किग्रा·मी/से (735.5 W)", "45 किग्रा·मी/से (441 W)"], "a": 2, "ee": "1 Metric HP = 75 kg·m/s = 735.5 Watts (4,500 kg·m/min); 1 British/Imperial HP = 550 ft·lb/s = 745.7 Watts.", "eh": "1 मीट्रिक एचपी = 75 किग्रा·मी/सेकंड = 735.5 वाट (और 1 ब्रिटिश एचपी = 745.7 वाट)।"}, {"s": "A", "qe": "In a tractor's cooling system, which temperature-sensitive valve remains closed during cold start-up so the engine warms quickly to operating temperature (80–85°C) before opening to the radiator?", "qh": "ट्रैक्टर शीतलन प्रणाली में कौन सा ताप-संवेदनशील वाल्व ठंडे स्टार्टअप पर बंद रहता है ताकि इंजन शीघ्र 80–85°C तक गर्म हो सके और फिर रेडिएटर के लिए खुलता है?", "oe": ["Pressure relief valve", "Exhaust poppet valve", "Bypass check valve", "Thermostat valve"], "oh": ["दाब मोचन वाल्व", "निकास पॉपेट वाल्व", "बायपास चेक वाल्व", "थर्मोस्टेट वाल्व"], "a": 3, "ee": "The wax-pellet thermostat valve blocks coolant circulation to the radiator until engine block coolant reaches ~80°C, preventing cold-wear and poor combustion.", "eh": "थर्मोस्टेट वाल्व इंजन के ~80°C तापमान तक पहुँचने तक कूलेंट को रेडिएटर में जाने से रोकता है ताकि इंजन शीघ्र इष्टतम ताप पर आए।"}, {"s": "A", "qe": "In secondary tillage implements, a 'Subsoiler' differs fundamentally from a mouldboard plough because it operates at 45–75 cm depth specifically to:", "qh": "भूपरिष्करण यंत्रों में 'सबसॉइलर' (Subsoiler) मोल्डबोर्ड हल से मूलतः भिन्न है क्योंकि यह 45–75 सेमी गहराई पर चलकर विशेष रूप से क्या करता है?", "oe": ["Shatter compacted hardpan", "Invert topsoil completely", "Form raised planting beds", "Pulverize surface clods"], "oh": ["कठोर अधोमृदा परत (हार्डपैन) तोड़ता है", "ऊपरी मिट्टी पूरी तरह पलटता है", "उठी हुई क्यारियां बनाता है", "सतही ढेले बारीक करता है"], "a": 0, "ee": "A subsoiler fractures deep compacted plough-pan/hardpan without inverting subsoil to the surface, improving root penetration and rainwater infiltration.", "eh": "सबसॉइलर नीचे की मिट्टी को ऊपर पलटे बिना गहरी कठोर परत (हार्डपैन) को तोड़कर जल अंतःस्यंदन व जड़ वृद्धि बढ़ाता है।"}, {"s": "A", "qe": "In drip fertigation, which simple differential-pressure hydraulic device creates a vacuum across a constricted throat to suck liquid fertilizer directly into the main irrigation line without electricity?", "qh": "ड्रिप फर्टिगेशन में कौन सा सरल दाब-अंतर उपकरण संकरे गले में निर्वात बनाकर बिना बिजली के तरल उर्वरक को सीधे मुख्य सिंचाई लाइन में खींचता है?", "oe": ["Piston dosing pump", "Venturi injector", "Centrifugal booster", "Non-return foot valve"], "oh": ["पिस्टन डोज़िंग पंप", "वेंचुरी इंजेक्टर", "अपकेंद्री बूस्टर", "नॉन-रिटर्न फुट वाल्व"], "a": 1, "ee": "A Venturi injector operates on Bernoulli's principle—velocity increases and pressure drops below atmospheric at the throat, drawing fertilizer solution smoothly into the manifold.", "eh": "वेंचुरी इंजेक्टर बर्नौली सिद्धांत पर कार्य करता है और बिना बिजली के संकरे गले में दाब घटाकर तरल उर्वरक को लाइन में मिलाता है।"}, {"s": "A", "qe": "In agricultural processing, which size-reduction mill uses high-speed rotating beaters (hammers) striking grain by IMPACT against a perforated screen—widely used for cattle feed grinding?", "qh": "कृषि प्रसंस्करण में कौन सी पिसाई मिल उच्च गति से घूमने वाले हथौड़ों के आघात (Impact) द्वारा छिद्रित जाली के विरुद्ध दाने पीसती है (पशु आहार हेतु प्रयुक्त)?", "oe": ["Burr attrition mill", "Roller crusher mill", "Hammer mill", "Ball grinding mill"], "oh": ["बर घर्षण मिल", "रोलर क्रशर मिल", "हैमर मिल", "बॉल ग्राइंडिंग मिल"], "a": 2, "ee": "Hammer mills reduce size by high-speed impact; roller mills use compression & shear (wheat flour); burr/plate mills use attrition/friction.", "eh": "हैमर मिल आघात (Impact) द्वारा पशु आहार पीसती है; रोलर मिल संपीड़न/कतरन और बर मिल घर्षण से पिसाई करती है।"}, {"s": "A", "qe": "In soil conservation engineering, a 'Gully' exceeding 3 metres in depth with steep vertical walls is stabilized at the gully head primarily by constructing a permanent masonry:", "qh": "मृदा संरक्षण अभियांत्रिकी में 3 मीटर से अधिक गहरी खड़ी दीवारों वाली अवनालिका (Gully) के शीर्ष को स्थिर करने हेतु कौन सी स्थायी चिनाई संरचना बनाई जाती है?", "oe": ["Contour furrow", "Subsurface tile drain", "Vegetative grass strip", "Drop-inlet / Chute spillway"], "oh": ["समोच्च कूड़ (फरो)", "भूमिगत टाइल नाली", "वानस्पतिक घास पट्टी", "ड्रॉप-इनलेट / शूट स्पिलवे"], "a": 3, "ee": "Permanent drop spillways (<3 m drop), chute spillways (3–6 m steep drops), and drop-inlet spillways safely dissipate kinetic energy of runoff at gully heads.", "eh": "ड्रॉप स्पिलवे, शूट स्पिलवे और ड्रॉप-इनलेट स्पिलवे जैसी स्थायी चिनाई संरचनाएं गहरी अवनालिका के शीर्ष पर अपवाह ऊर्जा को सुरक्षित रूप से कम करती हैं।"}, {"s": "A", "qe": "In a dataset of 5 wheat plot yields (40, 44, 46, 50, 70 q/ha), what are the exact values of the Arithmetic Mean and the Median respectively?", "qh": "गेहूँ के 5 भूखंडों की उपज (40, 44, 46, 50, 70 क्विंटल/हे) के डेटासेट में समांतर माध्य और माध्यिका के सटीक मान क्रमशः क्या हैं?", "oe": ["Mean 50, Median 46", "Mean 46, Median 50", "Mean 48, Median 46", "Mean 50, Median 48"], "oh": ["माध्य 50, माध्यिका 46", "माध्य 46, माध्यिका 50", "माध्य 48, माध्यिका 46", "माध्य 50, माध्यिका 48"], "a": 0, "ee": "Sum = 40 + 44 + 46 + 50 + 70 = 250; Mean = 250 / 5 = 50. Sorted middle (3rd) observation = Median = 46 (Mean > Median indicates positive/right skewness).", "eh": "योग = 250, माध्य = 250/5 = 50; आरोही क्रम में मध्य (तीसरा) मान माध्यिका = 46।"}, {"s": "A", "qe": "In an agricultural field trial analysed via ANOVA, if the calculated F-value for Treatments EXCEEDS the tabulated F-value at the 1% level of significance (p < 0.01), we conclude that:", "qh": "ANOVA द्वारा विश्लेषित क्षेत्र परीक्षण में यदि उपचारों का परिकलित F-मान 1% सार्थकता स्तर (p < 0.01) के सारणीबद्ध F-मान से अधिक हो, तो निष्कर्ष क्या होता है?", "oe": ["All treatments are equal", "Treatments differ highly significantly", "Experimental error is excessive", "Null hypothesis is accepted"], "oh": ["सभी उपचार समान हैं", "उपचारों में अत्यधिक सार्थक अंतर है", "प्रयोगात्मक त्रुटि अत्यधिक है", "शून्य परिकल्पना स्वीकृत होती है"], "a": 1, "ee": "F_cal > F_tab(0.01) rejects H0 at the 1% level (**), proving highly significant differences among treatment means; post-hoc CD/Tukey then identifies which pairs differ.", "eh": "F_cal > F_tab(0.01) होने पर H0 अस्वीकृत होती है और उपचारों के बीच अत्यधिक सार्थक अंतर (**) सिद्ध होता है।"}, {"s": "A", "qe": "In correlation and regression analysis, if the scatter plot of two traits X and Y shows points lying EXACTLY on a downward-sloping straight line, the Pearson correlation coefficient (r) equals:", "qh": "सहसंबंध और प्रतिगमन विश्लेषण में यदि दो लक्षणों X और Y का प्रकीर्णन आरेख ठीक एक नीचे की ओर झुकती सीधी रेखा पर स्थित हो, तो पियर्सन सहसंबंध गुणांक (r) होगा:", "oe": ["+1.00", "0.00", "−1.00", "−0.50"], "oh": ["+1.00", "0.00", "−1.00", "−0.50"], "a": 2, "ee": "r ranges from −1 to +1: r = −1 denotes perfect negative linear correlation; r = +1 perfect positive; r = 0 no linear relationship.", "eh": "नीचे की ओर झुकती सीधी रेखा पूर्ण ऋणात्मक रैखिक सहसंबंध (r = −1.00) को दर्शाती है।"}, {"s": "A", "qe": "In a Binomial probability experiment of testing 4 independent seeds each with 50% germination probability (p = 0.5), what is the probability that EXACTLY 2 seeds germinate?", "qh": "50% अंकुरण प्रायिकता (p = 0.5) वाले 4 स्वतंत्र बीजों के द्विपद परीक्षण में ठीक 2 बीजों के अंकुरित होने की प्रायिकता क्या होगी?", "oe": ["1/4 (0.250)", "1/16 (0.0625)", "1/2 (0.500)", "3/8 (0.375)"], "oh": ["1/4 (0.250)", "1/16 (0.0625)", "1/2 (0.500)", "3/8 (0.375)"], "a": 3, "ee": "P(X = 2) = C(4, 2) × (0.5)^2 × (0.5)^2 = 6 × (1/16) = 6/16 = 3/8 = 0.375.", "eh": "P(X = 2) = 4C2 × (0.5)^2 × (0.5)^2 = 6 × 1/16 = 3/8 = 0.375।"}, {"s": "A", "qe": "Which post-hoc multiple-comparison procedure is widely used in agricultural journals when comparing ALL possible pairs of 6 or more treatment means while controlling family-wise Type I error?", "qh": "जब 6 या अधिक उपचार माध्यों के सभी संभावित जोड़ों की तुलना करते समय कुल टाइप-I त्रुटि को नियंत्रित रखना हो, तो कृषि शोध पत्रों में कौन सा परीक्षण प्रयुक्त होता है?", "oe": ["Duncan's / Tukey's HSD test", "Student's paired t-test", "Chi-square goodness test", "Sign median test"], "oh": ["डंकन / टकी HSD परीक्षण", "स्टूडेंट युग्मित t-परीक्षण", "काई-वर्ग समंजन परीक्षण", "साइन माध्यिका परीक्षण"], "a": 0, "ee": "Tukey's HSD (Honestly Significant Difference) and Duncan's Multiple Range Test (DMRT) control experiment-wise error across multiple pairwise comparisons better than repeated t-tests/LSD.", "eh": "टकी HSD और डंकन मल्टीपल रेंज टेस्ट (DMRT) अनेक उपचार जोड़ों की तुलना में समग्र टाइप-I त्रुटि को नियंत्रित करते हैं।"}, {"s": "A", "qe": "In a 3 × 3 × 2 Factorial RBD experiment replicated 3 times, how many total experimental plots and what Error Degrees of Freedom exist in the ANOVA?", "qh": "3 पुनरावृत्तियों वाले 3 × 3 × 2 फैक्टोरियल RBD प्रयोग में कुल कितने प्रयोगात्मक भूखंड और कितनी त्रुटि स्वातंत्र्य कोटि (Error df) होंगी?", "oe": ["36 plots and 22 df", "54 plots and 34 df", "54 plots and 36 df", "18 plots and 17 df"], "oh": ["36 भूखंड और 22 df", "54 भूखंड और 34 df", "54 भूखंड और 36 df", "18 भूखंड और 17 df"], "a": 1, "ee": "Treatments t = 3 × 3 × 2 = 18; Replications r = 3; Total plots = 18 × 3 = 54; Error df = (t − 1)(r − 1) = 17 × 2 = 34.", "eh": "कुल उपचार t = 3 × 3 × 2 = 18, पुनरावृत्ति r = 3; कुल भूखंड = 18 × 3 = 54; त्रुटि df = (18 − 1)(3 − 1) = 17 × 2 = 34।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

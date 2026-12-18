@@ -1,0 +1,641 @@
+{
+  "slug": "day49_subj1",
+  "title": "Day 49 · Subject Test 1 — Ag Engineering & Statistics Part A (Farm Power, Engines, Tillage Machinery, Pumps & Micro-Irrigation)",
+  "day": 49,
+  "phase": "Phase 3: Subject-Wise Tests",
+  "note_id": "N56-N60",
+  "duration_seconds": 1800,
+  "contents_summary": "Ag Engineering & Statistics Part A: Farm Power, Engines, Tillage Machinery, Pumps & Micro-Irrigation (30 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In a four-stroke compression-ignition (diesel) tractor engine, how many complete revolutions of the crankshaft are required to complete ONE power stroke?",
+      "qh": "चार-स्ट्रोक संपीड़न-प्रज्वलन (डीजल) ट्रैक्टर इंजन में एक पावर स्ट्रोक पूर्ण करने के लिए क्रैंकशाफ्ट के कितने पूर्ण चक्कर आवश्यक होते हैं?",
+      "oe": [
+        "Two revolutions",
+        "One revolution",
+        "Four revolutions",
+        "Half revolution"
+      ],
+      "oh": [
+        "दो चक्कर",
+        "एक चक्कर",
+        "चार चक्कर",
+        "आधा चक्कर"
+      ],
+      "a": 0,
+      "ee": "A 4-stroke engine completes Suction, Compression, Power, and Exhaust in 2 crankshaft revolutions (720°), whereas a 2-stroke engine fires once per revolution (360°).",
+      "eh": "चार-स्ट्रोक इंजन में चार स्ट्रोक (चूषण, संपीड़न, शक्ति, निकास) क्रैंकशाफ्ट के 2 चक्करों (720°) में पूरे होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Why does a diesel (CI) engine achieve significantly higher thermal efficiency (32–38%) than a petrol (SI) engine (25–30%)?",
+      "qh": "डीजल (CI) इंजन की ऊष्मीय दक्षता (32–38%) पेट्रोल (SI) इंजन (25–30%) की तुलना में काफी अधिक क्यों होती है?",
+      "oe": [
+        "Higher engine RPM speed",
+        "Higher compression ratio",
+        "Spark plug dual ignition",
+        "Lower fuel flash point"
+      ],
+      "oh": [
+        "उच्च इंजन आरपीएम गति",
+        "उच्च संपीड़न अनुपात",
+        "स्पार्क प्लग दोहरा प्रज्वलन",
+        "कम ईंधन फ्लैश बिंदु"
+      ],
+      "a": 1,
+      "ee": "Diesel engines operate at much higher compression ratios (14:1 to 22:1 vs 5:1 to 8:1 in petrol engines), yielding higher air-standard thermal efficiency.",
+      "eh": "डीजल इंजन उच्च संपीड़न अनुपात (14:1 से 22:1, जबकि पेट्रोल में 5:1 से 8:1) पर चलते हैं, जिससे अधिक ऊष्मीय दक्षता मिलती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In a tractor's internal combustion engine, the firing order of a standard 4-cylinder inline engine is designed to minimize torsional vibration and is almost universally:",
+      "qh": "ट्रैक्टर के मानक 4-सिलेंडर इनलाइन अंतर्दहन इंजन में मरोड़ कंपन कम करने हेतु फायरिंग क्रम (Firing order) सामान्यतः क्या होता है?",
+      "oe": [
+        "1–2–3–4",
+        "1–4–2–3",
+        "1–3–4–2",
+        "1–2–4–3"
+      ],
+      "oh": [
+        "1–2–3–4",
+        "1–4–2–3",
+        "1–3–4–2",
+        "1–2–4–3"
+      ],
+      "a": 2,
+      "ee": "Standard 4-cylinder tractor engines use firing order 1–3–4–2 (or 1–2–4–3 occasionally); 6-cylinder engines commonly use 1–5–3–6–2–4.",
+      "eh": "मानक 4-सिलेंडर ट्रैक्टर इंजन का फायरिंग क्रम 1–3–4–2 होता है जिससे क्रैंकशाफ्ट पर संतुलित शक्ति आवेग मिलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The ratio of Brake Horsepower (BHP) actually delivered at the flywheel to Indicated Horsepower (IHP) developed inside engine cylinders is defined as:",
+      "qh": "इंजन के फ्लाईव्हील पर प्राप्त वास्तविक ब्रेक हॉर्सपावर (BHP) और सिलेंडर के भीतर उत्पन्न इंडिकेटेड हॉर्सपावर (IHP) के अनुपात को क्या कहते हैं?",
+      "oe": [
+        "Thermal efficiency",
+        "Tractive efficiency",
+        "Volumetric efficiency",
+        "Mechanical efficiency"
+      ],
+      "oh": [
+        "ऊष्मीय दक्षता",
+        "कर्षण दक्षता",
+        "आयतनी दक्षता",
+        "यांत्रिक दक्षता"
+      ],
+      "a": 3,
+      "ee": "Mechanical efficiency = (BHP / IHP) × 100 (typically 75–85%), accounting for internal friction horsepower (FHP = IHP − BHP).",
+      "eh": "यांत्रिक दक्षता = (BHP / IHP) × 100 (सामान्यतः 75–85%), जहाँ IHP − BHP घर्षण शक्ति हानि दर्शाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Under the ASABE/BIS standard for agricultural tractors, the standard Power Take-Off (PTO) shaft rotational speed for 6-spline shafts is fixed at:",
+      "qh": "कृषि ट्रैक्टरों के ASABE/BIS मानक के अंतर्गत 6-स्प्लाइन वाले पावर टेक-ऑफ (PTO) शाफ्ट की मानक घूर्णन गति कितनी निर्धारित की गई है?",
+      "oe": [
+        "540 ± 10 rpm",
+        "360 ± 10 rpm",
+        "720 ± 10 rpm",
+        "900 ± 10 rpm"
+      ],
+      "oh": [
+        "540 ± 10 आरपीएम",
+        "360 ± 10 आरपीएम",
+        "720 ± 10 आरपीएम",
+        "900 ± 10 आरपीएम"
+      ],
+      "a": 0,
+      "ee": "Standard PTO speed is 540 ± 10 rpm for 6-spline (35 mm dia) shafts and 1000 ± 25 rpm for 21-spline high-horsepower shafts.",
+      "eh": "मानक 6-स्प्लाइन PTO शाफ्ट की गति 540 ± 10 आरपीएम और 21-स्प्लाइन भारी ट्रैक्टरों की 1000 ± 25 आरपीएम होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In a mouldboard plough, the slight downward bending of the share point relative to the bottom plane—essential for uniform soil penetration—is called:",
+      "qh": "मोल्डबोर्ड हल में एकसमान गहराई तक मिट्टी में धँसने के लिए हल के फाल (Share) की नोक का नीचे की ओर हल्का झुकाव क्या कहलाता है?",
+      "oe": [
+        "Horizontal suction",
+        "Vertical suction",
+        "Throat clearance",
+        "Wing bearing"
+      ],
+      "oh": [
+        "क्षैतिज सक्शन",
+        "ऊर्ध्वाधर सक्शन",
+        "थ्रोट क्लीयरेंस",
+        "विंग बेयरिंग"
+      ],
+      "a": 1,
+      "ee": "Vertical suction (3–5 mm) pulls the plough downward to maintain depth; horizontal suction (about 5 mm) keeps the plough cutting uniform furrow width.",
+      "eh": "ऊर्ध्वाधर सक्शन (3–5 मिमी) हल को मिट्टी में गहराई तक धँसाता है, जबकि क्षैतिज सक्शन कूड़ की समान चौड़ाई बनाए रखता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In a standard disc plough operating in hard, sticky, or trashy soils, what are the typical recommended ranges of Disc Angle and Tilt Angle respectively?",
+      "qh": "कठोर, चिपचिपी या अवशेषयुक्त मिट्टी में चलने वाले मानक डिस्क हल के लिए डिस्क कोण (Disc angle) और झुकाव कोण (Tilt angle) की सामान्य परास क्या होती है?",
+      "oe": [
+        "15–25° and 42–45°",
+        "30–35° and 30–35°",
+        "42–45° and 15–25°",
+        "50–60° and 5–10°"
+      ],
+      "oh": [
+        "15–25° और 42–45°",
+        "30–35° और 30–35°",
+        "42–45° और 15–25°",
+        "50–60° और 5–10°"
+      ],
+      "a": 2,
+      "ee": "Disc angle (42–45° to direction of travel) governs width of cut; Tilt angle (15–25° to vertical) governs penetration depth.",
+      "eh": "डिस्क कोण (42–45°) कटाई की चौड़ाई नियंत्रित करता है और झुकाव कोण (15–25°) मिट्टी में गहराई (भेदन) को नियंत्रित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which primary tillage implement is powered directly by the tractor PTO shaft, rotates L-shaped blades in the direction of travel, and prepares a fine seedbed in a single pass with negative draft?",
+      "qh": "कौन सा भूपरिष्करण यंत्र सीधे ट्रैक्टर PTO से चलता है, यात्रा दिशा में L-आकार के ब्लेड घुमाता है और ऋणात्मक ड्राफ्ट के साथ एक ही पास में क्यारी तैयार करता है?",
+      "oe": [
+        "Subsoiler plough",
+        "Tandem disc harrow",
+        "Chisel plough",
+        "Rotary tiller (Rotavator)"
+      ],
+      "oh": [
+        "सबसॉइलर हल",
+        "टैंडम डिस्क हैरो",
+        "चीज़ल हल",
+        "रोटरी टिलर (रोटावेटर)"
+      ],
+      "a": 3,
+      "ee": "A rotavator (rotary tiller) receives PTO power, pushes the tractor forward (negative draft), pulverizes soil in 1–2 passes, and reduces turnaround time between paddy and wheat.",
+      "eh": "रोटावेटर PTO शक्ति से चलता है, ट्रैक्टर को आगे धकेलता है (ऋणात्मक ड्राफ्ट) और एक-दो पास में ही बारीक क्यारी तैयार कर देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Calculate the Theoretical Field Capacity (ha/h) of a 2.0-metre-wide seed drill operated continuously at a forward speed of 5.0 km/h:",
+      "qh": "5.0 किमी/घंटा की अग्र गति से लगातार चलने वाली 2.0 मीटर चौड़ी सीड ड्रिल की सैद्धांतिक क्षेत्र क्षमता (हेक्टेयर/घंटा) कितनी होगी?",
+      "oe": [
+        "1.00 ha/h",
+        "0.50 ha/h",
+        "1.50 ha/h",
+        "2.00 ha/h"
+      ],
+      "oh": [
+        "1.00 हे/घंटा",
+        "0.50 हे/घंटा",
+        "1.50 हे/घंटा",
+        "2.00 हे/घंटा"
+      ],
+      "a": 0,
+      "ee": "Theoretical Field Capacity (TFC) = (Width in m × Speed in km/h) / 10 = (2.0 × 5.0) / 10 = 1.00 ha/h.",
+      "eh": "सैद्धांतिक क्षेत्र क्षमता = (चौड़ाई मी में × गति किमी/घंटा में) / 10 = (2.0 × 5.0) / 10 = 1.00 हेक्टेयर/घंटा।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In a tractor-mounted seed-cum-fertilizer drill, which metering mechanism is most widely used in India for uniform drilling of wheat, barley, and soybean seeds without mechanical damage?",
+      "qh": "ट्रैक्टर-चालित सीड-कम-फर्टिलाइज़र ड्रिल में गेहूँ, जौ और सोयाबीन के बीजों की बिना टूट-फूट एकसमान बुवाई हेतु भारत में कौन सा मीटरिंग तंत्र सर्वाधिक प्रयुक्त होता है?",
+      "oe": [
+        "Cup feed mechanism",
+        "Fluted roller mechanism",
+        "Brush feed mechanism",
+        "Inclined plate mechanism"
+      ],
+      "oh": [
+        "कप फीड तंत्र",
+        "फ्लूटेड रोलर तंत्र",
+        "ब्रश फीड तंत्र",
+        "इंक्लाइंड प्लेट तंत्र"
+      ],
+      "a": 1,
+      "ee": "Fluted roller metering adjusts seed rate by changing exposed flute length; inclined plate planters are preferred for precision single-seed planting of maize/groundnut/cotton.",
+      "eh": "फ्लूटेड रोलर तंत्र गेहूँ व सोयाबीन की ड्रिलिंग हेतु सर्वाधिक प्रयुक्त है, जबकि इंक्लाइंड प्लेट प्लांटर मक्का/मूंगफली की सटीक बुवाई हेतु है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In harvesting machinery, the cutting action of a reciprocating mower or combine harvester cutter bar relies primarily on which mechanical principle between knife section and ledger plate?",
+      "qh": "कटाई मशीनों (मोवर या कंबाइन हार्वेस्टर) के कटर बार में चाकू खंड और लेजर प्लेट के बीच कटाई क्रिया मुख्यतः किस यांत्रिक सिद्धांत पर आधारित है?",
+      "oe": [
+        "Impact slicing action",
+        "Tearing friction action",
+        "Shearing scissor action",
+        "Crushing roller action"
+      ],
+      "oh": [
+        "आघात कटाई क्रिया",
+        "घर्षण चीरन क्रिया",
+        "कतरन (कैंची) क्रिया",
+        "दलन रोलर क्रिया"
+      ],
+      "a": 2,
+      "ee": "Reciprocating cutter bars sever stalks by shear between moving triangular knife sections and stationary ledger plates inside finger guards.",
+      "eh": "कटर बार में चलते हुए चाकू खंड और स्थिर लेजर प्लेट के बीच कतरन (Shearing) क्रिया द्वारा फसल के तने कटते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which threshing cylinder design—commonly used in paddy threshers and multicrop axial-flow threshers—removes grains gently by combing/stripping with minimal breakage?",
+      "qh": "धान थ्रेशर और मल्टीक्रॉप एक्सियल-फ्लो थ्रेशर में कौन सा थ्रेशिंग सिलेंडर न्यूनतम टूट-फूट के साथ कंघी जैसी क्रिया से दाने अलग करता है?",
+      "oe": [
+        "Rasp-bar cylinder",
+        "Syndicator cylinder",
+        "Hammer-mill cylinder",
+        "Wire-loop cylinder"
+      ],
+      "oh": [
+        "रैस्प-बार सिलेंडर",
+        "सिंडिकेटर सिलेंडर",
+        "हैमर-मिल सिलेंडर",
+        "वायर-लूप सिलेंडर"
+      ],
+      "a": 3,
+      "ee": "Wire-loop (Japanese paddy thresher) and spike-tooth cylinders gently strip paddy grains; rasp-bar is standard in combines for wheat/soybean; syndicator/hammer-mill makes fine bhusa.",
+      "eh": "वायर-लूप सिलेंडर धान की कोमल गहाई करता है; रैस्प-बार कंबाइन में और हैमर-मिल/सिंडिकेटर बारीक भूसा बनाने हेतु प्रयुक्त होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In agricultural pump hydraulics, a centrifugal pump CANNOT start lifting water from a sump unless its casing and suction pipe are first filled completely with water; this mandatory step is:",
+      "qh": "कृषि पंप हाइड्रोलिक्स में अपकेंद्री (Centrifugal) पंप तब तक पानी नहीं उठा सकता जब तक उसकी केसिंग व सक्शन पाइप को पहले पानी से न भरा जाए; इस अनिवार्य प्रक्रिया को क्या कहते हैं?",
+      "oe": [
+        "Priming",
+        "Cavitation",
+        "Throttling",
+        "Staging"
+      ],
+      "oh": [
+        "प्राइमिंग",
+        "कैविटेशन",
+        "थ्रॉटलिंग",
+        "स्टेजिंग"
+      ],
+      "a": 0,
+      "ee": "Priming expels trapped air from the centrifugal pump casing/suction pipe so the rotating impeller can generate vacuum; centrifugal pumps are not self-priming.",
+      "eh": "प्राइमिंग द्वारा केसिंग व सक्शन पाइप से हवा बाहर निकाली जाती है ताकि इम्पेलर निर्वात बनाकर पानी खींच सके।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Why is the maximum practical suction lift of a centrifugal irrigation pump installed above a well limited to roughly 6.0 to 7.0 metres at sea level?",
+      "qh": "कुएं के ऊपर लगे अपकेंद्री सिंचाई पंप की अधिकतम व्यावहारिक सक्शन ऊंचाई (Suction lift) समुद्र तल पर लगभग 6.0 से 7.0 मीटर तक ही क्यों सीमित रहती है?",
+      "oe": [
+        "Motor shaft torque limit",
+        "Atmospheric pressure and cavitation",
+        "Impeller blade diameter limit",
+        "Delivery pipe wall thickness"
+      ],
+      "oh": [
+        "मोटर शाफ्ट टॉर्क सीमा",
+        "वायुमंडलीय दाब और कैविटेशन",
+        "इम्पेलर ब्लेड व्यास सीमा",
+        "डिलीवरी पाइप मोटाई सीमा"
+      ],
+      "a": 1,
+      "ee": "At sea level, 1 atm supports 10.33 m water column; subtracting vapour pressure, friction losses, and NPSH leaves a practical suction limit of ~6.5 m before cavitation occurs.",
+      "eh": "समुद्र तल पर वायुमंडलीय दाब 10.33 मी जल स्तंभ के बराबर है; वाष्प दाब व घर्षण हानि घटाने पर ~6.5 मी से अधिक ऊंचाई पर कैविटेशन होने लगता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "For lifting irrigation water from deep tubewells exceeding 30–60 metres depth, which multi-stage pump assembly submerged directly inside the borehole casing is most suitable?",
+      "qh": "30–60 मीटर से अधिक गहरे नलकूपों से सिंचाई जल उठाने हेतु बोरहोल केसिंग के भीतर सीधे डूबा हुआ कौन सा बहु-चरणीय पंप सर्वाधिक उपयुक्त है?",
+      "oe": [
+        "Volute centrifugal pump",
+        "Reciprocating plunger pump",
+        "Submersible turbine pump",
+        "Propeller axial-flow pump"
+      ],
+      "oh": [
+        "वॉल्यूट अपकेंद्री पंप",
+        "रेसीप्रोकेटिंग प्लंजर पंप",
+        "सबमर्सिबल टरबाइन पंप",
+        "प्रोपेलर अक्षीय पंप"
+      ],
+      "a": 2,
+      "ee": "Submersible multi-stage centrifugal/turbine pumps eliminate long suction lift and drive-shaft losses in deep narrow boreholes.",
+      "eh": "सबमर्सिबल बहु-चरणीय पंप गहरे बोरवेल में सक्शन ऊंचाई की सीमा और लंबे शाफ्ट की घर्षण हानि को समाप्त कर देते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In water conveyance measurement on farms, a 90° V-notch weir is preferred over a rectangular weir specifically when measuring:",
+      "qh": "खेतों में सिंचाई जल प्रवाह मापन हेतु आयताकार वियर (Rectangular weir) की तुलना में 90° V-नॉच वियर को विशेष रूप से कब प्राथमिकता दी जाती है?",
+      "oe": [
+        "Large canal flood flows",
+        "Pressurized drip manifolds",
+        "Silt-laden river currents",
+        "Small fluctuating discharges"
+      ],
+      "oh": [
+        "बड़ी नहरों के बाढ़ प्रवाह",
+        "दाबयुक्त ड्रिप मैनिफोल्ड",
+        "गादयुक्त नदी धाराओं",
+        "छोटे परिवर्ती जल निस्सरण"
+      ],
+      "a": 3,
+      "ee": "A 90° V-notch weir (Q = 0.0138 H^2.5 in L/s for H in cm) gives much higher measurement accuracy at low discharges because small flow changes create readable head changes.",
+      "eh": "90° V-नॉच वियर कम जल प्रवाह (Small discharge) को अत्यंत सटीकता से मापता है क्योंकि कम प्रवाह में भी जल ऊंचाई (Head) स्पष्ट पढ़ी जा सकती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In micro-irrigation engineering, drip (trickle) irrigation achieves 90–95% application efficiency while operating at low emitter pressures typically ranging from:",
+      "qh": "सूक्ष्म-सिंचाई अभियांत्रिकी में ड्रिप (टपक) सिंचाई 90–95% अनुप्रयोग दक्षता प्राप्त करती है और यह सामान्यतः किस निम्न एमिटर दाब पर संचालित होती है?",
+      "oe": [
+        "1.0 to 2.5 kg/cm²",
+        "0.1 to 0.3 kg/cm²",
+        "4.5 to 6.5 kg/cm²",
+        "8.0 to 10.0 kg/cm²"
+      ],
+      "oh": [
+        "1.0 से 2.5 किग्रा/सेमी²",
+        "0.1 से 0.3 किग्रा/सेमी²",
+        "4.5 से 6.5 किग्रा/सेमी²",
+        "8.0 से 10.0 किग्रा/सेमी²"
+      ],
+      "a": 0,
+      "ee": "Drip irrigation operates at low pressure (1.0–2.5 kg/cm² or 100–250 kPa), whereas sprinkler irrigation generally requires higher pressure (2.5–4.5 kg/cm²).",
+      "eh": "ड्रिप सिंचाई निम्न दाब (1.0–2.5 किग्रा/सेमी²) पर चलती है, जबकि फव्वारा (स्प्रिंकलर) सिंचाई को 2.5–4.5 किग्रा/सेमी² दाब चाहिए।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In soil and water conservation engineering, the Universal Soil Loss Equation (USLE: A = R·K·L·S·C·P) estimates average annual sheet-and-rill erosion; here the factor 'K' represents:",
+      "qh": "मृदा एवं जल संरक्षण अभियांत्रिकी में सार्वभौमिक मृदा हानि समीकरण (USLE: A = R·K·L·S·C·P) में कारक 'K' किसे निरूपित करता है?",
+      "oe": [
+        "Rainfall erosivity index",
+        "Soil erodibility factor",
+        "Crop management factor",
+        "Conservation practice factor"
+      ],
+      "oh": [
+        "वर्षा अपरदन सूचकांक",
+        "मृदा अपरदनीयता कारक",
+        "फसल प्रबंधन कारक",
+        "संरक्षण अभ्यास कारक"
+      ],
+      "a": 1,
+      "ee": "USLE factors: R = Rainfall erosivity, K = Soil erodibility, L = Slope length, S = Slope steepness, C = Crop/cover management, P = Support conservation practice.",
+      "eh": "USLE में R = वर्षा अपरदन क्षमता, K = मृदा अपरदनीयता, L = ढाल लंबाई, S = ढाल तीव्रता, C = फसल प्रबंधन और P = संरक्षण उपाय है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which mechanical soil conservation structure is recommended on agricultural lands with mild slopes (<6%) and LOW annual rainfall (<600 mm) to conserve maximum rainwater in situ?",
+      "qh": "हल्की ढाल (<6%) और कम वार्षिक वर्षा (<600 मिमी) वाले कृषि क्षेत्रों में अधिकतम वर्षा जल के स्व-स्थाने संरक्षण हेतु कौन सी यांत्रिक संरचना अनुशंसित है?",
+      "oe": [
+        "Graded bunding",
+        "Bench terracing",
+        "Contour bunding",
+        "Broad-base drainage"
+      ],
+      "oh": [
+        "ग्रेडेड बंडिंग",
+        "बेंच टेरेसिंग",
+        "कंटूर बंडिंग (समोच्च मेड़बंदी)",
+        "ब्रॉड-बेस जल निकास"
+      ],
+      "a": 2,
+      "ee": "Contour bunding is used in low-rainfall (<600 mm), permeable soils with <6% slope; Graded bunding is used in high-rainfall (>600 mm) clay soils; Bench terracing on steep 16–33% hills.",
+      "eh": "कंटूर बंडिंग कम वर्षा (<600 मिमी) व <6% ढाल हेतु, ग्रेडेड बंडिंग अधिक वर्षा (>600 मिमी) हेतु और बेंच टेरेसिंग 16–33% पहाड़ी ढाल हेतु उपयुक्त है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In post-harvest engineering, what is the safe grain moisture content (wet basis) recommended for long-term bulk storage of wheat and paddy to prevent fungal spoilage and heating?",
+      "qh": "कटाई-पश्चात अभियांत्रिकी में कवक क्षति व ऊष्मायन रोकने हेतु गेहूँ और धान के दीर्घकालीन थोक भंडारण के लिए सुरक्षित नमी प्रतिशत (आर्द्र आधार) कितना है?",
+      "oe": [
+        "16% to 18% moisture",
+        "6% to 7% moisture",
+        "14% to 16% moisture",
+        "10% to 12% moisture"
+      ],
+      "oh": [
+        "16% से 18% नमी",
+        "6% से 7% नमी",
+        "14% से 16% नमी",
+        "10% से 12% नमी"
+      ],
+      "a": 3,
+      "ee": "Safe long-term storage moisture (wet basis): Cereals (wheat/paddy/maize) = 10–12%; Pulses = 8–10%; Oilseeds = 6–8%.",
+      "eh": "दीर्घकालीन भंडारण हेतु सुरक्षित नमी: अनाज (गेहूँ/धान) = 10–12%, दलहन = 8–10% और तिलहन = 6–8%।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In a biogas plant (anaerobic digester) converting cattle dung into methane-rich fuel gas (55–65% CH4), what is the optimum C:N ratio and slurry pH for maximum methanogenesis?",
+      "qh": "गोबर से मीथेन-समृद्ध ईंधन गैस (55–65% CH4) बनाने वाले बायोगैस संयंत्र में अधिकतम मीथेन उत्पादन हेतु इष्टतम C:N अनुपात और स्लरी pH क्या है?",
+      "oe": [
+        "25–30:1 and pH 6.8–7.2",
+        "10:1 and pH 5.0–5.5",
+        "50:1 and pH 8.5–9.0",
+        "5:1 and pH 4.5–5.0"
+      ],
+      "oh": [
+        "25–30:1 और pH 6.8–7.2",
+        "10:1 और pH 5.0–5.5",
+        "50:1 और pH 8.5–9.0",
+        "5:1 और pH 4.5–5.0"
+      ],
+      "a": 0,
+      "ee": "Methanogenic bacteria thrive best at C:N ratio 25–30:1, neutral pH 6.8–7.2, temperature 35°C (mesophilic), and 1:1 dung-to-water slurry (8–10% total solids).",
+      "eh": "मीथेन उत्पादक जीवाणुओं के लिए C:N अनुपात 25–30:1, उदासीन pH 6.8–7.2 और 35°C तापमान सर्वोत्तम होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Between the KVIC floating-drum biogas plant and the Deenbandhu fixed-dome biogas plant, the primary structural advantage of the Deenbandhu model for rural Indian farms is:",
+      "qh": "KVIC फ्लोटिंग-ड्रम और दीनबंधु फिक्स्ड-डोम बायोगैस संयंत्रों की तुलना में ग्रामीण भारतीय किसानों के लिए दीनबंधु मॉडल का प्रमुख संरचनात्मक लाभ क्या है?",
+      "oe": [
+        "Constant gas delivery pressure",
+        "Lower cost and no steel drum",
+        "Faster gas generation speed",
+        "Zero underground excavation"
+      ],
+      "oh": [
+        "स्थिर गैस आपूर्ति दाब",
+        "कम लागत और स्टील ड्रम रहित",
+        "अधिक तीव्र गैस उत्पादन गति",
+        "शून्य भूमिगत खुदाई"
+      ],
+      "a": 1,
+      "ee": "Deenbandhu (developed by AFPRO, 1984) is an underground brick-masonry fixed-dome model eliminating the expensive rust-prone steel gas holder of KVIC (cost ~30% lower).",
+      "eh": "दीनबंधु फिक्स्ड-डोम मॉडल ईंट-सीमेंट से बनता है जिसमें महंगा जंग-लगने वाला स्टील ड्रम नहीं होता, जिससे लागत काफी कम आती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In protected cultivation, a naturally ventilated polyhouse maintains cooling during hot Indian summers mainly through top/side roll-up insect-net vents and:",
+      "qh": "संरक्षित खेती में प्राकृतिक रूप से हवादार पॉलीहाउस गर्म भारतीय गर्मियों में शीर्ष/पार्श्व वेंट के साथ मुख्यतः किसके द्वारा तापमान नियंत्रित करता है?",
+      "oe": [
+        "Direct geothermal pipes",
+        "Mechanical ammonia chillers",
+        "Thermal buoyancy stack effect",
+        "Liquid nitrogen misting"
+      ],
+      "oh": [
+        "प्रत्यक्ष भू-तापीय पाइप",
+        "यांत्रिक अमोनिया चिलर",
+        "ऊष्मीय उत्प्लावन स्टैक प्रभाव",
+        "द्रव नाइट्रोजन मिस्टिंग"
+      ],
+      "a": 2,
+      "ee": "Naturally ventilated polyhouses rely on the stack (chimney) effect—hot air rises and exits ridge vents while cooler air enters side vents—supplemented by shade nets and foggers.",
+      "eh": "प्राकृतिक हवादार पॉलीहाउस में गर्म हवा ऊपर उठकर शीर्ष वेंट से बाहर निकलती है (स्टैक प्रभाव) और पार्श्व वेंट से ठंडी हवा प्रवेश करती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In grain drying kinetics, parboiling of paddy before milling markedly increases Head Rice Recovery (from ~60% to >70%) primarily because hydrothermal gelatinization of starch:",
+      "qh": "धान की मिलिंग से पूर्व पार्बॉयलिंग (उसना प्रक्रिया) करने से साबुत चावल प्राप्ति (Head rice recovery ~60% से >70%) क्यों बढ़ जाती है?",
+      "oe": [
+        "Softens outer husk silica",
+        "Reduces amylose content",
+        "Removes bran oil completely",
+        "Seals internal grain fissures"
+      ],
+      "oh": [
+        "बाहरी छिलके का सिलिका नरम करके",
+        "एमाइलोज मात्रा घटाकर",
+        "चोकर तेल पूर्णतः हटाकर",
+        "दाने की आंतरिक दरारें बंद करके"
+      ],
+      "a": 3,
+      "ee": "Parboiling (soaking + steaming + drying) gelatinizes starch granules, sealing microscopic cracks in the endosperm and migrating B-vitamins inward from bran.",
+      "eh": "पार्बॉयलिंग में स्टार्च के जिलेटिनीकरण से दाने के भीतर की सूक्ष्म दरारें भर जाती हैं जिससे मिलिंग में टूटन घटती है और विटामिन-B भीतर आ जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In tractor hitching geometry, the Ferguson Three-Point Linkage system (two lower draft links + one upper top link) automatically regulates plough depth using:",
+      "qh": "ट्रैक्टर हिचिंग ज्यामिति में फर्ग्यूसन थ्री-पॉइंट लिंकेज प्रणाली (दो निचली लिंक + एक ऊपरी टॉप लिंक) हल की गहराई को स्वचालित रूप से किसके द्वारा नियंत्रित करती है?",
+      "oe": [
+        "Hydraulic draft control sensing",
+        "PTO clutch slip sensor",
+        "Rear tyre air pressure",
+        "Differential lock pedal"
+      ],
+      "oh": [
+        "हाइड्रोलिक ड्राफ्ट नियंत्रण संवेदन",
+        "PTO क्लच स्लिप सेंसर",
+        "पिछले टायर का वायु दाब",
+        "डिफरेंशियल लॉक पेडल"
+      ],
+      "a": 0,
+      "ee": "The hydraulic draft control senses compression/tension force via the top link (or lower links), raising or lowering the plough automatically to maintain constant load and traction.",
+      "eh": "हाइड्रोलिक ड्राफ्ट कंट्रोल टॉप लिंक के माध्यम से मृदा प्रतिरोध (ड्राफ्ट) महसूस कर हल की गहराई स्वचालित रूप से समायोजित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In a tractor transmission, what is the specific mechanical purpose of the Differential unit fitted on the rear axle?",
+      "qh": "ट्रैक्टर ट्रांसमिशन में पिछले धुरी (Rear axle) पर लगे डिफरेंशियल (Differential) इकाई का विशिष्ट यांत्रिक उद्देश्य क्या है?",
+      "oe": [
+        "Doubling engine crankshaft RPM",
+        "Allowing unequal wheel speeds in turns",
+        "Reversing tractor travel direction",
+        "Stopping PTO shaft rotation"
+      ],
+      "oh": [
+        "इंजन क्रैंकशाफ्ट आरपीएम दोगुना करना",
+        "मोड़ पर पहियों को असमान गति देना",
+        "ट्रैक्टर की गति दिशा उलटना",
+        "PTO शाफ्ट घूर्णन रोकना"
+      ],
+      "a": 1,
+      "ee": "The differential allows the outer rear wheel to rotate faster than the inner wheel during sharp headland turns without tyre skidding; a differential lock temporarily overrides it in mud.",
+      "eh": "डिफरेंशियल मोड़ते समय बाहरी पहिये को भीतरी पहिये से तेज घूमने की अनुमति देता है जिससे टायर फिसलते नहीं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In farm drainage engineering, subsurface tile/perforated-pipe drainage is preferred over open surface ditches specifically for:",
+      "qh": "फार्म जल निकास अभियांत्रिकी में खुली सतही नालियों की तुलना में भूमिगत (Subsurface) छिद्रित पाइप जल निकास को विशेषतः किसके लिए प्राथमिकता दी जाती है?",
+      "oe": [
+        "Removing heavy flash floods",
+        "Diverting hillside runoff",
+        "Lowering high water table",
+        "Collecting roof rainwater"
+      ],
+      "oh": [
+        "भारी आकस्मिक बाढ़ हटाना",
+        "पहाड़ी अपवाह को मोड़ना",
+        "ऊंचे भूजल स्तर को नीचे लाना",
+        "छत का वर्षा जल एकत्र करना"
+      ],
+      "a": 2,
+      "ee": "Subsurface drainage lowers a perched/high water table below the crop root zone and facilitates leaching of soluble salts in saline-waterlogged soils without losing cultivable land.",
+      "eh": "भूमिगत जल निकास जड़-क्षेत्र से ऊंचे भूजल स्तर को नीचे लाता है और लवणीय जलभराव वाली भूमि में लवण निक्षालन में सहायक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In grain storage structures developed in India for small farmers, the 'Pusa Bin' (IARI, New Delhi) achieves moisture- and airtight storage by sandwiching which barrier inside mud-brick walls?",
+      "qh": "IARI नई दिल्ली द्वारा लघु किसानों हेतु विकसित 'पूसा बिन' में कच्ची ईंट की दीवारों के भीतर किस अवरोधक को दबाकर नमी व वायुरोधी भंडारण प्राप्त किया जाता है?",
+      "oe": [
+        "Galvanized tin sheet",
+        "Bitumen-coated bamboo",
+        "Tarred jute canvas",
+        "Black LDPE polythene sheet"
+      ],
+      "oh": [
+        "जस्ती टिन की चादर",
+        "बिटुमेन लेपित बांस",
+        "तारकोल युक्त जूट कैनवास",
+        "काली LDPE पॉलीथीन शीट"
+      ],
+      "a": 3,
+      "ee": "Pusa Bin embeds a 700-gauge black LDPE polythene sheet completely between inner and outer mud-brick walls, making it impervious to moisture and air (killing insects by O2 depletion).",
+      "eh": "पूसा बिन में भीतरी व बाहरी मिट्टी की दीवारों के बीच 700-गेज की काली पॉलीथीन शीट लगाई जाती है जो इसे नमी व वायुरोधी बनाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In sprinkler irrigation design, Christiansen's Uniformity Coefficient (Cu) is used to evaluate water distribution uniformity across the field; a Cu value of AT LEAST what percentage is considered satisfactory?",
+      "qh": "फव्वारा (स्प्रिंकलर) सिंचाई डिजाइन में जल वितरण की एकरूपता मापने हेतु क्रिश्चियनसन एकरूपता गुणांक (Cu) का न्यूनतम संतोषजनक मान कितना माना जाता है?",
+      "oe": [
+        "85% or higher",
+        "50% or higher",
+        "65% or higher",
+        "98% or higher"
+      ],
+      "oh": [
+        "85% या अधिक",
+        "50% या अधिक",
+        "65% या अधिक",
+        "98% या अधिक"
+      ],
+      "a": 0,
+      "ee": "Christiansen's Uniformity Coefficient Cu = 100 × [1 − (sum |X − X̄| / (n · X̄))]; a Cu >= 85% indicates satisfactory sprinkler overlap and distribution uniformity.",
+      "eh": "क्रिश्चियनसन एकरूपता गुणांक (Cu) का मान 85% या अधिक होना संतोषजनक फव्वारा जल वितरण का मानक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "If an electric irrigation pump delivers 20 litres per second against a total dynamic head of 15 metres with 60% pump efficiency, the required shaft Water Horsepower (WHP) before pump loss is:",
+      "qh": "यदि कोई विद्युत सिंचाई पंप 15 मीटर कुल गतिशील शीर्ष (Head) के विरुद्ध 20 लीटर प्रति सेकंड जल देता है, तो पंप हानि से पूर्व आवश्यक वाटर हॉर्सपावर (WHP) कितनी होगी?",
+      "oe": [
+        "2.0 HP",
+        "4.0 HP",
+        "6.0 HP",
+        "8.0 HP"
+      ],
+      "oh": [
+        "2.0 एचपी",
+        "4.0 एचपी",
+        "6.0 एचपी",
+        "8.0 एचपी"
+      ],
+      "a": 1,
+      "ee": "Metric WHP = (Q in L/s × H in m) / 75 = (20 × 15) / 75 = 300 / 75 = 4.0 HP (and Brake HP = WHP / 0.60 = 6.67 HP).",
+      "eh": "मीट्रिक WHP = (Q ली/से × H मीटर) / 75 = (20 × 15) / 75 = 4.0 एचपी (ब्रेक एचपी = 4.0 / 0.60 = 6.67 एचपी)।"
+    }
+  ]
+}

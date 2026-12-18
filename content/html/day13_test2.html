@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 13 · Test 13B: N26 Fertilizers, Manures, Biofertilizers & Composting | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 13 · Test 13B: N26 Fertilizers, Manures, Biofertilizers & Composting", "nA": 20, "nB": 0, "dur": 1200, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "Under India's Fertilizer Control Order (FCO), the maximum permissible limit of biuret in urea is 1.5% for soil application, whereas for foliar spraying it must not exceed:", "qh": "भारत के उर्वरक नियंत्रण आदेश (FCO) के तहत मृदा प्रयोग हेतु यूरिया में बाइयूरेट की अधिकतम सीमा 1.5% है, जबकि पर्णीय छिड़काव हेतु यह किससे अधिक नहीं होनी चाहिए?", "oe": ["0.50 percent", "0.25 percent", "1.00 percent", "2.00 percent"], "oh": ["0.50 प्रतिशत", "0.25 प्रतिशत", "1.00 प्रतिशत", "2.00 प्रतिशत"], "a": 0, "ee": "Biuret (NH2-CO-NH-CO-NH2) forms when urea is heated above 140–170°C during prilling and is phytotoxic; FCO caps it at 1.5% for soil and 0.5% for foliar sprays (0.25% in sensitive citrus).", "eh": "बाइयूरेट पौधों के लिए विषाक्त होता है; FCO मानक के अनुसार मृदा प्रयोग में अधिकतम 1.5% और पर्णीय छिड़काव में अधिकतम 0.5% बाइयूरेट अनुमत है।"}, {"s": "A", "qe": "Mandatory Neem-Coating of all subsidized urea in India (since 2015) increases Nitrogen Use Efficiency primarily because neem triterpenes (azadirachtin/epinimbin) act as:", "qh": "भारत में सभी सब्सिडीयुक्त यूरिया की अनिवार्य नीम-कोटिंग से नाइट्रोजन उपयोग दक्षता मुख्यतः इसलिए बढ़ती है क्योंकि नीम के ट्राइटरपीन किस रूप में कार्य करते हैं?", "oe": ["Urease activators", "Nitrification inhibitors", "Denitrification catalysts", "Phosphate solubilizers"], "oh": ["यूरिएज़ उत्प्रेरक", "नाइट्रीकरण अवरोधक", "विनाइट्रीकरण उत्प्रेरक", "फॉस्फेट घुलनशीलक"], "a": 1, "ee": "Neem oil coating slows down the microbial oxidation of NH4+ to NO2−/NO3− (nitrification inhibitor), reducing nitrate leaching and denitrification losses while curbing industrial diversion.", "eh": "नीम लेपन अमोनियम (NH4+) के नाइट्रेट (NO3−) में ऑक्सीकरण (नाइट्रीकरण) को धीमा कर देता है, जिससे निक्षालन व गैसीय हानि कम होती है।"}, {"s": "A", "qe": "Single Super Phosphate (SSP), a major multi-nutrient phosphatic fertilizer, supplies approximately which combination of P2O5, Sulphur (S), and Calcium (Ca)?", "qh": "सिंगल सुपर फॉस्फेट (SSP), एक प्रमुख बहु-पोषक फॉस्फेटिक उर्वरक, लगभग किस अनुपात में P2O5, सल्फर (S) और कैल्शियम (Ca) प्रदान करता है?", "oe": ["20% P2O5, 20% N, 13% S", "46% P2O5, 18% N, 0% S", "16% P2O5, 12% S, 19% Ca", "32% P2O5, 12% N, 16% K"], "oh": ["20% P2O5, 20% N, 13% S", "46% P2O5, 18% N, 0% S", "16% P2O5, 12% S, 19% Ca", "32% P2O5, 12% N, 16% K"], "a": 2, "ee": "SSP is manufactured by treating rock phosphate with H2SO4 and contains 16% water-soluble P2O5, ~12% S, and ~19–21% Ca—ideal for oilseeds and pulses.", "eh": "रॉक फॉस्फेट पर सल्फ्यूरिक अम्ल की क्रिया से बना SSP लगभग 16% P2O5, 12% सल्फर और 19–21% कैल्शियम देता है, जो तिलहन व दलहन के लिए सर्वोत्तम है।"}, {"s": "A", "qe": "Which nitrogenous fertilizer has the highest Equivalent Acidity (148 kg CaCO3 required to neutralize the acidity produced by 100 kg of fertilizer)?", "qh": "किस नाइट्रोजनयुक्त उर्वरक की समतुल्य अम्लता (Equivalent Acidity) सर्वाधिक (148 किग्रा CaCO3 प्रति 100 किग्रा उर्वरक) होती है?", "oe": ["Urea (80)", "Ammonium sulphate (110)", "Ammonium chloride (128)", "Anhydrous ammonia (148)"], "oh": ["यूरिया (80)", "अमोनियम सल्फेट (110)", "अमोनियम क्लोराइड (128)", "निर्जल अमोनिया (148)"], "a": 3, "ee": "Equivalent acidity values: Anhydrous ammonia = 148, Ammonium chloride = 128, Ammonium sulphate = 110, Urea = 80, DAP = 77; Calcium nitrate has equivalent basicity of 21.", "eh": "समतुल्य अम्लता: निर्जल अमोनिया (148) > अमोनियम क्लोराइड (128) > अमोनियम सल्फेट (110) > यूरिया (80) > DAP (77)।"}, {"s": "A", "qe": "For chloride-sensitive quality crops such as flue-cured tobacco, potato, and grapes, Sulphate of Potash (SOP, K2SO4) is preferred over Muriate of Potash (MOP, KCl) because SOP provides:", "qh": "क्लोराइड-संवेदनशील फसलों जैसे तंबाकू, आलू व अंगूर के लिए म्यूरेट ऑफ पोटाश (MOP) के बजाय सल्फेट ऑफ पोटाश (SOP) को प्राथमिकता क्यों दी जाती है?", "oe": ["50% K2O and 18% sulphur", "60% K2O and 48% chloride", "46% N and 12% sulphur", "18% N and 46% P2O5"], "oh": ["50% K2O और 18% सल्फर", "60% K2O और 48% क्लोराइड", "46% N और 12% सल्फर", "18% N और 46% P2O5"], "a": 0, "ee": "SOP (K2SO4) supplies 48–50% K2O and ~17.5–18% S without chloride; MOP (60% K2O, ~47% Cl) impairs burning quality in tobacco and starch accumulation in potato.", "eh": "SOP में 50% K2O व 18% सल्फर होता है और क्लोराइड नहीं होता; MOP (60% K2O) का क्लोराइड तंबाकू की ज्वलनशीलता व आलू में स्टार्च घटाता है।"}, {"s": "A", "qe": "Which nitrogenous fertilizer is classified as 'Kisan Khad' (neutral fertilizer, 25–26% N) because it leaves neither acidic nor alkaline residual effect in soil?", "qh": "किस नाइट्रोजनयुक्त उर्वरक को 'किसान खाद' (उदासीन उर्वरक, 25–26% N) कहा जाता है क्योंकि यह मृदा में न तो अम्लीय और न ही क्षारीय अवशिष्ट प्रभाव छोड़ता है?", "oe": ["Ammonium sulphate", "Calcium Ammonium Nitrate", "Sodium nitrate", "Calcium cyanamide"], "oh": ["अमोनियम सल्फेट", "कैल्शियम अमोनियम नाइट्रेट", "सोडियम नाइट्रेट", "कैल्शियम सायनामाइड"], "a": 1, "ee": "CAN (Calcium Ammonium Nitrate, 25–26% N—half as NH4+ and half as NO3−, mixed with dolomitic limestone) is a neutral fertilizer called Kisan Khad.", "eh": "कैल्शियम अमोनियम नाइट्रेट (CAN, 25–26% N) को किसान खाद कहते हैं क्योंकि इसमें आधा NH4+ और आधा NO3− होने से इसका मृदा पर उदासीन प्रभाव रहता है।"}, {"s": "A", "qe": "In the NADEP composting method developed by Narayan Deorao Pandharipande in Maharashtra, the brick tank is constructed with perforated side walls specifically to ensure:", "qh": "महाराष्ट्र में नारायण देवराव पंढरीपांडे द्वारा विकसित नाडेप (NADEP) कंपोस्टिंग विधि में ईंट के टैंक की दीवारों में छिद्र मुख्यतः क्या सुनिश्चित करने हेतु बनाए जाते हैं?", "oe": ["Strict anaerobic fermentation", "Rapid rainwater leaching", "Continuous aerobic aeration", "Earthworm migration entry"], "oh": ["पूर्ण अवायवीय किण्वन", "तीव्र वर्षा जल निक्षालन", "निरंतर वायवीय वायु संचार", "केंचुओं का बाहरी प्रवेश"], "a": 2, "ee": "NADEP composting uses an above-ground perforated brick tank (10 × 6 × 3 ft) filled in one go with organic waste, cow dung slurry, and soil for aerobic decomposition in 90–120 days.", "eh": "नाडेप टैंक की छिद्रयुक्त दीवारें निरंतर वायु संचार (वायवीय अपघटन) सुनिश्चित करती हैं, जिससे 90–120 दिनों में उच्च गुणवत्ता की कंपोस्ट तैयार होती है।"}, {"s": "A", "qe": "Which epigeic (surface-dwelling) earthworm species is most widely recommended for commercial vermicomposting in India due to its high reproduction rate and voracious organic feeding?", "qh": "उच्च प्रजनन दर और तीव्र जैविक अपशिष्ट भक्षण क्षमता के कारण भारत में व्यावसायिक वर्मीकंपोस्टिंग हेतु सर्वाधिक अनुशंसित सतही केंचुआ प्रजाति कौन सी है?", "oe": ["Pheretima posthuma", "Metaphire houlleti", "Lumbricus terrestris", "Eisenia fetida"], "oh": ["फेरेटिमा पोस्थुमा", "मेटाफायर हॉलेटी", "लुम्ब्रिकस टेरेस्ट्रिस", "आइसीनिया फेटिडा"], "a": 3, "ee": "Eisenia fetida (red wiggler), along with Eudrilus eugeniae and Perionyx excavatus, are epigeic composting worms; Pheretima posthuma is an endogeic/anecic soil burrowing worm.", "eh": "आइसीनिया फेटिडा (लाल केंचुआ) तथा यूड्रिलस यूजीनियाई सतही (एपिजीइक) केंचुए हैं जो वर्मीकंपोस्टिंग के लिए सर्वोत्तम हैं।"}, {"s": "A", "qe": "Which cross-inoculation species of Rhizobium forms effective nitrogen-fixing root nodules specifically on soybean (Glycine max)?", "qh": "राइजोबियम की कौन सी विशिष्ट प्रजाति सोयाबीन (Glycine max) की जड़ों में प्रभावी नाइट्रोजन-स्थिरीकरण ग्रंथियाँ बनाती है?", "oe": ["Bradyrhizobium japonicum", "Rhizobium leguminosarum", "Sinorhizobium meliloti", "Rhizobium phaseoli"], "oh": ["ब्रैडीराइजोबियम जैपोनिकम", "राइजोबियम लेग्युमिनोसेरम", "साइनोराइजोबियम मेलिलोटी", "राइजोबियम फैसिओली"], "a": 0, "ee": "Bradyrhizobium japonicum nodulates soybean; R. leguminosarum nodulates pea/lentil/vetch; S. meliloti nodulates lucerne/berseem/fenugreek; R. phaseoli nodulates French bean.", "eh": "ब्रैडीराइजोबियम जैपोनिकम सोयाबीन में, R. leguminosarum मटर/मसूर में और S. meliloti रिजका/मेथी में ग्रंथियाँ बनाता है।"}, {"s": "A", "qe": "Which biofertilizer is an associative symbiotic nitrogen fixer specifically recommended for C4 cereal and grass crops like sorghum, pearl millet, maize, and sugarcane?", "qh": "कौन सा जैव-उर्वरक सहचारी सहजीवी (Associative Symbiotic) नाइट्रोजन स्थिरीकरणकर्ता है जो ज्वार, बाजरा, मक्का और गन्ने जैसी C4 फसलों हेतु अनुशंसित है?", "oe": ["Azotobacter chroococcum", "Azospirillum lipoferum", "Anabaena azollae", "Frankia alni"], "oh": ["एजोटोबैक्टर क्रोकोकम", "एजोस्पाइरिलम लिपोफेरम", "एनाबीना एजोला", "फ्रैंकिया अल्नी"], "a": 1, "ee": "Azospirillum is an associative microaerophilic N-fixer ideal for C4 cereals (sorghum, bajra, maize, sugarcane); Azotobacter is free-living aerobic (wheat, cotton, vegetables).", "eh": "एजोस्पाइरिलम ज्वार, बाजरा, मक्का व गन्ने हेतु सहचारी नाइट्रोजन स्थिरीकरणकर्ता है, जबकि एजोटोबैक्टर गेहूँ व कपास हेतु मुक्त-जीवी स्थिरीकरणकर्ता है।"}, {"s": "A", "qe": "Vesicular Arbuscular Mycorrhiza (VAM, e.g., Glomus species) enhances crop nutrition primarily by:", "qh": "वेसिकुलर आर्बस्कुलर माइकोराइजा (VAM, जैसे ग्लोमस प्रजाति) फसलों के पोषण को मुख्यतः किस प्रक्रिया द्वारा बढ़ाता है?", "oe": ["Fixing atmospheric N2 in roots", "Oxidizing elemental sulphur", "Expanding root zone for P & Zn", "Solubilizing potash feldspar"], "oh": ["जड़ों में वायुमंडलीय N2 स्थिर कर", "तात्विक सल्फर का ऑक्सीकरण कर", "P व Zn हेतु जड़ क्षेत्र विस्तार कर", "पोटाश फेल्डस्पार को घोलकर"], "a": 2, "ee": "VAM fungi form extraradical hyphal networks that dramatically increase root exploration volume for immobile nutrients like Phosphorus (P), Zinc (Zn), and Copper (Cu) as well as water.", "eh": "VAM कवक के तंतु जड़ क्षेत्र का विस्तार करके फॉस्फोरस (P), जिंक (Zn) और कॉपर (Cu) जैसे अचल पोषक तत्वों व जल का अवशोषण बढ़ाते हैं।"}, {"s": "A", "qe": "In flooded lowland rice ecosystems, the water fern Azolla fixes 30–60 kg N/ha primarily through its symbiotic association with the cyanobacterium:", "qh": "जलमग्न धान पारिस्थितिकी तंत्र में जलीय फर्न एजोला (Azolla) किस साइनोबैक्टीरियम के साथ सहजीवन द्वारा 30–60 किग्रा N/हे. स्थिर करता है?", "oe": ["Nostoc commune", "Tolypothrix tenuis", "Aulosira fertilissima", "Anabaena azollae"], "oh": ["नोस्टॉक कम्यून", "टोलीपोथ्रिक्स टेनुइस", "ऑलोसिरा फर्टिलिसिमा", "एनाबीना एजोला"], "a": 3, "ee": "Anabaena azollae resides in the dorsal leaf cavities of Azolla pinnata, fixing atmospheric N2 inside specialized thick-walled cells called heterocysts.", "eh": "एनाबीना एजोला साइनोबैक्टीरिया एजोला की पत्तियों की गुहाओं में रहकर हेटेरोसिस्ट कोशिकाओं के माध्यम से वायुमंडलीय नाइट्रोजन स्थिर करता है।"}, {"s": "A", "qe": "Which green manure crop is uniquely capable of bearing nitrogen-fixing nodules on BOTH its roots and stems, making it superior for waterlogged alkaline soils?", "qh": "कौन सी हरी खाद फसल अपनी जड़ों और तने दोनों पर नाइट्रोजन-स्थिरीकरण ग्रंथियाँ बनाने में सक्षम है, जिससे यह जलभराव वाली क्षारीय मृदाओं के लिए श्रेष्ठ है?", "oe": ["Sesbania rostrata", "Crotalaria juncea (Sunnhemp)", "Vigna unguiculata (Cowpea)", "Cyamopsis tetragonoloba (Guar)"], "oh": ["सेसबेनिया रोस्ट्रेटा", "सनई (Crotalaria juncea)", "लोबिया (Vigna unguiculata)", "ग्वार (Cyamopsis tetragonoloba)"], "a": 0, "ee": "Sesbania rostrata forms stem nodules with Azorhizobium caulinodans in addition to root nodules, allowing high N fixation even under flooded/waterlogged conditions.", "eh": "सेसबेनिया रोस्ट्रेटा में एजोरहाइजोबियम कॉलीनोडैन्स के साथ तने व जड़ दोनों पर ग्रंथियाँ बनती हैं, जिससे यह जलभराव में भी उच्च N स्थिरीकरण करती है।"}, {"s": "A", "qe": "Well-decomposed Farm Yard Manure (FYM) typically contains approximately what average NPK percentage on a dry-weight basis?", "qh": "पूर्णतः सड़ी हुई गोबर की खाद (FYM) में शुष्क भार के आधार पर औसतन कितने प्रतिशत N, P2O5 और K2O पाया जाता है?", "oe": ["2.5% N, 1.5% P2O5, 2.0% K2O", "0.5% N, 0.2% P2O5, 0.5% K2O", "5.2% N, 1.0% P2O5, 1.4% K2O", "3.0% N, 2.0% P2O5, 1.0% K2O"], "oh": ["2.5% N, 1.5% P2O5, 2.0% K2O", "0.5% N, 0.2% P2O5, 0.5% K2O", "5.2% N, 1.0% P2O5, 1.4% K2O", "3.0% N, 2.0% P2O5, 1.0% K2O"], "a": 1, "ee": "Well-rotted FYM averages ~0.5% N, 0.2% P2O5, and 0.5% K2O; vermicompost averages ~1.5–2.0% N, 1.0% P2O5, 1.5% K2O; neem cake has ~5.2% N, 1.0% P2O5, 1.4% K2O.", "eh": "सड़ी हुई गोबर की खाद (FYM) में औसतन 0.5% N, 0.2% P2O5 और 0.5% K2O पाया जाता है, जबकि नीम खली में ~5.2% N होता है।"}, {"s": "A", "qe": "Which organic oilcake is strictly classified as a 'non-edible concentrated organic manure' and also serves as an effective nitrification inhibitor and nematicide?", "qh": "कौन सी खली 'अखाद्य सांद्रित जैविक खाद' की श्रेणी में आती है तथा प्रभावी नाइट्रीकरण अवरोधक व सूत्रकृमिनाशी (Nematicide) के रूप में भी कार्य करती है?", "oe": ["Groundnut cake", "Mustard cake", "Neem cake", "Sesame cake"], "oh": ["मूंगफली की खली", "सरसों की खली", "नीम की खली", "तिल की खली"], "a": 2, "ee": "Neem cake (5.2% N), castor cake, mahua cake, and karanj cake are non-edible oilcakes; neem cake suppresses nitrifiers and root-knot nematodes.", "eh": "नीम की खली (5.2% N), अरंडी व महुआ की खली अखाद्य खलियाँ हैं; नीम खली नाइट्रीकरण को धीमा करती है और सूत्रकृमि को नियंत्रित करती है।"}, {"s": "A", "qe": "Why is Diammonium Phosphate (DAP: 18% N, 46% P2O5) classified as a complex fertilizer rather than a mixed fertilizer?", "qh": "डाई-अमोनियम फॉस्फेट (DAP: 18% N, 46% P2O5) को मिश्रित उर्वरक के बजाय जटिल (Complex) उर्वरक क्यों वर्गीकृत किया जाता है?", "oe": ["It is physically blended in the field", "It supplies all 17 essential elements", "It contains only water-insoluble P", "Nutrients are chemically combined"], "oh": ["इसे खेत में भौतिक रूप से मिलाया जाता है", "यह सभी 17 आवश्यक तत्व देता है", "इसमें केवल अघुलनशील फॉस्फोरस होता है", "इसके पोषक तत्व रासायनिक रूप से बंधे हैं"], "a": 3, "ee": "Complex fertilizers (DAP, MAP, Nitrophosphate) contain two or more primary nutrients chemically combined in uniform granules; mixed fertilizers are physical blends of straight fertilizers.", "eh": "जटिल उर्वरकों (जैसे DAP) में दो या अधिक प्राथमिक पोषक तत्व रासायनिक रूप से एक समान दाने में जुड़े होते हैं, जबकि मिश्रित उर्वरक भौतिक मिश्रण हैं।"}, {"s": "A", "qe": "Which Phosphate Solubilizing Bacteria (PSB) and fungi are most widely formulated in Indian commercial biofertilizers to solubilize fixed tricalcium phosphate via organic acids?", "qh": "स्थिर ट्राइकैल्शियम फॉस्फेट को कार्बनिक अम्लों द्वारा घुलनशील बनाने हेतु भारतीय व्यावसायिक जैव-उर्वरकों में सर्वाधिक प्रयुक्त PSB जीवाणु और कवक कौन से हैं?", "oe": ["Pseudomonas striata & Aspergillus awamori", "Nitrosomonas europaea & Nitrobacter winogradskyi", "Thiobacillus thiooxidans & Azorhizobium", "Rhizobium trifolii & Frankia alni"], "oh": ["स्यूडोमोनास स्ट्रिएटा व एस्परजिलस अवामोरी", "नाइट्रोसोमोनास व नाइट्रोबैक्टर", "थायोबैसिलस व एजोरहाइजोबियम", "राइजोबियम ट्राइफोली व फ्रैंकिया"], "a": 0, "ee": "Bacillus megaterium var. phosphaticum, Pseudomonas striata (bacteria), and Aspergillus awamori / Penicillium digitatum (fungi) secrete gluconic/citric acids to solubilize bound soil P.", "eh": "स्यूडोमोनास स्ट्रिएटा, बैसिलस मेगाटेरियम (जीवाणु) तथा एस्परजिलस अवामोरी (कवक) कार्बनिक अम्ल स्रावित कर स्थिर फॉस्फोरस को घुलनशील बनाते हैं।"}, {"s": "A", "qe": "In the Bangalore method of composting developed by C.N. Acharya (1939), the pit is plastered with mud after filling primarily to achieve:", "qh": "सी.एन. आचार्य (1939) द्वारा विकसित बैंगलोर कंपोस्टिंग विधि में गड्ढा भरने के बाद मिट्टी से लेपन मुख्यतः क्या प्राप्त करने हेतु किया जाता है?", "oe": ["Rapid aerobic heating above 75°C", "Anaerobic decomposition with low N loss", "Continuous rainwater percolation", "Direct earthworm cocoon hatching"], "oh": ["75°C से ऊपर तीव्र वायवीय तापन", "कम नाइट्रोजन हानि वाला अवायवीय अपघटन", "निरंतर वर्षा जल अंतःस्रवण", "केंचुआ कोकून का प्रत्यक्ष प्रस्फुटन"], "a": 1, "ee": "Bangalore method is an anaerobic trench method (no turning required) suited to dry/urban areas; mud sealing conserves moisture and minimizes N volatilization, unlike the aerobic Indore method.", "eh": "बैंगलोर विधि एक अवायवीय विधि है जिसमें पलटाई नहीं करनी पड़ती; मिट्टी से बंद करने से नमी संरक्षित रहती है और नाइट्रोजन की हानि न्यूनतम होती है।"}, {"s": "A", "qe": "Rock phosphate, which contains 20–30% total P2O5 exclusively in water-insoluble and citrate-insoluble tricalcium phosphate form, is agronomically effective ONLY in:", "qh": "रॉक फॉस्फेट, जिसमें 20–30% P2O5 पूर्णतः जल एवं साइट्रेट-अघुलनशील रूप में होता है, सस्य-वैज्ञानिक रूप से केवल किन मृदाओं में प्रभावी होता है?", "oe": ["Saline-sodic coastal soils", "Calcareous alkaline soils (pH > 8.0)", "Strongly acidic soils (pH < 5.5)", "Neutral alluvial loam soils"], "oh": ["लवणीय-सोडिक तटीय मृदाओं में", "चूनायुक्त क्षारीय मृदाओं (pH > 8.0) में", "अत्यधिक अम्लीय मृदाओं (pH < 5.5) में", "उदासीन जलोढ़ दोमट मृदाओं में"], "a": 2, "ee": "Acidic soil H+ ions dissolve tricalcium phosphate in finely ground rock phosphate slowly into plant-available H2PO4−; in alkaline soils it remains completely unavailable.", "eh": "अम्लीय मृदाओं (pH < 5.5) के H+ आयन बारीक पिसे रॉक फॉस्फेट को धीरे-धीरे घोलकर उपलब्ध बनाते हैं; क्षारीय मृदाओं में यह अनुपलब्ध रहता है।"}, {"s": "A", "qe": "What is the exact elemental Phosphorus (P) content of a fertilizer labeled 46% P2O5 (such as DAP or Triple Super Phosphate)?", "qh": "46% P2O5 अंकित उर्वरक (जैसे DAP या ट्रिपल सुपर फॉस्फेट) में तात्विक फॉस्फोरस (Elemental P) की सटीक मात्रा कितनी होती है?", "oe": ["15.0 percent P", "30.2 percent P", "25.4 percent P", "20.1 percent P"], "oh": ["15.0 प्रतिशत P", "30.2 प्रतिशत P", "25.4 प्रतिशत P", "20.1 प्रतिशत P"], "a": 3, "ee": "Conversion factor: %P = %P2O5 × 0.4364 (or ÷ 2.29). Thus 46 × 0.4364 = 20.07 ≈ 20.1% elemental P. (For K: %K = %K2O × 0.83).", "eh": "रूपांतरण सूत्र: %P = %P2O5 × 0.4364 (या ÷ 2.29); अतः 46 × 0.4364 = 20.1% तात्विक P होता है (पोटैशियम हेतु %K = %K2O × 0.83)।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

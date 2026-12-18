@@ -1,0 +1,536 @@
+{
+  "slug": "day27_test3",
+  "title": "Day 27 · Test 27C: Combined Revision — Mycology & Plant Disease Epidemiology",
+  "day": 27,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N53+N54",
+  "duration_seconds": 1500,
+  "contents_summary": "Combined Revision of N53 & N54 (25 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "Oomycetes (such as Phytophthora infestans, Pythium, and downy mildews) are now placed in Kingdom Stramenopila (Chromista) rather than True Fungi primarily because their cell walls are composed of:",
+      "qh": "ऊमाइसीट्स (जैसे Phytophthora infestans, Pythium और मृदुरोमिल आसिता) को अब सत्य कवक (True Fungi) के बजाय जगत स्ट्रैमेनोपिला में रखा जाता है क्योंकि इनकी कोशिका भित्ति मुख्यतः किससे बनी होती है?",
+      "oe": [
+        "Cellulose and glucans",
+        "Chitin and glucans",
+        "Peptidoglycan layers",
+        "Silica and pectin"
+      ],
+      "oh": [
+        "सेल्युलोज़ और ग्लूकैन",
+        "काइटिन और ग्लूकैन",
+        "पेप्टिडोग्लाइकन परतें",
+        "सिलिका और पेक्टिन"
+      ],
+      "a": 0,
+      "ee": "Oomycetes have cellulose + β-glucan cell walls (no chitin), diploid vegetative hyphae, and biflagellate zoospores (one tinsel, one whiplash), distinguishing them from True Fungi (chitin cell walls).",
+      "eh": "ऊमाइसीट्स की कोशिका भित्ति सेल्युलोज़ व ग्लूकैन से बनी होती है (काइटिन अनुपस्थित), कवकजाल द्विगुणित होता है और जूस्पोर द्विकशाभिक होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "Which fungal phylum—exemplified by Synchytrium endobioticum (potato wart pathogen)—is the ONLY group of true fungi that produces motile zoospores bearing a single posterior whiplash flagellum?",
+      "qh": "कौन सा कवक संघ—जिसका प्रमुख उदाहरण आलू का वार्ट रोगजनक Synchytrium endobioticum है—सत्य कवकों का एकमात्र समूह है जो एकल पश्च व्हिपलैश कशाभिका वाले चलबीजाणु (Zoospores) बनाता है?",
+      "oe": [
+        "Zygomycota",
+        "Chytridiomycota",
+        "Ascomycota",
+        "Basidiomycota"
+      ],
+      "oh": [
+        "जाइगोमाइकोटा",
+        "काइट्रिडियोमाइकोटा",
+        "एस्कोमाइकोटा",
+        "बेसिडियोमाइकोटा"
+      ],
+      "a": 1,
+      "ee": "Chytridiomycota (chytrids like Synchytrium endobioticum and Olpidium) are true fungi (chitin walls) uniquely retaining a single posterior whiplash flagellum on zoospores.",
+      "eh": "काइट्रिडियोमाइकोटा (जैसे Synchytrium endobioticum) सत्य कवकों का एकमात्र समूह है जिनमें एकल पश्च व्हिपलैश कशाभिका वाले जूस्पोर बनते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "Zygomycetes (such as Rhizopus stolonifer causing soft rot of fruits and Mucor) are morphologically characterized by coenocytic (aseptate) mycelium, non-motile sporangiospores, and thick-walled sexual resting spores called:",
+      "qh": "जाइगोमाइसीट्स (जैसे फलों में मृदु विगलन करने वाला Rhizopus stolonifer और Mucor) में पटहीन कवकजाल, अचल बीजाणुधानीबीजाणु और मोटी भित्ति वाले कौन से लैंगिक सुप्त बीजाणु बनते हैं?",
+      "oe": [
+        "Oospores",
+        "Ascospores",
+        "Zygospores",
+        "Basidiospores"
+      ],
+      "oh": [
+        "ऊस्पोर (Oospores)",
+        "एस्कोस्पोर (Ascospores)",
+        "जाइगोस्पोर (Zygospores)",
+        "बेसिडियोस्पोर (Basidiospores)"
+      ],
+      "a": 2,
+      "ee": "Zygomycetes form thick-walled Zygospores by gametangial copulation; Oomycetes form Oospores; Ascomycetes form endogenous Ascospores; Basidiomycetes form exogenous Basidiospores.",
+      "eh": "जाइगोमाइसीट्स में जाइगोस्पोर, ऊमाइसीट्स में ऊस्पोर, एस्कोमाइसीट्स में अंतर्जात एस्कोस्पोर तथा बेसिडियोमाइसीट्स में बहिर्जात बेसिडियोस्पोर बनते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "In Ascomycetes (Sac Fungi), a completely closed, globose fruiting body (ascocarp) lacking any natural opening (ostiole) and characteristic of powdery mildew fungi (Erysiphe, Podosphaera) is termed:",
+      "qh": "एस्कोमाइसीट्स (थैली कवक) में पूर्णतः बंद गोलाकार फलनकाय (एस्कोकार्प), जिसमें कोई प्राकृतिक छिद्र (ऑस्टियोल) नहीं होता और जो चूर्णिल आसिता कवकों का लक्षण है, क्या कहलाता है?",
+      "oe": [
+        "Perithecium",
+        "Pseudothecium",
+        "Apothecium",
+        "Cleistothecium"
+      ],
+      "oh": [
+        "पेरिथीसियम",
+        "स्यूडोथीसियम",
+        "एपोथीसियम",
+        "क्लाइस्टोथीसियम"
+      ],
+      "a": 3,
+      "ee": "Ascocarp types: Cleistothecium (now Chasmothecium in powdery mildews) = completely closed; Perithecium = flask-shaped with ostiole (Claviceps, Neurospora); Apothecium = open cup/saucer-shaped (Sclerotinia).",
+      "eh": "क्लाइस्टोथीसियम पूर्णतः बंद फलनकाय है; पेरिथीसियम छिद्रयुक्त फ्लास्क-आकार का और एपोथीसियम खुले प्याले के आकार का होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "Which specialized hyphal structure is formed exclusively by many Basidiomycetes (e.g., rusts, smuts, mushrooms) during cell division to ensure faithful distribution of both genetically distinct nuclei in dikaryotic (n + n) cells?",
+      "qh": "अनेक बेसिडियोमाइसीट्स (रस्ट, स्मट, मशरूम) में कोशिका विभाजन के दौरान द्विकेंद्रकी (n + n) अवस्था को बनाए रखने हेतु दोनों भिन्न केंद्रकों के समान वितरण के लिए कौन सी विशेष कवकतंतु संरचना बनती है?",
+      "oe": [
+        "Clamp connection",
+        "Crozier hook",
+        "Appressorium",
+        "Haustorium"
+      ],
+      "oh": [
+        "क्लैम्प कनेक्शन",
+        "क्रोज़ियर हुक",
+        "एप्रेसोरियम",
+        "हॉस्टोरियम"
+      ],
+      "a": 0,
+      "ee": "Clamp connections maintain the dikaryotic (n + n) phase in Basidiomycetes; Crozier (hook) formation serves an analogous role during ascus development in Ascomycetes.",
+      "eh": "बेसिडियोमाइसीट्स में क्लैम्प कनेक्शन द्विकेंद्रकी अवस्था बनाए रखता है, जबकि एस्कोमाइसीट्स में एस्कस निर्माण के दौरान क्रोज़ियर हुक बनता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "Deuteromycetes (Fungi Imperfecti, e.g., Alternaria, Colletotrichum, Fusarium, Bipolaris) are artificial form-taxa grouped together strictly because their:",
+      "qh": "ड्यूटेरोमाइसीट्स (अपूर्ण कवक, जैसे Alternaria, Colletotrichum, Fusarium) को एक कृत्रिम समूह में किस एक मुख्य कारण से रखा जाता है?",
+      "oe": [
+        "Asexual conidia are never formed",
+        "Sexual stage is absent or unknown",
+        "Cell walls lack fungal chitin",
+        "Mycelium is strictly aseptate"
+      ],
+      "oh": [
+        "अलैंगिक कोनिडिया कभी नहीं बनते",
+        "लैंगिक अवस्था अनुपस्थित या अज्ञात है",
+        "कोशिका भित्ति में काइटिन नहीं होता",
+        "कवकजाल सदैव पटहीन होता है"
+      ],
+      "a": 1,
+      "ee": "Deuteromycetes reproduce predominantly by asexual conidia (anamorphs) because their sexual/perfect (teleomorph) stage is either unknown or absent; most belong phylogenetically to Ascomycota.",
+      "eh": "ड्यूटेरोमाइसीट्स में लैंगिक (टेलीओमोर्फ) अवस्था अज्ञात या अनुपस्थित होती है और ये मुख्यतः अलैंगिक कोनिडिया द्वारा प्रजनन करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "The phenomenon of 'Heterothallism'—where sexual reproduction requires fusion between two genetically compatible, morphologically identical mating types (+ and − strains)—was first discovered in 1904 in Mucorales by:",
+      "qh": "'विषमजालिकता' (Heterothallism)—जिसमें लैंगिक प्रजनन हेतु दो आनुवंशिक रूप से संगत (+ तथा −) प्रभेदों का संलयन आवश्यक है—की खोज 1904 में म्यूकोरेल्स में सर्वप्रथम किसने की थी?",
+      "oe": [
+        "Anton de Bary",
+        "G. Pontecorvo",
+        "A.F. Blakeslee",
+        "E.J. Butler"
+      ],
+      "oh": [
+        "एंटोन डी बैरी",
+        "जी. पोंटेकोर्वो",
+        "ए.एफ. ब्लेक्सली",
+        "ई.जे. बटलर"
+      ],
+      "a": 2,
+      "ee": "A.F. Blakeslee (1904) discovered heterothallism in Mucorales; Pontecorvo & Roper (1952) discovered the parasexual cycle in Aspergillus nidulans; Anton de Bary is the Father of Modern Plant Pathology.",
+      "eh": "ए.एफ. ब्लेक्सली (1904) ने म्यूकोरेल्स में हेटेरोथैलिज्म खोजा; पोंटेकोर्वो व रोपर (1952) ने एस्परजिलस में पैरासेक्सुअल चक्र खोजा।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "The Parasexual Cycle—enabling genetic recombination in imperfect fungi without meiosis via heterokaryosis, mitotic crossing-over, and haploidization—was discovered in Aspergillus nidulans (1952) by:",
+      "qh": "पैरासेक्सुअल चक्र—जो अपूर्ण कवकों में अर्धसूत्री विभाजन के बिना हेटेरोकैरियोसिस, समसूत्री क्रॉसिंग-ओवर व अगुणीकरण द्वारा आनुवंशिक पुनर्संयोजन करता है—1952 में Aspergillus nidulans में किसने खोजा?",
+      "oe": [
+        "Stakman and Harrar",
+        "Blakeslee and Craigie",
+        "Flor and Vanderplank",
+        "Pontecorvo and Roper"
+      ],
+      "oh": [
+        "स्टैकमैन और हैरार",
+        "ब्लेक्सली और क्रेगी",
+        "फ्लोर और वेंडरप्लैंक",
+        "पोंटेकोर्वो और रोपर"
+      ],
+      "a": 3,
+      "ee": "Guido Pontecorvo and J.A. Roper (1952) discovered the parasexual cycle in Aspergillus nidulans, explaining how asexual fungi (e.g., Fusarium, Magnaporthe) generate new virulent races.",
+      "eh": "पोंटेकोर्वो और रोपर (1952) ने एस्परजिलस निडुलेंस में पैरासेक्सुअल चक्र की खोज की, जिससे अलैंगिक कवकों में नई रोगजनक प्रजातियाँ बनती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "In fungal nomenclature under the International Code of Nomenclature (Melbourne Code, 2011: 'One Fungus = One Name'), the sexual reproductive morph and asexual reproductive morph of a pleomorphic fungus are respectively termed:",
+      "qh": "कवक नामकरण शब्दावली में किसी बहुरूपी कवक की लैंगिक जनन अवस्था और अलैंगिक जनन अवस्था को क्रमशः क्या कहा जाता है?",
+      "oe": [
+        "Teleomorph and Anamorph",
+        "Anamorph and Teleomorph",
+        "Holomorph and Synanamorph",
+        "Synanamorph and Holomorph"
+      ],
+      "oh": [
+        "टेलीओमोर्फ और एनामोर्फ",
+        "एनामोर्फ और टेलीओमोर्फ",
+        "होलोमोर्फ और सिनैनामोर्फ",
+        "सिनैनामोर्फ और होलोमोर्फ"
+      ],
+      "a": 0,
+      "ee": "Teleomorph = sexual state; Anamorph = asexual state; Holomorph = the whole fungus in all its morphs. Since 2013 (Melbourne Code), dual naming was abolished in favor of 'One Fungus, One Name'.",
+      "eh": "टेलीओमोर्फ लैंगिक अवस्था, एनामोर्फ अलैंगिक अवस्था तथा होलोमोर्फ संपूर्ण कवक को दर्शाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "In typical Ascomycetes, how many endogenous haploid ascospores are characteristically produced inside each sac-like ascus following meiosis and one post-meiotic mitotic division?",
+      "qh": "प्रारूपिक एस्कोमाइसीट्स में अर्धसूत्री विभाजन और एक पश्च-अर्धसूत्री समसूत्री विभाजन के बाद प्रत्येक थैलीनुमा एस्कस के भीतर सामान्यतः कितने अंतर्जात अगुणित एस्कोस्पोर बनते हैं?",
+      "oe": [
+        "4 ascospores",
+        "8 ascospores",
+        "16 ascospores",
+        "2 ascospores"
+      ],
+      "oh": [
+        "4 एस्कोस्पोर",
+        "8 एस्कोस्पोर",
+        "16 एस्कोस्पोर",
+        "2 एस्कोस्पोर"
+      ],
+      "a": 1,
+      "ee": "In Ascomycetes, karyogamy -> meiosis (4 haploid nuclei) -> 1 mitosis -> 8 endogenous ascospores per ascus. In Basidiomycetes, meiosis yields 4 exogenous basidiospores on sterigmata.",
+      "eh": "एस्कोमाइसीट्स में एक एस्कस के भीतर सामान्यतः 8 अंतर्जात एस्कोस्पोर बनते हैं, जबकि बेसिडियोमाइसीट्स में बेसिडियम के बाहर 4 बहिर्जात बेसिडियोस्पोर बनते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "Which specialized asexual fruiting body—a saucer-shaped cushion of short conidiophores erupting beneath the host cuticle or epidermis, often bearing dark spine-like setae—is diagnostic of anthracnose fungi (Colletotrichum spp.)?",
+      "qh": "एंथ्रेक्नोज़ कवकों (Colletotrichum spp.) की पहचान करने वाला कौन सा तश्तरीनुमा अलैंगिक फलनकाय पोषी की उपत्वचा के नीचे फूटकर बाहर आता है और अक्सर गहरे कांटेनुमा सीटी (Setae) धारण करता है?",
+      "oe": [
+        "Pycnidium",
+        "Sporodochium",
+        "Acervulus",
+        "Synnema"
+      ],
+      "oh": [
+        "पिक्नीडियम",
+        "स्पोरोडोकियम",
+        "एसर्वुलस",
+        "सिनेमा"
+      ],
+      "a": 2,
+      "ee": "Acervulus = open saucer-shaped sub-cuticular/sub-epidermal conidiomata (Colletotrichum, Pestalotia); Pycnidium = flask-shaped with ostiole (Phoma, Septoria, Macrophomina); Sporodochium = cushion-like (Fusarium).",
+      "eh": "एसर्वुलस (Colletotrichum) उपत्वचा के नीचे बनने वाला तश्तरीनुमा फलनकाय है; पिक्नीडियम फ्लास्क-आकार का और स्पोरोडोकियम गद्दीनुमा होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "In Puccinia graminis tritici (macrocyclic heteroecious stem rust of wheat), which spore stage is known as the 'repeating spore' because it can reinfect wheat repeatedly during the same growing season to drive epidemics?",
+      "qh": "गेहूँ के तना रस्ट रोगजनक Puccinia graminis tritici (दीर्घचक्री विषमाश्रयी कवक) में किस बीजाणु अवस्था को 'पुनरावृत्ति बीजाणु' (Repeating spore) कहा जाता है जो उसी मौसम में गेहूँ को बार-बार संक्रमित कर महामारी फैलाती है?",
+      "oe": [
+        "Pycniospores (Stage 0)",
+        "Aeciospores (Stage I)",
+        "Teliospores (Stage III)",
+        "Urediniospores (Stage II)"
+      ],
+      "oh": [
+        "पिक्निओस्पोर (अवस्था 0)",
+        "ईसिओस्पोर (अवस्था I)",
+        "टीलियोस्पोर (अवस्था III)",
+        "यूरीडिनिओस्पोर (अवस्था II)"
+      ],
+      "a": 3,
+      "ee": "Urediniospores (dikaryotic, n+n, rusty-brown) are the only repeating spores of wheat stem rust capable of wheat-to-wheat reinfection; Teliospores are resting black spores; Basidiospores infect barberry.",
+      "eh": "यूरीडिनिओस्पोर (द्विकेंद्रकी, भूरे) गेहूँ से गेहूँ में बार-बार संक्रमण करने वाले पुनरावृत्ति बीजाणु हैं; टीलियोस्पोर सुप्त काले बीजाणु हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "In the classical Plant Disease Triangle, infectious plant disease occurs only through the simultaneous interaction of three essential components: a susceptible host, a virulent pathogen, and a favorable environment. Adding a fourth dimension—specifically TIME (or Human intervention)—expands it into the:",
+      "qh": "शास्त्रीय पादप रोग त्रिकोण में संक्रामक रोग तीन अनिवार्य घटकों—सुग्राही पोषी, उग्र रोगजनक और अनुकूल वातावरण—की अंतःक्रिया से होता है। इसमें चौथा आयाम (समय या मानव हस्तक्षेप) जोड़ने पर क्या बनता है?",
+      "oe": [
+        "Disease tetrahedron",
+        "Disease cycle",
+        "Epidemic curve",
+        "Pathosystem matrix"
+      ],
+      "oh": [
+        "रोग चतुष्फलक",
+        "रोग चक्र",
+        "महामारी वक्र",
+        "पैथोसिस्टम मैट्रिक्स"
+      ],
+      "a": 0,
+      "ee": "The Disease Tetrahedron (or Disease Pyramid) adds Time (duration of favorable interaction) and/or Human activity (cultural practices, monoculture, fungicide use) to the classical Disease Triangle.",
+      "eh": "रोग त्रिकोण में चौथा आयाम (समय और/या मानव हस्तक्षेप) जोड़ने से 'रोग चतुष्फलक / पिरामिड' (Disease Tetrahedron) बनता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "Robert Koch (1876/1884) formulated four classical postulates to prove the causal pathogenicity of a microorganism. Which step represents the FOURTH and final postulate?",
+      "qh": "रॉबर्ट कोच ने किसी सूक्ष्मजीव की रोगजनकता सिद्ध करने हेतु चार शास्त्रीय सिद्धांत (Koch's Postulates) दिए। निम्नलिखित में से कौन सा चौथा और अंतिम सिद्धांत है?",
+      "oe": [
+        "Constant association with disease",
+        "Re-isolation identical to original",
+        "Inoculation into healthy host",
+        "Isolation in pure culture"
+      ],
+      "oh": [
+        "रोग से निरंतर संबद्धता",
+        "मूल रोगजनक के समान पुनः-पृथक्करण",
+        "स्वस्थ पोषी में टीकाकरण",
+        "शुद्ध संवर्धन में पृथक्करण"
+      ],
+      "a": 1,
+      "ee": "Koch's 4 Postulates: (1) Constant association, (2) Isolation & pure culture, (3) Inoculation into healthy host reproducing identical symptoms, (4) Re-isolation of the identical pathogen. (Step 2 cannot be fulfilled directly for obligate biotrophs/viruses).",
+      "eh": "कोच के 4 सिद्धांत: (1) निरंतर संबद्धता, (2) शुद्ध संवर्धन में पृथक्करण, (3) स्वस्थ पोषी में समान लक्षण उत्पन्न करना, (4) मूल रोगजनक का पुनः-पृथक्करण।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "Plant pathogens such as rusts (Puccinia), powdery mildews (Erysiphe), and downy mildews (Peronospora) that derive nutrients ONLY from living host cells via haustoria without rapidly killing them are classified as:",
+      "qh": "रस्ट (Puccinia), चूर्णिल आसिता (Erysiphe) और मृदुरोमिल आसिता जैसे पादप रोगजनक जो हॉस्टोरिया द्वारा केवल जीवित पोषी कोशिकाओं से पोषण लेते हैं और उन्हें तुरंत नहीं मारते, क्या कहलाते हैं?",
+      "oe": [
+        "Necrotrophs",
+        "Facultative saprophytes",
+        "Obligate biotrophs",
+        "Hemibiotrophs"
+      ],
+      "oh": [
+        "मृतजीवी-नाशक",
+        "विकल्पी मृतोपजीवी",
+        "अविकल्पी जीवाश्रयी",
+        "अर्ध-जीवाश्रयी"
+      ],
+      "a": 2,
+      "ee": "Obligate biotrophs require living host cells (haustoria, cannot be routinely cultured on agar); Necrotrophs (Pythium, Botrytis, Alternaria) kill cells first with toxins/enzymes; Hemibiotrophs (Phytophthora, Colletotrichum, Magnaporthe) start biotrophic then switch to necrotrophic.",
+      "eh": "अविकल्पी बायोट्रोफ्स केवल जीवित कोशिकाओं से पोषण लेते हैं; नेक्रोट्रोफ्स पहले कोशिका मारते हैं और हेमीबायोट्रोफ्स पहले जीवित फिर मृत कोशिकाओं पर पलते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "In J.E. Vanderplank's (1963) foundational epidemiological framework, diseases that complete ONLY ONE infection cycle per cropping season (such as loose smut of wheat, Fusarium wilt, and bunt) are termed:",
+      "qh": "जे.ई. वेंडरप्लैंक (1963) के महामारी विज्ञान ढांचे के अनुसार वे रोग जो एक फसल मौसम में केवल एक ही संक्रमण चक्र पूरा करते हैं (जैसे गेहूँ का अनावृत कंडुआ व फ्यूजेरियम उकठा), क्या कहलाते हैं?",
+      "oe": [
+        "Polycyclic disease",
+        "Pandemic disease",
+        "Polyetic disease",
+        "Monocyclic disease"
+      ],
+      "oh": [
+        "बहुचक्री रोग",
+        "वैश्विक महामारी रोग",
+        "पॉलीएटिक रोग",
+        "एकचक्री रोग"
+      ],
+      "a": 3,
+      "ee": "Vanderplank classified Monocyclic diseases as 'Simple Interest Diseases' (no secondary spread within the season, controlled mainly by reducing initial inoculum x0) and Polycyclic diseases as 'Compound Interest Diseases' (late blight, rusts, blast).",
+      "eh": "वेंडरप्लैंक ने एकचक्री रोगों को 'साधारण ब्याज रोग' (मुख्य नियंत्रण x0 घटाकर) तथा बहुचक्री रोगों (लेट ब्लाइट, रस्ट) को 'चक्रवृद्धि ब्याज रोग' कहा।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "In Vanderplank's epidemiological equations, the primary strategy for managing a MONOCYCLIC (simple interest) soil-borne disease like Fusarium wilt is to reduce initial inoculum (x0), whereas managing a POLYCYCLIC (compound interest) foliar disease like potato late blight most critically targets reducing:",
+      "qh": "वेंडरप्लैंक के समीकरणों के अनुसार फ्यूजेरियम उकठा जैसे एकचक्री रोग का मुख्य प्रबंधन प्रारंभिक निवेशद्रव्य (x0) घटाना है, जबकि आलू के पछेती झुलसा जैसे बहुचक्री रोग में सर्वाधिक प्रभावी लक्ष्य किसे घटाना है?",
+      "oe": [
+        "Apparent infection rate",
+        "Host chromosome number",
+        "Soil organic matter",
+        "Seed germination rate"
+      ],
+      "oh": [
+        "आभासी संक्रमण दर",
+        "पोषी गुणसूत्र संख्या",
+        "मृदा जैविक पदार्थ",
+        "बीज अंकुरण दर"
+      ],
+      "a": 0,
+      "ee": "For polycyclic diseases [xt = x0 · e^(rt)], exponential buildup depends heavily on apparent infection rate (r); fungicides, horizontal resistance, and cultivar mixtures reduce r.",
+      "eh": "बहुचक्री रोगों [xt = x0 · e^(rt)] में तीव्र प्रसार आभासी संक्रमण दर (r) पर निर्भर करता है, जिसे कवकनाशी व क्षैतिज प्रतिरोध से कम किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "A plant disease that is constantly present every year in moderate-to-severe form within a specific geographical locality (such as Wart disease of potato in Darjeeling hills or Golden nematode in Nilgiris) is classified as:",
+      "qh": "वह पादप रोग जो किसी विशिष्ट भौगोलिक क्षेत्र में प्रतिवर्ष मध्यम से गंभीर रूप में लगातार मौजूद रहता है (जैसे दार्जिलिंग की पहाड़ियों में आलू का वार्ट रोग), क्या कहलाता है?",
+      "oe": [
+        "Epidemic (Epiphytotic)",
+        "Endemic",
+        "Sporadic",
+        "Pandemic"
+      ],
+      "oh": [
+        "महामारी (Epidemic)",
+        "स्थानिक (Endemic)",
+        "छिटपुट (Sporadic)",
+        "वैश्विक महामारी (Pandemic)"
+      ],
+      "a": 1,
+      "ee": "Endemic = constantly present in a restricted region; Epidemic/Epiphytotic = sudden widespread severe outbreak in a region; Sporadic = irregular/occasional occurrence; Pandemic = intercontinental/global spread.",
+      "eh": "स्थानिक (Endemic) रोग किसी सीमित क्षेत्र में सदैव रहता है; महामारी (Epidemic) अचानक व्यापक प्रकोप है; छिटपुट (Sporadic) अनियमित और वैश्विक (Pandemic) महाद्वीपों में फैला होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "Garrett (1956) defined 'Inoculum Potential'—a cornerstone concept in soil-borne plant pathology—as the:",
+      "qh": "गैरेट (1956) ने मृदा-जनित पादप रोग विज्ञान की आधारभूत अवधारणा 'इनोकुलम पोटेंशियल' (निवेशद्रव्य क्षमता) को किस रूप में परिभाषित किया?",
+      "oe": [
+        "Total count of spores per gram soil",
+        "Minimum lethal fungicide dose",
+        "Energy of growth available for infection",
+        "Maximum host yield potential"
+      ],
+      "oh": [
+        "प्रति ग्राम मृदा में कुल बीजाणु संख्या",
+        "न्यूनतम घातक कवकनाशी खुराक",
+        "संक्रमण हेतु रोगजनक की उपलब्ध वृद्धि ऊर्जा",
+        "अधिकतम पोषी उपज क्षमता"
+      ],
+      "a": 2,
+      "ee": "S.D. Garrett (1956) defined Inoculum Potential as 'the energy of growth of a pathogen available for infection of a host at the surface of the host organ to be infected'.",
+      "eh": "एस.डी. गैरेट (1956) के अनुसार इनोकुलम पोटेंशियल पोषी अंग की सतह पर संक्रमण हेतु उपलब्ध रोगजनक की वृद्धि ऊर्जा है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "In plant disease diagnosis, a visible physical structure or body of the pathogen itself on the infected plant surface—such as white powdery mildew mycelium, rust pustules, or fungal sclerotia—is strictly called a:",
+      "qh": "पादप रोग निदान में संक्रमित पौधे की सतह पर रोगजनक की स्वयं की दृश्य भौतिक संरचना—जैसे चूर्णिल आसिता का सफेद कवकजाल, रस्ट के दाने या स्क्लेरोशिया—को सटीक रूप से क्या कहा जाता है?",
+      "oe": [
+        "Symptom",
+        "Lesion",
+        "Syndrome",
+        "Sign"
+      ],
+      "oh": [
+        "लक्षण (Symptom)",
+        "क्षति (Lesion)",
+        "सिंड्रोम (Syndrome)",
+        "चिह्न (Sign)"
+      ],
+      "a": 3,
+      "ee": "Sign = physical evidence of the pathogen itself (mycelium, spores, bacterial ooze, sclerotia); Symptom = visible host reaction/alteration (chlorosis, wilt, mosaic, necrosis); Syndrome = totality of symptoms.",
+      "eh": "चिह्न (Sign) रोगजनक की प्रत्यक्ष भौतिक उपस्थिति (कवकजाल, बीजाणु, जीवाणु स्राव) है, जबकि लक्षण (Symptom) पोषी पौधे की प्रतिक्रिया (पीलापन, मुरझाना) है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "Which classical genetic hypothesis—formulated by H.H. Flor (1946/1955) while studying flax rust (Melampsora lini)—states that for every resistance gene (R) in the host, there is a corresponding avirulence gene (Avr) in the pathogen?",
+      "qh": "अलसी के रस्ट (Melampsora lini) का अध्ययन करते हुए एच.एच. फ्लोर (1946/1955) द्वारा प्रतिपादित कौन सी परिकल्पना बताती है कि पोषी के प्रत्येक प्रतिरोध जीन (R) के लिए रोगजनक में एक संगत अविरुलेंस जीन (Avr) होता है?",
+      "oe": [
+        "Gene-for-gene hypothesis",
+        "Horizontal resistance model",
+        "Boom-and-bust hypothesis",
+        "Multi-line hypothesis"
+      ],
+      "oh": [
+        "जीन-फॉर-जीन परिकल्पना",
+        "क्षैतिज प्रतिरोध मॉडल",
+        "बूम-एंड-बस्ट परिकल्पना",
+        "मल्टी-लाइन परिकल्पना"
+      ],
+      "a": 0,
+      "ee": "Flor's Gene-for-Gene hypothesis explains Vertical (race-specific, monogenic) resistance: incompatibility (no disease) occurs ONLY when dominant R in host meets dominant Avr in pathogen.",
+      "eh": "फ्लोर की जीन-फॉर-जीन परिकल्पना ऊर्ध्वाधर (प्रजाति-विशिष्ट) प्रतिरोध समझाती है: रोग तभी रुकता है जब पोषी का प्रभावी R जीन रोगजनक के प्रभावी Avr जीन से मिलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "Comparing Vanderplank's Vertical Resistance (VR) versus Horizontal Resistance (HR), which statement accurately characterizes Horizontal Resistance?",
+      "qh": "वेंडरप्लैंक के ऊर्ध्वाधर प्रतिरोध (VR) और क्षैतिज प्रतिरोध (HR) की तुलना में कौन सा कथन क्षैतिज प्रतिरोध का सटीक वर्णन करता है?",
+      "oe": [
+        "Monogenic, race-specific, delays x0",
+        "Polygenic, race-nonspecific, reduces r",
+        "Oligogenic, breaks down rapidly",
+        "Controlled by single dominant R-gene"
+      ],
+      "oh": [
+        "एकजीनी, प्रजाति-विशिष्ट, x0 रोकता है",
+        "बहुजीनी, प्रजाति-अविशिष्ट, दर r घटाता है",
+        "अल्पजीनी, शीघ्र टूट जाता है",
+        "एकल प्रभावी R-जीन से नियंत्रित"
+      ],
+      "a": 1,
+      "ee": "Horizontal Resistance (HR) is polygenic (minor genes), effective uniformly against all pathogen races, durable, and lowers apparent infection rate (r); Vertical Resistance (VR) is monogenic/race-specific and delays epidemic onset.",
+      "eh": "क्षैतिज प्रतिरोध (HR) बहुजीनी, सभी रोगजनक प्रजातियों के विरुद्ध टिकाऊ और संक्रमण दर (r) घटाने वाला होता है, जबकि VR एकजीनी व प्रजाति-विशिष्ट होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "The Irish Potato Famine (1845–1849), caused by Phytophthora infestans, and the Great Bengal Famine (1943), caused by Helminthosporium oryzae (Bipolaris oryzae), are historic examples of catastrophic:",
+      "qh": "Phytophthora infestans से हुआ आयरिश आलू अकाल (1845–49) और Helminthosporium oryzae (Bipolaris oryzae) से हुआ बंगाल अकाल (1943) किस प्रकार के विनाशकारी रोग प्रकोप के ऐतिहासिक उदाहरण हैं?",
+      "oe": [
+        "Endemic diseases",
+        "Sporadic disorders",
+        "Epiphytotic epidemics",
+        "Abiotic deficiencies"
+      ],
+      "oh": [
+        "स्थानिक रोग",
+        "छिटपुट विकार",
+        "विनाशकारी महामारियाँ",
+        "अजैविक पोषक कमियाँ"
+      ],
+      "a": 2,
+      "ee": "Both were devastating polycyclic epiphytotic epidemics; Anton de Bary proved P. infestans caused late blight (1861), launching modern plant pathology.",
+      "eh": "दोनों विनाशकारी बहुचक्री महामारियाँ (Epiphytotics) थीं; एंटोन डी बैरी (1861) ने P. infestans को पछेती झुलसा का कारक सिद्ध किया।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "In quantitative plant disease epidemiology, the single integrated metric used to summarize cumulative disease severity over the entire course of an epidemic (by integrating the Disease Progress Curve over time) is:",
+      "qh": "मात्रात्मक पादप रोग महामारी विज्ञान में संपूर्ण फसल अवधि के दौरान संचयी रोग गंभीरता को एकल मान में व्यक्त करने हेतु (रोग प्रगति वक्र के समाकलन से) किस सूचकांक का उपयोग होता है?",
+      "oe": [
+        "EIL",
+        "PDI",
+        "LD50",
+        "AUDPC"
+      ],
+      "oh": [
+        "EIL",
+        "PDI",
+        "LD50",
+        "AUDPC"
+      ],
+      "a": 3,
+      "ee": "AUDPC (Area Under the Disease Progress Curve) integrates disease intensity across multiple observation dates using the trapezoidal rule to compare treatments or cultivar resistance.",
+      "eh": "AUDPC (रोग प्रगति वक्र के अंतर्गत क्षेत्रफल) समलंब नियम द्वारा पूरी अवधि की संचयी रोग गंभीरता का आकलन करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N53_N54",
+      "qe": "Diseases of perennial tree crops (such as Dutch elm disease, citrus tristeza, and coconut root wilt) where inoculum accumulates progressively over SEVERAL YEARS rather than a single season are classified by Zadoks & Schein as:",
+      "qh": "बहुवर्षीय वृक्ष फसलों के ऐसे रोग (जैसे डच एल्म रोग, सिट्रस ट्रिस्टेज़ा, नारियल जड़ उकठा) जिनमें रोगजनक का निवेशद्रव्य एक मौसम के बजाय कई वर्षों में संचित होकर महामारी बनाता है, क्या कहलाते हैं?",
+      "oe": [
+        "Polyetic",
+        "Polycyclic",
+        "Monocyclic",
+        "Monogenic"
+      ],
+      "oh": [
+        "पॉलीएटिक (Polyetic)",
+        "बहुचक्री (Polycyclic)",
+        "एकचक्री (Monocyclic)",
+        "एकजीनी (Monogenic)"
+      ],
+      "a": 0,
+      "ee": "Polyetic diseases require multiple years (seasons) for inoculum to build up exponentially to epidemic proportions, typical of systemic perennial/tree diseases.",
+      "eh": "पॉलीएटिक (Polyetic) रोगों में कई वर्षों में निवेशद्रव्य संचित होकर महामारी का रूप लेता है, जो बहुवर्षीय वृक्ष रोगों की विशेषता है।"
+    }
+  ]
+}

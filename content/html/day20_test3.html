@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 20 · Test 20C: Combined Revision (N39 + N40) | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 20 · Test 20C: Combined Revision (N39 + N40)", "nA": 25, "nB": 0, "dur": 1500, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "The dwarf mango hybrid 'Amrapali', developed at IARI for high-density planting (2.5 m × 2.5 m, 1600 plants/ha), is a cross between:", "qh": "IARI द्वारा सघन रोपण (2.5 मी × 2.5 मी, 1600 पौधे/हेक्टेयर) हेतु विकसित बौनी आम संकर 'आम्रपाली' किसका संकरण है?", "oe": ["Dashehari × Neelum", "Neelum × Dashehari", "Neelum × Alphonso", "Ratna × Alphonso"], "oh": ["दशहरी × नीलम", "नीलम × दशहरी", "नीलम × अल्फांसो", "रत्ना × अल्फांसो"], "a": 0, "ee": "Amrapali = Dashehari × Neelum (dwarf, regular bearer, high beta-carotene); its reciprocal cross Neelum × Dashehari produced Mallika.", "eh": "आम्रपाली = दशहरी × नीलम (बौनी, नियमित फलन); इसके व्युत्क्रम संकरण नीलम × दशहरी से मल्लिका विकसित हुई।"}, {"s": "A", "qe": "Which seedless mango hybrid developed at RFRS Vengurla (Konkan Krishi Vidyapeeth) has an extremely thin papery stone (~6.7 g) and is a backcross derivative?", "qh": "आरएफआरएस वेंगुर्ला (कोंकण कृषि विद्यापीठ) द्वारा विकसित किस बीज-रहित आम संकर में अत्यंत पतली कागज़ी गुठली (~6.7 ग्राम) होती है?", "oe": ["Mallika", "Sindhu", "Ratna", "Arka Puneet"], "oh": ["मल्लिका", "सिंधु", "रत्ना", "अर्का पुनीत"], "a": 1, "ee": "Sindhu (Ratna × Alphonso) is the world's first seedless mango hybrid with a thin papery stone (~6.7 g) and high pulp-to-stone ratio.", "eh": "सिंधु (रत्ना × अल्फांसो) विश्व की पहली बीज-रहित आम संकर किस्म है जिसमें पतली गुठली (~6.7 ग्राम) होती है।"}, {"s": "A", "qe": "Spongy tissue in Alphonso mango, characterized by non-edible yellowish-white sour corky pockets in the mesocarp, is primarily triggered by:", "qh": "अल्फांसो आम में स्पंजी ऊतक (Spongy tissue) विकार, जिसमें गूदे में खट्टे पीले-सफेद कॉर्की धब्बे बनते हैं, मुख्यतः किस कारण होता है?", "oe": ["Brick kiln fumes", "Boron deficiency", "Convective soil heat", "Fungal infection"], "oh": ["ईंट भट्ठे का धुआँ", "बोरॉन की कमी", "संवहनी मृदा ताप", "कवकीय संक्रमण"], "a": 2, "ee": "Convective heat radiating from hot soil (>40°C) during fruit maturation disrupts starch-hydrolyzing enzymes in Alphonso; sod culture and mulching reduce it.", "eh": "फल पकने के समय गर्म मृदा (>40°C) से निकलने वाले संवहनी ताप से एंजाइम असंतुलन होता है; मल्चिंग व घास आवरण से यह कम होता है।"}, {"s": "A", "qe": "Which mango hybrids were specifically bred to combine Alphonso's fruit quality with complete freedom from spongy tissue disorder?", "qh": "अल्फांसो की फल गुणवत्ता को स्पंजी ऊतक विकार से पूर्ण मुक्ति के साथ जोड़ने हेतु कौन से आम संकर विशेष रूप से विकसित किए गए?", "oe": ["Amrapali and Mallika", "Kesar and Totapuri", "Langra and Chausa", "Ratna and Arka Anmol"], "oh": ["आम्रपाली और मल्लिका", "केसर और तोतापुरी", "लंगड़ा और चौसा", "रत्ना और अर्का अनमोल"], "a": 3, "ee": "Ratna (Neelum × Alphonso), Arka Anmol (Alphonso × Janardhan Pasand), and Arka Puneet (Alphonso × Banganapalli) are free from spongy tissue.", "eh": "रत्ना (नीलम × अल्फांसो), अर्का अनमोल और अर्का पुनीत स्पंजी ऊतक विकार से मुक्त उत्कृष्ट संकर किस्में हैं।"}, {"s": "A", "qe": "Black tip disorder of mango (necrosis and blackening at the distal fruit end, severe in Dashehari) is caused by brick kiln gases and managed by spraying:", "qh": "आम का ब्लैक टिप विकार (फल के निचले सिरे का काला पड़ना, दशहरी में गंभीर) ईंट भट्ठे की गैसों से होता है; इसका नियंत्रण किस छिड़काव से होता है?", "oe": ["Borax 0.6 to 0.8%", "Zinc sulphate 0.5%", "Calcium nitrate 1.0%", "Ammonium molybdate 0.1%"], "oh": ["बोरेक्स 0.6 से 0.8%", "जिंक सल्फेट 0.5%", "कैल्शियम नाइट्रेट 1.0%", "अमोनियम मॉलिब्डेट 0.1%"], "a": 0, "ee": "Brick kiln fumes (SO2, CO, ethylene) cause black tip; spraying 0.6–0.8% borax or 0.8% washing soda at marble stage effectively prevents it.", "eh": "ईंट भट्ठे की गैसें (SO2, CO, एथिलीन) ब्लैक टिप करती हैं; मटर अवस्था पर 0.6–0.8% बोरेक्स छिड़काव इसे रोकता है।"}, {"s": "A", "qe": "Floral and vegetative malformation in mango—most destructive in North Indian cultivars like Chausa and Bombay Green—is managed by:", "qh": "आम में पुष्पीय व वानस्पतिक विकृति (Malformation), जो चौसा व बॉम्बे ग्रीन में गंभीर है, का प्रभावी प्रबंधन किससे किया जाता है?", "oe": ["GA3 100 ppm in May", "NAA 200 ppm in October", "Ethrel 500 ppm in July", "CCC 1000 ppm in March"], "oh": ["मई में GA3 100 ppm", "अक्टूबर में NAA 200 ppm", "जुलाई में एथ्रेल 500 ppm", "मार्च में CCC 1000 ppm"], "a": 1, "ee": "Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces malformation.", "eh": "अक्टूबर में पुष्प कलिका विभेदन पर 200 ppm NAA छिड़काव और कलिका फूटते समय एक बार पुष्प हटाना (डिब्लॉसमिंग) प्रभावी है।"}, {"s": "A", "qe": "'Hen and Chicken' disorder in grapes (notably in cultivar Perlette), where small shot berries cluster around normal-sized berries, results from deficiency of:", "qh": "अंगूर (विशेषकर परलेट किस्म) में 'हेन एंड चिकन' विकार, जिसमें सामान्य दानों के साथ छोटे शॉट बेरी बनते हैं, किस तत्व की कमी से होता है?", "oe": ["Calcium", "Zinc", "Boron", "Molybdenum"], "oh": ["कैल्शियम", "जिंक", "बोरॉन", "मॉलिब्डेनम"], "a": 2, "ee": "Boron deficiency impairs pollen tube growth and fertilization in grapes, producing uneven clusters with large ('hen') and small seedless ('chicken') berries.", "eh": "बोरॉन की कमी से पराग नली की वृद्धि बाधित होती है, जिससे गुच्छे में बड़े और छोटे बीज-रहित दाने (हेन एंड चिकन) बनते हैं।"}, {"s": "A", "qe": "Internal fruit necrosis in aonla (most severe in cv. Francis/Hathijhool) and internal necrosis in mango are both classic diagnostic symptoms of:", "qh": "आँवला (फ्रांसिस/हाथीझूल किस्म में गंभीर) और आम दोनों में आंतरिक फल ऊतकक्षय (Internal necrosis) किस पोषक तत्व की कमी का प्रमुख लक्षण है?", "oe": ["Zinc deficiency", "Copper deficiency", "Iron deficiency", "Boron deficiency"], "oh": ["जिंक की कमी", "ताँबे की कमी", "लोहे की कमी", "बोरॉन की कमी"], "a": 3, "ee": "Boron deficiency causes brown necrotic tissues inside aonla (Francis) and mango fruits; foliar spray of 0.6% borax twice in Sept–Oct corrects it.", "eh": "बोरॉन की कमी से आँवला (फ्रांसिस) और आम के गूदे में भूरा ऊतकक्षय होता है; सितंबर–अक्टूबर में 0.6% बोरेक्स छिड़काव उपयोगी है।"}, {"s": "A", "qe": "Whiptail disorder in cauliflower, wherein leaf lamina fails to develop leaving only bare midribs, occurs predominantly in acidic soils (pH < 5.5) due to:", "qh": "फूलगोभी में व्हिपटेल (Whiptail) विकार, जिसमें पत्तियों का फलक नहीं बनता और केवल मध्यशिरा बचती है, अम्लीय मृदा (pH < 5.5) में किसकी कमी से होता है?", "oe": ["Molybdenum deficiency", "Boron deficiency", "Nitrogen deficiency", "Calcium deficiency"], "oh": ["मॉलिब्डेनम की कमी", "बोरॉन की कमी", "नाइट्रोजन की कमी", "कैल्शियम की कमी"], "a": 0, "ee": "Molybdenum becomes unavailable below pH 5.5, causing nitrate accumulation and whiptail in cauliflower; liming or 1–1.5 kg/ha sodium molybdate cures it.", "eh": "pH 5.5 से कम होने पर मॉलिब्डेनम अनुपलब्ध हो जाता है जिससे व्हिपटेल होता है; चूना या सोडियम मॉलिब्डेट इसका उपचार है।"}, {"s": "A", "qe": "Blossom End Rot (BER) in tomato and bell pepper—appearing as a sunken, dark-brown leathery patch at the stylar end—is caused by localized deficiency of:", "qh": "टमाटर और शिमला मिर्च में ब्लॉसम एंड रॉट (BER), जिसमें फल के निचले सिरे पर धँसा हुआ गहरा भूरा धब्बा बनता है, किसकी स्थानीय कमी से होता है?", "oe": ["Boron", "Calcium", "Potassium", "Magnesium"], "oh": ["बोरॉन", "कैल्शियम", "पोटैशियम", "मैग्नीशियम"], "a": 1, "ee": "Blossom end rot results from localized Ca²⁺ deficiency in rapidly expanding distal fruit cells, aggravated by irregular irrigation and high salinity.", "eh": "अनियमित सिंचाई व उच्च लवणता में फल के अग्र भाग तक कैल्शियम न पहुँचने से ब्लॉसम एंड रॉट (BER) होता है।"}, {"s": "A", "qe": "In cauliflower cultivation, 'buttoning' (formation of tiny, premature, unmarketable curds) is most commonly induced by which combination of factors?", "qh": "फूलगोभी की खेती में 'बटनिंग' (छोटे, अपरिपक्व व अविक्रेय कर्ड का बनना) सामान्यतः किन कारकों के संयोजन से प्रेरित होता है?", "oe": ["Excess boron and high pH", "Excess zinc and dense mulch", "Nitrogen deficit and old seedlings", "High potash and shade nets"], "oh": ["अधिक बोरॉन व उच्च pH", "अधिक जिंक व घनी मल्च", "नाइट्रोजन कमी व पुरानी पौध", "उच्च पोटाश व छाया जाल"], "a": 2, "ee": "Transplanting over-aged seedlings (>6 weeks), nitrogen deficiency, or planting early cultivars late restricts vegetative frame and triggers buttoning.", "eh": "अधिक पुरानी पौध (>6 सप्ताह) रोपने, नाइट्रोजन की कमी या अगेती किस्मों की देर से रोपाई से वानस्पतिक वृद्धि रुकती है और बटनिंग होती है।"}, {"s": "A", "qe": "Citrus granulation (dry, hard, enlarged juice vesicles with low TSS and insipid taste) is most pronounced in sweet oranges and mandarins budded on:", "qh": "नींबूवर्गीय फलों में ग्रेन्यूलेशन (सूखे, कठोर, फीके रस-कोष) किस मूलवृंत (Rootstock) पर कलिकायित संतरे व माल्टा में सर्वाधिक गंभीर होता है?", "oe": ["Cleopatra mandarin", "Trifoliate orange", "Troyer citrange", "Rough lemon"], "oh": ["क्लियोपेट्रा मंदारिन", "ट्राइफोलिएट ऑरेंज", "ट्रॉयर सिट्रेंज", "रफ लेमन"], "a": 3, "ee": "Vigorous rootstocks like Rough lemon (Citrus jambhiri) promote rapid growth, low TSS, and severe granulation; spraying 2,4-D + lime + ZnSO4 helps reduce it.", "eh": "रफ लेमन जैसे तीव्र वृद्धि वाले मूलवृंत पर ग्रेन्यूलेशन अधिक होता है; चूना, जिंक सल्फेट व 2,4-D का छिड़काव इसे कम करता है।"}, {"s": "A", "qe": "Which outermost, non-chitinous layer of the insect cuticle contains a wax and cement barrier that primarily prevents evaporative water loss (desiccation)?", "qh": "कीट क्यूटिकल की सबसे बाहरी, गैर-काइटिनी परत कौन सी है जिसमें मोम व सीमेंट स्तर होता है जो मुख्यतः जल हानि (शुष्कीकरण) को रोकता है?", "oe": ["Epicuticle", "Endocuticle", "Exocuticle", "Epidermis"], "oh": ["एपिक्यूटिकल", "एंडोक्यूटिकल", "एक्सोक्यूटिकल", "एपिडर्मिस"], "a": 0, "ee": "Epicuticle is thin (1–4 µm), devoid of chitin, and bears wax + cement layers that waterproof the insect; exocuticle gives rigidity via sclerotization.", "eh": "एपिक्यूटिकल काइटिन-रहित सबसे बाहरी परत है जिसमें मोम परत जल हानि रोकती है; एक्सोक्यूटिकल कठोरता प्रदान करती है।"}, {"s": "A", "qe": "During insect moulting (ecdysis), enzymes in the moulting fluid digest and reabsorb up to 90% of which cuticle layer before the old exuvia is shed?", "qh": "कीट निर्मोचन (Ecdysis) के दौरान निर्मोचन द्रव के एंजाइम पुरानी केंचुली गिरने से पहले क्यूटिकल की किस परत का ~90% भाग पचाकर पुनः अवशोषित करते हैं?", "oe": ["Epicuticle", "Endocuticle", "Exocuticle", "Basement membrane"], "oh": ["एपिक्यूटिकल", "एंडोक्यूटिकल", "एक्सोक्यूटिकल", "बेसमेंट झिल्ली"], "a": 1, "ee": "Only the soft, unsclerotized endocuticle (chitin + arthropodin) is digested by chitinase and protease during moulting; sclerotized exocuticle and epicuticle are shed.", "eh": "निर्मोचन में केवल कोमल एंडोक्यूटिकल का पाचन व पुनः अवशोषण होता है, जबकि कठोर एक्सोक्यूटिकल व एपिक्यूटिकल केंचुली के रूप में उतर जाते हैं।"}, {"s": "A", "qe": "Which type of antennal modification—having a distinct elbow-like bend between a long scape and the flagellum—is characteristic of honeybees and ants?", "qh": "किस प्रकार की श्रृंगिका (Antenna) में लंबे स्केप और फ्लैजेलम के बीच स्पष्ट कोहनी जैसा मोड़ होता है, जो मधुमक्खी और चींटी की पहचान है?", "oe": ["Lamellate", "Aristate", "Geniculate", "Moniliform"], "oh": ["लैमेलेट", "एरिस्टेट", "जेनीकुलेट", "मोनिलीफॉर्म"], "a": 2, "ee": "Geniculate (elbowed) antennae occur in honeybees, ants, and weevils; lamellate in scarab beetles, aristate in houseflies, and moniliform in termites.", "eh": "मधुमक्खी, चींटी व घुन में जेनीकुलेट, भृंग में लैमेलेट, घरेलू मक्खी में एरिस्टेट और दीमक में मोनिलीफॉर्म श्रृंगिका होती है।"}, {"s": "A", "qe": "Forelegs modified with broad, toothed tibiae for digging underground burrows in mole crickets (Gryllotalpa) are specifically classified as:", "qh": "मोल क्रिकेट (Gryllotalpa) में भूमिगत बिल खोदने हेतु चौड़े दांतेदार टिबिया वाले रूपांतरित अग्रपाद किस श्रेणी में आते हैं?", "oe": ["Raptorial legs", "Natatorial legs", "Saltatorial legs", "Fossorial legs"], "oh": ["रैप्टोरियल पैर", "नेटेटोरियल पैर", "साल्टेटोरियल पैर", "फॉसोरियल पैर"], "a": 3, "ee": "Fossorial = digging (mole cricket); Raptorial = grasping prey (praying mantid); Saltatorial = jumping (grasshopper); Natatorial = swimming (water beetle).", "eh": "फॉसोरियल = खोदने वाले (मोल क्रिकेट), रैप्टोरियल = शिकार पकड़ने वाले (मैंटिस), साल्टेटोरियल = कूदने वाले (टिड्डा)।"}, {"s": "A", "qe": "In Diptera (true flies and mosquitoes), the hindwings are reduced to club-shaped balancing organs that function as gyroscopes during flight, termed:", "qh": "डिप्टेरा (मक्खियों व मच्छरों) में पश्च-पंख मुगदरनुमा संतुलन अंगों में रूपांतरित होते हैं जो उड़ान में जाइरोस्कोप का कार्य करते हैं; इन्हें क्या कहते हैं?", "oe": ["Halteres", "Elytra", "Tegmina", "Hemelytra"], "oh": ["हॉल्टियर्स", "एलिट्रा", "टेगमिना", "हेमीएलिट्रा"], "a": 0, "ee": "Halteres are modified hindwings in Diptera (balancing organs); elytra are horny forewings in Coleoptera; hemelytra occur in Heteroptera; tegmina in Orthoptera.", "eh": "डिप्टेरा में पश्च-पंख हॉल्टियर्स कहलाते हैं; कोलिऑप्टेरा में एलिट्रा, हेटेरोप्टेरा में हेमीएलिट्रा और ऑर्थोप्टेरा में टेगमिना होते हैं।"}, {"s": "A", "qe": "Which region of the insect alimentary canal is endodermal in origin, lacks a chitinous intima, and secretes the protective peritrophic membrane?", "qh": "कीट आहारनाल का कौन सा भाग एंडोडर्मल उत्पत्ति का होता है, जिसमें काइटिनी अस्तर नहीं होता और जो सुरक्षात्मक पेरिट्रॉफिक झिल्ली स्रावित करता है?", "oe": ["Foregut (Stomodaeum)", "Midgut (Mesenteron)", "Hindgut (Proctodaeum)", "Crop and Proventriculus"], "oh": ["अग्रांत्र (स्टोमोडियम)", "मध्यांत्र (मेसेंटेरॉन)", "पश्चांत्र (प्रॉक्टोडियम)", "क्रॉप एवं प्रोवेंट्रिकुलस"], "a": 1, "ee": "Midgut (mesenteron) is endodermal, lined by epithelial cells without cuticular intima, and is the principal site of enzyme secretion and nutrient absorption.", "eh": "मध्यांत्र (मेसेंटेरॉन) एंडोडर्मल होता है, इसमें काइटिन परत नहीं होती और यहीं मुख्य पाचन व पोषक अवशोषण होता है।"}, {"s": "A", "qe": "Malpighian tubules—the primary excretory organs of insects that convert nitrogenous waste into water-conserving uric acid—open directly at the junction of:", "qh": "कीटों के प्रमुख उत्सर्जी अंग माल्पीघियन नलिकाएँ, जो नाइट्रोजनी अपशिष्ट को यूरिक अम्ल में बदलती हैं, आहारनाल के किस संधि स्थल पर खुलती हैं?", "oe": ["Foregut and midgut", "Pharynx and crop", "Midgut and hindgut", "Ileum and rectum"], "oh": ["अग्रांत्र व मध्यांत्र", "ग्रसनी व क्रॉप", "मध्यांत्र व पश्चांत्र", "इलियम व मलाशय"], "a": 2, "ee": "Malpighian tubules arise at the midgut–hindgut junction (pylorus), float in haemolymph, and discharge uric acid into the hindgut where water is reabsorbed by the rectum.", "eh": "माल्पीघियन नलिकाएँ मध्यांत्र और पश्चांत्र के जोड़ पर खुलती हैं और जल संरक्षण हेतु यूरिक अम्ल उत्सर्जित करती हैं।"}, {"s": "A", "qe": "To prevent collapse under negative pressure during respiration, the chitinous intima of insect tracheae is spirally thickened into rings called:", "qh": "श्वसन के दौरान दबाव में पिचकने से बचाने हेतु कीटों की श्वासनलियों (Tracheae) के भीतर काइटिन के सर्पिलाकार वलय क्या कहलाते हैं?", "oe": ["Spiracles", "Peritreme", "Tracheoles", "Taenidia"], "oh": ["स्पाइरेकल्स", "पेरिट्रीम", "ट्रैकियोल्स", "टीनीडिया"], "a": 3, "ee": "Taenidia are spiral cuticular thickenings keeping tracheae open; gaseous exchange with tissues occurs at the fine, fluid-filled blind ends called tracheoles.", "eh": "टीनीडिया सर्पिलाकार काइटिन वलय हैं जो श्वासनली को खुला रखते हैं; वास्तविक गैस विनिमय सूक्ष्म ट्रैकियोल्स पर होता है।"}, {"s": "A", "qe": "Which metamorphosis type features four distinct stages—egg, active feeding larva, quiescent pupa, and winged adult—as seen in moths, beetles, and flies?", "qh": "किस कायांतरण प्रकार में चार स्पष्ट अवस्थाएँ—अंडा, सक्रिय लार्वा, निष्क्रिय प्यूपा और पंखयुक्त वयस्क—होती हैं (जैसे पतंगे, भृंग, मक्खी)?", "oe": ["Holometabolous", "Ametabolous", "Hemimetabolous", "Paurometabolous"], "oh": ["होलोमेटाबोलस", "ए मेटाबोलस", "हेमीमेटाबोलस", "पॉरोमेटाबोलस"], "a": 0, "ee": "Holometabolous (complete metamorphosis) includes a pupal stage and occurs in Endopterygota (Lepidoptera, Coleoptera, Diptera, Hymenoptera).", "eh": "होलोमेटाबोलस (पूर्ण कायांतरण) में प्यूपा अवस्था होती है, जो लेपिडोप्टेरा, कोलिऑप्टेरा, डिप्टेरा व हाइमेनोप्टेरा में पाया जाता है।"}, {"s": "A", "qe": "In the endocrine regulation of insect metamorphosis, the prothoracic gland secretes ecdysone (moulting hormone) while juvenile hormone (JH) is secreted by:", "qh": "कीट कायांतरण के अंतःस्रावी नियंत्रण में प्रोथोरैसिक ग्रंथि एकडाइसोन स्रावित करती है, जबकि जुवेनाइल हार्मोन (JH) किस ग्रंथि से स्रावित होता है?", "oe": ["Corpora cardiaca", "Corpora allata", "Suboesophageal ganglion", "Neurosecretory cells"], "oh": ["कॉर्पोरा कार्डियाका", "कॉर्पोरा अलाटा", "सबइसोफेजियल गैंग्लियन", "न्यूरोसिक्रेटरी कोशिकाएँ"], "a": 1, "ee": "Corpora allata secretes Juvenile Hormone (JH): high JH + ecdysone -> larva-to-larva moult; low JH -> pupa; zero JH -> adult emergence.", "eh": "कॉर्पोरा अलाटा जुवेनाइल हार्मोन (JH) स्रावित करता है; उच्च JH लार्वा अवस्था बनाए रखता है और JH अनुपस्थित होने पर वयस्क बनता है।"}, {"s": "A", "qe": "In honeybee (Apis spp.) worker hindlegs, the specialized pollen basket (corbicula) is formed by a smooth concavity fringed with stiff hairs on the outer surface of the:", "qh": "श्रमिक मधुमक्खी के पश्च-पाद में विशिष्ट पराग टोकरी (कॉर्बिकुला) किस खंड की बाहरी सतह पर कड़े रोमों से घिरे गड्ढे के रूप में बनती है?", "oe": ["Femur", "Basitarsus", "Tibia", "Trochanter"], "oh": ["फीमर", "बेसीटार्सस", "टिबिया", "ट्रोकैंटर"], "a": 2, "ee": "The corbicula (pollen basket) is located on the outer hind tibia of worker honeybees, while the pollen comb is on the inner basitarsus.", "eh": "मधुमक्खी में पराग टोकरी (कॉर्बिकुला) पश्च टिबिया पर और पराग कंघी (पोलेन कॉम्ब) बेसीटार्सस पर स्थित होती है।"}, {"s": "A", "qe": "Which wing-coupling mechanism in Hymenoptera (honeybees and wasps) locks the forewing and hindwing together during flight using a row of tiny hooks?", "qh": "हाइमेनोप्टेरा (मधुमक्खी व ततैया) में उड़ान के दौरान अग्र-पंख और पश्च-पंख को छोटे हुकों की कतार से जोड़ने वाली संरचना क्या कहलाती है?", "oe": ["Frenulum", "Tegula", "Jugum", "Hamuli"], "oh": ["फ्रेनुलम", "टेगुला", "जुगम", "हैमुली"], "a": 3, "ee": "Hamuli are minute hooks along the costal margin of the hindwing in Hymenoptera that clasp the folded posterior margin of the forewing; frenulum occurs in moths.", "eh": "हाइमेनोप्टेरा में पश्च-पंख के किनारे पर स्थित सूक्ष्म हुक हैमुली कहलाते हैं; पतंगों में फ्रेनुलम पाया जाता है।"}, {"s": "A", "qe": "In the insect head capsule, the primitive condition where the mouthparts are directed straight downwards perpendicular to the body axis (as in grasshoppers) is:", "qh": "कीट शीर्ष में वह आदिम स्थिति जिसमें मुखांग शरीर के अक्ष के लंबवत सीधे नीचे की ओर निर्देशित होते हैं (जैसे टिड्डे में), क्या कहलाती है?", "oe": ["Hypognathous", "Prognathous", "Opisthognathous", "Entognathous"], "oh": ["हाइपोग्नैथस", "प्रोग्नैथस", "ओपिस्थोग्नैथस", "एंटोग्नैथस"], "a": 0, "ee": "Hypognathous = downward (grasshopper); Prognathous = forward (predatory beetles, termites); Opisthognathous = backward between legs (bugs/Hemiptera).", "eh": "हाइपोग्नैथस = नीचे की ओर (टिड्डा), प्रोग्नैथस = आगे की ओर (भृंग), और ओपिस्थोग्नैथस = पीछे की ओर (बग/हेमीप्टेरा)।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

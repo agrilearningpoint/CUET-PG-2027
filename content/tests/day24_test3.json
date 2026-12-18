@@ -1,0 +1,536 @@
+{
+  "slug": "day24_test3",
+  "title": "Day 24 · Test 24C: Combined Revision — Productive Entomology & Production Economics",
+  "day": 24,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N47+N48",
+  "duration_seconds": 1500,
+  "contents_summary": "Combined Revision of N47 & N48 (25 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "Among the four true honeybee species found in India, which species builds a single large vertical comb in the open, yields the highest honey per colony (~35–40 kg/year), and cannot be domesticated in hives due to its ferocious temperament?",
+      "qh": "भारत में पाई जाने वाली चार प्रमुख मधुमक्खी प्रजातियों में से कौन सी खुले स्थान में एक बड़ा ऊर्ध्वाधर छत्ता बनाती है, सर्वाधिक शहद (~35–40 किग्रा/वर्ष) देती है, और उग्र स्वभाव के कारण बक्सों में नहीं पाली जा सकती?",
+      "oe": [
+        "Apis dorsata",
+        "Apis cerana indica",
+        "Apis mellifera",
+        "Apis florea"
+      ],
+      "oh": [
+        "एपिस डोरसाटा",
+        "एपिस सेराना इंडिका",
+        "एपिस मेलिफेरा",
+        "एपिस फ्लोरिया"
+      ],
+      "a": 0,
+      "ee": "Apis dorsata (Rock bee / Giant honeybee) builds a single open vertical comb on tall trees/cliffs and yields ~35–40 kg honey/colony/year, whereas A. cerana indica and A. mellifera are hive-domesticated.",
+      "eh": "एपिस डोरसाटा (रॉक बी / सारंग मक्खी) खुले में एक बड़ा छत्ता बनाती है और ~35–40 किग्रा शहद देती है, जबकि ए. सेराना और ए. मेलिफेरा बक्सों में पाली जाती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "The standardized Langstroth ten-frame movable-comb beehive, widely adopted for commercial Apis mellifera beekeeping, is fundamentally engineered around which biological principle discovered by L.L. Langstroth (1851)?",
+      "qh": "व्यावसायिक एपिस मेलिफेरा मधुमक्खी पालन में प्रयुक्त मानक लैंगस्ट्रोथ दस-फ्रेम चल-छत्ता बक्सा, एल.एल. लैंगस्ट्रोथ (1851) द्वारा खोजे गए किस जैविक सिद्धांत पर आधारित है?",
+      "oe": [
+        "Queen excluder",
+        "Bee space",
+        "Swarm control",
+        "Brood spacing"
+      ],
+      "oh": [
+        "क्वीन एक्सक्लूडर",
+        "बी स्पेस अंतराल",
+        "स्वार्म नियंत्रण",
+        "ब्रूड अंतराल"
+      ],
+      "a": 1,
+      "ee": "Langstroth discovered 'bee space' (~6–9 mm, ~3/8 inch): gaps narrower than this are sealed with propolis and wider gaps are filled with burr comb, allowing removable frames.",
+      "eh": "लैंगस्ट्रोथ ने 'बी स्पेस' (~6–9 मिमी) की खोज की, जिसमें मधुमक्खियाँ न तो प्रोपोलिस भरती हैं और न ही अतिरिक्त छत्ता बनाती हैं, जिससे चल-फ्रेम संभव हुए।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "In a honeybee colony, Royal Jelly—the protein-rich secretion fed exclusively to queen larvae throughout their larval life—is produced by which glands of young nurse worker bees?",
+      "qh": "मधुमक्खी कॉलोनी में रॉयल जेली—जो रानी लार्वा को संपूर्ण लार्वा अवस्था में खिलाया जाने वाला प्रोटीन-युक्त स्राव है—युवा नर्स श्रमिक मक्खियों की किन ग्रंथियों से स्रावित होता है?",
+      "oe": [
+        "Mandibular glands",
+        "Wax glands",
+        "Hypopharyngeal glands",
+        "Nasonov glands"
+      ],
+      "oh": [
+        "मैंडिबुलर ग्रंथियाँ",
+        "मोम ग्रंथियाँ",
+        "हाइपोफैरिंजियल ग्रंथियाँ",
+        "नैसोनोव ग्रंथियाँ"
+      ],
+      "a": 2,
+      "ee": "Hypopharyngeal (brood food) glands in the head of young nurse workers (6–12 days old) secrete royal jelly; wax glands lie on abdominal sternites 4–7 and Nasonov gland emits orientation pheromones.",
+      "eh": "युवा नर्स श्रमिक मक्खियों के सिर में स्थित हाइपोफैरिंजियल ग्रंथियाँ रॉयल जेली स्रावित करती हैं; मोम ग्रंथियाँ उदर पर और नैसोनोव ग्रंथि दिशा फेरोमोन हेतु होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "Karl von Frisch won the 1973 Nobel Prize for decoding honeybee dance language. When a foraging scout performs a 'Waggle Dance' straight UPWARD on the vertical comb, it indicates that the food source lies:",
+      "qh": "कार्ल वॉन फ्रिश को मधुमक्खी की नृत्य भाषा समझने हेतु 1973 का नोबेल पुरस्कार मिला। जब स्काउट मक्खी ऊर्ध्वाधर छत्ते पर सीधे ऊपर की ओर 'वैगल डांस' करती है, तो भोजन स्रोत किस दिशा में होता है?",
+      "oe": [
+        "Within 50 meters",
+        "Directly away from sun",
+        "90° left of the sun",
+        "Directly toward the sun"
+      ],
+      "oh": [
+        "50 मीटर के भीतर",
+        "सीधे सूर्य के विपरीत दिशा में",
+        "सूर्य से 90° बाईं ओर",
+        "सीधे सूर्य की दिशा में"
+      ],
+      "a": 3,
+      "ee": "In the waggle dance (for food >100 m away), straight upward means fly directly toward the sun's azimuth; downward means away from the sun; round dance indicates food within ~50–100 m.",
+      "eh": "वैगल डांस (>100 मी दूरी) में सीधे ऊपर की दिशा सूर्य की ओर, नीचे की दिशा सूर्य के विपरीत तथा राउंड डांस ~50–100 मी के भीतर भोजन दर्शाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "Which Indian silkworm species is uniquely endemic to Assam and adjoining North-Eastern states, feeds primarily on Som (Persea bombycina) and Soalu (Litsea monopetala), and produces naturally shimmering golden-yellow silk?",
+      "qh": "कौन सी भारतीय रेशमकीट प्रजाति मुख्यतः असम व पूर्वोत्तर राज्यों तक सीमित है, सोम (Persea bombycina) तथा सोआलू की पत्तियाँ खाती है, और प्राकृतिक सुनहरा-पीला रेशम बनाती है?",
+      "oe": [
+        "Antheraea assamensis",
+        "Antheraea mylitta",
+        "Samia ricini",
+        "Bombyx mori"
+      ],
+      "oh": [
+        "एन्थेरिया असामेंसिस",
+        "एन्थेरिया माइलिटा",
+        "सैमिया रिसिनी",
+        "बॉम्बिक्स मोरी"
+      ],
+      "a": 0,
+      "ee": "Muga silkworm (Antheraea assamensis, GI-tagged to Assam) feeds on Som and Soalu and yields golden silk; A. mylitta is Tropical Tasar, Samia ricini is Eri, and Bombyx mori is Mulberry silkworm.",
+      "eh": "मूगा रेशमकीट (एन्थेरिया असामेंसिस, असम का GI उत्पाद) सोम व सोआलू पर पलकर सुनहरा रेशम देता है; ए. माइलिटा टसर और सैमिया रिसिनी एरी रेशमकीट है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "Pebrine, the most devastating disease of mulberry silkworm (Bombyx mori) that caused the collapse of the 19th-century European silk industry until Louis Pasteur developed mother-moth examination, is caused by:",
+      "qh": "शहतूत रेशमकीट (Bombyx mori) का सर्वाधिक विनाशकारी रोग 'पेब्रिन', जिसके नियंत्रण हेतु लुई पाश्चर ने मदर-मॉथ परीक्षण विकसित किया, किस रोगजनक से होता है?",
+      "oe": [
+        "Beauveria bassiana",
+        "Nosema bombycis",
+        "Bacillus thuringiensis",
+        "Borrelina bombycis"
+      ],
+      "oh": [
+        "ब्यूवेरिया बैसियाना",
+        "नोसेमा बॉम्बिसिस",
+        "बैसिलस थुरिंजिएंसिस",
+        "बोरेलिना बॉम्बिसिस"
+      ],
+      "a": 1,
+      "ee": "Pebrine is caused by the microsporidian Nosema bombycis and is uniquely transmitted transovarially (egg-borne); Beauveria bassiana causes White Muscardine and Borrelina bombycis causes Grasserie (NPV).",
+      "eh": "पेब्रिन रोग माइक्रोस्पोरिडियन नोसेमा बॉम्बिसिस से होता है और अंडों द्वारा अगली पीढ़ी में फैलता है; ब्यूवेरिया से सफेद मस्कार्डिन व बोरेलिना से ग्रैसरी होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "In lac cultivation using Kerria lacca, the two major biological strains grown in India differ markedly in host trees and resin quality. Which pair accurately matches the superior-quality Kusumi strain with its primary host and two annual crops?",
+      "qh": "केरिया लैक्का (Kerria lacca) द्वारा लाख उत्पादन में भारत की दो प्रमुख प्रजातियाँ पाई जाती हैं। उच्च गुणवत्ता वाली 'कुसुमी' प्रजाति के मुख्य पोषी वृक्ष और दो वार्षिक फसलों का सही युग्म कौन सा है?",
+      "oe": [
+        "Ber; Baisakhi & Jethwi",
+        "Palas; Baisakhi & Katki",
+        "Kusum; Aghani & Jethwi",
+        "Babul; Katki & Aghani"
+      ],
+      "oh": [
+        "बेर; बैसाखी व जेठवी",
+        "पलाश; बैसाखी व कतकी",
+        "कुसुम; अगहनी व जेठवी",
+        "बबूल; कतकी व अगहनी"
+      ],
+      "a": 2,
+      "ee": "Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni strain grows on Palas/Ber with Baisakhi and Katki crops.",
+      "eh": "कुसुमी प्रजाति कुसुम वृक्ष पर पलती है और अगहनी व जेठवी फसलें देती है; रंगीनी प्रजाति पलाश/बेर पर पलती है और बैसाखी व कतकी फसलें देती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "The Central Silk Board (CSB), a statutory body under the Ministry of Textiles responsible for sericulture R&D in India, has its headquarters located at:",
+      "qh": "कपड़ा मंत्रालय के अधीन रेशमकीट पालन अनुसंधान एवं विकास हेतु स्थापित वैधानिक निकाय 'केंद्रीय रेशम बोर्ड' (CSB) का मुख्यालय कहाँ स्थित है?",
+      "oe": [
+        "Mysuru, Karnataka",
+        "Jorhat, Assam",
+        "Ranchi, Jharkhand",
+        "Bengaluru, Karnataka"
+      ],
+      "oh": [
+        "मैसूरु, कर्नाटक",
+        "जोरहाट, असम",
+        "राँची, झारखंड",
+        "बेंगलुरु, कर्नाटक"
+      ],
+      "a": 3,
+      "ee": "Central Silk Board (CSB, est. 1948) is headquartered in Bengaluru, Karnataka; CSR&TI (Mulberry) is in Mysuru, CTR&TI (Tasar) in Ranchi, and CMER&TI (Muga/Eri) in Jorhat.",
+      "eh": "केंद्रीय रेशम बोर्ड (CSB, 1948) का मुख्यालय बेंगलुरु में है; CSR&TI मैसूरु में, टसर संस्थान राँची में और मूगा/एरी संस्थान जोरहाट (असम) में है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "Which silkworm produces 'Ahimsa Silk' (peace silk) because its cocoon is open-ended at one pole, enabling the adult moth to emerge without killing the pupa, and whose primary host plant is castor (Ricinus communis)?",
+      "qh": "कौन सा रेशमकीट 'अहिंसा रेशम' उत्पन्न करता है क्योंकि इसका कोकून एक सिरे से खुला होता है जिससे प्यूपा को मारे बिना शलभ बाहर निकल आता है, और इसका मुख्य पोषी अरंडी है?",
+      "oe": [
+        "Eri silkworm",
+        "Tropical tasar silkworm",
+        "Mulberry silkworm",
+        "Muga silkworm"
+      ],
+      "oh": [
+        "एरी रेशमकीट",
+        "उष्णकटिबंधीय टसर कीट",
+        "शहतूत रेशमकीट",
+        "मूगा रेशमकीट"
+      ],
+      "a": 0,
+      "ee": "Eri silkworm (Samia ricini) is domesticated, feeds on castor/kesseru leaves, spins an open-ended cocoon (spun rather than reeled), and allows silk extraction without stifling the pupa.",
+      "eh": "एरी रेशमकीट (सैमिया रिसिनी) अरंडी की पत्तियाँ खाता है और खुले सिरे वाला कोकून बनाता है, जिससे प्यूपा को मारे बिना रेशम (अहिंसा सिल्क) प्राप्त होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "In lac processing, raw lac scraped directly from host twigs is called 'Stick lac', washed and crushed lac is 'Seed lac', and the purified, melted, flake-form commercial product is known as:",
+      "qh": "लाख प्रसंस्करण में टहनियों से खुरची गई कच्ची लाख को 'स्टिक लाख', धोकर कूटी गई लाख को 'सीड लाख' और शुद्ध पिघलाकर पपड़ी रूप में बने व्यावसायिक उत्पाद को क्या कहा जाता है?",
+      "oe": [
+        "Button lac",
+        "Shellac",
+        "Garnet lac",
+        "Bleached lac"
+      ],
+      "oh": [
+        "बटन लाख",
+        "शैलैक लाख",
+        "गार्नेट लाख",
+        "ब्लीच्ड लाख"
+      ],
+      "a": 1,
+      "ee": "Processing sequence: Stick lac (raw scraped) -> Seed lac (crushed & washed) -> Shellac (melted, filtered, and stretched into thin orange-amber flakes).",
+      "eh": "लाख प्रसंस्करण क्रम: स्टिक लाख (कच्ची लाख) -> सीड लाख (धुली हुई) -> शैलैक (पिघलाकर छनी हुई व्यावसायिक पपड़ी)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "In honeybee caste determination via haplodiploidy, fertilized diploid eggs (2n = 32) develop into females (queens or workers), whereas unfertilized haploid eggs (n = 16) develop into drones through:",
+      "qh": "मधुमक्खी में हैप्लोडिप्लॉइडी द्वारा जाति निर्धारण में निषेचित द्विगुणित अंडे (2n = 32) मादा (रानी/श्रमिक) बनते हैं, जबकि अनिषेचित अगुणित अंडे (n = 16) किस प्रक्रिया द्वारा नर (ड्रोन) बनते हैं?",
+      "oe": [
+        "Thelytoky parthenogenesis",
+        "Amphitoky parthenogenesis",
+        "Arrhenotoky parthenogenesis",
+        "Paedogenesis reproduction"
+      ],
+      "oh": [
+        "थेलीटोकी अनिषेकजनन",
+        "एम्फीटोकी अनिषेकजनन",
+        "एरेहनोटोकी अनिषेकजनन",
+        "पीडोजेनेसिस प्रजनन"
+      ],
+      "a": 2,
+      "ee": "Arrhenotoky is parthenogenesis producing exclusively haploid males (drones) from unfertilized eggs; Thelytoky produces only females (e.g., aphids).",
+      "eh": "एरेहनोटोकी (Arrhenotoky) में अनिषेचित अंडों से केवल अगुणित नर (ड्रोन) बनते हैं, जबकि थेलीटोकी में केवल मादाएँ बनती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "Which severe viral brood disease of Indian hive bees (Apis cerana indica), characterized by dead stretched larvae with dark pointed heads inside uncapped cells forming fluid-filled sacs, decimated South Indian beekeeping in the 1990s?",
+      "qh": "भारतीय मधुमक्खी (Apis cerana indica) का कौन सा घातक विषाणुजनित ब्रूड रोग, जिसमें मृत लार्वा द्रव-भरी थैली जैसे बन जाते हैं, 1990 के दशक में दक्षिण भारतीय मधुमक्खी पालन को नष्ट कर गया?",
+      "oe": [
+        "American foulbrood",
+        "Chalkbrood disease",
+        "European foulbrood",
+        "Thai sacbrood virus"
+      ],
+      "oh": [
+        "अमेरिकन फाउलब्रूड",
+        "चॉकब्रूड रोग",
+        "यूरोपियन फाउलब्रूड",
+        "थाई सैकब्रूड वायरस"
+      ],
+      "a": 3,
+      "ee": "Thai Sacbrood Virus (TSBV) devastated A. cerana indica colonies across India (especially Kerala/Karnataka) in 1991–92; AFB (Paenibacillus larvae) and EFB (Melissococcus plutonius) are bacterial.",
+      "eh": "थाई सैकब्रूड वायरस (TSBV) ने 1991–92 में भारत में ए. सेराना कॉलोनियों को भारी नुकसान पहुँचाया; AFB और EFB जीवाणुजनित रोग हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "According to the Law of Diminishing Marginal Utility (Gossen's First Law), as a consumer continuously consumes successive units of a homogeneous commodity under ceteris paribus conditions, Total Utility (TU) reaches its MAXIMUM precisely when:",
+      "qh": "ह्रासमान सीमांत उपयोगिता के नियम (गॉसेन का प्रथम नियम) के अनुसार, जब उपभोक्ता एक ही वस्तु की उत्तरोत्तर इकाइयों का उपभोग करता है, तो कुल उपयोगिता (TU) अधिकतम कब होती है?",
+      "oe": [
+        "Marginal Utility is zero",
+        "Marginal Utility is maximum",
+        "Marginal Utility is negative",
+        "Marginal Utility equals price"
+      ],
+      "oh": [
+        "जब सीमांत उपयोगिता शून्य हो",
+        "जब सीमांत उपयोगिता अधिकतम हो",
+        "जब सीमांत उपयोगिता ऋणात्मक हो",
+        "जब सीमांत उपयोगिता मूल्य के बराबर हो"
+      ],
+      "a": 0,
+      "ee": "When MU > 0, TU rises at a diminishing rate; when MU = 0 (point of satiety), TU is at its maximum; when MU < 0, TU declines.",
+      "eh": "जब MU > 0 तो TU घटती दर से बढ़ती है; जब MU = 0 (पूर्ण तृप्ति बिंदु) तो TU अधिकतम होती है; जब MU < 0 तो TU घटती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "If a 10% rise in the price of onions causes the quantity demanded to fall by only 3%, the price elasticity of demand (Ed) is 0.3, which classifies onion demand as:",
+      "qh": "यदि प्याज की कीमत में 10% की वृद्धि से उसकी मांगी गई मात्रा में केवल 3% की कमी आती है, तो मांग की कीमत लोच (Ed) 0.3 होगी, जो प्याज की मांग को किस श्रेणी में रखती है?",
+      "oe": [
+        "Relatively elastic",
+        "Relatively inelastic",
+        "Unitary elastic",
+        "Perfectly inelastic"
+      ],
+      "oh": [
+        "सापेक्षतः लोचदार",
+        "सापेक्षतः बेलोचदार",
+        "इकाई लोचदार",
+        "पूर्णतः बेलोचदार"
+      ],
+      "a": 1,
+      "ee": "|Ed| = 3% / 10% = 0.3 (< 1), meaning demand is relatively inelastic—typical of essential farm staples like foodgrains, salt, and onions.",
+      "eh": "|Ed| = 3% / 10% = 0.3 (< 1), जो सापेक्षतः बेलोचदार मांग दर्शाता है; यह खाद्यान्न, नमक और प्याज जैसी आवश्यक वस्तुओं का लक्षण है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "For an inferior agricultural commodity (such as coarse millet replaced by wheat/rice as household earnings rise), the Income Elasticity of Demand (Ey) is strictly:",
+      "qh": "किसी निम्नस्तरीय (Inferior) कृषि वस्तु के लिए—जिसे आय बढ़ने पर उपभोक्ता बेहतर अनाज से प्रतिस्थापित कर देते हैं—मांग की आय लोच (Ey) कैसी होती है?",
+      "oe": [
+        "Greater than one",
+        "Equal to zero",
+        "Less than zero",
+        "Between zero and one"
+      ],
+      "oh": [
+        "एक से अधिक",
+        "शून्य के बराबर",
+        "शून्य से कम",
+        "शून्य और एक के बीच"
+      ],
+      "a": 2,
+      "ee": "Income elasticity Ey < 0 for inferior goods (demand falls as income rises), 0 < Ey < 1 for necessities, and Ey > 1 for luxury goods.",
+      "eh": "निम्नस्तरीय वस्तुओं के लिए आय लोच ऋणात्मक (Ey < 0), आवश्यक वस्तुओं के लिए 0 से 1 के बीच और विलासिता वस्तुओं के लिए Ey > 1 होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "Tea and coffee are classic substitute goods, whereas tractor and diesel are complementary goods. Their respective Cross Price Elasticities of Demand (Ec) are:",
+      "qh": "चाय और कॉफी प्रतिस्थापन वस्तुएँ हैं, जबकि ट्रैक्टर और डीजल पूरक वस्तुएँ हैं। इनकी मांग की आड़ी कीमत लोच (Ec) क्रमशः कैसी होती है?",
+      "oe": [
+        "Both negative",
+        "Negative and positive",
+        "Both positive",
+        "Positive and negative"
+      ],
+      "oh": [
+        "दोनों ऋणात्मक",
+        "ऋणात्मक और धनात्मक",
+        "दोनों धनात्मक",
+        "धनात्मक और ऋणात्मक"
+      ],
+      "a": 3,
+      "ee": "For substitutes (tea & coffee), a price rise in one raises demand for the other (Ec > 0); for complements (tractor & diesel), a price rise in one reduces demand for the other (Ec < 0).",
+      "eh": "प्रतिस्थापन वस्तुओं के लिए आड़ी लोच धनात्मक (Ec > 0) तथा पूरक वस्तुओं के लिए ऋणात्मक (Ec < 0) होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "In the classical three-stage factor-product production function (Law of Variable Proportions), which stage is designated as the 'Rational Zone' where a profit-maximizing farmer must operate?",
+      "qh": "शास्त्रीय त्रि-स्तरीय कारक-उत्पाद उत्पादन फलन (परिवर्तनशील अनुपात का नियम) में किस अवस्था को 'तर्कसंगत क्षेत्र' (Rational Zone) कहा जाता है जहाँ लाभ-अधिकतमकरण करने वाला किसान उत्पादन करता है?",
+      "oe": [
+        "Stage II only",
+        "Stage I only",
+        "Stage III only",
+        "Stages I and II"
+      ],
+      "oh": [
+        "केवल अवस्था II",
+        "केवल अवस्था I",
+        "केवल अवस्था III",
+        "अवस्था I और II"
+      ],
+      "a": 0,
+      "ee": "Stage II (from max APP where APP = MPP, to max TPP where MPP = 0; Elasticity of production 0 <= Ep <= 1) is the only rational zone of production.",
+      "eh": "अवस्था II (अधिकतम APP जहाँ APP = MPP से अधिकतम TPP जहाँ MPP = 0 तक; 0 <= Ep <= 1) ही उत्पादन का एकमात्र तर्कसंगत क्षेत्र है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "At the exact boundary separating Stage I and Stage II of the classical production function, which mathematical relationship holds between Average Physical Product (APP), Marginal Physical Product (MPP), and Elasticity of Production (Ep)?",
+      "qh": "शास्त्रीय उत्पादन फलन में अवस्था I और अवस्था II को अलग करने वाली ठीक सीमा पर औसत भौतिक उत्पाद (APP), सीमांत भौतिक उत्पाद (MPP) और उत्पादन लोच (Ep) के बीच क्या संबंध होता है?",
+      "oe": [
+        "MPP = 0 and Ep = 0",
+        "MPP = APP and Ep = 1",
+        "MPP > APP and Ep > 1",
+        "MPP < APP and Ep < 0"
+      ],
+      "oh": [
+        "MPP = 0 और Ep = 0",
+        "MPP = APP और Ep = 1",
+        "MPP > APP और Ep > 1",
+        "MPP < APP और Ep < 0"
+      ],
+      "a": 1,
+      "ee": "Stage I ends and Stage II begins where APP is maximum, MPP cuts APP from above (MPP = APP), and Ep = MPP / APP = 1.",
+      "eh": "अवस्था I की समाप्ति और अवस्था II के प्रारंभ बिंदु पर APP अधिकतम होता है, MPP = APP होता है और Ep = MPP/APP = 1 होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "The point on the Total Physical Product (TPP) curve where Marginal Physical Product (MPP) reaches its maximum and TPP shifts from increasing at an increasing rate to increasing at a diminishing rate is called the:",
+      "qh": "कुल भौतिक उत्पाद (TPP) वक्र का वह बिंदु जहाँ सीमांत भौतिक उत्पाद (MPP) अधिकतम होता है और TPP बढ़ती दर के बजाय घटती दर से बढ़ना शुरू करता है, क्या कहलाता है?",
+      "oe": [
+        "Point of satiety",
+        "Break-even point",
+        "Point of inflection",
+        "Ridge line point"
+      ],
+      "oh": [
+        "तृप्ति बिंदु",
+        "सम-विच्छेद बिंदु",
+        "नति-परिवर्तन बिंदु",
+        "रिज लाइन बिंदु"
+      ],
+      "a": 2,
+      "ee": "At the Point of Inflection (inside Stage I), TPP changes curvature from concave upward to concave downward and MPP attains its maximum.",
+      "eh": "नति-परिवर्तन बिंदु (अवस्था I के भीतर) पर MPP अधिकतम होता है और TPP की ढाल बढ़ती दर से घटती दर में बदलती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "In Factor–Factor (input–input) production economics, a curve representing all possible combinations of two variable inputs (e.g., N and P fertilizers) that yield the exact same level of crop output is called an:",
+      "qh": "कारक-कारक (इनपुट-इनपुट) उत्पादन अर्थशास्त्र में दो परिवर्ती आदानों (जैसे N व P उर्वरक) के उन सभी संयोगों को दर्शाने वाला वक्र जो समान फसल उत्पादन देते हैं, क्या कहलाता है?",
+      "oe": [
+        "Iso-cost line",
+        "Production frontier",
+        "Iso-revenue line",
+        "Isoquant curve"
+      ],
+      "oh": [
+        "सम-लागत रेखा",
+        "उत्पादन संभावना वक्र",
+        "सम-आय रेखा",
+        "सम-उत्पाद वक्र"
+      ],
+      "a": 3,
+      "ee": "An Isoquant (iso-product curve) shows equal output from varying combinations of two inputs; its slope is the Marginal Rate of Technical Substitution (MRTS).",
+      "eh": "सम-उत्पाद वक्र (Isoquant) दो आदानों के विभिन्न संयोगों से प्राप्त समान उत्पादन दर्शाता है; इसकी ढाल MRTS कहलाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "To achieve the least-cost combination of two variable inputs X1 and X2 for a target output level, the isoquant must be tangent to the iso-cost line. What is the exact mathematical condition at this equilibrium?",
+      "qh": "एक निश्चित उत्पादन स्तर के लिए दो परिवर्ती आदानों X1 और X2 के न्यूनतम-लागत संयोग हेतु सम-उत्पाद वक्र सम-लागत रेखा को स्पर्श करता है। इस संतुलन की सटीक गणितीय शर्त क्या है?",
+      "oe": [
+        "MRTS(X1,X2) = PX1 / PX2",
+        "MRTS(X1,X2) = PX2 / PX1",
+        "MRPS(Y1,Y2) = PY1 / PY2",
+        "MVP(X1) = PX1 × PX2"
+      ],
+      "oh": [
+        "MRTS(X1,X2) = PX1 / PX2",
+        "MRTS(X1,X2) = PX2 / PX1",
+        "MRPS(Y1,Y2) = PY1 / PY2",
+        "MVP(X1) = PX1 × PX2"
+      ],
+      "a": 0,
+      "ee": "Least-cost input combination occurs where slope of isoquant equals slope of iso-cost line: ΔX2 / ΔX1 = PX1 / PX2 (i.e., MRTS of X1 for X2 = Price ratio PX1/PX2).",
+      "eh": "न्यूनतम-लागत संयोग पर सम-उत्पाद वक्र की ढाल = सम-लागत रेखा की ढाल होती है: MRTS(X1,X2) = ΔX2/ΔX1 = PX1 / PX2।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "In Product–Product (enterprise combination) analysis, the optimum profit-maximizing combination of two competing crops Y1 and Y2 given fixed farm resources is achieved where:",
+      "qh": "उत्पाद-उत्पाद (उद्यम संयोग) विश्लेषण में सीमित कृषि संसाधनों के साथ दो प्रतिस्पर्धी फसलों Y1 और Y2 का अधिकतम-लाभ संयोग किस शर्त पर प्राप्त होता है?",
+      "oe": [
+        "MRPS(Y1,Y2) = PY2 / PY1",
+        "MRPS(Y1,Y2) = PY1 / PY2",
+        "MRTS(X1,X2) = PY1 / PY2",
+        "APP(Y1) = APP(Y2)"
+      ],
+      "oh": [
+        "MRPS(Y1,Y2) = PY2 / PY1",
+        "MRPS(Y1,Y2) = PY1 / PY2",
+        "MRTS(X1,X2) = PY1 / PY2",
+        "APP(Y1) = APP(Y2)"
+      ],
+      "a": 1,
+      "ee": "Optimum enterprise combination occurs where the Production Possibility Curve (PPC) is tangent to the Iso-revenue line: ΔY2 / ΔY1 (MRPS of Y1 for Y2) = PY1 / PY2.",
+      "eh": "सर्वोत्तम उद्यम संयोग वहाँ होता है जहाँ उत्पादन संभावना वक्र सम-आय रेखा को स्पर्श करे: MRPS(Y1,Y2) = ΔY2/ΔY1 = PY1 / PY2।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "In a Cobb–Douglas production function Y = a · X1^0.45 · X2^0.35, the sum of production elasticities (b1 + b2) equals 0.80, which directly indicates:",
+      "qh": "कॉब-डगलस उत्पादन फलन Y = a · X1^0.45 · X2^0.35 में उत्पादन लोचों का योग (b1 + b2) = 0.80 है, जो सीधे क्या दर्शाता है?",
+      "oe": [
+        "Increasing returns to scale",
+        "Constant returns to scale",
+        "Decreasing returns to scale",
+        "Negative marginal returns"
+      ],
+      "oh": [
+        "पैमाने के बढ़ते प्रतिफल",
+        "पैमाने के स्थिर प्रतिफल",
+        "पैमाने के घटते प्रतिफल",
+        "ऋणात्मक सीमांत प्रतिफल"
+      ],
+      "a": 2,
+      "ee": "In Cobb–Douglas Y = a·X1^b1·X2^b2, sum of exponents (b1 + b2) represents returns to scale: >1 increasing, =1 constant, <1 decreasing returns to scale.",
+      "eh": "कॉब-डगलस फलन में घातांकों का योग (b1 + b2) पैमाने के प्रतिफल बताता है: >1 बढ़ते, =1 स्थिर और <1 घटते प्रतिफल।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "When two farm enterprises—such as dairy cattle and crop production (where manure boosts crop yield and crop residues feed cattle)—mutually enhance each other's output from given resources, the enterprise relationship is termed:",
+      "qh": "जब दो कृषि उद्यम—जैसे डेयरी पशुपालन और फसल उत्पादन (जहाँ गोबर से फसल बढ़ती है व भूसा पशुओं का चारा बनता है)—एक-दूसरे के उत्पादन को बढ़ाते हैं, तो यह संबंध क्या कहलाता है?",
+      "oe": [
+        "Competitive enterprises",
+        "Supplementary enterprises",
+        "Joint product enterprises",
+        "Complementary enterprises"
+      ],
+      "oh": [
+        "प्रतिस्पर्धी उद्यम",
+        "अनुपूरक उद्यम",
+        "संयुक्त उत्पाद उद्यम",
+        "पूरक उद्यम"
+      ],
+      "a": 3,
+      "ee": "Complementary enterprises show positive MRPS (increasing one increases the other); Supplementary enterprises show zero MRPS (e.g., backyard poultry with crops); Competitive enterprises show negative MRPS.",
+      "eh": "पूरक (Complementary) उद्यमों में एक के बढ़ने से दूसरा भी बढ़ता है (धनात्मक MRPS); अनुपूरक में MRPS शून्य और प्रतिस्पर्धी में ऋणात्मक होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N47_N48",
+      "qe": "Under the Factor–Product relationship, a rational farmer operating with unlimited capital applies a variable input (like nitrogen fertilizer) up to the exact point where:",
+      "qh": "कारक-उत्पाद संबंध के अंतर्गत असीमित पूंजी वाला एक तर्कसंगत किसान किसी परिवर्ती आदान (जैसे नाइट्रोजन उर्वरक) का उपयोग ठीक किस बिंदु तक करता है?",
+      "oe": [
+        "MVP equals MIC",
+        "APP equals MPP",
+        "MPP equals zero",
+        "TPP is maximum"
+      ],
+      "oh": [
+        "MVP = MIC हो",
+        "APP = MPP हो",
+        "MPP = शून्य हो",
+        "TPP अधिकतम हो"
+      ],
+      "a": 0,
+      "ee": "Profit maximization in Factor–Product occurs where Marginal Value Product (MVP = MPP × Py) equals Marginal Input Cost (MIC = Px), i.e., ΔY/ΔX = Px/Py.",
+      "eh": "कारक-उत्पाद में अधिकतम लाभ वहाँ होता है जहाँ सीमांत मूल्य उत्पाद (MVP = MPP × Py) सीमांत आदान लागत (MIC = Px) के बराबर हो।"
+    }
+  ]
+}

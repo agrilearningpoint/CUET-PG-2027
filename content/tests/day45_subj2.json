@@ -1,0 +1,641 @@
+{
+  "slug": "day45_subj2",
+  "title": "Day 45 · Subject Test 2 — Horticulture Part B (Post-Harvest Tech, Varieties, Fruit/Veg Crops & Physiological Disorders)",
+  "day": 45,
+  "phase": "Phase 3: Subject-Wise Tests",
+  "note_id": "N37-N40",
+  "duration_seconds": 1800,
+  "contents_summary": "Horticulture Part B: Post-Harvest Tech, Varieties, Fruit/Veg Crops & Physiological Disorders (30 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which group of fruits exhibits a 'Climacteric' ripening pattern—marked by a sharp surge in respiration and ethylene production allowing them to ripen AFTER harvest?",
+      "qh": "निम्नलिखित में से फलों का कौन सा समूह 'क्लाइमेक्टेरिक' पकने का व्यवहार दर्शाता है, जिसमें तुड़ाई के बाद भी श्वसन व एथिलीन उछाल से फल पक जाते हैं?",
+      "oe": [
+        "Mango, Banana, Papaya",
+        "Citrus, Grape, Litchi",
+        "Pomegranate, Pineapple, Cherry",
+        "Strawberry, Ber, Jamun"
+      ],
+      "oh": [
+        "आम, केला, पपीता",
+        "नींबू, अंगूर, लीची",
+        "अनार, अनानास, चेरी",
+        "स्ट्रॉबेरी, बेर, जामुन"
+      ],
+      "a": 0,
+      "ee": "Climacteric fruits (mango, banana, papaya, apple, sapota, guava, tomato) ripen post-harvest; Non-climacteric fruits (citrus, grape, litchi, pomegranate, pineapple, strawberry) do not.",
+      "eh": "आम, केला, पपीता, सेब, अमरूद, चीकू क्लाइमेक्टेरिक हैं, जबकि नींबू, अंगूर, लीची, अनार, अनानास, स्ट्रॉबेरी नॉन-क्लाइमेक्टेरिक हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "According to FSSAI (formerly FPO) fruit preservation standards in India, a commercial Fruit Jam must contain at least what minimum Total Soluble Solids (TSS) and fruit pulp?",
+      "qh": "भारत के FSSAI (पूर्व FPO) फल परिरक्षण मानकों के अनुसार व्यावसायिक 'जैम' (Jam) में न्यूनतम कुल घुलनशील ठोस (TSS) और फल गूदा कितना होना चाहिए?",
+      "oe": [
+        "65 percent TSS, 25 percent pulp",
+        "68 percent TSS, 45 percent pulp",
+        "40 percent TSS, 25 percent pulp",
+        "25 percent TSS, 10 percent pulp"
+      ],
+      "oh": [
+        "65 प्रतिशत TSS, 25 प्रतिशत गूदा",
+        "68 प्रतिशत TSS, 45 प्रतिशत गूदा",
+        "40 प्रतिशत TSS, 25 प्रतिशत गूदा",
+        "25 प्रतिशत TSS, 10 प्रतिशत गूदा"
+      ],
+      "a": 1,
+      "ee": "FSSAI standards: Jam >=68% TSS & >=45% fruit; Jelly >=65% TSS & >=45% fruit extract; Squash >=40% TSS & >=25% juice; RTS >=10% TSS & >=10% juice; Nectar >=15% TSS & >=20% pulp.",
+      "eh": "FSSAI मानक: जैम >=68% TSS (45% गूदा), जेली >=65% TSS, स्क्वैश >=40% TSS (25% रस), आरटीएस >=10% TSS होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which Class-II chemical preservative is specifically preferred for preserving COLOURED fruit juices and squashes (like phalsa, jamun, pomegranate, tomato ketchup) because KMS bleaches anthocyanins?",
+      "qh": "फालसा, जामुन, अनार व टमाटर जैसे रंगीन फल रसों के परिरक्षण हेतु कौन सा वर्ग-II परिरक्षक प्रयुक्त होता है क्योंकि KMS एंथोसायनिन का रंग उड़ा देता है?",
+      "oe": [
+        "Sulphur dioxide",
+        "Potassium metabisulphite",
+        "Sodium benzoate",
+        "Calcium propionate"
+      ],
+      "oh": [
+        "सल्फर डाइऑक्साइड",
+        "पोटैशियम मेटाबाइसल्फाइट",
+        "सोडियम बेंजोएट",
+        "कैल्शियम प्रोपियोनेट"
+      ],
+      "a": 2,
+      "ee": "Sodium Benzoate (active benzoic acid, effective against yeasts/moulds at pH <4.0) preserves coloured juices; KMS (releasing SO2) is used for colourless/light juices (lime, mango, litchi).",
+      "eh": "सोडियम बेंजोएट रंगीन रसों (जामुन, फालसा, टमाटर) के लिए प्रयुक्त होता है, जबकि KMS रंगहीन/हल्के रसों हेतु उपयोगी है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Jelly preparation, testing the pectin content of boiled fruit extract by mixing equal volumes of cooled extract with 95% ethyl alcohol (Alcohol Test) shows 'rich pectin' when it forms:",
+      "qh": "जेली निर्माण में उबले फल अर्क के पेक्टिन परीक्षण (एल्कोहल परीक्षण) में 95% एथिल एल्कोहल मिलाने पर 'उच्च पेक्टिन' की पहचान कैसे होती है?",
+      "oe": [
+        "No visible precipitate",
+        "Several small clots",
+        "Thin cloudy precipitate",
+        "Single firm clot"
+      ],
+      "oh": [
+        "कोई अवक्षेप नहीं",
+        "अनेक छोटे थक्के",
+        "पतला धुंधला अवक्षेप",
+        "एकल ठोस थक्का"
+      ],
+      "a": 3,
+      "ee": "Alcohol test: One single firm lump = Rich pectin (add 1:1 sugar); 2–3 small clots = Medium pectin (add 1:0.75 sugar); numerous thin flakes = Poor pectin (add external pectin).",
+      "eh": "एल्कोहल परीक्षण में एकल ठोस थक्का उच्च पेक्टिन (1:1 चीनी), 2–3 छोटे थक्के मध्यम पेक्टिन और बारीक अवक्षेप कम पेक्टिन दर्शाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The 'Zero Energy Cool Chamber' (ZECC) developed at IARI New Delhi by Dr. S.K. Roy reduces storage temperature by 10–15°C and maintains ~90% RH for rural fruit/vegetable storage using:",
+      "qh": "IARI नई दिल्ली के डॉ. एस.के. रॉय द्वारा विकसित 'जीरो एनर्जी कूल चैंबर' (ZECC) ग्रामीण फल-सब्जी भंडारण हेतु किस सिद्धांत पर तापमान 10–15°C घटाता है?",
+      "oe": [
+        "Wet brick-sand evaporation",
+        "Solar panel compression",
+        "Liquid nitrogen cooling",
+        "Ammonia vapour absorption"
+      ],
+      "oh": [
+        "गीली ईंट-बालू वाष्पीकरण",
+        "सौर पैनल संपीड़न",
+        "द्रव नाइट्रोजन शीतलन",
+        "अमोनिया वाष्प अवशोषण"
+      ],
+      "a": 0,
+      "ee": "ZECC is a double-walled brick chamber with wet riverbed sand packed in the 7.5 cm cavity; evaporative cooling works without electricity, extending produce shelf life 3–4 fold.",
+      "eh": "ZECC दोहरी ईंट दीवार के बीच गीली बालू भरकर बिना बिजली के वाष्पीकरण शीतलन द्वारा तापमान 10–15°C कम व नमी ~90% रखता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The dreaded 'Spongy Tissue' physiological disorder—characterized by corky, pale, sour patches inside ripe Alphonso mango pulp—is primarily caused by:",
+      "qh": "अल्फांसो आम के पके गूदे के भीतर कॉर्की, फीके व खट्टे धब्बों वाला गंभीर कायिकीय विकार 'स्पंजी ऊतक' (Spongy Tissue) मुख्यतः किस कारण होता है?",
+      "oe": [
+        "Boron toxicity",
+        "Soil convective heat",
+        "Cold storage chilling",
+        "Excessive potassium"
+      ],
+      "oh": [
+        "बोरॉन विषाक्तता",
+        "मृदा संवहनी ऊष्मा",
+        "शीतगृह द्रुतशीतन",
+        "अत्यधिक पोटैशियम"
+      ],
+      "a": 1,
+      "ee": "Convective heat radiating from bare soil inactivates ripening amylase enzymes in Alphonso; 'Ratna' and 'Arka Puneet' are spongy-tissue-resistant Alphonso hybrids.",
+      "eh": "खुली मृदा से निकलने वाली संवहनी ऊष्मा अल्फांसो में एमाइलेज़ एंजाइम निष्क्रिय कर स्पंजी ऊतक बनाती है; रत्ना व अर्का पुनीत इसके प्रतिरोधी हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which physiological disorder of mango orchards located near brick kilns causes the distal tip of developing fruits to turn hard, sunken, and jet-black?",
+      "qh": "ईंट भट्ठों के पास स्थित आम के बागों में किस कायिकीय विकार के कारण बढ़ते फलों का निचला सिरा कठोर, धँसा हुआ और गहरा काला पड़ जाता है?",
+      "oe": [
+        "Jelly seed disorder",
+        "Internal fruit necrosis",
+        "Black tip of mango",
+        "Mango malformation"
+      ],
+      "oh": [
+        "जेली सीड विकार",
+        "आंतरिक फल ऊतकक्षय",
+        "आम का ब्लैक टिप",
+        "आम का गुच्छा रोग"
+      ],
+      "a": 2,
+      "ee": "Black tip is caused by toxic brick-kiln gases (SO2, CO, ethylene, acetylene) combined with Boron deficiency; prevented by spraying 0.6%–1.0% Borax or NaOH.",
+      "eh": "आम का ब्लैक टिप ईंट भट्ठों के धुएँ (SO2, CO, एथिलीन) से होता है; इसकी रोकथाम हेतु 0.6–1.0% बोरेक्स का छिड़काव किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which mango hybrid developed by IARI New Delhi is a cross of 'Neelum × Dashehari' (reciprocal of Amrapali), known for high Vitamin A (β-carotene), large fruit size, and regular bearing?",
+      "qh": "IARI नई दिल्ली द्वारा 'नीलम × दशहरी' (आम्रपाली का व्युत्क्रम) से विकसित कौन सा आम संकर उच्च विटामिन A, बड़े फल और नियमित फलन के लिए प्रसिद्ध है?",
+      "oe": [
+        "Arka Anmol",
+        "Sindhu",
+        "Ratna",
+        "Mallika"
+      ],
+      "oh": [
+        "अर्का अनमोल",
+        "सिंधु",
+        "रत्ना",
+        "मल्लिका"
+      ],
+      "a": 3,
+      "ee": "Famous mango crosses: Amrapali = Dashehari × Neelum (DNA); Mallika = Neelum × Dashehari (NDM); Ratna = Neelum × Alphonso; Sindhu = Ratna × Alphonso (seedless).",
+      "eh": "आम्रपाली = दशहरी × नीलम, मल्लिका = नीलम × दशहरी (उच्च विटामिन A), रत्ना = नीलम × अल्फांसो तथा सिंधु = रत्ना × अल्फांसो (बीज-रहित)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The world's first seedless (stenospermocarpic) mango variety 'Sindhu', developed at RFRS Vengurla (Maharashtra), was bred from which parental cross?",
+      "qh": "RFRS वेंगुर्ला (महाराष्ट्र) द्वारा विकसित विश्व की प्रथम बीज-रहित आम किस्म 'सिंधु' किस पैतृक संकरण से प्राप्त हुई है?",
+      "oe": [
+        "Ratna × Alphonso",
+        "Neelum × Alphonso",
+        "Alphonso × Banganapalli",
+        "Dashehari × Neelum"
+      ],
+      "oh": [
+        "रत्ना × अल्फांसो",
+        "नीलम × अल्फांसो",
+        "अल्फांसो × बंगनपल्ली",
+        "दशहरी × नीलम"
+      ],
+      "a": 0,
+      "ee": "Sindhu (Ratna × Alphonso) has an ultra-thin papery stone (~6–7 g, <3% of fruit weight) and is free from spongy tissue.",
+      "eh": "सिंधु (रत्ना × अल्फांसो) में अत्यंत पतली कागजी गुठली (~6–7 ग्राम) होती है और यह स्पंजी ऊतक से मुक्त है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In tomato (Solanum lycopersicum), 'Blossom End Rot' (water-soaked leathery dark sunken patch at the blossom end) is a classic physiological disorder caused by:",
+      "qh": "टमाटर (Solanum lycopersicum) में फल के निचले सिरे पर गहरा धँसा चमड़े-जैसा धब्बा ('ब्लॉसम एंड रॉट') किस कारण होने वाला प्रमुख कायिकीय विकार है?",
+      "oe": [
+        "Potassium excess",
+        "Calcium deficiency",
+        "Boron toxicity",
+        "Nitrogen shortage"
+      ],
+      "oh": [
+        "पोटैशियम की अधिकता",
+        "कैल्शियम की कमी",
+        "बोरॉन की विषाक्तता",
+        "नाइट्रोजन की कमी"
+      ],
+      "a": 1,
+      "ee": "Blossom End Rot (BER) results from localized Calcium deficiency in developing fruit tips aggravated by irregular watering/moisture stress; controlled by 0.5% CaCl2 sprays and uniform irrigation.",
+      "eh": "ब्लॉसम एंड रॉट अनियमित सिंचाई व फल के सिरे तक कैल्शियम की कमी से होता है; 0.5% CaCl2 छिड़काव से इसे रोका जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In cauliflower (Brassica oleracea var. botrytis), 'Buttoning'—the premature formation of tiny unmarketable curds—is triggered primarily by:",
+      "qh": "फूलगोभी में समय से पहले अत्यंत छोटे व बाजार-अयोग्य कर्ड बनना ('बटनिंग') मुख्यतः किस कारण प्रेरित होता है?",
+      "oe": [
+        "High molybdenum soil availability",
+        "Excessive soil phosphorus levels",
+        "Nitrogen deficiency and over-aged seedlings",
+        "Late winter frost exposure"
+      ],
+      "oh": [
+        "मृदा में उच्च मोलिब्डेनम प्राप्यता",
+        "अत्यधिक मृदा फॉस्फोरस स्तर",
+        "नाइट्रोजन कमी व अधिक उम्र की पौध",
+        "पछेती शीतकालीन पाला पड़ना"
+      ],
+      "a": 2,
+      "ee": "Buttoning occurs due to transplanting over-aged seedlings (>6 weeks), nitrogen deficiency, or planting an early variety too late in cold weather.",
+      "eh": "अधिक उम्र की पौध की रोपाई, नाइट्रोजन की कमी या अगेती किस्म की पछेती बुवाई से फूलगोभी में बटनिंग (छोटे फूल) की समस्या आती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which physiological disorder of potato tubers causes dark greyish-black necrotic cavities in the centre of tubers during high-temperature storage (>30°C) due to oxygen deprivation?",
+      "qh": "उच्च तापमान (>30°C) पर भंडारण के दौरान ऑक्सीजन की कमी से आलू कंदों के केंद्र में गहरा काला ऊतकक्षय किस कायिकीय विकार के कारण होता है?",
+      "oe": [
+        "Chilling injury of potato",
+        "Hollow heart of potato",
+        "Greening of potato",
+        "Black heart of potato"
+      ],
+      "oh": [
+        "आलू की शीत क्षति",
+        "आलू का हॉलो हार्ट",
+        "आलू का हरापन",
+        "आलू का ब्लैक हार्ट"
+      ],
+      "a": 3,
+      "ee": "Black heart occurs due to poor ventilation/sub-oxidation at high storage temperatures (>30°C); Hollow heart results from rapid irregular growth/excess N; Greening produces toxic solanine in light.",
+      "eh": "खराब वायुसंचार व >30°C तापमान पर ऑक्सीजन की कमी से आलू में ब्लैक हार्ट होता है; प्रकाश में रखने से हरापन (सोलेनिन) आता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The bright red colour of ripe tomatoes is imparted by the carotenoid pigment 'Lycopene', whose synthesis is OPTIMAL at 21–24°C and is strongly INHIBITED above:",
+      "qh": "पके टमाटर का चमकीला लाल रंग 'लाइकोपीन' वर्णक से आता है, जिसका संश्लेषण 21–24°C पर आदर्श होता है और किस तापमान के ऊपर रुक जाता है?",
+      "oe": [
+        "30 degrees C",
+        "18 degrees C",
+        "24 degrees C",
+        "15 degrees C"
+      ],
+      "oh": [
+        "30 डिग्री सेल्सियस",
+        "18 डिग्री सेल्सियस",
+        "24 डिग्री सेल्सियस",
+        "15 डिग्री सेल्सियस"
+      ],
+      "a": 0,
+      "ee": "Lycopene biosynthesis shuts down above 30°C (turning summer tomatoes yellowish-orange due to remaining β-carotene).",
+      "eh": "30°C से अधिक तापमान पर लाइकोपीन का संश्लेषण रुक जाता है, जिससे गर्मी के टमाटर लाल के बजाय पीले-नारंगी रह जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which papaya variety developed at TNAU Coimbatore is a DIOECIOUS cultivar specifically bred for high papain yield (~15–20 g dry latex per fruit)?",
+      "qh": "TNAU कोयंबटूर द्वारा विकसित कौन सी एकलिंगाश्रयी (Dioecious) पपीता किस्म विशेष रूप से सर्वाधिक पपेन उत्पादन हेतु प्रसिद्ध है?",
+      "oe": [
+        "Coorg Honey Dew",
+        "CO-2",
+        "Pusa Delicious",
+        "Sunrise Solo"
+      ],
+      "oh": [
+        "कूर्ग हनी ड्यू",
+        "CO-2",
+        "पूसा डिलीशियस",
+        "सनराइज सोलो"
+      ],
+      "a": 1,
+      "ee": "CO-2 and CO-5 (TNAU) are top dioecious papain-yielding varieties (CO-5 yields ~1500 kg/ha papain); Coorg Honey Dew, Pusa Delicious, Pusa Majesty, Sunrise Solo are gynodioecious.",
+      "eh": "CO-2 व CO-5 (TNAU) प्रमुख पपेन उत्पादक एकलिंगाश्रयी किस्में हैं; कूर्ग हनी ड्यू व पूसा डिलीशियस गाइनोडायोसियस किस्में हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In onion (Allium cepa) cultivation, the pungent aroma and lachrymatory (tear-inducing) factor are caused by volatile sulphur compounds predominantly:",
+      "qh": "प्याज (Allium cepa) में तीखी गंध और आँखों में आँसू लाने वाला कारक मुख्यतः किस वाष्पशील सल्फर यौगिक के कारण होता है?",
+      "oe": [
+        "Capsaicin alkaloid",
+        "Diallyl disulphide",
+        "Allyl propyl disulphide",
+        "Piperine alkaloid"
+      ],
+      "oh": [
+        "कैप्सैसिन एल्कलॉइड",
+        "डाइएलिल डाइसल्फाइड",
+        "एलिल प्रोपिल डाइसल्फाइड",
+        "पाइपेरिन एल्कलॉइड"
+      ],
+      "a": 2,
+      "ee": "Onion pungency = Allyl propyl disulphide; Garlic pungency = Diallyl disulphide (allicin); Chilli pungency = Capsaicin; Red colour of chilli = Capsanthin.",
+      "eh": "प्याज में तीखापन एलिल प्रोपिल डाइसल्फाइड से, लहसुन में डाइएलिल डाइसल्फाइड से और मिर्च में कैप्सैसिन से होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which physiological disorder of citrus (especially mandarin and sweet orange) causes gum-like amber exudation from bark and twig dieback, linked to Copper deficiency?",
+      "qh": "नींबूवर्गीय फलों (संतरा व मौसंबी) का कौन सा कायिकीय विकार छाल से गोंद-जैसे स्राव और टहनियों के सूखने से जुड़ा है तथा ताँबे (Cu) की कमी से होता है?",
+      "oe": [
+        "Yellow leaf spot",
+        "Little leaf disorder",
+        "Granulation disorder",
+        "Exanthema disorder"
+      ],
+      "oh": [
+        "येलो लीफ स्पॉट",
+        "लिटिल लीफ विकार",
+        "ग्रैनुलेशन विकार",
+        "एक्सैंथेमा विकार"
+      ],
+      "a": 3,
+      "ee": "Citrus Exanthema (Dieback/Ammoniation) = Copper deficiency; Little leaf / Mottle leaf = Zinc deficiency; Yellow spot = Molybdenum deficiency.",
+      "eh": "ताँबे (Cu) की कमी से नींबू में एक्सैंथेमा/डाइबैक, जिंक से लिटिल लीफ (मॉटल लीफ) और मोलिब्डेनम से येलो स्पॉट होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In pomegranate (Punica granatum), which widely grown commercial variety from Maharashtra is prized for soft seeds, dark-red arils, and export dominance across India?",
+      "qh": "महाराष्ट्र से विकसित अनार (Punica granatum) की कौन सी व्यावसायिक किस्म मुलायम बीजों, गहरे लाल दानों और निर्यात वर्चस्व के लिए देश भर में प्रसिद्ध है?",
+      "oe": [
+        "Bhagwa",
+        "Ganesh",
+        "Mridula",
+        "Jyoti"
+      ],
+      "oh": [
+        "भगवा",
+        "गणेश",
+        "मृदुला",
+        "ज्योति"
+      ],
+      "a": 0,
+      "ee": "Bhagwa (Kesar/Sinduri) occupies >80% of India's commercial pomegranate area due to glossy saffron-red rind, deep red soft arils, and superior export shelf life.",
+      "eh": "भगवा (केसर/सिंदूरी) अपने चमकदार लाल रंग, मुलायम बीजों और लंबी भंडारण क्षमता के कारण भारत के >80% अनार क्षेत्र में उगाई जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In cold storage of tropical fruits like banana, mango, and papaya, storing below 12–13°C induces skin pitting, greyish browning, and failure to ripen, a disorder known as:",
+      "qh": "केला, आम और पपीता जैसे उष्णकटिबंधीय फलों को 12–13°C से कम तापमान पर भंडारित करने से छिलके का भूरा पड़ना व न पकना क्या कहलाता है?",
+      "oe": [
+        "Freezing burn",
+        "Chilling injury",
+        "Scald necrosis",
+        "Bitter pit"
+      ],
+      "oh": [
+        "हिमीकरण झुलसन",
+        "द्रुतशीतन क्षति",
+        "स्काल्ड ऊतकक्षय",
+        "बिटर पिट"
+      ],
+      "a": 1,
+      "ee": "Chilling injury occurs ABOVE freezing point (typically 0–13°C) in tropical/subtropical crops (banana <13°C, mango <12°C, tomato <10°C) due to membrane lipid phase transition.",
+      "eh": "द्रुतशीतन क्षति (Chilling injury) हिमांक से ऊपर (0–13°C) उष्णकटिबंधीय फलों में कोशिका झिल्ली क्षति के कारण होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which physiological disorder of apple fruits—marked by small sunken brown corky spots beneath the skin during storage—is caused by Calcium deficiency?",
+      "qh": "भंडारण के दौरान सेब की त्वचा के नीचे छोटे धँसे हुए भूरे कॉर्की धब्बों वाला कौन सा कायिकीय विकार कैल्शियम की कमी से होता है?",
+      "oe": [
+        "Internal cork",
+        "Water core",
+        "Bitter pit",
+        "Sun scald"
+      ],
+      "oh": [
+        "आंतरिक कॉर्क",
+        "वाटर कोर",
+        "बिटर पिट",
+        "सन स्काल्ड"
+      ],
+      "a": 2,
+      "ee": "Bitter pit of apple = Ca deficiency (controlled by CaCl2 dips/sprays); Internal cork of apple = Boron deficiency.",
+      "eh": "सेब का बिटर पिट कैल्शियम की कमी से तथा आंतरिक कॉर्क (Internal cork) बोरॉन की कमी से होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the preservation of fruits and vegetables by 'Blanching' prior to freezing, dehydration, or canning, short-duration immersion in boiling water or steam (2–5 min) is performed primarily to:",
+      "qh": "हिमीकरण, निर्जलीकरण या डिब्बाबंदी से पहले फल-सब्जियों की 'ब्लांचिंग' (2–5 मिनट उबलते पानी/भाप में डुबोना) मुख्यतः किस उद्देश्य से की जाती है?",
+      "oe": [
+        "Add artificial sweetness",
+        "Fully cook the tissue",
+        "Sterilize bacterial spores",
+        "Inactivate browning enzymes"
+      ],
+      "oh": [
+        "कृत्रिम मिठास बढ़ाने हेतु",
+        "ऊतक को पूर्णतः पकाने हेतु",
+        "जीवाणु बीजाणु नष्ट करने हेतु",
+        "ब्राउनिंग एंजाइम निष्क्रिय करने हेतु"
+      ],
+      "a": 3,
+      "ee": "Blanching inactivates peroxidase, catalase, and polyphenol oxidase (preventing off-flavours/browning), expels trapped tissue gases, and fixes bright green chlorophyll colour.",
+      "eh": "ब्लांचिंग से पॉलीफिनॉल ऑक्सीडेज़ व परऑक्सीडेज़ एंजाइम निष्क्रिय हो जाते हैं जिससे रंग व स्वाद सुरक्षित रहते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In canning of vegetables (low-acid foods with pH > 4.5 like peas, beans, okra), heat sterilization MUST be performed in a pressure retort at 115–121°C (10–15 psi) to destroy spores of:",
+      "qh": "मटर, सेम और भिंडी जैसी कम-अम्लीय सब्जियों (pH > 4.5) की डिब्बाबंदी में किसके बीजाणु नष्ट करने हेतु 115–121°C पर प्रेशर रिटॉर्ट निर्जमीकरण अनिवार्य है?",
+      "oe": [
+        "Clostridium botulinum",
+        "Saccharomyces cerevisiae",
+        "Acetobacter aceti",
+        "Lactobacillus plantarum"
+      ],
+      "oh": [
+        "क्लोस्ट्रीडियम बोटुलिनम",
+        "सैकेरोमाइसिस सेरेविसी",
+        "एसिटोबैक्टर एसीटी",
+        "लैक्टोबैसिलस प्लैंटेरम"
+      ],
+      "a": 0,
+      "ee": "Low-acid vegetables (pH >4.5) risk lethal botulinum toxin from anaerobic Clostridium botulinum spores, requiring 115–121°C pressure processing; acid fruits (pH <4.5) are processed at 100°C.",
+      "eh": "कम-अम्लीय सब्जियों (pH >4.5) में घातक क्लोस्ट्रीडियम बोटुलिनम बीजाणुओं को नष्ट करने हेतु 115–121°C पर दाब निर्जमीकरण आवश्यक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which physiological disorder of grapes—characterized by small seedless green berries mixed among normal berries in the same bunch—is caused by Boron deficiency and poor pollination?",
+      "qh": "अंगूर के एक ही गुच्छे में सामान्य दानों के साथ छोटे बीज-रहित हरे दानों का रह जाना किस कायिकीय विकार के रूप में जाना जाता है (बोरॉन कमी से)?",
+      "oe": [
+        "Pink berry formation",
+        "Hen and chicken disorder",
+        "Berry cracking disorder",
+        "Calyx end rot"
+      ],
+      "oh": [
+        "पिंक बेरी निर्माण",
+        "हेन एंड चिकन विकार",
+        "बेरी चटकना विकार",
+        "कैलिक्स एंड रॉट"
+      ],
+      "a": 1,
+      "ee": "Hen & Chicken (Millerandage) in grapes is caused by Boron deficiency; Pink berry in Thompson Seedless is a high-temperature anthocyanin/oxidative disorder.",
+      "eh": "अंगूर का हेन एंड चिकन विकार बोरॉन की कमी व असमान परागण से होता है, जिसमें गुच्छे में छोटे-बड़े दाने एक साथ दिखते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In brinjal (Solanum melongena), which variety developed by IARI New Delhi is a high-yielding extra-early long-purple cultivar widely grown across India?",
+      "qh": "IARI नई दिल्ली द्वारा विकसित बैंगन (Solanum melongena) की कौन सी अगेती, लंबी बैंगनी और उच्च उपज देने वाली किस्म पूरे भारत में लोकप्रिय है?",
+      "oe": [
+        "Pant Rituraj",
+        "Arka Nidhi",
+        "Pusa Purple Long",
+        "Punjab Barsati"
+      ],
+      "oh": [
+        "पंत ऋतुराज",
+        "अर्का निधि",
+        "पूसा पर्पल लॉन्ग",
+        "पंजाब बरसाती"
+      ],
+      "a": 2,
+      "ee": "Pusa Purple Long (IARI selection from Batia) is India's classic extra-early long-purple brinjal; Arka Nidhi & Arka Keshav (IIHR) are bacterial-wilt resistant.",
+      "eh": "पूसा पर्पल लॉन्ग (IARI) भारत की सर्वाधिक लोकप्रिय अगेती लंबी बैंगनी किस्म है; अर्का निधि जीवाणु उकठा प्रतिरोधी है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In okra (Abelmoschus esculentus), which landmark variety bred by Dr. Harbhajan Singh at IARI (1960) revolutionized Indian okra cultivation with resistance to Yellow Vein Mosaic Virus (YVMV)?",
+      "qh": "1960 में IARI के डॉ. हरभजन सिंह द्वारा विकसित भिंडी की किस ऐतिहासिक किस्म ने पीत शिरा मोज़ेक विषाणु (YVMV) प्रतिरोधकता से भारतीय भिंडी खेती में क्रांति लाई?",
+      "oe": [
+        "Kashi Pragati",
+        "Parbhani Kranti",
+        "Arka Anamika",
+        "Pusa Sawani"
+      ],
+      "oh": [
+        "काशी प्रगति",
+        "परभणी क्रांति",
+        "अर्का अनामिका",
+        "पूसा सावनी"
+      ],
+      "a": 3,
+      "ee": "Pusa Sawani (IARI, 1960) was the first YVMV-tolerant variety (later broke down); Parbhani Kranti (MAU, interspecific A. esculentus × A. manihot) and Arka Anamika (IIHR) brought durable YVMV resistance.",
+      "eh": "पूसा सावनी (डॉ. हरभजन सिंह, 1960) भारत की पहली YVMV-सहनशील भिंडी किस्म थी; बाद में परभणी क्रांति व अर्का अनामिका आईं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which physiological disorder of litchi (Litchi chinensis) causes severe vertical splitting of ripening fruits during hot dry winds (Loo) in May–June?",
+      "qh": "मई–जून में गर्म शुष्क हवाओं (लू) के दौरान पकते लीची फलों के फटने का गंभीर कायिकीय विकार मुख्यतः किसके संयोजन से होता है?",
+      "oe": [
+        "Moisture stress and Boron deficiency",
+        "Excessive cold winter frost",
+        "High nitrogen basal application",
+        "Zinc toxicity in alkaline soil"
+      ],
+      "oh": [
+        "नमी तनाव एवं बोरॉन की कमी",
+        "अत्यधिक शीतकालीन पाला",
+        "उच्च आधार नाइट्रोजन प्रयोग",
+        "क्षारीय मृदा में जिंक विषाक्तता"
+      ],
+      "a": 0,
+      "ee": "Litchi fruit cracking is triggered by high temperature (>38°C), low RH (<60%), erratic soil moisture, and Boron/Ca deficiency; mitigated by frequent light irrigation and 0.4% Borax spray.",
+      "eh": "लीची में फल फटना उच्च तापमान, कम आर्द्रता, अनियमित सिंचाई व बोरॉन कमी से होता है; 0.4% बोरेक्स व हल्की सिंचाई से यह रुकता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Controlled Atmosphere (CA) storage of apples to extend shelf life up to 8–10 months, the gas composition inside the sealed chamber is typically modified to:",
+      "qh": "सेब की भंडारण आयु 8–10 माह तक बढ़ाने हेतु नियंत्रित वातावरण (CA) भंडारण में बंद कक्ष के भीतर गैस संरचना सामान्यतः कैसी रखी जाती है?",
+      "oe": [
+        "High O2 and low CO2",
+        "Low O2 and high CO2",
+        "Pure O2 and zero N2",
+        "High ethylene and O2"
+      ],
+      "oh": [
+        "अधिक O2 एवं कम CO2",
+        "कम O2 एवं अधिक CO2",
+        "शुद्ध O2 एवं शून्य N2",
+        "उच्च एथिलीन एवं O2"
+      ],
+      "a": 1,
+      "ee": "CA storage typically uses 1–3% O2 and 2–5% CO2 (balance N2) at 0–2°C, dramatically suppressing respiration rate and ethylene action.",
+      "eh": "नियंत्रित वातावरण (CA) भंडारण में कम ऑक्सीजन (1–3%) और अधिक CO2 (2–5%) रखकर श्वसन दर व पकने की गति अत्यंत धीमी कर दी जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which edible vegetable crop is the richest natural source of Vitamin A (β-carotene) among common temperate/tropical root vegetables?",
+      "qh": "सामान्य शीतोष्ण एवं उष्णकटिबंधीय जड़ वाली सब्जियों में से कौन सी सब्जी विटामिन A (बीटा-कैरोटीन) का सर्वाधिक समृद्ध प्राकृतिक स्रोत है?",
+      "oe": [
+        "Turnip",
+        "Radish",
+        "Carrot",
+        "Beetroot"
+      ],
+      "oh": [
+        "शलजम",
+        "मूली",
+        "गाजर",
+        "चुकंदर"
+      ],
+      "a": 2,
+      "ee": "Orange-rooted carrots (Daucus carota) are exceptionally rich in β-carotene (~1890–3150 µg/100g); red/purple Asiatic carrots (e.g., Pusa Asita) are rich in anthocyanins.",
+      "eh": "गाजर (Daucus carota) जड़ वाली सब्जियों में बीटा-कैरोटीन (विटामिन A) का सर्वाधिक समृद्ध प्राकृतिक स्रोत है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which fruit crop grown in India holds the record for the HIGHEST natural Vitamin C (ascorbic acid) content among commonly cultivated orchard fruits (~600–700 mg/100g, next only to Barbados cherry)?",
+      "qh": "बारबाडोस चेरी के बाद भारत में सामान्यतः उगाए जाने वाले बागवानी फलों में सर्वाधिक प्राकृतिक विटामिन C (~600–700 मिग्रा/100 ग्राम) किस फल में पाया जाता है?",
+      "oe": [
+        "Papaya",
+        "Guava",
+        "Sweet orange",
+        "Aonla"
+      ],
+      "oh": [
+        "पपीता",
+        "अमरूद",
+        "मौसंबी",
+        "आँवला"
+      ],
+      "a": 3,
+      "ee": "Vitamin C ranking: Barbados cherry (~1000–4000 mg) > Aonla (~600–700 mg) > Guava (~250–300 mg) > Citrus (~50–60 mg/100g).",
+      "eh": "विटामिन C क्रम: बारबाडोस चेरी > आँवला (~600–700 मिग्रा) > अमरूद (~250–300 मिग्रा) > नींबूवर्गीय फल।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In potato (Solanum tuberosum), which processing-grade variety developed by ICAR-CPRI Shimla possesses >20% dry matter and low reducing sugars (<0.1%), making it ideal for French fries and chips?",
+      "qh": "ICAR-CPRI शिमला द्वारा विकसित किस प्रसंस्करण-ग्रेड आलू किस्म में >20% शुष्क पदार्थ और कम अपचायक शर्करा (<0.1%) होती है, जो चिप्स हेतु सर्वोत्तम है?",
+      "oe": [
+        "Kufri Chipsona-1",
+        "Kufri Chandramukhi",
+        "Kufri Sinduri",
+        "Kufri Jyoti"
+      ],
+      "oh": [
+        "कुफरी चिप्सोना-1",
+        "कुफरी चंद्रमुखी",
+        "कुफरी सिंदूरी",
+        "कुफरी ज्योति"
+      ],
+      "a": 0,
+      "ee": "Kufri Chipsona-1, Chipsona-3, and Kufri Frysona (CPRI) are specialized processing cultivars with high dry matter and low reducing sugars (preventing dark Maillard browning when fried).",
+      "eh": "कुफरी चिप्सोना-1 में उच्च शुष्क पदार्थ (>20%) व कम अपचायक शर्करा होने से तलने पर चिप्स काले नहीं पड़ते।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In banana ripening chambers, calcium carbide (CaC2) is strictly BANNED by FSSAI in India because it contains toxic arsenic/phosphorus traces; what is the legally approved safe ripening gas?",
+      "qh": "केला पकाने के कक्षों में विषाक्त आर्सेनिक/फॉस्फोरस के कारण भारत में कैल्शियम कार्बाइड (CaC2) प्रतिबंधित है; FSSAI द्वारा स्वीकृत सुरक्षित पकाने वाली गैस कौन सी है?",
+      "oe": [
+        "Acetylene gas (500 ppm)",
+        "Ethylene gas (100 ppm)",
+        "Carbon monoxide gas",
+        "Sulphur dioxide gas"
+      ],
+      "oh": [
+        "एसिटिलीन गैस (500 ppm)",
+        "एथिलीन गैस (100 ppm)",
+        "कार्बन मोनोऑक्साइड गैस",
+        "सल्फर डाइऑक्साइड गैस"
+      ],
+      "a": 1,
+      "ee": "FSSAI permits controlled ethylene gas (up to 100 ppm) or ethylene-releasing sachets/ethephon generators at 16–20°C and 85–90% RH for safe uniform banana ripening.",
+      "eh": "FSSAI ने सुरक्षित व एकसमान फल पकाने हेतु नियंत्रित एथिलीन गैस (100 ppm तक) को कानूनी रूप से स्वीकृति दी है।"
+    }
+  ]
+}

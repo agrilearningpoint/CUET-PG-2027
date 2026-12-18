@@ -1,0 +1,431 @@
+{
+  "slug": "day08_test1",
+  "title": "Day 8 · Test 8A: N15 Breeding Methods for Self-Pollinated Crops",
+  "day": 8,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N15",
+  "duration_seconds": 1200,
+  "contents_summary": "N15 Self-Pollinated Crop Breeding (Pureline, Mass, Pedigree, Bulk, SSD)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "According to Johannsen's Pureline Theory (1903) based on Princess French bean (Phaseolus vulgaris), selection within a single pureline is ineffective because:",
+      "qh": "प्रिंसेस फ्रेंच बीन (Phaseolus vulgaris) पर आधारित जोहान्सन के शुद्धवंश सिद्धांत (1903) के अनुसार, एक शुद्धवंश के भीतर चयन अप्रभावी होता है क्योंकि:",
+      "oe": [
+        "All variation within it is environmental",
+        "All alleles within it are codominant",
+        "Mutation rate within it is extremely high",
+        "Natural cross-pollination exceeds fifty percent"
+      ],
+      "oh": [
+        "इसके भीतर समस्त विविधता पर्यावरणीय होती है",
+        "इसके भीतर समस्त एलील सह-प्रभावी होते हैं",
+        "इसके भीतर उत्परिवर्तन दर अत्यधिक होती है",
+        "इसमें प्राकृतिक पर-परागण पचास प्रतिशत होता है"
+      ],
+      "a": 0,
+      "ee": "A pureline is the progeny of a single homozygous self-pollinated plant; all individuals share identical genotypes, so observed variation is purely environmental and non-heritable.",
+      "eh": "शुद्धवंश एक ही समयुग्मजी स्व-परागित पौधे की संतति है; सभी पौधों का जीनोटाइप समान होने से विविधता केवल पर्यावरणीय और अवंसानुगत होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Starting from a dihybrid F1 (AaBb) in a self-pollinated crop, what percentage of plants in the F3 generation will be completely homozygous at both independently assorting loci?",
+      "qh": "स्व-परागित फसल में द्विसंकर F1 (AaBb) से प्रारंभ करने पर, F3 पीढ़ी में कितने प्रतिशत पौधे दोनों स्वतंत्र जीन स्थलों पर पूर्णतः समयुग्मजी होंगे?",
+      "oe": [
+        "25.00 percent",
+        "56.25 percent",
+        "75.00 percent",
+        "87.50 percent"
+      ],
+      "oh": [
+        "25.00 प्रतिशत",
+        "56.25 प्रतिशत",
+        "75.00 प्रतिशत",
+        "87.50 प्रतिशत"
+      ],
+      "a": 1,
+      "ee": "Proportion of complete homozygotes in Fn = [(2^(n-1) - 1) / 2^(n-1)]^m. For n=3 (F3) and m=2 genes: (3/4)^2 = 9/16 = 56.25%.",
+      "eh": "Fn पीढ़ी में पूर्ण समयुग्मजी अनुपात = [(2^(n-1) - 1) / 2^(n-1)]^m। n=3 और m=2 के लिए: (3/4)^2 = 9/16 = 56.25%।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which of the following correctly differentiates a variety developed by Mass Selection from one developed by Pureline Selection in a self-pollinated crop?",
+      "qh": "स्व-परागित फसल में समूह चयन (Mass Selection) से विकसित किस्म और शुद्धवंश चयन (Pureline Selection) से विकसित किस्म में सही अंतर कौन सा है?",
+      "oe": [
+        "Pureline selection is heterogeneous with wider adaptation",
+        "Mass selection is homogeneous with narrow adaptation",
+        "Mass selection is heterogeneous with wider adaptation",
+        "Pureline selection requires no progeny testing"
+      ],
+      "oh": [
+        "शुद्धवंश चयन विषमांगी और व्यापक अनुकूलन वाला है",
+        "समूह चयन समांगी और संकीर्ण अनुकूलन वाला है",
+        "समूह चयन विषमांगी और व्यापक अनुकूलन वाला है",
+        "शुद्धवंश चयन में संतति परीक्षण नहीं होता"
+      ],
+      "a": 2,
+      "ee": "Mass-selected varieties consist of a mixture of several homozygous purelines, making them genetically heterogeneous with wider adaptability and buffered yield stability.",
+      "eh": "समूह चयन से बनी किस्म कई समयुग्मजी शुद्धवंशों का मिश्रण होती है, अतः यह आनुवंशिक रूप से विषमांगी और व्यापक अनुकूलन वाली होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the Pedigree method of breeding self-pollinated crops, individual plant selection is initiated in the F2 generation primarily because:",
+      "qh": "स्व-परागित फसलों की वंशावली विधि (Pedigree method) में एकल पादप चयन F2 पीढ़ी से क्यों प्रारंभ किया जाता है?",
+      "oe": [
+        "Recessive alleles remain hidden in F2",
+        "F2 plants are completely homozygous",
+        "Natural selection finishes by F2",
+        "F2 displays maximum genetic segregation"
+      ],
+      "oh": [
+        "F2 में अप्रभावी एलील छिपे रहते हैं",
+        "F2 के सभी पौधे पूर्ण समयुग्मजी होते हैं",
+        "F2 तक प्राकृतिक चयन पूर्ण हो जाता है",
+        "F2 में अधिकतम आनुवंशिक पृथक्करण दिखता है"
+      ],
+      "a": 3,
+      "ee": "F1 is genetically uniform (heterozygous), whereas F2 expresses maximum recombination and phenotypic variability, allowing effective single-plant selection for high-heritability traits.",
+      "eh": "F1 आनुवंशिक रूप से एकसमान होता है, जबकि F2 में अधिकतम पुनर्संयोजन और विविधता प्रकट होती है, जिससे एकल पादप चयन संभव होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The Bulk method of breeding (Nilsson-Ehle, 1908) is generally discouraged for breeding dwarf, high-yielding cereal cultivars because natural selection during F2–F5 tends to:",
+      "qh": "बल्क विधि (निल्सन-एहले, 1908) को बौनी, अधिक उपज वाली अनाज किस्मों के प्रजनन हेतु क्यों अनुपयुक्त माना जाता है, क्योंकि F2–F5 में प्राकृतिक चयन:",
+      "oe": [
+        "Favor tall competitive plants over dwarfs",
+        "Eliminate all homozygous segregants early",
+        "Prevent recombination across linked loci",
+        "Induce high rates of male sterility"
+      ],
+      "oh": [
+        "बौने पौधों की तुलना में लंबे पौधों को बढ़ावा देता है",
+        "सभी समयुग्मजी पौधों को प्रारंभ में ही नष्ट करता है",
+        "सहलग्न जीनों के बीच पुनर्संयोजन को रोकता है",
+        "नर बंध्यता की उच्च दर को प्रेरित करता है"
+      ],
+      "a": 0,
+      "ee": "In bulk populations grown under competitive field stands, tall vigorous plants shade out shorter, high-harvest-index dwarf segregants, shifting population frequency against dwarfs.",
+      "eh": "बल्क आबादी में लंबे और अधिक प्रतिस्पर्धी पौधे बौने पौधों को छाया में दबा देते हैं, जिससे प्राकृतिक चयन बौनी किस्मों के विरुद्ध कार्य करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which breeding method proposed by Goulden (1939) and modified by Brim (1966) advances one random seed per plant from F2 to F6 to rapidly achieve homozygosity while minimizing natural selection bias?",
+      "qh": "गोल्डन (1939) द्वारा प्रस्तावित और ब्रिम (1966) द्वारा संशोधित कौन सी विधि F2 से F6 तक प्रति पौधा एक यादृच्छिक बीज लेकर प्राकृतिक चयन पक्षपात को न्यूनतम करती है?",
+      "oe": [
+        "Pedigree selection method",
+        "Single Seed Descent method",
+        "Modified bulk method",
+        "Backcross breeding method"
+      ],
+      "oh": [
+        "वंशावली चयन विधि",
+        "एकल बीज वंशक्रम विधि",
+        "संशोधित बल्क विधि",
+        "प्रतीप संकरण विधि"
+      ],
+      "a": 1,
+      "ee": "Single Seed Descent (SSD) maintains equal representation of F2 lineages without field selection, enabling rapid generation advance in greenhouses and speed-breeding chambers.",
+      "eh": "एकल बीज वंशक्रम (SSD) विधि बिना क्षेत्र चयन के प्रत्येक F2 वंश का प्रतिनिधित्व बनाए रखती है और ग्रीनहाउस में तीव्र पीढ़ी उन्नयन संभव बनाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "A multiline variety (proposed by Jensen in oats and Borlaug in wheat, e.g., KSML-3) is best described as a mechanical mixture of:",
+      "qh": "मल्टीलाइन किस्म (जेंसन द्वारा जई और बोरलॉग द्वारा गेहूँ में प्रस्तावित, जैसे KSML-3) किसका यांत्रिक मिश्रण है?",
+      "oe": [
+        "F1 hybrids derived from distinct inbreds",
+        "Unrelated landraces with different maturity periods",
+        "Near-isogenic lines with different resistance genes",
+        "Autopolyploid clones with identical rust alleles"
+      ],
+      "oh": [
+        "विभिन्न अंतःप्रजातियों से बने F1 संकर",
+        "भिन्न परिपक्वता अवधि वाले असंबद्ध स्थानीय किस्में",
+        "भिन्न प्रतिरोधी जीनों वाले निकट-समजीनी वंश",
+        "समान रस्ट एलील वाले स्व-बहुगुणित क्लोन"
+      ],
+      "a": 2,
+      "ee": "Multiline varieties blend 6–10 phenotypically uniform near-isogenic lines (NILs) carrying different vertical resistance genes to buffer against new pathogen races.",
+      "eh": "मल्टीलाइन किस्में 6–10 समरूप निकट-समजीनी वंशों (NILs) का मिश्रण हैं जिनमें रोगजनक की विभिन्न प्रजातियों के विरुद्ध अलग-अलग प्रतिरोधी जीन होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which of the following correctly contrasts the genetic constitution of a Pureline with that of a Clone?",
+      "qh": "निम्नलिखित में से कौन सा कथन शुद्धवंश (Pureline) और क्लोन (Clone) की आनुवंशिक संरचना में सही अंतर दर्शाता है?",
+      "oe": [
+        "Both pureline and clone are heterogeneous",
+        "Pureline is heterozygous; clone is homozygous",
+        "Pureline is heterogeneous; clone is homozygous",
+        "Pureline is homozygous; clone is heterozygous"
+      ],
+      "oh": [
+        "शुद्धवंश और क्लोन दोनों विषमांगी होते हैं",
+        "शुद्धवंश विषमयुग्मजी; क्लोन समयुग्मजी होता है",
+        "शुद्धवंश विषमांगी; क्लोन समयुग्मजी होता है",
+        "शुद्धवंश समयुग्मजी; क्लोन विषमयुग्मजी होता है"
+      ],
+      "a": 3,
+      "ee": "Both purelines and clones are genetically homogeneous (uniform), but a pureline is homozygous (from selfing) whereas a clone is typically highly heterozygous (maintained vegetatively).",
+      "eh": "शुद्धवंश और क्लोन दोनों आनुवंशिक रूप से समांगी होते हैं, लेकिन शुद्धवंश समयुग्मजी होता है जबकि क्लोन प्रायः अत्यधिक विषमयुग्मजी होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Semi-dwarf wheat varieties 'Kalyan Sona' and 'Sonalika' developed in India from CIMMYT segregating material represent which type of plant introduction?",
+      "qh": "CIMMYT की पृथक्करण सामग्री से भारत में चयनित अर्ध-बौनी गेहूँ की किस्में 'कल्याण सोना' और 'सोनालिका' किस प्रकार के पादप पुरःस्थापन का उदाहरण हैं?",
+      "oe": [
+        "Secondary plant introduction",
+        "Primary plant introduction",
+        "Spontaneous somatic mutation",
+        "Interspecific amphidiploidization"
+      ],
+      "oh": [
+        "द्वितीयक पादप पुरःस्थापन",
+        "प्राथमिक पादप पुरःस्थापन",
+        "स्वतः कायिक उत्परिवर्तन",
+        "अंतर्जातीय एम्फीडिप्लॉइडीकरण"
+      ],
+      "a": 0,
+      "ee": "Primary introductions (Sonora 64, Lerma Rojo 64A, IR-8) are released directly without selection; secondary introductions (Kalyan Sona, Sonalika) undergo local selection or hybridization.",
+      "eh": "प्राथमिक पुरःस्थापन (सोनोरा 64, IR-8) सीधे जारी किए जाते हैं, जबकि द्वितीयक पुरःस्थापन (कल्याण सोना, सोनालिका) स्थानीय चयन या संकरण के बाद जारी होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In doubled haploid (DH) breeding of barley via the Hordeum bulbosum chromosome-elimination technique, complete homozygosity is achieved in:",
+      "qh": "जौ में हॉरडियम बल्बोसम (Hordeum bulbosum) गुणसूत्र-विलोपन तकनीक द्वारा द्विक अगुणित (DH) प्रजनन में पूर्ण समयुग्मजता कितने चरण में प्राप्त होती है?",
+      "oe": [
+        "Three selfing generations",
+        "One single generation",
+        "Five selfing generations",
+        "Six backcross generations"
+      ],
+      "oh": [
+        "तीन स्व-परागण पीढ़ियों में",
+        "केवल एक ही पीढ़ी में",
+        "पाँच स्व-परागण पीढ़ियों में",
+        "छह प्रतीप संकरण पीढ़ियों में"
+      ],
+      "a": 1,
+      "ee": "Doubling the chromosomes of haploid embryos (colchicine treatment) produces 100% homozygous doubled haploid lines in a single generation, saving 5–6 years.",
+      "eh": "अगुणित भ्रूणों के गुणसूत्रों को कोल्चिसिन से द्विगुणित करने पर एक ही पीढ़ी में 100% समयुग्मजी वंश प्राप्त हो जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "If a breeder aims to improve a low-heritability polygenic trait like grain yield in wheat, which modification of pedigree breeding is most effective?",
+      "qh": "यदि कोई प्रजनक गेहूँ में दाना उपज जैसे निम्न वंशागतित्व वाले बहुजीनी लक्षण को सुधारना चाहता है, तो वंशावली विधि का कौन सा संशोधन सर्वाधिक प्रभावी है?",
+      "oe": [
+        "F2 individual visual selection",
+        "Single-plant mass selection",
+        "F4–F5 replicated progeny testing",
+        "Removing all F2 segregants"
+      ],
+      "oh": [
+        "F2 में एकल पादप दृश्य चयन",
+        "F2 में एकल पादप समूह चयन",
+        "F4–F5 में पुनरावृत्त संतति परीक्षण",
+        "सभी F2 पौधों को बाहर निकालना"
+      ],
+      "a": 2,
+      "ee": "Visual single-plant selection in F2 fails for low-heritability quantitative traits due to environmental noise; replicated progeny-row trials in F4–F5 accurately separate genetic effects.",
+      "eh": "निम्न वंशागतित्व वाले मात्रात्मक लक्षणों के लिए F2 दृश्य चयन अप्रभावी होता है; F4–F5 में पुनरावृत्त संतति परीक्षण आनुवंशिक श्रेष्ठता की सटीक पहचान करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The nodal agency in India responsible for plant germplasm introduction, quarantine clearance of research material, and national gene bank conservation is:",
+      "qh": "भारत में पादप जननद्रव्य के पुरःस्थापन, अनुसंधान सामग्री के संगरोध (Quarantine) और राष्ट्रीय जीन बैंक संरक्षण हेतु नोडल संस्था कौन सी है?",
+      "oe": [
+        "ICAR-IARI, New Delhi",
+        "ICAR-NRRI, Cuttack",
+        "ICAR-IIWBR, Karnal",
+        "ICAR-NBPGR, New Delhi"
+      ],
+      "oh": [
+        "आईसीएआर-आईएआरआई, नई दिल्ली",
+        "आईसीएआर-एनआरआरआई, कटक",
+        "आईसीएआर-आईआईडब्ल्यूबीआर, करनाल",
+        "आईसीएआर-एनबीपीजीआर, नई दिल्ली"
+      ],
+      "a": 3,
+      "ee": "ICAR-NBPGR (National Bureau of Plant Genetic Resources, established 1976, New Delhi) manages plant germplasm exchange, quarantine, and ex-situ conservation.",
+      "eh": "ICAR-NBPGR (राष्ट्रीय पादप आनुवंशिक संसाधन ब्यूरो, 1976, नई दिल्ली) जननद्रव्य आयात-निर्यात, संगरोध और संरक्षण की नोडल संस्था है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "During hybridization in rice and sorghum, which emasculation technique is preferred over manual forceps removal due to tiny, delicate florets?",
+      "qh": "धान और ज्वार में संकरण के दौरान अत्यंत छोटे एवं कोमल पुष्पकों के कारण हाथ से विपुंसन के स्थान पर कौन सी विधि अपनाई जाती है?",
+      "oe": [
+        "Hot water treatment method",
+        "Mechanical blade excision",
+        "Complete petal clipping",
+        "Cold chilling treatment"
+      ],
+      "oh": [
+        "गर्म जल उपचार विधि",
+        "यांत्रिक ब्लेड कर्तन विधि",
+        "संपूर्ण दलपुंज कटाई विधि",
+        "शीत शीतलन उपचार विधि"
+      ],
+      "a": 0,
+      "ee": "Hot water treatment (42–48°C for 1–10 minutes) kills pollen grains without injuring the more heat-tolerant gynoecium in rice and sorghum.",
+      "eh": "गर्म जल उपचार (42–48°C, 1–10 मिनट) धान और ज्वार में अंडाशय को क्षति पहुँचाए बिना परागकणों को निष्क्रिय कर देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Harlan and Martini (1929) developed the 'Composite Cross' (evolutionary breeding) method in barley by:",
+      "qh": "हार्लन और मार्टिनी (1929) ने जौ में 'कम्पोजिट क्रॉस' (विकासवादी प्रजनन) विधि का विकास किस प्रकार किया?",
+      "oe": [
+        "Repeatedly backcrossing one donor line",
+        "Pooling F2 seeds of many crosses in bulk",
+        "Selecting single ears without pollination",
+        "Crossing only two homozygous purelines"
+      ],
+      "oh": [
+        "एक दाता वंश का बार-बार प्रतीप संकरण करके",
+        "अनेक संकरणों के F2 बीजों को बल्क में मिलाकर",
+        "बिना परागण के एकल बालियों का चयन करके",
+        "केवल दो समयुग्मजी शुद्धवंशों के संकरण से"
+      ],
+      "a": 1,
+      "ee": "Composite Cross pools F2 seeds from numerous diallel crosses and advances the bulk over many generations under natural selection to evolve locally adapted genotypes.",
+      "eh": "कम्पोजिट क्रॉस में अनेक संकरणों के F2 बीजों को मिलाकर कई पीढ़ियों तक प्राकृतिक चयन के अंतर्गत बल्क में उगाया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which of the following is NOT a recognized cause of genetic deterioration in a released pureline variety during commercial seed multiplication?",
+      "qh": "व्यावसायिक बीज गुणन के दौरान किसी जारी शुद्धवंश किस्म के आनुवंशिक ह्रास का निम्नलिखित में से कौन सा कारण नहीं है?",
+      "oe": [
+        "Mechanical seed admixture",
+        "Spontaneous gene mutation",
+        "Complete self-fertilization",
+        "Natural outcrossing events"
+      ],
+      "oh": [
+        "यांत्रिक बीज मिश्रण",
+        "स्वतः जीन उत्परिवर्तन",
+        "पूर्ण स्व-निषेचन प्रक्रिया",
+        "प्राकृतिक पर-परागण घटनाएँ"
+      ],
+      "a": 2,
+      "ee": "Pureline genetic purity deteriorates via mechanical mixtures, natural outcrossing, spontaneous mutations, and residual heterozygosity—whereas complete self-fertilization maintains homozygosity.",
+      "eh": "यांत्रिक मिश्रण, प्राकृतिक पर-परागण और स्वतः उत्परिवर्तन से शुद्धता घटती है, जबकि पूर्ण स्व-निषेचन समयुग्मजता को बनाए रखता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In the Bulk method, what is the primary genetic reason individual plant selection is typically postponed until the F6 generation?",
+      "qh": "बल्क विधि में एकल पादप चयन को सामान्यतः F6 पीढ़ी तक स्थगित करने का मुख्य आनुवंशिक कारण क्या है?",
+      "oe": [
+        "Mutation frequency drops to zero",
+        "Dominance variance reaches its maximum",
+        "Linkage disequilibrium completely disappears",
+        "Over 96 percent of loci reach homozygosity"
+      ],
+      "oh": [
+        "उत्परिवर्तन आवृत्ति शून्य हो जाती है",
+        "प्रभाविता प्रसरण अपने चरम पर पहुँच जाता है",
+        "सहलग्नता असंतुलन पूर्णतः समाप्त हो जाता है",
+        "96 प्रतिशत से अधिक जीन समयुग्मजी हो जाते हैं"
+      ],
+      "a": 3,
+      "ee": "By F6 (five selfing generations from F1), heterozygosity drops to (1/2)^5 = 3.125%, meaning 96.875% of loci are homozygous and selected plants breed true.",
+      "eh": "F6 तक विषमयुग्मजता घटकर 3.125% रह जाती है, अर्थात् 96.875% जीन स्थल समयुग्मजी हो जाते हैं और चयनित पौधे सत्य-प्रजनन करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Acclimatization of an introduced plant population to a new agro-climatic region proceeds fastest when the introduced species exhibits:",
+      "qh": "किसी नए कृषि-जलवायु क्षेत्र में पुरःस्थापित पादप आबादी का देशानुकूलन (Acclimatization) सबसे तीव्र तब होता है जब प्रजाति में हो:",
+      "oe": [
+        "High genetic variability and short duration",
+        "Complete homozygosity and perennial habit",
+        "Strict clonal propagation and long cycle",
+        "Zero mutation rate and narrow gene pool"
+      ],
+      "oh": [
+        "उच्च आनुवंशिक विविधता और अल्प जीवनचक्र",
+        "पूर्ण समयुग्मजता और बहुवर्षीय प्रकृति",
+        "सख्त कायिक प्रवर्धन और दीर्घ जीवनचक्र",
+        "शून्य उत्परिवर्तन और संकीर्ण जीन पूल"
+      ],
+      "a": 0,
+      "ee": "High genetic variability (common in cross-pollinated species) provides raw material for natural selection, while a short annual life cycle allows rapid generational turnover.",
+      "eh": "उच्च आनुवंशिक विविधता प्राकृतिक चयन हेतु कच्चा माल देती है और अल्प जीवनचक्र तीव्र पीढ़ी परिवर्तन द्वारा देशानुकूलन को तेज करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In Early Generation Testing (Immer, 1941), replicated yield trials are conducted on bulked F2 or F3 families of different crosses mainly to:",
+      "qh": "प्रारंभिक पीढ़ी परीक्षण (इमर, 1941) में विभिन्न संकरणों के F2 या F3 समूहों का पुनरावृत्त उपज परीक्षण मुख्यतः क्यों किया जाता है?",
+      "oe": [
+        "Release F2 bulks directly to farmers",
+        "Discard inferior crosses before heavy work",
+        "Measure cytoplasmic male sterility levels",
+        "Estimate polyploid chromosome stability"
+      ],
+      "oh": [
+        "F2 बल्क को सीधे किसानों हेतु जारी करने हेतु",
+        "अधिक श्रम से पूर्व निम्न संकरणों को हटाने हेतु",
+        "कोशिकाद्रव्यी नर बंध्यता मापने हेतु",
+        "बहुगुणित गुणसूत्र स्थिरता आँकने हेतु"
+      ],
+      "a": 1,
+      "ee": "Early generation testing identifies superior cross combinations in F2/F3 so breeders can discard poor crosses early and focus pedigree effort on promising populations.",
+      "eh": "प्रारंभिक पीढ़ी परीक्षण F2/F3 में ही श्रेष्ठ संकरणों की पहचान कर निम्न संकरणों को बाहर करने में सहायक होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which of the following is a major operational disadvantage of the Pedigree method compared to the Bulk and SSD methods?",
+      "qh": "बल्क और SSD विधियों की तुलना में वंशावली (Pedigree) विधि की प्रमुख व्यावहारिक सीमा क्या है?",
+      "oe": [
+        "Zero control over parental pedigree data",
+        "Inability to select for disease resistance",
+        "Heavy record-keeping and high labor cost",
+        "Requirement of ten years before selection"
+      ],
+      "oh": [
+        "जनक वंशावली आँकड़ों पर शून्य नियंत्रण",
+        "रोग प्रतिरोधकता हेतु चयन में असमर्थता",
+        "अत्यधिक अभिलेख संधारण और उच्च श्रम लागत",
+        "चयन से पूर्व दस वर्षों की आवश्यकता"
+      ],
+      "a": 2,
+      "ee": "Maintaining detailed family records and visually evaluating thousands of individual progenies each generation makes the pedigree method labor-intensive and limits the number of crosses handled.",
+      "eh": "प्रत्येक पीढ़ी में विस्तृत वंशावली अभिलेख रखने और हजारों संततियों के मूल्यांकन के कारण यह विधि अत्यधिक श्रमसाध्य और खर्चीली होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which statement accurately describes the key requirement for Mass Selection in a self-pollinated crop when purifying an existing commercial variety?",
+      "qh": "स्व-परागित फसल में किसी मौजूदा व्यावसायिक किस्म के शुद्धिकरण हेतु समूह चयन (Mass Selection) की प्रमुख आवश्यकता क्या है?",
+      "oe": [
+        "Treat seeds with colchicine before sowing",
+        "Self-pollinate one plant for six cycles",
+        "Cross with an unrelated wild relative",
+        "Rogue out off-types and bulk true plants"
+      ],
+      "oh": [
+        "बुवाई से पूर्व बीजों का कोल्चिसिन उपचार",
+        "एक पौधे का छह चक्र तक स्व-परागण करना",
+        "असंबद्ध जंगली प्रजाति से संकरण करना",
+        "विजातीय पौधों को हटाकर शुद्ध पौधे मिलाना"
+      ],
+      "a": 3,
+      "ee": "For variety purification (maintenance breeding), mass selection removes off-types and bulks phenotypically true-to-type plants without requiring separate progeny rows.",
+      "eh": "किस्म शुद्धिकरण हेतु समूह चयन में विजातीय (off-type) पौधों को निकालकर समान लक्षण वाले शुद्ध पौधों के बीजों को एक साथ मिलाया जाता है।"
+    }
+  ]
+}

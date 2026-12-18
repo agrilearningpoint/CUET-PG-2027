@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 17 · Test 17A: N33 Stress Physiology — Drought, Salinity, Heat & Cold | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 17 · Test 17A: N33 Stress Physiology — Drought, Salinity, Heat & Cold", "nA": 20, "nB": 0, "dur": 1200, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "During water-deficit and salinity stress, which amino acid accumulates rapidly in plant cytoplasm as a compatible osmolyte and membrane stabilizer?", "qh": "जल-अभाव और लवणता तनाव के दौरान कौन सा अमीनो अम्ल पादप कोशिकाद्रव्य में संगत परासरण-रक्षक और झिल्ली स्थायीकारक के रूप में तेजी से संचित होता है?", "oe": ["Proline", "Tyrosine", "Histidine", "Methionine"], "oh": ["प्रोलीन", "टायरोसीन", "हिस्टिडीन", "मेथियोनीन"], "a": 0, "ee": "Proline accumulates up to 100-fold under drought/salinity stress, lowering cellular osmotic potential, scavenging ROS, and stabilizing proteins and membranes.", "eh": "सूखा व लवणता तनाव में प्रोलीन का तीव्र संचय होता है जो परासरण समायोजन, ROS निष्क्रियण और झिल्ली सुरक्षा करता है।"}, {"s": "A", "qe": "Alongside proline, which quaternary ammonium compound acts as a major compatible osmoprotectant stabilizing PSII and RuBisCO under salt and drought stress in sugar beet and spinach?", "qh": "प्रोलीन के साथ कौन सा चतुर्थक अमोनियम यौगिक चुकंदर व पालक में लवण व सूखा तनाव के दौरान PSII व रुबिस्को को स्थिर रखने वाला प्रमुख परासरण-रक्षक है?", "oe": ["Indole acetate", "Glycine betaine", "Putrescine amine", "Salicylic acid"], "oh": ["इंडोल एसिटेट", "ग्लाइसीन बीटेन", "पुट्रेसिन एमीन", "सैलिसिलिक अम्ल"], "a": 1, "ee": "Glycine betaine (synthesized from choline in chloroplasts) protects Photosystem II oxygen-evolving complex and enzymes against salt and osmotic dehydration.", "eh": "ग्लाइसीन बीटेन क्लोरोप्लास्ट में कोलीन से बनता है और लवण व सूखा तनाव में PSII व एंजाइमों की रक्षा करता है।"}, {"s": "A", "qe": "Under progressive soil drying, root-sourced abscisic acid (ABA) triggers rapid stomatal closure by inducing efflux of which ions from guard cells?", "qh": "मृदा सूखने पर जड़ों से आया एब्सिसिक अम्ल (ABA) रक्षक कोशिकाओं से किन आयनों के बहिर्गमन को प्रेरित कर रंध्रों को शीघ्र बंद करता है?", "oe": ["Iron and manganese ions", "Calcium and magnesium ions", "Potassium and chloride ions", "Ammonium and phosphate ions"], "oh": ["लोहा एवं मैंगनीज आयन", "कैल्शियम एवं मैग्नीशियम आयन", "पोटैशियम एवं क्लोराइड आयन", "अमोनियम एवं फॉस्फेट आयन"], "a": 2, "ee": "ABA raises cytosolic Ca²⁺ in guard cells, opening anion (Cl⁻/malate) and outward K⁺ channels; solute efflux lowers turgor and closes the stomatal pore.", "eh": "ABA रक्षक कोशिकाओं में Ca²⁺ बढ़ाकर K⁺ व Cl⁻ आयनों का बहिर्गमन कराता है, जिससे स्फीति घटती है और रंध्र बंद हो जाते हैं।"}, {"s": "A", "qe": "In the cellular antioxidant defense network, which metalloenzyme catalyzes the first-line dismutation of toxic superoxide radicals (O₂•⁻) into hydrogen peroxide (H₂O₂) and O₂?", "qh": "कोशिकीय एंटीऑक्सीडेंट रक्षा तंत्र में कौन सा धातु-एंजाइम विषाक्त सुपरऑक्साइड मूलक (O₂•⁻) को हाइड्रोजन पेरोक्साइड (H₂O₂) व O₂ में बदलने का प्रथम चरण उत्प्रेरित करता है?", "oe": ["Catalase hydrolase (CAT)", "Ascorbate peroxidase (APX)", "Glutathione reductase (GR)", "Superoxide dismutase (SOD)"], "oh": ["कैटालेज हाइड्रोलेज (CAT)", "एस्कॉर्बेट पेरोक्सीडेज (APX)", "ग्लूटाथियोन रिडक्टेज (GR)", "सुपरऑक्साइड डिसम्यूटेज (SOD)"], "a": 3, "ee": "SOD is the first line of ROS defense (2O₂•⁻ + 2H⁺ -> H₂O₂ + O₂); subsequently CAT (in peroxisomes) and APX (in chloroplasts/cytosol) detoxify H₂O₂ to water.", "eh": "SOD प्रथम पंक्ति का ROS रक्षक एंजाइम है जो O₂•⁻ को H₂O₂ में बदलता है; फिर CAT और APX, H₂O₂ को जल में बदलते हैं।"}, {"s": "A", "qe": "Heat Shock Proteins (HSPs), synthesized rapidly when plants experience supra-optimal temperatures, protect cellular metabolism primarily by acting as:", "qh": "अति-उच्च तापमान पर पौधों में शीघ्र संश्लेषित होने वाले हीट शॉक प्रोटीन (HSPs) मुख्यतः किस रूप में कार्य कर कोशिकीय उपापचय की रक्षा करते हैं?", "oe": ["Molecular chaperones preventing aggregation", "Osmotic solutes lowering water potential", "Stomatal blockers reducing transpiration", "Ion pumps sequestering excess sodium"], "oh": ["प्रोटीन एकत्रीकरण रोकने वाले चैपरोन", "जल विभव घटाने वाले परासरण विलेय", "वाष्पोत्सर्जन रोकने वाले रंध्र अवरोधक", "अतिरिक्त सोडियम निकालने वाले आयन पंप"], "a": 0, "ee": "HSPs (such as HSP70, HSP90, and small HSPs) act as molecular chaperones that prevent irreversible denaturation and aggregation of heat-stressed proteins.", "eh": "HSPs आणविक चैपरोन के रूप में कार्य करते हैं और उच्च ताप पर प्रोटीनों के विकृतीकरण व एकत्रीकरण को रोकते हैं।"}, {"s": "A", "qe": "Physiologically, chilling injury differs fundamentally from freezing injury in that chilling injury occurs in tropical plants at temperatures:", "qh": "शारीरिक रूप से शीत क्षति (Chilling injury) हिम क्षति (Freezing injury) से इस प्रकार भिन्न है कि शीत क्षति उष्णकटिबंधीय पौधों में किस ताप पर होती है?", "oe": ["Strictly below −10°C with ice", "Above freezing point (0 to 15°C)", "Only during mid-summer heatwaves", "Between 25°C and 35°C under shade"], "oh": ["केवल −10°C से नीचे बर्फ बनने पर", "हिमांक से ऊपर (0 से 15°C)", "केवल ग्रीष्मकालीन लू के समय", "छाया में 25°C से 35°C के बीच"], "a": 1, "ee": "Chilling injury (0–15°C, no ice formation) damages tropical crops (banana, mango, rice, cucumber) via membrane lipid phase transition; freezing injury (<0°C) involves extracellular/intracellular ice formation.", "eh": "शीत क्षति 0–15°C (बिना बर्फ बने) पर झिल्ली लिपिड सख्त होने से होती है, जबकि हिम क्षति 0°C से नीचे बर्फ क्रिस्टल बनने से होती है।"}, {"s": "A", "qe": "Plant species that tolerate chilling stress without membrane leakage typically maintain a higher proportion of which membrane lipids?", "qh": "शीत तनाव को झिल्ली रिसाव के बिना सहन करने वाले पौधों की कोशिका झिल्लियों में सामान्यतः किन लिपिडों का अनुपात अधिक होता है?", "oe": ["Wax ester polymers", "Saturated fatty acids", "Unsaturated fatty acids", "Suberin cork layers"], "oh": ["मोम एस्टर बहुलक", "संतृप्त वसीय अम्ल", "असंतृप्त वसीय अम्ल", "सुबेरिन कॉर्क परत"], "a": 2, "ee": "Unsaturated fatty acids (with cis double bonds) have lower melting points, preserving membrane fluidity at low temperatures and preventing phase-transition leakage.", "eh": "असंतृप्त वसीय अम्लों का गलनांक कम होता है, जिससे कम तापमान पर भी कोशिका झिल्ली की तरलता बनी रहती है।"}, {"s": "A", "qe": "In salt-affected soils, halophytes differ from glycophytes primarily by their ability to:", "qh": "लवण-प्रभावित मृदाओं में लवणोद्भिद (Halophytes) सामान्य पादपों (Glycophytes) से मुख्यतः किस क्षमता के कारण भिन्न होते हैं?", "oe": ["Avoid all sodium ion uptake totally", "Grow strictly in acidic peat bogs", "Fix atmospheric nitrogen in leaves", "Complete life cycle at high salinity"], "oh": ["सोडियम अवशोषण को पूर्णतः रोकना", "केवल अम्लीय पीट दलदल में उगना", "पत्तियों में वायुमंडलीय नाइट्रोजन स्थिरीकरण", "उच्च लवणता में जीवन चक्र पूर्ण करना"], "a": 3, "ee": "Halophytes (e.g., Atriplex, Salicornia, mangroves) complete their life cycle at >=200 mM NaCl via vacuolar Na⁺ sequestration (NHX antiporters) and salt glands; most crops are glycophytes.", "eh": "लवणोद्भिद उच्च लवणता में रसधानी में Na⁺ संचय व लवण ग्रंथियों द्वारा जीवन चक्र पूर्ण करते हैं; अधिकांश फसलें ग्लाइकोफाइट हैं।"}, {"s": "A", "qe": "Short-duration pearl millet and moth bean varieties that complete flowering and grain filling before terminal drought sets in exemplify which drought-resistance mechanism?", "qh": "अल्प अवधि वाली बाजरा और मोठ की किस्में जो अंतिम सूखा पड़ने से पहले ही पुष्पन और दाना भराव पूर्ण कर लेती हैं, किस सूखा-प्रतिरोध तंत्र का उदाहरण हैं?", "oe": ["Drought escape", "Drought avoidance", "Drought tolerance", "Drought recovery"], "oh": ["सूखा पलायन (Escape)", "सूखा परिहार (Avoidance)", "सूखा सहिष्णुता (Tolerance)", "सूखा पुनर्प्राप्ति (Recovery)"], "a": 0, "ee": "Drought escape = rapid phenological completion before stress; avoidance = maintaining high tissue water potential (deep roots, wax, stomatal control); tolerance = surviving low water potential (osmotic adjustment).", "eh": "सूखा पलायन में फसल सूखा आने से पहले पक जाती है; परिहार में उच्च जल स्तर बनाए रखती है; सहिष्णुता में कम जल विभव सहती है।"}, {"s": "A", "qe": "Among major field crops, which pair is classified as HIGHLY SALT-TOLERANT (sustaining yield at soil ECe > 6–8 dS m⁻¹)?", "qh": "प्रमुख क्षेत्रीय फसलों में से कौन सा युग्म 'अत्यधिक लवण-सहिष्णु' (मृदा ECe > 6–8 dS m⁻¹ पर उपज सक्षम) वर्ग में आता है?", "oe": ["Chickpea and greengram", "Barley and sugar beet", "Pea and French bean", "Strawberry and onion"], "oh": ["चना और मूँग", "जौ और चुकंदर", "मटर और फ्रेंच बीन", "स्ट्रॉबेरी और प्याज"], "a": 1, "ee": "Barley (Hordeum vulgare), sugar beet, cotton, and date palm are highly salt-tolerant; pulses (chickpea, mung, bean) and onion/strawberry are salt-sensitive.", "eh": "जौ, चुकंदर, कपास और खजूर अत्यधिक लवण-सहिष्णु हैं, जबकि चना, मूँग, मटर, प्याज व स्ट्रॉबेरी लवण-संवेदनशील हैं।"}, {"s": "A", "qe": "In the Salt Overly Sensitive (SOS) signaling pathway, which plasma-membrane antiporter actively extrudes toxic Na⁺ ions out of the cytoplasm in exchange for H⁺?", "qh": "सॉल्ट ओवरली सेंसिटिव (SOS) संकेतन पथ में कौन सा प्लाज़्मा झिल्ली एंटीपोर्टर H⁺ के बदले विषाक्त Na⁺ आयनों को कोशिकाद्रव्य से बाहर निकालता है?", "oe": ["HKT1 potassium channel", "NHX1 tonoplast pump", "SOS1 Na⁺/H⁺ antiporter", "PIP2 aquaporin pore"], "oh": ["HKT1 पोटैशियम चैनल", "NHX1 टोनोप्लास्ट पंप", "SOS1 Na⁺/H⁺ एंटीपोर्टर", "PIP2 एक्वापोरिन छिद्र"], "a": 2, "ee": "SOS3 (Ca²⁺ sensor) activates SOS2 (kinase), which phosphorylates SOS1 (plasma membrane Na⁺/H⁺ antiporter) to efflux Na⁺; NHX1 sequesters Na⁺ into vacuoles.", "eh": "SOS1 प्लाज़्मा झिल्ली पर Na⁺/H⁺ एंटीपोर्टर है जो Na⁺ को बाहर निकालता है, जबकि NHX1, Na⁺ को रसधानी (Vacuole) में बंद करता है।"}, {"s": "A", "qe": "Under waterlogging (hypoxia/anoxia), rice and wetland plants survive root oxygen starvation by forming longitudinal air channels in the root cortex called:", "qh": "जलभराव (ऑक्सीजन अभाव) की स्थिति में धान और दलदली पौधे जड़ वल्कुट में कौन से अनुदैर्ध्य वायु-मार्ग बनाकर ऑक्सीजन की आपूर्ति करते हैं?", "oe": ["Chlorenchyma", "Collenchyma", "Sclerenchyma", "Aerenchyma"], "oh": ["हरितोतक", "स्थूलकोणोतक", "दृढ़ोतक", "वायुतक (एरेनकाइमा)"], "a": 3, "ee": "Ethylene-induced programmed cell death in root cortex forms lysigenous aerenchyma, conducting O2 from shoots to submerged roots.", "eh": "जलभराव में एथिलीन प्रेरित एरेनकाइमा (वायुतक) प्ररोह से डूबी हुई जड़ों तक ऑक्सीजन पहुँचाते हैं।"}, {"s": "A", "qe": "Reflectant-type antitranspirants such as Kaolin (5% spray) conserve soil moisture under dryland conditions primarily by:", "qh": "केओलिन (5% छिड़काव) जैसे परावर्तक वाष्पोत्सर्जन-रोधी शुष्क खेती में मृदा नमी का संरक्षण मुख्यतः किस प्रकार करते हैं?", "oe": ["Increasing leaf albedo and lowering temperature", "Forming an impermeable wax film on leaves", "Inducing direct stomatal guard-cell collapse", "Blocking xylem vessel water transport"], "oh": ["पत्ती का परावर्तन बढ़ाकर ताप घटाना", "पत्ती पर अपारगम्य मोम परत बनाना", "रक्षक कोशिकाओं को सीधे संकुचित करना", "जाइलम वाहिकाओं में जल परिवहन रोकना"], "a": 0, "ee": "Kaolin reflects incoming solar radiation (higher albedo), reducing leaf temperature and vapor pressure deficit without blocking CO2 entry as severely as film-forming sprays.", "eh": "केओलिन सौर विकिरण परावर्तित कर पत्ती का तापमान व वाष्पोत्सर्जन घटाता है, जिससे प्रकाश-संश्लेषण पर न्यूनतम प्रतिकूल प्रभाव पड़ता है।"}, {"s": "A", "qe": "Which compound is classified as a STOMATA-CLOSING (metabolic) antitranspirant rather than a film-forming or reflectant type?", "qh": "निम्नलिखित में से कौन सा यौगिक फिल्म-निर्माता या परावर्तक के बजाय 'रंध्र-बंद करने वाला' (उपापचयी) वाष्पोत्सर्जन-रोधी है?", "oe": ["Mobileaf silicone emulsion", "Phenyl mercuric acetate (PMA)", "Kaolin clay suspension", "Hexadecanol wax spray"], "oh": ["मोबिलीफ सिलिकॉन इमल्शन", "फेनिल मरक्यूरिक एसिटेट (PMA)", "केओलिन मृत्तिका निलंबन", "हेक्साडेकेनॉल मोम स्प्रे"], "a": 1, "ee": "PMA, ABA, and atrazine (low dose) are metabolic stomata-closing antitranspirants; Mobileaf/hexadecanol/silicone are film-forming; Kaolin is reflectant; Cycocel is a growth retardant.", "eh": "PMA, ABA व एट्राज़ीन रंध्र-बंद करने वाले; मोबिलीफ व हेक्साडेकेनॉल फिल्म-निर्माता; केओलिन परावर्तक वाष्पोत्सर्जन-रोधी हैं।"}, {"s": "A", "qe": "In the ascorbate-glutathione (Halliwell-Asada) cycle operating inside chloroplasts, H₂O₂ is detoxified directly by:", "qh": "क्लोरोप्लास्ट के भीतर चलने वाले एस्कॉर्बेट-ग्लूटाथियोन (हैलिवेल-असादा) चक्र में H₂O₂ का प्रत्यक्ष निराविषीकरण किसके द्वारा होता है?", "oe": ["Nitrate reductase (NR)", "Superoxide dismutase (SOD)", "Ascorbate peroxidase (APX)", "Pyruvate kinase (PK)"], "oh": ["नाइट्रेट रिडक्टेज (NR)", "सुपरऑक्साइड डिसम्यूटेज (SOD)", "एस्कॉर्बेट पेरोक्सीडेज (APX)", "पाइरुवेट काइनेज (PK)"], "a": 2, "ee": "APX reduces H₂O₂ to H₂O using ascorbate as electron donor; monodehydroascorbate reductase, dehydroascorbate reductase, and glutathione reductase regenerate ascorbate using NADPH.", "eh": "APX एस्कॉर्बेट का उपयोग कर H₂O₂ को जल में बदलता है; अन्य एंजाइम NADPH की मदद से एस्कॉर्बेट को पुनः निर्मित करते हैं।"}, {"s": "A", "qe": "A key physiological trait used by wheat breeders to screen for heat and drought tolerance in the field is Canopy Temperature Depression (CTD), where a COOLER canopy indicates:", "qh": "गेहूँ प्रजनकों द्वारा ताप व सूखा सहिष्णुता जाँच हेतु प्रयुक्त कैनेपी तापमान अवनमन (CTD) में ठंडी कैनेपी मुख्यतः किसका संकेत देती है?", "oe": ["High leaf wax thickness blocking gas flow", "Complete stomatal closure and wilting", "Severe chlorophyll bleaching and necrosis", "Active transpirational cooling and deep roots"], "oh": ["गैस विनिमय रोकने वाली मोटी मोम परत", "पूर्ण रंध्र बंद होना एवं म्लानि", "गंभीर क्लोरोफिल विरंजन एवं ऊतकक्षय", "सक्रिय वाष्पोत्सर्जन शीतलन एवं गहरी जड़ें"], "a": 3, "ee": "Higher positive CTD (Air temp − Canopy temp) reflects sustained water uptake by deep roots and open stomata providing evaporative cooling, correlating strongly with grain yield under heat.", "eh": "उच्च CTD (ठंडी कैनेपी) गहरी जड़ों द्वारा निरंतर जल अवशोषण और सक्रिय वाष्पोत्सर्जन शीतलन को दर्शाती है, जो उच्च उपज से जुड़ा है।"}, {"s": "A", "qe": "During acute freezing stress (<0°C), lethal cellular dehydration happens primarily when ice crystals form first in the:", "qh": "तीव्र हिम तनाव (<0°C) के दौरान घातक कोशिकीय निर्जलीकरण मुख्यतः तब होता है जब बर्फ के क्रिस्टल पहले कहाँ बनते हैं?", "oe": ["Extracellular apoplastic space", "Central vacuolar sap", "Chloroplast stroma matrix", "Mitochondrial cristae lumen"], "oh": ["बाह्यकोशिकीय एपोप्लास्ट क्षेत्र", "केंद्रीय रसधानी रस", "क्लोरोप्लास्ट स्ट्रोमा मैट्रिक्स", "माइटोकॉन्ड्रियल क्रिस्टी गुहा"], "a": 0, "ee": "Because apoplastic sap has lower solute concentration, extracellular ice forms first, creating a steep vapor pressure gradient that pulls water out of cells, causing freeze-induced dehydration.", "eh": "एपोप्लास्ट में विलेय कम होने से बर्फ पहले बाह्यकोशिकीय स्थान में बनती है, जो कोशिका से जल खींचकर निर्जलीकरण उत्पन्न करती है।"}, {"s": "A", "qe": "Which class of hydrophilic, intrinsically disordered proteins accumulates heavily during late embryogenesis and severe drought to protect membranes from desiccation?", "qh": "कौन से जल-स्नेही प्रोटीन भ्रूणजनन के अंतिम चरण और गंभीर सूखे के दौरान झिल्लियों को निर्जलीकरण से बचाने हेतु प्रचुर मात्रा में संचित होते हैं?", "oe": ["Histone core proteins", "LEA proteins (Dehydrins)", "Tubulin dimer proteins", "Rubisco small subunits"], "oh": ["हिस्टोन कोर प्रोटीन", "LEA प्रोटीन (डिहाइड्रिन्स)", "ट्यूबुलिन डाइमर प्रोटीन", "रुबिस्को लघु उप-इकाइयाँ"], "a": 1, "ee": "Late Embryogenesis Abundant (LEA) proteins—especially Group 2 dehydrins—bind water, stabilize membranes/proteins, and prevent collapse during extreme desiccation.", "eh": "LEA प्रोटीन (विशेषकर डिहाइड्रिन्स) अत्यधिक सूखे व बीज परिपक्वता में झिल्लियों व एंजाइमों को निर्जलीकरण से बचाते हैं।"}, {"s": "A", "qe": "Under salinity stress, excess Na⁺ disrupts plant metabolism primarily by competing with and inhibiting the uptake and enzymatic function of:", "qh": "लवणता तनाव के दौरान अतिरिक्त Na⁺ मुख्यतः किस पोषक आयन के अवशोषण और एंजाइमी कार्यों में प्रतिस्पर्धा कर पादप उपापचय को बाधित करता है?", "oe": ["Boron (B)", "Molybdenum (Mo)", "Potassium (K⁺)", "Cobalt (Co)"], "oh": ["बोरॉन (B)", "मोलिब्डेनम (Mo)", "पोटैशियम (K⁺)", "कोबाल्ट (Co)"], "a": 2, "ee": "Na⁺ has a similar hydrated ionic radius to K⁺, disrupting cytosolic K⁺/Na⁺ homeostasis and inhibiting K⁺-dependent enzymes like pyruvate kinase and protein synthesis.", "eh": "Na⁺ की जलयोजित त्रिज्या K⁺ के समान होने से यह K⁺ का स्थान ले लेता है और K⁺-निर्भर एंजाइमों व प्रोटीन संश्लेषण को बाधित करता है।"}, {"s": "A", "qe": "Relative Water Content (RWC) of a leaf—a standard physiological index of plant water status—is computed using fresh weight (FW), turgid weight (TW), and dry weight (DW) as:", "qh": "पत्ती की सापेक्ष जल मात्रा (RWC) की गणना ताजे भार (FW), स्फीत भार (TW) और शुष्क भार (DW) से किस सूत्र द्वारा की जाती है?", "oe": ["[(TW − FW) / (TW − DW)] × 100", "[(TW − DW) / (FW − DW)] × 100", "[(FW − TW) / (FW − DW)] × 100", "[(FW − DW) / (TW − DW)] × 100"], "oh": ["[(TW − FW) / (TW − DW)] × 100", "[(TW − DW) / (FW − DW)] × 100", "[(FW − TW) / (FW − DW)] × 100", "[(FW − DW) / (TW − DW)] × 100"], "a": 3, "ee": "RWC (%) = [(FW − DW) / (TW − DW)] × 100; values of 85–95% indicate well-watered leaves, while <60–70% signals severe drought stress.", "eh": "RWC (%) = [(FW − DW) / (TW − DW)] × 100; 85–95% सामान्य जल स्थिति और 60–70% से कम गंभीर सूखा तनाव दर्शाता है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

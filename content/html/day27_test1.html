@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 27 · Test 27A: N53 Mycology (Classification, Reproduction & Nomenclature) | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 27 · Test 27A: N53 Mycology (Classification, Reproduction & Nomenclature)", "nA": 20, "nB": 0, "dur": 1200, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "Oomycetes (such as Phytophthora infestans, Pythium, and downy mildews) are now placed in Kingdom Stramenopila (Chromista) rather than True Fungi primarily because their cell walls are composed of:", "qh": "ऊमाइसीट्स (जैसे Phytophthora infestans, Pythium और मृदुरोमिल आसिता) को अब सत्य कवक (True Fungi) के बजाय जगत स्ट्रैमेनोपिला में रखा जाता है क्योंकि इनकी कोशिका भित्ति मुख्यतः किससे बनी होती है?", "oe": ["Cellulose and glucans", "Chitin and glucans", "Peptidoglycan layers", "Silica and pectin"], "oh": ["सेल्युलोज़ और ग्लूकैन", "काइटिन और ग्लूकैन", "पेप्टिडोग्लाइकन परतें", "सिलिका और पेक्टिन"], "a": 0, "ee": "Oomycetes have cellulose + β-glucan cell walls (no chitin), diploid vegetative hyphae, and biflagellate zoospores (one tinsel, one whiplash), distinguishing them from True Fungi (chitin cell walls).", "eh": "ऊमाइसीट्स की कोशिका भित्ति सेल्युलोज़ व ग्लूकैन से बनी होती है (काइटिन अनुपस्थित), कवकजाल द्विगुणित होता है और जूस्पोर द्विकशाभिक होते हैं।"}, {"s": "A", "qe": "Which fungal phylum—exemplified by Synchytrium endobioticum (potato wart pathogen)—is the ONLY group of true fungi that produces motile zoospores bearing a single posterior whiplash flagellum?", "qh": "कौन सा कवक संघ—जिसका प्रमुख उदाहरण आलू का वार्ट रोगजनक Synchytrium endobioticum है—सत्य कवकों का एकमात्र समूह है जो एकल पश्च व्हिपलैश कशाभिका वाले चलबीजाणु (Zoospores) बनाता है?", "oe": ["Zygomycota", "Chytridiomycota", "Ascomycota", "Basidiomycota"], "oh": ["जाइगोमाइकोटा", "काइट्रिडियोमाइकोटा", "एस्कोमाइकोटा", "बेसिडियोमाइकोटा"], "a": 1, "ee": "Chytridiomycota (chytrids like Synchytrium endobioticum and Olpidium) are true fungi (chitin walls) uniquely retaining a single posterior whiplash flagellum on zoospores.", "eh": "काइट्रिडियोमाइकोटा (जैसे Synchytrium endobioticum) सत्य कवकों का एकमात्र समूह है जिनमें एकल पश्च व्हिपलैश कशाभिका वाले जूस्पोर बनते हैं।"}, {"s": "A", "qe": "Zygomycetes (such as Rhizopus stolonifer causing soft rot of fruits and Mucor) are morphologically characterized by coenocytic (aseptate) mycelium, non-motile sporangiospores, and thick-walled sexual resting spores called:", "qh": "जाइगोमाइसीट्स (जैसे फलों में मृदु विगलन करने वाला Rhizopus stolonifer और Mucor) में पटहीन कवकजाल, अचल बीजाणुधानीबीजाणु और मोटी भित्ति वाले कौन से लैंगिक सुप्त बीजाणु बनते हैं?", "oe": ["Oospores", "Ascospores", "Zygospores", "Basidiospores"], "oh": ["ऊस्पोर (Oospores)", "एस्कोस्पोर (Ascospores)", "जाइगोस्पोर (Zygospores)", "बेसिडियोस्पोर (Basidiospores)"], "a": 2, "ee": "Zygomycetes form thick-walled Zygospores by gametangial copulation; Oomycetes form Oospores; Ascomycetes form endogenous Ascospores; Basidiomycetes form exogenous Basidiospores.", "eh": "जाइगोमाइसीट्स में जाइगोस्पोर, ऊमाइसीट्स में ऊस्पोर, एस्कोमाइसीट्स में अंतर्जात एस्कोस्पोर तथा बेसिडियोमाइसीट्स में बहिर्जात बेसिडियोस्पोर बनते हैं।"}, {"s": "A", "qe": "In Ascomycetes (Sac Fungi), a completely closed, globose fruiting body (ascocarp) lacking any natural opening (ostiole) and characteristic of powdery mildew fungi (Erysiphe, Podosphaera) is termed:", "qh": "एस्कोमाइसीट्स (थैली कवक) में पूर्णतः बंद गोलाकार फलनकाय (एस्कोकार्प), जिसमें कोई प्राकृतिक छिद्र (ऑस्टियोल) नहीं होता और जो चूर्णिल आसिता कवकों का लक्षण है, क्या कहलाता है?", "oe": ["Perithecium", "Pseudothecium", "Apothecium", "Cleistothecium"], "oh": ["पेरिथीसियम", "स्यूडोथीसियम", "एपोथीसियम", "क्लाइस्टोथीसियम"], "a": 3, "ee": "Ascocarp types: Cleistothecium (now Chasmothecium in powdery mildews) = completely closed; Perithecium = flask-shaped with ostiole (Claviceps, Neurospora); Apothecium = open cup/saucer-shaped (Sclerotinia).", "eh": "क्लाइस्टोथीसियम पूर्णतः बंद फलनकाय है; पेरिथीसियम छिद्रयुक्त फ्लास्क-आकार का और एपोथीसियम खुले प्याले के आकार का होता है।"}, {"s": "A", "qe": "Which specialized hyphal structure is formed exclusively by many Basidiomycetes (e.g., rusts, smuts, mushrooms) during cell division to ensure faithful distribution of both genetically distinct nuclei in dikaryotic (n + n) cells?", "qh": "अनेक बेसिडियोमाइसीट्स (रस्ट, स्मट, मशरूम) में कोशिका विभाजन के दौरान द्विकेंद्रकी (n + n) अवस्था को बनाए रखने हेतु दोनों भिन्न केंद्रकों के समान वितरण के लिए कौन सी विशेष कवकतंतु संरचना बनती है?", "oe": ["Clamp connection", "Crozier hook", "Appressorium", "Haustorium"], "oh": ["क्लैम्प कनेक्शन", "क्रोज़ियर हुक", "एप्रेसोरियम", "हॉस्टोरियम"], "a": 0, "ee": "Clamp connections maintain the dikaryotic (n + n) phase in Basidiomycetes; Crozier (hook) formation serves an analogous role during ascus development in Ascomycetes.", "eh": "बेसिडियोमाइसीट्स में क्लैम्प कनेक्शन द्विकेंद्रकी अवस्था बनाए रखता है, जबकि एस्कोमाइसीट्स में एस्कस निर्माण के दौरान क्रोज़ियर हुक बनता है।"}, {"s": "A", "qe": "Deuteromycetes (Fungi Imperfecti, e.g., Alternaria, Colletotrichum, Fusarium, Bipolaris) are artificial form-taxa grouped together strictly because their:", "qh": "ड्यूटेरोमाइसीट्स (अपूर्ण कवक, जैसे Alternaria, Colletotrichum, Fusarium) को एक कृत्रिम समूह में किस एक मुख्य कारण से रखा जाता है?", "oe": ["Asexual conidia are never formed", "Sexual stage is absent or unknown", "Cell walls lack fungal chitin", "Mycelium is strictly aseptate"], "oh": ["अलैंगिक कोनिडिया कभी नहीं बनते", "लैंगिक अवस्था अनुपस्थित या अज्ञात है", "कोशिका भित्ति में काइटिन नहीं होता", "कवकजाल सदैव पटहीन होता है"], "a": 1, "ee": "Deuteromycetes reproduce predominantly by asexual conidia (anamorphs) because their sexual/perfect (teleomorph) stage is either unknown or absent; most belong phylogenetically to Ascomycota.", "eh": "ड्यूटेरोमाइसीट्स में लैंगिक (टेलीओमोर्फ) अवस्था अज्ञात या अनुपस्थित होती है और ये मुख्यतः अलैंगिक कोनिडिया द्वारा प्रजनन करते हैं।"}, {"s": "A", "qe": "The phenomenon of 'Heterothallism'—where sexual reproduction requires fusion between two genetically compatible, morphologically identical mating types (+ and − strains)—was first discovered in 1904 in Mucorales by:", "qh": "'विषमजालिकता' (Heterothallism)—जिसमें लैंगिक प्रजनन हेतु दो आनुवंशिक रूप से संगत (+ तथा −) प्रभेदों का संलयन आवश्यक है—की खोज 1904 में म्यूकोरेल्स में सर्वप्रथम किसने की थी?", "oe": ["Anton de Bary", "G. Pontecorvo", "A.F. Blakeslee", "E.J. Butler"], "oh": ["एंटोन डी बैरी", "जी. पोंटेकोर्वो", "ए.एफ. ब्लेक्सली", "ई.जे. बटलर"], "a": 2, "ee": "A.F. Blakeslee (1904) discovered heterothallism in Mucorales; Pontecorvo & Roper (1952) discovered the parasexual cycle in Aspergillus nidulans; Anton de Bary is the Father of Modern Plant Pathology.", "eh": "ए.एफ. ब्लेक्सली (1904) ने म्यूकोरेल्स में हेटेरोथैलिज्म खोजा; पोंटेकोर्वो व रोपर (1952) ने एस्परजिलस में पैरासेक्सुअल चक्र खोजा।"}, {"s": "A", "qe": "The Parasexual Cycle—enabling genetic recombination in imperfect fungi without meiosis via heterokaryosis, mitotic crossing-over, and haploidization—was discovered in Aspergillus nidulans (1952) by:", "qh": "पैरासेक्सुअल चक्र—जो अपूर्ण कवकों में अर्धसूत्री विभाजन के बिना हेटेरोकैरियोसिस, समसूत्री क्रॉसिंग-ओवर व अगुणीकरण द्वारा आनुवंशिक पुनर्संयोजन करता है—1952 में Aspergillus nidulans में किसने खोजा?", "oe": ["Stakman and Harrar", "Blakeslee and Craigie", "Flor and Vanderplank", "Pontecorvo and Roper"], "oh": ["स्टैकमैन और हैरार", "ब्लेक्सली और क्रेगी", "फ्लोर और वेंडरप्लैंक", "पोंटेकोर्वो और रोपर"], "a": 3, "ee": "Guido Pontecorvo and J.A. Roper (1952) discovered the parasexual cycle in Aspergillus nidulans, explaining how asexual fungi (e.g., Fusarium, Magnaporthe) generate new virulent races.", "eh": "पोंटेकोर्वो और रोपर (1952) ने एस्परजिलस निडुलेंस में पैरासेक्सुअल चक्र की खोज की, जिससे अलैंगिक कवकों में नई रोगजनक प्रजातियाँ बनती हैं।"}, {"s": "A", "qe": "In fungal nomenclature under the International Code of Nomenclature (Melbourne Code, 2011: 'One Fungus = One Name'), the sexual reproductive morph and asexual reproductive morph of a pleomorphic fungus are respectively termed:", "qh": "कवक नामकरण शब्दावली में किसी बहुरूपी कवक की लैंगिक जनन अवस्था और अलैंगिक जनन अवस्था को क्रमशः क्या कहा जाता है?", "oe": ["Teleomorph and Anamorph", "Anamorph and Teleomorph", "Holomorph and Synanamorph", "Synanamorph and Holomorph"], "oh": ["टेलीओमोर्फ और एनामोर्फ", "एनामोर्फ और टेलीओमोर्फ", "होलोमोर्फ और सिनैनामोर्फ", "सिनैनामोर्फ और होलोमोर्फ"], "a": 0, "ee": "Teleomorph = sexual state; Anamorph = asexual state; Holomorph = the whole fungus in all its morphs. Since 2013 (Melbourne Code), dual naming was abolished in favor of 'One Fungus, One Name'.", "eh": "टेलीओमोर्फ लैंगिक अवस्था, एनामोर्फ अलैंगिक अवस्था तथा होलोमोर्फ संपूर्ण कवक को दर्शाता है।"}, {"s": "A", "qe": "In typical Ascomycetes, how many endogenous haploid ascospores are characteristically produced inside each sac-like ascus following meiosis and one post-meiotic mitotic division?", "qh": "प्रारूपिक एस्कोमाइसीट्स में अर्धसूत्री विभाजन और एक पश्च-अर्धसूत्री समसूत्री विभाजन के बाद प्रत्येक थैलीनुमा एस्कस के भीतर सामान्यतः कितने अंतर्जात अगुणित एस्कोस्पोर बनते हैं?", "oe": ["4 ascospores", "8 ascospores", "16 ascospores", "2 ascospores"], "oh": ["4 एस्कोस्पोर", "8 एस्कोस्पोर", "16 एस्कोस्पोर", "2 एस्कोस्पोर"], "a": 1, "ee": "In Ascomycetes, karyogamy -> meiosis (4 haploid nuclei) -> 1 mitosis -> 8 endogenous ascospores per ascus. In Basidiomycetes, meiosis yields 4 exogenous basidiospores on sterigmata.", "eh": "एस्कोमाइसीट्स में एक एस्कस के भीतर सामान्यतः 8 अंतर्जात एस्कोस्पोर बनते हैं, जबकि बेसिडियोमाइसीट्स में बेसिडियम के बाहर 4 बहिर्जात बेसिडियोस्पोर बनते हैं।"}, {"s": "A", "qe": "Which specialized asexual fruiting body—a saucer-shaped cushion of short conidiophores erupting beneath the host cuticle or epidermis, often bearing dark spine-like setae—is diagnostic of anthracnose fungi (Colletotrichum spp.)?", "qh": "एंथ्रेक्नोज़ कवकों (Colletotrichum spp.) की पहचान करने वाला कौन सा तश्तरीनुमा अलैंगिक फलनकाय पोषी की उपत्वचा के नीचे फूटकर बाहर आता है और अक्सर गहरे कांटेनुमा सीटी (Setae) धारण करता है?", "oe": ["Pycnidium", "Sporodochium", "Acervulus", "Synnema"], "oh": ["पिक्नीडियम", "स्पोरोडोकियम", "एसर्वुलस", "सिनेमा"], "a": 2, "ee": "Acervulus = open saucer-shaped sub-cuticular/sub-epidermal conidiomata (Colletotrichum, Pestalotia); Pycnidium = flask-shaped with ostiole (Phoma, Septoria, Macrophomina); Sporodochium = cushion-like (Fusarium).", "eh": "एसर्वुलस (Colletotrichum) उपत्वचा के नीचे बनने वाला तश्तरीनुमा फलनकाय है; पिक्नीडियम फ्लास्क-आकार का और स्पोरोडोकियम गद्दीनुमा होता है।"}, {"s": "A", "qe": "In Puccinia graminis tritici (macrocyclic heteroecious stem rust of wheat), which spore stage is known as the 'repeating spore' because it can reinfect wheat repeatedly during the same growing season to drive epidemics?", "qh": "गेहूँ के तना रस्ट रोगजनक Puccinia graminis tritici (दीर्घचक्री विषमाश्रयी कवक) में किस बीजाणु अवस्था को 'पुनरावृत्ति बीजाणु' (Repeating spore) कहा जाता है जो उसी मौसम में गेहूँ को बार-बार संक्रमित कर महामारी फैलाती है?", "oe": ["Pycniospores (Stage 0)", "Aeciospores (Stage I)", "Teliospores (Stage III)", "Urediniospores (Stage II)"], "oh": ["पिक्निओस्पोर (अवस्था 0)", "ईसिओस्पोर (अवस्था I)", "टीलियोस्पोर (अवस्था III)", "यूरीडिनिओस्पोर (अवस्था II)"], "a": 3, "ee": "Urediniospores (dikaryotic, n+n, rusty-brown) are the only repeating spores of wheat stem rust capable of wheat-to-wheat reinfection; Teliospores are resting black spores; Basidiospores infect barberry.", "eh": "यूरीडिनिओस्पोर (द्विकेंद्रकी, भूरे) गेहूँ से गेहूँ में बार-बार संक्रमण करने वाले पुनरावृत्ति बीजाणु हैं; टीलियोस्पोर सुप्त काले बीजाणु हैं।"}, {"s": "A", "qe": "In fungi belonging to Basidiomycota, the specialized barrel-shaped septal pore capped on both sides by perforated membranous domes (parenthesomes) is distinctively called a:", "qh": "बेसिडियोमाइकोटा संघ के कवकों में दोनों ओर छिद्रित झिल्लीनुमा गुंबद (पैरेंथेसोम) से ढके बैरल-आकार के विशिष्ट पट-छिद्र (Septal pore) को क्या कहा जाता है?", "oe": ["Dolipore septum", "Simple pore septum", "Plasmodesmata pore", "Ostiole pore"], "oh": ["डोलीपोर पट", "सरल छिद्र पट", "प्लाज्मोडेस्माटा छिद्र", "ऑस्टियोल छिद्र"], "a": 0, "ee": "Dolipore septum (with parenthesomes) is a diagnostic ultrastructural hallmark of most Basidiomycetes (except rusts & smuts); Ascomycetes have simple septal pores with Woronin bodies.", "eh": "डोलीपोर पट (पैरेंथेसोम सहित) अधिकांश बेसिडियोमाइसीट्स की विशिष्ट पहचान है, जबकि एस्कोमाइसीट्स में वोरोनिन काय युक्त सरल छिद्र पट होता है।"}, {"s": "A", "qe": "Which dark, hard, compact resting mass of interwoven fungal hyphae—serving as a long-term soil survival structure in pathogens like Sclerotinia sclerotiorum, Rhizoctonia solani, and Claviceps purpurea—is called a:", "qh": "Sclerotinia sclerotiorum, Rhizoctonia solani और Claviceps purpurea जैसे रोगजनकों में मृदा में दीर्घकालिक उत्तरजीविता हेतु निर्मित गहरे, कठोर और सघन कवकतंतु पिंड को क्या कहते हैं?", "oe": ["Rhizomorph", "Sclerotium", "Chlamydospore", "Stroma"], "oh": ["राइज़ोमोर्फ", "स्क्लेरोशियम", "क्लैमाइडोस्पोर", "स्ट्रोमा"], "a": 1, "ee": "Sclerotium is a hardened dormant hyphal survival body (e.g., ergot of bajra/rye, white mold); Rhizomorph is a root-like hyphal cord (Armillaria); Chlamydospore is a thick-walled single-cell resting spore.", "eh": "स्क्लेरोशियम कठोर सुप्त कवकतंतु पिंड है; राइज़ोमोर्फ जड़-जैसी कवक रज्जू (Armillaria) और क्लैमाइडोस्पोर मोटी भित्ति वाला एककोशिकीय सुप्त बीजाणु है।"}, {"s": "A", "qe": "Who authored the classic treatise 'Fungi and Disease in Plants' (1918) and is universally revered as the 'Father of Indian Plant Pathology and Mycology'?", "qh": "प्रसिद्ध ग्रंथ 'फंजाई एंड डिज़ीज़ इन प्लांट्स' (1918) के लेखक और 'भारतीय पादप रोग विज्ञान एवं कवक विज्ञान के जनक' के रूप में किसे जाना जाता है?", "oe": ["B.B. Mundkur", "K.C. Mehta", "E.J. Butler", "J.F. Dastur"], "oh": ["बी.बी. मुंडकुर", "के.सी. मेहता", "ई.जे. बटलर", "जे.एफ. दस्तूर"], "a": 2, "ee": "Sir Edwin John Butler (Imperial Mycologist at Pusa, 1905–1920) is the Father of Indian Plant Pathology; K.C. Mehta solved wheat rust recurrence in India; B.B. Mundkur founded Indian Phytopathological Society (1947).", "eh": "सर ई.जे. बटलर भारतीय पादप रोग विज्ञान के जनक हैं; के.सी. मेहता ने भारत में गेहूँ रस्ट के पुनरावर्तन को सुलझाया और बी.बी. मुंडकुर ने IPS (1947) की स्थापना की।"}, {"s": "A", "qe": "In sexual reproduction of fungi, the exact sequential progression of the three universal phases from hyphal union to haploid spore formation is:", "qh": "कवकों के लैंगिक प्रजनन में कवकतंतु संलयन से लेकर अगुणित बीजाणु निर्माण तक की तीन सार्वभौमिक अवस्थाओं का सही क्रम क्या है?", "oe": ["Karyogamy -> Plasmogamy -> Meiosis", "Plasmogamy -> Meiosis -> Karyogamy", "Meiosis -> Plasmogamy -> Karyogamy", "Plasmogamy -> Karyogamy -> Meiosis"], "oh": ["केंद्रकसंलयन -> जीवद्रव्यसंलयन -> अर्धसूत्री", "जीवद्रव्यसंलयन -> अर्धसूत्री -> केंद्रकसंलयन", "अर्धसूत्री -> जीवद्रव्यसंलयन -> केंद्रकसंलयन", "जीवद्रव्यसंलयन -> केंद्रकसंलयन -> अर्धसूत्री"], "a": 3, "ee": "Fungal sexual cycle always proceeds: (1) Plasmogamy (fusion of protoplasts -> dikaryon n+n), (2) Karyogamy (fusion of nuclei -> diploid 2n), and (3) Meiosis (reduction to haploid n spores).", "eh": "कवक लैंगिक चक्र का सही क्रम सदैव: (1) प्लाज्मोगैमी (जीवद्रव्य संलयन) -> (2) कैरियोगैमी (केंद्रक संलयन) -> (3) मियोसिस (अर्धसूत्री विभाजन) होता है।"}, {"s": "A", "qe": "Which specialized penetration organ—a flattened, melanized bulb-like swelling formed at the tip of a fungal germ tube—generates enormous turgor pressure (~80 bars in Magnaporthe oryzae) to mechanically pierce the intact host cuticle?", "qh": "कवक की अंकुरण नलिका के सिरे पर बनने वाला कौन सा चपटा, मेलानिन-युक्त बल्बनुमा अंग अत्यधिक स्फीति दाब (~80 बार, Magnaporthe oryzae में) उत्पन्न कर पोषी उपत्वचा को यांत्रिक रूप से भेदता है?", "oe": ["Appressorium", "Haustorium", "Infection cushion", "Conidiophore"], "oh": ["एप्रेसोरियम", "हॉस्टोरियम", "संक्रमण गद्दी", "कोनिडियोफोर"], "a": 0, "ee": "Appressorium adheres tightly and develops high turgor (glycerol accumulation) to drive a penetration peg through host cuticle; Haustorium is the intracellular nutrient-absorbing organ formed inside host cells.", "eh": "एप्रेसोरियम उच्च स्फीति दाब से उपत्वचा भेदता है, जबकि हॉस्टोरियम पोषी कोशिका के भीतर पोषक तत्व अवशोषण हेतु बनने वाला अंग है।"}, {"s": "A", "qe": "Downy mildew fungi (Peronospora, Sclerospora, Plasmopara) vs. Powdery mildew fungi (Erysiphe, Blumeria, Uncinula) belong respectively to which two distinct taxonomic groups?", "qh": "मृदुरोमिल आसिता कवक (Peronospora, Sclerospora, Plasmopara) तथा चूर्णिल आसिता कवक (Erysiphe, Blumeria, Uncinula) क्रमशः किन दो भिन्न वर्गिकी समूहों से संबंधित हैं?", "oe": ["Ascomycetes and Oomycetes", "Oomycetes and Ascomycetes", "Zygomycetes and Basidiomycetes", "Basidiomycetes and Ascomycetes"], "oh": ["एस्कोमाइसीट्स और ऊमाइसीट्स", "ऊमाइसीट्स और एस्कोमाइसीट्स", "जाइगोमाइसीट्स और बेसिडियोमाइसीट्स", "बेसिडियोमाइसीट्स और एस्कोमाइसीट्स"], "a": 1, "ee": "Downy mildews are Oomycetes (Stramenopila, cellulose walls, aseptate hyphae, controlled by metalaxyl); Powdery mildews are Ascomycetes (chitin walls, septate hyphae, controlled by sulfur/dinocap/triadimefon).", "eh": "मृदुरोमिल आसिता ऊमाइसीट्स (मेटालैक्सिल से नियंत्रित) हैं, जबकि चूर्णिल आसिता एस्कोमाइसीट्स (गंधक/डाइनोकैप से नियंत्रित) हैं।"}, {"s": "A", "qe": "According to the International Code of Nomenclature (ICN), standard standardized suffixes are mandated for fungal taxonomic ranks. Which pair correctly matches Division (Phylum) and Family suffixes in fungi?", "qh": "अंतर्राष्ट्रीय नामकरण संहिता (ICN) के अनुसार कवक वर्गिकी श्रेणियों के मानक प्रत्यय (Suffix) निर्धारित हैं। कौन सा युग्म कवक में संघ (Division) और कुल (Family) के प्रत्ययों को सही दर्शाता है?", "oe": ["-mycotina and -aceae", "-mycetes and -ales", "-mycota and -aceae", "-mycota and -ales"], "oh": ["-mycotina और -aceae", "-mycetes और -ales", "-mycota और -aceae", "-mycota और -ales"], "a": 2, "ee": "Standard fungal rank suffixes: Division = -mycota; Subdivision = -mycotina; Class = -mycetes; Order = -ales; Family = -aceae.", "eh": "मानक कवक प्रत्यय: संघ (Division) = -mycota; उपसंघ = -mycotina; वर्ग (Class) = -mycetes; गण (Order) = -ales; कुल (Family) = -aceae।"}, {"s": "A", "qe": "In the life cycle of covered smut or loose smut of wheat (Ustilago segetum var. tritici), the thick-walled dark resting spores that replace the wheat grains and germinate to produce a promycelium (basidium) are properly termed:", "qh": "गेहूँ के अनावृत कंडुआ (Ustilago segetum var. tritici) के जीवन चक्र में गेहूँ के दानों का स्थान लेने वाले मोटी भित्ति के काले सुप्त बीजाणु, जो अंकुरित होकर प्रोमाइसीलियम बनाते हैं, क्या कहलाते हैं?", "oe": ["Zoospores", "Oospores", "Ascospores", "Teliospores"], "oh": ["जूस्पोर", "ऊस्पोर", "एस्कोस्पोर", "टीलियोस्पोर"], "a": 3, "ee": "Smut fungi (Ustilaginomycetes, Basidiomycota) form dark thick-walled Teliospores (also called brand spores/chlamydospores) which undergo karyogamy and meiosis to yield a basidium with basidiospores.", "eh": "स्मट (कंडुआ) कवक काले मोटी भित्ति वाले टीलियोस्पोर बनाते हैं जो अंकुरित होकर प्रोमाइसीलियम (बेसिडियम) और बेसिडियोस्पोर बनाते हैं।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

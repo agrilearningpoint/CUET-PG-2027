@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 16 · Test 16C: Combined Revision (N31 + N32) | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 16 · Test 16C: Combined Revision (N31 + N32)", "nA": 25, "nB": 0, "dur": 1500, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "Indole-3-acetic acid (IAA), the principal naturally occurring auxin in higher plants, is biosynthesized primarily from which amino acid precursor?", "qh": "उच्च पौधों में प्राकृतिक रूप से पाया जाने वाला प्रमुख ऑक्सिन इंडोल-3-एसिटिक अम्ल (IAA) मुख्यतः किस अमीनो अम्ल पूर्वगामी से संश्लेषित होता है?", "oe": ["Tryptophan", "Methionine", "Phenylalanine", "Glutamic acid"], "oh": ["ट्रिप्टोफैन", "मेथियोनीन", "फेनिलएलानीन", "ग्लूटामिक अम्ल"], "a": 0, "ee": "IAA is synthesized from L-tryptophan (with Zn as a cofactor for tryptophan synthase); methionine is the precursor of ethylene.", "eh": "IAA का संश्लेषण ट्रिप्टोफैन से (Zn सह-कारक की उपस्थिति में) होता है, जबकि मेथियोनीन एथिलीन का पूर्वगामी है।"}, {"s": "A", "qe": "Which synthetic auxin is commercially preferred as a rooting hormone for hard-to-root woody stem cuttings in guava, pomegranate, and rose nurseries?", "qh": "अमरूद, अनार और गुलाब की नर्सरी में कठिनता से जड़ें निकालने वाली काष्ठीय कलमों हेतु कौन सा कृत्रिम ऑक्सिन सर्वाधिक उपयुक्त है?", "oe": ["2,4-Dichlorophenoxyacetic acid", "Indole-3-butyric acid", "Naphthalene acetamide", "Para-chlorophenoxyacetic acid"], "oh": ["2,4-डाइक्लोरोफेनॉक्सीएसिटिक अम्ल", "इंडोल-3-ब्यूटायरिक अम्ल", "नेफ्थलीन एसिटामाइड", "पैरा-क्लोरोफेनॉक्सीएसिटिक अम्ल"], "a": 1, "ee": "IBA (Indole-3-butyric acid) is the most effective rooting hormone because it resists enzymatic degradation by IAA oxidase and remains localized at the cut base.", "eh": "IBA (इंडोल-3-ब्यूटायरिक अम्ल) जड़ें निकालने के लिए सर्वश्रेष्ठ है क्योंकि यह IAA ऑक्सीडेज द्वारा आसानी से नष्ट नहीं होता।"}, {"s": "A", "qe": "The Avena coleoptile curvature test, a classic quantitative bioassay sensitive to auxin concentrations, was developed by:", "qh": "ऑक्सिन सांद्रता के मात्रात्मक आकलन हेतु प्रसिद्ध 'एविना प्रांकुरचोल वक्रता परीक्षण' (Avena coleoptile curvature test) किसने विकसित किया?", "oe": ["F. Skoog", "E. Kurosawa", "F.W. Went", "P. Boysen-Jensen"], "oh": ["एफ. स्कूग", "ई. कुरोसावा", "एफ.डब्ल्यू. वेंट", "पी. बॉयसेन-जेन्सन"], "a": 2, "ee": "F.W. Went (1928) standardized the Avena coleoptile curvature bioassay; Kurosawa discovered gibberellin in Gibberella fujikuroi; Skoog discovered kinetin.", "eh": "एफ.डब्ल्यू. वेंट (1928) ने एविना प्रांकुरचोल वक्रता परीक्षण विकसित किया; कुरोसावा ने जिबरेलिन और स्कूग ने काइनेटिन खोजा।"}, {"s": "A", "qe": "At low concentrations (<20 ppm), 2,4-D acts as a growth regulator preventing pre-harvest fruit drop in citrus, whereas above 500–1000 ppm it functions primarily as a:", "qh": "कम सांद्रता (<20 ppm) पर 2,4-D नींबूवर्गीय फलों को झड़ने से रोकता है, जबकि 500–1000 ppm से अधिक सांद्रता पर यह मुख्यतः किस रूप में कार्य करता है?", "oe": ["Pre-emergence root stimulant", "Non-selective grass herbicide", "Systemic flowering inhibitor", "Selective broadleaf herbicide"], "oh": ["अंकुरण-पूर्व जड़ उत्तेजक", "अचयनात्मक घास शाकनाशी", "प्रणालीगत पुष्पन अवरोधक", "चयनात्मक चौड़ी-पत्ती शाकनाशी"], "a": 3, "ee": "2,4-D at herbicidal doses (>500 ppm) selectively kills dicot (broadleaf) weeds in cereal crops by inducing uncontrolled cell division and phloem plugging.", "eh": "अधिक सांद्रता पर 2,4-D अनाज फसलों में चौड़ी पत्ती वाले द्विबीजपत्री खरपतवारों के लिए चयनात्मक शाकनाशी का काम करता है।"}, {"s": "A", "qe": "In commercial Thompson Seedless viticulture, foliar application of GA3 at pre-bloom and berry-set stages primarily promotes:", "qh": "व्यावसायिक थॉम्पसन सीडलेस अंगूर की खेती में पुष्पन-पूर्व और फल-धारण अवस्था पर GA3 का छिड़काव मुख्यतः किसे बढ़ावा देता है?", "oe": ["Rachis elongation and berry enlargement", "Dormancy induction and cane hardening", "Root initiation and collar thickening", "Stomatal closure and sugar reduction"], "oh": ["गुच्छे की लंबाई और दाने का बड़ा होना", "सुसुप्तावस्था प्रेरण और शाखा कठोरता", "जड़ निर्माण और तना मोटा होना", "रंध्र बंद होना और शर्करा में कमी"], "a": 0, "ee": "GA3 elongates grape clusters (reducing compactness and rot) and enlarges seedless berries via cell elongation and division.", "eh": "GA3 अंगूर के गुच्छे को लंबा करता है तथा बीज-रहित दानों के आकार को कोशिका दीर्गीकरण द्वारा बढ़ाता है।"}, {"s": "A", "qe": "During cereal seed germination, gibberellin synthesized by the embryo diffuses to the aleurone layer to trigger de novo synthesis of which hydrolytic enzyme?", "qh": "अनाज के बीजों के अंकुरण के दौरान भ्रूण द्वारा संश्लेषित जिबरेलिन एल्यूरोन परत में पहुँचकर किस जल-अपघटनी एंजाइम के संश्लेषण को प्रेरित करता है?", "oe": ["Nitrate reductase", "Alpha-amylase", "RuBisCO activase", "Phenylalanine lyase"], "oh": ["नाइट्रेट रिडक्टेज", "अल्फा-एमाइलेज", "रुबिस्को एक्टिवेज", "फेनिलएलानीन लायेज"], "a": 1, "ee": "GA stimulates the aleurone layer to synthesize and secrete alpha-amylase, which hydrolyzes endosperm starch into maltose and glucose for embryo growth.", "eh": "जिबरेलिन एल्यूरोन परत से अल्फा-एमाइलेज का स्राव प्रेरित करता है, जो भ्रूणपोष के स्टार्च को शर्करा में तोड़ता है।"}, {"s": "A", "qe": "Which plant hormone delays leaf senescence and chlorophyll degradation—a physiological phenomenon classically known as the Richmond-Lang effect?", "qh": "कौन सा पादप हार्मोन पत्तियों की जीर्णता (Senescence) और क्लोरोफिल क्षरण को विलंबित करता है, जिसे रिचमंड-लैंग प्रभाव कहते हैं?", "oe": ["Gibberellic acid", "Abscisic acid", "Cytokinin", "Brassinosteroid"], "oh": ["जिबरेलिक अम्ल", "एब्सिसिक अम्ल", "साइटोकाइनिन", "ब्रासिनोस्टेरॉइड"], "a": 2, "ee": "Richmond and Lang (1957) showed that kinetin (cytokinin) delays chlorophyll breakdown and protein loss in detached Xanthium leaves by mobilizing nutrients.", "eh": "रिचमंड और लैंग (1957) ने दर्शाया कि साइटोकाइनिन (काइनेटिन) पत्तियों में क्लोरोफिल और प्रोटीन के क्षरण को रोककर जीर्णता टालता है।"}, {"s": "A", "qe": "In plant tissue culture (Skoog and Miller, 1957), a nutrient medium containing a high Cytokinin-to-Auxin ratio selectively induces:", "qh": "पादप ऊतक संवर्धन (स्कूग एवं मिलर, 1957) में उच्च साइटोकाइनिन-से-ऑक्सिन अनुपात वाला पोषक माध्यम चयनात्मक रूप से किसे प्रेरित करता है?", "oe": ["Somatic seed dormancy", "Adventitious root formation", "Undifferentiated callus growth", "Adventitious shoot formation"], "oh": ["कायिक बीज सुसुप्तावस्था", "अपस्थानिक जड़ निर्माण", "अविभेदित कैलस वृद्धि", "अपस्थानिक प्ररोह निर्माण"], "a": 3, "ee": "High cytokinin:auxin induces caulogenesis (shoot differentiation); high auxin:cytokinin induces rhizogenesis (rooting); balanced ratio maintains callus.", "eh": "उच्च साइटोकाइनिन:ऑक्सिन अनुपात प्ररोह निर्माण (Caulogenesis) तथा उच्च ऑक्सिन:साइटोकाइनिन जड़ निर्माण (Rhizogenesis) प्रेरित करता है।"}, {"s": "A", "qe": "Abscisic acid (ABA), widely termed the 'stress hormone', is synthesized in plastids from carotenoids via the cleavage of which intermediate?", "qh": "तनाव हार्मोन कहलाने वाला एब्सिसिक अम्ल (ABA) लवक (Plastids) में कैरोटीनॉयड से किस मध्यवर्ती के विखंडन द्वारा बनता है?", "oe": ["Violaxanthin", "Chorismate", "Mevalonate", "Shikimate"], "oh": ["वायोलैक्सैंथिन", "कोरिस्मेट", "मेवालोनेट", "शिकिमेट"], "a": 0, "ee": "ABA is synthesized via the indirect carotenoid pathway in plastids through cleavage of 9-cis-violaxanthin/neoxanthin to xanthoxin by NCED enzyme.", "eh": "ABA का संश्लेषण प्लास्टिड में कैरोटीनॉयड पथ से वायोलैक्सैंथिन के विखंडन द्वारा जैन्थॉक्सिन के माध्यम से होता है।"}, {"s": "A", "qe": "The classic 'Triple Response' bioassay in dark-grown pea seedlings (stem thickening, inhibited elongation, horizontal growth) is diagnostic of:", "qh": "अंधेरे में उगाए गए मटर के नवोद्भिदों में 'ट्रिपल रिस्पॉन्स' (तने का मोटा होना, लंबाई रुकना, क्षैतिज वृद्धि) किस हार्मोन का विशिष्ट लक्षण है?", "oe": ["Gibberellin", "Ethylene", "Cytokinin", "Jasmonate"], "oh": ["जिबरेलिन", "एथिलीन", "साइटोकाइनिन", "जैस्मोनेट"], "a": 1, "ee": "Dimitry Neljubow (1901) observed the triple response caused by ethylene gas: reduced stem elongation, radial swelling, and diageotropic (horizontal) hook growth.", "eh": "एथिलीन गैस से मटर के नवोद्भिदों में ट्रिपल रिस्पॉन्स (तना मोटा होना, लंबाई रुकना और क्षैतिज वृद्धि) उत्पन्न होता है।"}, {"s": "A", "qe": "In cucurbits such as cucumber and bottle gourd, foliar spraying of Ethephon (2-chloroethyl phosphonic acid) at the 2–4 true-leaf stage shifts sex expression toward:", "qh": "खीरा और लौकी जैसी कद्दूवर्गीय फसलों में 2–4 वास्तविक पत्ती अवस्था पर एथेफॉन के छिड़काव से लिंग अभिव्यक्ति किस ओर मुड़ती है?", "oe": ["Complete pollen sterility", "Higher male flower ratio", "Higher female flower ratio", "Delayed vine flowering"], "oh": ["पूर्ण पराग बंध्यता", "अधिक नर पुष्प अनुपात", "अधिक मादा पुष्प अनुपात", "विलंबित लता पुष्पन"], "a": 2, "ee": "Ethylene/Ethephon promotes femaleness (pistillate flowers) in cucurbits, thereby increasing fruit yield, whereas GA3 and silver nitrate promote maleness.", "eh": "कद्दूवर्गीय फसलों में एथेफॉन मादा पुष्पों की संख्या बढ़ाता है (उपज वृद्धि), जबकि GA3 व सिल्वर नाइट्रेट नर पुष्प बढ़ाते हैं।"}, {"s": "A", "qe": "Soil drenching of Paclobutrazol (Cultar) in Alphonso and Dashehari mango orchards effectively overcomes alternate bearing by:", "qh": "अल्फांसो और दशहरी आम के बागों में पैक्लोब्यूट्राजोल (कल्टार) की मृदा ड्रेचिंग एकांतर फलन की समस्या कैसे दूर करती है?", "oe": ["Promoting cytokinin oxidation", "Stimulating auxin translocation", "Accelerating ethylene degradation", "Inhibiting gibberellin biosynthesis"], "oh": ["साइटोकाइनिन ऑक्सीकरण बढ़ाकर", "ऑक्सिन संवहन को उत्तेजित कर", "एथिलीन क्षरण को तीव्र करके", "जिबरेलिन जैव-संश्लेषण को रोककर"], "a": 3, "ee": "Paclobutrazol blocks ent-kaurene oxidase in the gibberellin pathway, curbing vegetative flush and inducing profuse, early, regular flowering in mango.", "eh": "पैक्लोब्यूट्राजोल जिबरेलिन संश्लेषण रोककर वानस्पतिक वृद्धि नियंत्रित करता है और आम में नियमित व अगेती पुष्पन प्रेरित करता है।"}, {"s": "A", "qe": "In epigeal germination—characteristic of bean, castor, cotton, and tamarind—which embryonic axis elongates rapidly to push the cotyledons above the soil surface?", "qh": "सेम, अरंडी, कपास और इमली में पाए जाने वाले भूम्युपरिक (Epigeal) अंकुरण में कौन सा भ्रूणीय अक्ष तेजी से बढ़कर बीजपत्रों को मिट्टी के ऊपर लाता है?", "oe": ["Hypocotyl", "Epicotyl", "Coleoptile", "Mesocotyl"], "oh": ["बीजपत्राधार (हाइपोकोटाइल)", "बीजपत्रोपरिक (एपिकोटाइल)", "प्रांकुरचोल (कोलियोप्टाइल)", "मेसोकोटाइल"], "a": 0, "ee": "In epigeal germination, rapid elongation of the hypocotyl lifts cotyledons above ground; in hypogeal germination (pea, gram, mango, cereals), epicotyl elongates while cotyledons stay underground.", "eh": "भूम्युपरिक अंकुरण में हाइपोकोटाइल बढ़ने से बीजपत्र ऊपर आ जाते हैं, जबकि अधोभूमिक अंकुरण (मटर, चना, अनाज) में एपिकोटाइल बढ़ता है।"}, {"s": "A", "qe": "Which group of crops strictly exhibits hypogeal germination where the cotyledons remain below the soil surface during seedling emergence?", "qh": "फसलों का कौन सा समूह स्पष्ट रूप से अधोभूमिक (Hypogeal) अंकुरण दर्शाता है जिसमें बीजपत्र मिट्टी की सतह के नीचे ही रहते हैं?", "oe": ["Soybean, cotton, and castor", "Pea, chickpea, and maize", "Greengram, groundnut, and onion", "Sunflower, mustard, and bean"], "oh": ["सोयाबीन, कपास और अरंडी", "मटर, चना और मक्का", "मूँग, मूँगफली और प्याज", "सूरजमुखी, सरसों और सेम"], "a": 1, "ee": "Pea, chickpea (gram), redgram (pigeonpea), lentil, mango, and cereals (maize, wheat, rice) show hypogeal germination; bean, cotton, castor, mustard, and onion are epigeal.", "eh": "मटर, चना, अरहर, मसूर, आम और अनाज फसलों में अधोभूमिक अंकुरण होता है, जबकि कपास, अरंडी, सरसों व सेम में भूम्युपरिक।"}, {"s": "A", "qe": "Hard-seededness (physical dormancy due to an impermeable seed coat) in legumes like subabul, ber, and alfalfa is most effectively broken by:", "qh": "सुबबूल, बेर और रिजका जैसे कठोर बीजावरण (भौतिक सुसुप्तावस्था) वाले बीजों की सुसुप्तावस्था तोड़ने की सर्वाधिक प्रभावी विधि कौन सी है?", "oe": ["Far-red light irradiation", "Moist cold stratification", "Mechanical or acid scarification", "Abscisic acid soaking"], "oh": ["दूर-लाल प्रकाश उपचार", "नम शीत स्तरीकरण", "यांत्रिक या अम्ल स्कारिफिकेशन", "एब्सिसिक अम्ल भिगोना"], "a": 2, "ee": "Scarification (rubbing with sand/abrasive or brief H2SO4 dip) weakens impermeable testae allowing water/O2 entry; stratification (moist chilling at 0–5°C) breaks physiological dormancy in temperate fruits.", "eh": "स्कारिफिकेशन (घर्षण या H2SO4 उपचार) कठोर बीजावरण को पारगम्य बनाता है, जबकि स्तरीकरण शीतोष्ण बीजों की शारीरिक सुसुप्तावस्था तोड़ता है।"}, {"s": "A", "qe": "Cold stratification—exposing imbibed seeds to moist low temperatures (0–5°C) for several weeks—is routinely required to overcome physiological dormancy in:", "qh": "भीगे हुए बीजों को कई सप्ताह तक 0–5°C नम निम्न तापमान पर रखने (शीत स्तरीकरण) की आवश्यकता किसकी शारीरिक सुसुप्तावस्था तोड़ने हेतु होती है?", "oe": ["Cotton, okra, and cowpea", "Rice, wheat, and barley", "Groundnut, sesame, and castor", "Apple, peach, and cherry"], "oh": ["कपास, भिंडी और लोबिया", "धान, गेहूँ और जौ", "मूँगफली, तिल और अरंडी", "सेब, आड़ू और चेरी"], "a": 3, "ee": "Temperate fruit seeds (apple, pear, peach, cherry, walnut) need moist cold stratification to reduce ABA and raise GA levels before germination.", "eh": "शीतोष्ण फलों (सेब, आड़ू, चेरी, अखरोट) के बीजों में ABA घटाने व GA बढ़ाने हेतु नम शीत स्तरीकरण आवश्यक होता है।"}, {"s": "A", "qe": "Which chemical treatment is widely recommended to break tuber dormancy in freshly harvested seed potatoes for immediate planting?", "qh": "ताजे खोदे गए बीज आलू की कंद सुसुप्तावस्था तोड़कर तुरंत बुवाई योग्य बनाने हेतु कौन सा रासायनिक उपचार अनुशंसित है?", "oe": ["1% Thiourea with 1 ppm GA3", "2% Maleic hydrazide solution", "0.5% Abscisic acid dip", "5% Sodium chloride brine"], "oh": ["1% थायोयूरिया एवं 1 ppm GA3", "2% मैलिक हाइड्राजाइड घोल", "0.5% एब्सिसिक अम्ल घोल", "5% सोडियम क्लोराइड घोल"], "a": 0, "ee": "Soaking cut or whole dormant potato tubers in 1% thiourea + 1 ppm GA3 (or 3% ethylene chlorohydrin vapor) breaks tuber dormancy; KNO3 (0.2%) is standard for seed dormancy.", "eh": "आलू कंदों की सुसुप्तावस्था तोड़ने हेतु 1% थायोयूरिया + 1 ppm GA3 का उपचार किया जाता है; बीजों में 0.2% KNO3 प्रयुक्त होता है।"}, {"s": "A", "qe": "In positively photoblastic seeds such as lettuce (Lactuca sativa) and tobacco, germination is promoted by red light (660 nm) and reversed by far-red light (730 nm) via:", "qh": "लेट्यूस और तम्बाकू जैसे धनात्मक प्रकाश-अंकुरणशील बीजों में लाल प्रकाश (660 nm) से अंकुरण प्रेरणा और दूर-लाल प्रकाश (730 nm) से अवरोध किसके द्वारा नियंत्रित होता है?", "oe": ["Cryptochrome blue-light receptor", "Phytochrome pigment conversion", "Carotenoid xanthophyll cycle", "Chlorophyll reaction center"], "oh": ["क्रिप्टोक्रोम नीला-प्रकाश ग्राही", "फाइटोक्रोम वर्णक रूपांतरण", "कैरोटीनॉयड जैन्थोफिल चक्र", "क्लोरोफिल अभिक्रिया केंद्र"], "a": 1, "ee": "Red light (660 nm) converts inactive Pr to active Pfr, stimulating GA synthesis and germination; far-red light (730 nm) converts Pfr back to Pr.", "eh": "लाल प्रकाश (660 nm) निष्क्रिय Pr को सक्रिय Pfr में बदलकर अंकुरण प्रेरित करता है, जबकि दूर-लाल प्रकाश (730 nm) इसे पुनः Pr में बदल देता है।"}, {"s": "A", "qe": "The biochemical Tetrazolium (TZ) test assesses seed viability rapidly by detecting dehydrogenase enzyme activity, which reduces colorless 2,3,5-TTC into red:", "qh": "टेट्राज़ोलियम (TZ) जैव-रासायनिक परीक्षण जीवित बीजों में डिहाइड्रोजिनेज एंजाइम की सक्रियता मापता है, जो रंगहीन 2,3,5-TTC को किस लाल यौगिक में अपचयित करता है?", "oe": ["Indophenol acetate", "Methylene blue dye", "Triphenyl formazan", "Anthocyanin chloride"], "oh": ["इंडोफिनॉल एसिटेट", "मेथिलीन ब्लू रंजक", "ट्राइफेनिल फॉर्मेज़न", "एंथोसायनिन क्लोराइड"], "a": 2, "ee": "Living respiring embryo tissues contain active dehydrogenases that reduce 2,3,5-triphenyl tetrazolium chloride (colorless) to insoluble red triphenyl formazan.", "eh": "जीवित भ्रूण ऊतकों का डिहाइड्रोजिनेज एंजाइम रंगहीन TTC को लाल अघुलनशील ट्राइफेनिल फॉर्मेज़न में बदल देता है।"}, {"s": "A", "qe": "Leaf Area Index (LAI), introduced by Watson (1947), is defined mathematically as the ratio of:", "qh": "वॉटसन (1947) द्वारा प्रतिपादित पत्ती क्षेत्र सूचकांक (LAI) गणितीय रूप से किसका अनुपात है?", "oe": ["Leaf dry weight to total dry weight", "Total dry matter to leaf area", "Economic yield to biological yield", "Total leaf area to ground area"], "oh": ["पत्ती शुष्क भार एवं कुल शुष्क भार", "कुल शुष्क पदार्थ एवं पत्ती क्षेत्रफल", "आर्थिक उपज एवं जैविक उपज", "कुल पत्ती क्षेत्रफल एवं भूमि क्षेत्रफल"], "a": 3, "ee": "LAI = Total one-sided leaf area / Ground area occupied (dimensionless). Optimal LAI maximizes light interception without excessive mutual shading.", "eh": "LAI = कुल पत्ती क्षेत्रफल / आच्छादित भूमि क्षेत्रफल (यह एक मात्रक-रहित अनुपात है)।"}, {"s": "A", "qe": "Which growth analysis parameter measures the rate of dry matter production per unit ground area per unit time (expressed in g m⁻² day⁻¹)?", "qh": "कौन सा वृद्धि विश्लेषण मापदंड प्रति इकाई भूमि क्षेत्रफल प्रति इकाई समय में शुष्क पदार्थ उत्पादन की दर (g m⁻² day⁻¹) को मापता है?", "oe": ["Crop Growth Rate (CGR)", "Relative Growth Rate (RGR)", "Net Assimilation Rate (NAR)", "Leaf Area Ratio (LAR)"], "oh": ["फसल वृद्धि दर (CGR)", "सापेक्ष वृद्धि दर (RGR)", "शुद्ध स्वांगीकरण दर (NAR)", "पत्ती क्षेत्र अनुपात (LAR)"], "a": 0, "ee": "CGR = (W2 − W1) / [P × (t2 − t1)] in g m⁻² day⁻¹; it also equals LAI × NAR. RGR is in g g⁻¹ day⁻¹ and NAR is in g m⁻² (leaf) day⁻¹.", "eh": "CGR (फसल वृद्धि दर) प्रति इकाई भूमि क्षेत्रफल में प्रतिदिन शुष्क पदार्थ वृद्धि (g m⁻² day⁻¹) को दर्शाती है; CGR = LAI × NAR।"}, {"s": "A", "qe": "Net Assimilation Rate (NAR), also known as Unit Leaf Rate, represents the rate of dry weight increase per unit of:", "qh": "शुद्ध स्वांगीकरण दर (NAR), जिसे इकाई पत्ती दर भी कहते हैं, प्रति इकाई किसके सापेक्ष शुष्क भार वृद्धि की दर दर्शाती है?", "oe": ["Ground area per unit time", "Leaf area per unit time", "Initial dry weight per day", "Transpired water per gram"], "oh": ["भूमि क्षेत्रफल प्रति इकाई समय", "पत्ती क्षेत्रफल प्रति इकाई समय", "प्रारंभिक शुष्क भार प्रतिदिन", "वाष्पोत्सर्जित जल प्रति ग्राम"], "a": 1, "ee": "NAR = [(W2 − W1)/(t2 − t1)] × [(ln L2 − ln L1)/(L2 − L1)], reflecting photosynthetic efficiency per unit leaf area (g m⁻² leaf day⁻¹).", "eh": "NAR प्रति इकाई पत्ती क्षेत्रफल प्रति इकाई समय में शुष्क भार वृद्धि (प्रकाश-संश्लेषण दक्षता) को दर्शाती है।"}, {"s": "A", "qe": "The fundamental mathematical identity linking Relative Growth Rate (RGR), Net Assimilation Rate (NAR), and Leaf Area Ratio (LAR) in classical growth analysis is:", "qh": "पारंपरिक फसल वृद्धि विश्लेषण में सापेक्ष वृद्धि दर (RGR), शुद्ध स्वांगीकरण दर (NAR) और पत्ती क्षेत्र अनुपात (LAR) के बीच मूल गणितीय संबंध क्या है?", "oe": ["RGR = CGR × LAR", "RGR = NAR / LAR", "RGR = NAR × LAR", "RGR = LAI × SLA"], "oh": ["RGR = CGR × LAR", "RGR = NAR / LAR", "RGR = NAR × LAR", "RGR = LAI × SLA"], "a": 2, "ee": "RGR = (1/W)(dW/dt) = [(1/L)(dW/dt)] × (L/W) = NAR × LAR. Similarly, CGR = NAR × LAI, and LAR = SLA × LWR.", "eh": "RGR = NAR × LAR (जहाँ NAR = शुद्ध स्वांगीकरण दर और LAR = पत्ती क्षेत्र अनुपात); इसी प्रकार CGR = NAR × LAI होता है।"}, {"s": "A", "qe": "Harvest Index (HI), proposed by Donald (1962) to evaluate partitioning efficiency in crops, is calculated as:", "qh": "डोनाल्ड (1962) द्वारा फसलों में शुष्क पदार्थ वितरण दक्षता मापने हेतु दिया गया कटाई सूचकांक (Harvest Index) कैसे निकाला जाता है?", "oe": ["(Root biomass / Shoot biomass) × 100", "(Biological yield / Economic yield) × 100", "(Grain weight / Straw weight) × 100", "(Economic yield / Biological yield) × 100"], "oh": ["(जड़ जैवभार / प्ररोह जैवभार) × 100", "(जैविक उपज / आर्थिक उपज) × 100", "(दाना भार / भूसा भार) × 100", "(आर्थिक उपज / जैविक उपज) × 100"], "a": 3, "ee": "HI (%) = (Economic yield / Total biological yield) × 100. Modern dwarf wheat/rice have HI ~45–50%, whereas pulses like pigeonpea typically have lower HI (~19–25%).", "eh": "HI (%) = (आर्थिक उपज / कुल जैविक उपज) × 100; बौने गेहूँ व धान का HI ~45–50% जबकि अरहर का कम (~19–25%) होता है।"}, {"s": "A", "qe": "In a typical S-shaped (sigmoid) cumulative crop growth curve, dry matter accumulation proceeds at its maximum exponential rate during the:", "qh": "सामान्य S-आकार (सिग्मॉइड) संचयी फसल वृद्धि वक्र में शुष्क पदार्थ संचय अपनी अधिकतम चरघातांकी दर से किस अवस्था में होता है?", "oe": ["Log (grand period) phase", "Initial lag phase", "Stationary senescence phase", "Final maturity plateau"], "oh": ["लॉग (तीव्र वृद्धि) अवस्था", "प्रारंभिक लैग अवस्था", "स्थिर जीर्णता अवस्था", "अंतिम परिपक्वता पठार"], "a": 0, "ee": "A sigmoid growth curve has three phases: slow Lag phase, rapid Log (exponential/grand period of growth) phase, and declining Stationary/Senescence phase.", "eh": "सिग्मॉइड वृद्धि वक्र में धीमी लैग अवस्था के बाद लॉग (तीव्र वृद्धि) अवस्था में शुष्क पदार्थ संचय अधिकतम गति से होता है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

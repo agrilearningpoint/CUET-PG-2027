@@ -1,0 +1,641 @@
+{
+  "slug": "day48_subj3",
+  "title": "Day 48 · Subject Grand Test — Complete Mycology & Plant Pathology",
+  "day": 48,
+  "phase": "Phase 3: Subject-Wise Tests",
+  "note_id": "N51-N55",
+  "duration_seconds": 1800,
+  "contents_summary": "Subject Grand Test: Complete Mycology & Plant Pathology (30 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The classic Bordeaux mixture reaction requires testing the freshly prepared suspension with a clean iron knife blade; if a reddish-brown metallic deposit coats the blade, it signals:",
+      "qh": "ताजे तैयार बोर्डो मिश्रण का परीक्षण साफ लोहे के चाकू से किया जाता है; यदि चाकू पर लाल-भूरा धात्विक जमाव दिखे, तो यह क्या संकेत देता है?",
+      "oe": [
+        "Excess free copper present",
+        "Excess lime present",
+        "Neutral safe pH achieved",
+        "Complete sulphate depletion"
+      ],
+      "oh": [
+        "अतिरिक्त मुक्त कॉपर उपस्थित है",
+        "अतिरिक्त चूना उपस्थित है",
+        "उदासीन सुरक्षित pH प्राप्त है",
+        "सल्फेट पूर्णतः समाप्त है"
+      ],
+      "a": 0,
+      "ee": "Reddish copper plating on an iron blade (Fe + Cu2+ -> Fe2+ + Cu) indicates acidic excess free CuSO4, which is phytotoxic; more lime milk must be added until no deposit forms.",
+      "eh": "चाकू पर तांबे की लाल-भूरी परत अतिरिक्त अम्लीय मुक्त कॉपर दर्शाती है जो पौधों को जला सकती है; इसमें और चूना मिलाना आवश्यक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which fungal genus causes 'Clubroot of Crucifers' (hypertrophied spindle-like galls on cabbage/cauliflower roots) and is strictly suppressed by raising soil pH above 7.2 via liming?",
+      "qh": "क्रूसीफर फसलों में 'क्लबरूट' (जड़ों पर फूली हुई गांठें) किस कवक वंश द्वारा होता है जिसे चूना डालकर मृदा pH 7.2 से ऊपर रखने से नियंत्रित किया जाता है?",
+      "oe": [
+        "Synchytrium endobioticum",
+        "Plasmodiophora brassicae",
+        "Albugo candida",
+        "Peronospora parasitica"
+      ],
+      "oh": [
+        "सिंकाइट्रियम एंडोबायोटिकम",
+        "प्लाजमोडियोफोरा ब्रैसिकी",
+        "एल्बुगो कैंडिडा",
+        "पेरोनोस्पोरा पैरासिटिका"
+      ],
+      "a": 1,
+      "ee": "Plasmodiophora brassicae (Plasmodiophoromycota) thrives in acidic soils (<pH 6.5); liming to pH >7.2 inhibits resting spore germination and root-hair infection.",
+      "eh": "प्लाजमोडियोफोरा ब्रैसिकी अम्लीय मृदा में पनपता है; चूना डालकर pH > 7.2 करने से क्लबरूट रोग प्रभावी ढंग से रुकता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "White rust of crucifers (Albugo candida)—characterized by creamy-white raised pustules on leaves and distorted 'staghead' hypertrophy of floral stalks—is NOT a true Basidiomycete rust, but an:",
+      "qh": "सरसों का सफेद रतुआ (Albugo candida—पत्तियों पर सफेद फफोले और पुष्पक्रम का 'स्टैगहेड' विरूपण) वास्तविक बेसिडियोमाइसिटी रस्ट नहीं, बल्कि क्या है?",
+      "oe": [
+        "Ascomycete fungus",
+        "Zygomycete mould",
+        "Oomycete fungus-like organism",
+        "Deuteromycete pathogen"
+      ],
+      "oh": [
+        "एस्कोमाइसिटी कवक",
+        "ज़ाइगोमाइसिटी फफूंद",
+        "ओमाइसिटी कवक-सदृश जीव",
+        "ड्यूटेरोमाइसिटी रोगजनक"
+      ],
+      "a": 2,
+      "ee": "Albugo candida belongs to Oomycetes (Peronosporales), producing chains of zoosporangia and oospores; therefore metalaxyl (not triazoles/carboxin) controls it effectively.",
+      "eh": "एल्बुगो कैंडिडा ओमाइसिटी (पेरनोस्पोरेल्स) है जिसमें ऊस्पोर बनते हैं, अतः इस पर मेटालैक्सिल प्रभावी होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In wheat rusts, which rust species is distinguished in the field by small, bright lemon-yellow uredial pustules arranged strictly in LONGITUDINAL STRIPES between leaf veins?",
+      "qh": "गेहूँ के तीनों रस्ट रोगों में किस रस्ट की पहचान पत्तियों की शिराओं के बीच सीधी लंबवत धारियों (Stripes) में व्यवस्थित चमकीले पीले फफोलों से होती है?",
+      "oe": [
+        "Puccinia graminis tritici",
+        "Puccinia sorghi",
+        "Puccinia triticina",
+        "Puccinia striiformis"
+      ],
+      "oh": [
+        "पक्सिनिया ग्रैमिनिस ट्रिटिसाई",
+        "पक्सिनिया सोर्घी",
+        "पक्सिनिया ट्रिटिसिना",
+        "पक्सिनिया स्ट्राईफॉर्मिस"
+      ],
+      "a": 3,
+      "ee": "Puccinia striiformis causes Yellow/Stripe rust (cool foothill regions); P. triticina (recondita) causes Brown/Leaf rust (scattered orange-brown); P. graminis causes Black/Stem rust (elongated torn-epidermis pustules).",
+      "eh": "पक्सिनिया स्ट्राईफॉर्मिस पीला/धारीदार रस्ट, पी. ट्रिटिसिना भूरा/पर्ण रस्ट और पी. ग्रैमिनिस काला/तना रस्ट उत्पन्न करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "False smut of rice (Ustilaginoidea virens)—transforming individual spikelets into large velvety yellow-orange to greenish-black spore balls—is favoured primarily by:",
+      "qh": "धान का आभासी कंडुआ (Ustilaginoidea virens—दानों का मखमली पीले-हरे बीजाणु गोलों में बदलना) मुख्यतः किन परिस्थितियों में अधिक फैलता है?",
+      "oe": [
+        "High humidity and excess nitrogen",
+        "Drought during tillering",
+        "Acidic sandy nursery beds",
+        "Cold dry winter nights"
+      ],
+      "oh": [
+        "उच्च आर्द्रता और अधिक नाइट्रोजन",
+        "कल्ले फूटते समय सूखा",
+        "अम्लीय बलुई नर्सरी क्यारी",
+        "ठंडी शुष्क सर्द रातें"
+      ],
+      "a": 0,
+      "ee": "False smut (Lakshmi disease) is an emerging flowering-stage disease favoured by high relative humidity (>90%), rainfall at booting/heading, and excessive nitrogen fertilization.",
+      "eh": "धान का आभासी कंडुआ बाली निकलते समय उच्च आर्द्रता, वर्षा और अत्यधिक नाइट्रोजन उर्वरक प्रयोग से तीव्रता से बढ़ता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Bakanae disease ('foolish seedling' disease) of rice—which led Japanese scientist E. Kurosawa (1926) to discover gibberellins—is caused by which seed-borne fungus?",
+      "qh": "धान का बकाने रोग ('मूर्ख पौधा' रोग), जिसके अध्ययन से 1926 में ई. कुरोसावा ने जिबरेलिन की खोज की थी, किस बीज-जनित कवक द्वारा होता है?",
+      "oe": [
+        "Sarocladium oryzae",
+        "Fusarium fujikuroi",
+        "Rhizoctonia solani",
+        "Magnaporthe oryzae"
+      ],
+      "oh": [
+        "सारोक्लैडियम ओराइज़ी",
+        "फ्यूजेरियम फुजीकुरोई",
+        "राइज़ोक्टोनिया सोलानाई",
+        "मैग्नापोर्थे ओराइज़ी"
+      ],
+      "a": 1,
+      "ee": "Fusarium fujikuroi (syn. Gibberella fujikuroi / F. moniliforme) secretes gibberellic acid causing abnormal internodal elongation, pale lanky seedlings, and adventitious roots at nodes.",
+      "eh": "फ्यूजेरियम फुजीकुरोई (जिबरेला फुजीकुरोई) जिबरेलिक अम्ल स्रावित कर पौधों को असामान्य लंबा व पीला बना देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which viral disease of rice is uniquely caused by a DUAL complex of two distinct viruses—a spherical RNA virus (RTSV) acting as helper and a bacilliform DNA virus (RTBV) causing symptoms?",
+      "qh": "धान का कौन सा विषाणु रोग दो भिन्न विषाणुओं के संयुक्त परिसर—एक गोलाकार RNA विषाणु (RTSV) और एक दंडाकार DNA विषाणु (RTBV)—द्वारा होता है?",
+      "oe": [
+        "Rice grassy stunt",
+        "Rice ragged stunt",
+        "Rice tungro disease",
+        "Rice stripe disease"
+      ],
+      "oh": [
+        "धान का ग्रासी स्टंट",
+        "धान का रैग्ड स्टंट",
+        "धान का टुंग्रो रोग",
+        "धान का स्ट्राइप रोग"
+      ],
+      "a": 2,
+      "ee": "Rice Tungro Disease (transmitted semi-persistently by green leafhopper Nephotettix virescens) requires RTSV (helper for vector acquisition) + RTBV (symptom determinant).",
+      "eh": "धान का टुंग्रो रोग (हरा फुदका वाहक) दो विषाणुओं RTSV (सहायक) और RTBV (लक्षण कारक) के संयुक्त संक्रमण से होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Late blight of potato (Phytophthora infestans) vs. Early blight of potato (Alternaria solani): which diagnostic lesion morphology unmistakably identifies Early Blight?",
+      "qh": "आलू के पछेती झुलसा (Phytophthora infestans) और अगेती झुलसा (Alternaria solani) में से अगेती झुलसा की स्पष्ट पहचान किस धब्बे की आकृति से होती है?",
+      "oe": [
+        "Water-soaked white-ringed blotches",
+        "Velvety purple lower fuzz",
+        "Black sunken stem cankers",
+        "Concentric target-board brown rings"
+      ],
+      "oh": [
+        "सफेद कवक घेरे वाले जल-सिक्त धब्बे",
+        "मखमली बैंगनी निचला कवक",
+        "काले धँसे हुए तना कैंकर",
+        "संकेंद्रित लक्ष्य-पट्ट (Target-board) छल्ले"
+      ],
+      "a": 3,
+      "ee": "Alternaria solani produces dark brown necrotic spots with concentric 'target-board' rings on older lower leaves first; Phytophthora produces water-soaked lesions with white sporulation on underside.",
+      "eh": "ऑल्टरनेरिया सोलानाई पुरानी निचली पत्तियों पर संकेंद्रित छल्लों (Target-board) वाले भूरे धब्बे बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Potato wart disease (Synchytrium endobioticum)—forming dark cauliflower-like warty outgrowths on tubers—remains restricted in India by domestic quarantine specifically to:",
+      "qh": "आलू का वार्ट रोग (Synchytrium endobioticum—कंदों पर फूलगोभी जैसी काली गांठें) भारत में घरेलू संगरोध द्वारा विशेष रूप से किस क्षेत्र तक सीमित रखा गया है?",
+      "oe": [
+        "Darjeeling hills",
+        "Nilgiri hills",
+        "Shimla hills",
+        "Kodaikanal hills"
+      ],
+      "oh": [
+        "दार्जिलिंग पहाड़ियां",
+        "नीलगिरि पहाड़ियां",
+        "शिमला पहाड़ियां",
+        "कोडाइकनाल पहाड़ियां"
+      ],
+      "a": 0,
+      "ee": "Potato wart (Synchytrium endobioticum, Chytridiomycota) is quarantined to Darjeeling hills (West Bengal); Golden cyst nematode (Globodera) is quarantined to Nilgiri hills.",
+      "eh": "आलू वार्ट रोग दार्जिलिंग पहाड़ियों तक और सुनहरा सिस्ट सूत्रकृमि नीलगिरि पहाड़ियों तक घरेलू संगरोध से सीमित है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Ergot of bajra (Claviceps fusiformis) and ergot of rye (Claviceps purpurea) pose severe human and livestock toxicity ('ergotism') because the hard dark sclerotia contain:",
+      "qh": "बाजरे का अरगट (Claviceps fusiformis) व राई का अरगट मानव और पशुओं में गंभीर विषाक्तता ('अरगॉटिज़्म') पैदा करता है क्योंकि इसके कठोर स्क्लेरोशिया में क्या होता है?",
+      "oe": [
+        "Aflatoxin B1",
+        "Ergot alkaloids",
+        "Fumonisin B1",
+        "Patulin toxin"
+      ],
+      "oh": [
+        "एफ्लाटॉक्सिन B1",
+        "अरगट एल्कलॉइड्स",
+        "फ्यूमोनिसिन B1",
+        "पैटुलिन विष"
+      ],
+      "a": 1,
+      "ee": "Ergot sclerotia contain toxic ergot alkaloids (ergotamine, agroclavine); Aspergillus flavus produces carcinogenic aflatoxin B1 in stored groundnut/maize.",
+      "eh": "अरगट के स्क्लेरोशिया में विषैले अरगट एल्कलॉइड्स (अरगोटामाइन) होते हैं; एस्परजिलस फ्लेवस एफ्लाटॉक्सिन बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Coffee leaf rust (Hemileia vastatrix), which wiped out Sri Lanka's coffee plantations in the 1870s and shifted Britain to tea drinking, produces powdery orange uredia on:",
+      "qh": "1870 के दशक में श्रीलंका के कॉफी बागानों को नष्ट करने वाला कॉफी पर्ण रतुआ (Hemileia vastatrix) नारंगी चूर्णी यूरीडिया कहाँ बनाता है?",
+      "oe": [
+        "Upper leaf surface",
+        "Green berry skin",
+        "Lower leaf surface",
+        "Woody main trunk"
+      ],
+      "oh": [
+        "ऊपरी पर्ण सतह पर",
+        "हरी कॉफी बेरी पर",
+        "निचली पर्ण सतह पर",
+        "काष्ठीय मुख्य तने पर"
+      ],
+      "a": 2,
+      "ee": "Hemileia vastatrix (autoecious/incomplete life cycle rust) forms bright orange-yellow powdery uredial pustules on the lower leaf surface, causing premature defoliation.",
+      "eh": "हेमिलिया वास्टैट्रिक्स पत्तियों की निचली सतह पर चमकीले नारंगी-पीले चूर्णी फफोले बनाता है जिससे पत्तियां झड़ जाती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In mango orchards, 'Black Tip of Mango'—blackening and necrosis of the distal fruit tip prevalent near brick kilns—is a non-parasitic physiological disorder induced by:",
+      "qh": "ईंट भट्ठों के पास स्थित आम के बागों में फल के निचले सिरे का काला पड़ना ('ब्लैक टिप ऑफ मैंगो') किसके कारण होने वाला अजैविक विकार है?",
+      "oe": [
+        "Boron toxicity",
+        "Fungicide drift",
+        "Calcium excess",
+        "Kiln smoke gases"
+      ],
+      "oh": [
+        "बोरॉन विषाक्तता",
+        "कवकनाशी बहाव",
+        "कैल्शियम की अधिकता",
+        "भट्ठे के धुएं की गैसें"
+      ],
+      "a": 3,
+      "ee": "Brick kiln fumes (SO2, CO, ethylene, HF) cause mango black tip; mitigated by spraying 0.6–1.0% borax or washing soda (Na2CO3) and raising kiln chimneys.",
+      "eh": "ईंट भट्ठों की गैसों (SO2, CO, एथिलीन) से आम का ब्लैक टिप होता है; बोरेक्स (0.6–1%) के छिड़काव से इसका प्रबंधन किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In grapevine pathology, which foliar disease produces oily yellow 'oil-spots' on the upper leaf surface and white downy growth strictly on the lower surface under humid weather?",
+      "qh": "अंगूर की फसल में कौन सा पर्ण रोग आर्द्र मौसम में पत्ती की ऊपरी सतह पर तैलीय पीले धब्बे ('ऑयल स्पॉट्स') और निचली सतह पर सफेद रोएंदार वृद्धि बनाता है?",
+      "oe": [
+        "Plasmopara viticola",
+        "Uncinula necator",
+        "Elsinoe ampelina",
+        "Guignardia bidwellii"
+      ],
+      "oh": [
+        "प्लाज्मोपारा विटीकोला",
+        "अनसिनुला नेकेटर",
+        "एल्सिनोई एम्पेलिना",
+        "ग्विग्नार्डिया बिडवेली"
+      ],
+      "a": 0,
+      "ee": "Plasmopara viticola causes grapevine downy mildew (against which Bordeaux mixture was discovered); Uncinula necator causes powdery mildew; Elsinoe ampelina causes anthracnose.",
+      "eh": "प्लाज्मोपारा विटीकोला अंगूर का मृदुरोमिल आसिता (डाउनी मिल्ड्यू) करता है; अनसिनुला नेकेटर चूर्णिल आसिता फैलाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In chickpea (gram), Ascochyta blight (Ascochyta rabiei) spreads explosively during cool wet winters, producing dark pycnidia arranged concentrically on leaves, stems, and pods; its primary survival source is:",
+      "qh": "चने में एस्कोकाइटा झुलसा (Ascochyta rabiei) ठंडी नम सर्दियों में तेजी से फैलता है और पत्तियों व फलियों पर संकेंद्रित पिक्निडिया बनाता है; इसका प्राथमिक जीवितता स्रोत क्या है?",
+      "oe": [
+        "Insect vector salivary glands",
+        "Infected seed and crop debris",
+        "Perennial forest trees",
+        "Irrigation canal sediments"
+      ],
+      "oh": [
+        "कीट वाहक की लार ग्रंथियां",
+        "संक्रमित बीज और फसल अवशेष",
+        "बहुवर्षीय वन वृक्ष",
+        "सिंचाई नहर की गाद"
+      ],
+      "a": 1,
+      "ee": "Ascochyta rabiei is externally and internally seed-borne and survives in infected chickpea stubbles; managed by disease-free seed, crop rotation, and captan/chlorothalonil sprays.",
+      "eh": "एस्कोकाइटा रैबी संक्रमित बीजों और फसल अवशेषों में जीवित रहता है; रोग-मुक्त बीज व फसल चक्र से इसका प्रबंधन होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In mustard/rapeseed, Alternaria blight (Alternaria brassicae) reduces oil content severely; which cultural practice combined with mancozeb/iprodione sprays best minimizes field incidence?",
+      "qh": "सरसों में ऑल्टरनेरिया झुलसा (Alternaria brassicae) तेल की मात्रा घटाता है; मैनकोजेब छिड़काव के साथ कौन सा सस्य उपाय इसके प्रकोप को न्यूनतम करता है?",
+      "oe": [
+        "Late December sowing",
+        "Excessive flood irrigation",
+        "Timely October sowing",
+        "Dense broadcasting method"
+      ],
+      "oh": [
+        "दिसंबर में पछेती बुवाई",
+        "अत्यधिक बाढ़ सिंचाई",
+        "अक्टूबर में समय पर बुवाई",
+        "सघन छिटकवां बुवाई"
+      ],
+      "a": 2,
+      "ee": "Early/timely October sowing allows mustard pods to escape peak humid February conditions favourable to Alternaria brassicae and white rust.",
+      "eh": "अक्टूबर में समय पर बुवाई करने से सरसों की फलियां फरवरी के आर्द्र मौसम से पहले परिपक्व होकर ऑल्टरनेरिया झुलसा से बच जाती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which viral disease of papaya—causing mosaic mottling, shoe-string leaf distortion, and dark green concentric rings on fruits—is transmitted non-persistently by aphids (Myzus persicae)?",
+      "qh": "पपीते का कौन सा विषाणु रोग पत्तियों को फीते जैसा (Shoe-string) और फलों पर गहरे हरे संकेंद्रित छल्ले बनाता है तथा माहू द्वारा अस्थायी रूप से फैलता है?",
+      "oe": [
+        "Papaya leaf curl virus",
+        "Papaya yellow crinkle",
+        "Papaya mosaic virus",
+        "Papaya ringspot virus"
+      ],
+      "oh": [
+        "पपीता पर्ण कुंचन विषाणु",
+        "पपीता पीत क्रिंकल",
+        "पपीता मोज़ेक विषाणु",
+        "पपीता रिंगस्पॉट विषाणु"
+      ],
+      "a": 3,
+      "ee": "Papaya Ringspot Virus (PRSV, Potyvirus) is non-persistently aphid-transmitted; Papaya Leaf Curl Virus (Begomovirus) is whitefly-transmitted.",
+      "eh": "पपीता रिंगस्पॉट विषाणु (PRSV) माहू द्वारा अस्थायी रूप से फैलता है, जबकि पपीता पर्ण कुंचन सफेद मक्खी से फैलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Yellow Vein Mosaic of Okra (bhindi)—turning leaf veins bright yellow and stunting pale marketable fruits—is caused by a Begomovirus (ssDNA) transmitted by:",
+      "qh": "भिंडी का पीत शिरा मोज़ेक रोग (YVMD—शिराओं का पीला पड़ना व फल बौने रहना) किस वाहक द्वारा फैलने वाले बेगोमोवायरस (ssDNA) से होता है?",
+      "oe": [
+        "Bemisia tabaci",
+        "Aphis gossypii",
+        "Amrasca biguttula",
+        "Thrips tabaci"
+      ],
+      "oh": [
+        "बेमिसिया टैबैसी",
+        "एफिस गॉसिपी",
+        "अम्रास्का बाइगुटुला",
+        "थ्रिप्स टैबैसी"
+      ],
+      "a": 0,
+      "ee": "Okra Yellow Vein Mosaic Virus (Begomovirus) is transmitted persistently by whitefly (Bemisia tabaci); resistant varieties include Arka Anamika, Parbhani Kranti, and Pusa Sawani (tolerant).",
+      "eh": "भिंडी का पीत शिरा मोज़ेक सफेद मक्खी (Bemisia tabaci) से फैलता है; अर्का अनामिका व परभणी क्रांति इसकी प्रतिरोधी किस्में हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In turmeric and ginger cultivation, 'Rhizome Rot' (soft rot) causing yellowing of outer leaves and water-soaked foul-smelling decay of underground rhizomes is caused primarily by:",
+      "qh": "हल्दी व अदरक की खेती में बाहरी पत्तियों का पीला पड़ना और भूमिगत प्रकंदों का जल-सिक्त दुर्गंधयुक्त सड़ना ('प्रकंद सड़न') मुख्यतः किसके कारण होता है?",
+      "oe": [
+        "Taphrina maculans",
+        "Pythium aphanidermatum",
+        "Colletotrichum capsici",
+        "Puccinia purpurea"
+      ],
+      "oh": [
+        "टैफ्रिना मैकुलेंस",
+        "पाइथियम अफैनीडर्मेटम",
+        "कोलेटोट्राइकम कैप्सिसी",
+        "पक्सिनिया पर्प्यूरिया"
+      ],
+      "a": 1,
+      "ee": "Pythium aphanidermatum (water-logging favoured Oomycete) causes rhizome soft rot of ginger/turmeric; Taphrina maculans causes turmeric leaf blotch.",
+      "eh": "पाइथियम अफैनीडर्मेटम (जलभराव से बढ़ने वाला ओमाइसिटी) अदरक व हल्दी का प्रकंद सड़न रोग करता है; टैफ्रिना हल्दी का पर्ण धब्बा करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In plant disease diagnosis, which sensitive serological laboratory technique uses enzyme-linked specific antibodies in 96-well microtitre plates to detect plant viruses rapidly?",
+      "qh": "पादप रोग निदान में कौन सी संवेदनशील सीरोलॉजिकल प्रयोगशाला तकनीक 96-वेल प्लेट में एंजाइम-संलग्न विशिष्ट एंटीबॉडी से पादप विषाणुओं की त्वरित पहचान करती है?",
+      "oe": [
+        "Gram staining",
+        "Bordeaux test",
+        "ELISA assay",
+        "Baermann funnel"
+      ],
+      "oh": [
+        "ग्राम अभिरंजन",
+        "बोर्डो परीक्षण",
+        "एलाइजा (ELISA) परीक्षण",
+        "बेयरमैन कीप विधि"
+      ],
+      "a": 2,
+      "ee": "ELISA (Enzyme-Linked Immunosorbent Assay, introduced to plant virology by Clark & Adams, 1977) detects viral coat proteins with high throughput; Baermann funnel extracts active nematodes.",
+      "eh": "एलाइजा (ELISA) एंटीबॉडी-एंटीजन अभिक्रिया द्वारा पादप विषाणुओं की त्वरित पहचान करता है; बेयरमैन कीप सूत्रकृमि पृथक्करण हेतु है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which classical nematode extraction apparatus separates active, motile vermiform nematodes from soil or macerated roots utilizing gravity and water-film migration through tissue paper?",
+      "qh": "कौन सा पारंपरिक सूत्रकृमि निष्कर्षण उपकरण गुरुत्वाकर्षण और टिशू पेपर से जल-प्रवासन द्वारा मिट्टी से सक्रिय गतिशील सूत्रकृमियों को अलग करता है?",
+      "oe": [
+        "Fenwick can",
+        "Soxhlet extractor",
+        "Cobb sieving only",
+        "Baermann funnel"
+      ],
+      "oh": [
+        "फेनविक कैन",
+        "सॉक्सलेट निष्कर्षक",
+        "केवल कॉब चलनी",
+        "बेयरमैन कीप"
+      ],
+      "a": 3,
+      "ee": "Baermann funnel isolates motile active nematodes; Fenwick can extracts dry floating cysts (Heterodera/Globodera) from soil.",
+      "eh": "बेयरमैन कीप सक्रिय गतिशील सूत्रकृमियों को अलग करती है, जबकि फेनविक कैन मिट्टी से सूखे सिस्ट (हेटेरोडेरा/ग्लोबोडेरा) निकालने हेतु है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Slow decline of citrus—characterized by twig dieback, small chlorotic leaves, and poor fruit size—is caused by which semi-endoparasitic nematode feeding on citrus feeder roots?",
+      "qh": "सिट्रस का 'स्लो डिक्लाइन' रोग (टहनियों का सूखना, छोटी पीली पत्तियां व छोटे फल) नींबू की पोषक जड़ों पर आक्रमण करने वाले किस अर्ध-अंतःपरजीवी सूत्रकृमि से होता है?",
+      "oe": [
+        "Tylenchulus semipenetrans",
+        "Radopholus similis",
+        "Rotylenchulus reniformis",
+        "Meloidogyne javanica"
+      ],
+      "oh": [
+        "टाइलेंकुलस सेमीपेनिट्रेंस",
+        "रैडोफोलस सिमिलिस",
+        "रोटाइलेंकुलस रेनीफॉर्मिस",
+        "मेलॉइडोगाइन जैवैनिका"
+      ],
+      "a": 0,
+      "ee": "Tylenchulus semipenetrans (citrus nematode) causes slow decline; Radopholus similis (burrowing nematode) causes spreading decline of citrus and blackhead/toppling disease of banana.",
+      "eh": "टाइलेंकुलस सेमीपेनिट्रेंस सिट्रस का स्लो डिक्लाइन और रैडोफोलस सिमिलिस स्प्रेडिंग डिक्लाइन व केले का टॉपलिंग रोग करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which fungicide belongs to the dithiocarbamate group (broad-spectrum protectant multi-site inhibitor, low resistance risk) combining manganese and zinc ethylene bis-dithiocarbamate?",
+      "qh": "डाइथियोकार्बामेट समूह का कौन सा व्यापक-स्पेक्ट्रम बहु-स्थल सुरक्षात्मक कवकनाशी मैंगनीज और जिंक एथिलीन बिस-डाइथियोकार्बामेट का संयोजन है?",
+      "oe": [
+        "Captan",
+        "Mancozeb",
+        "Thiram",
+        "Chlorothalonil"
+      ],
+      "oh": [
+        "कैप्टान",
+        "मैनकोजेब",
+        "थायरम",
+        "क्लोरोथैलोनिल"
+      ],
+      "a": 1,
+      "ee": "Mancozeb (Dithane M-45 / Indofil M-45) is a multi-site protectant dithiocarbamate fungicide with minimal risk of pathogen resistance.",
+      "eh": "मैनकोजेब (डायथेन M-45) मैंगनीज व जिंक युक्त बहु-स्थल सुरक्षात्मक डाइथियोकार्बामेट कवकनाशी है जिसमें प्रतिरोधकता का जोखिम बहुत कम है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In seed treatment against seed- and soil-borne damping-off fungi, what is the standard recommended dry seed-dressing dose of Thiram or Captan per kilogram of seed?",
+      "qh": "बीज व मृदा-जनित आर्द्रगलन कवकों के विरुद्ध थायरम या कैप्टान से शुष्क बीजोपचार की मानक अनुशंसित मात्रा प्रति किलोग्राम बीज कितनी है?",
+      "oe": [
+        "0.2 to 0.5 g/kg",
+        "8.0 to 10.0 g/kg",
+        "2.0 to 3.0 g/kg",
+        "15.0 to 20.0 g/kg"
+      ],
+      "oh": [
+        "0.2 से 0.5 ग्राम/किग्रा",
+        "8.0 से 10.0 ग्राम/किग्रा",
+        "2.0 से 3.0 ग्राम/किग्रा",
+        "15.0 से 20.0 ग्राम/किग्रा"
+      ],
+      "a": 2,
+      "ee": "Protectant fungicides like Thiram or Captan are applied at 2–3 g/kg seed (systemic carbendazim at 1–2 g/kg; Trichoderma talc formulation at 4–10 g/kg).",
+      "eh": "थायरम या कैप्टान का बीजोपचार 2 से 3 ग्राम/किग्रा बीज की दर से किया जाता है (कार्बेंडाजिम 1–2 ग्राम/किग्रा व ट्राइकोडर्मा 4–10 ग्राम/किग्रा)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which soil-dwelling fluorescent rhizobacterium (PGPR) suppresses soil-borne pathogens via siderophore-mediated iron sequestration, hydrogen cyanide (HCN), and 2,4-DAPG production?",
+      "qh": "कौन सा मृदा-निवासी प्रतिदीप्त राइज़ोबैक्टीरियम (PGPR) सिडेरोफोर द्वारा लौह अवरोधन, HCN और 2,4-DAPG निर्माण से मृदा रोगजनकों को दबाता है?",
+      "oe": [
+        "Rhizobium leguminosarum",
+        "Nitrosomonas europaea",
+        "Azotobacter chroococcum",
+        "Pseudomonas fluorescens"
+      ],
+      "oh": [
+        "राइज़ोबियम लेग्यूमिनोसेरम",
+        "नाइट्रोसोमोनास यूरोपिया",
+        "एज़ोटोबैक्टर क्रूकोकम",
+        "स्यूडोमोनास फ्लोरोसेंस"
+      ],
+      "a": 3,
+      "ee": "Pseudomonas fluorescens suppresses Fusarium, Pythium, and Rhizoctonia via fluorescent siderophores (pyoverdine), 2,4-diacetylphloroglucinol (DAPG), and ISR induction.",
+      "eh": "स्यूडोमोनास फ्लोरोसेंस सिडेरोफोर (आयरन अवरोधन), 2,4-DAPG व प्रेरित प्रणालीगत प्रतिरोध (ISR) द्वारा मृदा रोगजनकों को नियंत्रित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the biological control of Crown Gall (Agrobacterium tumefaciens) in stone-fruit nurseries, dipping roots in which non-pathogenic bacterial strain producing agrocin-84 achieves near-total protection?",
+      "qh": "पत्थर-फल (स्टोन फ्रूट) नर्सरी में क्राउन गॉल के जैविक नियंत्रण हेतु एग्रोसिन-84 उत्पन्न करने वाले किस अ-रोगजनक जीवाणु प्रभेद के घोल में जड़ें डुबोई जाती हैं?",
+      "oe": [
+        "Agrobacterium radiobacter K84",
+        "Bacillus subtilis QST",
+        "Streptomyces griseoviridis",
+        "Pseudomonas syringae"
+      ],
+      "oh": [
+        "एग्रोबैक्टीरियम रेडियोबैक्टर K84",
+        "बैसिलस सबटिलिस QST",
+        "स्ट्रेप्टोमाइसीज़ ग्रिसियोविरिडिस",
+        "स्यूडोमोनास सिरिंजी"
+      ],
+      "a": 0,
+      "ee": "Agrobacterium radiobacter strain K84 (first commercial bacterial bio-control agent, Kerr 1972) produces bacteriocin agrocin-84 inhibiting virulent A. tumefaciens.",
+      "eh": "एग्रोबैक्टीरियम रेडियोबैक्टर प्रभेद K84 एग्रोसिन-84 बैक्टीरियोसिन बनाकर रोगजनक क्राउन गॉल जीवाणु को रोकता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In wheat and barley, loose smut control by 'Solar Heat Treatment' (soaking seed in water for 4 hours in the morning followed by 4 hours of hot May-June afternoon sun drying) was devised by:",
+      "qh": "गेहूँ के अनावृत कंडुआ नियंत्रण हेतु 'सौर ऊष्मा उपचार' (मई-जून में सुबह 4 घंटे पानी में भिगोकर दोपहर 4 घंटे तेज धूप में सुखाना) किसने विकसित किया था?",
+      "oe": [
+        "J.L. Jensen",
+        "Luthra and Sattar",
+        "B.B. Mundkur",
+        "M.J. Thirumalachar"
+      ],
+      "oh": [
+        "जे.एल. जेनसन",
+        "लूथरा और सत्तार",
+        "बी.बी. मुंडकुर",
+        "एम.जे. थिरुमलाचार"
+      ],
+      "a": 1,
+      "ee": "Luthra & Sattar (1934) developed Solar Heat Treatment in Punjab; J.L. Jensen (1888) developed Hot Water Treatment (52°C for 10 min).",
+      "eh": "लूथरा और सत्तार (1934) ने पंजाब में सौर ऊष्मा उपचार विकसित किया, जबकि जे.एल. जेनसन (1888) ने गर्म जल उपचार खोजा था।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In fungicide resistance management (FRAC guidelines), why do single-site systemic fungicides (e.g., strobilurins, metalaxyl, benzimidazoles) face MUCH higher resistance risk than mancozeb or copper?",
+      "qh": "कवकनाशी प्रतिरोध प्रबंधन (FRAC) में, एकल-स्थल सर्वांगी कवकनाशियों (स्ट्रोबिलुरिन, मेटालैक्सिल) में मैनकोजेब या कॉपर की तुलना में प्रतिरोध का जोखिम अधिक क्यों होता है?",
+      "oe": [
+        "They degrade faster in soil",
+        "They lack foliar rainfastness",
+        "Single point mutation confers resistance",
+        "They stimulate spore germination"
+      ],
+      "oh": [
+        "वे मिट्टी में तेजी से नष्ट होते हैं",
+        "उनमें वर्षा-प्रतिरोधकता कम होती है",
+        "एकल बिंदु उत्परिवर्तन से प्रतिरोध आ जाता है",
+        "वे बीजाणु अंकुरण को बढ़ाते हैं"
+      ],
+      "a": 2,
+      "ee": "Single-site fungicides target one specific enzyme/receptor, so a single target-gene point mutation renders the pathogen resistant; multi-site fungicides (mancozeb, copper) disrupt multiple enzymes simultaneously.",
+      "eh": "एकल-स्थल कवकनाशी एक ही एंजाइम पर कार्य करते हैं, अतः एकल जीन उत्परिवर्तन से प्रतिरोध उत्पन्न हो जाता है; बहु-स्थल कवकनाशी अनेक एंजाइम रोकते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which physiological disease of rice—known as 'Khaira disease' and discovered by Y.L. Nene (1966) at Pantnagar—causes reddish-brown bronzing of leaves and is corrected by 0.5% ZnSO4 spray?",
+      "qh": "वाई.एल. नेने (1966) द्वारा पंतनगर में खोजा गया धान का 'खैरा रोग' (पत्तियों पर लाल-भूरे धब्बे) किसकी कमी से होता है जिसे 0.5% ZnSO4 छिड़काव से ठीक करते हैं?",
+      "oe": [
+        "Iron deficiency",
+        "Manganese deficiency",
+        "Boron deficiency",
+        "Zinc deficiency"
+      ],
+      "oh": [
+        "लौह तत्व की कमी",
+        "मैंगनीज की कमी",
+        "बोरॉन की कमी",
+        "जिंक (जस्ता) की कमी"
+      ],
+      "a": 3,
+      "ee": "Khaira disease of rice (Y.L. Nene, 1966) is caused by Zinc deficiency in calcareous/high-pH submerged soils and is cured by foliar spray of 0.5% ZnSO4 + 0.25% slaked lime.",
+      "eh": "धान का खैरा रोग (वाई.एल. नेने, 1966) जिंक की कमी से होता है और 0.5% जिंक सल्फेट + 0.25% बुझा चूना के छिड़काव से ठीक होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In coconut palms of Kerala, the devastating 'Root (Wilt) Disease' causing flaccidity, rib-like bending of leaflets, and yellowing is associated with which phloem-limited pathogen?",
+      "qh": "केरल के नारियल बागानों में पत्तियों का लटकना, पर्णकों का मुड़ना और पीलापन उत्पन्न करने वाला विनाशकारी 'रूट (विल्ट) रोग' किस फ्लोएम-सीमित रोगजनक से जुड़ा है?",
+      "oe": [
+        "Phytoplasma",
+        "Ganoderma lucidum",
+        "Phytophthora palmivora",
+        "Bursaphelenchus cocophilus"
+      ],
+      "oh": [
+        "फाइटोप्लाज्मा",
+        "गैनोडर्मा ल्यूसिडम",
+        "फाइटोफ्थोरा पामीवोरा",
+        "बर्साफेलेंकस कोकोफिलस"
+      ],
+      "a": 0,
+      "ee": "Coconut root (wilt) is caused by a Phytoplasma vectored by lace bug (Stephanitis typica) and planthopper (Proutista moesta); Phytophthora palmivora causes bud rot.",
+      "eh": "नारियल का रूट (विल्ट) रोग फाइटोप्लाज्मा द्वारा (लेस बग वाहक) होता है, जबकि फाइटोफ्थोरा पामीवोरा बड रॉट करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The destructive 'Bunchy Top of Banana'—converting emerging leaves into narrow erect rosettes with dark green 'Morse-code' streaks along veins—is transmitted persistently by:",
+      "qh": "केले का विनाशकारी 'बंची टॉप' रोग (शिराओं पर गहरे हरे 'मोर्स-कोड' निशान व गुच्छेदार पत्तियां) किस कीट वाहक द्वारा स्थायी रूप से फैलता है?",
+      "oe": [
+        "Myzus persicae",
+        "Pentalonia nigronervosa",
+        "Aphis gossypii",
+        "Bemisia tabaci"
+      ],
+      "oh": [
+        "माइज़स पर्सिकी",
+        "पेंटालोनिया नाइग्रोनर्वोसा",
+        "एफिस गॉसिपी",
+        "बेमिसिया टैबैसी"
+      ],
+      "a": 1,
+      "ee": "Banana Bunchy Top Virus (Babuvirus, circular ssDNA) is transmitted persistently by the dark banana aphid Pentalonia nigronervosa; managed via virus-free tissue culture plants and roguing.",
+      "eh": "बनाना बंची टॉप विषाणु केले के काले माहू (Pentalonia nigronervosa) द्वारा स्थायी रूप से फैलता है।"
+    }
+  ]
+}

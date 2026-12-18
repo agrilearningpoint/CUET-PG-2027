@@ -1,0 +1,641 @@
+{
+  "slug": "day48_subj2",
+  "title": "Day 48 · Subject Test 2 — Plant Pathology Part B (Fungicides, Bio-agents, Major Crop Diseases & Nematology)",
+  "day": 48,
+  "phase": "Phase 3: Subject-Wise Tests",
+  "note_id": "N51-N55",
+  "duration_seconds": 1800,
+  "contents_summary": "Plant Pathology Part B: Fungicides, Bio-agents, Major Crop Diseases & Nematology (30 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Bordeaux mixture—the historic first foliar copper fungicide discovered accidentally by Millardet in 1882 against grapevine downy mildew—is prepared using which standard 5:5:50 ingredients?",
+      "qh": "1882 में मिलार्डेट द्वारा अंगूर के मृदुरोमिल आसिता के विरुद्ध खोजा गया प्रथम पर्ण कवकनाशी 'बोर्डो मिश्रण' किन मानक घटकों से तैयार किया जाता है?",
+      "oe": [
+        "Copper sulphate + Quicklime + Water",
+        "Copper chloride + Gypsum + Water",
+        "Copper oxide + Sulphur + Water",
+        "Zinc sulphate + Quicklime + Water"
+      ],
+      "oh": [
+        "कॉपर सल्फेट + बुझा चूना + जल",
+        "कॉपर क्लोराइड + जिप्सम + जल",
+        "कॉपर ऑक्साइड + गंधक + जल",
+        "जिंक सल्फेट + बुझा चूना + जल"
+      ],
+      "a": 0,
+      "ee": "Bordeaux mixture (1%) = 1 kg CuSO4·5H2O + 1 kg CaO (quicklime) + 100 L water (original 5 lb : 5 lb : 50 gal); Burgundy mixture substitutes sodium carbonate for lime.",
+      "eh": "बोर्डो मिश्रण में कॉपर सल्फेट, चूना (CaO) और जल प्रयुक्त होता है; बरगंडी मिश्रण में चूने के स्थान पर सोडियम कार्बोनेट लेते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which systemic phenylamide fungicide specifically targets Oomycete pathogens (downy mildews, Pythium damping-off, Phytophthora late blight) by inhibiting fungal RNA polymerase I?",
+      "qh": "कौन सा सर्वांगी फेनिलएमाइड कवकनाशी कवक RNA पॉलीमरेज़-I को बाधित कर विशेष रूप से ओमाइसिटीज़ रोगजनकों (मृदुरोमिल आसिता, पछेती झुलसा) को नियंत्रित करता है?",
+      "oe": [
+        "Carbendazim",
+        "Metalaxyl",
+        "Propiconazole",
+        "Carboxin"
+      ],
+      "oh": [
+        "कार्बेंडाजिम",
+        "मेटालैक्सिल",
+        "प्रोपिकोनाजोल",
+        "कार्बोक्सिन"
+      ],
+      "a": 1,
+      "ee": "Metalaxyl (Ridomil/Apron) is specifically active against Oomycetes; carbendazim (benzimidazole) targets Ascomycetes/Deuteromycetes; carboxin targets Basidiomycetes (smuts/Rhizoctonia).",
+      "eh": "मेटालैक्सिल विशेषतः ओमाइसिटीज़ (डाउनी मिल्ड्यू व पछेती झुलसा) के विरुद्ध प्रभावी है, जबकि कार्बोक्सिन बेसिडियोमाइसिटीज़ (कंडुआ) पर कार्य करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Triazole fungicides (such as tebuconazole, propiconazole, and hexaconazole) are broad-spectrum systemic protectants and eradicants acting via inhibition of:",
+      "qh": "ट्रायज़ोल कवकनाशी (जैसे टेबुकोनाजोल, प्रोपिकोनाजोल, हेक्साकोनाजोल) व्यापक-स्पेक्ट्रम सर्वांगी कवकनाशी हैं जो किस जैव-संश्लेषण को रोककर कार्य करते हैं?",
+      "oe": [
+        "Beta-tubulin assembly",
+        "Succinate dehydrogenase",
+        "Ergosterol biosynthesis",
+        "Chitin polymerization"
+      ],
+      "oh": [
+        "बीटा-ट्यूबुलिन संयोजन",
+        "सक्सिनेट डिहाइड्रोजनेज़",
+        "एर्गोस्टेरॉल जैव-संश्लेषण",
+        "काइटिन बहुलीकरण"
+      ],
+      "a": 2,
+      "ee": "Triazoles are Demethylation Inhibitors (DMIs) blocking C-14 alpha-demethylase in fungal ergosterol (cell membrane sterol) synthesis; benzimidazoles block beta-tubulin.",
+      "eh": "ट्रायज़ोल (DMI) कवक कोशिका झिल्ली के एर्गोस्टेरॉल जैव-संश्लेषण को रोकते हैं, जबकि बेंज़िमिडाजोल बीटा-ट्यूबुलिन पर कार्य करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Strobilurin fungicides (e.g., azoxystrobin, pyraclostrobin)—originally inspired by the wood-rotting mushroom Strobilurus tenacellus—act as QoI inhibitors blocking:",
+      "qh": "स्ट्रोबिलुरिन कवकनाशी (जैसे एज़ोक्सीस्ट्रोबिन) जो QoI अवरोधक हैं, कवक कोशिका में किस प्रमुख जैव-रासायनिक प्रक्रिया को अवरुद्ध करते हैं?",
+      "oe": [
+        "Amino acid transamination",
+        "Nucleic acid transcription",
+        "Cell wall glucan synthesis",
+        "Mitochondrial electron transport"
+      ],
+      "oh": [
+        "अमीनो अम्ल ट्रांसएमिनेशन",
+        "न्यूक्लिक अम्ल अनुलेखन",
+        "कोशिका भित्ति ग्लूकेन संश्लेषण",
+        "माइटोकॉन्ड्रियल इलेक्ट्रॉन परिवहन"
+      ],
+      "a": 3,
+      "ee": "Strobilurins bind the Qo site of cytochrome bc1 complex (Complex III) in mitochondrial respiration, halting ATP synthesis.",
+      "eh": "स्ट्रोबिलुरिन माइटोकॉन्ड्रियल श्वसन के साइटोक्रोम bc1 कॉम्प्लेक्स के Qo स्थल से जुड़कर ATP निर्माण रोक देते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which systemic fungicide introduced by von Schmeling and Kulka (1966) was the world's FIRST commercial systemic fungicide, revolutionizing control of loose smut of wheat?",
+      "qh": "1966 में वॉन श्मेलिंग और कुल्का द्वारा विकसित विश्व का पहला व्यावसायिक सर्वांगी कवकनाशी कौन सा था जिसने गेहूँ के अनावृत कंडुआ नियंत्रण में क्रांति लाई?",
+      "oe": [
+        "Carboxin",
+        "Benomyl",
+        "Triadimefon",
+        "Fosetyl-Al"
+      ],
+      "oh": [
+        "कार्बोक्सिन",
+        "बेनोमाइल",
+        "ट्रायडिमेफॉन",
+        "फॉसेटिल-एल"
+      ],
+      "a": 0,
+      "ee": "Carboxin (Vitavax, an oxathiin / SDHI fungicide, 1966) was the first true systemic fungicide, highly effective against Basidiomycetes (smuts, Rhizoctonia).",
+      "eh": "कार्बोक्सिन (विटावैक्स, 1966) विश्व का प्रथम सर्वांगी कवकनाशी था जो अनावृत कंडुआ व राइज़ोक्टोनिया के विरुद्ध अत्यंत प्रभावी है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Elemental sulphur and wettable sulphur dusts are widely used against powdery mildews, yet they must NOT be sprayed on cucurbits or apples during hot sunny days (>35°C) due to:",
+      "qh": "गंधक चूर्ण व घुलनशील गंधक चूर्णिल आसिता के विरुद्ध प्रयुक्त होते हैं, लेकिन तेज धूप (>35°C) में कद्दूवर्गीय फसलों पर इसका छिड़काव क्यों नहीं करना चाहिए?",
+      "oe": [
+        "Rapid volatilization loss",
+        "Severe phytotoxicity scorching",
+        "Beneficial bee poisoning",
+        "Alkaline soil precipitation"
+      ],
+      "oh": [
+        "तीव्र वाष्पीकरण हानि",
+        "गंभीर पादप-विषाक्तता झुलसन",
+        "मधुमक्खी विषाक्तता",
+        "क्षारीय मृदा अवक्षेपण"
+      ],
+      "a": 1,
+      "ee": "Sulphur is 'sulphur-shy' on cucurbits and certain apple varieties, causing severe leaf scorching (phytotoxicity) at temperatures above 32–35°C.",
+      "eh": "कद्दूवर्गीय फसलें गंधक-संवेदनशील होती हैं; 35°C से ऊपर छिड़काव करने से पत्तियों में गंभीर झुलसन (फाइटो-टॉक्सिसिटी) होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The antagonistic biocontrol fungus Trichoderma viride / T. harzianum suppresses soil-borne pathogens like Rhizoctonia, Pythium, and Fusarium through which combined mechanisms?",
+      "qh": "मृदा-जनित रोगजनकों (राइज़ोक्टोनिया, पाइथियम, फ्यूजेरियम) के विरुद्ध जैव-नियंत्रक कवक ट्राइकोडर्मा विरिडी / हार्जिएनम किन संयुक्त क्रियाविधियों से कार्य करता है?",
+      "oe": [
+        "Virus cross-protection only",
+        "Vector predation and shading",
+        "Mycoparasitism and antibiosis",
+        "Cuticular wax dissolution"
+      ],
+      "oh": [
+        "केवल विषाणु क्रॉस-प्रोटेक्शन",
+        "वाहक शिकार और छायांकन",
+        "कवक-परजीविता और प्रतिजैविकता",
+        "क्यूटिकुलर मोम विघटन"
+      ],
+      "a": 2,
+      "ee": "Trichoderma coils around host hyphae secreting chitinases/glucanases (mycoparasitism), produces gliotoxin/viridin (antibiosis), and outcompetes pathogens for rhizosphere space.",
+      "eh": "ट्राइकोडर्मा कवक-परजीविता (काइटिनेज़/ग्लूकेनेज़ स्राव), प्रतिजैविकता (ग्लियोटॉक्सिन) और जड़-क्षेत्र प्रतिस्पर्धा द्वारा रोगजनकों को दबाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Rice blast (Magnaporthe oryzae)—exhibiting characteristic spindle-shaped spots with grey centres and dark brown margins—is most effectively managed chemically with which specific melanin-biosynthesis inhibitor?",
+      "qh": "धान के झोंका रोग (Magnaporthe oryzae—धूसर केंद्र वाले तकुआकार धब्बे) के रासायनिक प्रबंधन हेतु कौन सा विशिष्ट मेलैनिन-जैवसंश्लेषण अवरोधक सर्वाधिक प्रभावी है?",
+      "oe": [
+        "Validamycin",
+        "Streptocycline",
+        "Hexaconazole",
+        "Tricyclazole"
+      ],
+      "oh": [
+        "वैलिडामाइसिन",
+        "स्ट्रेप्टोसाइक्लिन",
+        "हेक्साकोनाजोल",
+        "ट्राइसाइक्लाज़ोल"
+      ],
+      "a": 3,
+      "ee": "Tricyclazole (0.06%) inhibits appressorial melanin biosynthesis needed for host penetration in rice blast; validamycin controls sheath blight (Rhizoctonia solani).",
+      "eh": "ट्राइसाइक्लाज़ोल एप्रेसोरियल मेलैनिन संश्लेषण रोककर धान झोंका नियंत्रित करता है; वैलिडामाइसिन शीथ ब्लाइट के लिए प्रयुक्त होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The Great Bengal Famine of 1943, which caused severe rice crop failure across eastern India, was triggered by an epiphytotic of which fungal disease?",
+      "qh": "1943 का भीषण बंगाल अकाल, जिसने पूर्वी भारत में धान की फसल को भारी क्षति पहुँचाई थी, किस कवक जनित रोग की महामारी के कारण हुआ था?",
+      "oe": [
+        "Brown spot of rice",
+        "Rice blast",
+        "Rice sheath blight",
+        "False smut of rice"
+      ],
+      "oh": [
+        "धान का भूरा धब्बा रोग",
+        "धान का झोंका रोग",
+        "धान का शीथ ब्लाइट",
+        "धान का आभासी कंडुआ"
+      ],
+      "a": 0,
+      "ee": "Brown spot of rice caused by Bipolaris oryzae (Helminthosporium oryzae / Cochliobolus miyabeanus) caused the 1943 Bengal Famine, aggravated by poor soil nutrition and cyclones.",
+      "eh": "बाइपोलैरिस ओराइज़ी (हेल्मिन्थोस्पोरियम ओराइज़ी) द्वारा होने वाले धान के भूरे धब्बे रोग ने 1943 का बंगाल अकाल उत्पन्न किया था।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In bacterial leaf blight (BLB) of rice caused by Xanthomonas oryzae pv. oryzae, which acute seedling/early-tillering phase results in rapid systemic wilting and plant death?",
+      "qh": "ज़ैंथोमोनास ओराइज़ी द्वारा होने वाले धान के जीवाणु पर्ण झुलसा (BLB) की किस तीव्र प्रारंभिक अवस्था में पूरा पौधा शीघ्र मुरझाकर सूख जाता है?",
+      "oe": [
+        "Leaf blight phase",
+        "Kresek phase",
+        "Pale yellow phase",
+        "Neck rot phase"
+      ],
+      "oh": [
+        "पर्ण झुलसा अवस्था",
+        "क्रेसेक अवस्था",
+        "हल्का पीला चरण",
+        "ग्रीवा सड़न अवस्था"
+      ],
+      "a": 1,
+      "ee": "Kresek (systemic vascular wilting 1–3 weeks after transplanting) is the most destructive phase of rice BLB, often confused with stem borer dead heart.",
+      "eh": "क्रेसेक (रोपाई के 1–3 सप्ताह बाद संवहनी म्लानि) धान जीवाणु पर्ण झुलसा की सर्वाधिक विनाशकारी अवस्था है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Karnal bunt of wheat—discovered by Mitra (1931) at Karnal and producing a distinct fishy odour (trimethylamine) in partially bunted grains—is caused by:",
+      "qh": "मित्रा (1931) द्वारा करनाल में खोजा गया गेहूँ का करनाल बंट रोग, जिसमें संक्रमित दानों से सड़ी मछली जैसी गंध (ट्राइमेथिलएमीन) आती है, किसके कारण होता है?",
+      "oe": [
+        "Ustilago tritici",
+        "Tilletia caries",
+        "Neovossia indica",
+        "Urocystis agropyri"
+      ],
+      "oh": [
+        "अस्टिलैगो ट्रिटिसाई",
+        "टिलेटिया कैरीज़",
+        "नियोवोसिया इंडिका",
+        "यूरोसिस्टिस एग्रोपायरी"
+      ],
+      "a": 2,
+      "ee": "Neovossia indica (syn. Tilletia indica) causes Karnal bunt (partial bunt, air-borne floral infection, quarantine pest for wheat exports); trimethylamine produces the fishy smell.",
+      "eh": "नियोवोसिया इंडिका (टिलेटिया इंडिका) गेहूँ का करनाल बंट करता है; इसमें ट्राइमेथिलएमीन के कारण मछली जैसी गंध आती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the epidemiology of wheat rusts in India (established by K.C. Mehta), the primary inoculum of Black (stem) rust and Brown (leaf) rust survives over summer NOT on barberry, but on:",
+      "qh": "के.सी. मेहता द्वारा स्थापित भारतीय गेहूँ रस्ट महामारी विज्ञान के अनुसार, काला व भूरा रस्ट का प्राथमिक इनोकुलम गर्मियों में बर्बरी के बजाय कहाँ जीवित रहता है?",
+      "oe": [
+        "Plains soil debris",
+        "Wild mustard weeds",
+        "Stored seed embryos",
+        "Volunteer wheat in hills"
+      ],
+      "oh": [
+        "मैदानी मृदा अवशेषों में",
+        "जंगली सरसों खरपतवार पर",
+        "भंडारित बीज भ्रूण में",
+        "पहाड़ियों के स्व-उगे गेहूँ पर"
+      ],
+      "a": 3,
+      "ee": "Prof. K.C. Mehta proved that rust uredospores survive summer on self-sown/volunteer wheat in the Himalayas (North) and Nilgiri/Pulney hills (South) and blow down to plains in winter.",
+      "eh": "प्रो. के.सी. मेहता ने सिद्ध किया कि रस्ट के यूरीडोस्पोर गर्मियों में हिमालय व नीलगिरि की पहाड़ियों के स्व-उगे गेहूँ पर जीवित रहते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Sugarcane red rot—popularly called the 'Cancer of Sugarcane' and displaying white transverse patches across reddened internal pith with an alcoholic odour—is caused by:",
+      "qh": "'गन्ने का कैंसर' कहे जाने वाला लाल सड़न रोग, जिसमें चीरे हुए गन्ने के लाल गूदे में सफेद आड़ी धारियां और अल्कोहल जैसी गंध आती है, किसके कारण होता है?",
+      "oe": [
+        "Colletotrichum falcatum",
+        "Sporisorium scitamineum",
+        "Ceratocystis paradoxa",
+        "Fusarium moniliforme"
+      ],
+      "oh": [
+        "कोलेटोट्राइकम फाल्केटम",
+        "स्पोरीसोरियम सिटैमीनियम",
+        "सेराटोसिस्टिस पैराडॉक्सा",
+        "फ्यूजेरियम मोनीलीफॉर्मी"
+      ],
+      "a": 0,
+      "ee": "Colletotrichum falcatum (perfect stage: Glomerella tucumanensis) causes sugarcane red rot; Sporisorium scitamineum causes whip smut; Ceratocystis causes pineapple disease.",
+      "eh": "कोलेटोट्राइकम फाल्केटम (ग्लोमेरेला टुकुमैनेंसिस) गन्ने का लाल सड़न रोग करता है; स्पोरीसोरियम कंडुआ रोग फैलाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In pearl millet (bajra), the 'Green Ear Disease' where floral parts transform into twisted leafy structures (virescence/phyllody) is caused by which obligate oomycete?",
+      "qh": "बाजरे का 'हरित बाली रोग' (Green Ear Disease), जिसमें बाली के पुष्पीय भाग मुड़ी हुई पत्तियों जैसी संरचनाओं में बदल जाते हैं, किस अविकल्पी ओमाइसिटी से होता है?",
+      "oe": [
+        "Claviceps fusiformis",
+        "Sclerospora graminicola",
+        "Tolyposporium penicillariae",
+        "Puccinia penniseti"
+      ],
+      "oh": [
+        "क्लैविसेप्स फ्यूसीफॉर्मिस",
+        "स्क्लेरोस्पोरा ग्रैमिनिकोला",
+        "टोलीपोस्पोरियम पेनीसिलेरी",
+        "पक्सिनिया पेनीसेटी"
+      ],
+      "a": 1,
+      "ee": "Sclerospora graminicola causes downy mildew / green ear of bajra (controlled by metalaxyl seed treatment); Claviceps fusiformis causes ergot (honeydew + toxic sclerotia).",
+      "eh": "स्क्लेरोस्पोरा ग्रैमिनिकोला बाजरे का हरित बाली रोग करता है; क्लैविसेप्स फ्यूसीफॉर्मिस अरगट रोग फैलाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Early leaf spot (Cercospora arachidicola) and Late leaf spot (Phaeoisariopsis personata) together constitute the destructive 'Tikka disease' of groundnut; how are they distinguished in the field?",
+      "qh": "मूंगफली का विनाशकारी 'टिक्का रोग' अगेती व पछेती पर्ण धब्बा से मिलकर बनता है; खेत में अगेती धब्बा (Cercospora arachidicola) को पछेती धब्बा से कैसे पहचानते हैं?",
+      "oe": [
+        "Black spots without halo",
+        "White powdery upper growth",
+        "Brown spots with yellow halo",
+        "Orange pustules on stem"
+      ],
+      "oh": [
+        "बिना पीले घेरे के काले धब्बे",
+        "ऊपरी सतह पर सफेद चूर्ण",
+        "पीले घेरे युक्त भूरे धब्बे",
+        "तने पर नारंगी फफोले"
+      ],
+      "a": 2,
+      "ee": "Early leaf spot (C. arachidicola) produces irregular brown spots surrounded by a distinct yellow halo; Late leaf spot (P. personata) produces smaller circular dark brown/black spots without a prominent halo.",
+      "eh": "अगेती टिक्का (C. arachidicola) में भूरे धब्बों के चारों ओर स्पष्ट पीला घेरा (Halo) होता है, जबकि पछेती टिक्का के धब्बे गहरे काले व बिना पीले घेरे के होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Pigeonpea sterility mosaic disease—known as the 'Green Plague' because infected bushes stay lush green without bearing flowers or pods—is transmitted by which vector?",
+      "qh": "'ग्रीन प्लेग' कहे जाने वाला अरहर का बंध्यता मोज़ेक रोग, जिसमें पौधे हरे रहते हैं पर फूल-फलियां नहीं लगते, किस वाहक द्वारा फैलता है?",
+      "oe": [
+        "Bemisia tabaci",
+        "Thrips tabaci",
+        "Aphis craccivora",
+        "Aceria cajani"
+      ],
+      "oh": [
+        "बेमिसिया टैबैसी",
+        "थ्रिप्स टैबैसी",
+        "एफिस क्रैकीवोरा",
+        "एसिरिया कैजनी"
+      ],
+      "a": 3,
+      "ee": "Pigeonpea Sterility Mosaic Virus (Emaravirus) is transmitted by the eriophyid mite Aceria cajani; Mungbean Yellow Mosaic Virus (MYMV) is transmitted by whitefly (Bemisia tabaci).",
+      "eh": "अरहर बंध्यता मोज़ेक विषाणु एरियोफायड माइट एसिरिया कैजनी द्वारा फैलता है, जबकि मूंग का पीत मोज़ेक सफेद मक्खी से फैलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which bacterial disease of cotton manifests sequentially in four distinct phases: seedling blight, angular leaf spot, vein blight (black arm), and boll rot?",
+      "qh": "कपास का कौन सा जीवाणु रोग क्रमशः चार चरणों—अंकुर झुलसा, कोणीय पर्ण धब्बा, ब्लैक आर्म (तना झुलसा) और टिंडा सड़न—में प्रकट होता है?",
+      "oe": [
+        "Xanthomonas bacterial blight",
+        "Ralstonia wilt",
+        "Pseudomonas leaf blotch",
+        "Agrobacterium stem gall"
+      ],
+      "oh": [
+        "ज़ैंथोमोनास जीवाणु झुलसा",
+        "राल्स्टोनिया उकठा",
+        "स्यूडोमोनास पर्ण धब्बा",
+        "एग्रोबैक्टीरियम तना गांठ"
+      ],
+      "a": 0,
+      "ee": "Xanthomonas citri pv. malvacearum causes angular leaf spot / black arm of cotton, surviving on fuzzy seed coat (delinting with conc. H2SO4 eliminates external inoculum).",
+      "eh": "ज़ैंथोमोनास सिट्री पीवी. माल्वेसिएरम कपास का कोणीय पर्ण धब्बा व ब्लैक आर्म रोग करता है; सल्फ्यूरिक अम्ल से बीज रोआं हटाने पर नियंत्रण होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Citrus canker—producing raised corky crater-like lesions surrounded by a yellow halo on leaves, twigs, and fruits—is caused by Xanthomonas citri subsp. citri and aggravated by:",
+      "qh": "नींबू का कैंकर रोग (पत्तियों व फलों पर पीले घेरे युक्त उभरे कॉर्क जैसे घाव) ज़ैंथोमोनास सिट्री से होता है और किस कीट द्वारा इसकी तीव्रता बढ़ जाती है?",
+      "oe": [
+        "Citrus psylla",
+        "Citrus leaf miner",
+        "Citrus whitefly",
+        "Citrus blackfly"
+      ],
+      "oh": [
+        "सिट्रस साइला",
+        "सिट्रस पर्ण सुरंगक",
+        "सिट्रस सफेद मक्खी",
+        "सिट्रस ब्लैकफ्लाई"
+      ],
+      "a": 1,
+      "ee": "Citrus leaf miner (Phyllocnistis citrella) galleries create entry wounds for Xanthomonas citri (canker); Citrus psylla (Diaphorina citri) vectors Citrus Greening (Huanglongbing).",
+      "eh": "सिट्रस लीफ माइनर द्वारा बनाए घावों से कैंकर जीवाणु प्रवेश करता है, जबकि सिट्रस साइला ग्रीनिंग रोग (HLB) का वाहक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Panama wilt of banana—a devastating vascular wilt particularly destructive to Gros Michel and Rasthali cultivars (while Cavendish is resistant to Race 1)—is caused by:",
+      "qh": "केले का विनाशकारी पनामा उकठा रोग (जो रस्थली व ग्रोस मिशेल किस्मों को भारी क्षति पहुँचाता है) किस कवक द्वारा होता है?",
+      "oe": [
+        "Mycosphaerella musicola",
+        "Ralstonia solanacearum",
+        "Fusarium oxysporum f.sp. cubense",
+        "Gloeosporium musarum"
+      ],
+      "oh": [
+        "माइकोस्फेरेला म्यूसिकोला",
+        "राल्स्टोनिया सोलानेसियरम",
+        "फ्यूजेरियम ऑक्सीस्पोरम क्यूबेंस",
+        "ग्लोइओस्पोरियम म्यूसेरम"
+      ],
+      "a": 2,
+      "ee": "Fusarium oxysporum f.sp. cubense (Foc; Tropical Race 4 now threatens Cavendish too) causes Panama wilt; Mycosphaerella causes Sigatoka leaf spot; Ralstonia causes Moko bacterial wilt.",
+      "eh": "फ्यूजेरियम ऑक्सीस्पोरम क्यूबेंस केले का पनामा उकठा, माइकोस्फेरेला सिगाटोका धब्बा और राल्स्टोनिया मोको जीवाणु उकठा करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Apple scab (Venturia inaequalis), which devastated Kashmir orchards in 1973, overwinters in fallen dead leaves as which sexual fruiting body releasing ascospores in spring?",
+      "qh": "कश्मीर के सेब बागों को भारी क्षति पहुँचाने वाला सेब का स्कैब रोग (Venturia inaequalis) गिरी सूखी पत्तियों में किस लैंगिक फलकाय के रूप में शीतकाल बिताता है?",
+      "oe": [
+        "Cleistothecium",
+        "Pycnidium",
+        "Apothecium",
+        "Pseudothecium"
+      ],
+      "oh": [
+        "क्लीस्टोथीसियम",
+        "पिक्निडियम",
+        "एपोथीसियम",
+        "स्यूडोथीसियम"
+      ],
+      "a": 3,
+      "ee": "Venturia inaequalis overwinters as pseudothecia in fallen apple leaves; spraying 5% urea on fallen leaves accelerates decomposition and eliminates primary ascospore inoculum.",
+      "eh": "वेंट्यूरिया इनैक्वेलिस गिरी पत्तियों में स्यूडोथीसियम के रूप में जीवित रहता है; पत्तियों पर 5% यूरिया छिड़काव से प्राथमिक इनोकुलम नष्ट होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In plant nematology, which diagnostic anatomical structure present in the stoma of EVERY plant-parasitic nematode pierces plant cell walls to inject secretions and withdraw cytoplasm?",
+      "qh": "पादप सूत्रकृमि विज्ञान में प्रत्येक पादप-परजीवी सूत्रकृमि के मुख-भाग में कौन सी विशिष्ट संरचना होती है जो कोशिका भित्ति भेदकर कोशिकाद्रव्य चूसती है?",
+      "oe": [
+        "Stylet",
+        "Spicule",
+        "Bursa",
+        "Amphid"
+      ],
+      "oh": [
+        "स्टाइलट",
+        "स्पिक्यूल",
+        "बर्सा",
+        "एम्फिड"
+      ],
+      "a": 0,
+      "ee": "All plant-parasitic nematodes possess a hollow protrusible spear/stylet (stomatostylet in Tylenchida; odontostylet in Dorylaimida); free-living saprophytic nematodes lack stylets.",
+      "eh": "सभी पादप-परजीवी सूत्रकृमियों में खोखला सुईनुमा स्टाइलट (भाला) होता है जो पादप कोशिका भित्ति भेदने के काम आता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In root-knot nematodes (Meloidogyne incognita), which developmental stage is the ONLY infective stage that migrates through soil to penetrate behind the root tip?",
+      "qh": "जड़-गांठ सूत्रकृमि (Meloidogyne incognita) के जीवन चक्र में कौन सी एकमात्र संक्रामक अवस्था है जो मिट्टी से चलकर जड़ के सिरे के पीछे प्रवेश करती है?",
+      "oe": [
+        "First-stage juvenile (J1)",
+        "Second-stage juvenile (J2)",
+        "Third-stage juvenile (J3)",
+        "Adult vermiform female"
+      ],
+      "oh": [
+        "प्रथम चरण किशोर (J1)",
+        "द्वितीय चरण किशोर (J2)",
+        "तृतीय चरण किशोर (J3)",
+        "वयस्क कृमिरूप मादा"
+      ],
+      "a": 1,
+      "ee": "In Meloidogyne (and Heterodera/Globodera), the first moult occurs inside the egg, so the vermiform second-stage juvenile (J2) hatches and infects host roots, inducing giant cells.",
+      "eh": "मेलॉइडोगाइन में पहला निर्मोचन अंडे के भीतर होता है, अतः द्वितीय चरण किशोर (J2) ही एकमात्र संक्रामक अवस्था है जो जड़ में प्रवेश कर जड़-गांठ बनाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Ear cockle of wheat (also associated with bacterial 'Tundu' yellow ear rot caused by Rathayibacter tritici) is induced by which seed-gall nematode?",
+      "qh": "गेहूँ का सेहूं (Ear cockle) रोग—जो जीवाणु 'टुंडू' रोग से भी जुड़ा होता है—किस बीज-गांठ सूत्रकृमि के कारण होता है?",
+      "oe": [
+        "Heterodera avenae",
+        "Globodera rostochiensis",
+        "Anguina tritici",
+        "Radopholus similis"
+      ],
+      "oh": [
+        "हेटेरोडेरा एविनी",
+        "ग्लोबोडेरा रोस्टोचाएंसिस",
+        "एंग्विना ट्रिटिसाई",
+        "रैडोफोलस सिमिलिस"
+      ],
+      "a": 2,
+      "ee": "Anguina tritici causes ear cockle of wheat (managed by floating out galls in 20% brine solution); Heterodera avenae causes Molya disease of wheat/barley.",
+      "eh": "एंग्विना ट्रिटिसाई गेहूँ का सेहूं रोग करता है (20% नमक के घोल से गांठें अलग करते हैं); हेटेरोडेरा एविनी मोल्या रोग करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Molya disease of wheat and barley—prevalent in light sandy soils of Rajasthan, Haryana, and Punjab causing patchy stunted yellow plants with bushy knotted roots—is caused by:",
+      "qh": "राजस्थान, हरियाणा और पंजाब की हल्की बलुई मिट्टी में गेहूँ व जौ का 'मोल्या रोग' (पीले बौने पौधे व झाड़ीदार जड़ें) किस सूत्रकृमि द्वारा होता है?",
+      "oe": [
+        "Anguina tritici",
+        "Pratylenchus thornei",
+        "Meloidogyne graminicola",
+        "Heterodera avenae"
+      ],
+      "oh": [
+        "एंग्विना ट्रिटिसाई",
+        "प्रैटीलेन्कस थॉर्नी",
+        "मेलॉइडोगाइन ग्रैमिनिकोला",
+        "हेटेरोडेरा एविनी"
+      ],
+      "a": 3,
+      "ee": "Cereal cyst nematode (Heterodera avenae) causes Molya disease (first reported by Vasudeva in 1958 from Sikar, Rajasthan); Meloidogyne graminicola causes rice root-knot.",
+      "eh": "सीरियल सिस्ट नेमाटोड (Heterodera avenae) गेहूँ व जौ का मोल्या रोग करता है, जिसकी खोज 1958 में सीकर (राजस्थान) में हुई थी।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which nematicidal biocontrol fungus parasitizes eggs and adult females of root-knot and cyst nematodes and is commercially applied with FYM/neem cake?",
+      "qh": "कौन सा सूत्रकृमिनाशी जैव-नियंत्रक कवक जड़-गांठ व सिस्ट सूत्रकृमियों के अंडों और मादाओं पर परजीविता करता है तथा गोबर खाद/नीम खली के साथ डाला जाता है?",
+      "oe": [
+        "Purpureocillium lilacinum",
+        "Beauveria bassiana",
+        "Trichoderma hamatum",
+        "Chaetomium globosum"
+      ],
+      "oh": [
+        "पर्प्यूरियोसिलियम लिलासिनम",
+        "ब्यूवेरिया बैसियाना",
+        "ट्राइकोडर्मा हैमेटम",
+        "कीटोमियम ग्लोबोसम"
+      ],
+      "a": 0,
+      "ee": "Purpureocillium lilacinum (formerly Paecilomyces lilacinus) is an egg-parasitic fungus of nematodes; Pochonia chlamydosporia and bacterium Pasteuria penetrans are also key nematode bioagents.",
+      "eh": "पर्प्यूरियोसिलियम लिलासिनम (पूर्व नाम पैसिलोमाइसीज़ लिलासिनस) सूत्रकृमियों के अंडों का प्रमुख जैव-नियंत्रक कवक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which nematode-transmitted plant virus group (Nepoviruses, such as Grapevine Fanleaf Virus) is vectored specifically by ectoparasitic dagger nematodes belonging to genus:",
+      "qh": "नेपोवायरस समूह (जैसे अंगूर का फैनलीफ वायरस) का संचरण विशेष रूप से किस वंश के बाह्य-परजीवी डैगर सूत्रकृमियों द्वारा होता है?",
+      "oe": [
+        "Trichodorus",
+        "Xiphinema",
+        "Tylenchulus",
+        "Aphelenchoides"
+      ],
+      "oh": [
+        "ट्राइकोडोरस",
+        "ज़िफ़ीनेमा",
+        "टाइलेंकुलस",
+        "एफेलेंकोइड्स"
+      ],
+      "a": 1,
+      "ee": "Xiphinema (dagger) and Longidorus (needle) nematodes vector Nepoviruses; Trichodorus and Paratrichodorus (stubby-root) vector Tobraviruses (NETU).",
+      "eh": "ज़िफ़ीनेमा (डैगर) व लॉन्गीडोरस सूत्रकृमि नेपोवायरस फैलाते हैं, जबकि ट्राइकोडोरस टोब्रावायरस (NETU) का संचरण करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "White tip disease of rice—characterized by chlorotic whiting of leaf tips that twist and shrivel—is caused by which foliar-feeding, seed-borne nematode?",
+      "qh": "धान का सफेद नोक रोग (White tip disease), जिसमें पत्तियों के सिरे सफेद होकर मुड़ व सिकुड़ जाते हैं, किस बीज-जनित पर्ण सूत्रकृमि द्वारा होता है?",
+      "oe": [
+        "Ditylenchus angustus",
+        "Hirschmanniella oryzae",
+        "Aphelenchoides besseyi",
+        "Meloidogyne graminicola"
+      ],
+      "oh": [
+        "डाइटाइलेंकस एंगस्टस",
+        "हिर्शमैनिएला ओराइज़ी",
+        "एफेलेंकोइड्स बेसेयी",
+        "मेलॉइडोगाइन ग्रैमिनिकोला"
+      ],
+      "a": 2,
+      "ee": "Aphelenchoides besseyi causes white tip of rice; Ditylenchus angustus causes Ufra disease of deep-water rice; Hirschmanniella oryzae is rice root nematode.",
+      "eh": "एफेलेंकोइड्स बेसेयी धान का सफेद नोक रोग करता है, जबकि डाइटाइलेंकस एंगस्टस गहरे पानी के धान में उफ्रा रोग फैलाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Integrated Nematode Management, intercropping African marigold (Tagetes erecta) suppresses root-knot nematode populations in tomato and brinjal primarily because its roots exude:",
+      "qh": "समेकित सूत्रकृमि प्रबंधन में टमाटर व बैंगन के साथ अफ्रीकी गेंदा (Tagetes erecta) की अंतःफसल जड़-गांठ सूत्रकृमि को दबाती है क्योंकि इसकी जड़ें क्या स्रावित करती हैं?",
+      "oe": [
+        "Azadirachtin",
+        "Juglone",
+        "Sinigrin",
+        "Alpha-terthienyl"
+      ],
+      "oh": [
+        "एज़ाडिरेक्टिन",
+        "जग्लोन",
+        "सिनिग्रिन",
+        "अल्फा-टर्थिएनिल"
+      ],
+      "a": 3,
+      "ee": "Tagetes (marigold) roots release alpha-terthienyl, a potent nematicidal thiophene compound that kills invading Meloidogyne and Pratylenchus juveniles.",
+      "eh": "गेंदे की जड़ें अल्फा-टर्थिएनिल नामक सूत्रकृमिनाशी यौगिक स्रावित करती हैं जो मेलॉइडोगाइन किशोरों को नष्ट कर देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the management of soil-borne nursery damping-off and nematodes, 'Soil Solarization' (mulching moist beds with thin transparent polyethylene for 4–6 weeks in peak summer) relies on:",
+      "qh": "नर्सरी के आर्द्रगलन (Damping-off) व सूत्रकृमियों के प्रबंधन में 'मृदा सौरीकरण' (गर्मियों में नम क्यारियों को पारदर्शी पॉलिथीन से 4–6 सप्ताह ढकना) किस सिद्धांत पर कार्य करता है?",
+      "oe": [
+        "Greenhouse thermal trapping",
+        "Anaerobic fermentation",
+        "Ultraviolet sterilization",
+        "Alkaline salt leaching"
+      ],
+      "oh": [
+        "ग्रीनहाउस ऊष्मीय प्रग्रहण",
+        "अवायवीय किण्वन",
+        "पराबैंगनी निर्जीवीकरण",
+        "क्षारीय लवण निक्षालन"
+      ],
+      "a": 0,
+      "ee": "Thin (25–50 µm) transparent LDPE sheets transmit shortwave solar radiation while trapping longwave heat (greenhouse effect), raising upper soil temperatures to 45–55°C.",
+      "eh": "पतली पारदर्शी पॉलिथीन (25–50 माइक्रोन) लघु-तरंग सौर विकिरण को अंदर आने देती है और ऊष्मा रोककर ऊपरी मृदा तापमान 45–55°C तक बढ़ा देती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which antibiotic formulation—a 9:1 mixture of streptomycin sulphate and tetracycline hydrochloride—is widely recommended in India against bacterial leaf blight of rice and citrus canker?",
+      "qh": "स्ट्रेप्टोमाइसिन सल्फेट और टेट्रासाइक्लिन हाइड्रोक्लोराइड के 9:1 मिश्रण वाला कौन सा प्रतिजैविक भारत में धान जीवाणु झुलसा व नींबू कैंकर हेतु अनुशंसित है?",
+      "oe": [
+        "Kasugamycin",
+        "Streptocycline",
+        "Validamycin",
+        "Blasticidin-S"
+      ],
+      "oh": [
+        "कासुगामाइसिन",
+        "स्ट्रेप्टोसाइक्लिन",
+        "वैलिडामाइसिन",
+        "ब्लास्टिसिडिन-S"
+      ],
+      "a": 1,
+      "ee": "Streptocycline (90% streptomycin + 10% tetracycline) targets bacterial pathogens by inhibiting 70S bacterial ribosome protein synthesis; kasugamycin and blasticidin-S target rice blast fungus.",
+      "eh": "स्ट्रेप्टोसाइक्लिन (9:1 स्ट्रेप्टोमाइसिन व टेट्रासाइक्लिन) जीवाणु रोगों (BLB, कैंकर) के विरुद्ध प्रयुक्त होता है, जबकि कासुगामाइसिन झोंका कवक हेतु है।"
+    }
+  ]
+}

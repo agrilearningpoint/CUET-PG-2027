@@ -1,0 +1,641 @@
+{
+  "slug": "day46_subj3",
+  "title": "Day 46 · Subject Grand Test — Complete Agricultural Entomology",
+  "day": 46,
+  "phase": "Phase 3: Subject-Wise Tests",
+  "note_id": "N41-N46",
+  "duration_seconds": 1800,
+  "contents_summary": "Subject Grand Test: Complete Agricultural Entomology (30 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the evolutionary classification of Hexapoda, which diagnostic morphological feature separates Entognatha (Collembola, Protura, Diplura) from true insects (Insecta/Ectognatha)?",
+      "qh": "हेक्सापोडा के विकासवादी वर्गीकरण में कौन सा आकारिकीय लक्षण एंटोग्नेथा (कोलेम्बोला, प्रोट्यूरा, डिप्ल्यूरा) को वास्तविक कीटों (एक्टोग्नेथा) से अलग करता है?",
+      "oe": [
+        "Mouthparts recessed in head",
+        "Absence of compound eyes",
+        "Presence of abdominal cerci",
+        "Lack of thoracic wings"
+      ],
+      "oh": [
+        "सिर के भीतर धँसे मुखांग",
+        "संयुक्त नेत्रों का अभाव",
+        "उदर सर्साई की उपस्थिति",
+        "वक्षीय पंखों का अभाव"
+      ],
+      "a": 0,
+      "ee": "Entognatha have mouthparts retracted inside a gnathal pouch within the head capsule, whereas true insects (Ectognatha) have exposed mouthparts.",
+      "eh": "एंटोग्नेथा में मुखांग सिर की गुहा के भीतर धँसे रहते हैं, जबकि वास्तविक कीटों (एक्टोग्नेथा) में मुखांग बाहर खुले होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In insects possessing piercing-sucking mouthparts of the mosquito (Diptera) type, how many needle-like stylets are enclosed within the grooved labial sheath?",
+      "qh": "मच्छर (Diptera) प्रकार के चुभने और चूसने वाले मुखांगों में खांचेदार लेबियल आवरण के भीतर कुल कितने सुईनुमा स्टाइलट बंद रहते हैं?",
+      "oe": [
+        "Four stylets",
+        "Six stylets",
+        "Two stylets",
+        "Eight stylets"
+      ],
+      "oh": [
+        "चार स्टाइलट",
+        "छह स्टाइलट",
+        "दो स्टाइलट",
+        "आठ स्टाइलट"
+      ],
+      "a": 1,
+      "ee": "Female mosquitoes possess 6 stylets (labrum-epipharynx, hypopharynx, 2 mandibles, 2 maxillae); Hemiptera (bugs) possess 4 stylets (2 mandibles + 2 maxillae).",
+      "eh": "मादा मच्छर में 6 स्टाइलट (लेब्रम, हाइपोफैरिंक्स, 2 मैंडिबल, 2 मैक्सिला) होते हैं, जबकि हेमिप्टेरा बग में 4 स्टाइलट होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which specialized leg modification enables mole crickets (Gryllotalpa) to excavate underground tunnels in moist nursery soils?",
+      "qh": "मोल क्रिकेट (Gryllotalpa) को नम नर्सरी मिट्टी में भूमिगत सुरंगें खोदने के लिए अग्र-पैरों का कौन सा विशिष्ट रूपांतरण सहायक होता है?",
+      "oe": [
+        "Saltatorial leg",
+        "Raptorial leg",
+        "Fossorial leg",
+        "Natatorial leg"
+      ],
+      "oh": [
+        "साल्टेटोरियल पैर",
+        "रैप्टोरियल पैर",
+        "फॉसोरियल पैर",
+        "नैटेटोरियल पैर"
+      ],
+      "a": 2,
+      "ee": "Fossorial (digging) forelegs occur in mole crickets; saltatorial (jumping) hindlegs in grasshoppers; raptorial (grasping) forelegs in mantids; natatorial (swimming) in water beetles.",
+      "eh": "फॉसोरियल (खोदने वाले) पैर मोल क्रिकेट में, साल्टेटोरियल टिड्डे में, रैप्टोरियल मेंटिस में और नैटेटोरियल जलीय भृंगों में मिलते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the insect compound eye, which optical type produces a sharp mosaic image in diurnal insects (butterflies, honeybees) by isolating each ommatidium with pigment sleeves?",
+      "qh": "दिनचर कीटों (तितली, मधुमक्खी) के संयुक्त नेत्र में कौन सा प्रकाशीय प्रकार प्रत्येक ओमेटिडियम को वर्णक आवरण से पृथक कर स्पष्ट मोज़ेक छवि बनाता है?",
+      "oe": [
+        "Superposition eye",
+        "Dorsal ocellus",
+        "Stemmata eye",
+        "Apposition eye"
+      ],
+      "oh": [
+        "सुपरपोज़िशन नेत्र",
+        "पृष्ठीय ओसेलस",
+        "स्टेमेटा नेत्र",
+        "एपोज़िशन नेत्र"
+      ],
+      "a": 3,
+      "ee": "Apposition eyes (diurnal insects) isolate light per ommatidium for high acuity; superposition eyes (nocturnal moths) pool light across adjacent ommatidia for sensitivity.",
+      "eh": "एपोज़िशन नेत्र (दिनचर कीट) उच्च स्पष्टता वाली छवि बनाते हैं, जबकि सुपरपोज़िशन नेत्र (रात्रिचर शलभ) कम प्रकाश में संवेदनशीलता बढ़ाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the insect digestive tract, the proventriculus (gizzard) lined with chitinous teeth for grinding solid food and acting as a valve lies at the posterior end of the:",
+      "qh": "कीट पाचन तंत्र में ठोस भोजन पीसने हेतु काइटिनी दांतों से युक्त प्रोवेंट्रिकुलस (गिज़र्ड) किस भाग के पश्च सिरे पर स्थित होता है?",
+      "oe": [
+        "Foregut (Stomodeum)",
+        "Midgut (Mesenteron)",
+        "Hindgut (Proctodeum)",
+        "Salivary reservoir"
+      ],
+      "oh": [
+        "अग्रआंत्र (स्टोमोडियम)",
+        "मध्यआंत्र (मेसेंटेरॉन)",
+        "पश्चआंत्र (प्रोक्टोडियम)",
+        "लार आशय"
+      ],
+      "a": 0,
+      "ee": "The foregut (ectodermal, cuticle-lined) comprises pharynx, oesophagus, crop, and proventriculus (gizzard), which grinds food and regulates entry into the midgut.",
+      "eh": "अग्रआंत्र (स्टोमोडियम) में ग्रसनी, ग्रासनली, क्रॉप और प्रोवेंट्रिकुलस (गिज़र्ड) होते हैं जो भोजन पीसकर मध्यआंत्र में प्रवेश नियंत्रित करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In sap-feeding Hemiptera (aphids, whiteflies, cicadas), excess water and sugars bypass the main digestive midgut to concentrate amino acids via which specialized structure?",
+      "qh": "रस चूसने वाले हेमिप्टेरा (माहू, सिकाडा) में अमीनो अम्ल को सांद्रित करने हेतु अतिरिक्त जल व शर्करा किस विशिष्ट संरचना द्वारा मध्यआंत्र को बायपास करते हैं?",
+      "oe": [
+        "Gastric caeca",
+        "Filter chamber",
+        "Rectal papillae",
+        "Cryptonephridial loop"
+      ],
+      "oh": [
+        "गैस्ट्रिक सीका",
+        "फिल्टर चैंबर",
+        "रेक्टल पैपिली",
+        "क्रिप्टोनेफ्रिडियल लूप"
+      ],
+      "a": 1,
+      "ee": "The filter chamber juxtaposes the anterior midgut and posterior midgut/hindgut so excess water and sugar pass directly to excretion as honeydew.",
+      "eh": "फिल्टर चैंबर अग्र व पश्च मध्यआंत्र को जोड़ता है जिससे अतिरिक्त जल व शर्करा सीधे मधुस्राव के रूप में उत्सर्जित हो जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Coleoptera (beetles and weevils), the diagnostic heavily sclerotized forewings that meet in a straight line along the middorsal line are called:",
+      "qh": "कोलियोप्टेरा (भृंग व घुन) में अत्यधिक कठोर अग्रपंख जो पीठ के मध्य में एक सीधी रेखा में मिलते हैं, क्या कहलाते हैं?",
+      "oe": [
+        "Tegmina",
+        "Hemelytra",
+        "Elytra",
+        "Membranous wings"
+      ],
+      "oh": [
+        "टेग्मिना",
+        "हेमीएलिट्रा",
+        "एलिट्रा",
+        "झिल्लीदार पंख"
+      ],
+      "a": 2,
+      "ee": "Elytra are rigid, non-flying protective wing covers in Coleoptera meeting in a straight middorsal suture, shielding the folded membranous hindwings.",
+      "eh": "कोलियोप्टेरा में कठोर सुरक्षात्मक अग्रपंख एलिट्रा कहलाते हैं जो पीठ के मध्य सीधी रेखा में मिलकर पश्चपंखों को ढकते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which dipteran family includes major agricultural leaf-miners (Liriomyza trifolii) whose larvae feed on palisade mesophyll creating serpentine white mines?",
+      "qh": "कौन सा डिप्टेरा कुल प्रमुख कृषि पर्ण-सुरंगक (Liriomyza trifolii) को शामिल करता है जिसके लार्वा पत्तियों में टेढ़ी-मेढ़ी सफेद सुरंगें बनाते हैं?",
+      "oe": [
+        "Tephritidae",
+        "Anthomyiidae",
+        "Cecidomyiidae",
+        "Agromyzidae"
+      ],
+      "oh": [
+        "टेफ्रिटिडी",
+        "एंथोमाइडी",
+        "सेसीडोमाइडी",
+        "एग्रोमाइज़िडी"
+      ],
+      "a": 3,
+      "ee": "Agromyzidae are leaf-mining flies (Liriomyza); Tephritidae are fruit flies (Bactrocera); Cecidomyiidae are gall midges (Orseolia); Anthomyiidae include sorghum shoot fly (Atherigona, Muscidae).",
+      "eh": "एग्रोमाइज़िडी पर्ण-सुरंगक मक्खियां हैं; टेफ्रिटिडी फल मक्खियां और सेसीडोमाइडी गॉल मिज (ऑर्सियोलिया) का कुल है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Sorghum shoot fly (Atherigona soccata) inflicts severe dead-heart damage primarily during which critical crop window after germination?",
+      "qh": "ज्वार की तना मक्खी (Atherigona soccata) अंकुरण के कितने समय के भीतर सर्वाधिक गंभीर 'डेड हार्ट' क्षति पहुँचाती है?",
+      "oe": [
+        "First 1 to 4 weeks",
+        "At flowering stage",
+        "At grain filling stage",
+        "After 8 to 10 weeks"
+      ],
+      "oh": [
+        "प्रथम 1 से 4 सप्ताह",
+        "पुष्पन अवस्था पर",
+        "दाना भराव अवस्था पर",
+        "8 से 10 सप्ताह बाद"
+      ],
+      "a": 0,
+      "ee": "Sorghum shoot fly attacks seedlings 1–4 weeks after emergence (1–6 leaf stage); early sowing with monsoon onset and high seed rate help escape damage.",
+      "eh": "ज्वार तना मक्खी अंकुरण के 1 से 4 सप्ताह के भीतर पौधों पर आक्रमण कर डेड हार्ट बनाती है; अगेती बुवाई इससे बचाव करती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In pigeonpea (red gram), which dipteran pest lays eggs inside tender pods and causes shrivelled, twisted, non-viable seeds without any external exit hole until pupation?",
+      "qh": "अरहर (तूर) में कौन सा डिप्टेरा कीट कोमल फलियों के भीतर अंडे देता है और बीजों को सिकुड़ा व विकृत बना देता है?",
+      "oe": [
+        "Helicoverpa armigera",
+        "Melanagromyza obtusa",
+        "Maruca vitrata",
+        "Clavigralla gibbosa"
+      ],
+      "oh": [
+        "हेलिकोवर्पा आर्मिजेरा",
+        "मेलैनैग्रोमाइज़ा ऑब्टूसा",
+        "मारुका विट्रैटा",
+        "क्लैविग्रैला गिबोसा"
+      ],
+      "a": 1,
+      "ee": "Pod fly (Melanagromyza obtusa, Agromyzidae) is a cryptic internal pod borer of pigeonpea; Maruca vitrata is the spotted pod borer webbing flowers/pods.",
+      "eh": "फली मक्खी (Melanagromyza obtusa) अरहर की फलियों के भीतर बीजों को नष्ट करती है, जबकि मारुका विट्रैटा फूलों व फलियों का जाला बनाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The fall armyworm (Spodoptera frugiperda), an invasive polyphagous pest of maize in India since 2018, is identified in the larval stage by:",
+      "qh": "भारत में 2018 से मक्का का प्रमुख आक्रामक कीट बने फॉल आर्मीवर्म (Spodoptera frugiperda) के लार्वा की विशिष्ट पहचान क्या है?",
+      "oe": [
+        "Branched spines on back",
+        "Orange stripes on thorax",
+        "Inverted Y on head",
+        "Blue spots on prolegs"
+      ],
+      "oh": [
+        "पीठ पर शाखित कांटे",
+        "वक्ष पर नारंगी धारियां",
+        "सिर पर उल्टा Y निशान",
+        "प्रोलैग्स पर नीले धब्बे"
+      ],
+      "a": 2,
+      "ee": "Fall armyworm larvae exhibit a distinct inverted white 'Y' suture on the head capsule and four large black pinacula arranged in a square on the 8th abdominal segment.",
+      "eh": "फॉल आर्मीवर्म लार्वा के सिर पर सफेद उल्टा 'Y' निशान और आठवें उदर खंड पर वर्गाकार चार काले बिंदु होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In wheat cultivation, which subterranean polyphagous insect belonging to order Blattodea (formerly Isoptera) causes wilting and easy pulling out of seedlings in sandy unirrigated soils?",
+      "qh": "गेहूँ की खेती में बलुई असिंचित मिट्टी में कौन सा भूमिगत कीट (गण ब्लैटोडिया/आइसोप्टेरा) पौधों को सुखा देता है जिससे वे आसानी से उखड़ जाते हैं?",
+      "oe": [
+        "Holotrichia consanguinea",
+        "Mythimna separata",
+        "Agrotis ipsilon",
+        "Odontotermes obesus"
+      ],
+      "oh": [
+        "होलोट्राइकिया कंसैंग्विनिया",
+        "माइथिम्ना सेपरेटा",
+        "एग्रोटिस इप्सिलॉन",
+        "ओडोंटोटर्मेस ओबेसस"
+      ],
+      "a": 3,
+      "ee": "Termites (Odontotermes obesus, Microtermes obesi) sever roots and tunnel stems in unirrigated wheat; Holotrichia is white grub; Agrotis is greasy cutworm.",
+      "eh": "दीमक (Odontotermes obesus) असिंचित गेहूँ की जड़ों को काटती है; होलोट्राइकिया सफेद लट और एग्रोटिस कटुआ कीट है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In groundnut, white grub (Holotrichia consanguinea) adults emerge from soil synchronously after the first monsoon showers to mate and feed on which host trees?",
+      "qh": "मूंगफली के सफेद लट (Holotrichia consanguinea) के वयस्क भृंग पहली मानसूनी वर्षा के बाद मिट्टी से निकलकर किन वृक्षों पर संभोग व भोजन करते हैं?",
+      "oe": [
+        "Neem and ber",
+        "Eucalyptus and teak",
+        "Bamboo and sal",
+        "Mango and guava"
+      ],
+      "oh": [
+        "नीम और बेर",
+        "नीलगिरी और सागौन",
+        "बांस और साल",
+        "आम और अमरूद"
+      ],
+      "a": 0,
+      "ee": "White grub beetles congregate at dusk on neem, ber, khejri, and babul trees after first monsoon rain; spraying these host trees or using pheromone traps breaks the cycle.",
+      "eh": "सफेद लट के वयस्क भृंग पहली मानसूनी बारिश के बाद शाम को नीम, बेर व खेजड़ी के पेड़ों पर एकत्र होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In brinjal (eggplant), the shoot and fruit borer (Leucinodes orbonalis) causes drooping shoots and bored fruits; what is its primary non-chemical cultural management tactic?",
+      "qh": "बैंगन में तना एवं फल छेदक (Leucinodes orbonalis) के प्रबंधन हेतु प्रमुख गैर-रासायनिक सस्य (Cultural) उपाय क्या है?",
+      "oe": [
+        "Flooding field weekly",
+        "Clipping withered shoots",
+        "Deep summer mulching",
+        "High nitrogen topdressing"
+      ],
+      "oh": [
+        "साप्ताहिक जल भराव",
+        "मुरझाए प्ररोह काटना",
+        "गहरी ग्रीष्म पलवार",
+        "अधिक नाइट्रोजन देना"
+      ],
+      "a": 1,
+      "ee": "Regular clipping and destruction of wilted shoots and infested fruits along with pheromone traps (Lucin-lure) markedly reduces Leucinodes orbonalis carryover.",
+      "eh": "मुरझाए प्ररोहों व संक्रमित फलों को नियमित काटकर नष्ट करना और ल्यूसिन-ल्योर फेरोमोन ट्रैप लगाना प्रमुख प्रबंधन उपाय है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The banana pseudostem weevil (Odoiporus longicollis) and rhizome weevil (Cosmopolites sordidus) belong to which coleopteran family characterized by a snout-like rostrum?",
+      "qh": "केले का आभासी तना घुन (Odoiporus longicollis) और प्रकंद घुन (Cosmopolites sordidus) थूथन जैसे रोस्ट्रम वाले किस कोलियोप्टेरा कुल से संबंधित हैं?",
+      "oe": [
+        "Chrysomelidae",
+        "Cerambycidae",
+        "Curculionidae",
+        "Scarabaeidae"
+      ],
+      "oh": [
+        "क्राइसोमेलिडी",
+        "सेरैम्बाइसिडी",
+        "कर्कुलियोनिडी",
+        "स्केरैबीडी"
+      ],
+      "a": 2,
+      "ee": "True weevils belong to Curculionidae (elbowed clubbed antennae on a rostrum); Cerambycidae are longhorn stem borers (e.g., Batocera in mango).",
+      "eh": "सत्य घुन कर्कुलियोनिडी कुल से संबंधित हैं जिनमें रोस्ट्रम पर मुड़ी हुई श्रृंगिका होती है; सेरैम्बाइसिडी लॉन्गहॉर्न भृंग हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which mite pest (non-insect arthropod, class Arachnida) causes 'erinose' velvety patches on litchi leaves and 'mango malformation' association?",
+      "qh": "कौन सा माइट (वर्ग एरेक्निडा) लीची की पत्तियों पर मखमली 'एरिनोज़' धब्बे और आम में मालफॉर्मेशन से जुड़ा होता है?",
+      "oe": [
+        "Tetranychus urticae",
+        "Brevipalpus phoenicis",
+        "Polyphagotarsonemus latus",
+        "Aceria species"
+      ],
+      "oh": [
+        "टेट्रानाइकस अर्टिकी",
+        "ब्रेविपैल्पस फोएनिसिस",
+        "पॉलीफैगोटार्सोनेमस लैटस",
+        "एसिरिया प्रजातियां"
+      ],
+      "a": 3,
+      "ee": "Eriophyid gall mites (Aceria litchii in litchi erinose, Aceria mangiferae in mango malformation, Aceria cajani transmitting pigeonpea sterility mosaic) have worm-like bodies with only 2 pairs of legs.",
+      "eh": "एरियोफायड माइट (एसिरिया प्रजातियां) लीची एरिनोज़, आम मालफॉर्मेशन व अरहर बंध्यता मोज़ेक से जुड़े हैं और इनमें केवल 2 जोड़ी पैर होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which transgenic gene combination in Bollgard-II cotton provides dual-mode resistance against bollworms and delays resistance evolution compared to single-gene Bollgard-I?",
+      "qh": "बोलगार्ड-II कपास में कौन सा ट्रांसजेनिक जीन संयोजन सुंडियों के विरुद्ध दोहरी प्रतिरोधकता देता है और एकल-जीन बोलगार्ड-I की तुलना में प्रतिरोध विकास धीमा करता है?",
+      "oe": [
+        "Cry1Ac + Cry2Ab",
+        "Cry1Ac + Cry1F",
+        "Cry1Ab + Cry3Bb",
+        "Cry2Aa + Vip3A"
+      ],
+      "oh": [
+        "Cry1Ac + Cry2Ab",
+        "Cry1Ac + Cry1F",
+        "Cry1Ab + Cry3Bb",
+        "Cry2Aa + Vip3A"
+      ],
+      "a": 0,
+      "ee": "Bollgard-I contained only Cry1Ac; Bollgard-II pyramids Cry1Ac + Cry2Ab targeting distinct midgut binding sites in Helicoverpa and Earias.",
+      "eh": "बोलगार्ड-I में केवल Cry1Ac था, जबकि बोलगार्ड-II में Cry1Ac + Cry2Ab जीन पिरामिडिंग से दोहरी सुरक्षा मिलती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Insect Resistance Management (IRM) for Bt cotton, planting a structured non-Bt 'refuge' border around Bt fields delays resistance primarily by:",
+      "qh": "बीटी कपास के कीट प्रतिरोध प्रबंधन (IRM) में खेत के चारों ओर गैर-बीटी 'रिफ्यूज' फसल लगाने से प्रतिरोधकता मुख्यतः कैसे टलती है?",
+      "oe": [
+        "Diluting pesticide spray drift",
+        "Diluting resistance via mating",
+        "Increasing natural enemy counts",
+        "Reducing soil toxin persistence"
+      ],
+      "oh": [
+        "कीटनाशी छिड़काव बहाव कम करके",
+        "संभोग द्वारा प्रतिरोध तनु करके",
+        "प्राकृतिक शत्रु घनत्व बढ़ाकर",
+        "मृदा में विष संचय कम करके"
+      ],
+      "a": 1,
+      "ee": "Non-Bt refuge supplies abundant susceptible (SS) moths that mate with rare resistant (RR) survivors, producing heterozygous (RS) progeny killed by high-dose Bt plants.",
+      "eh": "गैर-बीटी रिफ्यूज से पर्याप्त संवेदनशील (SS) शलभ उत्पन्न होते हैं जो दुर्लभ प्रतिरोधी (RR) शलभों से संभोग कर संवेदनशील संतति (RS) बनाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which plant resistance mechanism described by Painter (1951) occurs when a host variety adversely affects insect biology—reducing larval weight, fecundity, or survival?",
+      "qh": "पेंटर (1951) द्वारा वर्णित किस पादप प्रतिरोध तंत्र में पोषी किस्म कीट के जैविक चक्र—जैसे लार्वा भार, प्रजनन क्षमता या जीवितता—को प्रतिकूल रूप से प्रभावित करती है?",
+      "oe": [
+        "Antixenosis",
+        "Tolerance",
+        "Antibiosis",
+        "Ecological escape"
+      ],
+      "oh": [
+        "एंटीज़ेनोसिस",
+        "सहनशीलता (टॉलरेंस)",
+        "एंटीबायोसिस",
+        "पारिस्थितिक पलायन"
+      ],
+      "a": 2,
+      "ee": "Painter's three mechanisms: Antixenosis (non-preference for feeding/oviposition), Antibiosis (adverse effect on pest biology via DIMBOA/gossypol), and Tolerance (plant recovers despite injury).",
+      "eh": "पेंटर के तीन तंत्र: एंटीज़ेनोसिस (अरुचि), एंटीबायोसिस (कीट जैविकी पर प्रतिकूल प्रभाव) और टॉलरेंस (क्षति सहन करना)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In pesticide formulation technology, which liquid formulation forms a milky-white oil-in-water dispersion upon dilution because it contains active ingredient, organic solvent, and emulsifier?",
+      "qh": "कीटनाशी फॉर्मुलेशन तकनीक में कौन सा तरल रूप पानी में मिलाने पर दूधिया-सफेद पायस बनाता है क्योंकि इसमें सक्रिय तत्व, कार्बनिक विलायक और पायसीकारक होता है?",
+      "oe": [
+        "Soluble Concentrate (SL)",
+        "Wettable Powder (WP)",
+        "Suspension Concentrate (SC)",
+        "Emulsifiable Concentrate (EC)"
+      ],
+      "oh": [
+        "सॉल्यूबल कंसंट्रेट (SL)",
+        "वेटेबल पाउडर (WP)",
+        "सस्पेंशन कंसंट्रेट (SC)",
+        "इमल्सीफायबल कंसंट्रेट (EC)"
+      ],
+      "a": 3,
+      "ee": "EC formulations dissolve lipophilic technical pesticide in an organic solvent with emulsifiers, creating an emulsion in water; SC is a flowable water-based solid suspension.",
+      "eh": "EC फॉर्मुलेशन में वसा-घुलनशील कीटनाशी कार्बनिक विलायक व पायसीकारक के साथ होता है, जो पानी में दूधिया पायस बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which pesticide application sprayer delivers ultra-low volume (ULV) droplets (<5 L/ha) using a high-speed spinning disc (rotary atomizer) powered by dry cells?",
+      "qh": "कौन सा कीटनाशी छिड़काव यंत्र ड्राई सेल द्वारा संचालित उच्च गति वाली घूर्णन डिस्क (रोटरी एटमाइज़र) से अल्ट्रा-लो वॉल्यूम (<5 ली/हे) बूंदें बनाता है?",
+      "oe": [
+        "Controlled droplet applicator",
+        "Hydraulic knapsack sprayer",
+        "Foot-operated pedal pump",
+        "Compression pneumatic sprayer"
+      ],
+      "oh": [
+        "नियंत्रित बूंद अनुप्रयोगक (CDA)",
+        "हाइड्रोलिक नैपसैक स्प्रेयर",
+        "फुट-ऑपरेटेड पेडल पंप",
+        "संपीड़न न्यूमेटिक स्प्रेयर"
+      ],
+      "a": 0,
+      "ee": "Controlled Droplet Applicator (CDA) uses a battery-driven spinning disc to produce uniform ULV droplets (50–100 µm) at 1–5 L/ha spray volume.",
+      "eh": "नियंत्रित बूंद अनुप्रयोगक (CDA) बैटरी चालित घूर्णन डिस्क द्वारा 1–5 ली/हे की दर से एकसमान ULV बूंदें बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which fumigant tablet releases toxic phosphine (PH3) gas upon absorbing atmospheric moisture inside airtight grain godowns, leaving non-toxic aluminium hydroxide powder?",
+      "qh": "वायुरोधी अनाज गोदामों में कौन सी धूम्रक गोली वायुमंडलीय नमी सोखकर विषैली फॉस्फीन (PH3) गैस छोड़ती है और अविषैला एल्युमिनियम हाइड्रॉक्साइड अवशेष छोड़ती है?",
+      "oe": [
+        "Methyl bromide",
+        "Aluminium phosphide",
+        "Ethylene dibromide",
+        "Carbon disulphide"
+      ],
+      "oh": [
+        "मिथाइल ब्रोमाइड",
+        "एल्युमिनियम फॉस्फाइड",
+        "एथिलीन डाइब्रोमाइड",
+        "कार्बन डाइसल्फ़ाइड"
+      ],
+      "a": 1,
+      "ee": "Aluminium phosphide (Celphos/Phostoxin, 3 g tablet releases 1 g PH3) reacts with moisture: AlP + 3H2O -> Al(OH)3 + PH3↑, used at 3 tablets/tonne under airtight covers.",
+      "eh": "एल्युमिनियम फॉस्फाइड (सेल्फॉस) नमी से अभिक्रिया कर फॉस्फीन गैस (PH3) छोड़ता है और अविषैला Al(OH)3 अवशेष बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In pesticide residue safety, the minimum interval (in days) that must elapse between the last insecticide spray and safe harvest so residues fall below MRL is called:",
+      "qh": "कीटनाशी अवशेष सुरक्षा में, अंतिम छिड़काव और सुरक्षित कटाई के बीच का वह न्यूनतम अंतराल (दिनों में) जिससे अवशेष MRL से नीचे आ जाएं, क्या कहलाता है?",
+      "oe": [
+        "Re-entry interval",
+        "Half-life period",
+        "Pre-harvest interval",
+        "Acceptable daily intake"
+      ],
+      "oh": [
+        "पुनः प्रवेश अंतराल",
+        "अर्ध-आयु काल",
+        "कटाई-पूर्व प्रतीक्षा अवधि",
+        "स्वीकार्य दैनिक सेवन"
+      ],
+      "a": 2,
+      "ee": "Pre-Harvest Interval (PHI / waiting period) ensures terminal residues dissipate below the Maximum Residue Limit (MRL) before marketing.",
+      "eh": "कटाई-पूर्व प्रतीक्षा अवधि (PHI/Waiting period) सुनिश्चित करती है कि कटाई तक कीटनाशी अवशेष अधिकतम अवशेष सीमा (MRL) से नीचे आ जाएं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which systemic insecticide group, originally derived from the marine annelid toxin nereistoxin (e.g., cartap hydrochloride), effectively controls rice stem borer and leaf folder?",
+      "qh": "समुद्री एनेलिड विष नेरेइस्टॉक्सिन से व्युत्पन्न कौन सा कीटनाशी (जैसे कार्टैप हाइड्रोक्लोराइड) धान के तना छेदक व पत्ती लपेटक को प्रभावी ढंग से नियंत्रित करता है?",
+      "oe": [
+        "Avermectins",
+        "Oxadiazines",
+        "Phenylpyrazoles",
+        "Nereistoxin analogues"
+      ],
+      "oh": [
+        "एवरमेक्टिन्स",
+        "ऑक्साडायाज़ीन्स",
+        "फेनिलपायराज़ोल्स",
+        "नेरेइस्टॉक्सिन एनालॉग्स"
+      ],
+      "a": 3,
+      "ee": "Cartap hydrochloride and bensultap are nereistoxin analogues blocking nicotinic acetylcholine receptor ion channels; fipronil is a phenylpyrazole.",
+      "eh": "कार्टैप हाइड्रोक्लोराइड नेरेइस्टॉक्सिन एनालॉग है जो nAChR आयन चैनल को अवरुद्ध कर धान के छेदकों को नियंत्रित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In apiculture, the parasitic ectoparasitic mite Varroa destructor weakens European honeybee (Apis mellifera) colonies primarily by feeding on:",
+      "qh": "मधुमक्खी पालन में बाह्य-परजीवी माइट वरोआ डिस्ट्रक्टर (Varroa destructor) यूरोपीय मधुमक्खी कॉलोनियों को मुख्यतः किसका भक्षण कर कमजोर करता है?",
+      "oe": [
+        "Fat body tissue",
+        "Stored royal jelly",
+        "Beeswax comb cells",
+        "Foraged pollen stores"
+      ],
+      "oh": [
+        "वसा-पिंड (फैट बॉडी) ऊतक",
+        "संग्रहित रॉयल जेली",
+        "मोम छत्ता कोष्ठ",
+        "संग्रहित पराग भंडार"
+      ],
+      "a": 0,
+      "ee": "Recent entomological research proved Varroa destructor feeds primarily on honeybee fat body tissue (not merely hemolymph) and vectors deformed wing virus.",
+      "eh": "वरोआ डिस्ट्रक्टर मुख्यतः मधुमक्खी के फैट बॉडी ऊतक का भक्षण करता है और डिफॉर्म्ड विंग वायरस का संचरण करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the biological control of invasive aquatic weed water hyacinth (Eichhornia crassipes), which South American weevil was successfully introduced into India?",
+      "qh": "आक्रामक जलीय खरपतवार जलकुंभी (Eichhornia crassipes) के जैविक नियंत्रण हेतु भारत में किस दक्षिण अमेरिकी घुन को सफलतापूर्वक लाया गया था?",
+      "oe": [
+        "Zygogramma bicolorata",
+        "Neochetina eichhorniae",
+        "Cyrtobagous salviniae",
+        "Cactoblastis cactorum"
+      ],
+      "oh": [
+        "ज़ाइगोग्रामा बाइकलरेटा",
+        "नियोचेटिना आइकोर्नी",
+        "सिर्टोबैगस साल्विनिए",
+        "कैक्टोब्लास्टिस कैक्टोरम"
+      ],
+      "a": 1,
+      "ee": "Neochetina eichhorniae & N. bruchi control water hyacinth; Zygogramma bicolorata controls Parthenium; Cyrtobagous salviniae controls Salvinia molesta.",
+      "eh": "नियोचेटिना आइकोर्नी जलकुंभी, ज़ाइगोग्रामा गाजरघास (पार्थेनियम) और सिर्टोबैगस साल्विनिया के जैविक नियंत्रण हेतु प्रयुक्त होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which predatory coccinellid beetle (ladybird) is widely conserved in mustard and cotton agroecosystems as a voracious feeder of aphids during both larval and adult stages?",
+      "qh": "सरसों व कपास पारिस्थितिकी तंत्र में कौन सा शिकारी कॉक्सिनेलिड भृंग (लेडीबर्ड) लार्वा व वयस्क दोनों अवस्थाओं में माहू का प्रचंड भक्षक है?",
+      "oe": [
+        "Epilachna vigintioctopunctata",
+        "Aulacophora foveicollis",
+        "Coccinella septempunctata",
+        "Mylabris pustulata"
+      ],
+      "oh": [
+        "एपिलैक्ना विजिंटिऑक्टोपंक्टाटा",
+        "ऑलाकोफोरा फोविकोलिस",
+        "कॉक्सिनेला सेप्टेमपंक्टाटा",
+        "माइलैब्रिस पुस्टुलाटा"
+      ],
+      "a": 2,
+      "ee": "Coccinella septempunctata (7-spotted ladybird) is a key aphid predator; Epilachna is a phytophagous coccinellid pest of brinjal/potato.",
+      "eh": "कॉक्सिनेला सेप्टेमपंक्टाटा माहू का प्रमुख शिकारी है, जबकि एपिलैक्ना बैंगन व आलू का शाकाहारी कीट है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In domestic plant quarantine within India, strict movement restrictions were historically enforced under the DIP Act to prevent spread of potato golden nematode from:",
+      "qh": "भारत में घरेलू पादप संगरोध (DIP अधिनियम) के अंतर्गत आलू के सुनहरे सूत्रकृमि (Golden nematode) के प्रसार को रोकने हेतु किस क्षेत्र से आवाजाही प्रतिबंधित की गई?",
+      "oe": [
+        "Shimla hills",
+        "Khasi hills",
+        "Darjeeling hills",
+        "Nilgiri hills"
+      ],
+      "oh": [
+        "शिमला पहाड़ियां",
+        "खासी पहाड़ियां",
+        "दार्जिलिंग पहाड़ियां",
+        "नीलगिरि पहाड़ियां"
+      ],
+      "a": 3,
+      "ee": "Domestic quarantine restricts potato seed movement from Nilgiri hills (Tamil Nadu) for golden nematode (Globodera rostochiensis) and from Darjeeling for potato wart (Synchytrium endobioticum).",
+      "eh": "आलू के सुनहरे सूत्रकृमि (Globodera) हेतु नीलगिरि पहाड़ियों से और आलू वार्ट रोग हेतु दार्जिलिंग से घरेलू संगरोध लागू है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which pheromone trap lure is specifically used to monitor and mass-trap male adults of the gram pod borer / American bollworm (Helicoverpa armigera)?",
+      "qh": "चना फली छेदक / अमेरिकन बॉलवर्म (Helicoverpa armigera) के नर वयस्कों की निगरानी हेतु कौन सा फेरोमोन ल्योर प्रयुक्त होता है?",
+      "oe": [
+        "Helilure",
+        "Spodolure",
+        "Gossyplure",
+        "Pectinolure"
+      ],
+      "oh": [
+        "हेलील्योर",
+        "स्पोडोल्योर",
+        "गॉसिप्ल्योर",
+        "पेक्टिनोल्योर"
+      ],
+      "a": 0,
+      "ee": "Helilure attracts Helicoverpa armigera; Spodolure attracts Spodoptera litura; Gossyplure attracts Pectinophora gossypiella.",
+      "eh": "हेलील्योर हेलिकोवर्पा आर्मिजेरा हेतु, स्पोडोल्योर स्पोडोप्टेरा लिटुरा हेतु और गॉसिप्ल्योर गुलाबी सुंडी हेतु प्रयुक्त होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the push-pull habitat management strategy developed for cereal stem borers, Napier grass planted along field borders acts as the 'pull' crop while which intercrop acts as 'push'?",
+      "qh": "अनाज तना छेदकों के लिए विकसित पुश-पुल रणनीति में खेत की मेड़ पर नेपियर घास 'पुल' फसल है, जबकि कौन सी अंतःफसल 'पुश' (प्रतिकर्षक) का कार्य करती है?",
+      "oe": [
+        "Crotalaria",
+        "Desmodium",
+        "Sesbania",
+        "Stylosanthes"
+      ],
+      "oh": [
+        "क्रोटैलेरिया",
+        "डेस्मोडियम",
+        "सेसबेनिया",
+        "स्टाइलोसैंथिस"
+      ],
+      "a": 1,
+      "ee": "Desmodium intercrop emits repellent volatiles ('push') that drive stem borers away (and suppresses Striga weed), while border Napier grass ('pull') traps and kills larvae.",
+      "eh": "डेस्मोडियम अंतःफसल प्रतिकर्षक वाष्पशील रसायन ('पुश') छोड़कर छेदकों को भगाती है और मेड़ की नेपियर घास ('पुल') उन्हें फँसाती है।"
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "slug": "day43_subj1",
+  "title": "Day 43 · Subject Test 1 — Soil Science Part A (Soil Formation, Physics, Water, Classification & Problematic Soils)",
+  "day": 43,
+  "phase": "Phase 3: Subject-Wise Tests",
+  "note_id": "N19-N22",
+  "duration_seconds": 1800,
+  "contents_summary": "Soil Science Part A: Soil Formation, Physics, Water, Classification & Problematic Soils (30 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Jenny's (1941) fundamental equation of soil formation S = f(cl, o, r, p, t), which two factors were classified by Joffe (1949) as the ACTIVE soil-forming factors?",
+      "qh": "जेनी (1941) के मृदा निर्माण समीकरण S = f(cl, o, r, p, t) में जोफ़े (1949) ने किन दो कारकों को सक्रिय (Active) मृदा-निर्माण कारक माना है?",
+      "oe": [
+        "Climate and Organisms",
+        "Relief and Parent rock",
+        "Parent rock and Time",
+        "Climate and Relief"
+      ],
+      "oh": [
+        "जलवायु एवं जीव",
+        "उच्चावच एवं पैतृक चट्टान",
+        "पैतृक चट्टान एवं समय",
+        "जलवायु एवं उच्चावच"
+      ],
+      "a": 0,
+      "ee": "Joffe grouped Climate (cl) and Organisms/Biosphere (o) as Active factors providing energy/mass, while Parent material (p), Relief (r), and Time (t) are Passive factors.",
+      "eh": "जोफ़े के अनुसार जलवायु व जीव सक्रिय (Active) कारक हैं, जबकि पैतृक पदार्थ, उच्चावच व समय निष्क्रिय (Passive) कारक हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which pedogenic process dominates in cool humid coniferous forests, causing intense leaching of iron, aluminium, and humus from the E-horizon to leave a bleached ash-grey layer?",
+      "qh": "शीत आर्द्र शंकुधारी वनों में कौन सी मृदा-जनन प्रक्रिया E-संस्तर से लोहा, एल्यूमिनियम व ह्यूमस का तीव्र निक्षालन कर राख-जैसी सफेद परत बनाती है?",
+      "oe": [
+        "Laterization",
+        "Podzolization",
+        "Calcification",
+        "Gleization"
+      ],
+      "oh": [
+        "लैटेराइजेशन",
+        "पॉडजोलीकरण",
+        "कैल्सीकरण",
+        "ग्लीकरण"
+      ],
+      "a": 1,
+      "ee": "Podzolization removes sesquioxides (Fe2O3, Al2O3) and humus under acidic conditions, accumulating silica in the E horizon; Laterization removes silica and accumulates sesquioxides.",
+      "eh": "पॉडजोलीकरण में अम्लीय परिस्थिति में Fe/Al ऑक्साइड व ह्यूमस नीचे निक्षालित हो जाते हैं और सिलिका शेष बचती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "According to the International Society of Soil Science (ISSS) particle-size classification, the diameter range of SILT particles is:",
+      "qh": "अंतर्राष्ट्रीय मृदा विज्ञान समाज (ISSS) के कण-आकार वर्गीकरण के अनुसार सिल्ट (गाद) कणों का व्यास कितना होता है?",
+      "oe": [
+        "0.02 to 0.2 mm",
+        "0.002 to 0.05 mm",
+        "0.002 to 0.02 mm",
+        "0.2 to 2.0 mm"
+      ],
+      "oh": [
+        "0.02 से 0.2 मिमी",
+        "0.002 से 0.05 मिमी",
+        "0.002 से 0.02 मिमी",
+        "0.2 से 2.0 मिमी"
+      ],
+      "a": 2,
+      "ee": "ISSS scale: Clay <0.002 mm; Silt 0.002–0.02 mm; Fine sand 0.02–0.2 mm; Coarse sand 0.2–2.0 mm. (USDA Silt is 0.002–0.05 mm).",
+      "eh": "ISSS पैमाने में क्ले <0.002 मिमी, सिल्ट 0.002–0.02 मिमी, महीन बालू 0.02–0.2 मिमी तथा मोटी बालू 0.2–2.0 मिमी होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "If a cultivated mineral soil has a bulk density (BD) of 1.325 g/cm³ and a particle density (PD) of 2.65 g/cm³, its total porosity percentage is:",
+      "qh": "यदि किसी कृषि खनिज मृदा का स्थूल घनत्व (BD) 1.325 ग्राम/सेमी³ और कण घनत्व (PD) 2.65 ग्राम/सेमी³ है, तो उसकी कुल सरंध्रता प्रतिशत कितनी होगी?",
+      "oe": [
+        "40 percent",
+        "45 percent",
+        "55 percent",
+        "50 percent"
+      ],
+      "oh": [
+        "40 प्रतिशत",
+        "45 प्रतिशत",
+        "55 प्रतिशत",
+        "50 प्रतिशत"
+      ],
+      "a": 3,
+      "ee": "Total Porosity (%) = [1 − (BD / PD)] × 100 = [1 − (1.325 / 2.65)] × 100 = [1 − 0.50] × 100 = 50%.",
+      "eh": "कुल सरंध्रता = [1 − (BD / PD)] × 100 = [1 − (1.325 / 2.65)] × 100 = 50%।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which soil structure type, characterized by porous rounded aggregates (1–5 mm) in the surface A-horizon, provides optimal aeration and seedbed conditions for crop growth?",
+      "qh": "ऊपरी A-संस्तर में पाए जाने वाला कौन सा मृदा संरचना प्रकार (1–5 मिमी छिद्रयुक्त गोल समुच्चय) फसल वृद्धि हेतु सर्वोत्तम वातन व बीज-शय्या प्रदान करता है?",
+      "oe": [
+        "Crumb structure",
+        "Platy structure",
+        "Columnar structure",
+        "Prismatic structure"
+      ],
+      "oh": [
+        "क्रम्ब (दानेदार) संरचना",
+        "प्लेटी (पट्टीदार) संरचना",
+        "कॉलमनार संरचना",
+        "प्रिज्मीय संरचना"
+      ],
+      "a": 0,
+      "ee": "Crumb and granular structures maximize pore space, infiltration, and root proliferation; columnar structure indicates sodic B-horizons (natric).",
+      "eh": "क्रम्ब व दानेदार संरचना कृषि हेतु सर्वोत्तम है; कॉलमनार संरचना क्षारीय (सोडिक) मृदा के B-संस्तर का सूचक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Stokes' Law used in mechanical analysis (hydrometer/pipette method) states that the settling velocity of a soil particle in water is directly proportional to the:",
+      "qh": "यांत्रिक विश्लेषण (हाइड्रोमीटर/पिपेट विधि) में प्रयुक्त स्टोक्स नियम के अनुसार जल में मृदा कण का अवसादन वेग किसके सीधे समानुपाती होता है?",
+      "oe": [
+        "Cube of particle radius",
+        "Square of particle radius",
+        "Inverse of fluid density",
+        "Square root of diameter"
+      ],
+      "oh": [
+        "कण त्रिज्या के घन",
+        "कण त्रिज्या के वर्ग",
+        "द्रव घनत्व के व्युत्क्रम",
+        "व्यास के वर्गमूल"
+      ],
+      "a": 1,
+      "ee": "Stokes' Law: v = [2 g (ρp − ρw) r²] / (9 η). Settling velocity (v) is proportional to r² (square of particle radius) and inversely proportional to viscosity (η).",
+      "eh": "स्टोक्स नियम के अनुसार कण का अवसादन वेग उसकी त्रिज्या के वर्ग (r²) के सीधे समानुपाती होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the Munsell Soil Colour Chart notation '10YR 4/3', what do the three components '10YR', '4', and '3' represent in exact sequence?",
+      "qh": "मनसेल मृदा रंग चार्ट के संकेतन '10YR 4/3' में तीनों घटक '10YR', '4' और '3' सटीक क्रम में क्या दर्शाते हैं?",
+      "oe": [
+        "Chroma, Value, Hue",
+        "Value, Hue, Chroma",
+        "Hue, Value, Chroma",
+        "Hue, Chroma, Value"
+      ],
+      "oh": [
+        "क्रोमा, वैल्यू, ह्यू",
+        "वैल्यू, ह्यू, क्रोमा",
+        "ह्यू, वैल्यू, क्रोमा",
+        "ह्यू, क्रोमा, वैल्यू"
+      ],
+      "a": 2,
+      "ee": "Munsell notation: Hue (dominant spectral colour, 10YR), Value (lightness/darkness 0–10, 4), and Chroma (purity/strength of colour, 3).",
+      "eh": "मनसेल संकेतन में क्रमशः ह्यू (प्रमुख रंग 10YR), वैल्यू (हल्का/गहरापन 4) तथा क्रोमा (रंग की शुद्धता 3) दर्शाए जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Available soil water for crop plants is held in the soil profile between Field Capacity (−0.33 bar) and Permanent Wilting Point at what matric potential?",
+      "qh": "फसलों के लिए प्राप्य मृदा जल, क्षेत्र धारिता (−0.33 बार) और स्थायी म्लानि बिंदु के बीच किस मैट्रिक विभव तक धारित रहता है?",
+      "oe": [
+        "-5.0 bar",
+        "-10.0 bar",
+        "-31.0 bar",
+        "-15.0 bar"
+      ],
+      "oh": [
+        "-5.0 बार",
+        "-10.0 बार",
+        "-31.0 बार",
+        "-15.0 बार"
+      ],
+      "a": 3,
+      "ee": "Plant available water lies between Field Capacity (−0.33 bar, pF 2.53) and Permanent Wilting Point (−15 bar, pF 4.18); hygroscopic coefficient is at −31 bar (pF 4.5).",
+      "eh": "प्राप्य जल क्षेत्र धारिता (−0.33 बार) से स्थायी म्लानि बिंदु (−15 बार) के बीच स्थित होता है; आर्द्रताग्राही गुणांक −31 बार पर होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which 2:1 expanding-type silicate clay mineral dominates Indian Black Cotton Soils (Vertisols), imparting high shrink-swell cracking and a high CEC of 80–120 cmol(+)/kg?",
+      "qh": "भारत की काली कपास मृदाओं (वर्टिसोल) में कौन सा 2:1 फैलने वाला सिलिकेट क्ले खनिज प्रमुख होता है जो गहरी दरारें और उच्च CEC (80–120) देता है?",
+      "oe": [
+        "Montmorillonite",
+        "Kaolinite",
+        "Illite",
+        "Chlorite"
+      ],
+      "oh": [
+        "मॉन्टमोरिलोनाइट",
+        "काओलिनाइट",
+        "इलाइट",
+        "क्लोराइट"
+      ],
+      "a": 0,
+      "ee": "Montmorillonite (smectite group, 2:1 expanding) has high internal surface area and CEC (80–120 cmol/kg); Kaolinite (1:1 non-expanding) has low CEC (3–15); Illite is 2:1 non-expanding.",
+      "eh": "मॉन्टमोरिलोनाइट (2:1 फैलने वाला खनिज) वर्टिसोल मृदाओं में प्रमुख है, जिससे इनमें अधिक CEC व सिकुड़ने-फूलने का गुण होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In USDA Soil Taxonomy, deep black cracking clay soils with slickensides and >=30% clay throughout the profile belong to which soil order?",
+      "qh": "USDA मृदा वर्गीकरण में चिकनी सतह (स्लिकेंसाइड्स) और >=30% चिकनी मिट्टी वाली गहरी काली दरारयुक्त मृदाएँ किस मृदा गण (Order) में आती हैं?",
+      "oe": [
+        "Alfisols",
+        "Vertisols",
+        "Inceptisols",
+        "Entisols"
+      ],
+      "oh": [
+        "एल्फिसोल",
+        "वर्टिसोल",
+        "इनसेप्टिसोल",
+        "एंटिसोल"
+      ],
+      "a": 1,
+      "ee": "Vertisols (self-mulching black soils) exhibit deep wide cracks on drying and slickensides due to smectite clay; Inceptisols are the most extensive order in India (~39.7%).",
+      "eh": "वर्टिसोल गहरी काली दरारयुक्त मृदाएँ हैं जिनमें स्लिकेंसाइड्स बनते हैं; भारत में सर्वाधिक क्षेत्रफल इनसेप्टिसोल का है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "According to the US Salinity Laboratory classification, a soil with pH > 8.5, ECe < 4 dS/m, and Exchangeable Sodium Percentage (ESP) > 15 is diagnosed as:",
+      "qh": "यूएस सैलिनिटी लैब वर्गीकरण के अनुसार pH > 8.5, ECe < 4 dS/m तथा विनिमेय सोडियम प्रतिशत (ESP) > 15 वाली मृदा किस श्रेणी में आती है?",
+      "oe": [
+        "Saline soil",
+        "Saline-alkali soil",
+        "Alkali (Sodic) soil",
+        "Acid sulphate soil"
+      ],
+      "oh": [
+        "लवणीय मृदा",
+        "लवणीय-क्षारीय मृदा",
+        "क्षारीय (सोडिक) मृदा",
+        "अम्ल सल्फेट मृदा"
+      ],
+      "a": 2,
+      "ee": "Saline: pH <8.5, EC >4, ESP <15 (white alkali); Sodic/Alkali: pH >8.5, EC <4, ESP >15 (black alkali); Saline-sodic: pH ~8.5, EC >4, ESP >15.",
+      "eh": "क्षारीय (सोडिक) मृदा में pH > 8.5, ECe < 4 dS/m और ESP > 15 होता है; इसे 'काली क्षार' (Black alkali) भी कहते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which chemical amendment is most economical and widely used for reclaiming calcareous sodic (alkali) soils of the Indo-Gangetic Plains by replacing exchangeable Na+ with Ca2+?",
+      "qh": "सिंधु-गंगा के मैदानों की क्षारीय (सोडिक) मृदाओं से विनिमेय Na+ को Ca2+ से प्रतिस्थापित कर सुधारने हेतु कौन सा रासायनिक सुधारक सर्वाधिक प्रचलित है?",
+      "oe": [
+        "Rock phosphate",
+        "Calcite lime (CaCO3)",
+        "Basic slag",
+        "Gypsum (CaSO4·2H2O)"
+      ],
+      "oh": [
+        "रॉक फॉस्फेट",
+        "चूना पत्थर (CaCO3)",
+        "बेसिक स्लैग",
+        "जिप्सम (CaSO4·2H2O)"
+      ],
+      "a": 3,
+      "ee": "Gypsum supplies soluble Ca2+ that displaces Na+ from the clay exchange complex, forming leachable Na2SO4; lime is used for acid soils, NOT sodic soils.",
+      "eh": "जिप्सम घुलनशील Ca2+ देकर क्ले से Na+ को हटाता है और Na2SO4 बनाकर निक्षालन योग्य बनाता है; चूना अम्लीय मृदा हेतु प्रयुक्त होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Why is 'leaching with good quality water alone' strictly discouraged as the FIRST step in reclaiming a sodic (alkali) soil without prior gypsum application?",
+      "qh": "जिप्सम मिलाए बिना क्षारीय (सोडिक) मृदा सुधार के पहले चरण में 'केवल अच्छे जल से निक्षालन' क्यों वर्जित है?",
+      "oe": [
+        "Causes clay dispersion and sealing",
+        "Causes rapid acidification",
+        "Increases calcium precipitation",
+        "Removes all soil organic matter"
+      ],
+      "oh": [
+        "क्ले फैलाव व रंध्र अवरोधन होता है",
+        "तीव्र अम्लीकरण हो जाता है",
+        "कैल्शियम अवक्षेपण बढ़ता है",
+        "सारा जैविक पदार्थ बह जाता है"
+      ],
+      "a": 0,
+      "ee": "Lowering electrolyte concentration in high-ESP sodic soil causes severe clay deflocculation/dispersion, clogging soil pores and reducing hydraulic conductivity to near zero.",
+      "eh": "उच्च ESP वाली मृदा में केवल मीठे जल से निक्षालन करने पर क्ले कण फैल (Disperse) जाते हैं और जल पारगम्यता शून्य हो जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Acid sulphate soils (Cat clays, pH < 3.5) found in coastal Kerala (Kari soils) develop extreme acidity upon drainage primarily due to microbial oxidation of:",
+      "qh": "तटीय केरल (कारी मृदा) में पाई जाने वाली अम्ल सल्फेट मृदाएँ (pH < 3.5) जल निकास के बाद किसके सूक्ष्मजीवी ऑक्सीकरण से अत्यधिक अम्लीय हो जाती हैं?",
+      "oe": [
+        "Calcium carbonate",
+        "Iron pyrite (FeS2)",
+        "Sodium bicarbonate",
+        "Potassium feldspar"
+      ],
+      "oh": [
+        "कैल्शियम कार्बोनेट",
+        "आयरन पाइराइट (FeS2)",
+        "सोडियम बाइकार्बोनेट",
+        "पोटैशियम फेल्डस्पार"
+      ],
+      "a": 1,
+      "ee": "When waterlogged coastal soils containing pyrite (FeS2) are drained and aerated, Thiobacillus oxidizes FeS2 to H2SO4, dropping soil pH below 3.5.",
+      "eh": "जलमग्न तटीय मृदाओं में जल निकास के बाद पाइराइट (FeS2) के ऑक्सीकरण से सल्फ्यूरिक अम्ल (H2SO4) बनता है, जिससे pH < 3.5 हो जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which physical law governs the steady-state vertical or horizontal flow of water through a saturated soil column?",
+      "qh": "संतृप्त मृदा स्तंभ के माध्यम से जल के स्थिर ऊर्ध्वाधर या क्षैतिज प्रवाह को कौन सा भौतिक नियम नियंत्रित करता है?",
+      "oe": [
+        "Fourier's law",
+        "Fick's law",
+        "Darcy's law",
+        "Ohm's law"
+      ],
+      "oh": [
+        "फूरियर का नियम",
+        "फिक का नियम",
+        "डार्सी का नियम",
+        "ओम का नियम"
+      ],
+      "a": 2,
+      "ee": "Darcy's Law (Q = −K A ΔH/ΔL) governs saturated water flow; Fick's Law governs gas diffusion; Fourier's Law governs heat conduction in soil.",
+      "eh": "डार्सी का नियम संतृप्त मृदा में जल प्रवाह, फिक का नियम गैस विसरण और फूरियर का नियम ऊष्मा चालन को नियंत्रित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which primary igneous rock is dark-coloured, basic (low silica), fine-grained, and serves as the dominant parent rock of Deccan Trap Black Cotton Soils (Vertisols)?",
+      "qh": "कौन सी गहरे रंग की क्षारीय (कम सिलिका) महीन दाने वाली प्राथमिक आग्नेय चट्टान दक्कन की काली कपास मृदाओं (वर्टिसोल) की प्रमुख पैतृक चट्टान है?",
+      "oe": [
+        "Sandstone",
+        "Granite",
+        "Quartzite",
+        "Basalt"
+      ],
+      "oh": [
+        "बलुआ पत्थर",
+        "ग्रेनाइट",
+        "क्वार्ट्जाइट",
+        "बेसाल्ट"
+      ],
+      "a": 3,
+      "ee": "Basalt (basic volcanic igneous rock rich in Ca/Mg/Fe pyroxenes and plagioclase) weathers to smectite-rich black Vertisols across Maharashtra, MP, and Gujarat.",
+      "eh": "बेसाल्ट एक क्षारीय आग्नेय चट्टान है जिसके अपक्षय से महाराष्ट्र व मध्य प्रदेश की काली कपास (वर्टिसोल) मृदाएँ बनी हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In soil physics, the water content at which a remoulded clay soil transitions from a plastic state to a viscous liquid state is defined as:",
+      "qh": "मृदा भौतिकी में वह नमी स्तर जिस पर चिकनी मृदा प्लास्टिक अवस्था से चिपचिपी द्रव अवस्था में परिवर्तित होती है, क्या कहलाता है?",
+      "oe": [
+        "Upper plastic limit",
+        "Lower plastic limit",
+        "Shrinkage limit",
+        "Sticky point limit"
+      ],
+      "oh": [
+        "ऊपरी प्लास्टिक सीमा",
+        "निचली प्लास्टिक सीमा",
+        "संकुचन सीमा",
+        "चिपचिपाहट सीमा"
+      ],
+      "a": 0,
+      "ee": "Atterberg limits: Liquid limit (upper plastic limit) = plastic-to-liquid transition; Plastic limit (lower) = friable-to-plastic; Plasticity Index = LL − PL.",
+      "eh": "एटरबर्ग सीमाओं में ऊपरी प्लास्टिक सीमा (द्रव सीमा) पर मृदा प्लास्टिक से द्रव अवस्था में बदलती है; प्लास्टिसिटी इंडेक्स = LL − PL।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which Indian soil group covers the largest geographical area in India (~43%), supporting the bulk of the country's foodgrain production in the Indo-Gangetic Plains?",
+      "qh": "कौन सा भारतीय मृदा समूह देश के सर्वाधिक भौगोलिक क्षेत्रफल (~43%) में फैला है और सिंधु-गंगा मैदानों में अधिकांश खाद्यान्न उत्पादन का आधार है?",
+      "oe": [
+        "Red soils",
+        "Alluvial soils",
+        "Black soils",
+        "Laterite soils"
+      ],
+      "oh": [
+        "लाल मृदाएँ",
+        "जलोढ़ मृदाएँ",
+        "काली मृदाएँ",
+        "लैटेराइट मृदाएँ"
+      ],
+      "a": 1,
+      "ee": "Alluvial soils (~143 Mha, ~43% of India) rank first in area, followed by Red soils (~18.5%), Black soils (~15%), and Laterite soils.",
+      "eh": "जलोढ़ मृदाएँ भारत में सर्वाधिक क्षेत्रफल (~43%) घेरती हैं, जिसके बाद लाल व काली मृदाओं का स्थान आता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In soil erosion mechanics, which stage of water erosion removes a thin uniform layer of fertile topsoil across an entire slope and is often called 'death of the farmer' because it goes unnoticed?",
+      "qh": "जल अपरदन की कौन सी अवस्था पूरे ढलान से उपजाऊ ऊपरी मृदा की पतली एकसमान परत बहा ले जाती है और अनदेखी रहने के कारण 'किसान की मृत्यु' कहलाती है?",
+      "oe": [
+        "Gully erosion",
+        "Rill erosion",
+        "Sheet erosion",
+        "Splash erosion"
+      ],
+      "oh": [
+        "अवनालिका अपरदन",
+        "रिल अपरदन",
+        "परत अपरदन",
+        "बौछार अपरदन"
+      ],
+      "a": 2,
+      "ee": "Water erosion sequence: Splash -> Sheet (most insidious, 'death of the farmer') -> Rill (obliterated by tillage) -> Gully (cannot be crossed by tillage implements).",
+      "eh": "परत अपरदन (Sheet erosion) अनदेखे रूप से उपजाऊ ऊपरी मृदा की परत हटा देता है, इसलिए इसे 'किसान की मृत्यु' कहा जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the Universal Soil Loss Equation (USLE: A = R × K × L × S × C × P), what does the factor 'K' specifically quantify?",
+      "qh": "सार्वभौम मृदा हानि समीकरण (USLE: A = R × K × L × S × C × P) में कारक 'K' विशेष रूप से किसे मापता है?",
+      "oe": [
+        "Support practice factor",
+        "Rainfall erosivity factor",
+        "Crop management factor",
+        "Soil erodibility factor"
+      ],
+      "oh": [
+        "संरक्षण अभ्यास कारक",
+        "वर्षा अपरदनशीलता कारक",
+        "फसल प्रबंधन कारक",
+        "मृदा अपरदनीयता कारक"
+      ],
+      "a": 3,
+      "ee": "USLE (Wischmeier & Smith): R = Rainfall erosivity, K = Soil erodibility, LS = Slope length & steepness, C = Crop/cover management, P = Conservation practice.",
+      "eh": "USLE में R वर्षा अपरदनशीलता, K मृदा अपरदनीयता, LS ढलान, C फसल प्रबंधन तथा P संरक्षण अभ्यास कारक को दर्शाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In wind erosion mechanics, which transport mechanism accounts for 50–75% of total soil movement by causing medium sand grains (0.1–0.5 mm) to bounce along the ground surface?",
+      "qh": "वायु अपरदन में कौन सी परिवहन प्रक्रिया मध्यम बालू कणों (0.1–0.5 मिमी) को सतह पर उछालते हुए कुल मृदा गति का 50–75% भाग संचालित करती है?",
+      "oe": [
+        "Saltation",
+        "Suspension",
+        "Surface creep",
+        "Deflation"
+      ],
+      "oh": [
+        "उच्छलन (साल्टेशन)",
+        "निलंबन (सस्पेंशन)",
+        "सतही विसर्पण",
+        "अपवाहन (डिफ्लेशन)"
+      ],
+      "a": 0,
+      "ee": "Wind erosion: Saltation (0.1–0.5 mm bouncing, 50–75% of loss), Surface creep (>0.5 mm rolling, 5–25%), Suspension (<0.1 mm airborne dust, 3–40%).",
+      "eh": "उच्छलन (Saltation) में 0.1–0.5 मिमी के कण उछलते हैं और यह कुल वायु अपरदन का 50–75% होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which soil horizon is designated as the master zone of maximum illuviation (accumulation of leached clay, iron, aluminium, or humus from upper layers)?",
+      "qh": "किस मुख्य मृदा संस्तर (Master horizon) को ऊपरी परतों से निक्षालित क्ले, लोहा, एल्यूमिनियम या ह्यूमस के अधिकतम संचयन (इलुविएशन) क्षेत्र के रूप में जाना जाता है?",
+      "oe": [
+        "A horizon",
+        "B horizon",
+        "E horizon",
+        "C horizon"
+      ],
+      "oh": [
+        "A संस्तर",
+        "B संस्तर",
+        "E संस्तर",
+        "C संस्तर"
+      ],
+      "a": 1,
+      "ee": "E horizon = zone of Eluviation (Exit/washing out); B horizon = zone of Illuviation (In/washing in and accumulation); A + B = Solum; A + B + C = Regolith.",
+      "eh": "E संस्तर निक्षालन (Eluviation) और B संस्तर संचयन (Illuviation) का क्षेत्र है; A + B मिलकर सोलम (Solum) बनाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which soil physical property is an inherent permanent characteristic that CANNOT be practically altered by normal field tillage or organic manuring?",
+      "qh": "कौन सा मृदा भौतिक गुण एक स्थायी अंतर्निहित विशेषता है जिसे सामान्य भूपरिष्करण या खाद प्रयोग से व्यावहारिक रूप से बदला नहीं जा सकता?",
+      "oe": [
+        "Bulk density",
+        "Soil structure",
+        "Soil texture",
+        "Total porosity"
+      ],
+      "oh": [
+        "स्थूल घनत्व",
+        "मृदा संरचना (स्ट्रक्चर)",
+        "मृदा कणाकार (टेक्सचर)",
+        "कुल सरंध्रता"
+      ],
+      "a": 2,
+      "ee": "Soil texture (relative proportion of sand, silt, clay) is a permanent static property, whereas structure, bulk density, and porosity are dynamic and modifiable.",
+      "eh": "मृदा कणाकार (बालू, सिल्ट, क्ले का अनुपात) एक स्थायी गुण है जिसे जुताई या खाद से बदला नहीं जा सकता।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the USDA Land Capability Classification (LCC) system, which capability classes are strictly suitable for regular arable crop cultivation?",
+      "qh": "USDA भूमि क्षमता वर्गीकरण (LCC) प्रणाली में कौन से क्षमता वर्ग नियमित कृषि जुताई और फसल उत्पादन के लिए उपयुक्त माने जाते हैं?",
+      "oe": [
+        "Classes I to II",
+        "Classes I to VI",
+        "Classes V to VIII",
+        "Classes I to IV"
+      ],
+      "oh": [
+        "वर्ग I से II",
+        "वर्ग I से VI",
+        "वर्ग V से VIII",
+        "वर्ग I से IV"
+      ],
+      "a": 3,
+      "ee": "Classes I–IV are arable (suitable for cultivation, with increasing limitations); Classes V–VII suit pasture/forestry; Class VIII is strictly for wildlife/watershed.",
+      "eh": "वर्ग I से IV कृषि योग्य (जुताई हेतु उपयुक्त) हैं, जबकि वर्ग V से VIII चारागाह, वानिकी और वन्यजीव संरक्षण के लिए होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "What is the negative logarithm of soil water matric tension expressed in centimetres of water column height (pF = log10 h) at Field Capacity (0.33 bar ≈ 346 cm)?",
+      "qh": "क्षेत्र धारिता (0.33 बार ≈ 346 सेमी जल स्तंभ) पर मृदा जल तनाव का लघुगणक मान (pF = log10 h) लगभग कितना होता है?",
+      "oe": [
+        "2.53",
+        "0.0",
+        "4.18",
+        "7.0"
+      ],
+      "oh": [
+        "2.53",
+        "0.0",
+        "4.18",
+        "7.0"
+      ],
+      "a": 0,
+      "ee": "Schofield's pF values: Saturation = 0; Field capacity (1/3 bar) = 2.53; Permanent wilting point (15 bar) = 4.18; Hygroscopic (31 bar) = 4.50; Oven-dry = 7.0.",
+      "eh": "स्कोफील्ड pF मान: संतृप्ति 0, क्षेत्र धारिता 2.53, स्थायी म्लानि बिंदु 4.18 और ओवन-शुष्क मृदा 7.0 होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Isomorphous substitution of Si4+ by Al3+ in the tetrahedral sheet or Al3+ by Mg2+ in the octahedral sheet of 2:1 clays generates:",
+      "qh": "2:1 क्ले खनिजों की चतुष्फलकीय परत में Si4+ का Al3+ से या अष्टफलकीय परत में Al3+ का Mg2+ से समाकृतिक प्रतिस्थापन क्या उत्पन्न करता है?",
+      "oe": [
+        "pH-dependent positive charge",
+        "Permanent negative charge",
+        "Zero net surface charge",
+        "Anion exchange capacity"
+      ],
+      "oh": [
+        "pH-निर्भर धनात्मक आवेश",
+        "स्थायी ऋणात्मक आवेश",
+        "शून्य शुद्ध सतह आवेश",
+        "ऋणायन विनिमय क्षमता"
+      ],
+      "a": 1,
+      "ee": "Isomorphous substitution (higher-valency cation replaced by lower-valency cation of similar size) creates permanent negative charge independent of soil pH.",
+      "eh": "उच्च संयोजकता वाले धनायन का निम्न संयोजकता वाले धनायन से प्रतिस्थापन क्ले पर स्थायी ऋणात्मक आवेश उत्पन्न करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which laboratory instrument is used to estimate the Lime Requirement (LR) of an acid mineral soil by measuring pH depression in a buffered solution?",
+      "qh": "बफर विलयन में pH गिरावट मापकर अम्लीय खनिज मृदा की चूना आवश्यकता (Lime Requirement) ज्ञात करने की मानक प्रयोगशाला विधि कौन सी है?",
+      "oe": [
+        "Bray-Kurtz fluoride method",
+        "Olsen bicarbonate method",
+        "Shoemaker-McLean-Pratt method",
+        "Walkley-Black chromic method"
+      ],
+      "oh": [
+        "ब्रे-कर्ट्ज़ फ्लोराइड विधि",
+        "ओल्सन बाइकार्बोनेट विधि",
+        "शूमेकर-मैकलीन-प्रैट विधि",
+        "वॉकले-ब्लैक क्रोमिक विधि"
+      ],
+      "a": 2,
+      "ee": "The SMP (Shoemaker-McLean-Pratt) single-buffer method measures both active and reserve acidity to determine exact Lime Requirement of acid soils.",
+      "eh": "शूमेकर-मैकलीन-प्रैट (SMP) बफर विधि अम्लीय मृदा की सक्रिय व संचित अम्लता मापकर सटीक चूना आवश्यकता बताती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The relative neutralizing value (Calcium Carbonate Equivalent, CCE) of pure burnt lime (CaO) compared to pure CaCO3 (100%) is approximately:",
+      "qh": "शुद्ध कैल्शियम कार्बोनेट (100%) की तुलना में शुद्ध बुझा-रहित चूना (CaO) का सापेक्ष उदासीनीकरण मान (CCE) लगभग कितना होता है?",
+      "oe": [
+        "86 percent",
+        "100 percent",
+        "136 percent",
+        "179 percent"
+      ],
+      "oh": [
+        "86 प्रतिशत",
+        "100 प्रतिशत",
+        "136 प्रतिशत",
+        "179 प्रतिशत"
+      ],
+      "a": 3,
+      "ee": "CCE = (MW of CaCO3 / MW of liming material) × 100. CaO = (100/56)×100 = 179%; Ca(OH)2 = 136%; Dolomite = 109%; CaCO3 = 100%; Basic slag = 86%.",
+      "eh": "CaO का CCE = (100/56)×100 = 179%, Ca(OH)2 का 136%, डोलोमाइट का 109% तथा CaCO3 का 100% होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In waterlogged paddy soils, depletion of oxygen creates a reduced anaerobic zone below a thin oxidized surface layer (1–10 mm), causing redox potential (Eh) to:",
+      "qh": "जलमग्न धान मृदाओं में पतली ऑक्सीकृत ऊपरी परत (1–10 मिमी) के नीचे अवायवीय अपचयित क्षेत्र बनने से रेडॉक्स विभव (Eh) पर क्या प्रभाव पड़ता है?",
+      "oe": [
+        "Drop to negative values",
+        "Rise above +700 mV",
+        "Remain constant at +400 mV",
+        "Stabilize at zero"
+      ],
+      "oh": [
+        "ऋणात्मक मान तक गिरता है",
+        "+700 mV से ऊपर जाता है",
+        "+400 mV पर स्थिर रहता है",
+        "शून्य पर स्थिर रहता है"
+      ],
+      "a": 0,
+      "ee": "Well-aerated upland soils have Eh +400 to +700 mV; under submergence, sequential reduction of NO3-, Mn4+, Fe3+, SO4^2-, and CO2 drops Eh to −200 to −300 mV.",
+      "eh": "जलमग्न अवायवीय मृदा में क्रमिक अपचयन के कारण रेडॉक्स विभव (Eh) गिरकर −200 से −300 mV तक ऋणात्मक हो जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which Indian research institute located at Bhopal is the premier national centre dedicated to soil science, soil health, and nutrient management research?",
+      "qh": "भोपाल में स्थित कौन सा भारतीय अनुसंधान संस्थान मृदा विज्ञान, मृदा स्वास्थ्य और पोषक तत्व प्रबंधन अनुसंधान का प्रमुख राष्ट्रीय केंद्र है?",
+      "oe": [
+        "ICAR-CSSRI",
+        "ICAR-IISS",
+        "ICAR-NBSS&LUP",
+        "ICAR-IISWC"
+      ],
+      "oh": [
+        "ICAR-CSSRI",
+        "ICAR-IISS",
+        "ICAR-NBSS&LUP",
+        "ICAR-IISWC"
+      ],
+      "a": 1,
+      "ee": "ICAR-Indian Institute of Soil Science (IISS) = Bhopal; CSSRI = Karnal; NBSS&LUP = Nagpur; IISWC = Dehradun.",
+      "eh": "ICAR-IISS (भारतीय मृदा विज्ञान संस्थान) भोपाल में, CSSRI करनाल में, NBSS&LUP नागपुर में और IISWC देहरादून में स्थित है।"
+    }
+  ]
+}

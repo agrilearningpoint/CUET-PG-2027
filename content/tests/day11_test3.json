@@ -1,0 +1,536 @@
+{
+  "slug": "day11_test3",
+  "title": "Day 11 · Test 11C: Combined Revision (N21 + N22)",
+  "day": 11,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N21+N22",
+  "duration_seconds": 1500,
+  "contents_summary": "Combined Revision of N21 & N22 (25 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "According to Schofield's (1935) pF scale of soil water energy, what are the standard pF values corresponding to Field Capacity (−0.33 bar) and Permanent Wilting Point (−15 bar), respectively?",
+      "qh": "स्कोफील्ड (1935) के मृदा जल ऊर्जा के pF पैमाने के अनुसार, क्षेत्र क्षमता (−0.33 बार) और स्थायी म्लानि बिंदु (−15 बार) के मानक pF मान क्रमशः क्या हैं?",
+      "oe": [
+        "2.53 and 4.18",
+        "1.00 and 2.53",
+        "4.18 and 7.00",
+        "0.00 and 4.50"
+      ],
+      "oh": [
+        "2.53 और 4.18",
+        "1.00 और 2.53",
+        "4.18 और 7.00",
+        "0.00 और 4.50"
+      ],
+      "a": 0,
+      "ee": "pF = log10(cm of water column). Saturation = 0; Field Capacity (~340 cm) = 2.53; PWP (~15,300 cm) = 4.18; Hygroscopic (−31 bar) = 4.5; Oven-dry = 7.0.",
+      "eh": "pF = log10(जल स्तंभ की ऊँचाई सेमी में)। क्षेत्र क्षमता = 2.53, स्थायी म्लानि बिंदु = 4.18, आर्द्रताग्राही गुणांक = 4.5 और ओवन-शुष्क = 7.0।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "A 50 cm deep root-zone soil layer has a Field Capacity of 28%, Permanent Wilting Point of 12% (gravimetric basis), and a Bulk Density of 1.50 g/cm³. Calculate its Available Water Capacity in cm:",
+      "qh": "50 सेमी गहरी जड़-क्षेत्र मृदा परत की क्षेत्र क्षमता 28%, स्थायी म्लानि बिंदु 12% (भार आधार पर) और स्थूल घनत्व 1.50 g/cm³ है। उपलब्ध जल क्षमता (सेमी में) ज्ञात करें:",
+      "oe": [
+        "8.0 cm",
+        "12.0 cm",
+        "16.0 cm",
+        "21.0 cm"
+      ],
+      "oh": [
+        "8.0 सेमी",
+        "12.0 सेमी",
+        "16.0 सेमी",
+        "21.0 सेमी"
+      ],
+      "a": 1,
+      "ee": "Available Water Depth = [(FC − PWP) / 100] × BD × Depth = [(28 − 12) / 100] × 1.50 × 50 = 0.16 × 75 = 12.0 cm (120 mm).",
+      "eh": "उपलब्ध जल गहराई = [(FC − PWP) / 100] × BD × गहराई = (16 / 100) × 1.50 × 50 = 12.0 सेमी (120 मिमी)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "Which soil textural class holds the MAXIMUM amount of plant-available water (between −0.33 bar and −15 bar)?",
+      "qh": "कौन सा मृदा गठन वर्ग पौधों के लिए सर्वाधिक मात्रा में उपलब्ध जल (−0.33 बार से −15 बार के बीच) धारण करता है?",
+      "oe": [
+        "Heavy clay",
+        "Coarse sand",
+        "Silt loam",
+        "Gravelly sand"
+      ],
+      "oh": [
+        "भारी मृत्तिका (Heavy clay)",
+        "मोटी बलुई (Coarse sand)",
+        "गाद दोमट (Silt loam)",
+        "कंकरीली बलुई"
+      ],
+      "a": 2,
+      "ee": "Although heavy clay holds the highest total water at FC, a large share remains tightly bound below PWP; silt loam / loam provides the widest gap between FC and PWP.",
+      "eh": "भारी मृत्तिका में कुल जल अधिक होता है पर उसका बड़ा भाग म्लानि बिंदु के नीचे अनुपलब्ध रहता है; गाद दोमट में FC और PWP का अंतर सर्वाधिक होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "A Tensiometer (irrometer) directly measures soil matric tension reliably only up to −0.85 bar (85 kPa) primarily because beyond this suction:",
+      "qh": "टेंसियोमीटर (Tensiometer) मृदा मैट्रिक तनाव को केवल −0.85 बार (85 kPa) तक ही विश्वसनीय रूप से माप पाता है, क्योंकि इस चूषण से आगे:",
+      "oe": [
+        "Matric potential becomes positive above 1 bar",
+        "Mercury freezes inside the manometer tube",
+        "Soil salts dissolve the ceramic porous tip",
+        "Air enters the porous cup breaking water column"
+      ],
+      "oh": [
+        "1 बार से ऊपर मैट्रिक विभव धनात्मक होता है",
+        "मैनोमीटर नली के भीतर पारा जम जाता है",
+        "मृदा लवण सिरेमिक सिरे को घोल देते हैं",
+        "छिद्रयुक्त कप में हवा घुसकर जल स्तंभ तोड़ देती है"
+      ],
+      "a": 3,
+      "ee": "Above ~0.85 bar tension, dissolved air comes out of solution (cavitation) and air enters the ceramic cup, breaking the continuous water column; hence tensiometers suit sandy soils.",
+      "eh": "0.85 बार से अधिक तनाव पर सिरेमिक कप में वायु प्रवेश (कैविटेशन) से जल स्तंभ टूट जाता है; अतः यह बलुई मृदा व सिंचित सब्जियों हेतु सर्वोत्तम है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "Why are Bouyoucos gypsum (electrical resistance) blocks NOT recommended for scheduling irrigation in saline soils or freshly irrigated wet soils?",
+      "qh": "लवणीय मृदाओं या ताज़ा सिंचित अत्यधिक गीली मृदाओं में सिंचाई निर्धारण हेतु बाउयूकोस जिप्सम (विद्युत प्रतिरोध) ब्लॉक की अनुशंसा क्यों नहीं की जाती?",
+      "oe": [
+        "Soluble salts distort electrical conductivity readings",
+        "Gypsum dissolves instantly in dry soil",
+        "Blocks operate only above zero bar tension",
+        "Gypsum reacts explosively with soil nitrogen"
+      ],
+      "oh": [
+        "घुलनशील लवण विद्युत चालकता पाठ्यांक बिगाड़ते हैं",
+        "शुष्क मृदा में जिप्सम तुरंत घुल जाता है",
+        "ब्लॉक केवल शून्य बार से ऊपर कार्य करते हैं",
+        "जिप्सम मृदा नाइट्रोजन से तीव्र क्रिया करता है"
+      ],
+      "a": 0,
+      "ee": "Gypsum blocks are buffered only for low salinity and are insensitive in wet range (0 to −1 bar); high soil salts alter electrical resistance, giving falsely wet readings.",
+      "eh": "अधिक लवणता विद्युत प्रतिरोध को बदलकर गलत नमी पाठ्यांक देती है, और ये ब्लॉक मुख्यतः −1 से −15 बार की शुष्क सीमा में ही सटीक कार्य करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "In the Neutron Moisture Meter used for rapid in-situ soil moisture estimation, fast neutrons emitted by an Am-Be source are slowed down (thermalized) predominantly by colliding with:",
+      "qh": "मृदा नमी के त्वरित क्षेत्रीय मापन हेतु प्रयुक्त न्यूट्रॉन नमी मीटर में Am-Be स्रोत से उत्सर्जित तीव्र न्यूट्रॉन मुख्यतः किसके नाभिक से टकराकर मंदित होते हैं?",
+      "oe": [
+        "Silicon nuclei in quartz",
+        "Hydrogen nuclei in water",
+        "Oxygen nuclei in soil air",
+        "Calcium nuclei in clay"
+      ],
+      "oh": [
+        "क्वार्ट्ज़ में स्थित सिलिकॉन नाभिक",
+        "जल में स्थित हाइड्रोजन नाभिक",
+        "मृदा वायु में ऑक्सीजन नाभिक",
+        "मृत्तिका में कैल्शियम नाभिक"
+      ],
+      "a": 1,
+      "ee": "Hydrogen nuclei have nearly the same mass as neutrons, making them uniquely effective at thermalizing fast neutrons; count of slow neutrons correlates directly with volumetric moisture.",
+      "eh": "हाइड्रोजन नाभिक का द्रव्यमान न्यूट्रॉन के लगभग बराबर होता है, अतः वे तीव्र न्यूट्रॉनों को सर्वाधिक प्रभावी ढंग से मंदित करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "Darcy's Law (1856), expressed as Q = K · A · (ΔH / L), fundamentally describes which mode of water movement in soils?",
+      "qh": "डार्सी का नियम (1856), जिसे Q = K · A · (ΔH / L) के रूप में व्यक्त किया जाता है, मूलतः मृदा में जल संचलन के किस प्रकार का वर्णन करता है?",
+      "oe": [
+        "Turbulent overland runoff flow",
+        "Unsaturated vapor phase diffusion",
+        "Saturated laminar water flow",
+        "Osmotic root xylem translocation"
+      ],
+      "oh": [
+        "अशांत सतही अपवाह प्रवाह",
+        "असंतृप्त वाष्प अवस्था विसरण",
+        "संतृप्त स्तरीय जल प्रवाह",
+        "परासरणी जड़ ज़ाइलम संचलन"
+      ],
+      "a": 2,
+      "ee": "Darcy's Law applies to steady-state saturated laminar flow where hydraulic conductivity K is constant; unsaturated flow requires Buckingham-Darcy / Richards equation where K varies with moisture.",
+      "eh": "डार्सी का नियम संतृप्त स्तरीय जल प्रवाह पर लागू होता है जहाँ जलीय चालकता K स्थिर रहती है; असंतृप्त प्रवाह हेतु रिचर्ड्स समीकरण प्रयुक्त होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "In the Soil Moisture Characteristic Curve (SMCC), the phenomenon of 'Hysteresis' refers to the fact that at any given matric potential, a soil retains:",
+      "qh": "मृदा नमी अभिलाक्षणिक वक्र (SMCC) में 'हिस्टेरेसिस' (Hysteresis) की घटना का अर्थ है कि किसी समान मैट्रिक विभव पर मृदा:",
+      "oe": [
+        "Zero water below field capacity",
+        "More water during wetting than drying",
+        "Equal water during wetting and drying",
+        "More water during drying than wetting"
+      ],
+      "oh": [
+        "क्षेत्र क्षमता से नीचे शून्य जल रखती है",
+        "सूखने की अपेक्षा गीले होते समय अधिक जल रखती है",
+        "गीले होने व सूखने दोनों में समान जल रखती है",
+        "गीले होने की अपेक्षा सूखते समय अधिक जल रखती है"
+      ],
+      "a": 3,
+      "ee": "Due to the ink-bottle pore geometry, contact-angle differences, and entrapped air during wetting, a soil holds higher water content on the desorption (drying) curve than on sorption (wetting).",
+      "eh": "इंक-बॉटल रंध्र प्रभाव, संपर्क कोण अंतर और फंसी वायु के कारण समान तनाव पर मृदा सूखने (Desorption) के दौरान अधिक नमी धारण करती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "In an unsaturated, non-saline soil profile, which component of Total Soil Water Potential (Ψt) is ALWAYS negative and acts as the primary force holding water in soil micropores?",
+      "qh": "असंतृप्त, अलवणीय मृदा परिच्छेदिका में कुल मृदा जल विभव (Ψt) का कौन सा घटक सदैव ऋणात्मक होता है और सूक्ष्मरंध्रों में जल को बाँधे रखता है?",
+      "oe": [
+        "Matric potential (Ψm)",
+        "Gravitational potential (Ψg)",
+        "Submergence pressure potential (Ψp)",
+        "Thermal vapor potential (Ψth)"
+      ],
+      "oh": [
+        "मैट्रिक विभव (Ψm)",
+        "गुरुत्वाकर्षण विभव (Ψg)",
+        "जलमग्न दाब विभव (Ψp)",
+        "तापीय वाष्प विभव (Ψth)"
+      ],
+      "a": 0,
+      "ee": "Adhesion and capillarity lower the free energy of water in unsaturated soil pores relative to free water, producing a negative matric potential (Ψm < 0).",
+      "eh": "आसंजन और केशिकात्व के कारण असंतृप्त मृदा रंध्रों में जल की मुक्त ऊर्जा घट जाती है, जिससे मैट्रिक विभव (Ψm) सदैव ऋणात्मक होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "Which laboratory apparatus developed by L.A. Richards is used to establish the complete Soil Moisture Characteristic Curve from −0.1 bar up to −15 bar (PWP)?",
+      "qh": "एल.ए. रिचर्ड्स द्वारा विकसित कौन सा प्रयोगशाला उपकरण −0.1 बार से −15 बार (स्थायी म्लानि बिंदु) तक संपूर्ण मृदा नमी वक्र ज्ञात करने हेतु प्रयुक्त होता है?",
+      "oe": [
+        "Yoder wet-sieving apparatus",
+        "Pressure plate membrane apparatus",
+        "Double-ring infiltrometer",
+        "Constant-head permeameter"
+      ],
+      "oh": [
+        "योडर आर्द्र-चालनी उपकरण",
+        "प्रेशर प्लेट मेम्ब्रेन उपकरण",
+        "डबल-रिंग इन्फिल्ट्रोमीटर",
+        "कॉन्स्टेंट-हेड परमियोमीटर"
+      ],
+      "a": 1,
+      "ee": "Richards' pressure plate (0–1 bar) and pressure membrane (1–15 bar) extractors apply controlled air pressure to equilibrate soil samples at target matric potentials.",
+      "eh": "रिचर्ड्स का प्रेशर प्लेट एवं प्रेशर मेम्ब्रेन उपकरण नियंत्रित वायु दाब द्वारा क्षेत्र क्षमता (−0.33 बार) व म्लानि बिंदु (−15 बार) ज्ञात करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "How does the typical carbon dioxide (CO₂) concentration of well-aerated agricultural soil air compare with that of ambient atmospheric air (~0.04%)?",
+      "qh": "सुवातित कृषि मृदा की वायु में कार्बन डाइऑक्साइड (CO₂) की सामान्य सांद्रता वायुमंडलीय हवा (~0.04%) की तुलना में कैसी होती है?",
+      "oe": [
+        "Identical at 0.04 percent",
+        "About 10 to 100 times lower",
+        "About 10 to 100 times higher",
+        "Completely absent below 10 cm"
+      ],
+      "oh": [
+        "0.04 प्रतिशत के बिल्कुल समान",
+        "लगभग 10 से 100 गुना कम",
+        "लगभग 10 से 100 गुना अधिक",
+        "10 सेमी से नीचे पूर्णतः अनुपस्थित"
+      ],
+      "a": 2,
+      "ee": "Root and microbial respiration elevate soil air CO2 to ~0.3–3.0% (roughly 10–100× higher than ~0.04% in atmosphere), while O2 drops slightly to ~18–20%.",
+      "eh": "जड़ और सूक्ष्मजीव श्वसन के कारण मृदा वायु में CO2 ~0.3–3.0% (वायुमंडल से 10–100 गुना अधिक) होती है, जबकि O2 थोड़ी घटकर ~18–20% रह जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "More than 90% of gas exchange (O₂ entry and CO₂ exit) between soil pores and the atmosphere occurs through which physical mechanism?",
+      "qh": "मृदा रंध्रों और वायुमंडल के बीच 90% से अधिक गैसीय विनिमय (O₂ का प्रवेश और CO₂ का निकास) किस भौतिक क्रियाविधि द्वारा होता है?",
+      "oe": [
+        "Capillary water suction",
+        "Barometric mass flow",
+        "Thermal convective uplift",
+        "Molecular gas diffusion"
+      ],
+      "oh": [
+        "केशिका जल चूषण",
+        "वायुदाबीय द्रव्यमान प्रवाह",
+        "तापीय संवहन उत्थान",
+        "आणविक गैसीय विसरण"
+      ],
+      "a": 3,
+      "ee": "Gaseous diffusion driven by partial-pressure gradients (governed by Fick's First Law) accounts for >90% of soil aeration; mass flow from wind/barometric changes is minor.",
+      "eh": "आंशिक दाब प्रवणता द्वारा संचालित विसरण (फिक का प्रथम नियम) मृदा वातन का 90% से अधिक भाग पूरा करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "According to NBSS&LUP estimates under USDA Soil Taxonomy, which of the 12 Soil Orders occupies the LARGEST geographical area in India (~39.7% of total geographical area)?",
+      "qh": "USDA मृदा वर्गीकरण के अंतर्गत NBSS&LUP के अनुमानों के अनुसार, 12 मृदा गणों (Soil Orders) में से कौन सा गण भारत में सर्वाधिक भौगोलिक क्षेत्र (~39.7%) घेरता है?",
+      "oe": [
+        "Inceptisols",
+        "Vertisols",
+        "Aridisols",
+        "Mollisols"
+      ],
+      "oh": [
+        "इनसेप्टिसॉल्स (Inceptisols)",
+        "वर्टिसॉल्स (Vertisols)",
+        "एरिडिसॉल्स (Aridisols)",
+        "मॉलिसॉल्स (Mollisols)"
+      ],
+      "a": 0,
+      "ee": "In India, Inceptisols cover ~39.7% (largest, mostly alluvial plains with cambic B), followed by Entisols (~28.1%), Alfisols (~13.5%), and Vertisols (~8.5%).",
+      "eh": "भारत में सर्वाधिक क्षेत्र इनसेप्टिसॉल्स (~39.7%) का है, इसके बाद एंटिसॉल्स (~28.1%), एल्फिसॉल्स (~13.5%) और वर्टिसॉल्स (~8.5%) आते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "Which diagnostic combination of slickensides, deep wide shrinkage cracks when dry, gilgai microrelief, and >30% swelling montmorillonitic clay defines the USDA Soil Order:",
+      "qh": "शुष्क होने पर गहरी दरारें, स्लिकेनसाइड्स, गिल्गाई सूक्ष्म-स्थलाकृति और >30% प्रसरणशील मोंटमोरिलोनाइट मृत्तिका किस USDA मृदा गण की पहचान है?",
+      "oe": [
+        "Oxisols",
+        "Vertisols",
+        "Mollisols",
+        "Histosols"
+      ],
+      "oh": [
+        "ऑक्सिसॉल्स (Oxisols)",
+        "वर्टिसॉल्स (Vertisols)",
+        "मॉलिसॉल्स (Mollisols)",
+        "हिस्टोसॉल्स (Histosols)"
+      ],
+      "a": 1,
+      "ee": "Vertisols (Indian Black Cotton / Regur soils) are dark, self-ploughing (pedoturbation) swelling-clay soils derived mainly from Deccan Trap basalt.",
+      "eh": "वर्टिसॉल्स (काली कपास / रेगुर मृदा) दक्कन ट्रैप बेसाल्ट से बनी स्वतः जुताई वाली प्रसरणशील मृत्तिका मृदाएँ हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "Under USDA Soil Taxonomy, what is the fundamental diagnostic difference between Alfisols and Ultisols (both of which possess an argillic clay-enriched B horizon)?",
+      "qh": "USDA मृदा वर्गीकरण में एल्फिसॉल्स (Alfisols) और अल्टिसॉल्स (Ultisols) के बीच मूलभूत अंतर क्या है (दोनों में आर्जिलिक B संस्तर होता है)?",
+      "oe": [
+        "Alfisols are volcanic; Ultisols are permafrost",
+        "Alfisols have <35% base saturation; Ultisols >35%",
+        "Alfisols have >35% base saturation; Ultisols <35%",
+        "Alfisols are organic peat; Ultisols are desert"
+      ],
+      "oh": [
+        "एल्फिसॉल्स ज्वालामुखीय; अल्टिसॉल्स स्थायी हिम हैं",
+        "एल्फिसॉल्स में क्षार संतृप्ति <35%; अल्टिसॉल्स में >35%",
+        "एल्फिसॉल्स में क्षार संतृप्ति >35%; अल्टिसॉल्स में <35%",
+        "एल्फिसॉल्स जैविक पीट; अल्टिसॉल्स मरुस्थलीय हैं"
+      ],
+      "a": 2,
+      "ee": "Both Alfisols and Ultisols have an argillic (illuvial clay) B horizon, but Alfisols maintain >=35% base saturation (more fertile), whereas highly weathered Ultisols have <35%.",
+      "eh": "एल्फिसॉल्स में क्षार संतृप्ति 35% या अधिक होती है (अधिक उपजाऊ), जबकि अत्यधिक अपक्षयित अम्लीय अल्टिसॉल्स में क्षार संतृप्ति 35% से कम होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "In the Indo-Gangetic alluvial plains of India, 'Khadar' and 'Bhangar' alluvial soils are respectively characterized as:",
+      "qh": "भारत के सिंधु-गंगा जलोढ़ मैदानों में 'खादर' और 'बांगर' जलोढ़ मृदाओं की क्रमशः क्या विशेषताएँ हैं?",
+      "oe": [
+        "Khadar: saline coastal; Bhangar: organic peat",
+        "Khadar: older with kankar; Bhangar: newer fertile",
+        "Khadar: acidic laterite; Bhangar: black basaltic",
+        "Khadar: newer fertile; Bhangar: older with kankar"
+      ],
+      "oh": [
+        "खादर: लवणीय तटीय; बांगर: जैविक पीट",
+        "खादर: पुरानी कंकड़ युक्त; बांगर: नवीन उपजाऊ",
+        "खादर: अम्लीय लैटेराइट; बांगर: काली बेसाल्टिक",
+        "खादर: नवीन उपजाऊ; बांगर: पुरानी कंकड़ युक्त"
+      ],
+      "a": 3,
+      "ee": "Khadar is younger, annually replenished floodplain alluvium (very fertile), whereas Bhangar is older upland terrace alluvium containing calcareous kankar nodules.",
+      "eh": "खादर बाढ़ के मैदानों की नवीन अत्यंत उपजाऊ जलोढ़ मृदा है, जबकि बांगर पुरानी जलोढ़ मृदा है जिसमें कैल्शियम कार्बोनेट के कंकड़ पाए जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "According to the US Salinity Laboratory (Richards, 1954) classification, a SODIC (Alkali / Solonetz) soil is strictly defined by which set of saturation-extract criteria?",
+      "qh": "अमेरिकी लवणता प्रयोगशाला (रिचर्ड्स, 1954) के वर्गीकरण के अनुसार, क्षारीय / सोडिक (Sodic / Alkali) मृदा के सटीक मानक क्या हैं?",
+      "oe": [
+        "ECe < 4 dS/m, ESP > 15, pH > 8.5",
+        "ECe > 4 dS/m, ESP < 15, pH < 8.5",
+        "ECe > 4 dS/m, ESP > 15, pH < 8.5",
+        "ECe < 4 dS/m, ESP < 15, pH < 6.5"
+      ],
+      "oh": [
+        "ECe < 4 dS/m, ESP > 15, pH > 8.5",
+        "ECe > 4 dS/m, ESP < 15, pH < 8.5",
+        "ECe > 4 dS/m, ESP > 15, pH < 8.5",
+        "ECe < 4 dS/m, ESP < 15, pH < 6.5"
+      ],
+      "a": 0,
+      "ee": "Saline: ECe > 4, ESP < 15, pH < 8.5; Sodic (Alkali): ECe < 4, ESP > 15, pH > 8.5 (8.5–10); Saline-Sodic: ECe > 4, ESP > 15, pH < 8.5.",
+      "eh": "लवणीय: ECe > 4, ESP < 15, pH < 8.5; सोडिक/क्षारीय: ECe < 4, ESP > 15, pH > 8.5; लवणीय-क्षारीय: ECe > 4, ESP > 15, pH < 8.5।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "An irrigation water sample contains Na⁺ = 20 meq/L, Ca²⁺ = 6 meq/L, and Mg²⁺ = 2 meq/L. Calculate its Sodium Adsorption Ratio (SAR):",
+      "qh": "एक सिंचाई जल नमूने में Na⁺ = 20 meq/L, Ca²⁺ = 6 meq/L और Mg²⁺ = 2 meq/L है। इसका सोडियम अधिशोषण अनुपात (SAR) ज्ञात करें:",
+      "oe": [
+        "5.0",
+        "10.0",
+        "14.1",
+        "20.0"
+      ],
+      "oh": [
+        "5.0",
+        "10.0",
+        "14.1",
+        "20.0"
+      ],
+      "a": 1,
+      "ee": "SAR = Na⁺ / sqrt[(Ca²⁺ + Mg²⁺) / 2] = 20 / sqrt[(6 + 2) / 2] = 20 / sqrt(4) = 20 / 2 = 10.0 (falls on the S1/S2 boundary).",
+      "eh": "SAR = Na⁺ / √[(Ca²⁺ + Mg²⁺) / 2] = 20 / √[(6 + 2) / 2] = 20 / √4 = 20 / 2 = 10.0।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "A soil sample has a Cation Exchange Capacity (CEC) of 25 cmol(p⁺)/kg and exchangeable Na⁺ of 4.5 cmol(p⁺)/kg. What is its Exchangeable Sodium Percentage (ESP), and how is it classified?",
+      "qh": "एक मृदा नमूने की धनायन विनिमय क्षमता (CEC) 25 cmol(p⁺)/kg और विनिमयशील Na⁺ 4.5 cmol(p⁺)/kg है। इसका ESP प्रतिशत और वर्गीकरण क्या होगा?",
+      "oe": [
+        "12.0 percent — Non-sodic",
+        "15.0 percent — Normal soil",
+        "18.0 percent — Sodic soil",
+        "22.5 percent — Saline soil"
+      ],
+      "oh": [
+        "12.0 प्रतिशत — गैर-सोडिक",
+        "15.0 प्रतिशत — सामान्य मृदा",
+        "18.0 प्रतिशत — सोडिक मृदा",
+        "22.5 प्रतिशत — लवणीय मृदा"
+      ],
+      "a": 2,
+      "ee": "ESP = (Exch. Na⁺ / CEC) × 100 = (4.5 / 25) × 100 = 18.0%. Since ESP > 15%, the soil is classified as sodic (alkali).",
+      "eh": "ESP = (विनिमयशील Na⁺ / CEC) × 100 = (4.5 / 25) × 100 = 18.0%। ESP > 15% होने के कारण यह सोडिक (क्षारीय) मृदा है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "Why are Sodic (Alkali) soils traditionally called 'Black Alkali' soils in the field, unlike Saline ('White Alkali') soils?",
+      "qh": "लवणीय ('सफेद क्षार') मृदाओं के विपरीत, सोडिक (क्षारीय) मृदाओं को क्षेत्र में पारंपरिक रूप से 'काला क्षार' (Black Alkali) मृदा क्यों कहा जाता है?",
+      "oe": [
+        "High organic peat accumulates at surface",
+        "High iron oxide precipitates black magnetite",
+        "High chloride salts turn clay black",
+        "High pH dissolves humus leaving a dark crust"
+      ],
+      "oh": [
+        "सतह पर अत्यधिक जैविक पीट जमा हो जाता है",
+        "अधिक लौह ऑक्साइड काला मैग्नेटाइट बनाता है",
+        "अधिक क्लोराइड लवण मृत्तिका को काला करते हैं",
+        "उच्च pH ह्यूमस घोलकर सतह पर काली परत बनाता है"
+      ],
+      "a": 3,
+      "ee": "At pH > 8.5 with high Na2CO3, dispersed soil organic matter (humus) dissolves in soil solution and deposits as a black/dark-brown crust upon surface evaporation.",
+      "eh": "pH > 8.5 और Na2CO3 की अधिकता से मृदा ह्यूमस घुलकर वाष्पीकरण के बाद सतह पर काली-भूरी पपड़ी के रूप में जम जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "What is the most effective and scientifically sound reclamation strategy for a purely SALINE soil (ECe > 4 dS/m, ESP < 15, pH < 8.5)?",
+      "qh": "शुद्ध लवणीय मृदा (ECe > 4 dS/m, ESP < 15, pH < 8.5) के सुधार की सर्वाधिक प्रभावी एवं वैज्ञानिक विधि क्या है?",
+      "oe": [
+        "Leaching with good water and drainage",
+        "Applying heavy doses of burnt lime",
+        "Applying gypsum without any drainage",
+        "Adding sodium carbonate to neutralize"
+      ],
+      "oh": [
+        "अच्छे जल से निक्षालन एवं उचित जल-निकास",
+        "बिना बुझे चूने की भारी मात्रा का प्रयोग",
+        "बिना जल-निकास के केवल जिप्सम डालना",
+        "उदासीनीकरण हेतु सोडियम कार्बोनेट मिलाना"
+      ],
+      "a": 0,
+      "ee": "Saline soils already contain excess soluble neutral salts (NaCl, Na2SO4) with low ESP; chemical amendments are unnecessary—leaching excess salts below the root zone with good drainage reclaims them.",
+      "eh": "लवणीय मृदाओं में रासायनिक सुधारक की आवश्यकता नहीं होती; अच्छे गुणवत्ता वाले जल से निक्षालन (Leaching) व उचित जल-निकास से लवण हटाए जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "When reclaiming a non-calcareous SODIC soil using Gypsum (CaSO₄·2H₂O), what is the primary chemical role of gypsum?",
+      "qh": "गैर-चूनेदार सोडिक (क्षारीय) मृदा के सुधार में जिप्सम (CaSO₄·2H₂O) की मुख्य रासायनिक भूमिका क्या होती है?",
+      "oe": [
+        "Increases soil pH above 9.5",
+        "Replaces exchangeable Na⁺ with Ca²⁺",
+        "Converts clay into coarse sand",
+        "Precipitates soluble sodium chloride"
+      ],
+      "oh": [
+        "मृदा pH को 9.5 से ऊपर बढ़ाना",
+        "विनिमयशील Na⁺ को Ca²⁺ से प्रतिस्थापित करना",
+        "मृत्तिका को मोटी रेत में बदलना",
+        "घुलनशील सोडियम क्लोराइड को अवक्षेपित करना"
+      ],
+      "a": 1,
+      "ee": "Gypsum supplies soluble Ca²⁺ to displace exchangeable Na⁺ from clay micelles, forming leachable Na2SO4 while flocculating dispersed soil structure.",
+      "eh": "जिप्सम घुलनशील Ca²⁺ प्रदान कर मृत्तिका पर चिपके Na⁺ को हटाता है जिससे निक्षालनीय Na2SO4 बनता है और मृदा संरचना सुधरती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "Why can Iron Pyrite (FeS₂) or elemental sulfur reclaim CALCAREOUS sodic soils effectively, whereas they fail in non-calcareous sodic soils unless lime is added?",
+      "qh": "लौह पाइराइट (FeS₂) या तात्विक गंधक चूनेदार (Calcareous) सोडिक मृदाओं को प्रभावी ढंग से सुधारते हैं, पर गैर-चूनेदार सोडिक मृदा में अकेले असफल क्यों रहते हैं?",
+      "oe": [
+        "Sulfur raises soil pH above 10.0",
+        "Pyrite reacts directly with quartz sand",
+        "Acid formed must react with native CaCO₃",
+        "Pyrite supplies direct soluble Ca²⁺ ions"
+      ],
+      "oh": [
+        "गंधक मृदा pH को 10.0 से ऊपर बढ़ाता है",
+        "पाइराइट सीधे क्वार्ट्ज़ रेत से क्रिया करता है",
+        "बने अम्ल को स्थानीय CaCO₃ से क्रिया करनी होती है",
+        "पाइराइट सीधे घुलनशील Ca²⁺ आयन देता है"
+      ],
+      "a": 2,
+      "ee": "Pyrite/sulfur oxidize to H2SO4, which dissolves native insoluble CaCO3 in calcareous sodic soils to release soluble Ca²⁺ (as CaSO4) that then displaces Na⁺.",
+      "eh": "पाइराइट/गंधक ऑक्सीकृत होकर H2SO4 बनाते हैं जो मृदा के स्थानीय CaCO3 को घोलकर Ca²⁺ मुक्त करता है; CaCO3 न होने पर Ca²⁺ नहीं मिलता।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "Among the following liming materials used to reclaim acidic soils, which has the HIGHEST Neutralizing Value (Calcium Carbonate Equivalent, CCE)?",
+      "qh": "अम्लीय मृदाओं के सुधार हेतु प्रयुक्त निम्नलिखित चूना पदार्थों में से किसका उदासीनीकरण मान (कैल्शियम कार्बोनेट समतुल्य, CCE) सर्वाधिक है?",
+      "oe": [
+        "Calcite (CaCO₃) — 100%",
+        "Dolomite (CaMg(CO₃)₂) — 109%",
+        "Slaked lime (Ca(OH)₂) — 136%",
+        "Burnt lime (CaO) — 179%"
+      ],
+      "oh": [
+        "कैल्साइट (CaCO₃) — 100%",
+        "डोलोमाइट (CaMg(CO₃)₂) — 109%",
+        "बुझा चूना (Ca(OH)₂) — 136%",
+        "बिना बुझा चूना (CaO) — 179%"
+      ],
+      "a": 3,
+      "ee": "CCE values relative to pure CaCO3 (100%): Burnt/quick lime (CaO) = 179%, Slaked/hydrated lime (Ca(OH)2) = 136%, Dolomite = 109%, Basic slag = 60–70%.",
+      "eh": "शुद्ध CaCO3 (100%) की तुलना में CCE मान: बिना बुझा चूना (CaO) = 179%, बुझा चूना (Ca(OH)2) = 136%, डोलोमाइट = 109%।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N21_N22",
+      "qe": "Acid Sulphate Soils (locally known as 'Kari' soils in Kerala) develop extreme acidity (pH < 3.5) upon drainage primarily due to oxidation of:",
+      "qh": "अम्ल सल्फेट मृदाएँ (केरल में स्थानीय रूप से 'कारी' मृदाएँ) जल-निकास के बाद अत्यधिक अम्लीय (pH < 3.5) मुख्यतः किसके ऑक्सीकरण से हो जाती हैं?",
+      "oe": [
+        "Iron pyrite into sulfuric acid",
+        "Calcium carbonate into carbonic acid",
+        "Urea fertilizer into nitric acid",
+        "Organic humus into acetic acid"
+      ],
+      "oh": [
+        "लौह पाइराइट का सल्फ्यूरिक अम्ल में",
+        "कैल्शियम कार्बोनेट का कार्बोनिक अम्ल में",
+        "यूरिया उर्वरक का नाइट्रिक अम्ल में",
+        "जैविक ह्यूमस का एसिटिक अम्ल में"
+      ],
+      "a": 0,
+      "ee": "When waterlogged coastal Kari soils are drained and aerated, reduced iron sulfides/pyrite (FeS2) oxidize to sulfuric acid (H2SO4) and yellow jarosite mottles.",
+      "eh": "जलमग्न तटीय कारी मृदाओं में जल-निकास से लौह पाइराइट (FeS2) ऑक्सीकृत होकर सल्फ्यूरिक अम्ल (H2SO4) और पीला जैरोसाइट बनाता है।"
+    }
+  ]
+}

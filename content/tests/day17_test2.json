@@ -1,0 +1,431 @@
+{
+  "slug": "day17_test2",
+  "title": "Day 17 · Test 17B: N34 Horticulture Scope, Orchard Layout & Planting Systems",
+  "day": 17,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N34",
+  "duration_seconds": 1200,
+  "contents_summary": "N34 Horticulture Scope, Orchard Layout & Planting Systems (10 PDF + 10 New)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which orchard planting system accommodates approximately 15% MORE trees per hectare than the square system at the same plant-to-plant distance?",
+      "qh": "समान पौधे-से-पौधे की दूरी पर कौन सी बाग रोपण प्रणाली वर्गाकार प्रणाली की तुलना में प्रति हेक्टेयर लगभग 15% अधिक वृक्ष समायोजित करती है?",
+      "oe": [
+        "Hexagonal system",
+        "Rectangular system",
+        "Triangular system",
+        "Contour system"
+      ],
+      "oh": [
+        "षट्कोणीय प्रणाली",
+        "आयताकार प्रणाली",
+        "त्रिभुजाकार प्रणाली",
+        "समोच्च प्रणाली"
+      ],
+      "a": 0,
+      "ee": "The hexagonal (equilateral triangle) system places trees at equal distances in all directions, accommodating ~15% more trees/ha than the square system, ideal for fertile costly urban land.",
+      "eh": "षट्कोणीय प्रणाली में सभी दिशाओं में दूरी समान रहती है और यह वर्गाकार प्रणाली से लगभग 15% अधिक पौधे समायोजित करती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the Quincunx (diagonal) system of orchard layout, an extra short-duration 'filler' tree (such as papaya, phalsa, or banana) is planted specifically:",
+      "qh": "बाग विन्यास की क्विनकंक्स (विकर्ण) प्रणाली में एक अतिरिक्त अल्पकालीन 'पूरक' वृक्ष (जैसे पपीता, फालसा या केला) विशेष रूप से कहाँ लगाया जाता है?",
+      "oe": [
+        "Along the outer boundary fence",
+        "At the center of each square",
+        "Between two contour bunds",
+        "At the corners of a hexagon"
+      ],
+      "oh": [
+        "बाहरी सीमा बाड़ के साथ",
+        "प्रत्येक वर्ग के केंद्र में",
+        "दो समोच्च मेड़ों के बीच",
+        "षट्कोण के कोनों पर"
+      ],
+      "a": 1,
+      "ee": "Quincunx adds a temporary filler tree at the center of each square of four permanent trees, nearly doubling initial plant population and generating early orchard income.",
+      "eh": "क्विनकंक्स प्रणाली में चार स्थायी वृक्षों से बने प्रत्येक वर्ग के केंद्र में एक पूरक वृक्ष लगाया जाता है, जिससे प्रारंभिक आय मिलती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which orchard layout system is universally recommended on hilly slopes (>10% gradient) to minimize soil erosion and conserve rainwater?",
+      "qh": "मृदा अपरदन कम करने और वर्षा जल संरक्षण हेतु पहाड़ी ढलानों (>10% ढाल) पर कौन सी बाग रोपण प्रणाली अनुशंसित की जाती है?",
+      "oe": [
+        "Hexagonal planting system",
+        "Square planting system",
+        "Contour planting system",
+        "Quincunx planting system"
+      ],
+      "oh": [
+        "षट्कोणीय रोपण प्रणाली",
+        "वर्गाकार रोपण प्रणाली",
+        "समोच्च रोपण प्रणाली",
+        "क्विनकंक्स रोपण प्रणाली"
+      ],
+      "a": 2,
+      "ee": "Contour planting aligns tree rows along lines of equal elevation across the slope, slowing runoff and preventing gully erosion in hilly orchards (apple, peach, plum).",
+      "eh": "समोच्च (कंटूर) प्रणाली में ढाल के आर-पार समान ऊँचाई वाली रेखाओं पर रोपण किया जाता है, जिससे अपरदन रुकता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which planting system is the simplest, most popular in Indian plains, and permits two-way intercultural operations (cross-cultivation) cleanly?",
+      "qh": "भारतीय मैदानी क्षेत्रों में कौन सी रोपण प्रणाली सबसे सरल, सर्वाधिक प्रचलित है और दोनों दिशाओं में अंतर-कृषि क्रियाओं की सुविधा देती है?",
+      "oe": [
+        "Contour system",
+        "Hexagonal system",
+        "Triangular system",
+        "Square system"
+      ],
+      "oh": [
+        "समोच्च प्रणाली",
+        "षट्कोणीय प्रणाली",
+        "त्रिभुजाकार प्रणाली",
+        "वर्गाकार प्रणाली"
+      ],
+      "a": 3,
+      "ee": "In the square system, row-to-row and plant-to-plant distances are equal, making layout easy and allowing bidirectional tractor/plough cultivation.",
+      "eh": "वर्गाकार प्रणाली में पंक्ति और पौधे की दूरी समान होती है, जिससे विन्यास सरल और दोनों दिशाओं में जुताई आसान होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In the Triangular system of orchard planting (high-density variant based on alternating rows), the number of trees per unit area compared to the Square system is roughly:",
+      "qh": "त्रिभुजाकार बाग रोपण प्रणाली में वर्गाकार प्रणाली की तुलना में प्रति इकाई क्षेत्रफल वृक्षों की संख्या लगभग कितनी होती है?",
+      "oe": [
+        "11% fewer trees",
+        "15% more trees",
+        "50% more trees",
+        "Exactly equal trees"
+      ],
+      "oh": [
+        "11% कम वृक्ष",
+        "15% अधिक वृक्ष",
+        "50% अधिक वृक्ष",
+        "बिल्कुल समान वृक्ष"
+      ],
+      "a": 0,
+      "ee": "Standard triangular system (alternating rows offset by half spacing on the same square grid) holds ~11% fewer trees than the square system, giving wider open space; hexagonal holds ~15% more.",
+      "eh": "सामान्य त्रिभुजाकार प्रणाली में वर्गाकार की तुलना में ~11% कम पौधे आते हैं, जबकि षट्कोणीय में ~15% अधिक पौधे लगते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Ultra-high-density 'Meadow Orcharding' in India—planting 5,000 trees per hectare at 2.0 m × 1.0 m spacing with regular topping and hedging—was pioneered by CISH, Lucknow for:",
+      "qh": "भारत में अति-सघन 'मेडो ऑर्चर्डिंग' (2.0 × 1.0 मीटर दूरी पर 5,000 पौधे/हेक्टेयर, नियमित टॉपिंग एवं हेजिंग) CISH लखनऊ द्वारा किस फसल के लिए विकसित की गई?",
+      "oe": [
+        "Coconut",
+        "Guava",
+        "Walnut",
+        "Date palm"
+      ],
+      "oh": [
+        "नारियल",
+        "अमरूद",
+        "अखरोट",
+        "खजूर"
+      ],
+      "a": 1,
+      "ee": "ICAR-CISH, Lucknow standardized meadow orcharding for guava (2m × 1m = 5,000 plants/ha), yielding from the very first year and reaching 40–50 t/ha; originally conceived in Israel for apple.",
+      "eh": "ICAR-CISH लखनऊ ने अमरूद के लिए मेडो ऑर्चर्डिंग (5,000 पौधे/हेक्टेयर) विकसित की, जिससे पहले ही वर्ष से फलन शुरू हो जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "High-density planting (HDP) of mango using the dwarf, regular-bearing hybrid 'Amrapali' (Dashehari × Neelum) is commercially practiced at a spacing of:",
+      "qh": "बौनी एवं नियमित फलने वाली संकर किस्म 'आम्रपाली' (दशहरी × नीलम) द्वारा आम की सघन बागवानी किस दूरी पर की जाती है?",
+      "oe": [
+        "12 m × 12 m (69 trees/ha)",
+        "10 m × 10 m (100 trees/ha)",
+        "2.5 m × 2.5 m (1,600 trees/ha)",
+        "8 m × 8 m (156 trees/ha)"
+      ],
+      "oh": [
+        "12 मी × 12 मी (69 वृक्ष/हे.)",
+        "10 मी × 10 मी (100 वृक्ष/हे.)",
+        "2.5 मी × 2.5 मी (1,600 वृक्ष/हे.)",
+        "8 मी × 8 मी (156 वृक्ष/हे.)"
+      ],
+      "a": 2,
+      "ee": "Amrapali (developed by IARI, New Delhi) is uniquely suited for HDP at 2.5 m × 2.5 m (1,600 plants/ha) in triangular/square geometry, vs 10m × 10m (100 trees/ha) for conventional mango.",
+      "eh": "IARI द्वारा विकसित आम्रपाली आम की सघन बागवानी 2.5 × 2.5 मी (1,600 पौधे/हेक्टेयर) पर की जाती है, जबकि सामान्य आम 10 × 10 मी पर लगता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "To shield North Indian orchards from hot dry summer winds ('loo') and cold winter winds, tall windbreak trees should be planted along which boundaries?",
+      "qh": "उत्तर भारतीय बागों को गर्म शुष्क लू और ठंडी शीतलहर से बचाने हेतु ऊँचे वायुरोधी वृक्ष किन दिशाओं की सीमा पर लगाए जाने चाहिए?",
+      "oe": [
+        "Along the central irrigation line",
+        "South-East and East sides",
+        "Strictly the Southern border",
+        "North-West and West sides"
+      ],
+      "oh": [
+        "मध्य सिंचाई नाली के साथ",
+        "दक्षिण-पूर्व एवं पूर्व दिशा",
+        "केवल दक्षिणी सीमा पर",
+        "उत्तर-पश्चिम एवं पश्चिम दिशा"
+      ],
+      "a": 3,
+      "ee": "In North India, cold winter winds blow from the North-West and hot summer loo from the West; tall windbreaks (eucalyptus, casuarina, jamun, seedling mango, shisham) are planted on the W/NW side.",
+      "eh": "उत्तर भारत में शीतलहर उत्तर-पश्चिम व लू पश्चिम से आती है, अतः वायुरोधी वृक्ष पश्चिम व उत्तर-पश्चिम सीमा पर लगाए जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "What is the effective downwind protection distance provided by a well-established permeable windbreak of height 'H'?",
+      "qh": "ऊँचाई 'H' वाले एक सुविकसित पारगम्य वायुरोधी (Windbreak) द्वारा पवन की दिशा में प्रभावी सुरक्षा दूरी लगभग कितनी होती है?",
+      "oe": [
+        "15 to 20 times its height (15H–20H)",
+        "2 to 3 times its height (2H–3H)",
+        "50 to 60 times its height (50H–60H)",
+        "Less than 1 times its height (<1H)"
+      ],
+      "oh": [
+        "अपनी ऊँचाई का 15 से 20 गुना",
+        "अपनी ऊँचाई का 2 से 3 गुना",
+        "अपनी ऊँचाई का 50 से 60 गुना",
+        "अपनी ऊँचाई के 1 गुने से कम"
+      ],
+      "a": 0,
+      "ee": "A permeable windbreak (40–50% porosity) reduces wind velocity effectively for 15H–20H downwind (maximum reduction within 4H–10H) and 2H–5H upwind.",
+      "eh": "एक प्रभावी वायुरोधी अपनी ऊँचाई (H) के 15 से 20 गुना दूरी तक हवा की गति कम कर बाग को सुरक्षा प्रदान करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which ICAR institute located in Bengaluru serves as India's premier national center for research on tropical fruits, vegetables, ornamentals, and medicinal plants?",
+      "qh": "बेंगलुरु स्थित कौन सा ICAR संस्थान भारत में उष्णकटिबंधीय फलों, सब्जियों, फूलों और औषधीय पौधों के अनुसंधान का प्रमुख राष्ट्रीय केंद्र है?",
+      "oe": [
+        "ICAR-CISH (Central Inst. for Subtropical Hort.)",
+        "ICAR-IIHR (Indian Inst. of Horticultural Research)",
+        "ICAR-CITH (Central Inst. of Temperate Hort.)",
+        "ICAR-CIAH (Central Inst. for Arid Hort.)"
+      ],
+      "oh": [
+        "ICAR-CISH (केंद्रीय उपोष्ण बागवानी संस्थान)",
+        "ICAR-IIHR (भारतीय बागवानी अनुसंधान संस्थान)",
+        "ICAR-CITH (केंद्रीय शीतोष्ण बागवानी संस्थान)",
+        "ICAR-CIAH (केंद्रीय शुष्क बागवानी संस्थान)"
+      ],
+      "a": 1,
+      "ee": "ICAR-IIHR is at Hessaraghatta, Bengaluru; CISH is at Lucknow; CITH is at Srinagar; CIAH is at Bikaner.",
+      "eh": "IIHR बेंगलुरु में, CISH लखनऊ में, CITH श्रीनगर में और CIAH बीकानेर में स्थित है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "If a fruit orchard is laid out in the Quincunx system over 1 hectare (100 m × 100 m) with permanent trees spaced at 10 m × 10 m, what is the approximate total number of trees (permanent + filler)?",
+      "qh": "यदि 1 हेक्टेयर (100 मी × 100 मी) में 10 मी × 10 मी की स्थायी दूरी पर क्विनकंक्स प्रणाली से बाग लगाया जाए, तो कुल वृक्षों (स्थायी + पूरक) की संख्या लगभग कितनी होगी?",
+      "oe": [
+        "115 trees (100 permanent + 15 filler)",
+        "100 trees (80 permanent + 20 filler)",
+        "181 trees (100 permanent + 81 filler)",
+        "250 trees (125 permanent + 125 filler)"
+      ],
+      "oh": [
+        "115 वृक्ष (100 स्थायी + 15 पूरक)",
+        "100 वृक्ष (80 स्थायी + 20 पूरक)",
+        "181 वृक्ष (100 स्थायी + 81 पूरक)",
+        "250 वृक्ष (125 स्थायी + 125 पूरक)"
+      ],
+      "a": 2,
+      "ee": "A 10×10 grid of permanent trees (100 trees) forms 9×9 = 81 enclosed squares, each receiving 1 filler tree -> 100 + 81 = 181 trees (~81% more than square).",
+      "eh": "10×10 स्थायी वृक्षों (100) के बीच 9×9 = 81 वर्ग बनते हैं, अतः 81 पूरक वृक्ष मिलाकर कुल 181 वृक्ष (लगभग दोगुने) लगते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In the Rectangular system of orchard planting, how does the inter-row spacing compare with the intra-row (plant-to-plant) spacing?",
+      "qh": "आयताकार बाग रोपण प्रणाली में पंक्ति-से-पंक्ति की दूरी की तुलना पौधे-से-पौधे की दूरी से कैसे की जाती है?",
+      "oe": [
+        "Row spacing varies randomly by slope",
+        "Plant spacing exceeds row spacing",
+        "Both spacings are strictly identical",
+        "Row spacing exceeds plant spacing"
+      ],
+      "oh": [
+        "पंक्ति दूरी ढाल अनुसार बदलती है",
+        "पौधे की दूरी पंक्ति दूरी से अधिक",
+        "दोनों दूरियाँ बिल्कुल समान होती हैं",
+        "पंक्ति दूरी पौधे की दूरी से अधिक"
+      ],
+      "a": 3,
+      "ee": "Rectangular layout keeps wider row-to-row distance than plant-to-plant distance (e.g., 6 m × 4 m), facilitating tractor movement and intercropping in one direction.",
+      "eh": "आयताकार प्रणाली में पंक्ति-से-पंक्ति की दूरी पौधे-से-पौधे से अधिक रखी जाती है, जिससे एक दिशा में ट्रैक्टर व अंतःफसल सुगम होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "For planting evergreen tropical fruit trees (mango, citrus, guava, litchi) in North and Central India, the ideal pit-digging time and planting season are respectively:",
+      "qh": "उत्तर व मध्य भारत में सदाबहार उष्णकटिबंधीय फलों (आम, नींबू, अमरूद, लीची) हेतु गड्ढे खोदने और रोपण का आदर्श समय क्रमशः क्या है?",
+      "oe": [
+        "May–June digging; July–August planting",
+        "December digging; January–February planting",
+        "August digging; November–December planting",
+        "March digging; May–June planting"
+      ],
+      "oh": [
+        "मई–जून खुदाई; जुलाई–अगस्त रोपण",
+        "दिसंबर खुदाई; जनवरी–फरवरी रोपण",
+        "अगस्त खुदाई; नवंबर–दिसंबर रोपण",
+        "मार्च खुदाई; मई–जून रोपण"
+      ],
+      "a": 0,
+      "ee": "Pits (1m × 1m × 1m) are dug in May–June for solarization against soil pests, filled with FYM + topsoil, and evergreen trees are planted at monsoon onset (July–August); deciduous trees are planted in winter dormancy (Jan–Feb).",
+      "eh": "सदाबहार फलों हेतु मई–जून में गड्ढे खोदकर धूप दिखाई जाती है और मानसून (जुलाई–अगस्त) में रोपण होता है; पर्णपाती फल जनवरी–फरवरी में लगते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "According to ICMR dietary guidelines, what is the recommended minimum daily per capita consumption of fruits and vegetables respectively for a balanced Indian diet?",
+      "qh": "ICMR आहार दिशानिर्देशों के अनुसार संतुलित भारतीय आहार हेतु प्रति व्यक्ति प्रतिदिन फलों और सब्जियों की अनुशंसित न्यूनतम मात्रा क्रमशः क्या है?",
+      "oe": [
+        "300 g fruits and 100 g vegetables",
+        "100–120 g fruits and 300 g vegetables",
+        "50 g fruits and 100 g vegetables",
+        "400 g fruits and 500 g vegetables"
+      ],
+      "oh": [
+        "300 ग्रा फल एवं 100 ग्रा सब्जियाँ",
+        "100–120 ग्रा फल एवं 300 ग्रा सब्जियाँ",
+        "50 ग्रा फल एवं 100 ग्रा सब्जियाँ",
+        "400 ग्रा फल एवं 500 ग्रा सब्जियाँ"
+      ],
+      "a": 1,
+      "ee": "ICMR recommends ~100–120 g of fruits and 300 g of vegetables (125 g leafy, 100 g roots/tubers, 75 g other vegetables) per person per day.",
+      "eh": "ICMR के अनुसार प्रति व्यक्ति प्रतिदिन लगभग 100–120 ग्राम फल और 300 ग्राम सब्जियों का सेवन आवश्यक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which branch of horticulture deals exclusively with the cultivation, post-harvest handling, and marketing of fruit crops?",
+      "qh": "बागवानी की कौन सी शाखा विशेष रूप से फल फसलों की खेती, कटाई-उपरांत प्रबंधन और विपणन से संबंधित है?",
+      "oe": [
+        "Floriculture",
+        "Olericulture",
+        "Pomology",
+        "Arboriculture"
+      ],
+      "oh": [
+        "फ्लोरीकल्चर (पुष्प विज्ञान)",
+        "ओलेरीकल्चर (सब्जी विज्ञान)",
+        "पोमोलॉजी (फल विज्ञान)",
+        "आर्बोरीकल्चर (वृक्ष संवर्धन)"
+      ],
+      "a": 2,
+      "ee": "Pomology = fruits (Latin 'pomum' + Greek 'logos'); Olericulture = vegetables; Floriculture = flowers/ornamentals; Viticulture = grapes.",
+      "eh": "पोमोलॉजी = फल विज्ञान, ओलेरीकल्चर = सब्जी विज्ञान, फ्लोरीकल्चर = पुष्प विज्ञान, विटीकल्चर = अंगूर की खेती।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In establishing a commercial orchard, a 1.5–2.0 m deep trench is often dug between the windbreak row and the first row of fruit trees specifically to:",
+      "qh": "व्यावसायिक बाग स्थापना में वायुरोधी पंक्ति और फलों की पहली पंक्ति के बीच 1.5–2.0 मीटर गहरी खाई विशेष रूप से क्यों खोदी जाती है?",
+      "oe": [
+        "Allow underground drainage pipe installation",
+        "Store rainwater for flood irrigation",
+        "Trap flying insect pests entering orchards",
+        "Prune windbreak roots competing for moisture"
+      ],
+      "oh": [
+        "भूमिगत जल-निकासी पाइप बिछाने",
+        "बाढ़ सिंचाई हेतु वर्षा जल भरने",
+        "बाग में आने वाले उड़ते कीट पकड़ने",
+        "नमी हेतु प्रतिस्पर्धी वायुरोधी जड़ें काटने"
+      ],
+      "a": 3,
+      "ee": "Deep trenching severs aggressive lateral roots of windbreaks (like eucalyptus or shisham) so they do not rob water and nutrients from adjacent fruit trees.",
+      "eh": "गहरी खाई खोदकर वायुरोधी वृक्षों की पार्श्व जड़ें काट दी जाती हैं ताकि वे फल वृक्षों के साथ जल व पोषक तत्वों की प्रतिस्पर्धा न करें।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which dwarfing rootstock is the cornerstone of modern high-density apple orcharding worldwide, reducing tree vigor to about 25–30% of standard seedling size?",
+      "qh": "कौन सा बौना मूलवृंत विश्वभर में आधुनिक सघन सेब बागवानी का आधार है, जो वृक्ष का आकार मानक बीजू पौधे का लगभग 25–30% रखता है?",
+      "oe": [
+        "M-9 (Malling 9)",
+        "M-25 (Malling 25)",
+        "Antonovka seedling",
+        "Crab apple stock"
+      ],
+      "oh": [
+        "M-9 (मॉलिंग 9)",
+        "M-25 (मॉलिंग 25)",
+        "एंटोनोव्का बीजू",
+        "क्रैब एप्पल स्टॉक"
+      ],
+      "a": 0,
+      "ee": "M-9 (and M-27 ultra-dwarf) are classic dwarfing apple rootstocks enabling 1,000–3,000 trees/ha on trellis support; M-25 and Antonovka are vigorous rootstocks.",
+      "eh": "M-9 (और अति-बौना M-27) सेब के प्रमुख बौने मूलवृंत हैं जो सघन बागवानी में प्रयुक्त होते हैं; M-25 व एंटोनोव्का प्रबल मूलवृंत हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The exact mathematical formula for calculating the number of trees per unit area in a Hexagonal orchard system with spacing 'd' is:",
+      "qh": "दूरी 'd' वाली षट्कोणीय बाग प्रणाली में प्रति इकाई क्षेत्रफल वृक्षों की संख्या ज्ञात करने का सटीक गणितीय सूत्र क्या है?",
+      "oe": [
+        "Area / (d² × 1.150)",
+        "Area / (d² × 0.866)",
+        "Area / (d² × 0.500)",
+        "Area / (d² × 1.414)"
+      ],
+      "oh": [
+        "क्षेत्रफल / (d² × 1.150)",
+        "क्षेत्रफल / (d² × 0.866)",
+        "क्षेत्रफल / (d² × 0.500)",
+        "क्षेत्रफल / (d² × 1.414)"
+      ],
+      "a": 1,
+      "ee": "In an equilateral triangle grid, row spacing = d × sin(60°) = 0.866d, so area per tree = 0.866 d²; 1/0.866 = 1.1547 (~15.5% more trees than square d²).",
+      "eh": "षट्कोणीय प्रणाली में प्रति वृक्ष क्षेत्रफल = d² × sin 60° = 0.866 d², अतः संख्या = क्षेत्रफल / (0.866 d²), जो वर्गाकार से 15.5% अधिक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "For an ideal fruit orchard site, the minimum depth of well-drained, hardpan-free soil and minimum water-table depth should generally be:",
+      "qh": "एक आदर्श फल बाग स्थल के लिए सुप्रवाहित, कठोर-परत रहित मृदा की न्यूनतम गहराई और भूजल स्तर की न्यूनतम गहराई सामान्यतः कितनी होनी चाहिए?",
+      "oe": [
+        "At least 0.5 m soil and 0.8 m water table",
+        "At least 0.3 m soil and 0.5 m water table",
+        "At least 2.0 m soil and >2.0 m water table",
+        "At least 5.0 m soil and 1.0 m water table"
+      ],
+      "oh": [
+        "कम से कम 0.5 मी मृदा एवं 0.8 मी जलस्तर",
+        "कम से कम 0.3 मी मृदा एवं 0.5 मी जलस्तर",
+        "कम से कम 2.0 मी मृदा एवं >2.0 मी जलस्तर",
+        "कम से कम 5.0 मी मृदा एवं 1.0 मी जलस्तर"
+      ],
+      "a": 2,
+      "ee": "Deep-rooted perennial fruit trees require at least 2 m of uniform, hardpan-free soil with a permanent water table below 2 m to avoid root asphyxiation.",
+      "eh": "गहरी जड़ वाले बहुवर्षीय फल वृक्षों हेतु कम से कम 2 मीटर गहरी कठोर-परत रहित मृदा और 2 मीटर से नीचे भूजल स्तर आवश्यक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which combination of filler crop and intercrop is agronomically best suited for the initial 4–5 pre-bearing years of a newly planted mango orchard?",
+      "qh": "नव-रोपित आम के बाग के प्रारंभिक 4–5 अफलन वर्षों हेतु कौन सा पूरक फसल और अंतःफसल संयोजन कृषि-वैज्ञानिक रूप से सर्वाधिक उपयुक्त है?",
+      "oe": [
+        "Bamboo filler + flooded paddy intercrop",
+        "Eucalyptus filler + sugarcane intercrop",
+        "Teak wood filler + tall sorghum intercrop",
+        "Papaya filler + legume vegetable intercrop"
+      ],
+      "oh": [
+        "बाँस पूरक + जलभराव धान अंतःफसल",
+        "यूकेलिप्टस पूरक + गन्ना अंतःफसल",
+        "सागौन पूरक + ऊँची ज्वार अंतःफसल",
+        "पपीता पूरक + दलहनी सब्जी अंतःफसल"
+      ],
+      "a": 3,
+      "ee": "Short-statured, precocious fillers (papaya, phalsa, dwarf banana) and shallow-rooted nitrogen-fixing legume vegetables (cowpea, pea, gram) generate income without competing with mango roots.",
+      "eh": "पपीता/फालसा जैसे पूरक और लोबिया/मटर जैसी दलहनी अंतःफसलें नाइट्रोजन स्थिरीकरण व अतिरिक्त आय देती हैं तथा आम से प्रतिस्पर्धा नहीं करतीं।"
+    }
+  ]
+}

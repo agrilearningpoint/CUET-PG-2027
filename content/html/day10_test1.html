@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 10 · Test 10A: N19 Molecular Markers, QTL & Biotechnology | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 10 · Test 10A: N19 Molecular Markers, QTL & Biotechnology", "nA": 20, "nB": 0, "dur": 1200, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "Which molecular marker system is PCR-based, co-dominant, multi-allelic, highly reproducible, and most widely preferred for Marker-Assisted Selection (MAS) and cultivar fingerprinting?", "qh": "कौन सी आणविक मार्कर प्रणाली PCR-आधारित, सह-प्रभावी (Co-dominant), बहु-एलीलिक, उच्च पुनरुत्पादनीय और मार्कर-सहायता चयन (MAS) हेतु सर्वाधिक उपयुक्त है?", "oe": ["SSR markers", "RAPD markers", "AFLP markers", "RFLP markers"], "oh": ["SSR मार्कर", "RAPD मार्कर", "AFLP मार्कर", "RFLP मार्कर"], "a": 0, "ee": "SSR (Simple Sequence Repeats / microsatellites) are PCR-based, co-dominant, multi-allelic, and highly reproducible; RAPD and AFLP are dominant, while RFLP is non-PCR hybridization-based.", "eh": "SSR (माइक्रोसैटेलाइट) PCR-आधारित, सह-प्रभावी और बहु-एलीलिक होते हैं; RAPD व AFLP प्रभावी हैं और RFLP गैर-PCR आधारित है।"}, {"s": "A", "qe": "In Marker-Assisted Backcrossing (MABC), which three sequential selection steps are combined to introgress a target gene while recovering >98% recurrent parent genome in just 2–3 backcrosses?", "qh": "मार्कर-सहायता प्रतीप संकरण (MABC) में केवल 2–3 प्रतीप संकरणों में लक्ष्य जीन स्थानांतरित करने व >98% आवर्ती जीनोम पाने हेतु कौन से तीन चयन चरण अपनाए जाते हैं?", "oe": ["Mass, pedigree, and bulk selection", "Foreground, recombinant, and background", "Phenotypic, clonal, and recurrent", "Direct, indirect, and visual selection"], "oh": ["समूह, वंशावली और बल्क चयन", "फोरग्राउंड, रीकॉम्बिनेंट और बैकग्राउंड", "लक्षणप्ररूपीय, क्लोनल और आवर्ती", "प्रत्यक्ष, अप्रत्यक्ष और दृश्य चयन"], "a": 1, "ee": "MABC uses foreground selection (target gene), recombinant selection (flanking markers to cut linkage drag), and background selection (genome-wide markers for recurrent parent recovery).", "eh": "MABC में फोरग्राउंड (लक्ष्य जीन), रीकॉम्बिनेंट (सहलग्नता कर्षण घटाने) और बैकग्राउंड (आवर्ती जीनोम पुनः प्राप्ति) चयन किए जाते हैं।"}, {"s": "A", "qe": "The submergence-tolerant mega rice variety 'Swarna-Sub1' was developed via Marker-Assisted Backcrossing by introgressing the Sub1 QTL from which Indian landrace donor?", "qh": "जलमग्नता-सहिष्णु प्रमुख धान किस्म 'स्वर्णा-सब1' (Swarna-Sub1) किस भारतीय स्थानीय दाता किस्म से Sub1 QTL को मार्कर-सहायता प्रतीप संकरण द्वारा स्थानांतरित कर विकसित की गई?", "oe": ["Pokkali landrace", "N22 landrace", "FR13A landrace", "Tetep landrace"], "oh": ["पोकाली किस्म", "N22 किस्म", "FR13A किस्म", "टेटेप किस्म"], "a": 2, "ee": "Sub1 QTL (Sub1A gene on chromosome 9) was introgressed from Odisha flood-tolerant landrace FR13A into Swarna; Pokkali is a donor for salinity tolerance and N22 for drought/heat.", "eh": "ओडिशा की बाढ़-सहिष्णु स्थानीय किस्म FR13A से Sub1 QTL को स्वर्णा में स्थानांतरित किया गया; पोकाली लवणता और N22 सूखा सहिष्णु दाता हैं।"}, {"s": "A", "qe": "Why are Recombinant Inbred Lines (RILs) and Doubled Haploids (DHs) preferred over an F2 population for multi-location QTL mapping of complex quantitative traits?", "qh": "जटिल मात्रात्मक लक्षणों के बहु-स्थानीय QTL मानचित्रण हेतु F2 आबादी की तुलना में रीकॉम्बिनेंट इनब्रेड लाइन्स (RILs) और द्विक अगुणित (DHs) को क्यों प्राथमिकता दी जाती है?", "oe": ["They eliminate all environmental interactions", "They exhibit maximum heterosis in every trial", "They require no molecular marker genotyping", "They are immortal homozygous true-breeding populations"], "oh": ["ये सभी पर्यावरणीय अंतःक्रियाएँ समाप्त करती हैं", "ये प्रत्येक परीक्षण में अधिकतम संकर ओज दिखाती हैं", "इनमें आणविक मार्कर जीनोटाइपिंग नहीं लगती", "ये स्थायी समयुग्मजी सत्य-प्रजनन आबादियाँ हैं"], "a": 3, "ee": "Unlike ephemeral F2 plants (each genetically unique and segregating), homozygous RILs and DHs can be multiplied indefinitely and replicated across locations and years.", "eh": "F2 के विपरीत, समयुग्मजी RILs और DHs को बार-बार गुणित कर अनेक स्थानों और वर्षों में पुनरावृत्त परीक्षण हेतु उपयोग किया जा सकता है।"}, {"s": "A", "qe": "In the CRISPR-Cas9 (SpCas9) genome-editing system, target DNA recognition and cleavage by Cas9 strictly require a short 5'-NGG-3' motif located immediately downstream of the target called:", "qh": "CRISPR-Cas9 (SpCas9) जीनोम-संपादन प्रणाली में लक्ष्य डीएनए की पहचान और विदलन हेतु लक्ष्य के ठीक बाद स्थित लघु 5'-NGG-3' अनुक्रम क्या कहलाता है?", "oe": ["Protospacer adjacent motif", "TATA box promoter element", "Poly-A tailing sequence", "Shine-Dalgarno sequence"], "oh": ["प्रोटोस्पेसर एडजेसेंट मोटिफ", "TATA बॉक्स प्रमोटर तत्व", "पॉली-ए टेलिंग अनुक्रम", "शाइन-डल्गार्नो अनुक्रम"], "a": 0, "ee": "SpCas9 recognizes the 5'-NGG-3' PAM sequence adjacent to the 20-nt guide RNA target before creating a double-strand break 3 bp upstream of PAM.", "eh": "SpCas9 एंजाइम गाइड आरएनए लक्ष्य के पास स्थित 5'-NGG-3' PAM अनुक्रम को पहचानने के बाद ही डीएनए में द्विरज्जुक विदलन करता है।"}, {"s": "A", "qe": "During Agrobacterium tumefaciens-mediated plant transformation, which phenolic signal compound exuded by wounded dicot plant cells activates the bacterial virulence (vir) genes?", "qh": "एग्रोबैक्टीरियम ट्यूमीफेसियंस (Agrobacterium tumefaciens) द्वारा पादप रूपांतरण के समय घायल द्विबीजपत्री कोशिकाओं से स्रावित कौन सा फिनोलिक यौगिक जीवाणु के vir जीनों को सक्रिय करता है?", "oe": ["Gibberellic acid", "Acetosyringone", "Colchicine alkaloid", "Abscisic acid"], "oh": ["जिबरेलिक अम्ल", "एसिटोसिरिंजोन", "कोल्चिसिन एल्कलॉइड", "एब्सिसिक अम्ल"], "a": 1, "ee": "Wounded dicot tissues release acetosyringone (and hydroxy-acetosyringone), which binds the VirA sensor kinase and activates the vir regulon to transfer T-DNA into plant nuclei.", "eh": "घायल द्विबीजपत्री ऊतक एसिटोसिरिंजोन स्रावित करते हैं जो VirA को सक्रिय कर T-DNA को पादप केंद्रक में स्थानांतरित करने की प्रक्रिया प्रारंभ करता है।"}, {"s": "A", "qe": "Bollgard-II transgenic cotton expresses which stacked pair of Bacillus thuringiensis crystal protein genes to provide broader protection and delay resistance in bollworms?", "qh": "बोलगार्ड-II (Bollgard-II) पारजीनी कपास में बॉलवर्म के विरुद्ध व्यापक सुरक्षा व प्रतिरोधक क्षमता टालने हेतु बैसिलस थुरिंजिएंसिस के किन दो जीनों को संकलित किया गया है?", "oe": ["cry1Ab and cry9C", "cry3Aa and cry3Bb", "cry1Ac and cry2Ab", "cry4Aa and cry11Aa"], "oh": ["cry1Ab और cry9C", "cry3Aa और cry3Bb", "cry1Ac और cry2Ab", "cry4Aa और cry11Aa"], "a": 2, "ee": "Bollgard-I contained single-gene cry1Ac; Bollgard-II pyramids cry1Ac + cry2Ab, whose protoxins activate in the alkaline midgut of lepidopteran larvae.", "eh": "बोलगार्ड-I में केवल cry1Ac था, जबकि बोलगार्ड-II में cry1Ac और cry2Ab दोनों जीन संकलित हैं जो लेपिडोप्टेरा कीटों के क्षारीय मध्यांत्र में सक्रिय होते हैं।"}, {"s": "A", "qe": "In Golden Rice (engineered by Ingo Potrykus and Peter Beyer), beta-carotene biosynthesis in the rice endosperm was restored by introducing which two key transgenes?", "qh": "गोल्डन राइस (इंगो पोट्रिकस और पीटर बेयर द्वारा विकसित) के भ्रूणपोष में बीटा-कैरोटीन संश्लेषण बहाल करने हेतु कौन से दो प्रमुख पारजीन (Transgenes) डाले गए थे?", "oe": ["nifH and nodD genes", "cry1Ac and bar genes", "nptII and gus genes", "psy and crtI genes"], "oh": ["nifH और nodD जीन", "cry1Ac और bar जीन", "nptII और gus जीन", "psy और crtI जीन"], "a": 3, "ee": "Golden Rice expresses phytoene synthase (psy, from daffodil in GR1 / maize in GR2) and carotene desaturase (crtI, from Erwinia uredovora) to synthesize provitamin A.", "eh": "गोल्डन राइस में फाइटोईन सिंथेज़ (psy) और कैरोटीन डीसैचुरेज़ (crtI) जीन डालकर चावल के भ्रूणपोष में प्रोविटामिन-A (बीटा-कैरोटीन) बनाया गया।"}, {"s": "A", "qe": "According to the classic Skoog and Miller (1957) hormonal regulation principle in plant tissue culture, organogenesis of SHOOTS (caulogenesis) from callus is induced by a:", "qh": "पादप ऊतक संवर्धन में स्कूग और मिलर (1957) के हार्मोनल नियमन सिद्धांत के अनुसार, कैलस से प्ररोह निर्माण (Caulogenesis) किस अनुपात द्वारा प्रेरित होता है?", "oe": ["High cytokinin to auxin ratio", "High auxin to cytokinin ratio", "High abscisic to ethylene ratio", "Zero cytokinin with pure sucrose"], "oh": ["उच्च साइटोकाइनिन से ऑक्सिन अनुपात", "उच्च ऑक्सिन से साइटोकाइनिन अनुपात", "उच्च एब्सिसिक से एथिलीन अनुपात", "शून्य साइटोकाइनिन व शुद्ध सुक्रोज़"], "a": 0, "ee": "High cytokinin : auxin ratio induces shooting (caulogenesis); high auxin : cytokinin induces rooting (rhizogenesis); intermediate/balanced ratio promotes undifferentiated callus growth.", "eh": "उच्च साइटोकाइनिन : ऑक्सिन अनुपात से प्ररोह (शूट), उच्च ऑक्सिन : साइटोकाइनिन से जड़ (रूट) और संतुलित अनुपात से कैलस बनता है।"}, {"s": "A", "qe": "Why is Apical Meristem Tip Culture (0.1–0.5 mm dome) the standard micropropagation technique for producing virus-free planting material in potato, banana, and sugarcane?", "qh": "आलू, केला और गन्ने में विषाणु-मुक्त (Virus-free) रोपण सामग्री तैयार करने हेतु शीर्ष विभज्योतक संवर्धन (Meristem tip culture) मानक तकनीक क्यों है?", "oe": ["Meristem cells secrete antiviral toxins", "Apical dome lacks vascular bundles", "Viruses cannot survive in sucrose agar", "Meristem tissue contains double DNA"], "oh": ["विभज्योतक कोशिकाएँ विषाणुनाशी बनाती हैं", "शीर्ष विभज्योतक में संवहन ऊतक नहीं होते", "विषाणु सुक्रोज़ अगर में जीवित नहीं रहते", "विभज्योतक में दोगुना डीएनए होता है"], "a": 1, "ee": "The actively dividing apical meristem lacks differentiated xylem/phloem vascular conduits and divides faster than cell-to-cell viral translocation, keeping it virus-free.", "eh": "शीर्ष विभज्योतक में संवहन ऊतक (ज़ाइलम/फ्लोएम) नहीं होते और तीव्र कोशिका विभाजन के कारण विषाणु वहाँ तक नहीं पहुँच पाते।"}, {"s": "A", "qe": "In 1964, Indian scientists Sipra Guha and S.C. Maheshwari made a landmark breakthrough in plant biotechnology by producing haploid embryos via anther culture in:", "qh": "1964 में भारतीय वैज्ञानिकों शिप्रा गुहा और एस.सी. माहेश्वरी ने किस पौधे में परागकोष संवर्धन (Anther culture) द्वारा अगुणित भ्रूण उत्पन्न कर ऐतिहासिक सफलता प्राप्त की?", "oe": ["Oryza sativa", "Nicotiana tabacum", "Datura innoxia", "Triticum aestivum"], "oh": ["ओराइज़ा सैटाइवा", "निकोटियाना टैबेकम", "धतूरा इनॉक्सिया", "ट्रिटिकम एस्टिवम"], "a": 2, "ee": "Guha & Maheshwari (1964, University of Delhi) first demonstrated androgenesis (haploid embryo formation from anther culture) in Datura innoxia.", "eh": "गुहा और माहेश्वरी (1964, दिल्ली विश्वविद्यालय) ने सर्वप्रथम धतूरा इनॉक्सिया में परागकोष संवर्धन से अगुणित पौधे विकसित किए थे।"}, {"s": "A", "qe": "During somatic hybridization (protoplast fusion), which chemical fusogen is most widely used to induce fusion between naked protoplasts isolated via cellulase and pectinase?", "qh": "कायिक संकरण (प्रोटोप्लास्ट संलयन) में सेल्यूलेज़ व पेक्टिनेज़ से पृथक प्रोटोप्लास्टों के संलयन हेतु सर्वाधिक प्रयुक्त रासायनिक संलयक (Fusogen) कौन सा है?", "oe": ["Potassium permanganate", "Ethyl methane sulphonate", "Sodium hexametaphosphate", "Polyethylene glycol"], "oh": ["पोटैशियम परमैंगनेट", "एथिल मीथेन सल्फोनेट", "सोडियम हेक्सामेटाफॉस्फेट", "पॉलीएथिलीन ग्लाइकॉल"], "a": 3, "ee": "Polyethylene glycol (PEG, MW 1500–6000) in the presence of Ca2+ ions at high pH (9–10) is the standard chemical fusogen for somatic hybridization and cybrid production.", "eh": "पॉलीएथिलीन ग्लाइकॉल (PEG) Ca2+ आयनों के साथ प्रोटोप्लास्ट संलयन हेतु मानक रासायनिक संलयक है।"}, {"s": "A", "qe": "What distinguishes a 'Cybrid' (cytoplasmic hybrid) from a symmetric somatic hybrid produced via protoplast fusion?", "qh": "प्रोटोप्लास्ट संलयन से बने 'साइब्रिड' (Cybrid) और सममित कायिक संकर के बीच मुख्य अंतर क्या है?", "oe": ["Cybrid has one nucleus and mixed cytoplasm", "Cybrid has two nuclei and single cytoplasm", "Cybrid lacks both chloroplasts and nucleus", "Cybrid is produced only by sexual crossing"], "oh": ["साइब्रिड में एक केंद्रक व मिश्रित कोशिकाद्रव्य", "साइब्रिड में दो केंद्रक व एकल कोशिकाद्रव्य", "साइब्रिड में हरितलवक व केंद्रक दोनों नहीं", "साइब्रिड केवल लैंगिक संकरण से बनता है"], "a": 0, "ee": "A cybrid combines the nuclear genome of one parent with the cytoplasmic genomes (mitochondria/chloroplasts) of both or the donor parent—widely used to transfer CMS.", "eh": "साइब्रिड में एक जनक का केंद्रक और दोनों (या दाता) का कोशिकाद्रव्य होता है, जिसका प्रमुख उपयोग कोशिकाद्रव्यी नर बंध्यता (CMS) स्थानांतरण में होता है।"}, {"s": "A", "qe": "The Indian mustard variety 'Pusa Jai Kisan' (Bio-902), derived from cultivar 'Varuna' with bold seeds and higher yield, is a classic example of a variety developed through:", "qh": "भारतीय सरसों की किस्म 'पूसा जय किसान' (Bio-902), जिसे 'वरुणा' किस्म से विकसित किया गया था, किस जैव-प्रौद्योगिकी विधि का प्रमुख उदाहरण है?", "oe": ["CRISPR gene editing", "Somaclonal variation", "Agrobacterium transformation", "Wide intergeneric grafting"], "oh": ["क्रिसपर जीन संपादन", "सोमाक्लोनल विविधता", "एग्रोबैक्टीरियम रूपांतरण", "व्यापक अंतर-वंशीय कलम"], "a": 1, "ee": "Pusa Jai Kisan (Bio-902) was developed by V.L. Chopra's team at IARI from callus-induced somaclonal variation of Varuna mustard.", "eh": "पूसा जय किसान (Bio-902) को IARI में वरुणा सरसों के ऊतक संवर्धन से उत्पन्न सोमाक्लोनल विविधता द्वारा विकसित किया गया था।"}, {"s": "A", "qe": "Which direct gene-transfer method uses high-velocity gold or tungsten microprojectiles coated with DNA and is especially effective for cereals and chloroplast transformation?", "qh": "कौन सी प्रत्यक्ष जीन-स्थानांतरण विधि डीएनए-लेपित स्वर्ण या टंगस्टन सूक्ष्मकणों का उपयोग करती है और अनाज व क्लोरोप्लास्ट रूपांतरण हेतु विशेष प्रभावी है?", "oe": ["Heat-shock transformation", "Agrobacterium infiltration", "Particle bombardment", "Viral vector transduction"], "oh": ["ताप-आघात रूपांतरण", "एग्रोबैक्टीरियम अंतःस्यंदन", "कण बमबारी बायोलिस्टिक्स", "विषाणु वाहक पारक्रमण"], "a": 2, "ee": "Particle bombardment / Biolistics (Sanford & Klein, 1987) shoots DNA-coated gold/tungsten particles directly into intact plant cells or plastids independent of host range.", "eh": "बायोलिस्टिक्स (जीन गन, सैनफोर्ड व क्लेन, 1987) डीएनए-लेपित स्वर्ण/टंगस्टन कणों को सीधे पादप कोशिकाओं या हरितलवक में प्रविष्ट कराती है।"}, {"s": "A", "qe": "In Genomic Selection (Meuwissen et al., 2001), how does selection of elite breeding lines differ fundamentally from traditional QTL-based Marker-Assisted Selection (MAS)?", "qh": "जीनोमिक चयन (म्यूविसन एवं अन्य, 2001) में श्रेष्ठ प्रजनन वंशों का चयन पारंपरिक QTL-आधारित मार्कर-सहायता चयन (MAS) से मूलतः कैसे भिन्न है?", "oe": ["Works strictly for qualitative single traits", "Uses only one major gene with R² > 50%", "Requires no training population phenotyping", "Uses all genome-wide markers to predict GEBV"], "oh": ["केवल एकल गुणात्मक लक्षणों हेतु कार्य करता है", "केवल R² > 50% वाले एक मुख्य जीन का उपयोग", "प्रशिक्षण आबादी के लक्षण मापन की आवश्यकता नहीं", "GEBV अनुमान हेतु समस्त जीनोम मार्कर प्रयुक्त"], "a": 3, "ee": "Genomic Selection fits all genome-wide SNPs simultaneously in a prediction model trained on a phenotyped training population to estimate GEBVs, capturing small-effect polygenes.", "eh": "जीनोमिक चयन में किसी एक QTL के बजाय संपूर्ण जीनोम के सभी SNP मार्करों को मिलाकर जीनोमिक प्रजनन मान (GEBV) का आकलन किया जाता है।"}, {"s": "A", "qe": "Which combination correctly matches the three classic molecular blotting techniques with the specific biomolecules they detect?", "qh": "कौन सा संयोजन तीनों प्रमुख आणविक ब्लॉटिंग तकनीकों का उनके द्वारा पहचाने जाने वाले जैव-अणुओं से सही मिलान करता है?", "oe": ["Southern-DNA, Northern-RNA, Western-Protein", "Southern-RNA, Northern-DNA, Western-Protein", "Southern-DNA, Northern-Protein, Western-RNA", "Southern-Protein, Northern-RNA, Western-DNA"], "oh": ["सदर्न-DNA, नॉर्दर्न-RNA, वेस्टर्न-प्रोटीन", "सदर्न-RNA, नॉर्दर्न-DNA, वेस्टर्न-प्रोटीन", "सदर्न-DNA, नॉर्दर्न-प्रोटीन, वेस्टर्न-RNA", "सदर्न-प्रोटीन, नॉर्दर्न-RNA, वेस्टर्न-DNA"], "a": 0, "ee": "Southern blot (E.M. Southern, 1975) detects DNA; Northern blot detects RNA (mRNA expression); Western blot detects specific proteins using antibodies.", "eh": "सदर्न ब्लॉट डीएनए, नॉर्दर्न ब्लॉट आरएनए, तथा वेस्टर्न ब्लॉट एंटीबॉडी की सहायता से विशिष्ट प्रोटीन की पहचान करता है।"}, {"s": "A", "qe": "In RNA interference (RNAi) mediated gene silencing in transgenic crops, double-stranded RNA is cleaved into 21–24 nt siRNAs by which ribonuclease enzyme?", "qh": "पारजीनी फसलों में आरएनए इंटरफेरेंस (RNAi) आधारित जीन साइलेंसिंग के दौरान द्विरज्जुक आरएनए को 21–24 न्यूक्लियोटाइड siRNA में कौन सा एंजाइम काटता है?", "oe": ["Taq polymerase", "Dicer enzyme", "EcoRI endonuclease", "Reverse transcriptase"], "oh": ["टैक पॉलीमरेज़", "डाइसर एंजाइम", "EcoRI एंडोन्यूक्लिएज़", "रिवर्स ट्रांसक्रिप्टेज़"], "a": 1, "ee": "Dicer cleaves dsRNA into short interfering RNAs (siRNAs), which guide the RISC complex to degrade complementary target mRNA molecules.", "eh": "डाइसर (Dicer) एंजाइम dsRNA को छोटे siRNA में काटता है जो RISC संकुल के साथ मिलकर लक्ष्य mRNA का विघटन करते हैं।"}, {"s": "A", "qe": "In synthetic (artificial) seed production, somatic embryos are encapsulated into protective hydrogel beads primarily by dropping them into a solution of:", "qh": "कृत्रिम (सिंथेटिक) बीज उत्पादन में कायिक भ्रूणों को सुरक्षात्मक हाइड्रोजेल मोतियों में आबद्ध करने हेतु मुख्यतः किसके घोल का उपयोग किया जाता है?", "oe": ["Polyethylene glycol with mannitol", "Agar-agar with potassium nitrate", "Sodium alginate with calcium chloride", "Dimethyl sulfoxide with sucrose"], "oh": ["पॉलीएथिलीन ग्लाइकॉल एवं मैनिटॉल", "अगर-अगर एवं पोटैशियम नाइट्रेट", "सोडियम एल्जिनेट एवं कैल्शियम क्लोराइड", "डाइमेथिल सल्फॉक्साइड एवं सुक्रोज़"], "a": 2, "ee": "Somatic embryos mixed in 2–3% sodium alginate are dropped into calcium chloride (CaCl2) solution, instantly forming stable calcium alginate hydrogel capsules.", "eh": "सोडियम एल्जिनेट में मिले कायिक भ्रूणों को कैल्शियम क्लोराइड घोल में डालने पर कैल्शियम एल्जिनेट के स्थायी कृत्रिम बीज बनते हैं।"}, {"s": "A", "qe": "Cryopreservation of recalcitrant seeds, shoot tips, and pollen in long-term national gene banks is maintained in liquid nitrogen at what temperature?", "qh": "राष्ट्रीय जीन बैंकों में रीकैल्सिट्रेंट बीजों, प्ररोह शीर्षों और परागकणों का दीर्घकालिक हिमपरिरक्षण (Cryopreservation) द्रव नाइट्रोजन में किस तापमान पर किया जाता है?", "oe": ["Minus 4 degrees Celsius", "Minus 80 degrees Celsius", "Minus 20 degrees Celsius", "Minus 196 degrees Celsius"], "oh": ["माइनस 4 डिग्री सेल्सियस", "माइनस 80 डिग्री सेल्सियस", "माइनस 20 डिग्री सेल्सियस", "माइनस 196 डिग्री सेल्सियस"], "a": 3, "ee": "Liquid nitrogen cryopreservation at −196°C halts all metabolic and enzymatic deterioration, preserving recalcitrant germplasm indefinitely.", "eh": "द्रव नाइट्रोजन में −196°C तापमान पर सभी उपापचयी क्रियाएँ रुक जाती हैं, जिससे जननद्रव्य का अनिश्चितकाल तक संरक्षण होता है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 41 · Subject Test 2 — Agronomy Part B (Cereals, Pulses, Oilseeds, Fibre & Cash Crops) | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 41 · Subject Test 2 — Agronomy Part B (Cereals, Pulses, Oilseeds, Fibre & Cash Crops)", "nA": 30, "nB": 0, "dur": 1800, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "In transplanted rice, the 'Dapog' method of nursery raising originated in the Philippines and produces seedlings ready for transplanting within:", "qh": "रोपाई वाले धान में फिलीपींस से विकसित 'डैपोग' (Dapog) नर्सरी विधि में पौध कितने दिनों के भीतर रोपाई हेतु तैयार हो जाती है?", "oe": ["11 to 14 days", "21 to 25 days", "30 to 35 days", "40 to 45 days"], "oh": ["11 से 14 दिन", "21 से 25 दिन", "30 से 35 दिन", "40 से 45 दिन"], "a": 0, "ee": "Dapog nursery uses pre-germinated seeds on polythene/banana leaves without soil (25–30 m² for 1 ha); seedlings are ready in 11–14 days.", "eh": "डैपोग नर्सरी बिना मृदा के पॉलिथीन/केले के पत्तों पर तैयार की जाती है और 11–14 दिनों में रोपाई योग्य हो जाती है।"}, {"s": "A", "qe": "In the System of Rice Intensification (SRI), young seedlings are transplanted singly at a square spacing of 25 cm × 25 cm primarily at which leaf stage?", "qh": "धान की सघन प्रणाली (SRI) में 25 × 25 सेमी वर्गाकार दूरी पर एकल पौध की रोपाई मुख्यतः किस पत्ती अवस्था (उम्र) में की जाती है?", "oe": ["20 to 25 days", "8 to 12 days", "30 to 35 days", "40 to 45 days"], "oh": ["20 से 25 दिन", "8 से 12 दिन", "30 से 35 दिन", "40 से 45 दिन"], "a": 1, "ee": "SRI transplants 8–12 day old (2-leaf stage) single seedlings at wide 25×25 cm spacing with intermittent wetting/drying and cono-weeder aeration to maximize phyllochron tillering.", "eh": "SRI में 8–12 दिन (2-पत्ती अवस्था) के एकल पौधे 25×25 सेमी पर रोपे जाते हैं जिससे अधिकतम कल्ले निकलते हैं।"}, {"s": "A", "qe": "Under limited irrigation availability in dwarf wheat (Triticum aestivum), if ONLY ONE irrigation can be given, which growth stage maximizes grain yield?", "qh": "बौने गेहूँ (Triticum aestivum) में सीमित जल की स्थिति में यदि केवल एक सिंचाई संभव हो, तो किस अवस्था पर सिंचाई करने से सर्वाधिक दाना उपज मिलती है?", "oe": ["Late jointing stage", "Active tillering stage", "Crown root initiation", "Milk grain stage"], "oh": ["अंतिम गांठ बनना", "सक्रिय कल्ले निकलना", "शीर्ष जड़ बनना (CRI)", "दूधिया दाना अवस्था"], "a": 2, "ee": "Crown Root Initiation (CRI, 20–25 DAS) is the most critical irrigation stage in dwarf wheat; moisture stress at CRI drastically reduces root establishment and effective tillers.", "eh": "बौने गेहूँ में शीर्ष जड़ बनना (CRI, 20–25 दिन) सर्वाधिक क्रांतिक अवस्था है; इस समय नमी की कमी से कल्लों व उपज में भारी गिरावट आती है।"}, {"s": "A", "qe": "The semi-dwarfing gene responsible for the Green Revolution in Mexican wheat varieties (Norin 10 derivatives) is specifically designated as:", "qh": "मैक्सिकन गेहूँ किस्मों (नोरिन 10 व्युत्पन्न) में हरित क्रांति के लिए उत्तरदायी अर्ध-बौनापन जीन को विशेष रूप से क्या नाम दिया गया है?", "oe": ["Dwarf-8 gene", "sd1 and sd2", "Opaque-2 gene", "Rht1 and Rht2"], "oh": ["ड्वार्फ-8 जीन", "sd1 एवं sd2", "ओपेक-2 जीन", "Rht1 एवं Rht2"], "a": 3, "ee": "Rht1 (Rht-B1b) and Rht2 (Rht-D1b) from Norin-10 confer gibberellin-insensitive dwarfism in wheat; sd1 (Dee-geo-woo-gen) is the rice dwarfing gene.", "eh": "गेहूँ में नोरिन-10 से प्राप्त Rht1 व Rht2 जीन बौनेपन के लिए उत्तरदायी हैं, जबकि धान में sd1 जीन होता है।"}, {"s": "A", "qe": "In maize (Zea mays), moisture stress during which physiological phase causes maximum yield reduction due to asynchronous pollination (tassel-silk interval)?", "qh": "मक्का (Zea mays) में किस कायिकीय अवस्था के दौरान नमी तनाव से परागण असंगति (टैसल-सिल्क अंतराल) के कारण उपज में सर्वाधिक कमी आती है?", "oe": ["Tasseling and silking", "Knee-high stage", "Early vegetative", "Physiological maturity"], "oh": ["मंजरी एवं रेशे निकलना", "घुटने तक ऊँचाई अवस्था", "प्रारंभिक वानस्पतिक", "कायिकीय परिपक्वता"], "a": 0, "ee": "Tasseling and silking are the most moisture-sensitive stages in maize; drought widens the anthesis-silking interval (ASI), causing barren cobs.", "eh": "मक्का में मंजरी (Tasseling) व रेशे (Silking) निकलने की अवस्था नमी तनाव के प्रति सर्वाधिक संवेदनशील होती है।"}, {"s": "A", "qe": "Quality Protein Maize (QPM) hybrids like Shaktiman-1 and HQPM-1 possess doubled levels of which two essential amino acids compared to normal maize?", "qh": "शक्तिमान-1 और HQPM-1 जैसे क्वालिटी प्रोटीन मक्का (QPM) संकरों में सामान्य मक्का की तुलना में किन दो आवश्यक अमीनो अम्लों की मात्रा दोगुनी होती है?", "oe": ["Methionine and Cysteine", "Lysine and Tryptophan", "Leucine and Isoleucine", "Valine and Threonine"], "oh": ["मेथियोनीन एवं सिस्टीन", "लाइसिन एवं ट्रिप्टोफैन", "ल्यूसीन एवं आइसोल्यूसीन", "वैलीन एवं थ्रियोनीन"], "a": 1, "ee": "QPM carries the opaque-2 (o2) gene with endosperm modifiers, nearly doubling Lysine and Tryptophan content in maize endosperm.", "eh": "QPM किस्मों में ओपेक-2 जीन के कारण लाइसिन और ट्रिप्टोफैन अमीनो अम्लों की मात्रा लगभग दोगुनी हो जाती है।"}, {"s": "A", "qe": "Sorghum (Sorghum bicolor) fodder harvested at early growth stages under drought stress can cause cyanide poisoning in cattle due to high levels of:", "qh": "सूखे की स्थिति में प्रारंभिक अवस्था में काटा गया ज्वार (Sorghum bicolor) चारा मवेशियों में किसकी अधिकता के कारण साइनाइड विषाक्तता पैदा करता है?", "oe": ["Coumarin toxin", "Oxalic acid", "Dhurrin glycoside", "Erucic acid"], "oh": ["कूमेरिन विषाक्तता", "ऑक्जेलिक अम्ल", "धुरिन ग्लाइकोसाइड", "इरुसिक अम्ल"], "a": 2, "ee": "Young stressed sorghum accumulates dhurrin (a cyanogenic glycoside), which hydrolyzes to toxic HCN (prussic acid) in the rumen; safe harvest is at 50% flowering.", "eh": "कच्ची व सूखाग्रस्त ज्वार में धुरिन नामक सायनोजेनिक ग्लाइकोसाइड होता है जो पशुओं में HCN विषाक्तता उत्पन्न करता है।"}, {"s": "A", "qe": "In pearl millet (Pennisetum glaucum), which fungal disease converts floral parts into green leafy structures (virescence), also called 'green ear disease'?", "qh": "बाजरा (Pennisetum glaucum) में कौन सा कवक रोग पुष्प भागों को हरी पत्तीनुमा संरचनाओं में बदल देता है, जिसे 'हरित बाली रोग' भी कहते हैं?", "oe": ["Puccinia penniseti", "Claviceps fusiformis", "Tolyposporium penicillariae", "Sclerospora graminicola"], "oh": ["पक्सीनिया पेनिसेटी", "क्लैविसेप्स फ्यूसीफॉर्मिस", "टोलीपोस्पोरियम पेनिसिलेरी", "स्क्लेरोस्पोरा ग्रैमिनिकोला"], "a": 3, "ee": "Downy mildew / Green ear of bajra is caused by Sclerospora graminicola; Claviceps fusiformis causes ergot; Tolyposporium causes smut.", "eh": "बाजरे का हरित बाली (मृदुरोमिल आसिता) रोग स्क्लेरोस्पोरा ग्रैमिनिकोला कवक से होता है।"}, {"s": "A", "qe": "In chickpea (Cicer arietinum), the agronomic practice of 'nipping' (plucking apical buds at 30–40 DAS) is performed primarily to:", "qh": "चना (Cicer arietinum) में बुवाई के 30–40 दिन बाद शीर्ष कलिका तोड़ने (निपिंग) की सस्य क्रिया मुख्यतः किस उद्देश्य से की जाती है?", "oe": ["Promote lateral branching", "Accelerate plant height", "Reduce pod shattering", "Prevent wilt infection"], "oh": ["पार्श्व शाखाओं को बढ़ावा", "पौधे की ऊँचाई बढ़ाना", "फली चटकना रोकना", "उकठा रोग से बचाव"], "a": 0, "ee": "Nipping breaks apical dominance (auxin suppression), stimulating vigorous lateral branching and more flower/pod bearing sites in chickpea.", "eh": "निपिंग से शीर्ष प्रभाविता टूटती है जिससे चने में अधिक पार्श्व शाखाएँ और फलियां बनती हैं।"}, {"s": "A", "qe": "The sour taste on chickpea leaves and pods is caused by glandular trichome secretions containing predominantly which two organic acids?", "qh": "चने की पत्तियों और फलियों पर खट्टा स्वाद ग्रंथिल रोमों द्वारा स्रावित किन दो प्रमुख कार्बनिक अम्लों के कारण होता है?", "oe": ["Citric and Tartaric acid", "Malic and Oxalic acid", "Acetic and Formic acid", "Lactic and Succinic acid"], "oh": ["सिट्रिक एवं टार्टरिक अम्ल", "मैलिक एवं ऑक्जेलिक अम्ल", "एसिटिक एवं फॉर्मिक अम्ल", "लैक्टिक एवं सक्सीनिक अम्ल"], "a": 1, "ee": "Chickpea foliage secretes ~90–96% malic acid and 4–10% oxalic acid, which also deters several insect pests.", "eh": "चने की पत्तियों पर लगभग 90–96% मैलिक अम्ल और 4–10% ऑक्जेलिक अम्ल स्रावित होता है।"}, {"s": "A", "qe": "Which crop is uniquely known as a 'poor man's meat' and 'boneless meat' due to its high protein (40–42%) and oil (20%) content?", "qh": "उच्च प्रोटीन (40–42%) और तेल (20%) सामग्री के कारण किस फसल को 'गरीब का मांस' और 'वंडर क्रॉप' के नाम से जाना जाता है?", "oe": ["Pigeonpea", "Groundnut", "Soybean", "Blackgram"], "oh": ["अरहर", "मूंगफली", "सोयाबीन", "उड़द"], "a": 2, "ee": "Soybean (Glycine max) contains ~40–42% high-quality protein and ~20% oil, making it the world's leading oilseed-cum-protein crop.", "eh": "सोयाबीन (Glycine max) में 40–42% प्रोटीन तथा 20% तेल होता है, जिससे इसे वंडर क्रॉप व गरीब का मांस कहा जाता है।"}, {"s": "A", "qe": "In groundnut (Arachis hypogaea), 'pegging' (gynophore penetration into soil) occurs 40–55 DAS, and adequate availability of which nutrient prevents empty pods ('pops')?", "qh": "मूंगफली (Arachis hypogaea) में बुवाई के 40–55 दिन बाद सुइयां (Pegging) बनती हैं; किस पोषक तत्व की पर्याप्तता से खाली फली ('पॉप्स') की समस्या रुकती है?", "oe": ["Molybdenum", "Potassium", "Magnesium", "Calcium"], "oh": ["मोलिब्डेनम", "पोटैशियम", "मैग्नीशियम", "कैल्शियम"], "a": 3, "ee": "Groundnut pods absorb Calcium directly from the pegging zone; gypsum (CaSO4·2H2O @ 250–500 kg/ha) applied at flowering prevents pops (unfilled shells).", "eh": "मूंगफली की फलियां सीधे मृदा से कैल्शियम अवशोषित करती हैं; फूल आने पर जिप्सम देने से खाली फली (Pops) की समस्या दूर होती है।"}, {"s": "A", "qe": "The characteristic pungent flavour of Indian mustard (Brassica juncea) oil is attributed to enzymatic hydrolysis of glucosinolates (sinigrin) yielding:", "qh": "भारतीय सरसों (Brassica juncea) के तेल की विशिष्ट तीखी गंध ग्लूकोसाइनोलेट्स (सिनिग्रिन) के एंजाइमी जल-अपघटन से बने किस यौगिक के कारण होती है?", "oe": ["Allyl isothiocyanate", "Erucic fatty acid", "Gossypol pigment", "Sesamolin lignan"], "oh": ["एलिल आइसोथायोसाइनेट", "इरुसिक वसीय अम्ल", "गॉसीपॉल वर्णक", "सेसामोलिन लिग्नन"], "a": 0, "ee": "Myrosinase hydrolyzes sinigrin into allyl isothiocyanate (pungency). High erucic acid (>2%) and glucosinolates (>30 µmol/g) are reduced in Canola/00 mustard.", "eh": "मायरोसिनेज एंजाइम सिनिग्रिन को एलिल आइसोथायोसाइनेट में तोड़ता है, जिससे सरसों के तेल में तीखी गंध आती है।"}, {"s": "A", "qe": "In sunflower (Helianthus annuus), oil quality is prized for heart health because it contains over 60% of which polyunsaturated fatty acid?", "qh": "सूरजमुखी (Helianthus annuus) के तेल को हृदय स्वास्थ्य हेतु उत्तम माना जाता है क्योंकि इसमें 60% से अधिक कौन सा बहु-असंतृप्त वसीय अम्ल होता है?", "oe": ["Palmitic acid", "Linoleic acid", "Stearic acid", "Ricinoleic acid"], "oh": ["पामिटिक अम्ल", "लिनोलिक अम्ल", "स्टीयरिक अम्ल", "रिसिनोलिक अम्ल"], "a": 1, "ee": "Sunflower oil has ~64% linoleic acid (PUFA, omega-6), which helps lower blood LDL cholesterol; castor oil contains ~85–90% ricinoleic acid.", "eh": "सूरजमुखी के तेल में लगभग 64% लिनोलिक अम्ल (PUFA) होता है जो कोलेस्ट्रॉल घटाने में सहायक है।"}, {"s": "A", "qe": "The 'ginning percentage' of upland cotton (Gossypium hirsutum), representing the weight ratio of lint to seed cotton, typically ranges between:", "qh": "अमेरिकन कपास (Gossypium hirsutum) में 'गिनिंग प्रतिशत' (बिनौला युक्त कपास से प्राप्त रुई का भार अनुपात) सामान्यतः कितना होता है?", "oe": ["18 to 22 percent", "45 to 50 percent", "30 to 35 percent", "60 to 65 percent"], "oh": ["18 से 22 प्रतिशत", "45 से 50 प्रतिशत", "30 से 35 प्रतिशत", "60 से 65 प्रतिशत"], "a": 2, "ee": "Ginning percentage = (Weight of lint / Weight of seed cotton) × 100. For Gossypium hirsutum it averages 30–35% (roughly 1/3 lint, 2/3 seed).", "eh": "अमेरिकन कपास (G. hirsutum) का गिनिंग प्रतिशत सामान्यतः 30 से 35% होता है।"}, {"s": "A", "qe": "To facilitate easy mechanical harvesting and protect cotton seeds from pink bollworm larvae, fuzzy cotton seeds are delinted before sowing using:", "qh": "बुवाई में आसानी और गुलाबी सुंडी के लार्वा नष्ट करने हेतु रोएँदार कपास बीजों की डिलिंटिंग (Delinting) किस रसायन से की जाती है?", "oe": ["Copper sulphate dip", "Dilute NaOH solution", "Aqueous urea spray", "Concentrated H2SO4"], "oh": ["कॉपर सल्फेट घोल", "तनु NaOH विलयन", "जलीय यूरिया छिड़काव", "सांद्र सल्फ्यूरिक अम्ल"], "a": 3, "ee": "Acid delinting uses commercial concentrated H2SO4 (100 ml/kg seed for 2–3 minutes) followed by thorough washing and lime neutralization.", "eh": "कपास बीज की डिलिंटिंग हेतु 100 मिली सांद्र H2SO4 प्रति किग्रा बीज की दर से 2–3 मिनट उपचार कर धोया जाता है।"}, {"s": "A", "qe": "In jute (Corchorus spp.) cultivation, the microbial process of steeping harvested stems in slow-moving soft water to loosen bast fibres from woody core is called:", "qh": "जूट (Corchorus spp.) की खेती में काटे गए तनों को धीमे बहते मृदु जल में भिगोकर रेशे को लकड़ी से अलग करने की सूक्ष्मजीवी प्रक्रिया क्या कहलाती है?", "oe": ["Retting", "Ginning", "Curing", "Scutching"], "oh": ["रेटिंग (सड़ाना)", "गिनिंग (ओटाई)", "क्योरिंग (रचाई)", "स्कचिंग"], "a": 0, "ee": "Retting is mediated by anaerobic bacteria (Clostridium spp.) at optimal 34°C water temperature over 12–15 days, loosening pectin around phloem bast fibres.", "eh": "रेटिंग प्रक्रिया में क्लोस्ट्रीडियम जीवाणु लगभग 34°C तापमान पर पेक्टिन गलाकर जूट के रेशे ढीले करते हैं।"}, {"s": "A", "qe": "Which sugarcane planting system in Maharashtra and Karnataka is planted in July–August and harvested after 18 months for maximum cane yield?", "qh": "महाराष्ट्र और कर्नाटक में जुलाई–अगस्त में बोई जाने वाली और अधिकतम उपज हेतु 18 माह बाद काटी जाने वाली गन्ना रोपण प्रणाली कौन सी है?", "oe": ["Eksali crop", "Adsali crop", "Autumn crop", "Spring crop"], "oh": ["एकसाली फसल", "अडसाली फसल", "शरदकालीन फसल", "वसंतकालीन फसल"], "a": 1, "ee": "Adsali sugarcane is planted in July–August and takes ~18 months to mature, yielding 150–200 t/ha; Eksali (Jan–Feb) takes ~12 months.", "eh": "अडसाली गन्ना जुलाई–अगस्त में बोया जाता है और 18 माह में परिपक्व होकर सर्वाधिक उपज देता है।"}, {"s": "A", "qe": "To verify field maturity of sugarcane before harvesting, a hand refractometer reading (Brix percentage) of the juice from middle internodes should be at least:", "qh": "कटाई से पूर्व गन्ने की परिपक्वता जांचने हेतु मध्य पोरियों के रस का हैंड रिफ्रैक्टोमीटर (ब्रिक्स प्रतिशत) मान कम से कम कितना होना चाहिए?", "oe": ["10 to 12 percent", "24 to 26 percent", "16 to 18 percent", "30 to 32 percent"], "oh": ["10 से 12 प्रतिशत", "24 से 26 प्रतिशत", "16 से 18 प्रतिशत", "30 से 32 प्रतिशत"], "a": 2, "ee": "Sugarcane is considered mature when hand refractometer Brix reaches 16–18% (or >=18° Brix) and the top-to-bottom Brix ratio approaches 1.0.", "eh": "जब गन्ने के रस का ब्रिक्स मान 16–18% (या अधिक) तथा ऊपरी व निचले भाग का अनुपात ~1 हो, तब गन्ना परिपक्व माना जाता है।"}, {"s": "A", "qe": "In sugarcane cultivation, 'wrapping and propping' (tying lower dry leaves around canes and binding clumps together) is carried out mainly to:", "qh": "गन्ने की खेती में 'रैपिंग एवं प्रॉपिंग' (निचली सूखी पत्तियाँ लपेटना व थानों को बाँधना) मुख्यतः किस उद्देश्य से किया जाता है?", "oe": ["Induce early flowering", "Stimulate root rot", "Increase leaf area", "Prevent crop lodging"], "oh": ["अगेती फूल लाना", "जड़ सड़न को बढ़ाना", "पर्ण क्षेत्र बढ़ाना", "फसल गिरने से रोकना"], "a": 3, "ee": "Propping/trashing prevents lodging during strong monsoon winds, which otherwise lowers sucrose content and increases rat/borer damage.", "eh": "रैपिंग व प्रॉपिंग से तेज हवाओं में गन्ना गिरने (Lodging) से बचता है और शर्करा की मात्रा सुरक्षित रहती है।"}, {"s": "A", "qe": "In potato (Solanum tuberosum), the True Potato Seed (TPS) technology pioneered by Dr. S. Ramanujan reduces seed requirement per hectare from 25–30 quintals to:", "qh": "डॉ. एस. रामानुजन द्वारा विकसित ट्रू पोटैटो सीड (TPS) तकनीक से आलू का प्रति हेक्टेयर बीज दर 25–30 क्विंटल से घटकर कितना रह जाता है?", "oe": ["100 to 150 grams", "1 to 2 kilograms", "5 to 10 kilograms", "25 to 50 kilograms"], "oh": ["100 से 150 ग्राम", "1 से 2 किलोग्राम", "5 से 10 किलोग्राम", "25 से 50 किलोग्राम"], "a": 0, "ee": "Only 100–150 g of botanical True Potato Seed (TPS) is needed to raise seedlings/seedling tubers for 1 hectare, cutting seed cost and viral carryover.", "eh": "1 हेक्टेयर क्षेत्र के लिए केवल 100–150 ग्राम ट्रू पोटैटो सीड (TPS) पर्याप्त होता है, जिससे विषाणु रोग व लागत घटती है।"}, {"s": "A", "qe": "In Flue-Cured Virginia (FCV) tobacco, which post-harvest cultural operation involves removing the terminal flower head to divert nutrients into upper leaves?", "qh": "फ्लू-क्योर्ड वर्जीनिया (FCV) तंबाकू में ऊपरी पत्तियों में पोषक तत्व मोड़ने हेतु शीर्ष पुष्पगुच्छ हटाने की क्रिया क्या कहलाती है?", "oe": ["Priming", "Topping", "Desuckering", "Flue curing"], "oh": ["प्राइमिंग (तुड़ाई)", "टॉपिंग (शीर्ष कर्तन)", "डीसकरिंग (कल्ले हटाना)", "फ्लू क्योरिंग"], "a": 1, "ee": "Topping removes the floral apex; desuckering removes subsequent axillary buds (suckers); priming is harvesting mature leaves from bottom upward.", "eh": "टॉपिंग में शीर्ष पुष्पगुच्छ हटाते हैं, डीसकरिंग में पार्श्व कलियाँ हटाते हैं और प्राइमिंग में परिपक्व पत्तियाँ तोड़ी जाती हैं।"}, {"s": "A", "qe": "Which crop is uniquely capable of biological nitrogen fixation in flooded anaerobic rice fields via symbiosis with the cyanobacterium Anabaena azollae?", "qh": "कौन सा जलीय फर्न जलमग्न अवायवीय धान खेतों में नील-हरित शैवाल एनाबीना एजोली (Anabaena azollae) के सहजीवन से नाइट्रोजन स्थिरीकरण करता है?", "oe": ["Crotalaria juncea", "Sesbania rostrata", "Azolla pinnata", "Vigna unguiculata"], "oh": ["क्रोटोलेरिया जंसिया", "सेस्बेनिया रोस्ट्रेटा", "एजोला पिन्नाटा", "विग्ना अन्गुइकुलाटा"], "a": 2, "ee": "Azolla pinnata (water fern) hosts Anabaena azollae in its dorsal leaf cavities, fixing 30–60 kg N/ha/crop in transplanted paddy.", "eh": "एजोला पिन्नाटा फर्न की पत्तियों में एनाबीना एजोली सहजीवी रूप से रहकर धान के खेत में 30–60 किग्रा N/हेक्टेयर स्थिर करता है।"}, {"s": "A", "qe": "Which green manure crop forms nitrogen-fixing nodules on BOTH its roots and stem, making it uniquely suited to waterlogged rice ecosystems?", "qh": "कौन सी हरी खाद फसल अपनी जड़ों और तने दोनों पर नाइट्रोजन-स्थिरीकरण ग्रंथियाँ बनाती है, जिससे यह जलभराव वाले धान खेतों हेतु अद्वितीय है?", "oe": ["Cyamopsis tetragonoloba", "Sesbania aculeata", "Crotalaria juncea", "Sesbania rostrata"], "oh": ["सायामोप्सिस टेट्रागोनोलोबा", "सेस्बेनिया एक्यूलियाटा", "क्रोटोलेरिया जंसिया", "सेस्बेनिया रोस्ट्रेटा"], "a": 3, "ee": "Sesbania rostrata (stem-nodulating dhaincha) carries Azorhizobium caulinodans nodules on both stem and roots, tolerating standing water well.", "eh": "सेस्बेनिया रोस्ट्रेटा तना व जड़ दोनों पर ग्रंथियाँ (एजोराइजोबियम) बनाती है और जलमग्न खेतों में उत्कृष्ट प्रदर्शन करती है।"}, {"s": "A", "qe": "In pigeonpea (Cajanus cajan), the world's first commercial CMS-based pigeonpea hybrid developed by ICRISAT in collaboration with ICAR is:", "qh": "अरहर (Cajanus cajan) में ICAR के सहयोग से ICRISAT द्वारा विकसित विश्व का प्रथम व्यावसायिक CMS-आधारित अरहर संकर कौन सा है?", "oe": ["ICPH 2671", "ICPH 8", "Pusa Arhar 16", "UPAS 120"], "oh": ["ICPH 2671", "ICPH 8", "पूसा अरहर 16", "यूपीएएस 120"], "a": 0, "ee": "ICPH 2671 is the world's first CMS-based pigeonpea hybrid (released in MP, 2010); ICPH 8 (1991) was the world's first GMS-based pigeonpea hybrid.", "eh": "ICPH 2671 विश्व का पहला CMS-आधारित अरहर संकर है, जबकि ICPH 8 (1991) पहला GMS-आधारित संकर था।"}, {"s": "A", "qe": "In barley (Hordeum vulgare), which specialized type is preferred by the malting and brewing industry because of its plump uniform grains and lower husk content?", "qh": "जौ (Hordeum vulgare) का कौन सा विशिष्ट प्रकार मोटे एकसमान दानों और कम छिलके के कारण माल्टिंग व ब्रूइंग उद्योग में सर्वाधिक पसंद किया जाता है?", "oe": ["Six-row barley", "Two-row barley", "Hull-less barley", "Wild winter barley"], "oh": ["छह-पंक्ति वाला जौ", "दो-पंक्ति वाला जौ", "छिलका-रहित जौ", "जंगली शीत जौ"], "a": 1, "ee": "Two-row barley (Hordeum distichon) has uniform, plump kernels with higher starch and lower protein/husk, ideal for malt production.", "eh": "दो-पंक्ति वाला जौ (Hordeum distichon) अधिक स्टार्च और एकसमान मोटे दानों के कारण माल्ट उद्योग हेतु सर्वोत्तम है।"}, {"s": "A", "qe": "Which oilseed crop is widely known as the 'Queen of Oilseeds' because its oil resists oxidative rancidity due to natural antioxidants sesamol and sesamolin?", "qh": "सेसामोल और सेसामोलिन जैसे प्राकृतिक एंटीऑक्सीडेंट के कारण तेल खराब न होने से किस फसल को 'तिलहनों की रानी' कहा जाता है?", "oe": ["Linseed", "Safflower", "Sesame", "Castor"], "oh": ["अलसी", "कुसुम", "तिल", "अरंडी"], "a": 2, "ee": "Sesame (Sesamum indicum) contains sesamol and sesamolin lignans that confer exceptional shelf stability, earning it the title 'Queen of Oilseeds'.", "eh": "तिल (Sesamum indicum) में सेसामोल व सेसामोलिन एंटीऑक्सीडेंट होते हैं, इसलिए इसे तिलहनों की रानी कहा जाता है।"}, {"s": "A", "qe": "In Berseem (Trifolium alexandrinum), the king of Rabi fodder crops, seed inoculation before sowing requires which specific Rhizobium species?", "qh": "रबी चारा फसलों के राजा बरसीम (Trifolium alexandrinum) में बुवाई से पूर्व बीजोपचार हेतु किस विशिष्ट राइजोबियम प्रजाति की आवश्यकता होती है?", "oe": ["Rhizobium phaseoli", "Rhizobium meliloti", "Rhizobium japonicum", "Rhizobium trifolii"], "oh": ["राइजोबियम फैजियोली", "राइजोबियम मेलिलोटी", "राइजोबियम जैपोनिकम", "राइजोबियम ट्राइफोली"], "a": 3, "ee": "Rhizobium trifolii nodulates Berseem/clovers; R. meliloti nodulates Lucerne (alfalfa) & fenugreek; Bradyrhizobium japonicum nodulates Soybean.", "eh": "बरसीम में राइजोबियम ट्राइफोली, रिजका में राइजोबियम मेलिलोटी और सोयाबीन में ब्रैडीराइजोबियम जैपोनिकम प्रयुक्त होता है।"}, {"s": "A", "qe": "In wheat cultivation, sowing depth of triple-gene dwarf varieties should not exceed 4–5 cm primarily because they possess a very short:", "qh": "गेहूँ की ट्रिपल-जीन बौनी किस्मों की बुवाई 4–5 सेमी से अधिक गहराई पर नहीं करनी चाहिए क्योंकि उनमें किस अंग की लंबाई बहुत कम होती है?", "oe": ["Coleoptile", "Radicle", "Scutellum", "Mesocotyl"], "oh": ["प्रांकुरचोल (कोलियोप्टाइल)", "मूलांकुर (रैडिकल)", "स्कूटेलम", "मीसोकोटाइल"], "a": 0, "ee": "Dwarf wheat varieties have a short coleoptile (4–5 cm); deeper sowing prevents the coleoptile from emerging above the soil crust, causing poor stand.", "eh": "बौने गेहूँ का प्रांकुरचोल (Coleoptile) छोटा होता है; 5 सेमी से गहरी बुवाई पर अंकुर मृदा सतह के बाहर नहीं निकल पाता।"}, {"s": "A", "qe": "Which Rabi pulse crop is uniquely known for containing the neurotoxin BOAA (Beta-N-oxalyl-L-alpha,beta-diaminopropionic acid) causing lathyrism if consumed excessively?", "qh": "कौन सी रबी दलहन फसल में न्यूरोटॉक्सिन BOAA पाया जाता है, जिसका अत्यधिक सेवन करने से लैथिरिज्म (पक्षाघात) रोग होता है?", "oe": ["Lens culinaris", "Lathyrus sativus", "Pisum sativum", "Vicia faba"], "oh": ["लेंस कुलिनैरिस", "लैथिरस सैटाइवस", "पाइसम सैटाइवम", "विसिया फाबा"], "a": 1, "ee": "Grasspea / Khesari (Lathyrus sativus) contains ODAP/BOAA neurotoxin; low-BOAA varieties like Pusa-24, Ratan (Bio L-212), and Prateek are safe.", "eh": "खेसारी (Lathyrus sativus) में BOAA/ODAP विषाक्त तत्व होता है; पूसा-24, रतन और प्रतीक इसकी सुरक्षित किस्में हैं।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

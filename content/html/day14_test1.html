@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Day 14 · Test 14A: N27 Soil Microbiology & Soil Erosion / Conservation Basics | AGRI QUIZ WORLD</title>
+<style>
+  :root {
+    --blue1: #0b3d91;
+    --blue2: #1257c4;
+    --bg: #f3f5fa;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --not-visited: #e6e9f0;
+    --answered: #16a34a;
+    --marked: #d97706;
+    --ans-marked: #7c3aed;
+    --danger: #dc2626;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    padding-bottom: 84px;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff;
+    padding: 10px 14px;
+    box-shadow: 0 2px 10px rgba(11, 61, 145, 0.25);
+  }
+  .topbar-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    max-width: 1120px; margin: 0 auto;
+  }
+  .brand { font-size: 11px; letter-spacing: 0.7px; font-weight: 700; opacity: 0.9; text-transform: uppercase; }
+  .test-title { font-size: 15px; font-weight: 700; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+  .timer {
+    background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 10px; border-radius: 8px; font-weight: 700; font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .timer.low { background: #dc2626; border-color: #fca5a5; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.72} }
+  .lang-btn {
+    background: #fff; color: var(--blue1); border: none; border-radius: 8px;
+    padding: 6px 11px; font-weight: 700; font-size: 13px; cursor: pointer;
+  }
+  .pal-toggle {
+    background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 8px; padding: 6px 10px; font-weight: 600; font-size: 12px; cursor: pointer;
+  }
+  .wrap {
+    max-width: 1120px; margin: 14px auto; padding: 0 12px;
+    display: grid; grid-template-columns: 1fr 290px; gap: 14px;
+  }
+  @media (max-width: 860px) {
+    .wrap { grid-template-columns: 1fr; }
+    .palette-card { display: none; }
+    .palette-card.open { display: block; }
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(15,23,42,0.05);
+  }
+  .q-meta {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    padding-bottom: 10px; margin-bottom: 12px; border-bottom: 1px solid var(--border);
+  }
+  .q-num { font-size: 15px; font-weight: 800; color: var(--blue1); }
+  .marking {
+    font-size: 12px; font-weight: 700; background: #eff6ff; color: var(--blue1);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .q-text { font-size: 16px; margin-bottom: 16px; white-space: pre-line; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex; align-items: flex-start; gap: 10px;
+    border: 1.5px solid var(--border); border-radius: 10px;
+    padding: 11px 13px; cursor: pointer; background: #fff; transition: all .15s;
+  }
+  .opt:hover { border-color: var(--blue2); background: #f8fbff; }
+  .opt.selected { border-color: var(--blue2); background: #eaf2ff; box-shadow: 0 0 0 1px var(--blue2); }
+  .opt-badge {
+    width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 13px; background: #eef2f7; color: var(--blue1);
+  }
+  .opt.selected .opt-badge { background: var(--blue2); color: #fff; }
+  .opt-label { font-size: 15px; padding-top: 2px; }
+  .actions {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .btn {
+    border: none; border-radius: 8px; padding: 9px 13px; font-weight: 700;
+    font-size: 13px; cursor: pointer; transition: opacity .15s;
+  }
+  .btn:hover { opacity: 0.92; }
+  .btn-gray { background: #e2e8f0; color: #1e293b; }
+  .btn-amber { background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+  .btn-blue { background: var(--blue2); color: #fff; margin-left: auto; }
+  .btn-green { background: #16a34a; color: #fff; }
+  .pal-title { font-size: 14px; font-weight: 800; color: var(--blue1); margin-bottom: 10px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 11.5px; margin-bottom: 12px; color: var(--muted); }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .dot { width: 12px; height: 12px; border-radius: 3px; flex-shrink: 0; }
+  .pal-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .pbtn {
+    height: 34px; border-radius: 7px; border: 1.5px solid transparent;
+    font-weight: 700; font-size: 13px; cursor: pointer;
+    background: var(--not-visited); color: #334155;
+  }
+  .pbtn.cur { border-color: var(--blue1); box-shadow: 0 0 0 2px rgba(18,87,196,0.22); }
+  .pbtn.ans { background: var(--answered); color: #fff; }
+  .pbtn.mrk { background: var(--marked); color: #fff; }
+  .pbtn.amk { background: var(--ans-marked); color: #fff; }
+  .bottombar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+    background: #fff; border-top: 1px solid var(--border);
+    padding: 10px 14px; box-shadow: 0 -2px 10px rgba(15,23,42,0.06);
+  }
+  .bottom-inner {
+    max-width: 1120px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .stats-mini { font-size: 13px; font-weight: 600; color: #334155; }
+  .result-wrap { max-width: 960px; margin: 16px auto; padding: 0 12px; display: none; }
+  .score-hero {
+    background: linear-gradient(135deg, var(--blue1), var(--blue2));
+    color: #fff; border-radius: 14px; padding: 20px; text-align: center; margin-bottom: 16px;
+  }
+  .score-big { font-size: 36px; font-weight: 900; margin: 6px 0; }
+  .score-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px;
+  }
+  @media (max-width: 600px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
+  .sbox { background: rgba(255,255,255,0.14); border-radius: 10px; padding: 10px; }
+  .sbox .sv { font-size: 20px; font-weight: 800; }
+  .sbox .sl { font-size: 12px; opacity: 0.9; }
+  .rev-card {
+    background: #fff; border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .rev-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .badge { padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .b-ok { background: #dcfce7; color: #166534; }
+  .b-no { background: #fee2e2; color: #991b1b; }
+  .b-sk { background: #f1f5f9; color: #475569; }
+  .exp-box {
+    margin-top: 10px; background: #f8fafc; border-left: 3px solid var(--blue2);
+    padding: 10px 12px; border-radius: 6px; font-size: 13.5px; color: #1e293b;
+  }
+  .mini-lang {
+    border: 1px solid var(--border); background: #fff; color: var(--blue1);
+    border-radius: 6px; padding: 2px 8px; font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-row">
+    <div>
+      <div class="brand">AGRI QUIZ WORLD · CUET PG AGRICULTURE 2027 (SCQP01)</div>
+      <div class="test-title" id="testTitle"></div>
+    </div>
+    <div class="controls">
+      <div class="timer" id="timer">00:00</div>
+      <button class="lang-btn" id="langBtn" onclick="toggleLang()">हिंदी</button>
+      <button class="pal-toggle" onclick="togglePalette()">Palette</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="examView">
+  <section class="card">
+    <div class="q-meta">
+      <div class="q-num" id="qNum">Question 1</div>
+      <div class="marking" id="markingBadge">+4 / -1 · CUET PG Pattern</div>
+    </div>
+    <div class="q-text" id="qText"></div>
+    <div class="options" id="optBox"></div>
+    <div class="actions">
+      <button class="btn btn-gray" onclick="clearResp()">Clear Response</button>
+      <button class="btn btn-amber" onclick="markNext()">Mark for Review &amp; Next</button>
+      <button class="btn btn-gray" onclick="goPrev()">Previous</button>
+      <button class="btn btn-blue" onclick="saveNext()">Save &amp; Next</button>
+    </div>
+  </section>
+
+  <aside class="card palette-card" id="palCard">
+    <div class="pal-title">Question Palette</div>
+    <div class="legend">
+      <div class="leg-item"><span class="dot" style="background:var(--answered)"></span>Answered</div>
+      <div class="leg-item"><span class="dot" style="background:var(--marked)"></span>Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--ans-marked)"></span>Ans + Marked</div>
+      <div class="leg-item"><span class="dot" style="background:var(--not-visited)"></span>Not Visited</div>
+    </div>
+    <div class="pal-grid" id="palGrid"></div>
+  </aside>
+</main>
+
+<div class="bottombar" id="bottomBar">
+  <div class="bottom-inner">
+    <div class="stats-mini" id="statsMini">Answered: 0 / 0</div>
+    <button class="btn btn-green" onclick="submitTest(false)">Submit Test</button>
+  </div>
+</div>
+
+<section class="result-wrap" id="resultView">
+  <div class="score-hero">
+    <div class="brand">AGRI QUIZ WORLD · BY SATYAM SIR &amp; TEAM</div>
+    <h2 id="resTitle" style="margin-top:4px;font-size:19px;"></h2>
+    <div class="score-big" id="scoreBig">0 / 0</div>
+    <div id="accLine" style="font-size:14px;opacity:0.95;"></div>
+    <div class="score-grid">
+      <div class="sbox"><div class="sv" id="rCorrect">0</div><div class="sl">Correct (+4)</div></div>
+      <div class="sbox"><div class="sv" id="rWrong">0</div><div class="sl">Wrong (-1)</div></div>
+      <div class="sbox"><div class="sv" id="rSkip">0</div><div class="sl">Unattempted (0)</div></div>
+      <div class="sbox"><div class="sv" id="rAcc">0%</div><div class="sl">Accuracy</div></div>
+    </div>
+    <div style="margin-top:14px;">
+      <button class="lang-btn" onclick="location.reload()">Retake Test</button>
+    </div>
+  </div>
+  <div id="reviewList"></div>
+</section>
+
+<script>
+const META = {"title": "Day 14 · Test 14A: N27 Soil Microbiology & Soil Erosion / Conservation Basics", "nA": 20, "nB": 0, "dur": 1200, "pos": 4, "neg": 1};
+const DATA = [{"s": "A", "qe": "In the two-step autotrophic nitrification pathway in well-aerated soils, the specific obligate chemoautotrophic bacterial genera responsible for NH4+ -> NO2− and NO2− -> NO3− respectively are:", "qh": "सुवातित मृदाओं में द्वि-चरणीय स्वपोषी नाइट्रीकरण पथ में NH4+ -> NO2− और NO2− -> NO3− के लिए क्रमशः कौन से जीवाणु वंश उत्तरदायी हैं?", "oe": ["Nitrosomonas and Nitrobacter", "Nitrobacter and Nitrosomonas", "Pseudomonas and Bacillus", "Azotobacter and Clostridium"], "oh": ["नाइट्रोसोमोनास और नाइट्रोबैक्टर", "नाइट्रोबैक्टर और नाइट्रोसोमोनास", "स्यूडोमोनास और बैसिलस", "एजोटोबैक्टर और क्लोस्ट्रीडियम"], "a": 0, "ee": "Nitrosomonas (and Nitrosospira) oxidizes NH4+ to NO2−; Nitrobacter (and Nitrospira) oxidizes NO2− to NO3−. Both require O2 and neutral-to-alkaline pH.", "eh": "नाइट्रोसोमोनास अमोनियम (NH4+) को नाइट्राइट (NO2−) में और नाइट्रोबैक्टर नाइट्राइट (NO2−) को नाइट्रेट (NO3−) में ऑक्सीकृत करता है।"}, {"s": "A", "qe": "Under flooded anaerobic paddy conditions, facultative anaerobic bacteria such as Pseudomonas and Paracoccus reduce NO3− to gaseous N2O and N2. This loss pathway is termed:", "qh": "जलमग्न अवायवीय धान खेतों में स्यूडोमोनास और पैराकोकस जैसे जीवाणु NO3− को गैसीय N2O व N2 में अपचयित करते हैं। यह हानि प्रक्रिया क्या कहलाती है?", "oe": ["Ammonification", "Denitrification", "Immobilization", "Volatilization"], "oh": ["अमोनीकरण", "विनाइट्रीकरण", "स्थिरीकरण", "वाष्पीकरण"], "a": 1, "ee": "Denitrification is anaerobic nitrate respiration (NO3− -> NO2− -> NO -> N2O -> N2) by Pseudomonas, Bacillus, and Paracoccus in waterlogged soils rich in decomposable C.", "eh": "विनाइट्रीकरण (Denitrification) अवायवीय परिस्थितियों में स्यूडोमोनास व बैसिलस द्वारा नाइट्रेट को गैसीय N2O व N2 में बदलने की प्रक्रिया है।"}, {"s": "A", "qe": "In legume root nodules, the pink-red oxygen-binding pigment Leghaemoglobin performs which critical physiological function for biological nitrogen fixation?", "qh": "दलहनी फसलों की जड़ ग्रंथियों में गुलाबी-लाल रंग का ऑक्सीजन-बंधक वर्णक लेगहीमोग्लोबिन जैविक नाइट्रोजन स्थिरीकरण हेतु कौन सा महत्वपूर्ण कार्य करता है?", "oe": ["Supplies direct ATP to bacteroids", "Transports NO3− into root xylem", "Protects nitrogenase from free O2", "Converts NH3 directly into urea"], "oh": ["बैक्टीरॉइड्स को सीधा ATP देता है", "जड़ जाइलम में NO3− का परिवहन करता है", "नाइट्रोजिनेस को मुक्त O2 से बचाता है", "NH3 को सीधे यूरिया में बदलता है"], "a": 2, "ee": "Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer, keeping free O2 ultra-low while delivering O2 for respiration.", "eh": "नाइट्रोजिनेस (Mo–Fe एंजाइम) मुक्त ऑक्सीजन से निष्क्रिय हो जाता है; लेगहीमोग्लोबिन ऑक्सीजन स्कैवेंजर बनकर इसकी रक्षा करता है।"}, {"s": "A", "qe": "How many molecules of ATP are theoretically consumed by the nitrogenase enzyme complex to reduce ONE molecule of atmospheric N2 into two molecules of NH3 (including obligate H2 evolution)?", "qh": "वायुमंडलीय N2 के एक अणु को NH3 के दो अणुओं में अपचयित करने हेतु नाइट्रोजिनेस एंजाइम संकुल द्वारा सैद्धांतिक रूप से कितने ATP अणु खर्च होते हैं?", "oe": ["8 ATP molecules", "12 ATP molecules", "24 ATP molecules", "16 ATP molecules"], "oh": ["8 ATP अणु", "12 ATP अणु", "24 ATP अणु", "16 ATP अणु"], "a": 3, "ee": "Balanced nitrogenase equation: N2 + 8H+ + 8e− + 16 ATP -> 2NH3 + H2 + 16 ADP + 16 Pi. Thus 16 ATP (8 ATP per NH3) are required.", "eh": "समीकरण: N2 + 8H+ + 8e− + 16 ATP -> 2NH3 + H2 + 16 ADP + 16 Pi; अतः एक N2 अणु के स्थिरीकरण में 16 ATP लगते हैं।"}, {"s": "A", "qe": "Which stage of water erosion removes a thin, almost uniform layer of nutrient-rich topsoil across an entire sloping field and is often termed 'the death of farmers' because it goes unnoticed?", "qh": "जल अपरदन की कौन सी अवस्था ढलान वाले खेत से पोषक तत्वों से भरपूर ऊपरी मृदा की एकसमान पतली परत हटाती है और अनदेखी रहने के कारण 'किसानों की मृत्यु' कहलाती है?", "oe": ["Sheet erosion", "Splash erosion", "Rill erosion", "Gully erosion"], "oh": ["परत (शीट) अपरदन", "बूँद (स्प्लैश) अपरदन", "क्षुद्रसरिता (रिल) अपरदन", "अवनालिका (गली) अपरदन"], "a": 0, "ee": "Sheet erosion silently strips the fertile A-horizon uniformly without visible channels; rill erosion forms small tillage-erasable channels, while gully erosion forms deep permanent ravines.", "eh": "परत अपरदन (Sheet erosion) बिना स्पष्ट नाली बनाए उपजाऊ ऊपरी मृदा को समान रूप से बहा ले जाता है, जिसे 'किसानों की मृत्यु' कहा जाता है।"}, {"s": "A", "qe": "In the Universal Soil Loss Equation (USLE: A = R × K × L × S × C × P) developed by Wischmeier and Smith, the factor 'K' specifically denotes:", "qh": "विश्मायर और स्मिथ के सार्वभौमिक मृदा हानि समीकरण (USLE: A = R × K × L × S × C × P) में कारक 'K' विशेष रूप से किसे दर्शाता है?", "oe": ["Rainfall erosivity index", "Soil erodibility factor", "Crop management factor", "Conservation practice factor"], "oh": ["वर्षा अपरदनशीलता सूचकांक", "मृदा अपरदनीयता कारक", "फसल प्रबंधन कारक", "संरक्षण अभ्यास कारक"], "a": 1, "ee": "USLE factors: A = annual soil loss, R = rainfall erosivity, K = soil erodibility, LS = slope length & steepness, C = crop/cover management, P = support/conservation practice.", "eh": "USLE में R = वर्षा अपरदनशीलता, K = मृदा अपरदनीयता, LS = ढलान लंबाई/तीव्रता, C = फसल प्रबंधन तथा P = संरक्षण अभ्यास कारक है।"}, {"s": "A", "qe": "In wind erosion mechanics, which particle transport process accounts for the largest share (50–75%) of total soil movement via short bouncing hops of 0.1–0.5 mm sand grains?", "qh": "वायु अपरदन यांत्रिकी में, कौन सी कण परिवहन प्रक्रिया 0.1–0.5 मिमी रेत कणों की छोटी उछालों द्वारा कुल मृदा संचलन का सर्वाधिक (50–75%) भाग वहन करती है?", "oe": ["Suspension movement", "Surface creep movement", "Saltation movement", "Sheet runoff movement"], "oh": ["निलंबन (सस्पेंशन) संचलन", "सतही विसर्पण (क्रीप)", "उच्छलन (साल्टेशन) संचलन", "परत अपवाह संचलन"], "a": 2, "ee": "Wind erosion modes: Saltation (0.1–0.5 mm, 50–75% of loss, triggers both suspension and creep), Surface creep (>0.5 mm, 5–25%), Suspension (<0.1 mm, 3–40%).", "eh": "वायु अपरदन में साल्टेशन (0.1–0.5 मिमी कणों की उछाल) से 50–75% मृदा हानि होती है; सतही विसर्पण (>0.5 मिमी) से 5–25% व निलंबन (<0.1 मिमी) से 3–40% होती है।"}, {"s": "A", "qe": "Which mechanical soil conservation measure is specifically recommended on steep hill slopes (16% to 33%) to convert long slopes into a series of level cultivation steps?", "qh": "तीव्र पहाड़ी ढलानों (16% से 33%) पर लंबे ढाल को समतल खेती योग्य सीढ़ियों की श्रृंखला में बदलने हेतु कौन सा यांत्रिक मृदा संरक्षण उपाय अनुशंसित है?", "oe": ["Contour bunding", "Graded bunding", "Broad-bed furrow", "Bench terracing"], "oh": ["समोच्च मेड़बंदी", "श्रेणीबद्ध मेड़बंदी", "चौड़ी क्यारी-नाली विधि", "सीढ़ीदार वेदिका निर्माण"], "a": 3, "ee": "Bench terracing is used on steep slopes (16–33%); contour bunding is suited to <6% slope in low-rainfall (<600 mm) permeable soils; graded bunding is for 600–1000 mm rainfall.", "eh": "बेंच टेरेसिंग 16–33% तीव्र ढाल पर अपनाई जाती है; समोच्च मेड़बंदी <6% ढाल व <600 मिमी वर्षा वाले क्षेत्रों हेतु उपयुक्त है।"}, {"s": "A", "qe": "The characteristic earthy smell ('petrichor') noticed immediately after the first monsoon shower on dry soil is produced by geosmin secreted by which group of soil microbes?", "qh": "सूखी मिट्टी पर मानसून की पहली बारिश के तुरंत बाद आने वाली सोंधी खुशबू (जियोस्मिन) मृदा सूक्ष्मजीवों के किस समूह द्वारा उत्पन्न होती है?", "oe": ["Filamentous actinomycetes", "Nitrogen-fixing rhizobia", "Arbuscular mycorrhizal fungi", "Nitrifying archaea"], "oh": ["तंतुमय एक्टिनोमाइसीट्स", "नाइट्रोजन-स्थिरीकरण राइजोबिया", "आर्बस्कुलर माइकोराइजल कवक", "नाइट्रीकरण आर्किया"], "a": 0, "ee": "Actinomycetes (especially Streptomyces species) produce geosmin; they are transitional filamentous bacteria thriving in neutral-to-alkaline, well-aerated, dry/warm soils.", "eh": "एक्टिनोमाइसीट्स (विशेषकर स्ट्रेप्टोमाइसीज) जियोस्मिन उत्पन्न करते हैं, जिससे पहली बारिश के बाद मिट्टी की सोंधी खुशबू आती है।"}, {"s": "A", "qe": "Among the major soil microbial groups, which group has the highest total biomass per hectare in arable soils and dominates organic matter decomposition under acidic conditions (pH < 5.5)?", "qh": "प्रमुख मृदा सूक्ष्मजीव समूहों में से किस समूह का प्रति हेक्टेयर कुल जैवभार सर्वाधिक होता है और अम्लीय मृदाओं (pH < 5.5) में अपघटन पर वर्चस्व रहता है?", "oe": ["Bacteria", "Fungi", "Actinomycetes", "Protozoa"], "oh": ["जीवाणु (बैक्टीरिया)", "कवक (फंजाई)", "एक्टिनोमाइसीट्स", "प्रोटोजोआ"], "a": 1, "ee": "Bacteria are highest in population numbers, whereas Fungi have the highest total biomass (especially in forest/acidic soils pH < 5.5) and degrade recalcitrant lignin/cellulose.", "eh": "संख्या में जीवाणु सर्वाधिक होते हैं, परंतु कुल जैवभार (Biomass) में कवक सर्वाधिक होते हैं और अम्लीय मृदाओं (pH < 5.5) में अपघटन में प्रमुख भूमिका निभाते हैं।"}, {"s": "A", "qe": "In the biological mineralization of organic nitrogen, the initial conversion of proteins and amino acids into NH4+ by diverse heterotrophic microbes is termed:", "qh": "जैविक नाइट्रोजन के खनिजीकरण में, विविध परपोषी सूक्ष्मजीवों द्वारा प्रोटीन व अमीनो अम्लों का NH4+ में प्रारंभिक रूपांतरण क्या कहलाता है?", "oe": ["Nitrification", "Denitrification", "Ammonification", "Volatilization"], "oh": ["नाइट्रीकरण", "विनाइट्रीकरण", "अमोनीकरण", "वाष्पीकरण"], "a": 2, "ee": "Mineralization proceeds as Aminization (proteins -> amino acids) -> Ammonification (amino acids -> NH4+ by heterotrophs) -> Nitrification (NH4+ -> NO3− by autotrophs).", "eh": "खनिजीकरण में पहले एमिनीकरण (प्रोटीन -> अमीनो अम्ल) और फिर अमोनीकरण (अमीनो अम्ल -> NH4+) होता है, जिसे विविध परपोषी सूक्ष्मजीव करते हैं।"}, {"s": "A", "qe": "Which free-living soil bacterium fixes atmospheric N2 strictly under ANAEROBIC conditions, unlike the aerobic free-living Azotobacter?", "qh": "वायवीय मुक्त-जीवी एजोटोबैक्टर के विपरीत, कौन सा मुक्त-जीवी मृदा जीवाणु पूर्णतः अवायवीय परिस्थितियों में वायुमंडलीय N2 स्थिर करता है?", "oe": ["Rhizobium meliloti", "Beijerinckia indica", "Derxia gummosa", "Clostridium pasteurianum"], "oh": ["राइजोबियम मेलिलोटी", "बेइजरिंकिया इंडिका", "डर्क्सिया गमोसा", "क्लोस्ट्रीडियम पाश्चुरियानम"], "a": 3, "ee": "Clostridium pasteurianum is an obligate anaerobic free-living N-fixer; Azotobacter (neutral/alkaline) and Beijerinckia (acidic soils) are aerobic free-living N-fixers.", "eh": "क्लोस्ट्रीडियम पाश्चुरियानम अवायवीय मुक्त-जीवी नाइट्रोजन स्थिरीकरणकर्ता है, जबकि एजोटोबैक्टर व बेइजरिंकिया वायवीय मुक्त-जीवी हैं।"}, {"s": "A", "qe": "In agronomic erosion control, growing alternating horizontal bands of erosion-permitting row crops (maize/sorghum) and erosion-resisting close-growing crops (cowpea/groundnut) across the slope is called:", "qh": "ढलान के आर-पार अपरदन-सहायक कतार फसलों (मक्का/ज्वार) और अपरदन-रोधी सघन फसलों (लोबिया/मूंगफली) की एकांतर पट्टियाँ उगाना क्या कहलाता है?", "oe": ["Strip cropping", "Relay cropping", "Ratoon cropping", "Alley cropping"], "oh": ["पट्टीदार फसल प्रणाली", "रिले फसल प्रणाली", "पेड़ी फसल प्रणाली", "एली फसल प्रणाली"], "a": 0, "ee": "Strip cropping alternates close-growing erosion-resisting legume strips with row crops along contours, slowing runoff velocity and trapping detached sediment.", "eh": "पट्टीदार खेती (Strip cropping) में ढाल के आर-पार सघन दलहनी व कतार फसलों की एकांतर पट्टियाँ लगाई जाती हैं, जो अपवाह वेग को रोकती हैं।"}, {"s": "A", "qe": "Which non-leguminous actinorhizal nitrogen-fixing symbiosis occurs in the root nodules of Casuarina, Alnus (alder), and Myrica?", "qh": "कैसुआरीना (Casuarina), एल्नस (Alnus) और माइरिका की जड़ ग्रंथियों में कौन सा गैर-दलहनी एक्टिनोराइजल नाइट्रोजन-स्थिरीकरण सहजीवन पाया जाता है?", "oe": ["Rhizobium symbiosis", "Frankia symbiosis", "Azospirillum symbiosis", "Anabaena symbiosis"], "oh": ["राइजोबियम सहजीवन", "फ्रैंकिया सहजीवन", "एजोस्पाइरिलम सहजीवन", "एनाबीना सहजीवन"], "a": 1, "ee": "Frankia is a filamentous actinomycete forming N2-fixing root nodules on non-leguminous woody trees like Casuarina equisetifolia and Alnus.", "eh": "फ्रैंकिया एक तंतुमय एक्टिनोमाइसीट है जो कैसुआरीना और एल्नस जैसे गैर-दलहनी वृक्षों की जड़ों में नाइट्रोजन-स्थिरीकरण ग्रंथियाँ बनाता है।"}, {"s": "A", "qe": "According to the Indian Council of Agricultural Research (ICAR) / CSWCRTI classification, a gully with depth > 3 m and bed width > 18 m is categorized as:", "qh": "ICAR / CSWCRTI वर्गीकरण के अनुसार, 3 मीटर से अधिक गहरी और 18 मीटर से अधिक चौड़ी तल वाली अवनालिका (Gully) किस श्रेणी में आती है?", "oe": ["G1 — Very small gully", "G2 — Small gully", "G4 — Deep & narrow gully", "G3 — Medium gully"], "oh": ["G1 — अति लघु अवनालिका", "G2 — लघु अवनालिका", "G4 — गहरी एवं संकीर्ण अवनालिका", "G3 — मध्यम अवनालिका"], "a": 2, "ee": "Gully classes: G1 (depth <1m, width <18m), G2 (1–3m, width <18m), G3 (3–9m, width >=18m), G4 (depth >3m, steep sides, variable/narrow or ravine class; deep gullies >3–9m).", "eh": "अवनालिका वर्गीकरण में G1 (<1 मी), G2 (1–3 मी), G3 (3–9 मी) तथा G4 गहरी अवनालिकाएँ (चंबल/यमुना बीहड़) होती हैं।"}, {"s": "A", "qe": "The ratio of microbial population in the rhizosphere soil (R) directly influenced by root exudates to that in non-rhizosphere bulk soil (S) is known as the R:S ratio, which is highest for:", "qh": "जड़ स्रावों से प्रभावित राइजोस्फीयर मृदा (R) और सामान्य मृदा (S) में सूक्ष्मजीव संख्या का अनुपात (R:S अनुपात) किस समूह के लिए सर्वाधिक होता है?", "oe": ["Soil protozoa", "Soil fungi", "Soil algae", "Soil bacteria"], "oh": ["मृदा प्रोटोजोआ", "मृदा कवक", "मृदा शैवाल", "मृदा जीवाणु"], "a": 3, "ee": "The rhizosphere effect (R:S ratio, Hiltner 1904) is highest for Gram-negative non-spore-forming bacteria (often 10:1 to 50:1) responding rapidly to root sugars and amino acids.", "eh": "राइजोस्फीयर प्रभाव (R:S अनुपात, हिल्टनर 1904) जीवाणुओं (विशेषतः ग्राम-निगेटिव) के लिए सर्वाधिक (10:1 से 50:1) होता है।"}, {"s": "A", "qe": "Which chemoautotrophic soil bacterium oxidizes elemental sulphur (S) and sulphides into plant-available sulphate (SO4²⁻), thereby also lowering soil pH in alkali reclamation?", "qh": "कौन सा रसायन-स्वपोषी मृदा जीवाणु तात्विक सल्फर (S) व सल्फाइड को पौधों के लिए उपलब्ध सल्फेट (SO4²⁻) में ऑक्सीकृत कर क्षारीय मृदा का pH घटाता है?", "oe": ["Thiobacillus thiooxidans", "Desulfovibrio desulfuricans", "Nitrobacter winogradskyi", "Cellulomonas fimi"], "oh": ["थायोबैसिलस थायोऑक्सीडैन्स", "डेसल्फोविब्रियो डेसल्फ्यूरिकैंस", "नाइट्रोबैक्टर विनोग्रैडस्की", "सेल्युलोमोनास फिमी"], "a": 0, "ee": "Acidithiobacillus (Thiobacillus) thiooxidans oxidizes S -> H2SO4 (SO4²⁻) aerobically; Desulfovibrio reduces SO4²⁻ to toxic H2S under waterlogged anaerobic conditions.", "eh": "थायोबैसिलस थायोऑक्सीडैन्स वायवीय रूप से सल्फर को सल्फ्यूरिक अम्ल/सल्फेट में बदलता है, जबकि डेसल्फोविब्रियो जलभराव में सल्फेट को H2S में अपचयित करता है।"}, {"s": "A", "qe": "In the design of shelterbelts (windbreaks) to check wind erosion in arid regions, a permeable tree belt of height 'H' provides effective wind velocity reduction on the leeward side up to:", "qh": "शुष्क क्षेत्रों में वायु अपरदन रोकने हेतु 'H' ऊँचाई वाली पारगम्य वायुरोधी वृक्ष पट्टी (शेल्टरबेल्ट) पवन-विमुख (Leeward) दिशा में कितनी दूरी तक प्रभावी सुरक्षा देती है?", "oe": ["2H to 5H distance", "15H to 20H distance", "40H to 50H distance", "60H to 80H distance"], "oh": ["2H से 5H दूरी तक", "15H से 20H दूरी तक", "40H से 50H दूरी तक", "60H से 80H दूरी तक"], "a": 1, "ee": "A moderately permeable shelterbelt reduces wind velocity up to 2–5H on the windward side and 15–20H (up to 25–30H under optimal porosity) on the leeward side.", "eh": "एक प्रभावी शेल्टरबेल्ट पवन-अभिमुख दिशा में 2–5H तथा पवन-विमुख (लीward) दिशा में 15–20H दूरी तक वायु वेग को कम करता है।"}, {"s": "A", "qe": "Soil loss tolerance limit (T-value)—the maximum rate of annual soil erosion that permits sustainable crop productivity indefinitely—for deep fertile Indian soils is typically set at:", "qh": "गहरी उपजाऊ भारतीय मृदाओं हेतु मृदा हानि सहनशीलता सीमा (T-मान)—अर्थात् अधिकतम वार्षिक अपरदन जो टिकाऊ उत्पादकता बनाए रखे—सामान्यतः कितनी मानी जाती है?", "oe": ["1.0 to 2.0 t/ha/yr", "25.0 to 35.0 t/ha/yr", "7.5 to 12.5 t/ha/yr", "45.0 to 60.0 t/ha/yr"], "oh": ["1.0 से 2.0 टन/हे./वर्ष", "25.0 से 35.0 टन/हे./वर्ष", "7.5 से 12.5 टन/हे./वर्ष", "45.0 से 60.0 टन/हे./वर्ष"], "a": 2, "ee": "Standard T-value ranges from 2.5 t/ha/yr (shallow fragile soils) up to 11.2–12.5 t/ha/yr (deep alluvial soils); India's national average erosion rate is ~16.4 t/ha/yr.", "eh": "गहरी मृदाओं के लिए T-मान 7.5 से 12.5 टन/हे./वर्ष (मानक 11.2 टन/हे./वर्ष) है, जबकि भारत में औसत मृदा अपरदन लगभग 16.4 टन/हे./वर्ष है।"}, {"s": "A", "qe": "Why does Conservation Tillage (minimum/zero tillage with >=30% crop residue mulch) dramatically reduce splash erosion compared to conventional mouldboard ploughing?", "qh": "पारंपरिक जुताई की तुलना में संरक्षण जुताई (>=30% फसल अवशेष मल्च के साथ न्यूनतम/शून्य जुताई) बूँद (स्प्लैश) अपरदन को नाटकीय रूप से कम क्यों करती है?", "oe": ["Prevents earthworm burrowing", "Eliminates all soil macropores", "Raises soil bulk density steeply", "Intercepts raindrop kinetic energy"], "oh": ["केंचुओं के बिल बनाने को रोकती है", "सभी मृदा वृहत् रंध्रों को बंद करती है", "मृदा स्थूल घनत्व तेजी से बढ़ाती है", "वर्षा बूँदों की गतिज ऊर्जा को रोकती है"], "a": 3, "ee": "Surface crop residue absorbs the kinetic energy of falling raindrops, preventing aggregate breakdown, surface crusting, and detachment while enhancing infiltration.", "eh": "सतही फसल अवशेष गिरती वर्षा बूँदों की गतिज ऊर्जा को सोख लेते हैं, जिससे मृदा कणों का विखंडन व पपड़ी बनना रुकता है और अंतःस्रवण बढ़ता है।"}];
+
+let cur = 0;
+let lang = "en";
+let ans = new Array(DATA.length).fill(null);
+let marked = new Array(DATA.length).fill(false);
+let rem = META.dur;
+let submitted = false;
+let timerHandle = null;
+
+document.getElementById("testTitle").textContent = META.title;
+document.getElementById("markingBadge").textContent = `+${META.pos} / -${META.neg} · Max ${DATA.length * META.pos} Marks`;
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}`;
+}
+
+function startTimer() {
+  const el = document.getElementById("timer");
+  el.textContent = fmtTime(rem);
+  timerHandle = setInterval(() => {
+    if (submitted) return;
+    rem--;
+    el.textContent = fmtTime(Math.max(rem, 0));
+    if (rem <= 60) el.classList.add("low");
+    if (rem <= 0) {
+      clearInterval(timerHandle);
+      submitTest(true);
+    }
+  }, 1000);
+}
+
+function toggleLang() {
+  lang = lang === "en" ? "hi" : "en";
+  document.getElementById("langBtn").textContent = lang === "en" ? "हिंदी" : "EN";
+  renderQ();
+}
+
+function togglePalette() {
+  document.getElementById("palCard").classList.toggle("open");
+}
+
+function renderPalette() {
+  const g = document.getElementById("palGrid");
+  g.innerHTML = "";
+  let answeredCount = 0;
+  DATA.forEach((_, i) => {
+    const b = document.createElement("button");
+    b.className = "pbtn";
+    if (i === cur) b.classList.add("cur");
+    if (ans[i] !== null && marked[i]) { b.classList.add("amk"); answeredCount++; }
+    else if (ans[i] !== null) { b.classList.add("ans"); answeredCount++; }
+    else if (marked[i]) b.classList.add("mrk");
+    b.textContent = i + 1;
+    b.onclick = () => { cur = i; renderQ(); };
+    g.appendChild(b);
+  });
+  document.getElementById("statsMini").textContent = `Answered: ${answeredCount} / ${DATA.length}`;
+}
+
+function renderQ() {
+  const q = DATA[cur];
+  document.getElementById("qNum").textContent = `Question ${cur + 1} of ${DATA.length}`;
+  document.getElementById("qText").innerHTML = lang === "en" ? q.qe : q.qh;
+  const opts = lang === "en" ? q.oe : q.oh;
+  const letters = ["A", "B", "C", "D"];
+  const box = document.getElementById("optBox");
+  box.innerHTML = "";
+  opts.forEach((txt, idx) => {
+    const div = document.createElement("div");
+    div.className = "opt" + (ans[cur] === idx ? " selected" : "");
+    div.onclick = () => { ans[cur] = idx; renderQ(); };
+    div.innerHTML = `<div class="opt-badge">${letters[idx]}</div><div class="opt-label">${txt}</div>`;
+    box.appendChild(div);
+  });
+  renderPalette();
+}
+
+function clearResp() { ans[cur] = null; marked[cur] = false; renderQ(); }
+function markNext() { marked[cur] = true; if (cur < DATA.length - 1) cur++; renderQ(); }
+function goPrev() { if (cur > 0) { cur--; renderQ(); } }
+function saveNext() { if (cur < DATA.length - 1) { cur++; renderQ(); } else { renderPalette(); } }
+
+function submitTest(auto) {
+  if (!auto && !confirm("Submit test and view your CUET PG scorecard & bilingual explanations?")) return;
+  submitted = true;
+  clearInterval(timerHandle);
+  document.getElementById("examView").style.display = "none";
+  document.getElementById("bottomBar").style.display = "none";
+  document.getElementById("resultView").style.display = "block";
+
+  let correct = 0, wrong = 0, skip = 0;
+  DATA.forEach((q, i) => {
+    if (ans[i] === null) skip++;
+    else if (ans[i] === q.a) correct++;
+    else wrong++;
+  });
+  const score = correct * META.pos - wrong * META.neg;
+  const maxScore = DATA.length * META.pos;
+  const attempted = correct + wrong;
+  const acc = attempted ? Math.round((correct / attempted) * 100) : 0;
+
+  document.getElementById("resTitle").textContent = META.title;
+  document.getElementById("scoreBig").textContent = `${score} / ${maxScore}`;
+  document.getElementById("accLine").textContent = `Attempted: ${attempted}/${DATA.length} · Marking: +${META.pos} / -${META.neg}`;
+  document.getElementById("rCorrect").textContent = correct;
+  document.getElementById("rWrong").textContent = wrong;
+  document.getElementById("rSkip").textContent = skip;
+  document.getElementById("rAcc").textContent = acc + "%";
+
+  const letters = ["A", "B", "C", "D"];
+  const list = document.getElementById("reviewList");
+  list.innerHTML = "";
+  DATA.forEach((q, i) => {
+    const isOk = ans[i] === q.a;
+    const isSk = ans[i] === null;
+    const cls = isSk ? "b-sk" : (isOk ? "b-ok" : "b-no");
+    const lbl = isSk ? "Unattempted (0)" : (isOk ? `Correct (+${META.pos})` : `Wrong (-${META.neg})`);
+    const card = document.createElement("div");
+    card.className = "rev-card";
+    card.innerHTML = `
+      <div class="rev-head">
+        <strong>Q${i + 1}.</strong>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="mini-lang" onclick="toggleRevLang(${i}, this)">हिं</button>
+          <span class="badge ${cls}">${lbl}</span>
+        </div>
+      </div>
+      <div id="rq_${i}" style="font-weight:600;margin-bottom:6px;">${q.qe}</div>
+      <div id="ro_${i}" style="font-size:13.5px;color:#334155;">
+        Your Answer: <b>${isSk ? "None" : letters[ans[i]] + ") " + q.oe[ans[i]]}</b><br>
+        Correct Answer: <b style="color:#166534;">${letters[q.a]}) ${q.oe[q.a]}</b>
+      </div>
+      <div class="exp-box" id="re_${i}"><b>Explanation:</b> ${q.ee}</div>
+    `;
+    list.appendChild(card);
+  });
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+const revLangState = {};
+function toggleRevLang(i, btn) {
+  const toHi = revLangState[i] !== "hi";
+  revLangState[i] = toHi ? "hi" : "en";
+  btn.textContent = toHi ? "EN" : "हिं";
+  const q = DATA[i];
+  const letters = ["A", "B", "C", "D"];
+  const isSk = ans[i] === null;
+  document.getElementById(`rq_${i}`).innerHTML = toHi ? q.qh : q.qe;
+  const opts = toHi ? q.oh : q.oe;
+  document.getElementById(`ro_${i}`).innerHTML =
+    `${toHi ? "आपका उत्तर" : "Your Answer"}: <b>${isSk ? (toHi ? "छोड़ा गया" : "None") : letters[ans[i]] + ") " + opts[ans[i]]}</b><br>` +
+    `${toHi ? "सही उत्तर" : "Correct Answer"}: <b style="color:#166534;">${letters[q.a]}) ${opts[q.a]}</b>`;
+  document.getElementById(`re_${i}`).innerHTML = `<b>${toHi ? "व्याख्या" : "Explanation"}:</b> ${toHi ? q.eh : q.ee}`;
+}
+
+renderQ();
+startTimer();
+</script>
+</body>
+</html>

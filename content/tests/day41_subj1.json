@@ -1,0 +1,641 @@
+{
+  "slug": "day41_subj1",
+  "title": "Day 41 · Subject Test 1 — Agronomy Part A (Tillage, Cropping Systems, Dryland, Irrigation & Weed Management)",
+  "day": 41,
+  "phase": "Phase 3: Subject-Wise Tests",
+  "note_id": "N01-N05",
+  "duration_seconds": 1800,
+  "contents_summary": "Agronomy Part A: Tillage, Cropping Systems, Dryland, Irrigation & Weed Management (30 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In conservation agriculture practiced across the Indo-Gangetic Plains, retaining at least what percentage of crop residue on the soil surface after planting is mandatory?",
+      "qh": "सिंधु-गंगा के मैदानों में प्रचलित संरक्षण कृषि (Conservation Agriculture) में बुवाई के बाद मृदा सतह पर कम से कम कितने प्रतिशत फसल अवशेष बनाए रखना अनिवार्य है?",
+      "oe": [
+        "30 percent",
+        "15 percent",
+        "45 percent",
+        "60 percent"
+      ],
+      "oh": [
+        "30 प्रतिशत",
+        "15 प्रतिशत",
+        "45 प्रतिशत",
+        "60 प्रतिशत"
+      ],
+      "a": 0,
+      "ee": "FAO defines conservation tillage/agriculture by maintaining >=30% permanent organic soil cover along with minimal mechanical soil disturbance and crop diversification.",
+      "eh": "FAO के अनुसार संरक्षण कृषि में बुवाई के बाद मृदा सतह पर कम से कम 30% फसल अवशेष आवरण आवश्यक है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which tillage implement is specifically designed to break deep subsurface hardpans (30–50 cm) without inverting the topsoil layer?",
+      "qh": "कौन सा भूपरिष्करण यंत्र ऊपरी मृदा परत को पलटे बिना गहरी उप-सतह सख्त परत (30–50 सेमी) को तोड़ने के लिए विशेष रूप से बनाया गया है?",
+      "oe": [
+        "Mouldboard plough",
+        "Chisel plough",
+        "Disc harrow",
+        "Rotary tiller"
+      ],
+      "oh": [
+        "मोल्डबोर्ड हल",
+        "चिज़ल हल",
+        "डिस्क हैरो",
+        "रोटरी टिलर"
+      ],
+      "a": 1,
+      "ee": "A chisel plough or subsoiler shatters compacted plough soles at 30–50 cm depth without inverting soil horizons, improving infiltration and root penetration.",
+      "eh": "चिज़ल हल (Chisel plough) मृदा को पलटे बिना 30–50 सेमी गहराई पर सख्त परत तोड़कर जल अंतःस्रवण बढ़ाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "When two crops grown together in an intercropping system exhibit a Land Equivalent Ratio (LER) of 1.28, what does this quantitatively indicate?",
+      "qh": "जब अंतःफसली प्रणाली में एक साथ उगाई गई दो फसलों का भूमि समतुल्य अनुपात (LER) 1.28 होता है, तो यह मात्रात्मक रूप से क्या दर्शाता है?",
+      "oe": [
+        "28 percent yield reduction",
+        "12.8 percent yield advantage",
+        "28 percent yield advantage",
+        "72 percent land efficiency"
+      ],
+      "oh": [
+        "28 प्रतिशत उपज कमी",
+        "12.8 प्रतिशत उपज लाभ",
+        "28 प्रतिशत उपज लाभ",
+        "72 प्रतिशत भूमि दक्षता"
+      ],
+      "a": 2,
+      "ee": "LER = (Yab/Yaa) + (Yba/Ybb). An LER of 1.28 means sole cropping would require 28% more land area to produce the same combined yield as intercropping.",
+      "eh": "LER = 1.28 का अर्थ है कि अंतःफसली से प्राप्त उपज लेने के लिए एकल खेती में 28% अधिक भूमि की आवश्यकता होती।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "A cropping system where the second crop is sown into the standing first crop just before its harvest (e.g., lathyrus in standing rice) is termed:",
+      "qh": "ऐसी फसल प्रणाली जिसमें दूसरी फसल की बुवाई पहली खड़ी फसल की कटाई से ठीक पहले की जाती है (जैसे धान में खेसारी), क्या कहलाती है?",
+      "oe": [
+        "Strip intercropping",
+        "Alley cropping",
+        "Ratoon cropping",
+        "Relay cropping"
+      ],
+      "oh": [
+        "पट्टी अंतःफसल",
+        "एली क्रॉपिंग",
+        "पेड़ी फसल प्रणाली",
+        "रिले क्रॉपिंग"
+      ],
+      "a": 3,
+      "ee": "Relay (paira/utera) cropping overlaps the life cycles of two crops by sowing the succeeding crop before harvesting the standing crop to utilize residual moisture.",
+      "eh": "रिले क्रॉपिंग (पैरा/उतेरा) में खड़ी फसल की कटाई से पूर्व अगली फसल बोकर अवशिष्ट नमी का उपयोग किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In dryland agriculture classification, regions receiving annual rainfall between 750 mm and 1150 mm with a growing period of 75–120 days are categorized under:",
+      "qh": "शुष्क भूमि कृषि वर्गीकरण में 750 मिमी से 1150 मिमी वार्षिक वर्षा और 75–120 दिन की वृद्धि अवधि वाले क्षेत्र किस श्रेणी में आते हैं?",
+      "oe": [
+        "Dryland farming",
+        "Dry farming",
+        "Rainfed farming",
+        "Arid farming"
+      ],
+      "oh": [
+        "शुष्कभूमि खेती",
+        "शुष्क खेती",
+        "वर्षाधीन खेती",
+        "मरुस्थलीय खेती"
+      ],
+      "a": 0,
+      "ee": "Dry farming: <750 mm rainfall; Dryland farming: 750–1150 mm rainfall (moisture conservation + drainage); Rainfed farming: >1150 mm rainfall.",
+      "eh": "शुष्क खेती <750 मिमी, शुष्कभूमि खेती 750–1150 मिमी और वर्षाधीन खेती >1150 मिमी वार्षिक वर्षा वाले क्षेत्रों में आती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which antitranspirant acts as a stomata-closing metabolic chemical by inhibiting guard cell turgor rather than forming a physical wax film?",
+      "qh": "कौन सा वाष्पोत्सर्जन-रोधी (Antitranspirant) भौतिक मोम परत बनाने के बजाय रंध्र बंद करने वाले चयापचय रसायन के रूप में कार्य करता है?",
+      "oe": [
+        "Kaolin clay",
+        "Phenyl mercuric acetate",
+        "Mobil leaf wax",
+        "Silicone emulsion"
+      ],
+      "oh": [
+        "काओलिन क्ले",
+        "फेनिल मर्क्यूरिक एसीटेट",
+        "मोबिल लीफ वैक्स",
+        "सिलिकॉन इमल्शन"
+      ],
+      "a": 1,
+      "ee": "Phenyl Mercuric Acetate (PMA), ABA, and Atrazine act as stomatal-closing antitranspirants; Kaolin is a reflectant; silicone/wax are film-forming.",
+      "eh": "फेनिल मर्क्यूरिक एसीटेट (PMA) रंध्र-बंद करने वाला वाष्पोत्सर्जन-रोधी है, जबकि काओलिन परावर्तक और मोम परत-निर्माता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Under the IW/CPE ratio approach to irrigation scheduling, if 60 mm irrigation depth is applied whenever cumulative pan evaporation reaches 75 mm, the IW/CPE ratio is:",
+      "qh": "सिंचाई निर्धारण के IW/CPE अनुपात दृष्टिकोण में यदि 75 मिमी संचयी पैन वाष्पीकरण पर 60 मिमी सिंचाई दी जाती है, तो IW/CPE अनुपात क्या होगा?",
+      "oe": [
+        "0.60",
+        "0.75",
+        "0.80",
+        "1.25"
+      ],
+      "oh": [
+        "0.60",
+        "0.75",
+        "0.80",
+        "1.25"
+      ],
+      "a": 2,
+      "ee": "IW/CPE = Irrigation Water depth (60 mm) / Cumulative Pan Evaporation (75 mm) = 0.80, which is a common scheduling ratio for wheat.",
+      "eh": "IW/CPE = 60 / 75 = 0.80; गेहूँ जैसी फसलों में 0.80–0.90 अनुपात पर सिंचाई अनुशंसित की जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which irrigation method achieves the highest water application efficiency (90–95%) by delivering water directly to the active root zone at low pressure?",
+      "qh": "कौन सी सिंचाई विधि कम दबाव पर सीधे सक्रिय जड़ क्षेत्र में जल पहुँचाकर सर्वाधिक जल उपयोग दक्षता (90–95%) प्राप्त करती है?",
+      "oe": [
+        "Furrow irrigation",
+        "Check basin method",
+        "Sprinkler irrigation",
+        "Drip irrigation"
+      ],
+      "oh": [
+        "कूड़ सिंचाई विधि",
+        "चेक बेसिन विधि",
+        "फव्वारा सिंचाई विधि",
+        "टपक सिंचाई विधि"
+      ],
+      "a": 3,
+      "ee": "Drip (trickle) irrigation delivers water drop-by-drop at 1–2 kg/cm² pressure directly near roots, achieving 90–95% application efficiency and 40–60% water saving.",
+      "eh": "टपक (ड्रिप) सिंचाई सीधे जड़ क्षेत्र में कम दबाव पर जल देती है, जिससे 90–95% तक सिंचाई दक्षता मिलती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "A tensiometer installed in a sandy loam field becomes unreliable and experiences air-column breakage when soil matric suction exceeds approximately:",
+      "qh": "बलुई दोमट खेत में लगा टेंसियोमीटर लगभग कितने मृदा मैट्रिक चूषण से अधिक होने पर वायु-स्तंभ टूटने के कारण अविश्वसनीय हो जाता है?",
+      "oe": [
+        "0.85 bar",
+        "0.33 bar",
+        "2.50 bar",
+        "15.0 bar"
+      ],
+      "oh": [
+        "0.85 बार",
+        "0.33 बार",
+        "2.50 बार",
+        "15.0 बार"
+      ],
+      "a": 0,
+      "ee": "Tensiometers accurately measure soil moisture tension only up to 0.80–0.85 bar (85 kPa); beyond this, air enters the porous ceramic cup and breaks the water column.",
+      "eh": "टेंसियोमीटर केवल 0.85 बार तक ही मृदा नमी तनाव माप सकता है; इससे अधिक तनाव पर जल स्तंभ टूट जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "If a farmer has a farm of 4 ha and cultivates 4 ha in Kharif, 3 ha in Rabi, and 1 ha in Zaid, the Cropping Intensity (CI) of the farm is:",
+      "qh": "यदि किसी किसान के पास 4 हेक्टेयर भूमि है और वह खरीफ में 4 हेक्टेयर, रबी में 3 हेक्टेयर और जायद में 1 हेक्टेयर में खेती करता है, तो फसल सघनता क्या होगी?",
+      "oe": [
+        "150 percent",
+        "200 percent",
+        "175 percent",
+        "225 percent"
+      ],
+      "oh": [
+        "150 प्रतिशत",
+        "200 प्रतिशत",
+        "175 प्रतिशत",
+        "225 प्रतिशत"
+      ],
+      "a": 1,
+      "ee": "Cropping Intensity = (Gross Cropped Area / Net Sown Area) × 100 = ((4 + 3 + 1) / 4) × 100 = 200%.",
+      "eh": "फसल सघनता = (सकल बोया गया क्षेत्र / शुद्ध बोया गया क्षेत्र) × 100 = (8 / 4) × 100 = 200%।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the biological control of Parthenium hysterophorus (Congress grass) in India, which introduced Mexican beetle specifically defoliates the weed?",
+      "qh": "भारत में पार्थेनियम हिस्टेरोफोरस (गाजर घास) के जैविक नियंत्रण में कौन सा मैक्सिकन भृंग विशेष रूप से इस खरपतवार की पत्तियाँ खाता है?",
+      "oe": [
+        "Neochetina bruchi",
+        "Cyrtobagous salviniae",
+        "Zygogramma bicolorata",
+        "Dactylopius tomentosus"
+      ],
+      "oh": [
+        "नियोचेटिना ब्रूची",
+        "सिरटोबैगस साल्विनिया",
+        "जाइगोग्रामा बाइकोलोराटा",
+        "डैक्टाइलोपियस टोमेंटोसस"
+      ],
+      "a": 2,
+      "ee": "Zygogramma bicolorata controls Parthenium; Neochetina spp. control water hyacinth; Cyrtobagous controls Salvinia; Dactylopius controls prickly pear (Opuntia).",
+      "eh": "जाइगोग्रामा बाइकोलोराटा गाजर घास को नियंत्रित करता है; नियोचेटिना जलकुंभी और सिरटोबैगस साल्विनिया के लिए प्रयुक्त होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which parasitic weed is classified as a total root parasite (holoparasite) that severely damages solanaceous crops like tobacco, brinjal, and mustard?",
+      "qh": "कौन सा परजीवी खरपतवार पूर्ण जड़ परजीवी (Total root parasite) है जो तंबाकू, बैंगन और सरसों जैसी फसलों को गंभीर क्षति पहुँचाता है?",
+      "oe": [
+        "Cuscuta reflexa",
+        "Loranthus longiflorus",
+        "Striga asiatica",
+        "Orobanche cernua"
+      ],
+      "oh": [
+        "कस्कुटा रिफ्लेक्सा",
+        "लोरैंथस लॉन्गीफ्लोरस",
+        "स्ट्राइगा एशियाटिका",
+        "ओरोबैंकी सेर्नुआ"
+      ],
+      "a": 3,
+      "ee": "CL-OS mnemonic: Cuscuta = Total stem, Loranthus = Partial stem, Orobanche = Total root, Striga = Partial root parasite.",
+      "eh": "ओरोबैंकी पूर्ण जड़ परजीवी है; कस्कुटा पूर्ण तना, लोरैंथस आंशिक तना और स्ट्राइगा आंशिक जड़ परजीवी है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which pre-emergence dinitroaniline herbicide is most widely recommended for broad-spectrum weed control in pulses, soybean, and cotton without crop injury?",
+      "qh": "दलहन, सोयाबीन और कपास में फसल को क्षति पहुँचाए बिना व्यापक खरपतवार नियंत्रण के लिए कौन सा अंकुरण-पूर्व डाइनाइट्रोएनिलिन शाकनाशी सर्वाधिक अनुशंसित है?",
+      "oe": [
+        "Pendimethalin",
+        "Sulfosulfuron",
+        "Clodinafop",
+        "Metsulfuron"
+      ],
+      "oh": [
+        "पेंडीमेथालिन",
+        "सल्फोसल्फ्यूरॉन",
+        "क्लोडिनोफॉप",
+        "मेटसल्फ्यूरॉन"
+      ],
+      "a": 0,
+      "ee": "Pendimethalin (1.0 kg a.i./ha PE) inhibits microtubule assembly (root growth) and is safe across pulses, oilseeds, cotton, and vegetables.",
+      "eh": "पेंडीमेथालिन एक अंकुरण-पूर्व डाइनाइट्रोएनिलिन शाकनाशी है जो दलहन, तिलहन और कपास में सुरक्षित व्यापक नियंत्रण देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Resistance of Phalaris minor (little seed canary grass) to Isoproturon in North-West Indian wheat fields was first conclusively reported in the early 1990s due to:",
+      "qh": "उत्तर-पश्चिम भारत के गेहूँ खेतों में 1990 के दशक में फैलेरिस माइनर में आइसोप्रोट्यूरॉन के प्रति प्रतिरोधकता किस कारण उत्पन्न हुई?",
+      "oe": [
+        "Reduced root uptake",
+        "Enhanced herbicide metabolism",
+        "Altered waxy cuticle",
+        "Seed coat dormancy"
+      ],
+      "oh": [
+        "कम जड़ अवशोषण दर",
+        "बढ़ी शाकनाशी चयापचय गति",
+        "बदली हुई मोमी परत",
+        "बीजावरण सुषुप्तावस्था"
+      ],
+      "a": 1,
+      "ee": "Phalaris minor evolved metabolic resistance to isoproturon via enhanced cytochrome P450 monooxygenase detoxification after continuous rice-wheat monocropping.",
+      "eh": "धान-गेहूँ फसल चक्र में आइसोप्रोट्यूरॉन के निरंतर प्रयोग से फैलेरिस माइनर में साइटोक्रोम P450 द्वारा त्वरित विघटन (चयापचय प्रतिरोधकता) विकसित हो गई।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The biochemical mode of action of Glyphosate, a non-selective systemic post-emergence herbicide, involves competitive inhibition of which enzyme?",
+      "qh": "गैर-चयनात्मक दैहिक अंकुरण-पश्चात शाकनाशी ग्लाइफोसेट की जैव-रासायनिक क्रियाविधि किस एंजाइम के प्रतिस्पर्धी अवरोधन पर आधारित है?",
+      "oe": [
+        "ALS enzyme",
+        "ACCase enzyme",
+        "EPSPS enzyme",
+        "HPPD enzyme"
+      ],
+      "oh": [
+        "ALS एंजाइम",
+        "ACCase एंजाइम",
+        "EPSPS एंजाइम",
+        "HPPD एंजाइम"
+      ],
+      "a": 2,
+      "ee": "Glyphosate inhibits 5-enolpyruvylshikimate-3-phosphate synthase (EPSPS) in the shikimate pathway, blocking aromatic amino acid (Phe, Tyr, Trp) synthesis.",
+      "eh": "ग्लाइफोसेट शिकिमेट पथ में EPSPS एंजाइम को अवरुद्ध कर एरोमैटिक अमीनो अम्लों के संश्लेषण को रोक देता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which herbicide formulation requires thorough soil incorporation immediately after spraying (Pre-Plant Incorporation) due to its high photodecomposition and volatility?",
+      "qh": "कौन सा शाकनाशी उच्च प्रकाश-अपघटन और वाष्पशीलता के कारण छिड़काव के तुरंत बाद मृदा में मिलाने (बुवाई-पूर्व निगमन) की माँग करता है?",
+      "oe": [
+        "Paraquat",
+        "Atrazine",
+        "2,4-D ester",
+        "Fluchloralin"
+      ],
+      "oh": [
+        "पैराक्वाट",
+        "एट्राज़ीन",
+        "2,4-D एस्टर",
+        "फ्लूक्लोरालिन"
+      ],
+      "a": 3,
+      "ee": "Fluchloralin (Basalin) and Trifluralin are volatile dinitroanilines susceptible to photodegradation, so they must be incorporated into topsoil before sowing (PPI).",
+      "eh": "फ्लूक्लोरालिन वाष्पशील व प्रकाश-संवेदनशील है, इसलिए इसे बुवाई से पूर्व (PPI) मृदा में मिलाना आवश्यक होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In calculating herbicide requirement, how much commercial Atrazine 50% WP is needed to treat 2 hectares at a recommended rate of 1.0 kg a.i./ha?",
+      "qh": "1.0 किग्रा सक्रिय तत्व/हेक्टेयर की अनुशंसित दर से 2 हेक्टेयर क्षेत्र के उपचार हेतु एट्राज़ीन 50% WP की कितनी व्यावसायिक मात्रा आवश्यक होगी?",
+      "oe": [
+        "4.0 kg",
+        "2.0 kg",
+        "1.0 kg",
+        "5.0 kg"
+      ],
+      "oh": [
+        "4.0 किग्रा",
+        "2.0 किग्रा",
+        "1.0 किग्रा",
+        "5.0 किग्रा"
+      ],
+      "a": 0,
+      "ee": "Commercial product = (Rate × Area × 100) / % a.i. = (1.0 × 2 × 100) / 50 = 4.0 kg of Atrazine 50% WP.",
+      "eh": "व्यावसायिक मात्रा = (1.0 × 2 × 100) / 50 = 4.0 किग्रा एट्राज़ीन 50% WP।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which type of drainage system is most effective for lowering a high water table and reclaiming waterlogged saline-alkali soils with deep impermeable layers?",
+      "qh": "उच्च भूजल स्तर को नीचे लाने और गहरी अपारगम्य परत वाली जलभरावग्रस्त लवणीय-क्षारीय मृदाओं के सुधार हेतु कौन सी जल निकास प्रणाली सर्वाधिक प्रभावी है?",
+      "oe": [
+        "Surface bedding",
+        "Subsurface tile",
+        "Random ditch",
+        "Ridge and furrow"
+      ],
+      "oh": [
+        "सतही क्यारी प्रणाली",
+        "उप-सतह टाइल प्रणाली",
+        "यादृच्छिक खाई प्रणाली",
+        "मेड़ एवं कूड़ प्रणाली"
+      ],
+      "a": 1,
+      "ee": "Subsurface tile (perforated pipe) drainage removes excess gravitational water from the root zone, lowers the water table, and enables salt leaching.",
+      "eh": "उप-सतह टाइल जल निकास जड़ क्षेत्र से अतिरिक्त गुरुत्वीय जल निकालकर जल स्तर घटाता है और लवण निक्षालन संभव बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In irrigation water quality assessment, water having a Residual Sodium Carbonate (RSC) value greater than 2.5 meq/L is classified as:",
+      "qh": "सिंचाई जल गुणवत्ता मूल्यांकन में 2.5 meq/L से अधिक अवशिष्ट सोडियम कार्बोनेट (RSC) मान वाले जल को किस श्रेणी में रखा जाता है?",
+      "oe": [
+        "Completely safe",
+        "Marginally suitable",
+        "Unsuitable for irrigation",
+        "Suitable for sandy soil"
+      ],
+      "oh": [
+        "पूर्णतः सुरक्षित",
+        "सीमांत रूप से उपयुक्त",
+        "सिंचाई हेतु अनुपयुक्त",
+        "बलुई मृदा हेतु उपयुक्त"
+      ],
+      "a": 2,
+      "ee": "RSC classification (Eaton): <1.25 meq/L = Safe; 1.25–2.5 meq/L = Marginal; >2.5 meq/L = Unsuitable due to high sodicity hazard.",
+      "eh": "ईटन वर्गीकरण के अनुसार RSC <1.25 सुरक्षित, 1.25–2.5 सीमांत तथा >2.5 meq/L सिंचाई हेतु अनुपयुक्त माना जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which soil and water conservation structure is specifically recommended on dryland agricultural slopes ranging between 2% and 6% in medium-to-deep black soils (Vertisols)?",
+      "qh": "मध्यम से गहरी काली मृदाओं (वर्टिसोल) में 2% से 6% ढलान वाली शुष्कभूमि पर कौन सी मृदा एवं जल संरक्षण संरचना विशेष रूप से अनुशंसित है?",
+      "oe": [
+        "Contour bunding",
+        "Zingg terracing",
+        "Bench terracing",
+        "Graded bunding"
+      ],
+      "oh": [
+        "समोच्च मेड़बंदी",
+        "जिंग सीढ़ीदार खेती",
+        "बेंच सीढ़ीदार खेती",
+        "श्रेणीबद्ध मेड़बंदी"
+      ],
+      "a": 3,
+      "ee": "Graded bunds (0.2–0.4% channel grade) safely dispose of excess runoff in high-rainfall or poorly permeable Vertisols where contour bunds cause waterlogging.",
+      "eh": "गहरी काली मृदाओं (कम पारगम्यता) में जलभराव रोकने हेतु समोच्च मेड़ के बजाय श्रेणीबद्ध मेड़बंदी (Graded bunding) अनुशंसित की जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The broad bed and furrow (BBF) system developed by ICRISAT is primarily designed to manage moisture and drainage in which soil-crop environment?",
+      "qh": "ICRISAT द्वारा विकसित चौड़ी क्यारी एवं कूड़ (BBF) प्रणाली मुख्यतः किस मृदा-फसल परिवेश में नमी और जल निकास प्रबंधन हेतु बनाई गई है?",
+      "oe": [
+        "Deep Vertisols",
+        "Desert Aridisols",
+        "Acidic Histosols",
+        "Alluvial Entisols"
+      ],
+      "oh": [
+        "गहरी काली मृदा",
+        "मरुस्थलीय मृदा",
+        "अम्लीय जैविक मृदा",
+        "जलोढ़ मृदा"
+      ],
+      "a": 0,
+      "ee": "ICRISAT's BBF system (100–120 cm beds + 30–50 cm furrows) improves drainage, aeration, and in-situ moisture conservation in deep black clay soils (Vertisols).",
+      "eh": "ICRISAT की BBF प्रणाली गहरी काली चिकनी मृदाओं (वर्टिसोल) में जल निकास, वातन और स्व-स्थाने नमी संरक्षण हेतु विकसित की गई है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In weather forecasting for contingency crop planning, a 'Medium-Range Weather Forecast' issued by IMD/NCMRWF covers a validity period of:",
+      "qh": "आकस्मिक फसल योजना हेतु IMD/NCMRWF द्वारा जारी 'मध्यम-अवधि मौसम पूर्वानुमान' की वैधता अवधि कितनी होती है?",
+      "oe": [
+        "1 to 2 days",
+        "3 to 10 days",
+        "15 to 30 days",
+        "1 to 3 months"
+      ],
+      "oh": [
+        "1 से 2 दिन",
+        "3 से 10 दिन",
+        "15 से 30 दिन",
+        "1 से 3 माह"
+      ],
+      "a": 1,
+      "ee": "Weather forecast ranges: Short-range (<3 days / up to 72 hrs), Medium-range (3–10 days — most useful for agricultural operations), Long-range (>10 days/seasonal).",
+      "eh": "मध्यम-अवधि मौसम पूर्वानुमान 3 से 10 दिनों के लिए होता है और कृषि कार्यों की योजना के लिए सर्वाधिक उपयोगी है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "An index that measures the economic competitiveness of two intercrops by comparing their relative yield totals and sowing proportions is called:",
+      "qh": "दो अंतःफसलों के सापेक्ष उपज योग और बुवाई अनुपात की तुलना कर उनकी प्रतिस्पर्धात्मकता मापने वाला सूचकांक क्या कहलाता है?",
+      "oe": [
+        "Aridity index",
+        "Harvest index",
+        "Aggressivity index",
+        "Leaf area index"
+      ],
+      "oh": [
+        "शुष्कता सूचकांक",
+        "कटाई सूचकांक",
+        "आक्रामकता सूचकांक",
+        "पर्ण क्षेत्र सूचकांक"
+      ],
+      "a": 2,
+      "ee": "Aggressivity (McGilchrist, 1965) measures how much the relative yield increase in component crop A exceeds that of crop B in an intercropping mixture.",
+      "eh": "आक्रामकता सूचकांक (Aggressivity) अंतःफसली में एक घटक फसल की दूसरी फसल पर प्रतिस्पर्धी श्रेष्ठता को मापता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which perennial grass-legume alley cropping system uses pruned hedgerows of a fast-growing nitrogen-fixing tree to supply green leaf mulch to arable crops?",
+      "qh": "किस एली क्रॉपिंग प्रणाली में तेज बढ़ने वाले नाइट्रोजन-स्थिरीकरण वृक्ष की कटी हुई बाड़ से फसलों को हरी पत्ती पलवार मिलती है?",
+      "oe": [
+        "Populus deltoides",
+        "Eucalyptus tereticornis",
+        "Tectona grandis",
+        "Leucaena leucocephala"
+      ],
+      "oh": [
+        "पॉपुलस डेल्टॉइड्स",
+        "यूकैलिप्टस टेरेटिकॉर्निस",
+        "टेक्टोना ग्रैंडिस",
+        "ल्यूसीना ल्यूकोसेफाला"
+      ],
+      "a": 3,
+      "ee": "Subabul (Leucaena leucocephala) and Gliricidia sepium are premier N-fixing hedgerow species in alley cropping for green leaf manuring and fodder.",
+      "eh": "सुबबूल (ल्यूसीना ल्यूकोसेफाला) एली क्रॉपिंग में नाइट्रोजन-स्थिरीकरण और हरी पत्ती पलवार हेतु सर्वोत्तम वृक्ष है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The critical period of crop-weed competition for most short-duration Kharif field crops (like maize, soybean, and mungbean) generally spans:",
+      "qh": "अधिकांश कम अवधि की खरीफ फसलों (जैसे मक्का, सोयाबीन और मूंग) के लिए फसल-खरपतवार प्रतिस्पर्धा की क्रांतिक अवधि सामान्यतः कब तक होती है?",
+      "oe": [
+        "15 to 45 DAS",
+        "0 to 10 DAS",
+        "50 to 75 DAS",
+        "75 to 100 DAS"
+      ],
+      "oh": [
+        "15 से 45 दिन",
+        "0 से 10 दिन",
+        "50 से 75 दिन",
+        "75 से 100 दिन"
+      ],
+      "a": 0,
+      "ee": "Keeping the field weed-free during the first 1/4 to 1/3 of crop duration (typically 15–45 DAS in Kharif crops) prevents >90% of potential weed-induced yield loss.",
+      "eh": "अधिकांश खरीफ फसलों में बुवाई के 15 से 45 दिन तक खरपतवार मुक्त रखना उपज हानि रोकने हेतु क्रांतिक होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which aquatic weed is known as the 'Terror of Bengal' due to its rapid vegetative proliferation and depletion of dissolved oxygen in freshwater bodies?",
+      "qh": "तीव्र वानस्पतिक प्रसार और मीठे जल स्रोतों में घुलित ऑक्सीजन कम करने के कारण किस जलीय खरपतवार को 'बंगाल का आतंक' कहा जाता है?",
+      "oe": [
+        "Hydrilla verticillata",
+        "Eichhornia crassipes",
+        "Typha angustata",
+        "Pistia stratiotes"
+      ],
+      "oh": [
+        "हाइड्रिला वर्टिसिलाटा",
+        "आइकोर्निया क्रैसिपस",
+        "टाइफा एंगस्टाटा",
+        "पिस्टिया स्ट्रैटियोट्स"
+      ],
+      "a": 1,
+      "ee": "Water hyacinth (Eichhornia crassipes) doubles its biomass in 1–2 weeks, choking waterways and causing fish mortality by depleting dissolved oxygen.",
+      "eh": "जलकुंभी (आइकोर्निया क्रैसिपस) को बंगाल का आतंक कहा जाता है क्योंकि यह जलाशयों में घुलित ऑक्सीजन घटा देती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Parshall flume measurement of open-channel irrigation water, discharge rate (Q) is directly calculated by measuring:",
+      "qh": "खुली नाली के सिंचाई जल को पार्शाल फ्लूम (Parshall flume) द्वारा मापने में निस्सरण दर (Q) की गणना सीधे किसके मापन से की जाती है?",
+      "oe": [
+        "Water temperature",
+        "Channel bed slope",
+        "Upstream water head",
+        "Flowing silt load"
+      ],
+      "oh": [
+        "जल का तापमान",
+        "नाली तल ढलान",
+        "ऊपरी जल शीर्ष",
+        "प्रवाहित गाद भार"
+      ],
+      "a": 2,
+      "ee": "Under free-flow conditions, Parshall flume discharge Q depends solely on the single upstream head (Ha) measured in the converging section.",
+      "eh": "मुक्त-प्रवाह स्थिति में पार्शाल फ्लूम में निस्सरण दर केवल अभिसारी खंड के ऊपरी जल शीर्ष (Ha) से ज्ञात की जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "When water is applied to a field in excess of field capacity, the fraction of water that drains downward under gravity within 24–72 hours is termed:",
+      "qh": "जब खेत में क्षेत्र धारिता से अधिक जल दिया जाता है, तो 24–72 घंटों के भीतर गुरुत्वाकर्षण से नीचे बहने वाला जल अंश क्या कहलाता है?",
+      "oe": [
+        "Capillary water",
+        "Bound crystal water",
+        "Hygroscopic water",
+        "Gravitational water"
+      ],
+      "oh": [
+        "केशिकीय जल",
+        "बद्ध क्रिस्टल जल",
+        "आर्द्रताग्राही जल",
+        "गुरुत्वीय जल"
+      ],
+      "a": 3,
+      "ee": "Gravitational water is held at tensions < 1/3 bar (0 to -0.33 bar) in macropores and drains rapidly under gravity; capillary water (-0.33 to -31 bar) is plant-available.",
+      "eh": "गुरुत्वीय जल 0.33 बार से कम तनाव पर वृहद रंध्रों में होता है और 24–72 घंटे में नीचे रिस जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which term describes the total amount of water needed by a crop for transpiration, soil evaporation, and metabolic tissue building, excluding conveyance losses?",
+      "qh": "वह शब्द कौन सा है जो संवहन हानि को छोड़कर वाष्पोत्सर्जन, मृदा वाष्पीकरण और चयापचय हेतु फसल की कुल जल आवश्यकता को दर्शाता है?",
+      "oe": [
+        "Consumptive use",
+        "Irrigation requirement",
+        "Net duty of water",
+        "Base period depth"
+      ],
+      "oh": [
+        "उपभोग्य जल उपयोग",
+        "सिंचाई आवश्यकता",
+        "जल का शुद्ध ड्यूटी",
+        "आधार अवधि गहराई"
+      ],
+      "a": 0,
+      "ee": "Consumptive Use (CU) = Evapotranspiration (ET) + Water used in metabolic activities (<1% of ET). Irrigation Requirement = WR − (ER + S).",
+      "eh": "उपभोग्य जल उपयोग (CU) = वाष्पन-वाष्पोत्सर्जन (ET) + चयापचय जल; इसमें नाली संवहन हानि शामिल नहीं होती।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Zero Tillage wheat sowing after rice harvest in Punjab and Haryana, which specialized machine cuts through loose paddy straw without clogging?",
+      "qh": "पंजाब और हरियाणा में धान कटाई के बाद शून्य भूपरिष्करण गेहूँ बुवाई हेतु कौन सी मशीन बिना अवरोध के धान के पुआल को काटकर बुवाई करती है?",
+      "oe": [
+        "Cultipacker",
+        "Happy Seeder",
+        "Subsoiler",
+        "Disc plough"
+      ],
+      "oh": [
+        "कल्टीपैकर",
+        "हैप्पी सीडर",
+        "सबसॉइलर",
+        "डिस्क हल"
+      ],
+      "a": 1,
+      "ee": "Happy Seeder combines a straw-management flail rotor with a zero-till drill, cutting and mulching standing/loose paddy stubble while sowing wheat directly.",
+      "eh": "हैप्पी सीडर धान की पराली को काटकर पलवार के रूप में बिछाते हुए सीधे गेहूँ की शून्य-भूपरिष्करण बुवाई करता है।"
+    }
+  ]
+}

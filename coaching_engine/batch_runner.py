@@ -38,7 +38,7 @@ def balance_answer_positions(qs):
     return balanced
 
 
-def build_and_register_day(day: int, subject: str, phase: str, packages: list):
+def build_and_register_day(day: int, subject: str, phase: str, packages: list, update_bank: bool = True):
     """
     packages: list of tuples (slug, title, note_id, qs, duration_sec, contents_summary)
     """
@@ -68,6 +68,9 @@ def build_and_register_day(day: int, subject: str, phase: str, packages: list):
             json.dump(payload, f, indent=2, ensure_ascii=False)
         generate_bilingual_cbt_html(title=title, questions=qs_bal, duration_seconds=dur, output_path=thtml)
         print(f"BUILT {slug}: {len(qs_bal)} Qs -> {os.path.getsize(thtml):,} bytes")
+
+    if not update_bank:
+        return
 
     if os.path.exists(BANK_PATH):
         with open(BANK_PATH, "r", encoding="utf-8") as f:

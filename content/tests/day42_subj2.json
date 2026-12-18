@@ -1,0 +1,641 @@
+{
+  "slug": "day42_subj2",
+  "title": "Day 42 · Subject Test 2 — Genetics & Plant Breeding Part B (Self/Cross Breeding, Heterosis, Backcross, Polyploidy & Seed Tech)",
+  "day": 42,
+  "phase": "Phase 3: Subject-Wise Tests",
+  "note_id": "N15-N18",
+  "duration_seconds": 1800,
+  "contents_summary": "Genetics & Plant Breeding Part B: Self/Cross Breeding, Heterosis, Backcross, Polyploidy & Seed Tech (30 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The Pure Line Theory, proving that selection within a genetically homozygous pure line is ineffective because observed variation is purely environmental, was established in French beans by:",
+      "qh": "शुद्ध वंशक्रम सिद्धांत (Pure Line Theory), जिसने सिद्ध किया कि शुद्ध वंशक्रम के भीतर चयन निष्प्रभावी है, राजमा (फ्रेंच बीन) में किसने प्रतिपादित किया?",
+      "oe": [
+        "W. Johannsen",
+        "H. Nilsson-Ehle",
+        "G.H. Shull",
+        "N.I. Vavilov"
+      ],
+      "oh": [
+        "डब्ल्यू. जोहान्सन",
+        "एच. नील्सन-एहले",
+        "जी.एच. शल",
+        "एन.आई. वाविलोव"
+      ],
+      "a": 0,
+      "ee": "Wilhelm Johannsen (1903) demonstrated in 'Princess' variety of Phaseolus vulgaris that variation within a pure line is non-heritable environmental variation.",
+      "eh": "विल्हेम जोहान्सन (1903) ने फ्रेंच बीन की 'प्रिंसेस' किस्म पर प्रयोग कर शुद्ध वंशक्रम सिद्धांत दिया था।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which breeding method is specifically suited to transfer a SINGLE dominant or recessive disease-resistance gene from an unadapted donor into an elite commercial variety?",
+      "qh": "किसी असमान दाता से केवल एकल रोग-प्रतिरोधी जीन को एक उत्कृष्ट व्यावसायिक किस्म में स्थानांतरित करने हेतु कौन सी प्रजनन विधि सर्वाधिक उपयुक्त है?",
+      "oe": [
+        "Bulk method",
+        "Backcross method",
+        "Mass selection",
+        "Recurrent selection"
+      ],
+      "oh": [
+        "बल्क प्रजनन विधि",
+        "प्रतीप संकरण विधि",
+        "समूह चयन विधि",
+        "आवर्ती चयन विधि"
+      ],
+      "a": 1,
+      "ee": "Backcross breeding (Harlan & Pope, 1922) recovers >98% of the recurrent parent genome after 5–6 backcrosses while retaining the single target gene from the donor.",
+      "eh": "प्रतीप संकरण (Backcross) विधि में 5–6 बार आवर्ती जनक से संकरण कर केवल एक वांछित जीन को उत्कृष्ट किस्म में डाला जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the Pedigree method of breeding self-pollinated crops, individual plant selection typically begins in which segregating generation?",
+      "qh": "स्व-परागित फसलों की वंशावली (Pedigree) प्रजनन विधि में एकल पादप चयन सामान्यतः किस पृथक्करण पीढ़ी से प्रारंभ किया जाता है?",
+      "oe": [
+        "F1 generation",
+        "F5 generation",
+        "F2 generation",
+        "F7 generation"
+      ],
+      "oh": [
+        "F1 पीढ़ी",
+        "F5 पीढ़ी",
+        "F2 पीढ़ी",
+        "F7 पीढ़ी"
+      ],
+      "a": 2,
+      "ee": "F1 plants are genetically uniform heterozygotes; maximum genetic segregation occurs in F2, where individual superior plant selection begins with pedigree records.",
+      "eh": "F1 पीढ़ी समरूप होती है; सर्वाधिक आनुवंशिक पृथक्करण F2 में होता है, जहाँ से एकल पादप चयन व वंशावली अभिलेख शुरू होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which modified breeding method rapidly advances segregating populations of self-pollinated crops to homozygosity (F5–F6) by harvesting just ONE seed per plant each generation?",
+      "qh": "स्व-परागित फसलों की कौन सी प्रजनन विधि प्रत्येक पीढ़ी में प्रति पौधा केवल एक बीज लेकर तेजी से समयुग्मजता (F5–F6) प्राप्त करती है?",
+      "oe": [
+        "Line breeding",
+        "Mass pedigree method",
+        "Shuttle breeding",
+        "Single seed descent"
+      ],
+      "oh": [
+        "वंशक्रम प्रजनन विधि",
+        "समूह वंशावली विधि",
+        "शटल प्रजनन विधि",
+        "एकल बीज अवरोहण"
+      ],
+      "a": 3,
+      "ee": "Single Seed Descent (Goulden, 1939; Brim, 1966) advances generations rapidly in greenhouses without selection until F5/F6, preserving maximum genetic variability.",
+      "eh": "एकल बीज अवरोहण (SSD) विधि में प्रति पौधा एक बीज लेकर कम समय व स्थान में F5–F6 तक समयुग्मजता प्राप्त की जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "When an F1 hybrid shows yield superiority specifically over the BEST commercial check variety currently grown by farmers, this measure is termed:",
+      "qh": "जब कोई F1 संकर वर्तमान में किसानों द्वारा उगाई जा रही सर्वोत्तम व्यावसायिक मानक किस्म से अधिक उपज देता है, तो इसे क्या कहा जाता है?",
+      "oe": [
+        "Standard heterosis",
+        "Heterobeltiosis",
+        "Mid-parent heterosis",
+        "Luxury heterosis"
+      ],
+      "oh": [
+        "मानक (आर्थिक) संकर ओज",
+        "हेटेरोबेल्टियोसिस",
+        "मध्य-जनक संकर ओज",
+        "लक्ज़री संकर ओज"
+      ],
+      "a": 0,
+      "ee": "Standard (economic/useful) heterosis compares F1 over the best commercial check variety and is the only metric that justifies commercial hybrid release.",
+      "eh": "मानक (आर्थिक) संकर ओज F1 की तुलना सर्वोत्तम व्यावसायिक मानक किस्म से करता है, जो संकर विमोचन का वास्तविक आधार है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Cytoplasmic-Genetic Male Sterility (CGMS) three-line hybrid seed production (e.g., rice, pearl millet, sorghum), the 'B-line' serves specifically as the:",
+      "qh": "कोशिकाद्रव्यी-आनुवंशिक नर बंध्यता (CGMS) की त्रि-पंक्ति संकर बीज उत्पादन प्रणाली में 'B-लाइन' का विशिष्ट कार्य क्या होता है?",
+      "oe": [
+        "Male sterile line",
+        "Maintainer line",
+        "Restorer line",
+        "Pollen tester line"
+      ],
+      "oh": [
+        "नर बंध्य पंक्ति",
+        "अनुरक्षक पंक्ति",
+        "पुनर्स्थापक पंक्ति",
+        "पराग परीक्षक पंक्ति"
+      ],
+      "a": 1,
+      "ee": "In CGMS: A-line = Male sterile (S rfrf), B-line = Maintainer (N rfrf, isogenic to A, maintains A-line), R-line = Restorer (N/S RfRf, restores fertility in F1 hybrid).",
+      "eh": "CGMS में A-लाइन नर बंध्य, B-लाइन अनुरक्षक (Maintainer) जो A-लाइन का गुणन करती है, तथा R-लाइन उर्वरता पुनर्स्थापक होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which type of self-incompatibility (SI) system, common in Brassicaceae (mustard, cabbage, radish), is controlled by the diploid genotype of the pollen-producing plant?",
+      "qh": "ब्रैसिकेसी कुल (सरसों, पत्तागोभी, मूली) में सामान्यतः पाई जाने वाली कौन सी स्व-असंगति प्रणाली पराग उत्पादक पौधे के द्विगुणित जीनप्ररूप द्वारा नियंत्रित होती है?",
+      "oe": [
+        "Gametophytic SI",
+        "Heteromorphic SI",
+        "Sporophytic SI",
+        "Cryptic SI"
+      ],
+      "oh": [
+        "युग्मकोद्भिदी SI",
+        "विषमरूपी SI",
+        "बीजाणुद्भिदी SI",
+        "गुप्त SI"
+      ],
+      "a": 2,
+      "ee": "Sporophytic SI (SSI, Hughes & Babcock 1950) is governed by the diploid sporophyte genotype (exine proteins); Gametophytic SI (GSI, East & Mangelsdorf) occurs in Solanaceae/Poaceae.",
+      "eh": "बीजाणुद्भिदी स्व-असंगति (SSI) पराग-जनक के द्विगुणित जीनप्ररूप से नियंत्रित होती है और सरसों कुल में पाई जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which crop population is developed by mixing equal quantities of seeds from several phenotypically similar lines that differ ONLY in their disease resistance genes?",
+      "qh": "समान लक्षणप्ररूप वाली अनेक पंक्तियों, जो केवल अपने रोग-प्रतिरोधी जीनों में भिन्न होती हैं, के बीजों को समान मात्रा में मिलाकर क्या बनाया जाता है?",
+      "oe": [
+        "Synthetic variety",
+        "Composite variety",
+        "Double-cross hybrid",
+        "Multiline variety"
+      ],
+      "oh": [
+        "संश्लेषित किस्म",
+        "संयुक्त (कम्पोजिट) किस्म",
+        "द्वि-संकर किस्म",
+        "मल्टीलाइन किस्म"
+      ],
+      "a": 3,
+      "ee": "Multiline varieties (Jensen 1952; Borlaug 1953, e.g., KSML-3 in wheat) mix near-isogenic lines carrying different vertical resistance genes to buffer rust epidemics.",
+      "eh": "मल्टीलाइन किस्म में समान कृषि गुणों परंतु भिन्न रोग-प्रतिरोधी जीनों वाली समजीनी पंक्तियों का मिश्रण होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "A Synthetic variety differs fundamentally from a Composite variety in cross-pollinated crops because the constituent inbreds of a synthetic variety are ALWAYS tested for:",
+      "qh": "पर-परागित फसलों में संश्लेषित (Synthetic) किस्म संयुक्त (Composite) किस्म से मूलतः भिन्न होती है क्योंकि इसके घटक अंतःप्रजात सदैव किसके लिए परीक्षित होते हैं?",
+      "oe": [
+        "General combining ability",
+        "Specific combining ability",
+        "Recessive lethal genes",
+        "Cytoplasmic sterility"
+      ],
+      "oh": [
+        "सामान्य संयोजन क्षमता (GCA)",
+        "विशिष्ट संयोजन क्षमता (SCA)",
+        "अप्रभावी घातक जीन",
+        "कोशिकाद्रव्यी बंध्यता"
+      ],
+      "a": 0,
+      "ee": "Synthetic varieties are constituted from inbreds/lines tested for high General Combining Ability (GCA) via polycross/topcross; composites are not GCA-tested.",
+      "eh": "संश्लेषित किस्म के घटक उच्च सामान्य संयोजन क्षमता (GCA) हेतु परीक्षित होते हैं, जबकि कम्पोजिट में GCA परीक्षण अनिवार्य नहीं होता।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In cross-pollinated breeding, which recurrent selection scheme improves BOTH General Combining Ability (GCA) and Specific Combining Ability (SCA) simultaneously across two populations?",
+      "qh": "पर-परागित प्रजनन में कौन सी आवर्ती चयन योजना दो समष्टियों में सामान्य संयोजन क्षमता (GCA) और विशिष्ट संयोजन क्षमता (SCA) दोनों को एक साथ सुधारती है?",
+      "oe": [
+        "Simple recurrent selection",
+        "Reciprocal recurrent selection",
+        "Half-sib family selection",
+        "Ear-to-row mass selection"
+      ],
+      "oh": [
+        "सरल आवर्ती चयन",
+        "पारस्परिक आवर्ती चयन",
+        "अर्ध-सिब परिवार चयन",
+        "ईयर-टू-रो समूह चयन"
+      ],
+      "a": 1,
+      "ee": "Reciprocal Recurrent Selection (Comstock, Robinson & Harvey, 1949) uses two populations (A & B) as mutual testers, improving both additive (GCA) and non-additive (SCA) variance.",
+      "eh": "पारस्परिक आवर्ती चयन (कॉमस्टॉक आदि, 1949) दो समष्टियों को परस्पर परीक्षक बनाकर GCA और SCA दोनों में सुधार करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The concept of 'Centres of Origin of Cultivated Plants' (initially 8 primary centres) and the 'Law of Homologous Series in Variation' were proposed by:",
+      "qh": "'कृषि पादपों के उत्पत्ति केंद्र' (प्रारंभ में 8 मुख्य केंद्र) और 'विविधता में समजात श्रेणी का नियम' किस वैज्ञानिक ने प्रतिपादित किया था?",
+      "oe": [
+        "E. Mayr",
+        "J.R. Harlan",
+        "N.I. Vavilov",
+        "G.L. Stebbins"
+      ],
+      "oh": [
+        "ई. मेयर",
+        "जे.आर. हार्लन",
+        "एन.आई. वाविलोव",
+        "जी.एल. स्टेबिंस"
+      ],
+      "a": 2,
+      "ee": "Nikolai Ivanovich Vavilov proposed 8 primary centres of origin (plus 3 sub-centres) and the Law of Homologous Series in Variation (1920).",
+      "eh": "एन.आई. वाविलोव ने कृषि पादपों के 8 उत्पत्ति केंद्र तथा विविधता में समजात श्रेणी का नियम (1920) दिया था।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "For long-term germplasm conservation (Base Collection) of orthodox crop seeds at NBPGR New Delhi, seeds are dried to 5–7% moisture and stored at:",
+      "qh": "NBPGR नई दिल्ली में ऑर्थोडॉक्स फसल बीजों के दीर्घकालिक जननद्रव्य संरक्षण (बेस कलेक्शन) हेतु बीजों को 5–7% नमी पर किस तापमान पर रखा जाता है?",
+      "oe": [
+        "+4 degrees C",
+        "-196 degrees C",
+        "-80 degrees C",
+        "-20 degrees C"
+      ],
+      "oh": [
+        "+4 डिग्री सेल्सियस",
+        "-196 डिग्री सेल्सियस",
+        "-80 डिग्री सेल्सियस",
+        "-20 डिग्री सेल्सियस"
+      ],
+      "a": 3,
+      "ee": "Orthodox seed base collections are stored at −20°C (active collections at +4°C); recalcitrant seeds/tissues use cryopreservation in liquid nitrogen (−196°C).",
+      "eh": "ऑर्थोडॉक्स बीजों का दीर्घकालिक संरक्षण (बेस कलेक्शन) −20°C पर तथा क्रायोसंरक्षण द्रव नाइट्रोजन (−196°C) में किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the Indian seed certification system, what is the official tag colour prescribed for Foundation Seed bags?",
+      "qh": "भारतीय बीज प्रमाणीकरण प्रणाली में आधार बीज (Foundation Seed) की थैलियों के लिए आधिकारिक टैग का रंग कौन सा निर्धारित है?",
+      "oe": [
+        "Pure white",
+        "Golden yellow",
+        "Azure blue",
+        "Opal green"
+      ],
+      "oh": [
+        "शुद्ध सफेद",
+        "सुनहरा पीला",
+        "अज़्योर नीला",
+        "ओपल हरा"
+      ],
+      "a": 0,
+      "ee": "Indian Seed Tag Colours: Breeder = Golden Yellow; Foundation = White; Certified = Azure Blue; Truthfully Labelled (TL) = Opal Green; Registered = Purple.",
+      "eh": "प्रजनक बीज: सुनहरा पीला; आधार बीज: सफेद; प्रमाणित बीज: अज़्योर नीला; सत्यता लेबल बीज: ओपल हरा।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which seed generation is produced directly under the supervision of the originating plant breeder or sponsoring ICAR/SAU institute and is NOT inspected by the State Seed Certification Agency?",
+      "qh": "कौन सी बीज श्रेणी सीधे मूल पादप प्रजनक या संस्थान की देखरेख में उत्पादित होती है और राज्य बीज प्रमाणीकरण एजेंसी के निरीक्षण के दायरे में नहीं आती?",
+      "oe": [
+        "Foundation seed",
+        "Breeder seed",
+        "Certified seed",
+        "Registered seed"
+      ],
+      "oh": [
+        "आधार बीज",
+        "प्रजनक बीज",
+        "प्रमाणित बीज",
+        "पंजीकृत बीज"
+      ],
+      "a": 1,
+      "ee": "Breeder seed is monitored by a joint inspection team (breeder, NSC, SSCA) rather than certified by SSCA, carrying a golden yellow tag signed by the breeder.",
+      "eh": "प्रजनक बीज (Breeder seed) का प्रमाणीकरण SSCA नहीं करता, बल्कि प्रजनक की सीधी निगरानी में उत्पादित कर सुनहरा पीला टैग लगाया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In seed viability testing, the quick biochemical Tetrazolium (TZ) test stains living metabolically active embryo tissues bright red due to reduction of colorless TZ salt to:",
+      "qh": "बीज जीवनक्षमता के तीव्र जैव-रासायनिक टेट्राजोलियम (TZ) परीक्षण में जीवित भ्रूण ऊतक किस यौगिक के बनने से चमकीले लाल रंग के हो जाते हैं?",
+      "oe": [
+        "Lycopene",
+        "Anthocyanin",
+        "Formazan",
+        "Safranin"
+      ],
+      "oh": [
+        "लाइकोपीन",
+        "एंथोसायनिन",
+        "फॉर्मेज़न",
+        "सैफ्रानिन"
+      ],
+      "a": 2,
+      "ee": "Dehydrogenase enzymes in living respiring cells reduce colourless 2,3,5-triphenyl tetrazolium chloride into insoluble red triphenyl formazan.",
+      "eh": "जीवित कोशिकाओं में डिहाइड्रोजनेज एंजाइम रंगहीन टेट्राजोलियम लवण को अघुलनशील लाल 'फॉर्मेज़न' में अपचयित कर देते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "What is the minimum isolation distance required for Certified Seed production of self-pollinated wheat, rice, and groundnut as per Indian Minimum Seed Certification Standards?",
+      "qh": "भारतीय न्यूनतम बीज प्रमाणीकरण मानकों (IMSCS) के अनुसार स्व-परागित गेहूँ, धान और मूंगफली के प्रमाणित बीज उत्पादन हेतु न्यूनतम पृथक्करण दूरी कितनी है?",
+      "oe": [
+        "400 metres",
+        "50 metres",
+        "200 metres",
+        "3 metres"
+      ],
+      "oh": [
+        "400 मीटर",
+        "50 मीटर",
+        "200 मीटर",
+        "3 मीटर"
+      ],
+      "a": 3,
+      "ee": "Strict self-pollinators like wheat, rice, barley, oats, soybean, and groundnut require only 3 m isolation distance for both Foundation and Certified seed.",
+      "eh": "गेहूँ, धान, जौ, सोयाबीन और मूंगफली जैसी स्व-परागित फसलों में आधार व प्रमाणित दोनों बीज हेतु न्यूनतम पृथक्करण दूरी 3 मीटर है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In cross-pollinated maize hybrid seed production, the minimum isolation distance required for Certified Seed production is:",
+      "qh": "पर-परागित संकर मक्का के प्रमाणित बीज (Certified Seed) उत्पादन हेतु न्यूनतम पृथक्करण दूरी कितनी निर्धारित है?",
+      "oe": [
+        "200 metres",
+        "50 metres",
+        "3 metres",
+        "1000 metres"
+      ],
+      "oh": [
+        "200 मीटर",
+        "50 मीटर",
+        "3 मीटर",
+        "1000 मीटर"
+      ],
+      "a": 0,
+      "ee": "For hybrid maize, IMSCS mandates 400 m isolation for Foundation seed and 200 m isolation for Certified seed (can be reduced with border rows).",
+      "eh": "संकर मक्का में आधार बीज हेतु 400 मीटर तथा प्रमाणित बीज हेतु 200 मीटर न्यूनतम पृथक्करण दूरी अनिवार्य है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "If a seed lot exhibits 96% physical purity and 85% germination percentage, what is its Real Value (RV) of seed?",
+      "qh": "यदि किसी बीज लॉट की भौतिक शुद्धता 96% और अंकुरण क्षमता 85% है, तो उस बीज का वास्तविक मान (Real Value) कितना होगा?",
+      "oe": [
+        "76.4 percent",
+        "81.6 percent",
+        "88.5 percent",
+        "90.5 percent"
+      ],
+      "oh": [
+        "76.4 प्रतिशत",
+        "81.6 प्रतिशत",
+        "88.5 प्रतिशत",
+        "90.5 प्रतिशत"
+      ],
+      "a": 1,
+      "ee": "Real Value (Pure Live Seed %) = (Purity % × Germination %) / 100 = (96 × 85) / 100 = 81.6%. Minimum acceptable RV is typically >=75%.",
+      "eh": "बीज का वास्तविक मान = (शुद्धता % × अंकुरण %) / 100 = (96 × 85) / 100 = 81.6%।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which test is specifically mandated in seed certification to verify genetic purity (trueness-to-type) of hybrids and foundation seeds by growing plants in the field?",
+      "qh": "संकर और आधार बीजों की आनुवंशिक शुद्धता (Trueness-to-type) की पुष्टि हेतु खेत में पौधे उगाकर किया जाने वाला कौन सा परीक्षण अनिवार्य है?",
+      "oe": [
+        "Blotter health test",
+        "Cold vigour test",
+        "Grow-out test",
+        "Accelerated ageing"
+      ],
+      "oh": [
+        "ब्लॉटर स्वास्थ्य परीक्षण",
+        "शीत ओज परीक्षण",
+        "ग्रो-आउट परीक्षण",
+        "त्वरित जीर्णन परीक्षण"
+      ],
+      "a": 2,
+      "ee": "Grow-Out Test (GOT) evaluates morphological traits of grown-out plants against authentic reference controls to verify genetic purity (e.g., 95% for hybrids).",
+      "eh": "ग्रो-आउट परीक्षण (GOT) में नमूना बीजों को खेत में उगाकर मानक किस्म से तुलना कर आनुवंशिक शुद्धता की पुष्टि की जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the Protection of Plant Varieties and Farmers' Rights (PPV&FR) Act, 2001, a new plant variety must pass which mandatory registration criteria?",
+      "qh": "पादप किस्म और कृषक अधिकार संरक्षण (PPV&FR) अधिनियम, 2001 के तहत एक नई पादप किस्म को पंजीकरण हेतु किस अनिवार्य मानदंड को पूरा करना होता है?",
+      "oe": [
+        "UPOV criteria",
+        "OECD criteria",
+        "ISTA criteria",
+        "NDUS criteria"
+      ],
+      "oh": [
+        "UPOV मानदंड",
+        "OECD मानदंड",
+        "ISTA मानदंड",
+        "NDUS मानदंड"
+      ],
+      "a": 3,
+      "ee": "A new variety must satisfy Novelty, Distinctness, Uniformity, and Stability (NDUS); extant/farmers' varieties require DUS without novelty.",
+      "eh": "नई किस्म के पंजीकरण हेतु नवीनता, विशिष्टता, एकरूपता और स्थिरता (NDUS) मानदंड पूरा करना अनिवार्य है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which plant tissue culture technique is utilized to obtain completely virus-free planting material from virus-infected sugarcane, potato, or banana mother plants?",
+      "qh": "विषाणु-संक्रमित गन्ना, आलू या केला के मातृ पौधों से पूर्णतः विषाणु-मुक्त रोपण सामग्री प्राप्त करने हेतु किस ऊतक संवर्धन तकनीक का उपयोग होता है?",
+      "oe": [
+        "Meristem tip culture",
+        "Anther pollen culture",
+        "Protoplast fusion",
+        "Embryo rescue culture"
+      ],
+      "oh": [
+        "शीर्ष विभज्योतक संवर्धन",
+        "परागकोष संवर्धन",
+        "प्रोटोप्लास्ट संलयन",
+        "भ्रूण बचाव संवर्धन"
+      ],
+      "a": 0,
+      "ee": "Apical meristem dome (0.1–0.5 mm) lacks vascular connections and divides faster than virus translocation, yielding virus-free plants.",
+      "eh": "शीर्ष विभज्योतक (Meristem tip) में संवहन ऊतक न होने व तीव्र कोशिका विभाजन के कारण यह विषाणु-मुक्त होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Haploid plants (n) useful for producing instant 100% homozygous doubled-haploid (DH) lines in a single generation were first generated via anther culture in Datura by:",
+      "qh": "एक ही पीढ़ी में 100% समयुग्मज द्विगुणित-अगुणित (DH) वंशक्रम बनाने हेतु धतूरा में परागकोष संवर्धन से अगुणित पौधे सर्वप्रथम किसने बनाए थे?",
+      "oe": [
+        "Skoog and Miller",
+        "Guha and Maheshwari",
+        "Murashige and Skoog",
+        "Haberlandt and White"
+      ],
+      "oh": [
+        "स्कूग एवं मिलर",
+        "गुहा एवं माहेश्वरी",
+        "मुराशिगे एवं स्कूग",
+        "हैबरलैंड्ट एवं व्हाइट"
+      ],
+      "a": 1,
+      "ee": "Sipra Guha and Satish Chandra Maheshwari (1964, University of Delhi) first produced haploid embryos from anther culture of Datura innoxia.",
+      "eh": "शिप्रा गुहा और सतीश चंद्र माहेश्वरी (1964, दिल्ली विश्वविद्यालय) ने धतूरा में परागकोष संवर्धन से प्रथम अगुणित पौधे विकसित किए थे।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In wide hybridization (interspecific or intergeneric crosses), when the hybrid embryo aborts early due to endosperm failure, breeders save it using:",
+      "qh": "दूरस्थ संकरण (अंतरजातीय/अंतरवंशीय) में जब भ्रूणपोष विफलता से संकर भ्रूण शीघ्र नष्ट होने लगता है, तो प्रजनक इसे किस तकनीक से बचाते हैं?",
+      "oe": [
+        "Callus induction",
+        "Somatic fusion",
+        "Embryo rescue",
+        "Micro-grafting"
+      ],
+      "oh": [
+        "कैलस प्रेरण",
+        "कायिक संलयन",
+        "भ्रूण बचाव तकनीक",
+        "सूक्ष्म ग्राफ्टिंग"
+      ],
+      "a": 2,
+      "ee": "Embryo rescue excises the immature hybrid embryo before endosperm degeneration and cultures it on artificial nutrient medium (used in Triticale, interspecific cotton).",
+      "eh": "भ्रूण बचाव (Embryo rescue) में अविकसित संकर भ्रूण को निकालकर कृत्रिम पोषक माध्यम पर उगाया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which molecular marker system is PCR-based, co-dominant, highly polymorphic, and widely preferred for Marker-Assisted Backcrossing (MABC) in rice and wheat?",
+      "qh": "कौन सी आणविक मार्कर प्रणाली PCR-आधारित, सह-प्रभावी और उच्च बहुरूपी है जिसे धान व गेहूँ में मार्कर-सहायता प्राप्त प्रतीप संकरण हेतु सर्वाधिक पसंद किया जाता है?",
+      "oe": [
+        "ISSR markers",
+        "RAPD markers",
+        "AFLP markers",
+        "SSR microsatellites"
+      ],
+      "oh": [
+        "ISSR मार्कर",
+        "RAPD मार्कर",
+        "AFLP मार्कर",
+        "SSR माइक्रोसैटेलाइट"
+      ],
+      "a": 3,
+      "ee": "Simple Sequence Repeats (SSR / Microsatellites) are PCR-based, co-dominant (distinguishing heterozygotes from homozygotes), and highly reproducible; RAPD/AFLP are dominant.",
+      "eh": "SSR (माइक्रोसैटेलाइट) PCR-आधारित व सह-प्रभावी मार्कर हैं जो विषमयुग्मज व समयुग्मज में अंतर कर सकते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In U's Triangle of Brassica evolution (Nagaharu U, 1935), Indian mustard (Brassica juncea, 2n = 36, AABB) is a natural amphidiploid derived from crossing:",
+      "qh": "नागहारू यू (1935) के ब्रैसिका त्रिभुज में भारतीय सरसों (Brassica juncea, 2n = 36, AABB) किन दो द्विगुणित प्रजातियों का प्राकृतिक एम्फीडिप्लॉइड है?",
+      "oe": [
+        "B. rapa × B. nigra",
+        "B. rapa × B. oleracea",
+        "B. nigra × B. oleracea",
+        "B. napus × B. nigra"
+      ],
+      "oh": [
+        "B. rapa × B. nigra",
+        "B. rapa × B. oleracea",
+        "B. nigra × B. oleracea",
+        "B. napus × B. nigra"
+      ],
+      "a": 0,
+      "ee": "U's Triangle: B. juncea (AABB, 36) = B. rapa (AA, 20) × B. nigra (BB, 16); B. napus (AACC, 38) = B. rapa × B. oleracea; B. carinata (BBCC, 34) = B. nigra × B. oleracea.",
+      "eh": "यू के त्रिभुज के अनुसार B. juncea (AABB, 36) = B. rapa (AA, 20) × B. nigra (BB, 16) का एम्फीडिप्लॉइड है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which Indian wheat variety was developed by Dr. M.S. Swaminathan's team via gamma-ray mutation of Mexican 'Sonora 64' to obtain amber-coloured grains preferred by Indian consumers?",
+      "qh": "भारतीय उपभोक्ताओं के अनुकूल सुनहरे दाने पाने हेतु मैक्सिकन 'सोनोरा 64' के गामा-किरण उत्परिवर्तन से डॉ. एम.एस. स्वामीनाथन की टीम ने कौन सी गेहूँ किस्म विकसित की?",
+      "oe": [
+        "Kalyan Sona",
+        "Sharbati Sonora",
+        "Sonalika",
+        "Pusa Lerma"
+      ],
+      "oh": [
+        "कल्याण सोना",
+        "शरबती सोनोरा",
+        "सोनालिका",
+        "पूसा लर्मा"
+      ],
+      "a": 1,
+      "ee": "Sharbati Sonora was bred via gamma-ray mutagenesis of red-grained Sonora 64, yielding amber grains with higher protein and lysine.",
+      "eh": "लाल दाने वाली सोनोरा 64 के गामा-किरण उत्परिवर्तन से सुनहरे दाने वाली 'शरबती सोनोरा' किस्म विकसित की गई थी।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The world's first commercial cotton hybrid 'H-4' (Gujarat 67 × American Nectariless), developed by Dr. C.T. Patel in 1970, was an:",
+      "qh": "डॉ. सी.टी. पटेल द्वारा 1970 में विकसित विश्व का पहला व्यावसायिक कपास संकर 'H-4' (गुजरात 67 × अमेरिकन नेक्टेरिलेस) किस प्रकार का संकर था?",
+      "oe": [
+        "Intra-arboreum hybrid",
+        "Interspecific hybrid",
+        "Intra-hirsutum hybrid",
+        "Triploid hybrid"
+      ],
+      "oh": [
+        "अंतर-किस्म अर्बोरियम संकर",
+        "अंतरजातीय संकर",
+        "अंतर-किस्म हिरसुटम संकर",
+        "त्रिगुणित संकर"
+      ],
+      "a": 2,
+      "ee": "H-4 (1970) was an intraspecific (G. hirsutum × G. hirsutum) hybrid; Varalaxmi (1972, Katarki) was the world's first interspecific (G. hirsutum × G. barbadense) cotton hybrid.",
+      "eh": "H-4 (1970) प्रथम अंतर-किस्म (G. hirsutum × G. hirsutum) संकर था, जबकि वरलक्ष्मी (1972) प्रथम अंतरजातीय कपास संकर था।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Van der Plank's classification of host plant disease resistance, resistance controlled by many minor genes (polygenic) that is effective equally against ALL pathogen races is:",
+      "qh": "वैन डर प्लैंक के रोग प्रतिरोधकता वर्गीकरण में अनेक सूक्ष्म जीनों (पॉलीजीन) द्वारा नियंत्रित और सभी रोगजनक प्रजातियों के विरुद्ध समान रूप से प्रभावी प्रतिरोधकता क्या कहलाती है?",
+      "oe": [
+        "Hypersensitive resistance",
+        "Vertical resistance",
+        "Oligogenic resistance",
+        "Horizontal resistance"
+      ],
+      "oh": [
+        "अतिसंवेदनशील प्रतिरोधकता",
+        "ऊर्ध्वाधर प्रतिरोधकता",
+        "अल्पजीनी प्रतिरोधकता",
+        "क्षैतिज प्रतिरोधकता"
+      ],
+      "a": 3,
+      "ee": "Horizontal resistance is polygenic, race-non-specific, durable, and slows epidemic progress; Vertical resistance is monogenic/oligogenic, race-specific, and prone to boom-and-bust.",
+      "eh": "क्षैतिज (Horizontal) प्रतिरोधकता बहुजीनी, प्रजाति-अविशिष्ट और टिकाऊ होती है, जबकि ऊर्ध्वाधर प्रतिरोधकता एकलजीनी व प्रजाति-विशिष्ट होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which phenomenon describes the rapid loss of vigour and fertility observed when naturally cross-pollinated crops like maize or onion are repeatedly self-pollinated?",
+      "qh": "मक्का या प्याज जैसी स्वाभाविक पर-परागित फसलों में बार-बार स्व-परागण कराने पर ओज और उर्वरता में होने वाली तीव्र गिरावट क्या कहलाती है?",
+      "oe": [
+        "Inbreeding depression",
+        "Genetic drift",
+        "Epistatic breakdown",
+        "Outbreeding depression"
+      ],
+      "oh": [
+        "अंतःप्रजनन अवनमन",
+        "आनुवंशिक विचलन",
+        "एपिस्टैटिक विघटन",
+        "बहिःप्रजनन अवनमन"
+      ],
+      "a": 0,
+      "ee": "Inbreeding depression occurs as homozygosity rises (F approaches 1), unmasking deleterious recessive alleles; highest in alfalfa, carrot, maize, onion.",
+      "eh": "अंतःप्रजनन अवनमन (Inbreeding depression) में समयुग्मजता बढ़ने से हानिकारक अप्रभावी जीन प्रकट होकर ओज घटा देते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which floral mechanism promotes cross-pollination by ensuring anthers (male) mature and shed pollen BEFORE the stigma (female) of the same flower becomes receptive (as in maize and sunflower)?",
+      "qh": "कौन सी पुष्पीय व्यवस्था मक्का और सूरजमुखी में उसी पुष्प के वर्तिकाग्र के ग्राह्य होने से पहले परागकोष के परिपक्व होकर पराग झड़ने से पर-परागण को बढ़ावा देती है?",
+      "oe": [
+        "Protogyny",
+        "Protandry",
+        "Cleistogamy",
+        "Chasmogamy"
+      ],
+      "oh": [
+        "पूर्वस्त्रीपक्वता (प्रोटोगाइनी)",
+        "पूर्वपुंपक्वता (प्रोटैंड्री)",
+        "निमीलिता (क्लाइस्टोगैमी)",
+        "उन्मीलिता (कैज्मोगैमी)"
+      ],
+      "a": 1,
+      "ee": "Protandry (anthers mature first: maize, sunflower, sugarbeet); Protogyny (stigma receptive first: pearl millet/bajra, cole crops); Cleistogamy enforces strict selfing.",
+      "eh": "पूर्वपुंपक्वता (Protandry) में परागकोष पहले पकते हैं (मक्का, सूरजमुखी); बाजरा में पूर्वस्त्रीपक्वता (Protogyny) पाई जाती है।"
+    }
+  ]
+}

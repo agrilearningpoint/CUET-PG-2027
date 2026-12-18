@@ -1,0 +1,431 @@
+{
+  "slug": "day26_test1",
+  "title": "Day 26 · Test 26A: N51 Agricultural Finance, Credit, Insurance & Cooperatives",
+  "day": 26,
+  "phase": "Phase 1: Core Syllabus",
+  "note_id": "N51",
+  "duration_seconds": 1200,
+  "contents_summary": "N51 Agricultural Finance, Credit, Insurance & Cooperatives (10 PDF + 10 New)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In institutional agricultural credit appraisal, banks evaluate loan proposals using the classical '3 Rs of Credit'. Which set accurately represents the 3 Rs?",
+      "qh": "संस्थागत कृषि ऋण मूल्यांकन में बैंक ऋण प्रस्तावों की जांच हेतु शास्त्रीय 'ऋण के 3 R' (3 Rs of Credit) का उपयोग करते हैं। कौन सा समूह इन 3 R को सही दर्शाता है?",
+      "oe": [
+        "Returns, Repayment, Risk-bearing",
+        "Rate, Revenue, Reserve",
+        "Resource, Recovery, Ratio",
+        "Return, Renewal, Rebate"
+      ],
+      "oh": [
+        "प्रतिफल, पुनर्भुगतान, जोखिम-क्षमता",
+        "दर, राजस्व, आरक्षित निधि",
+        "संसाधन, वसूली, अनुपात",
+        "प्रतिफल, नवीनीकरण, छूट"
+      ],
+      "a": 0,
+      "ee": "The 3 Rs of Credit (economic feasibility tests) are: Returns from the investment, Repayment capacity, and Risk-bearing ability.",
+      "eh": "ऋण के 3 R हैं: निवेश से प्रतिफल (Returns), पुनर्भुगतान क्षमता (Repayment capacity) और जोखिम वहन क्षमता (Risk-bearing ability)।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Alongside the 3 Rs, rural lenders screen borrowers' creditworthiness through the '5 Cs of Credit'. Which of the following is NOT one of the traditional 5 Cs?",
+      "qh": "3 R के साथ-साथ ग्रामीण ऋणदाता उधारकर्ता की साख जांचने हेतु 'ऋण के 5 C' (5 Cs of Credit) का प्रयोग करते हैं। निम्नलिखित में से कौन पारंपरिक 5 C में शामिल नहीं है?",
+      "oe": [
+        "Character",
+        "Consumption",
+        "Collateral",
+        "Capacity"
+      ],
+      "oh": [
+        "चरित्र (Character)",
+        "उपभोग (Consumption)",
+        "संपार्श्विक (Collateral)",
+        "क्षमता (Capacity)"
+      ],
+      "a": 1,
+      "ee": "The 5 Cs of Credit are Character, Capacity, Capital, Condition, and Collateral (sometimes expanded to 7 Cs adding Commonsense and Coverage/Confidence).",
+      "eh": "ऋण के 5 C हैं: चरित्र (Character), क्षमता (Capacity), पूंजी (Capital), परिस्थिति (Condition) और संपार्श्विक/जमानत (Collateral)।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The National Bank for Agriculture and Rural Development (NABARD) was established on 12 July 1982 by merging ACD/RPCC of RBI and ARDC, based on the recommendation of which committee?",
+      "qh": "राष्ट्रीय कृषि और ग्रामीण विकास बैंक (NABARD) की स्थापना 12 जुलाई 1982 को किस समिति की सिफारिश पर की गई थी?",
+      "oe": [
+        "Narasimham Committee",
+        "R.V. Gupta Committee",
+        "B. Sivaraman Committee",
+        "Vaidyanathan Committee"
+      ],
+      "oh": [
+        "नरसिंहम समिति",
+        "आर.वी. गुप्ता समिति",
+        "बी. शिवरामन समिति",
+        "वैद्यनाथन समिति"
+      ],
+      "a": 2,
+      "ee": "NABARD (HQ Mumbai) was set up on 12 July 1982 via the NABARD Act 1981 on the recommendation of the B. Sivaraman Committee (CRAFICARD, 1979). Narasimham Committee recommended RRBs.",
+      "eh": "नाबार्ड की स्थापना बी. शिवरामन समिति (CRAFICARD) की सिफारिश पर 12 जुलाई 1982 को हुई; नरसिंहम समिति ने क्षेत्रीय ग्रामीण बैंकों (RRB) की सिफारिश की थी।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Regional Rural Banks (RRBs) were first established on 2 October 1975 (starting with Prathama Bank at Moradabad, UP) with share capital jointly subscribed by Central Government, Sponsor Bank, and State Government in the ratio of:",
+      "qh": "क्षेत्रीय ग्रामीण बैंकों (RRBs) की स्थापना 2 अक्टूबर 1975 को (प्रथम बैंक: प्रथमा बैंक, मुरादाबाद) हुई। इनकी अंश पूंजी में केंद्र सरकार, प्रायोजक बैंक और राज्य सरकार का योगदान अनुपात क्या है?",
+      "oe": [
+        "40 : 40 : 20",
+        "50 : 25 : 25",
+        "60 : 25 : 15",
+        "50 : 35 : 15"
+      ],
+      "oh": [
+        "40 : 40 : 20",
+        "50 : 25 : 25",
+        "60 : 25 : 15",
+        "50 : 35 : 15"
+      ],
+      "a": 3,
+      "ee": "RRB equity shareholding ratio is strictly 50% Central Government : 35% Sponsor Bank : 15% State Government (under the RRB Act, 1976).",
+      "eh": "क्षेत्रीय ग्रामीण बैंकों की पूंजी संरचना 50% केंद्र सरकार : 35% प्रायोजक बैंक : 15% राज्य सरकार के अनुपात में होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Under the three-tier Short-Term Cooperative Credit Structure (STCCS) in India, which institution operates directly at the village level to disburse crop loans to farmer-members?",
+      "qh": "भारत की त्रि-स्तरीय अल्पकालिक सहकारी ऋण संरचना (STCCS) के अंतर्गत कौन सी संस्था सीधे ग्राम स्तर पर कार्य करते हुए किसान-सदस्यों को फसल ऋण वितरित करती है?",
+      "oe": [
+        "Primary Credit Society",
+        "District Central Bank",
+        "State Cooperative Bank",
+        "Land Development Bank"
+      ],
+      "oh": [
+        "प्राथमिक कृषि ऋण समिति",
+        "जिला केंद्रीय सहकारी बैंक",
+        "राज्य सहकारी बैंक",
+        "भूमि विकास बैंक"
+      ],
+      "a": 0,
+      "ee": "Short-term 3-tier cooperative credit: PACS (village level) -> DCCB (district level) -> SCB (state level). Long-term cooperative credit is handled by SCARDB/PCARDB (Land Development Banks).",
+      "eh": "अल्पकालिक 3-स्तरीय सहकारी ढांचा: ग्राम स्तर पर PACS -> जिला स्तर पर DCCB -> राज्य स्तर पर SCB।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Under the Pradhan Mantri Fasal Bima Yojana (PMFBY, launched Kharif 2016), what are the uniform maximum farmer premium rates payable for Kharif crops, Rabi crops, and Annual Commercial/Horticultural crops respectively?",
+      "qh": "प्रधानमंत्री फसल बीमा योजना (PMFBY, खरीफ 2016 से प्रारंभ) के अंतर्गत किसानों द्वारा खरीफ फसलों, रबी फसलों और वार्षिक वाणिज्यिक/बागवानी फसलों के लिए देय अधिकतम प्रीमियम दरें क्रमशः क्या हैं?",
+      "oe": [
+        "1.5%, 2.0%, and 5.0%",
+        "2.0%, 1.5%, and 5.0%",
+        "2.5%, 1.5%, and 4.0%",
+        "2.0%, 2.0%, and 5.0%"
+      ],
+      "oh": [
+        "1.5%, 2.0%, और 5.0%",
+        "2.0%, 1.5%, और 5.0%",
+        "2.5%, 1.5%, और 4.0%",
+        "2.0%, 2.0%, और 5.0%"
+      ],
+      "a": 1,
+      "ee": "PMFBY uniform farmer premium caps: 2% of sum insured for all Kharif food/oilseed crops, 1.5% for all Rabi food/oilseed crops, and 5% for annual commercial/horticultural crops.",
+      "eh": "PMFBY में किसान प्रीमियम सीमा: खरीफ फसलों पर 2%, रबी फसलों पर 1.5% तथा वार्षिक वाणिज्यिक/बागवानी फसलों पर 5% निर्धारित है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "The Kisan Credit Card (KCC) scheme, introduced in August 1998 to provide timely and hassle-free revolving short-term credit to farmers, was formulated by NABARD on the recommendation of which committee?",
+      "qh": "किसानों को समय पर और सुगम अल्पकालिक ऋण उपलब्ध कराने हेतु अगस्त 1998 में प्रारंभ 'किसान क्रेडिट कार्ड' (KCC) योजना नाबार्ड द्वारा किस समिति की सिफारिश पर तैयार की गई थी?",
+      "oe": [
+        "M.S. Swaminathan Committee",
+        "B. Sivaraman Committee",
+        "R.V. Gupta Committee",
+        "Usha Thorat Committee"
+      ],
+      "oh": [
+        "एम.एस. स्वामीनाथन समिति",
+        "बी. शिवरामन समिति",
+        "आर.वी. गुप्ता समिति",
+        "उषा थोराट समिति"
+      ],
+      "a": 2,
+      "ee": "KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extended to animal husbandry and fisheries farmers.",
+      "eh": "किसान क्रेडिट कार्ड (KCC, 1998) आर.वी. गुप्ता समिति की अनुशंसा पर शुरू किया गया; 2019 में इसे पशुपालन व मत्स्यपालन तक विस्तारित किया गया।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "In Indian agricultural credit classification by repayment period, Medium-Term agricultural loans (typically sanctioned for buying milch cattle, pump sets, or minor farm implements) carry a standard tenure of:",
+      "qh": "पुनर्भुगतान अवधि के आधार पर भारतीय कृषि ऋण वर्गीकरण में 'मध्यम अवधि कृषि ऋण' (दुधारू पशु, पंप सेट या छोटे यंत्र खरीदने हेतु) की मानक अवधि कितनी होती है?",
+      "oe": [
+        "Up to 15 months",
+        "15 years to 25 years",
+        "5 years to 15 years",
+        "15 months to 5 years"
+      ],
+      "oh": [
+        "15 माह तक",
+        "15 वर्ष से 25 वर्ष तक",
+        "5 वर्ष से 15 वर्ष तक",
+        "15 माह से 5 वर्ष तक"
+      ],
+      "a": 3,
+      "ee": "Tenure classification: Short-term (crop loans) <= 15–18 months; Medium-term = 15 months to 5 years; Long-term (tractors, land development, orchards) = 5 to 20 years.",
+      "eh": "अवधि वर्गीकरण: अल्पकालिक <= 15–18 माह; मध्यम अवधि = 15 माह से 5 वर्ष; दीर्घकालिक (ट्रैक्टर, भूमि सुधार) = 5 से 20 वर्ष।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Under RBI's Priority Sector Lending (PSL) guidelines for Domestic Scheduled Commercial Banks, what is the mandatory overall Priority Sector target and the specific Agriculture sub-target (as % of ANBC)?",
+      "qh": "भारतीय रिज़र्व बैंक (RBI) के प्राथमिकता क्षेत्र ऋण (PSL) दिशानिर्देशों के तहत घरेलू अनुसूचित वाणिज्यिक बैंकों के लिए कुल प्राथमिकता क्षेत्र लक्ष्य और कृषि उप-लक्ष्य (ANBC के % में) क्रमशः क्या हैं?",
+      "oe": [
+        "40% total and 18% agriculture",
+        "35% total and 15% agriculture",
+        "45% total and 20% agriculture",
+        "50% total and 18% agriculture"
+      ],
+      "oh": [
+        "40% कुल और 18% कृषि",
+        "35% कुल और 15% कृषि",
+        "45% कुल और 20% कृषि",
+        "50% कुल और 18% कृषि"
+      ],
+      "a": 0,
+      "ee": "Domestic commercial banks must lend 40% of Adjusted Net Bank Credit (ANBC) to Priority Sectors, including 18% to Agriculture (with 10% specifically reserved for Small & Marginal Farmers). RRBs have a 75% PSL target.",
+      "eh": "घरेलू वाणिज्यिक बैंकों के लिए कुल PSL लक्ष्य 40% और कृषि उप-लक्ष्य 18% (जिसमें 10% लघु एवं सीमांत किसानों हेतु) निर्धारित है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Who determines the 'Scale of Finance' (per-hectare crop loan limit covering cash and kind components) for different crops in each district of India?",
+      "qh": "भारत के प्रत्येक जिले में विभिन्न फसलों के लिए 'वित्त का पैमाना' (Scale of Finance—प्रति हेक्टेयर फसल ऋण सीमा) कौन निर्धारित करता है?",
+      "oe": [
+        "Reserve Bank of India",
+        "District Level Technical Committee",
+        "Commission for Agri Costs",
+        "State Planning Commission"
+      ],
+      "oh": [
+        "भारतीय रिज़र्व बैंक (RBI)",
+        "जिला स्तरीय तकनीकी समिति",
+        "कृषि लागत और मूल्य आयोग",
+        "राज्य योजना आयोग"
+      ],
+      "a": 1,
+      "ee": "The District Level Technical Committee (DLTC)—chaired by the District Collector/DCCB with agriculture experts and bankers—fixes crop-wise Scale of Finance annually.",
+      "eh": "जिला स्तरीय तकनीकी समिति (DLTC) प्रतिवर्ष प्रत्येक जिले में फसल-वार 'स्केल ऑफ फाइनेंस' (प्रति हेक्टेयर ऋण सीमा) निर्धारित करती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Under the Modified Interest Subvention Scheme (MISS) for short-term crop loans up to Rs 3 lakh via KCC, what is the effective annual interest rate paid by a farmer who repays promptly within the due date?",
+      "qh": "KCC के माध्यम से ₹3 लाख तक के अल्पकालिक फसल ऋण पर संशोधित ब्याज अनुदान योजना (MISS) के तहत समय पर पुनर्भुगतान करने वाले किसान को प्रभावी वार्षिक ब्याज दर कितनी चुकानी पड़ती है?",
+      "oe": [
+        "7.0% per annum",
+        "5.5% per annum",
+        "4.0% per annum",
+        "2.0% per annum"
+      ],
+      "oh": [
+        "7.0% प्रति वर्ष",
+        "5.5% प्रति वर्ष",
+        "4.0% प्रति वर्ष",
+        "2.0% प्रति वर्ष"
+      ],
+      "a": 2,
+      "ee": "Crop loans up to Rs 3 lakh are offered at 7% p.a. (with interest subvention to banks), plus a 3% Prompt Repayment Incentive (PRI) for timely repayers, reducing the effective rate to 4% p.a.",
+      "eh": "₹3 लाख तक के फसल ऋण पर 7% ब्याज दर है, और समय पर भुगतान करने पर 3% अतिरिक्त प्रोत्साहन (PRI) मिलने से प्रभावी ब्याज दर केवल 4% प्रति वर्ष रह जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In the Lead Bank Scheme (launched by RBI in December 1969 based on the Gadgil Study Group and Nariman Committee), one designated commercial bank in each district acts as a consortium leader specifically to:",
+      "qh": "गाडगिल अध्ययन समूह व नरीमन समिति की सिफारिश पर दिसंबर 1969 में शुरू 'लीड बैंक योजना' में प्रत्येक जिले में एक नामित वाणिज्यिक बैंक कंसोर्टियम लीडर के रूप में मुख्यतः क्या करता है?",
+      "oe": [
+        "Regulate APMC mandis",
+        "Monopolize all farm loans",
+        "Fix crop MSP rates",
+        "Coordinate District Credit Plans"
+      ],
+      "oh": [
+        "APMC मंडियों का विनियमन",
+        "सभी कृषि ऋणों पर एकाधिकार",
+        "फसल MSP दरों का निर्धारण",
+        "जिला ऋण योजनाओं का समन्वय"
+      ],
+      "a": 3,
+      "ee": "Under the Service Area Approach / Lead Bank Scheme, the Lead Bank coordinates all financial institutions in the district to prepare and implement the District Credit Plan (DCP).",
+      "eh": "लीड बैंक योजना में अग्रणी बैंक जिले के सभी वित्तीय संस्थानों के बीच समन्वय कर जिला ऋण योजना (DCP) तैयार और क्रियान्वित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "When a commercial bank fails to achieve its mandatory Priority Sector Lending (PSL) targets, RBI directs the shortfall amount to be deposited into which dedicated rural infrastructure fund managed by NABARD?",
+      "qh": "जब कोई वाणिज्यिक बैंक अपने अनिवार्य प्राथमिकता क्षेत्र ऋण (PSL) लक्ष्य को पूरा करने में विफल रहता है, तो RBI उस कमी की राशि को नाबार्ड द्वारा प्रबंधित किस कोष में जमा करने का निर्देश देता है?",
+      "oe": [
+        "Rural Infrastructure Development Fund",
+        "National Crop Insurance Fund",
+        "Agri Marketing Stabilization Fund",
+        "Cooperative Rehabilitation Fund"
+      ],
+      "oh": [
+        "ग्रामीण बुनियादी ढांचा विकास कोष",
+        "राष्ट्रीय फसल बीमा कोष",
+        "कृषि विपणन स्थिरीकरण कोष",
+        "सहकारी पुनर्वास कोष"
+      ],
+      "a": 0,
+      "ee": "RIDF (Rural Infrastructure Development Fund, established 1995–96 with NABARD) mobilizes commercial banks' PSL shortfalls to finance state rural roads, bridges, and minor irrigation.",
+      "eh": "RIDF (1995–96, नाबार्ड द्वारा प्रबंधित) में वाणिज्यिक बैंकों के PSL लक्ष्य की कमी की राशि जमा होती है, जिसका उपयोग ग्रामीण सड़कों व सिंचाई परियोजनाओं में होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which specialized public-sector insurance company, incorporated in December 2002 with equity from GIC, NABARD, and four public general insurers, serves as the premier implementing agency for crop insurance (PMFBY) in India?",
+      "qh": "दिसंबर 2002 में GIC, नाबार्ड और चार सार्वजनिक बीमा कंपनियों की भागीदारी से गठित कौन सी विशिष्ट कंपनी भारत में फसल बीमा (PMFBY) की प्रमुख कार्यान्वयन एजेंसी है?",
+      "oe": [
+        "Life Insurance Corporation of India",
+        "Agriculture Insurance Company of India",
+        "Export Credit Guarantee Corporation",
+        "National Cooperative Insurance Ltd"
+      ],
+      "oh": [
+        "भारतीय जीवन बीमा निगम",
+        "एग्रीकल्चर इंश्योरेंस कंपनी ऑफ इंडिया",
+        "निर्यात ऋण गारंटी निगम",
+        "राष्ट्रीय सहकारी बीमा लिमिटेड"
+      ],
+      "a": 1,
+      "ee": "Agriculture Insurance Company of India Ltd. (AIC, HQ New Delhi) took over NAIS in 2003 and is the flagship dedicated crop insurer under PMFBY and RWBCIS.",
+      "eh": "एग्रीकल्चर इंश्योरेंस कंपनी ऑफ इंडिया लिमिटेड (AIC, मुख्यालय नई दिल्ली) भारत में PMFBY व RWBCIS की प्रमुख समर्पित फसल बीमा कंपनी है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The Self-Help Group (SHG)–Bank Linkage Programme, now the world's largest microfinance initiative connecting rural women's groups directly to formal banking, was piloted in 1992 by:",
+      "qh": "स्वयं सहायता समूह (SHG)–बैंक लिंकेज कार्यक्रम, जो आज ग्रामीण महिला समूहों को औपचारिक बैंकिंग से जोड़ने वाली विश्व की सबसे बड़ी सूक्ष्म-वित्त पहल है, 1992 में किसके द्वारा प्रारंभ किया गया?",
+      "oe": [
+        "SEBI",
+        "SIDBI",
+        "NABARD",
+        "NITI Aayog"
+      ],
+      "oh": [
+        "सेबी",
+        "सिडबी",
+        "नाबार्ड",
+        "नीति आयोग"
+      ],
+      "a": 2,
+      "ee": "NABARD launched the SHG–Bank Linkage Pilot Project in 1992 (linking 500 SHGs initially) to extend collateral-free microcredit to rural poor, especially women.",
+      "eh": "नाबार्ड ने 1992 में SHG-बैंक लिंकेज पायलट परियोजना प्रारंभ की थी, जिसने ग्रामीण महिलाओं को बिना जमानत सूक्ष्म-ऋण उपलब्ध कराया।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In cooperative movement history in India, the first Cooperative Credit Societies Act—giving legal recognition to rural credit cooperatives—was enacted in:",
+      "qh": "भारत में सहकारिता आंदोलन के इतिहास में ग्रामीण ऋण सहकारी समितियों को कानूनी मान्यता देने वाला प्रथम 'सहकारी ऋण समिति अधिनियम' किस वर्ष पारित किया गया था?",
+      "oe": [
+        "1935",
+        "1912",
+        "1919",
+        "1904"
+      ],
+      "oh": [
+        "1935",
+        "1912",
+        "1919",
+        "1904"
+      ],
+      "a": 3,
+      "ee": "The Cooperative Credit Societies Act, 1904 (based on Edward Law Committee) launched India's formal cooperative movement; the 1912 Act later allowed non-credit and federal societies.",
+      "eh": "सहकारी ऋण समिति अधिनियम, 1904 (एडवर्ड लॉ समिति) से भारत में औपचारिक सहकारिता आंदोलन शुरू हुआ; 1912 के अधिनियम में गैर-ऋण समितियाँ भी शामिल हुईं।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In agricultural loan security terminology, when a farmer borrows a crop loan against a standing crop or tractor while retaining physical possession of the asset with the borrower, the legal charge created is called:",
+      "qh": "कृषि ऋण प्रतिभूति शब्दावली में जब किसान खड़ी फसल या ट्रैक्टर पर ऋण लेता है और संपत्ति का भौतिक कब्जा उधारकर्ता किसान के पास ही बना रहता है, तो इस कानूनी प्रभार को क्या कहते हैं?",
+      "oe": [
+        "Hypothecation",
+        "Pledge",
+        "Mortgage",
+        "Lien"
+      ],
+      "oh": [
+        "दृष्टिबंधक (Hypothecation)",
+        "गिरवी (Pledge)",
+        "बंधक (Mortgage)",
+        "धारणाधिकार (Lien)"
+      ],
+      "a": 0,
+      "ee": "Hypothecation: movable asset (standing crop, tractor, cattle) stays in borrower's possession; Pledge: movable asset (gold, warehouse receipt) is handed to lender; Mortgage: immovable property (land).",
+      "eh": "दृष्टिबंधक (Hypothecation) में चल संपत्ति (खड़ी फसल/ट्रैक्टर) किसान के कब्जे में रहती है; गिरवी (Pledge) में बैंक के पास और बंधक (Mortgage) अचल संपत्ति (भूमि) पर होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The Agriculture Infrastructure Fund (AIF, Rs 1 lakh crore central sector scheme launched in 2020) provides medium-to-long-term debt financing for post-harvest infrastructure with an interest subvention of:",
+      "qh": "2020 में प्रारंभ ₹1 लाख करोड़ की 'कृषि अवसंरचना कोष' (AIF) योजना कटाई-उपरांत ढांचे हेतु मध्यम-से-दीर्घकालिक ऋण पर कितने प्रतिशत ब्याज अनुदान प्रदान करती है?",
+      "oe": [
+        "2% up to Rs 1 crore",
+        "3% up to Rs 2 crore",
+        "4% up to Rs 5 crore",
+        "5% up to Rs 2 crore"
+      ],
+      "oh": [
+        "₹1 करोड़ तक 2%",
+        "₹2 करोड़ तक 3%",
+        "₹5 करोड़ तक 4%",
+        "₹2 करोड़ तक 5%"
+      ],
+      "a": 1,
+      "ee": "AIF offers 3% p.a. interest subvention on loans up to Rs 2 crore for a maximum period of 7 years, plus CGTMSE credit guarantee coverage for eligible borrowers (FPOs, PACS, agri-entrepreneurs).",
+      "eh": "AIF योजना में ₹2 करोड़ तक के ऋण पर अधिकतम 7 वर्षों हेतु 3% वार्षिक ब्याज अनुदान और CGTMSE क्रेडिट गारंटी कवरेज दिया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Under the Restructured Weather Based Crop Insurance Scheme (RWBCIS), insurance claims are triggered and settled automatically based on:",
+      "qh": "पुनर्गठित मौसम आधारित फसल बीमा योजना (RWBCIS) के अंतर्गत बीमा दावों का निर्धारण और निपटान स्वचालित रूप से किस आधार पर किया जाता है?",
+      "oe": [
+        "Crop Cutting Experiments",
+        "Individual field surveys",
+        "Weather parameter deviations",
+        "Mandi arrival prices"
+      ],
+      "oh": [
+        "फसल कटाई प्रयोग (CCE)",
+        "व्यक्तिगत खेत सर्वेक्षण",
+        "मौसम मानकों में विचलन",
+        "मंडी आवक कीमतें"
+      ],
+      "a": 2,
+      "ee": "RWBCIS uses objective weather-station triggers (rainfall, temperature, humidity, wind speed deviations) for rapid payout, whereas PMFBY primarily uses yield-based Crop Cutting Experiments (CCEs).",
+      "eh": "RWBCIS में वर्षा, ताप व आर्द्रता जैसे मौसम सूचकांकों के विचलन पर त्वरित दावा भुगतान होता है, जबकि PMFBY मुख्यतः उपज-आधारित फसल कटाई प्रयोगों (CCE) पर चलता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "The Vaidyanathan Committee (2004–05), constituted by the Government of India, submitted a landmark revival package specifically aimed at strengthening which segment of Indian agricultural finance?",
+      "qh": "भारत सरकार द्वारा गठित वैद्यनाथन समिति (2004–05) ने भारतीय कृषि वित्त के किस क्षेत्र के पुनरुद्धार एवं सुदृढ़ीकरण हेतु ऐतिहासिक पैकेज की सिफारिश की थी?",
+      "oe": [
+        "Regional Rural Banks",
+        "Commercial export banks",
+        "Private microfinance banks",
+        "Short-term cooperative credit"
+      ],
+      "oh": [
+        "क्षेत्रीय ग्रामीण बैंक",
+        "वाणिज्यिक निर्यात बैंक",
+        "निजी सूक्ष्म-वित्त बैंक",
+        "अल्पकालिक सहकारी ऋण ढांचा"
+      ],
+      "a": 3,
+      "ee": "The Task Force on Revival of Rural Cooperative Credit Institutions (Prof. A. Vaidyanathan Committee) designed the financial and legal revival package for PACS, DCCBs, and SCBs.",
+      "eh": "प्रो. ए. वैद्यनाथन समिति ने भारत के अल्पकालिक ग्रामीण सहकारी ऋण ढांचे (PACS, DCCB और SCB) के वित्तीय व कानूनी पुनरुद्धार की सिफारिश की थी।"
+    }
+  ]
+}

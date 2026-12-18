@@ -1,0 +1,641 @@
+{
+  "slug": "day46_subj1",
+  "title": "Day 46 · Subject Test 1 — Entomology Part A (Morphology, Orders, Mouthparts, Ecology & Pest Categories)",
+  "day": 46,
+  "phase": "Phase 3: Subject-Wise Tests",
+  "note_id": "N41-N46",
+  "duration_seconds": 1800,
+  "contents_summary": "Entomology Part A: Morphology, Orders, Mouthparts, Ecology & Pest Categories (30 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "During insect moulting (ecdysis), the non-cellular epicuticle resists digestion by moulting fluid enzymes primarily because it contains:",
+      "qh": "कीटों में निर्मोचन (Ecdysis) के दौरान, अकोशिकीय एपिक्यूटिकल निर्मोचन द्रव के एंजाइमों द्वारा पाचन का विरोध मुख्यतः किसकी उपस्थिति के कारण करता है?",
+      "oe": [
+        "Cuticulin and wax layers",
+        "Sclerotinized chitin fibrils",
+        "Resilin protein matrices",
+        "Arthropodin cross-links"
+      ],
+      "oh": [
+        "क्यूटिकुलिन और मोम परतें",
+        "स्क्लेरोटाइज्ड काइटिन तंतु",
+        "रेसिलिन प्रोटीन मैट्रिक्स",
+        "आर्थ्रोपोडिन क्रॉस-लिंक्स"
+      ],
+      "a": 0,
+      "ee": "Moulting fluid (chitinase + protease) digests only the old endocuticle; the outer epicuticle lacks chitin and is protected by cuticulin and wax.",
+      "eh": "निर्मोचन द्रव केवल पुरानी एंडोक्यूटिकल को पचाता है; एपिक्यूटिकल में काइटिन नहीं होता और यह क्यूटिकुलिन व मोम से सुरक्षित रहती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which head orientation is characteristic of predatory beetles and grasshoppers? Match the mouthparts directed ventrally at right angles to the body axis:",
+      "qh": "जब कीट के मुखांग शरीर के अक्ष के समकोण पर अधर (नीचे) की ओर निर्देशित होते हैं, जैसे टिड्डे (Grasshopper) में, तो इस सिर की स्थिति को क्या कहते हैं?",
+      "oe": [
+        "Prognathous head",
+        "Hypognathous head",
+        "Opisthognathous head",
+        "Entognathous head"
+      ],
+      "oh": [
+        "प्रोग्नेथस सिर",
+        "हाइपोग्नेथस सिर",
+        "ओपिस्थोग्नेथस सिर",
+        "एंटोग्नेथस सिर"
+      ],
+      "a": 1,
+      "ee": "Hypognathous (ventral mouthparts) occurs in grasshoppers/cockroaches; prognathous (forward) in predatory beetles; opisthognathous (backward) in Hemiptera.",
+      "eh": "हाइपोग्नेथस (अधर मुखांग) टिड्डे व तिलचट्टे में, प्रोग्नेथस शिकारी भृंगों में और ओपिस्थोग्नेथस हेमिप्टेरा में पाया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the rasping-and-sucking mouthparts of thrips (Thysanoptera), structural asymmetry arises specifically because which paired structure is absent?",
+      "qh": "थ्रिप्स (Thysanoptera) के खुरचने और चूसने वाले मुखांगों में संरचनात्मक विषमता विशेष रूप से किस युग्मित अंग की अनुपस्थिति के कारण होती है?",
+      "oe": [
+        "Left mandible",
+        "Left maxilla",
+        "Right mandible",
+        "Right maxilla"
+      ],
+      "oh": [
+        "बायां मैंडिबल",
+        "बायां मैक्सिला",
+        "दायां मैंडिबल",
+        "दायां मैक्सिला"
+      ],
+      "a": 2,
+      "ee": "Thrips possess asymmetrical rasping-and-sucking mouthparts in which the right mandible is completely absent while the left mandible forms a stylet.",
+      "eh": "थ्रिप्स के मुखांग विषम होते हैं क्योंकि उनमें दायां मैंडिबल अनुपस्थित होता है और केवल बायां मैंडिबल स्टाइलट बनाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which antennal modification is diagnostically found in male mosquitoes (Culicidae) to detect wing-beat frequencies of females via Johnston's organ?",
+      "qh": "नर मच्छरों (Culicidae) में मादा के पंखों की आवृत्ति को जॉनस्टन अंग द्वारा पहचानने के लिए किस प्रकार की श्रृंगिका (Antenna) पाई जाती है?",
+      "oe": [
+        "Pilose antenna",
+        "Aristate antenna",
+        "Pectinate antenna",
+        "Plumose antenna"
+      ],
+      "oh": [
+        "पाइलोज़ श्रृंगिका",
+        "एरिस्टेट श्रृंगिका",
+        "पेक्टिनेट श्रृंगिका",
+        "प्लूमोज़ श्रृंगिका"
+      ],
+      "a": 3,
+      "ee": "Male mosquitoes have densely whorled plumose antennae enhancing acoustic reception by Johnston's organ in the pedicel; females have sparsely haired pilose antennae.",
+      "eh": "नर मच्छरों में घने बालों वाली प्लूमोज़ श्रृंगिका होती है जबकि मादा में विरल बालों वाली पाइलोज़ श्रृंगिका पाई जाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the honeybee (Apis mellifera), the pollen basket (corbicula) used for carrying pollen loads back to the hive is located on which leg segment?",
+      "qh": "मधुमक्खी (Apis mellifera) में पराग ले जाने वाली पराग टोकरी (Corbicula) किस पैर के किस खंड पर स्थित होती है?",
+      "oe": [
+        "Hind-leg tibia",
+        "Fore-leg tibia",
+        "Mid-leg femur",
+        "Hind-leg tarsus"
+      ],
+      "oh": [
+        "पश्च-पैर का टिबिया",
+        "अग्र-पैर का टिबिया",
+        "मध्य-पैर का फीमर",
+        "पश्च-पैर का टार्सस"
+      ],
+      "a": 0,
+      "ee": "Honeybee hind legs are modified for pollen collection: the broad concave outer surface of the hind tibia ringed with hairs forms the corbicula (pollen basket).",
+      "eh": "मधुमक्खी के पश्च-पैर के टिबिया की अवतल बाहरी सतह पराग टोकरी (कॉर्बिकुला) बनाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Heteroptera (true bugs), the forewing is basally thickened and leathery while the distal half remains membranous. This wing type is termed:",
+      "qh": "हेटेरोप्टेरा (सत्य बग) में अग्रपंख आधार से मोटा व चमड़े जैसा और अग्र भाग झिल्लीदार होता है। इस पंख प्रकार को क्या कहा जाता है?",
+      "oe": [
+        "Tegmina",
+        "Hemelytra",
+        "Elytra",
+        "Halteres"
+      ],
+      "oh": [
+        "टेग्मिना",
+        "हेमीएलिट्रा",
+        "एलिट्रा",
+        "हॉल्टियर्स"
+      ],
+      "a": 1,
+      "ee": "Hemelytra (corium + clavus + membrane) are diagnostic of Heteroptera; tegmina occur in Orthoptera/Dictyoptera, elytra in Coleoptera, halteres in Diptera.",
+      "eh": "हेमीएलिट्रा हेटेरोप्टेरा की पहचान है; टेग्मिना ऑर्थोप्टेरा में, एलिट्रा कोलियोप्टेरा में और हॉल्टियर्स डिप्टेरा में मिलते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which wing-coupling apparatus consists of a row of tiny hooks along the costal margin of the hindwing engaging a fold on the forewing, as seen in Hymenoptera?",
+      "qh": "हाइमेनोप्टेरा में पाया जाने वाला वह पंख-युग्मन उपकरण कौन सा है जिसमें पश्चपंख के अग्र किनारे पर छोटे हुक अग्रपंख के मोड़ में फँसते हैं?",
+      "oe": [
+        "Frenulum",
+        "Jugum",
+        "Hamuli",
+        "Retinaculum"
+      ],
+      "oh": [
+        "फ्रेनुलम",
+        "जुगम",
+        "हैमुली",
+        "रेटिनाकुलम"
+      ],
+      "a": 2,
+      "ee": "Hamuli (tiny hooks on hindwing costal margin) couple forewings and hindwings in Hymenoptera (bees, wasps); frenulum-retinaculum occurs in most moths.",
+      "eh": "हाइमेनोप्टेरा (मधुमक्खी, ततैया) में हैमुली नामक हुक दोनों पंखों को जोड़ते हैं, जबकि शलभों में फ्रेनुलम-रेटिनाकुलम होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In insects exhibiting holometabolous development (complete metamorphosis), the quiescent pupal stage with appendages glued tightly to the body wall (as in butterflies) is:",
+      "qh": "पूर्ण कायांतरण वाले कीटों (जैसे तितलियों) में वह प्यूपा अवस्था जिसमें उपांग शरीर की भित्ति से कसकर चिपके रहते हैं, क्या कहलाती है?",
+      "oe": [
+        "Exarate pupa",
+        "Decticous pupa",
+        "Coarctate pupa",
+        "Obtect pupa"
+      ],
+      "oh": [
+        "एक्सैरेट प्यूपा",
+        "डेक्टिकस प्यूपा",
+        "कोआर्क्टेट प्यूपा",
+        "ऑब्टेक्ट प्यूपा"
+      ],
+      "a": 3,
+      "ee": "Obtect pupa (chrysalis) has appendages glued to the body (Lepidoptera); exarate pupa has free appendages (Coleoptera/Hymenoptera); coarctate is enclosed in puparium (Diptera).",
+      "eh": "ऑब्टेक्ट प्यूपा में उपांग चिपके रहते हैं (लेपिडोप्टेरा); एक्सैरेट में मुक्त होते हैं और कोआर्क्टेट प्यूपेरियम में बंद रहता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which larval form has a well-developed head capsule, three pairs of thoracic legs, and NO abdominal prolegs, typical of chrysomelid beetles and coccinellids?",
+      "qh": "किस लार्वा प्रकार में विकसित सिर, तीन जोड़ी वक्षीय पैर होते हैं लेकिन उदर प्रोलैग्स अनुपस्थित होते हैं, जैसा क्राइसोमेलिड व कॉक्सिनेलिड भृंगों में दिखता है?",
+      "oe": [
+        "Campodeiform larva",
+        "Eruciform larva",
+        "Apodous larva",
+        "Scarabaeiform larva"
+      ],
+      "oh": [
+        "कैंपोडीफॉर्म लार्वा",
+        "एरूसीफॉर्म लार्वा",
+        "एपोडस लार्वा",
+        "स्केरैबीफॉर्म लार्वा"
+      ],
+      "a": 0,
+      "ee": "Campodeiform larvae are active, flattened predators with thoracic legs and no prolegs (ladybird beetles, lacewings); eruciform larvae (caterpillars) have prolegs.",
+      "eh": "कैंपोडीफॉर्म लार्वा सक्रिय शिकारी होते हैं जिनमें केवल वक्षीय पैर होते हैं; एरूसीफॉर्म (इल्ली) में उदर प्रोलैग्स होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "The peritrophic membrane lining the insect midgut (mesenteron) is secreted to protect delicate epithelial cells from abrasion and is composed primarily of:",
+      "qh": "कीट की मध्यआंत्र (Mesenteron) की उपकला कोशिकाओं को घर्षण से बचाने वाली पेरिट्रोफिक झिल्ली मुख्य रूप से किससे बनी होती है?",
+      "oe": [
+        "Cellulose and pectin",
+        "Chitin and protein",
+        "Lignin and suberin",
+        "Keratin and collagen"
+      ],
+      "oh": [
+        "सेल्युलोज और पेक्टिन",
+        "काइटिन और प्रोटीन",
+        "लिग्निन और सुबेरिन",
+        "केराटिन और कोलेजन"
+      ],
+      "a": 1,
+      "ee": "Unlike foregut and hindgut, the midgut lacks a cuticular intima; instead it secretes a permeable chitin-protein peritrophic membrane.",
+      "eh": "मध्यआंत्र में क्यूटिकुलर इंटिमा नहीं होती, बल्कि काइटिन व प्रोटीन से बनी पारगम्य पेरिट्रोफिक झिल्ली इसकी रक्षा करती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In terrestrial insects, the primary nitrogenous excretory product synthesized by Malpighian tubules to conserve metabolic water is:",
+      "qh": "स्थलीय कीटों में जल संरक्षण हेतु मैलपीघियन नलिकाओं द्वारा उत्सर्जित प्रमुख नाइट्रोजनी अपशिष्ट उत्पाद कौन सा है?",
+      "oe": [
+        "Ammonia",
+        "Urea",
+        "Uric acid",
+        "Allantoin"
+      ],
+      "oh": [
+        "अमोनिया",
+        "यूरिया",
+        "यूरिक अम्ल",
+        "एलैंटोइन"
+      ],
+      "a": 2,
+      "ee": "Terrestrial insects are uricotelic: they precipitate insoluble uric acid in the rectum after reabsorbing water and potassium ions.",
+      "eh": "स्थलीय कीट यूरिकोटेलिक होते हैं जो मलाशय में जल पुनः अवशोषित कर अघुलनशील यूरिक अम्ल का उत्सर्जन करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "During insect post-embryonic growth, which endocrine hormone released by the corpora allata maintains larval characters and inhibits premature metamorphosis?",
+      "qh": "कीटों की उत्तर-भ्रूणीय वृद्धि में कॉर्पोरा एलाटा द्वारा स्रावित कौन सा हार्मोन लार्वा लक्षणों को बनाए रखता है और समयपूर्व कायांतरण रोकता है?",
+      "oe": [
+        "Ecdysone",
+        "Prothoracicotropic hormone",
+        "Bursicon",
+        "Juvenile hormone"
+      ],
+      "oh": [
+        "एक्डाइसोन",
+        "प्रोथोरेसिकोट्रोपिक हार्मोन",
+        "बर्सिकॉन",
+        "जुवेनाइल हार्मोन"
+      ],
+      "a": 3,
+      "ee": "Juvenile hormone (JH) from corpora allata keeps moults larval-to-larval; when JH titre drops while ecdysone peaks, pupation and adult emergence occur.",
+      "eh": "कॉर्पोरा एलाटा से स्रावित जुवेनाइल हार्मोन (JH) लार्वा अवस्था बनाए रखता है; इसका स्तर घटने पर प्यूपेशन व वयस्क निर्माण होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "After ecdysis, the newly formed soft pale cuticle darkens and hardens (tanning/sclerotization) under the regulation of which neurohormone?",
+      "qh": "निर्मोचन के बाद नवनिर्मित कोमल और हल्की क्यूटिकल का गहरा व कठोर होना (टैनिंग/स्क्लेरोटाइजेशन) किस न्यूरोहार्मोन के नियंत्रण में होता है?",
+      "oe": [
+        "Bursicon",
+        "Eclosion hormone",
+        "Diuretic hormone",
+        "Adipokinetic hormone"
+      ],
+      "oh": [
+        "बर्सिकॉन",
+        "एक्लोज़न हार्मोन",
+        "डाययूरेटिक हार्मोन",
+        "एडिपोकाइनेटिक हार्मोन"
+      ],
+      "a": 0,
+      "ee": "Bursicon triggers cuticular tanning (sclerotization) and wing expansion immediately after adult emergence; eclosion hormone initiates shedding behaviour.",
+      "eh": "बर्सिकॉन हार्मोन निर्मोचन के तुरंत बाद क्यूटिकल के कठोर होने (टैनिंग) और पंख फैलने की प्रक्रिया को नियंत्रित करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the insect circulatory system, hemolymph lacks hemoglobin (except Chironomus larvae) and does NOT primarily transport oxygen because oxygen reaches tissues directly via:",
+      "qh": "कीटों के परिसंचरण तंत्र में हीमोलिम्फ ऑक्सीजन का प्रमुख वाहक नहीं होता, क्योंकि ऊतकों तक ऑक्सीजन सीधे किसके द्वारा पहुँचती है?",
+      "oe": [
+        "Cuticular pores",
+        "Tracheal system",
+        "Malpighian tubules",
+        "Dorsal diaphragm"
+      ],
+      "oh": [
+        "क्यूटिकुलर छिद्र",
+        "श्वासप्रणाली (ट्रैकियल तंत्र)",
+        "मैलपीघियन नलिकाएं",
+        "पृष्ठीय डायाफ्राम"
+      ],
+      "a": 1,
+      "ee": "Insects respire via an open network of spiracles, tracheae, and fluid-tipped tracheoles that deliver gaseous O2 directly to metabolizing cells.",
+      "eh": "कीटों में श्वासरंध्र, ट्रैकिया और ट्रैकियोल्स का जाल सीधे कोशिकाओं तक गैसीय ऑक्सीजन पहुँचाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which insect order is uniquely characterized by fringed wings (narrow strap-like wings bordered with long hairs) and a protrusible bladder-like arolium on the tarsi?",
+      "qh": "किस कीट गण (Order) की विशिष्ट पहचान झालरदार पंख (Fringed wings) और टार्सस पर बाहर निकलने वाला थैलीनुमा एरोलियम है?",
+      "oe": [
+        "Thysanura",
+        "Trichoptera",
+        "Thysanoptera",
+        "Strepsiptera"
+      ],
+      "oh": [
+        "थाइसैन्यूरा",
+        "ट्राइकोप्टेरा",
+        "थाइसैनोप्टेरा",
+        "स्ट्रेप्सिप्टेरा"
+      ],
+      "a": 2,
+      "ee": "Thysanoptera (thrips) have fringed wings and bladder-footed tarsi (Physopoda); Thysanura are wingless silverfish; Trichoptera are hairy-winged caddisflies.",
+      "eh": "थाइसैनोप्टेरा (थ्रिप्स) में झालरदार पंख और थैलीनुमा टार्सस होते हैं, जबकि थाइसैन्यूरा पंखहीन सिल्वरफिश का गण है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which order includes scale insects, mealybugs, aphids, whiteflies, and leafhoppers—all possessing piercing-sucking mouthparts arising from the posterior of the head?",
+      "qh": "स्केल कीट, मिलीबग, माहू, सफेद मक्खी और लीफहॉपर किस कीट गण के अंतर्गत आते हैं, जिनमें सिर के पश्च भाग से निकलने वाले चुभने-चूसने वाले मुखांग होते हैं?",
+      "oe": [
+        "Orthoptera",
+        "Mecoptera",
+        "Neuroptera",
+        "Hemiptera"
+      ],
+      "oh": [
+        "ऑर्थोप्टेरा",
+        "मेकोप्टेरा",
+        "न्यूरोप्टेरा",
+        "हेमिप्टेरा"
+      ],
+      "a": 3,
+      "ee": "Hemiptera (suborders Heteroptera, Auchenorrhyncha, Sternorrhyncha) includes bugs, hoppers, aphids, whiteflies, scales, and mealybugs with opisthognathous piercing-sucking beaks.",
+      "eh": "हेमिप्टेरा गण में बग, हॉपर, माहू, सफेद मक्खी, स्केल और मिलीबग शामिल हैं जिनमें चुभने-चूसने वाले मुखांग होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the order Lepidoptera, larvae (caterpillars) typically possess five pairs of fleshy abdominal prolegs armed with tiny hooks called crochets on which segments?",
+      "qh": "लेपिडोप्टेरा गण के लार्वा (इल्ली) में क्रोशेट्स युक्त पांच जोड़ी मांसल उदर प्रोलैग्स सामान्यतः किन उदर खंडों पर पाए जाते हैं?",
+      "oe": [
+        "Segments 3, 4, 5, 6 and 10",
+        "Segments 1, 2, 3, 4 and 9",
+        "Segments 2, 3, 4, 5 and 8",
+        "Segments 4, 5, 6, 7 and 10"
+      ],
+      "oh": [
+        "खंड 3, 4, 5, 6 और 10",
+        "खंड 1, 2, 3, 4 और 9",
+        "खंड 2, 3, 4, 5 और 8",
+        "खंड 4, 5, 6, 7 और 10"
+      ],
+      "a": 0,
+      "ee": "Typical lepidopteran larvae have 5 pairs of prolegs with crochets on abdominal segments 3, 4, 5, 6, and 10 (anal claspers); sawfly larvae (Hymenoptera) have 6–8 pairs lacking crochets.",
+      "eh": "लेपिडोप्टेरा इल्ली में उदर खंड 3, 4, 5, 6 व 10 पर क्रोशेट्स युक्त 5 जोड़ी प्रोलैग्स होते हैं; सॉफ्लाई में क्रोशेट्स नहीं होते।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Hymenoptera (sawflies, wasps, bees, ants), the narrow waist constriction separating the thorax from the gaster in Apocrita actually lies between:",
+      "qh": "हाइमेनोप्टेरा के एपोक्राइटा उपगण (ततैया, मधुमक्खी, चींटी) में पतली कमर (Petiole) का संकुचन वास्तव में किन दो खंडों के बीच होता है?",
+      "oe": [
+        "Mesothorax and metathorax",
+        "First and second abdominal segments",
+        "Metathorax and first abdominal segment",
+        "Second and third abdominal segments"
+      ],
+      "oh": [
+        "मध्यवक्ष और पश्चवक्ष",
+        "प्रथम और द्वितीय उदर खंड",
+        "पश्चवक्ष और प्रथम उदर खंड",
+        "द्वितीय और तृतीय उदर खंड"
+      ],
+      "a": 1,
+      "ee": "In Apocrita, the 1st abdominal segment (propodeum) fuses with the thorax, so the waist constriction occurs between the 1st and 2nd abdominal segments.",
+      "eh": "एपोक्राइटा में प्रथम उदर खंड (प्रोपोडियम) वक्ष से जुड़ जाता है, अतः कमर का संकुचन प्रथम व द्वितीय उदर खंड के बीच होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which insect order comprises important predatory green lacewings (Chrysoperla carnea) and antlions, featuring four similar membranous wings with dense net-like venation?",
+      "qh": "प्रमुख शिकारी कीट ग्रीन लेसविंग (Chrysoperla carnea) और एंटलायन किस कीट गण में आते हैं, जिनमें घने जालनुमा शिराविन्यास वाले चार समान झिल्लीदार पंख होते हैं?",
+      "oe": [
+        "Odonata",
+        "Plecoptera",
+        "Neuroptera",
+        "Ephemeroptera"
+      ],
+      "oh": [
+        "ओडोनेटा",
+        "प्लीकोप्टेरा",
+        "न्यूरोप्टेरा",
+        "एफिमेरोप्टेरा"
+      ],
+      "a": 2,
+      "ee": "Neuroptera (lacewings, antlions) are holometabolous predators with four membranous net-veined wings held roof-like over the body.",
+      "eh": "न्यूरोप्टेरा (लेसविंग, एंटलायन) पूर्ण कायांतरण वाले शिकारी कीट हैं जिनके चार झिल्लीदार पंखों में घना जालनुमा शिराविन्यास होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In insect pest ecology, the pest population density at which the cost of control measures exactly equals the value of crop yield saved is defined as:",
+      "qh": "कीट पारिस्थितिकी में वह कीट घनत्व स्तर जिस पर नियंत्रण उपायों की लागत बचाई गई फसल उपज के मूल्य के ठीक बराबर होती है, क्या कहलाता है?",
+      "oe": [
+        "Economic threshold level",
+        "Damage boundary level",
+        "General equilibrium position",
+        "Economic injury level"
+      ],
+      "oh": [
+        "आर्थिक देहली स्तर (ETL)",
+        "क्षति सीमा स्तर (DB)",
+        "सामान्य संतुलन स्थिति (GEP)",
+        "आर्थिक क्षति स्तर (EIL)"
+      ],
+      "a": 3,
+      "ee": "Economic Injury Level (EIL) = C / (V × I × D × K), the lowest density causing economic damage; ETL is set below EIL as the action trigger.",
+      "eh": "आर्थिक क्षति स्तर (EIL) वह न्यूनतम कीट घनत्व है जहाँ नियंत्रण लागत और बचाई उपज का मूल्य बराबर होते हैं; ETL इससे नीचे होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "A pest whose General Equilibrium Position (GEP) consistently lies ABOVE the Economic Injury Level (EIL), requiring regular intervention every season (e.g., cotton bollworm), is a:",
+      "qh": "वह कीट जिसकी सामान्य संतुलन स्थिति (GEP) सदैव आर्थिक क्षति स्तर (EIL) से ऊपर रहती है और हर मौसम में नियंत्रण आवश्यक होता है, क्या कहलाता है?",
+      "oe": [
+        "Key pest",
+        "Occasional pest",
+        "Sporadic pest",
+        "Potential pest"
+      ],
+      "oh": [
+        "प्रमुख (की) कीट",
+        "आकस्मिक कीट",
+        "छिटपुट कीट",
+        "संभावित कीट"
+      ],
+      "a": 0,
+      "ee": "Key (persistent) pests have GEP > EIL (e.g., Helicoverpa armigera, diamondback moth); occasional pests have GEP < EIL and cross EIL only rarely.",
+      "eh": "प्रमुख (Key) कीटों में GEP हमेशा EIL से ऊपर रहता है, जबकि आकस्मिक कीटों में GEP सामान्यतः EIL से नीचे होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "When broad-spectrum pyrethroid sprays destroy natural enemies and allow a previously minor mite or whitefly population to explode above its EIL, this phenomenon is:",
+      "qh": "जब व्यापक-स्पेक्ट्रम पाइरेथ्रॉइड छिड़काव से प्राकृतिक शत्रु नष्ट हो जाते हैं और पहले से गौण माइट या सफेद मक्खी की आबादी अचानक EIL से ऊपर बढ़ जाती है, तो इसे क्या कहते हैं?",
+      "oe": [
+        "Pest resurgence",
+        "Secondary pest outbreak",
+        "Cross resistance",
+        "Hormoligosis"
+      ],
+      "oh": [
+        "कीट पुनरुत्थान",
+        "द्वितीयक कीट प्रकोप",
+        "क्रॉस प्रतिरोधकता",
+        "हॉर्मोलिगोसिस"
+      ],
+      "a": 1,
+      "ee": "Secondary pest outbreak occurs when a non-target minor pest surges after its natural enemies are killed; resurgence is rapid rebound of the target pest itself.",
+      "eh": "जब प्राकृतिक शत्रुओं के नष्ट होने से कोई गौण कीट प्रमुख बन जाए तो इसे द्वितीयक कीट प्रकोप कहते हैं; लक्ष्य कीट का तीव्र बढ़ना पुनरुत्थान है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In insect population dynamics, the maximum per-capita rate of population increase achievable under unlimited food and ideal abiotic conditions is denoted by:",
+      "qh": "कीट जनसंख्या गतिकी में असीमित भोजन और आदर्श अजैविक परिस्थितियों में प्राप्त प्रति-व्यक्ति जनसंख्या वृद्धि की अधिकतम दर को किससे दर्शाते हैं?",
+      "oe": [
+        "Carrying capacity (K)",
+        "Environmental resistance",
+        "Biotic potential (r)",
+        "Net reproductive rate"
+      ],
+      "oh": [
+        "वहन क्षमता (K)",
+        "पर्यावरणीय प्रतिरोध",
+        "जैविक क्षमता (r)",
+        "शुद्ध प्रजनन दर"
+      ],
+      "a": 2,
+      "ee": "Biotic potential (intrinsic rate of natural increase, r) represents maximum reproductive capacity; realized growth is bounded by environmental resistance and carrying capacity (K).",
+      "eh": "जैविक क्षमता (r) आदर्श परिस्थितियों में अधिकतम प्रजनन दर दर्शाती है, जबकि वास्तविक वृद्धि पर्यावरणीय प्रतिरोध व वहन क्षमता (K) से सीमित होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which physiological adaptation allows insects like the pink bollworm (Pectinophora gossypiella) to survive harsh off-season conditions via neurohormonally arrested development?",
+      "qh": "गुलाबी सुंडी (Pectinophora gossypiella) जैसे कीट प्रतिकूल ऑफ-सीजन में तंत्रिका-हार्मोन द्वारा नियंत्रित किस विकास अवरोधन अवस्था से जीवित रहते हैं?",
+      "oe": [
+        "Quiescence",
+        "Hibernation",
+        "Aestivation",
+        "Diapause"
+      ],
+      "oh": [
+        "निष्क्रियता (क्वाइसेंस)",
+        "शीत निष्क्रियता",
+        "ग्रीष्म निष्क्रियता",
+        "डायपॉज़"
+      ],
+      "a": 3,
+      "ee": "Diapause is an endogenously programmed, hormone-mediated developmental arrest triggered in advance by photoperiod cues, unlike quiescence which is an immediate direct response.",
+      "eh": "डायपॉज़ प्रकाश-अवधि संकेतों द्वारा प्रेरित और हार्मोन-नियंत्रित विकास अवरोधन है, जबकि क्वाइसेंस प्रतिकूलता की तात्कालिक प्रतिक्रिया है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In insect semiochemical classification, a volatile chemical emitted by a damaged host plant that attracts a parasitoid wasp—benefiting ONLY the receiver—is strictly a:",
+      "qh": "कीट अर्ध-रसायन वर्गीकरण में क्षतिग्रस्त पोषी पौधे से निकलने वाला वाष्पशील रसायन जो परजीवी ततैया को आकर्षित करता है और केवल ग्राही को लाभ देता है, क्या है?",
+      "oe": [
+        "Kairomone",
+        "Allomone",
+        "Synomone",
+        "Pheromone"
+      ],
+      "oh": [
+        "कैरोमोन",
+        "एलोमोन",
+        "सिनोमोन",
+        "फेरोमोन"
+      ],
+      "a": 0,
+      "ee": "Kairomones benefit only the receiver (e.g., host odour attracting a pest or parasitoid); allomones benefit the emitter; synomones benefit both emitter and receiver (herbivore-induced plant volatiles attracting predators are synomones if plant also benefits, while pure receiver-only benefit is kairomone).",
+      "eh": "कैरोमोन केवल ग्राही को लाभ देता है; एलोमोन उत्सर्जक को और सिनोमोन उत्सर्जक व ग्राही दोनों को लाभ पहुँचाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which classical life-table statistic (R0) indicates a growing insect population when its calculated value is strictly greater than 1.0?",
+      "qh": "जीवन-सारणी (Life-table) का कौन सा सांख्यिकीय मान (R0) 1.0 से अधिक होने पर कीट जनसंख्या में वृद्धि को दर्शाता है?",
+      "oe": [
+        "Gross reproductive rate",
+        "Net reproductive rate",
+        "Cohort generation time",
+        "Finite rate of increase"
+      ],
+      "oh": [
+        "सकल प्रजनन दर",
+        "शुद्ध प्रजनन दर",
+        "पीढ़ी समय",
+        "सीमित वृद्धि दर"
+      ],
+      "a": 1,
+      "ee": "Net reproductive rate R0 = sum(lx * mx) is the average number of female offspring produced per female per generation; R0 > 1 indicates population expansion.",
+      "eh": "शुद्ध प्रजनन दर R0 = sum(lx * mx) प्रति मादा उत्पन्न मादा संततियों की औसत संख्या है; R0 > 1 होने पर जनसंख्या बढ़ती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the classification of insect metamorphosis, silverfish (Thysanura) undergo no metamorphosis, moulting even after reaching sexual maturity. This pattern is:",
+      "qh": "सिल्वरफिश (Thysanura) में कोई कायांतरण नहीं होता और वे लैंगिक परिपक्वता के बाद भी निर्मोचन करते रहते हैं। इस पैटर्न को क्या कहते हैं?",
+      "oe": [
+        "Hemimetabolous",
+        "Paurometabolous",
+        "Ametabolous",
+        "Hypermetabolous"
+      ],
+      "oh": [
+        "हेमीमेटाबोलस",
+        "पॉरोमेटाबोलस",
+        "एमेटाबोलस",
+        "हाइपरमेटाबोलस"
+      ],
+      "a": 2,
+      "ee": "Ametabolous (no metamorphosis) occurs in wingless Apterygota (silverfish); paurometabolous (gradual) in grasshoppers/bugs; hemimetabolous (incomplete, aquatic naiad) in dragonflies.",
+      "eh": "एमेटाबोलस (बिना कायांतरण) पंखहीन सिल्वरफिश में, पॉरोमेटाबोलस टिड्डों में और हेमीमेटाबोलस ड्रैगनफ्लाई में पाया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which specialized auditory organ is located on the first abdominal tergite of short-horned grasshoppers (Acrididae) to perceive acoustic signals?",
+      "qh": "छोटी श्रृंगिका वाले टिड्डों (Acrididae) में ध्वनि संकेतों को सुनने के लिए प्रथम उदर खंड पर कौन सा विशिष्ट श्रवण अंग स्थित होता है?",
+      "oe": [
+        "Johnston's organ",
+        "Chordotonal organ",
+        "Subgenual organ",
+        "Tympanal organ"
+      ],
+      "oh": [
+        "जॉनस्टन अंग",
+        "कॉर्डोटोनल अंग",
+        "सबजेनुअल अंग",
+        "टिम्पैनल अंग"
+      ],
+      "a": 3,
+      "ee": "Tympanal organs occur on the 1st abdominal segment in Acrididae, on fore-tibiae in Tettigoniidae/crickets, and on the thorax in noctuid moths.",
+      "eh": "एक्रिडिडी टिड्डों में टिम्पैनल श्रवण अंग प्रथम उदर खंड पर, जबकि झींगुरों में अग्र-टिबिया पर स्थित होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which type of parthenogenesis occurs in aphids during favourable spring/summer conditions where unfertilized females exclusively give birth to female offspring?",
+      "qh": "अनुकूल वसंत/ग्रीष्म ऋतु में माहू (Aphids) में किस प्रकार का अनिषेकजनन होता है जिसमें अनिषेचित मादा केवल मादा संतति को जन्म देती है?",
+      "oe": [
+        "Thelytoky",
+        "Arrhenotoky",
+        "Amphitoky",
+        "Paedogenesis"
+      ],
+      "oh": [
+        "थेलिटोकी",
+        "एरेहिनोटोकी",
+        "एम्फिटोकी",
+        "पीडोजेनेसिस"
+      ],
+      "a": 0,
+      "ee": "Thelytoky produces only females (aphids in summer); arrhenotoky produces only haploid males (honeybee drones); amphitoky produces both sexes.",
+      "eh": "थेलिटोकी में केवल मादाएं (माहू), एरेहिनोटोकी में केवल नर (मधुमक्खी ड्रोन) और एम्फिटोकी में दोनों लिंग उत्पन्न होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the insect nervous system, the primary excitatory neurotransmitter operating at the cholinergic central synapses (target of organophosphates and neonicotinoids) is:",
+      "qh": "कीट तंत्रिका तंत्र में कोलीनर्जिक केंद्रीय सिनैप्स पर कार्य करने वाला प्रमुख उत्तेजक न्यूरोट्रांसमीटर (जो ऑर्गेनोफॉस्फेट का लक्ष्य है) कौन सा है?",
+      "oe": [
+        "Gamma-aminobutyric acid",
+        "Acetylcholine",
+        "Octopamine",
+        "L-Glutamate"
+      ],
+      "oh": [
+        "गामा-अमीनोब्यूटिरिक अम्ल",
+        "एसिटाइलकोलीन",
+        "ऑक्टोपामीन",
+        "एल-ग्लूटामेट"
+      ],
+      "a": 1,
+      "ee": "Acetylcholine (ACh) is the main excitatory neurotransmitter in the insect CNS; L-glutamate acts at neuromuscular junctions and GABA is inhibitory.",
+      "eh": "एसिटाइलकोलीन कीट के केंद्रीय तंत्रिका तंत्र का प्रमुख उत्तेजक न्यूरोट्रांसमीटर है, जबकि ग्लूटामेट पेशी संधि पर और GABA अवरोधक के रूप में कार्य करता है।"
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "slug": "day45_subj1",
+  "title": "Day 45 · Subject Test 1 — Horticulture Part A (Orchard Layout, Propagation, Training, Pruning & Protected Cultivation)",
+  "day": 45,
+  "phase": "Phase 3: Subject-Wise Tests",
+  "note_id": "N33-N36",
+  "duration_seconds": 1800,
+  "contents_summary": "Horticulture Part A: Orchard Layout, Propagation, Training, Pruning & Protected Cultivation (30 Exam-Grade MCQs)",
+  "questions": [
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Among standard orchard planting systems on flat fertile land, which layout accommodates approximately 15% MORE permanent trees per hectare than the Square system?",
+      "qh": "समतल उपजाऊ भूमि पर मानक बागान रोपण प्रणालियों में से कौन सी प्रणाली वर्गाकार प्रणाली की तुलना में प्रति हेक्टेयर लगभग 15% अधिक स्थायी वृक्ष समायोजित करती है?",
+      "oe": [
+        "Hexagonal system",
+        "Rectangular system",
+        "Contour system",
+        "Triangular system"
+      ],
+      "oh": [
+        "षट्कोणीय प्रणाली",
+        "आयताकार प्रणाली",
+        "समोच्च प्रणाली",
+        "त्रिकोणीय प्रणाली"
+      ],
+      "a": 0,
+      "ee": "Hexagonal (equilateral triangle) system accommodates ~15% more trees than Square system; Quincunx (diagonal) accommodates almost double by adding a temporary filler tree in the centre.",
+      "eh": "षट्कोणीय प्रणाली वर्गाकार प्रणाली से ~15% अधिक स्थायी वृक्ष देती है, जबकि पंचभुजाकार (क्विंकंक्स) में मध्य में अस्थायी पूरक पौधा लगता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In the Quincunx (Diagonal) system of orchard layout, a short-duration early-bearing 'filler' tree (such as papaya, phalsa, or banana) is planted at the centre of each square primarily to:",
+      "qh": "बागान की पंचभुजाकार (क्विंकंक्स) प्रणाली में प्रत्येक वर्ग के केंद्र में पपीता, फालसा या केला जैसा अस्थायी 'पूरक' पौधा मुख्यतः किस उद्देश्य से लगाया जाता है?",
+      "oe": [
+        "Provide permanent windbreak",
+        "Generate early interim income",
+        "Increase cross-pollination",
+        "Prevent soil erosion"
+      ],
+      "oh": [
+        "स्थायी वायुरोधक हेतु",
+        "प्रारंभिक अंतरिम आय हेतु",
+        "पर-परागण बढ़ाने हेतु",
+        "मृदा अपरदन रोकने हेतु"
+      ],
+      "a": 1,
+      "ee": "Filler trees yield quick returns during the 5–8 year juvenile period of main trees (like mango/litchi) and are uprooted once main canopies expand.",
+      "eh": "पूरक (Filler) पौधे मुख्य वृक्षों के फलने से पूर्व प्रारंभिक वर्षों में आय देते हैं और मुख्य वृक्ष बढ़ने पर हटा दिए जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "What is the recommended commercial propagation method for 'Mango' in North India that gives a high success rate (~80–90%) and allows grafting on 1-year-old rootstocks in situ?",
+      "qh": "उत्तर भारत में 'आम' की व्यावसायिक प्रवर्धन की कौन सी अनुशंसित विधि ~80–90% सफलता दर देती है और 1-वर्षीय मूलवृंत पर की जाती है?",
+      "oe": [
+        "T-budding",
+        "Air layering",
+        "Veneer grafting",
+        "Stool layering"
+      ],
+      "oh": [
+        "टी-कलिकायन विधि",
+        "हवाई दाब विधि",
+        "वीनियर ग्राफ्टिंग",
+        "स्टूल दाब विधि"
+      ],
+      "a": 2,
+      "ee": "Veneer grafting (North India) and Softwood/Stone/Epicotyl grafting (Konkan/Maharashtra) are commercial mango methods; Inarching is traditional but cumbersome.",
+      "eh": "उत्तर भारत में आम का व्यावसायिक प्रवर्धन वीनियर ग्राफ्टिंग (तथा कोंकण में स्टोन/सॉफ्टवुड ग्राफ्टिंग) से किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which vegetative propagation method—also known as 'Gootee' or 'Marcottage'—is the standard commercial method for propagating Litchi and Pomegranate in India?",
+      "qh": "कौन सी वानस्पतिक प्रवर्धन विधि, जिसे 'गूटी' या 'मार्कोटेज' भी कहा जाता है, भारत में लीची और अनार के व्यावसायिक प्रवर्धन की मानक विधि है?",
+      "oe": [
+        "Simple layering",
+        "Mound layering",
+        "Trench layering",
+        "Air layering"
+      ],
+      "oh": [
+        "सरल दाब विधि",
+        "ढेर दाब विधि",
+        "खाई दाब विधि",
+        "हवाई दाब विधि"
+      ],
+      "a": 3,
+      "ee": "Air layering (Gootee) using moist sphagnum moss and IBA (2500–5000 ppm) during monsoon is standard for litchi, kagzi lime, pomegranate, and guava.",
+      "eh": "हवाई दाब (गूटी / Air layering) भारत में लीची, अनार और कागजी नींबू के व्यावसायिक प्रवर्धन की मानक विधि है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Mound layering (Stooling) is the most widely adopted commercial propagation method for guava and clonal apple rootstocks (M-series) because it:",
+      "qh": "ढेर दाब (स्टूलिंग) अमरूद और सेब के क्लोनल मूलवृंत (M-श्रृंखला) के व्यावसायिक प्रवर्धन हेतु सर्वाधिक प्रचलित विधि है क्योंकि यह:",
+      "oe": [
+        "Yields many rooted shoots cheaply",
+        "Requires zero soil moisture",
+        "Eliminates virus infection",
+        "Produces deep tap roots"
+      ],
+      "oh": [
+        "सस्ते में अनेक जड़युक्त प्ररोह देती है",
+        "बिना मृदा नमी के कार्य करती है",
+        "विषाणु संक्रमण समाप्त करती है",
+        "गहरी मूसला जड़ें बनाती है"
+      ],
+      "a": 0,
+      "ee": "In stooling, headed-back mother stools produce abundant etiolated basal shoots that root readily when soil is mounded around their ringed bases.",
+      "eh": "स्टूलिंग (ढेर दाब) में मातृ पौधे को काटकर मिट्टी चढ़ाने से कम लागत में बड़ी संख्या में जड़युक्त प्ररोह प्राप्त होते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In banana (Musa paradisiaca) commercial plantation establishment, which type of planting material is strictly preferred over 'water suckers' for vigorous growth and heavy bunches?",
+      "qh": "केला (Musa paradisiaca) के व्यावसायिक बागान हेतु जोरदार वृद्धि व भारी घौद पाने के लिए 'वाटर सकर' के बजाय किस रोपण सामग्री को वरीयता दी जाती है?",
+      "oe": [
+        "Stem cuttings",
+        "Sword suckers",
+        "Seed rhizomes",
+        "Root stolons"
+      ],
+      "oh": [
+        "तना कलमें",
+        "तलवार पुत्तियाँ",
+        "बीज प्रकंद",
+        "जड़ भूस्तारी"
+      ],
+      "a": 1,
+      "ee": "Sword suckers (narrow sword-like leaves, well-developed corm ~500–750 g) establish vigorously and bear heavy bunches; water suckers have broad leaves and weak corms.",
+      "eh": "तलवार पुत्तियाँ (Sword suckers, संकीर्ण पत्ती व पुष्ट कंद) वाटर सकर की तुलना में अधिक सशक्त वृद्धि व भारी घौद देती हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In apple orchard management, which clonal dwarfing rootstock developed at East Malling (UK) is world-famous for ultra-high-density (HDP) apple plantations?",
+      "qh": "सेब बागान प्रबंधन में ईस्ट मॉलिंग (UK) द्वारा विकसित कौन सा क्लोनल बौना मूलवृंत अति-सघन (HDP) सेब बागानों के लिए विश्व प्रसिद्ध है?",
+      "oe": [
+        "M-25 rootstock",
+        "M-16 rootstock",
+        "M-9 rootstock",
+        "MM-111 rootstock"
+      ],
+      "oh": [
+        "M-25 मूलवृंत",
+        "M-16 मूलवृंत",
+        "M-9 मूलवृंत",
+        "MM-111 मूलवृंत"
+      ],
+      "a": 2,
+      "ee": "M-9 is the classic dwarfing apple rootstock (M-27 is ultra-dwarfing; MM-106 is semi-dwarfing and woolly apple aphid resistant).",
+      "eh": "M-9 विश्व प्रसिद्ध बौना मूलवृंत है (M-27 अति-बौना और MM-106 अर्ध-बौना व वूली एप्पल एफिड प्रतिरोधी है)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which training system of fruit trees combines the structural strength of a central leader with the superior sunlight penetration of an open centre, making it ideal for apple and pear?",
+      "qh": "फल वृक्षों की कौन सी सधाई (Training) प्रणाली केंद्रीय तने की मजबूती व खुले केंद्र के बेहतर सूर्यप्रकाश का समन्वय करती है, जो सेब व नाशपाती हेतु सर्वोत्तम है?",
+      "oe": [
+        "Bower pandal system",
+        "Central leader system",
+        "Open centre system",
+        "Modified leader system"
+      ],
+      "oh": [
+        "मचान पंडाल प्रणाली",
+        "केंद्रीय अग्रणी प्रणाली",
+        "खुला केंद्र प्रणाली",
+        "संशोधित अग्रणी प्रणाली"
+      ],
+      "a": 3,
+      "ee": "Modified leader system allows a central trunk up to 1.5–2 m with well-spaced scaffold limbs before heading back the leader, balancing strength and light interception.",
+      "eh": "संशोधित अग्रणी (Modified leader) प्रणाली मजबूत ढाँचा और बेहतर धूप प्रवेश दोनों देती है, जो सेब व नाशपाती के लिए आदर्श है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In commercial grapevine cultivation across Maharashtra and Karnataka, which training system produces the highest yield per hectare despite higher initial erection cost?",
+      "qh": "महाराष्ट्र और कर्नाटक में अंगूर की व्यावसायिक खेती में अधिक प्रारंभिक लागत के बावजूद कौन सी सधाई प्रणाली प्रति हेक्टेयर सर्वाधिक उपज देती है?",
+      "oe": [
+        "Bower system",
+        "Head system",
+        "Kniffin system",
+        "Single stake system"
+      ],
+      "oh": [
+        "मचान प्रणाली",
+        "हेड प्रणाली",
+        "निफिन प्रणाली",
+        "एकल खंभा प्रणाली"
+      ],
+      "a": 0,
+      "ee": "Bower (Overhead/Pandal) system gives the highest grape yields in tropical India by providing maximum canopy spread and shade protection against sunburn; Y-trellis is also gaining popularity.",
+      "eh": "मचान (Bower/Pandal) प्रणाली उष्णकटिबंधीय भारत में सर्वाधिक छत्र फैलाव व धूप सुरक्षा के कारण अंगूर की अधिकतम उपज देती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In pruning terminology, cutting back ONLY the terminal portion of a shoot to stimulate lateral bud break and bushy branching (rather than removing the entire branch at its base) is:",
+      "qh": "कटाई-छँटाई (Pruning) शब्दावली में पूरी शाखा को आधार से हटाने के बजाय पार्श्व कलियों को बढ़ावा देने हेतु केवल टहनी के ऊपरी हिस्से को काटना क्या कहलाता है?",
+      "oe": [
+        "Thinning out",
+        "Heading back",
+        "Ringing bark",
+        "Notching buds"
+      ],
+      "oh": [
+        "विरलन कर्तन",
+        "शीर्ष कर्तन",
+        "वलयन क्रिया",
+        "नॉचिंग क्रिया"
+      ],
+      "a": 1,
+      "ee": "Heading back removes terminal shoot tips (breaks apical dominance, promotes lateral shoots); Thinning out removes entire branches from their base to open canopy light.",
+      "eh": "शीर्ष कर्तन (Heading back) टहनी का सिरा काटकर पार्श्व शाखाएँ बढ़ाता है, जबकि विरलन (Thinning out) पूरी शाखा आधार से हटाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In guava (Psidium guajava) orchards of North India, which 'Bahar' (flowering season) is commercially preferred and regulated by withholding water in April–May for best quality winter fruits?",
+      "qh": "उत्तर भारत के अमरूद बागों में सर्वोत्तम गुणवत्ता वाले शीतकालीन फल पाने हेतु अप्रैल–मई में सिंचाई रोककर किस 'बहार' को व्यावसायिक रूप से विनियमित किया जाता है?",
+      "oe": [
+        "Hasta bahar",
+        "Ambe bahar",
+        "Mrig bahar",
+        "Grishma bahar"
+      ],
+      "oh": [
+        "हस्त बहार",
+        "अंबे बहार",
+        "मृग बहार",
+        "ग्रीष्म बहार"
+      ],
+      "a": 2,
+      "ee": "Mrig bahar flowers in June–July and yields sweet, pest-free winter fruits (Nov–Jan); Ambe bahar (Feb–Mar flowering) yields insipid fruit-fly-infested rainy-season crops.",
+      "eh": "मृग बहार (जून–जुलाई पुष्पन) से नवंबर–जनवरी में मीठे व कीट-मुक्त शीतकालीन अमरूद मिलते हैं, जो उत्तर भारत में सर्वाधिक लाभकारी है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which citrus rootstock is widely recommended across North India and Maharashtra due to its high tolerance to Citrus Tristeza Virus (CTV), Phytophthora root rot, and soil salinity?",
+      "qh": "साइट्रस ट्रिस्टेज़ा विषाणु (CTV), फाइटोफ्थोरा जड़ सड़न और मृदा लवणता के प्रति उच्च सहनशीलता के कारण कौन सा नींबूवर्गीय मूलवृंत सर्वाधिक अनुशंसित है?",
+      "oe": [
+        "Sweet lime",
+        "Sour orange",
+        "Trifoliate orange",
+        "Rangpur lime"
+      ],
+      "oh": [
+        "मीठा नींबू",
+        "खट्टा संतरा",
+        "ट्राइफोलिएट ऑरेंज",
+        "रंगपुर लाइम"
+      ],
+      "a": 3,
+      "ee": "Rangpur lime (Citrus limonia) is resistant to Tristeza, tolerant to salinity and drought, and widely used for Nagpur mandarin and sweet orange; Sour orange is CTV-susceptible.",
+      "eh": "रंगपुर लाइम ट्रिस्टेज़ा विषाणु, लवणता और सूखे के प्रति सहनशील होने के कारण नागपुर संतरा व मौसंबी हेतु सर्वोत्तम मूलवृंत है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In greenhouse protected cultivation, UV-stabilized Low-Density Polyethylene (LDPE) cladding film used on polyhouses in India typically has a standard thickness of:",
+      "qh": "भारत में पॉलीहाउस संरक्षित खेती में प्रयुक्त UV-स्थिरीकृत लो-डेंसिटी पॉलीइथाइलीन (LDPE) आवरण फिल्म की मानक मोटाई कितनी होती है?",
+      "oe": [
+        "200 microns",
+        "50 microns",
+        "500 microns",
+        "800 microns"
+      ],
+      "oh": [
+        "200 माइक्रोन",
+        "50 माइक्रोन",
+        "500 माइक्रोन",
+        "800 माइक्रोन"
+      ],
+      "a": 0,
+      "ee": "Standard agricultural greenhouse cladding is 200-micron (800 gauge) UV-stabilized LDPE film with ~85% light transmission and 3–5 year service life.",
+      "eh": "ग्रीनहाउस/पॉलीहाउस हेतु मानक UV-स्थिरीकृत LDPE फिल्म की मोटाई 200 माइक्रोन (800 गेज) होती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In a fan-and-pad cooled hi-tech greenhouse, cooling of incoming hot dry summer air operates on which thermodynamic principle?",
+      "qh": "पंखा-एवं-पैड (Fan-and-Pad) शीतलित हाई-टेक ग्रीनहाउस में बाहर की गर्म शुष्क हवा को ठंडा करने का कार्य किस ऊष्मागतिकी सिद्धांत पर आधारित है?",
+      "oe": [
+        "Radiative heating",
+        "Evaporative cooling",
+        "Conductive freezing",
+        "Convective drying"
+      ],
+      "oh": [
+        "विकिरण तापन",
+        "वाष्पीकरण शीतलन",
+        "चालन हिमीकरण",
+        "संवहन शुष्कन"
+      ],
+      "a": 1,
+      "ee": "Exhaust fans pull hot outside air through wet cellulose cooling pads; water evaporation absorbs latent heat, dropping inside temperature by 6–12°C while raising humidity.",
+      "eh": "पंखा-एवं-पैड प्रणाली में गीले सेल्यूलोज पैड से हवा गुजरने पर वाष्पीकरण की गुप्त ऊष्मा से वाष्पीकरण शीतलन (Evaporative cooling) होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which soilless cultivation technique suspends plant roots in a dark enclosed chamber and periodically mists them with a fine atomized nutrient solution?",
+      "qh": "कौन सी मृदा-रहित खेती तकनीक पौधों की जड़ों को अंधेरे बंद कक्ष में लटकाकर उन पर समय-समय पर पोषक विलयन की महीन धुंध का छिड़काव करती है?",
+      "oe": [
+        "Aquaponics",
+        "Hydroponics",
+        "Aeroponics",
+        "Sand culture"
+      ],
+      "oh": [
+        "एक्वापोनिक्स",
+        "हाइड्रोपोनिक्स",
+        "एयरोपोनिक्स",
+        "बालू संवर्धन"
+      ],
+      "a": 2,
+      "ee": "Aeroponics mists suspended roots with nutrient aerosol (used heavily by CPRI for virus-free potato mini-tuber production); Hydroponics immerses roots in liquid nutrient film/medium.",
+      "eh": "एयरोपोनिक्स में हवा में लटकी जड़ों पर पोषक धुंध का छिड़काव किया जाता है (CPRI में आलू मिनी-ट्यूबर उत्पादन हेतु प्रचलित)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In high-density planting (HDP) of mango using the dwarf cultivar 'Amrapali' (Dashehari × Neelum), what is the recommended close square spacing accommodating 1,600 trees/ha?",
+      "qh": "बौनी आम किस्म 'आम्रपाली' (दशहरी × नीलम) के सघन बागान (HDP) में 1,600 वृक्ष/हेक्टेयर समायोजित करने हेतु अनुशंसित वर्गाकार दूरी कितनी है?",
+      "oe": [
+        "10.0 m × 10.0 m",
+        "5.0 m × 5.0 m",
+        "8.0 m × 8.0 m",
+        "2.5 m × 2.5 m"
+      ],
+      "oh": [
+        "10.0 मी × 10.0 मी",
+        "5.0 मी × 5.0 मी",
+        "8.0 मी × 8.0 मी",
+        "2.5 मी × 2.5 मी"
+      ],
+      "a": 3,
+      "ee": "Amrapali (IARI) is planted at 2.5 m × 2.5 m = 6.25 m²/tree -> 10,000 / 6.25 = 1,600 trees/ha (vs 100 trees/ha at conventional 10 m × 10 m).",
+      "eh": "आम्रपाली को 2.5 मी × 2.5 मी पर लगाने से 10,000 / 6.25 = 1,600 वृक्ष प्रति हेक्टेयर लगते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In rose cultivation under polyhouses for export cut-flowers, 'bending' of weak blind shoots downwards instead of cutting them off is practiced primarily to:",
+      "qh": "निर्यात कट-फ्लावर गुलाब की पॉलीहाउस खेती में कमजोर शाखाओं को काटने के बजाय नीचे की ओर मोड़ने ('बेंडिंग') की क्रिया मुख्यतः किसलिए की जाती है?",
+      "oe": [
+        "Maintain photosynthetic leaf area",
+        "Induce root rot disease",
+        "Reduce stem flower length",
+        "Promote seed pod setting"
+      ],
+      "oh": [
+        "सक्रिय पर्ण क्षेत्र बनाए रखने हेतु",
+        "जड़ सड़न रोग बढ़ाने हेतु",
+        "पुष्प डंठल की लंबाई घटाने हेतु",
+        "बीज फली निर्माण बढ़ाने हेतु"
+      ],
+      "a": 0,
+      "ee": "Bending breaks apical dominance to trigger strong basal shoots while keeping bent foliage photosynthetically active ('lung shoots') to feed developing export-grade stems.",
+      "eh": "बेंडिंग से कमजोर टहनियों की पत्तियाँ प्रकाश संश्लेषण करती रहती हैं जिससे नए मजबूत व लंबे निर्यात-योग्य पुष्प डंठल निकलते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which specialized horticultural operation in ber (Ziziphus mauritiana) is performed annually during May–June (dormancy) to ensure fruiting on current-season vigorous shoots?",
+      "qh": "बेर (Ziziphus mauritiana) में चालू मौसम की नई सशक्त शाखाओं पर भरपूर फलन सुनिश्चित करने हेतु मई–जून (सुषुप्तावस्था) में वार्षिक रूप से क्या किया जाता है?",
+      "oe": [
+        "Complete root pruning",
+        "Severe annual pruning",
+        "Bark ringing only",
+        "Chemical defoliation"
+      ],
+      "oh": [
+        "पूर्ण जड़ कटाई-छँटाई",
+        "तीव्र वार्षिक कटाई-छँटाई",
+        "केवल छाल वलयन",
+        "रासायनिक पर्ण-पतन"
+      ],
+      "a": 1,
+      "ee": "Ber bears flowers and fruits exclusively on current-season shoots arising from axillary buds; heavy pruning in May–June (25–50% heading back) is essential every year.",
+      "eh": "बेर में फल सदैव चालू मौसम की नई शाखाओं पर लगते हैं, इसलिए मई–जून में नियमित कटाई-छँटाई अनिवार्य है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which ornamental garden style is characterized by strict bilateral symmetry, terraced levels, flowing water channels (chadar), cypress avenues, and enclosing walls?",
+      "qh": "कौन सी अलंकृत उद्यान शैली कठोर द्विपक्षीय समरूपता, सीढ़ीदार स्तर, बहती जल नहरों (चादर), सरू के वृक्षों और चारदीवारी से पहचानी जाती है?",
+      "oe": [
+        "English landscape style",
+        "Japanese garden style",
+        "Mughal garden style",
+        "Wild woodland style"
+      ],
+      "oh": [
+        "अंग्रेजी भूदृश्य शैली",
+        "जापानी उद्यान शैली",
+        "मुगल उद्यान शैली",
+        "जंगली वन उद्यान शैली"
+      ],
+      "a": 2,
+      "ee": "Mughal gardens (e.g., Shalimar, Nishat, Pinjore, Amrit Udyan) are classic formal symmetrical gardens inspired by Persian Charbagh; Japanese and English gardens are informal.",
+      "eh": "मुगल उद्यान शैली (चारबाग पर आधारित) औपचारिक समरूपता, सीढ़ीदार जल नहरों व चारदीवारी के लिए प्रसिद्ध है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which lawn grass species is the most hardy, drought-tolerant, and widely used turfgrass for Indian home lawns, parks, and sports grounds?",
+      "qh": "भारतीय घरेलू लॉन, पार्कों और खेल के मैदानों के लिए सर्वाधिक कठोर, सूखा-सहनशील और प्रचलित लॉन घास प्रजाति कौन सी है?",
+      "oe": [
+        "Lolium perenne",
+        "Festuca rubra",
+        "Poa pratensis",
+        "Cynodon dactylon"
+      ],
+      "oh": [
+        "लोलियम पेरेने",
+        "फेस्टुका रूब्रा",
+        "पोआ प्रैटेंसिस",
+        "साइनोडोन डैक्टाइलॉन"
+      ],
+      "a": 3,
+      "ee": "Doob / Bermuda grass (Cynodon dactylon, e.g., Selection-1) is the premier warm-season turfgrass across India; Korean grass (Zoysia japonica) is used for velvety lawns.",
+      "eh": "दूब घास (साइनोडोन डैक्टाइलॉन) भारत के लॉन व खेल मैदानों हेतु सर्वाधिक कठोर व प्रचलित टर्फ घास है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In greenhouse cultivation of parthenocarpic slicing cucumber (e.g., Kian, Hilton), why are insect pollinators strictly excluded by 40-mesh insect-proof netting?",
+      "qh": "ग्रीनहाउस में पार्थेनोकार्पिक खीरे (जैसे कियान, हिल्टन) की खेती में 40-मेश कीट-रोधी जाली लगाकर परागणकारी कीटों को क्यों बाहर रखा जाता है?",
+      "oe": [
+        "Pollination causes bitter deformed fruits",
+        "Bees destroy the polythene roof",
+        "Pollination stops vegetative growth",
+        "Insects cause blossom end rot"
+      ],
+      "oh": [
+        "परागण से कड़वे व टेढ़े फल बनते हैं",
+        "मधुमक्खियाँ पॉलीथीन छत फाड़ती हैं",
+        "परागण से वानस्पतिक वृद्धि रुकती है",
+        "कीट ब्लॉसम एंड रॉट पैदा करते हैं"
+      ],
+      "a": 0,
+      "ee": "Gynoecious parthenocarpic greenhouse cucumbers set seedless fruits without pollination; if pollinated by bees, seeds form, causing club-shaped bitter unmarketable fruits.",
+      "eh": "पार्थेनोकार्पिक खीरे बिना परागण के सीधे बीज-रहित फल देते हैं; परागण होने पर बीज बनते हैं जिससे फल टेढ़े व कड़वे हो जाते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In nursery management, 'Hardening off' of vegetable seedlings (tomato, chilli, cauliflower) 5–7 days prior to field transplanting is accomplished by:",
+      "qh": "नर्सरी प्रबंधन में खेत में रोपाई से 5–7 दिन पहले सब्जी पौध (टमाटर, मिर्च, फूलगोभी) के 'कठोरीकरण' (Hardening off) हेतु क्या किया जाता है?",
+      "oe": [
+        "Doubling urea and irrigation",
+        "Reducing water and increasing sun",
+        "Keeping seedlings in full dark",
+        "Spraying high-dose gibberellin"
+      ],
+      "oh": [
+        "यूरिया व सिंचाई दोगुनी करना",
+        "सिंचाई घटाकर धूप बढ़ाना",
+        "पौध को पूर्ण अंधकार में रखना",
+        "उच्च मात्रा जिबरेलिन छिड़कना"
+      ],
+      "a": 1,
+      "ee": "Gradually withholding water and exposing seedlings to full sunlight thickens cuticles, increases carbohydrate/dry matter, and boosts post-transplant field survival.",
+      "eh": "रोपाई से 5–7 दिन पहले सिंचाई कम करने व खुली धूप में रखने से पौध में क्यूटिकल मोटी होकर खेत में जीवित रहने की दर बढ़ती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which physiological propagation practice removes a narrow ring of bark (phloem) around a fruiting branch of grape or litchi to accumulate carbohydrates above the cut and improve fruit set?",
+      "qh": "अंगूर या लीची की फलने वाली शाखा के चारों ओर छाल (फ्लोएम) का संकीर्ण वलय हटाकर कट के ऊपर कार्बोहाइड्रेट संचित करने की क्रिया क्या कहलाती है?",
+      "oe": [
+        "Top working",
+        "Smudging",
+        "Girdling",
+        "Bridge grafting"
+      ],
+      "oh": [
+        "टॉप वर्किंग",
+        "स्मजिंग",
+        "गर्डलिंग",
+        "ब्रिज ग्राफ्टिंग"
+      ],
+      "a": 2,
+      "ee": "Girdling/Ringing interrupts downward phloem transport while leaving xylem intact, increasing C:N ratio above the ring to boost flowering, fruit set, and berry size.",
+      "eh": "गर्डलिंग (वलयन) में फ्लोएम का पतला वलय हटाने से ऊपर कार्बोहाइड्रेट संचित होकर पुष्पन व फल आकार बढ़ता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which grafting technique is specifically used to rejuvenate old unproductive or inferior-variety mango/ber orchard trees by inserting scions of elite cultivars onto headed-back limbs?",
+      "qh": "पुराने अनुत्पादक या घटिया किस्म के आम/बेर वृक्षों की मुख्य शाखाओं को काटकर उन पर उत्कृष्ट किस्म की सांकुर डाली जोड़ने की कायाकल्प तकनीक क्या कहलाती है?",
+      "oe": [
+        "Softwood grafting",
+        "Epicotyl grafting",
+        "Approach grafting",
+        "Top working"
+      ],
+      "oh": [
+        "सॉफ्टवुड ग्राफ्टिंग",
+        "एपिकोटाइल ग्राफ्टिंग",
+        "एप्रोच ग्राफ्टिंग",
+        "टॉप वर्किंग"
+      ],
+      "a": 3,
+      "ee": "Top working (using cleft, bark, or veneer grafting on dehorned scaffold branches) converts old inferior orchards into elite commercial cultivars within 2–3 years.",
+      "eh": "टॉप वर्किंग द्वारा पुराने या निम्न कोटि के वृक्षों की शाखाओं पर उत्कृष्ट किस्म की ग्राफ्टिंग कर बाग का कायाकल्प किया जाता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In strawberry (Fragaria × ananassa) commercial farming, the primary natural vegetative propagule used to multiply true-to-type planting stock is:",
+      "qh": "स्ट्रॉबेरी (Fragaria × ananassa) की व्यावसायिक खेती में मातृ-समान रोपण सामग्री गुणित करने हेतु प्रयुक्त मुख्य प्राकृतिक वानस्पतिक प्रवर्ध कौन सा है?",
+      "oe": [
+        "Runners",
+        "Corms",
+        "Offsets",
+        "Bulblets"
+      ],
+      "oh": [
+        "रनर्स (ऊपरी भूस्तारी)",
+        "घनकंद (कॉर्म)",
+        "ऑफसेट्स (भूस्तारिका)",
+        "बल्बलेट्स (पत्रप्रकलिका)"
+      ],
+      "a": 0,
+      "ee": "Strawberry propagates via Runners; Gladiolus via Corms; Date palm & Pineapple via Offsets/Suckers; Garlic via Cloves.",
+      "eh": "स्ट्रॉबेरी का प्रवर्धन रनर्स, ग्लेडियोलस का कॉर्म, खजूर का ऑफशूट और लहसुन का कलियों (क्लोव्स) द्वारा होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which shade-net colour and shading percentage is most widely recommended for raising tender ornamental foliage plants and summer vegetable nurseries in tropical India?",
+      "qh": "उष्णकटिबंधीय भारत में कोमल अलंकृत पर्ण पौधों और ग्रीष्मकालीन सब्जी नर्सरी तैयार करने हेतु कौन सा शेड-नेट सर्वाधिक अनुशंसित है?",
+      "oe": [
+        "Black 95 percent shade",
+        "Green 50 percent shade",
+        "Clear 10 percent shade",
+        "Silver 90 percent shade"
+      ],
+      "oh": [
+        "काला 95 प्रतिशत छाया",
+        "हरा 50 प्रतिशत छाया",
+        "पारदर्शी 10 प्रतिशत छाया",
+        "सिल्वर 90 प्रतिशत छाया"
+      ],
+      "a": 1,
+      "ee": "50% green (or green-black) agro-shade nets moderate high summer radiation and temperature while transmitting sufficient PAR for healthy seedlings and foliage ornamentals.",
+      "eh": "50% छाया वाला हरा एग्रो-शेड नेट ग्रीष्मकालीन नर्सरी व अलंकृत पौधों के लिए तापमान व प्रकाश का आदर्श संतुलन रखता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In coconut and arecanut high-density multi-species cropping systems (HDMSCS) developed by CPCRI Kasaragod, black pepper, banana, and cocoa are intercropped primarily to:",
+      "qh": "CPCRI कासरगोड द्वारा विकसित नारियल-सुपारी की सघन बहु-फसली प्रणाली (HDMSCS) में काली मिर्च, केला व कोको की अंतःखेती मुख्यतः किसलिए की जाती है?",
+      "oe": [
+        "Replace coconut palms completely",
+        "Eliminate all tree roots",
+        "Harvest multi-tier solar energy",
+        "Prevent monsoon rainfall"
+      ],
+      "oh": [
+        "नारियल पूर्णतः बदलने हेतु",
+        "सभी वृक्ष जड़ें हटाने हेतु",
+        "बहु-स्तरीय सौर ऊर्जा उपयोग हेतु",
+        "मानसून वर्षा रोकने हेतु"
+      ],
+      "a": 2,
+      "ee": "Multi-tier/multi-storey cropping utilizes vertical space, sunlight at different canopy heights, and distinct soil root zones, tripling net farm income per hectare.",
+      "eh": "बहु-स्तरीय (Multi-tier) प्रणाली विभिन्न ऊँचाइयों पर सूर्यप्रकाश और अलग जड़ गहराइयों का उपयोग कर प्रति हेक्टेयर आय बढ़ाती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "In Chrysanthemum and Carnation cut-flower production, 'Pinching' (removing the terminal growing tip of young shoots) is performed to:",
+      "qh": "गुलदाउदी (Chrysanthemum) और कार्नेशन कट-फ्लावर उत्पादन में युवा प्ररोह का शीर्ष भाग हटाने ('पिंचिंग') की क्रिया किस उद्देश्य से की जाती है?",
+      "oe": [
+        "Advance flower senescence",
+        "Produce one giant single bloom",
+        "Prevent root fungal wilt",
+        "Induce multiple flowering branches"
+      ],
+      "oh": [
+        "पुष्प जीर्णता तेज करने हेतु",
+        "एक विशाल एकल पुष्प पाने हेतु",
+        "जड़ कवक उकठा रोकने हेतु",
+        "अनेक पुष्पीय शाखाएँ बढ़ाने हेतु"
+      ],
+      "a": 3,
+      "ee": "Pinching breaks apical dominance to increase lateral flowering stems; conversely, Disbudding removes lateral buds to produce one large terminal bloom (standard carnation/chrysanthemum).",
+      "eh": "पिंचिंग से अधिक पार्श्व पुष्प शाखाएँ निकलती हैं, जबकि डिसबडिंग (कलिका हटाना) से एक बड़ा मुख्य पुष्प प्राप्त होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which date palm (Phoenix dactylifera) propagation method is mandatory for establishing uniform female commercial orchards because seed-grown palms segregate 50:50 male/female?",
+      "qh": "खजूर (Phoenix dactylifera) के एकसमान मादा व्यावसायिक बागान स्थापित करने हेतु कौन सी वानस्पतिक प्रवर्धन विधि अनिवार्य है?",
+      "oe": [
+        "Offshoot separation",
+        "Hardwood cutting",
+        "Patch budding",
+        "Chip grafting"
+      ],
+      "oh": [
+        "ऑफशूट पृथक्करण",
+        "काष्ठीय तना कलम",
+        "पैच कलिकायन",
+        "चिप ग्राफ्टिंग"
+      ],
+      "a": 0,
+      "ee": "Date palm is dioecious and heterozygous; commercial female cultivars (Barhee, Medjool, Khadrawy) are propagated strictly by basal offshoots (suckers weighing 10–15 kg) or tissue culture.",
+      "eh": "खजूर एकलिंगाश्रयी है; अतः व्यावसायिक मादा बागान हेतु आधार से निकलने वाले ऑफशूट (या ऊतक संवर्धन) का प्रयोग अनिवार्य है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Subject_Test",
+      "qe": "Which woody fruit crop is commercially propagated in India by 'Patch Budding' during May–June or July–August onto seedling rootstocks?",
+      "qh": "भारत में किस काष्ठीय फल वृक्ष का व्यावसायिक प्रवर्धन मई–जून या जुलाई–अगस्त में बीजू मूलवृंत पर 'पैच कलिकायन' (Patch Budding) से किया जाता है?",
+      "oe": [
+        "Pomegranate",
+        "Aonla fruit",
+        "Pineapple",
+        "Strawberry"
+      ],
+      "oh": [
+        "अनार",
+        "आँवला",
+        "अनानास",
+        "स्ट्रॉबेरी"
+      ],
+      "a": 1,
+      "ee": "Patch budding (and modified ring budding) is the commercial propagation method for Aonla (Emblica officinalis), Bael, Jackfruit, and Walnut; Ring/T-budding is used for Ber.",
+      "eh": "आँवला, बेल और अखरोट का व्यावसायिक प्रवर्धन पैच कलिकायन (Patch budding) द्वारा किया जाता है।"
+    }
+  ]
+}
