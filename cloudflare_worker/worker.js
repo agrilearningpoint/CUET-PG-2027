@@ -36,13 +36,21 @@ function getDayNumber(istDateStr) {
   return Math.floor((cur - start) / (24 * 60 * 60 * 1000)) + 1;
 }
 
-async function tgCall(env, method, payload) {
-  const resp = await fetch(`https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/${method}`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(payload),
-  });
-  return resp.json();
+async function tgCall(env, method, payload, retries = 4) {
+  for (let a = 0; a < retries; a++) {
+    const resp = await fetch(`https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/${method}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    const data = await resp.json();
+    if (resp.status === 429 && data?.parameters?.retry_after) {
+      await new Promise((r) => setTimeout(r, (data.parameters.retry_after + 1) * 1000));
+      continue;
+    }
+    return data;
+  }
+  return { ok: false, error: "Max retries exceeded" };
 }
 
 async function tgSendFileFromUrl(env, fileUrl, filename, caption, mime = "application/pdf") {
@@ -67,7 +75,7 @@ async function fetchJson(url) {
   return r.json();
 }
 
-function slotFromCron(cron) {
+function slotFromCron(cron, scheduledTime) {
   const map = {
     "30 2 * * *": "0800",
     "30 3 * * *": "0900",
@@ -76,7 +84,10 @@ function slotFromCron(cron) {
     "30 9 * * *": "1500",
     "30 11 * * *": "1700",
   };
-  return map[cron] || null;
+  if (map[cron]) return map[cron];
+  const d = scheduledTime ? new Date(scheduledTime) : new Date();
+  const h = d.getUTCHours();
+  return { 2: "0800", 3: "0900", 4: "1000", 8: "1400", 9: "1500", 11: "1700" }[h] || null;
 }
 
 async function runSlot(env, dayNum, slot) {
@@ -213,7 +224,7 @@ export default {
     const dayNum = getDayNumber(istDate);
     if (dayNum < 1 || dayNum > TOTAL_DAYS) return;
 
-    const slot = slotFromCron(event.cron);
+    const slot = slotFromCron(event.cron, event.scheduledTime);
     if (!slot) return;
 
     ctx.waitUntil(runSlot(env, dayNum, slot));
