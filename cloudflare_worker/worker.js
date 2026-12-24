@@ -138,6 +138,7 @@ async function runSlot(env, dayNum, slot) {
       `📘 <b>DAY ${dayNum} STUDY NOTE — ${noteId}</b>\n` +
       `<b>${label}</b>\n` +
       `⏰ Read carefully! Live Test (20 MCQs + Bilingual HTML Retest) starts at <b>${nextTestTime} IST</b>.\n\n` +
+      (dayObj.youtube_url ? `🎬 <b>Today's Video Class:</b> <a href="${dayObj.youtube_url}">Watch on Agri Learning Point</a>\n\n` : "") +
       `🌾 <i>AGRI QUIZ WORLD · By Satyam Sir &amp; Team</i>`;
     return tgSendFileFromUrl(env, pdfUrl, `${noteId}_CUET_PG_2027_AgriQuizWorld.pdf`, caption, "application/pdf");
   }
