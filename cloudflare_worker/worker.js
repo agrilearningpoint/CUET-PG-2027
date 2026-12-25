@@ -205,6 +205,7 @@ async function runSlot(env, dayNum, slot) {
       explanation: (q.ee || "").slice(0, 200),
       is_anonymous: true,
     });
+    if (i < qCount - 1) await new Promise((r) => setTimeout(r, 1600));
   }
 
   const retestCaption =
@@ -228,7 +229,7 @@ export default {
     const slot = slotFromCron(event.cron, event.scheduledTime);
     if (!slot) return;
 
-    ctx.waitUntil(runSlot(env, dayNum, slot));
+    ctx.waitUntil(runSlot(env, dayNum, slot).catch((err) => console.error("CUET Scheduled Slot Error:", err)));
   },
 
   async fetch(request, env) {
@@ -252,6 +253,16 @@ export default {
         },
         state: paused === "true" ? "PAUSED" : dayNum < 1 ? "ARMED_STANDBY" : dayNum <= TOTAL_DAYS ? "ACTIVE" : "COMPLETED",
       });
+    }
+    if (url.pathname === "/trigger") {
+      const expected = env.TRIGGER_KEY || env.CBT_ACCESS_KEY || (env.TELEGRAM_BOT_TOKEN || "").slice(-10);
+      const k = url.searchParams.get("k") || "";
+      if (!expected || k !== expected) return Response.json({ ok: false, error: "Unauthorized" }, { status: 403 });
+      const reqDay = parseInt(url.searchParams.get("day") || String(dayNum), 10);
+      const reqSlot = url.searchParams.get("slot") || "";
+      if (!reqSlot) return Response.json({ ok: false, error: "Missing slot param" }, { status: 400 });
+      const result = await runSlot(env, reqDay, reqSlot);
+      return Response.json({ ok: true, day: reqDay, slot: reqSlot, result });
     }
     return new Response("AGRI QUIZ WORLD — CUET PG 2027 Coaching Worker is ARMED.", { status: 200 });
   },
