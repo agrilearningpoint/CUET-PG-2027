@@ -69,10 +69,26 @@ async function tgSendFileFromUrl(env, fileUrl, filename, caption, mime = "applic
   return resp.json();
 }
 
-async function fetchJson(url) {
-  const r = await fetch(url, { cf: { cacheTtl: 60 } });
-  if (!r.ok) throw new Error(`HTTP ${r.status} for ${url}`);
-  return r.json();
+async function fetchJson(url, maxAttempts = 4) {
+  let lastErr;
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    try {
+      const r = await fetch(url, { cf: { cacheTtl: 60 } });
+      if (r.ok) return r.json();
+      if ((r.status >= 500 || r.status === 429) && attempt < maxAttempts) {
+        await new Promise((res) => setTimeout(res, 1000 * Math.pow(2, attempt - 1)));
+        continue;
+      }
+      throw new Error(`HTTP ${r.status} for ${url}`);
+    } catch (err) {
+      lastErr = err;
+      if (attempt < maxAttempts) {
+        await new Promise((res) => setTimeout(res, 1000 * Math.pow(2, attempt - 1)));
+        continue;
+      }
+    }
+  }
+  throw lastErr || new Error(`Fetch failed for ${url}`);
 }
 
 function slotFromCron(cron, scheduledTime) {
