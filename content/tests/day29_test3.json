@@ -9,66 +9,66 @@
   "questions": [
     {
       "s": "A",
-      "source_type": "Combined_N57_N58",
-      "qe": "Which of the following statements accurately describes 'Cellulose' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'सेल्यूलोज' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "In Zero Budget Natural Farming (ZBNF), which indigenous microbial formulation is used specifically as a seed treatment to prevent seed-borne diseases?",
+      "qh": "शून्य बजट प्राकृतिक खेती (ZBNF) में बीज जनित रोगों की रोकथाम हेतु बीजोपचार के लिए किस देसी सूक्ष्मजीवी घोल का उपयोग होता है?",
       "oe": [
-        "SSRs (microsatellites) are PCR-based, co-dominant, highly polymorphic, and reproducible, unlike dominant markers such as RAPD, AFLP, and ISS",
-        "Cellulose has β-(1→4) linkages forming rigid microfibrils in plant cell walls; starch (amylose/amylopectin) and glycogen use α-(1→4) and α-(",
-        "In Ascomycetes, karyogamy -> meiosis (4 haploid nuclei) -> 1 mitosis -> 8 endogenous ascospores per ascus. In Basidiomycetes, meiosis yields",
-        "Blanching inactivates peroxidase and catalase enzymes that cause off-flavors and color loss during frozen storage, fixes bright green color,"
+        "Beejamrit",
+        "Jeevamrit",
+        "Neemastra",
+        "Agniastra"
       ],
       "oh": [
-        "SSR (माइक्रोसैटेलाइट) सह-प्रभावी, PCR-आधारित और उच्च बहुरूपी मार्कर हैं, जबकि RAPD, AFLP व ISSR प्रभावी मार्कर हैं।",
-        "सेल्यूलोज में β-(1→4) बंध होते हैं जो पादप कोशिका भित्ति बनाते हैं, जबकि स्टार्च (एमाइलोज/एमाइलोपेक्टिन) में α-बंध होते हैं।",
-        "एस्कोमाइसीट्स में एक एस्कस के भीतर सामान्यतः 8 अंतर्जात एस्कोस्पोर बनते हैं, जबकि बेसिडियोमाइसीट्स में बेसिडियम के बाहर 4 बहिर्जात बेसिडियोस",
-        "ब्लांचिंग परॉक्सीडेज़ व कैटालेज़ एंजाइमों को निष्क्रिय कर रंग व स्वाद सुरक्षित रखती है तथा ऊतकों से वायु बाहर निकालती है।"
+        "बीजामृत",
+        "जीवामृत",
+        "नीमास्त्र",
+        "अग्नियास्त्र"
       ],
-      "a": 1,
-      "ee": "Cellulose: Cellulose has β-(1→4) linkages forming rigid microfibrils in plant cell walls; starch (amylose/amylopectin) and glycogen use α-(1→4) and α-(1→6) linkages.",
-      "eh": "सेल्यूलोज: सेल्यूलोज में β-(1→4) बंध होते हैं जो पादप कोशिका भित्ति बनाते हैं, जबकि स्टार्च (एमाइलोज/एमाइलोपेक्टिन) में α-बंध होते हैं।"
+      "a": 0,
+      "ee": "ZBNF has four pillars: Beejamrit (seed treatment), Jeevamrit (soil microbial culture), Acchadana (mulching), and Whapasa (moisture-air balance).",
+      "eh": "ZBNF में बीजामृत बीजोपचार के लिए, जीवामृत मिट्टी संवर्धन के लिए और नीमास्त्र/अग्नियास्त्र कीट नियंत्रण के लिए प्रयुक्त होते हैं।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N57_N58",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Decreasing returns to scale, In Cobb–Douglas Y = a·X1^b1·X2^b2, sum of exponents (b1 + b2) represents returns to scale: >1 increasing, =1 constant, <1 dec.\nStatement II: Regarding Rolling resistance, friction & wheel slip, Power flow: IHP -> (-friction) -> BHP -> (-gearbox, rolling resistance, wheel slip) -> DBHP (typically only 50–65% of BHP on .",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: पैमाने के घटते प्रतिफल के संदर्भ में, कॉब-डगलस फलन में घातांकों का योग (b1 + b2) पैमाने के प्रतिफल बताता है: >1 बढ़ते, =1 स्थिर और <1 घटते प्रतिफल।।\nकथन II: घर्षण, रोलिंग प्रतिरोध व पहिया फिसलन के संदर्भ में, ट्रांसमिशन घर्षण, मृदा रोलिंग प्रतिरोध व पहियों की फिसलन के कारण खेत में उपलब्ध DBHP, इंजन BHP का केवल ~50–65% होती है।।",
+      "source_type": "New",
+      "qe": "Hollow stem of cauliflower, heart rot of sugarbeet, internal necrosis of aonla, and hen-and-chicken disorder of grape are all caused by deficiency of:",
+      "qh": "फूलगोभी का खोखला तना, चुकंदर का हार्ट रॉट, आंवले का आंतरिक ऊतकक्षय और अंगूर का हेन-एंड-चिकन विकार किसकी कमी से होते हैं?",
       "oe": [
-        "Statement I is incorrect, Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Statement I is correct, Statement II is incorrect",
-        "Both Statement I and Statement II are correct"
+        "Boron",
+        "Calcium",
+        "Zinc",
+        "Manganese"
       ],
       "oh": [
-        "कथन I गलत है, कथन II सही है",
-        "कथन I और कथन II दोनों गलत हैं",
-        "कथन I सही है, कथन II गलत है",
-        "कथन I और कथन II दोनों सही हैं"
+        "बोरॉन",
+        "कैल्शियम",
+        "जिंक",
+        "मैंगनीज"
       ],
-      "a": 3,
-      "ee": "Both statements are verified: Decreasing returns to scale & Rolling resistance, friction & wheel slip.",
-      "eh": "दोनों कथन सत्य हैं: पैमाने के घटते प्रतिफल और घर्षण, रोलिंग प्रतिरोध व पहिया फिसलन।"
+      "a": 0,
+      "ee": "Boron governs cell wall cross-linking, sugar translocation, and pollen tube germination; its deficiency causes hollow stem, heart rot, internal necrosis, and uneven berry size.",
+      "eh": "बोरॉन शर्करा संवहन, पराग नलिका अंकुरण व कोशिका विभाजन को नियंत्रित करता है; इसकी कमी से ये सभी दैहिक विकार उत्पन्न होते हैं।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N57_N58",
-      "qe": "Match List-I with List-II:\nList-I: A. Low O₂ (1–3%) and elevated CO₂ (2–5%) | B. Imazethapyr | C. Nilokheri (Haryana) | D. Mrig bahar\nList-II: I. Imazethapyr (imidazolinone group, ALS inhibitor) is widely | II. Mrig bahar flowers in June–July and yields sweet, pest-fre | III. CA storage reduces O₂ (1–3%) and raises CO₂ (2–5%) at low  | IV. India's first EEI was established at Nilokheri (Haryana, 1",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. कम O₂ (1–3%) एवं बढ़ी CO₂ (2–5%) | B. इमेज़ेथापायर | C. नीलोखेड़ी (हरियाणा) | D. मृग बहार\nसूची-II: I. इमेज़ेथापायर (ALS अवरोधक) सोयाबीन, मूँगफली व दलहनों में बु | II. मृग बहार (जून–जुलाई पुष्पन) से नवंबर–जनवरी में मीठे व कीट- | III. CA भंडारण में कम ताप पर O₂ (1–3%) घटाकर और CO₂ (2–5%) बढ़ा | IV. भारत का प्रथम विस्तार शिक्षा संस्थान (EEI) 1959 में नीलोखे",
+      "source_type": "PDF",
+      "qe": "Regarding Succinate dehydrogenase & related concepts, identify the INCORRECTly matched pair:",
+      "qh": "सक्सीनेट डिहाइड्रोजनेज एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
       "oe": [
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II",
-        "A-IV, B-III, C-II, D-I"
+        "Tibia — Adding more units of one variable input (e.g., urea) to a fixed area of land event",
+        "Marginal physical product declines after a — Adding more units of one variable input (e.g., urea) to a fixed area of land event",
+        "Source, Message, Channel, Receiver — Berlo's SMCR model (1960) comprises Source, Message, Channel, and Receiver; Leagan",
+        "Succinate dehydrogenase — Succinate dehydrogenase (catalyzing succinate -> fumarate with FADH2 generation) i"
       ],
       "oh": [
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II",
-        "A-IV, B-III, C-II, D-I"
+        "टिबिया — स्थिर भूमि पर किसी परिवर्ती आगत (जैसे यूरिया) की इकाइयाँ लगातार बढ़ाने पर एक बिंदु",
+        "एक बिंदु बाद सीमांत भौतिक उत्पाद घटता है — स्थिर भूमि पर किसी परिवर्ती आगत (जैसे यूरिया) की इकाइयाँ लगातार बढ़ाने पर एक बिंदु",
+        "स्रोत, संदेश, माध्यम (चैनल), ग्राही — बर्लो के SMCR मॉडल (1960) के चार तत्व स्रोत (Source), संदेश (Message), चैनल (Chann",
+        "सक्सीनेट डिहाइड्रोजनेज — सक्सीनेट डिहाइड्रोजनेज क्रेब्स चक्र का एकमात्र झिल्ली-बद्ध एंजाइम है जो सीधे इलेक्"
       ],
-      "a": 2,
-      "ee": "Correct match: A-III (Low O₂ (1–3%) and elevated CO₂ (2–5%)), B-I (Imazethapyr), C-IV (Nilokheri (Haryana)), D-II (Mrig bahar).",
-      "eh": "सही मिलान: A-III (कम O₂ (1–3%) एवं बढ़ी CO₂ (2–5%)), B-I (इमेज़ेथापायर), C-IV (नीलोखेड़ी (हरियाणा)), D-II (मृग बहार)।"
+      "a": 0,
+      "ee": "'Tibia' is mismatched; its correct fact is: The corbicula (pollen basket) is located on the outer hind tibia of worker honeybees, while the pollen co.",
+      "eh": "'टिबिया' गलत सुमेलित है; सही तथ्य: मधुमक्खी में पराग टोकरी (कॉर्बिकुला) पश्च टिबिया पर और पराग कंघी (पोलेन कॉम्ब) बेसीटार्सस पर स्थित होती ह।"
     },
     {
       "s": "A",
@@ -156,45 +156,45 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N57_N58",
-      "qe": "Match List-I with List-II:\nList-I: A. Minimum points | B. Hypersensitive response | C. Sugarcane | D. Seasonal calendar\nList-II: I. Hypersensitive Response (HR) is rapid localized programmed | II. Seasonal calendars map monthly patterns of rainfall, cropp | III. Whenever MC < AC, AC falls; whenever MC > AC, AC rises; th | IV. CACP recommends MSP for 22 crops (14 Kharif + 6 Rabi + 2 c",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. न्यूनतम बिंदुओं पर | B. अतिसंवेदनशील प्रतिक्रिया | C. गन्ना | D. मौसमी कैलेंडर चार्ट\nसूची-II: I. अतिसंवेदनशील प्रतिक्रिया (HR) R–Avr पहचान से प्रेरित स्थान | II. मौसमी कैलेंडर मासिक वर्षा, फसल, श्रम व कीट पैटर्न दर्शाता  | III. जब MC < AC हो तो AC घटता है और जब MC > AC हो तो AC बढ़ता ह | IV. CACP 22 फसलों (14 खरीफ + 6 रबी + खोपरा व जूट) के लिए MSP त",
+      "source_type": "Combined_N41_N42",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Thysanoptera (thrips) have fringed wings and bladder-footed tarsi (Physopoda); Thysanura are wingless silverfish; Trichoptera are hairy-winged caddisflies.\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"थाइसैनोप्टेरा (थ्रिप्स) में झालरदार पंख और थैलीनुमा टार्सस होते हैं, जबकि थाइसैन्यूरा पंखहीन सिल्वरफिश का गण है।\"?",
       "oe": [
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II",
-        "A-IV, B-III, C-II, D-I",
-        "A-II, B-IV, C-I, D-III"
+        "No crop residue",
+        "Thysanoptera",
+        "Perlite",
+        "Hydrostatic turgor pressure"
       ],
       "oh": [
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II",
-        "A-IV, B-III, C-II, D-I",
-        "A-II, B-IV, C-I, D-III"
+        "कोई फसल अवशेष नहीं",
+        "थाइसैनोप्टेरा",
+        "पर्लाइट",
+        "द्रवस्थैतिक स्फीति दाब"
       ],
       "a": 1,
-      "ee": "Correct match: A-III (Minimum points), B-I (Hypersensitive response), C-IV (Sugarcane), D-II (Seasonal calendar).",
-      "eh": "सही मिलान: A-III (न्यूनतम बिंदुओं पर), B-I (अतिसंवेदनशील प्रतिक्रिया), C-IV (गन्ना), D-II (मौसमी कैलेंडर चार्ट)।"
+      "ee": "Verified concept: Thysanoptera — Thysanoptera (thrips) have fringed wings and bladder-footed tarsi (Physopoda); Thysanura are wingless silverfish; Trichoptera are hairy-winged caddisflies.",
+      "eh": "सत्यापित तथ्य: थाइसैनोप्टेरा — थाइसैनोप्टेरा (थ्रिप्स) में झालरदार पंख और थैलीनुमा टार्सस होते हैं, जबकि थाइसैन्यूरा पंखहीन सिल्वरफिश का गण है।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N57_N58",
-      "qe": "Regarding Additive variance & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "योज्य प्रसरण (VA) एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "Combined_N59_N60",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Mrig bahar, Mrig bahar flowers in June–July and yields sweet, pest-free winter fruits (Nov–Jan); Ambe bahar (Feb–Mar flowering) yields in.\nStatement II: Regarding 0.40–0.45, Modern semi-dwarf wheat and rice achieve HI of ~0.40–0.45 (40–45%), whereas traditional tall cultivars had HI of 0.25–0.30..",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: मृग बहार के संदर्भ में, मृग बहार (जून–जुलाई पुष्पन) से नवंबर–जनवरी में मीठे व कीट-मुक्त शीतकालीन अमरूद मिलते हैं, जो उत्तर भारत में सर्वाधिक लाभकारी ।\nकथन II: 0.40–0.45 के संदर्भ में, आधुनिक बौनी गेहूँ व धान किस्मों का हार्वेस्ट इंडेक्स ~0.40–0.45 (40–45%) होता है।।",
       "oe": [
-        "Marketed surplus — Blanching inactivates peroxidase and catalase enzymes that cause off-flavors and c",
-        "Additive variance — Narrow-sense heritability h² = VA / VP (predicts response to selection R = h²S); B",
-        "Inactivate oxidative enzymes like peroxida — Blanching inactivates peroxidase and catalase enzymes that cause off-flavors and c",
-        "Nitrification inhibitors — Neem oil coating slows down the microbial oxidation of NH4+ to NO2−/NO3− (nitrific"
+        "Statement I is correct, Statement II is incorrect",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is incorrect, Statement II is correct"
       ],
       "oh": [
-        "विपणित अधिशेष — ब्लांचिंग परॉक्सीडेज़ व कैटालेज़ एंजाइमों को निष्क्रिय कर रंग व स्वाद सुरक्षित रखत",
-        "योज्य प्रसरण (VA) — संकीर्ण-अर्थ वंशागतित्व = VA / VP (योज्य प्रसरण / कुल लक्षणप्ररूप प्रसरण), जो चयन ",
-        "परॉक्सीडेज़ जैसे ऑक्सीकारी एंजाइम निष्क्रि — ब्लांचिंग परॉक्सीडेज़ व कैटालेज़ एंजाइमों को निष्क्रिय कर रंग व स्वाद सुरक्षित रखत",
-        "नाइट्रीकरण अवरोधक — नीम लेपन अमोनियम (NH4+) के नाइट्रेट (NO3−) में ऑक्सीकरण (नाइट्रीकरण) को धीमा कर दे"
+        "कथन I सही है, कथन II गलत है",
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I और कथन II दोनों गलत हैं",
+        "कथन I गलत है, कथन II सही है"
       ],
-      "a": 0,
-      "ee": "'Marketed surplus' is mismatched; its correct fact is: Marketable surplus = Total production − On-farm requirements (theoretical residual); Marketed surplus = a.",
-      "eh": "'विपणित अधिशेष' गलत सुमेलित है; सही तथ्य: विपणन योग्य अधिशेष = कुल उत्पादन − खेत की आवश्यकता; विपणित अधिशेष = वास्तव में बेची गई मात्रा। मजबूरी में।"
+      "a": 1,
+      "ee": "Both statements are verified: Mrig bahar & 0.40–0.45.",
+      "eh": "दोनों कथन सत्य हैं: मृग बहार और 0.40–0.45।"
     },
     {
       "s": "A",
@@ -219,24 +219,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N57_N58",
-      "qe": "Which of the following statements accurately describes 'Anaerobic to aerobic state' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'अवायवीय से वायवीय अवस्था' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Plant Physiology",
+      "qe": "In the light reactions of oxygenic photosynthesis (Z-scheme), the oxygen-evolving complex (OEC) that photolyses water molecules into O2, protons, and electrons is associated strictly with:",
+      "qh": "प्रकाश-संश्लेषण की प्रकाश अभिक्रिया (Z-स्कीम) में जल का प्रकाश-अपघटन कर O2, प्रोटॉन व इलेक्ट्रॉन मुक्त करने वाला ऑक्सीजन-विकास परिसर (OEC) किससे जुड़ा है?",
       "oe": [
-        "Diptera have only 1 pair of membranous forewings; hindwings are reduced to gyroscopic balancing knobs called halteres (Strepsiptera have for",
-        "Azolla pinnata is a free-floating aquatic fern symbiotically housing Anabaena azollae, fixing 30-50 kg N/ha per rice crop while suppressing ",
-        "Males (XY) are hemizygous for X-linked genes, so a single recessive allele on their lone X chromosome is immediately expressed phenotypicall",
-        "Under aerobic conditions, complete oxidation yields ~36–38 ATP/glucose vs only 2 ATP in anaerobic fermentation, so cells sharply curtail gly"
+        "Cytochrome b6f complex",
+        "Photosystem I (P700)",
+        "Photosystem II (P680)",
+        "ATP synthase (CF0-CF1)"
       ],
       "oh": [
-        "डिप्टेरा में केवल एक जोड़ी अग्रपंख होते हैं जबकि पश्चपंख संतुलन बनाने वाले गदानुमा हॉल्टियर्स (Halteres) में बदल जाते हैं।",
-        "एज़ोला पिन्नेटा एक जलीय फर्न है जो एनाबीना एज़ोली के सहजीवन से धान के खेत में 30-50 किग्रा N/हेक्टेयर स्थिर करता है।",
-        "पुरुष (XY) X-सहलग्न जीनों के लिए अर्धयुग्मज (Hemizygous) होते हैं, इसलिए एक अकेला अप्रभावी अलील भी तुरंत प्रकट हो जाता है।",
-        "अवायवीय से वायवीय अवस्था में आने पर अधिक ATP (36–38) बनने से ग्लूकोज खपत की दर तेजी से घट जाती है, इसे पाश्चर प्रभाव कहते हैं।"
+        "साइटोक्रोम b6f कॉम्प्लेक्स",
+        "फोटोसिस्टम I (P700)",
+        "फोटोसिस्टम II (P680)",
+        "ATP सिंथेज़ (CF0-CF1)"
       ],
-      "a": 3,
-      "ee": "Anaerobic to aerobic state: Under aerobic conditions, complete oxidation yields ~36–38 ATP/glucose vs only 2 ATP in anaerobic fermentation, so cells sharply curtail glycolysis (Pasteur effect).",
-      "eh": "अवायवीय से वायवीय अवस्था: अवायवीय से वायवीय अवस्था में आने पर अधिक ATP (36–38) बनने से ग्लूकोज खपत की दर तेजी से घट जाती है, इसे पाश्चर प्रभाव कहते हैं।"
+      "a": 2,
+      "ee": "Water photolysis occurs on the lumen side of PS-II (P680) catalyzed by the Mn4CaO5 cluster (requiring Mn2+, Cl−, and Ca2+), releasing atmospheric O2.",
+      "eh": "जल का प्रकाश-अपघटन PS-II (P680) के ल्यूमेन पक्ष पर Mn-Ca-Cl क्लस्टर द्वारा होता है जिससे ऑक्सीजन गैस मुक्त होती है।"
     },
     {
       "s": "A",
@@ -261,24 +261,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N57_N58",
-      "qe": "Match List-I with List-II:\nList-I: A. Bitter gourd (Momordica charantia) | B. Matching dose to real-time canopy vigor | C. Maximize light interception in high-dens | D. Genetic advance (% mean)\nList-II: I. NDVI optical sensors measure canopy reflectance (NIR vs Re | II. Genetic Advance as % of Mean (GAM) combined with high heri | III. Bitter gourd (karela) contains momordicin (bitterness), ch | IV. Espalier and Tatura/V-trellis create narrow 2D fruiting wa",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. करेला (Momordica charantia) | B. वास्तविक फसल हरियाली अनुसार खुराक देकर | C. सघन पंक्तियों में अधिकतम प्रकाश अवशोषण | D. आनुवंशिक उन्नति (% माध्य)\nसूची-II: I. NDVI सेंसर वास्तविक समय में फसल की हरियाली मापते हैं जिससे | II. उच्च वंशागतित्व के साथ उच्च आनुवंशिक उन्नति (% माध्य) योगा | III. करेले में मोमॉर्डिसिन (कड़वाहट) व कैरेंटिन (मधुमेह-रोधी) ह | IV. एस्पालियर प्रणाली संकरी द्विमीय फलदायी दीवार बनाती है, जिस",
+      "source_type": "New",
+      "qe": "What is the standard SI unit used to express the Electrical Conductivity (EC) of a saturated soil paste extract (ECe) in soil salinity testing?",
+      "qh": "मृदा लवणता परीक्षण में संतृप्त मृदा पेस्ट अर्क की विद्युत चालकता (ECe) व्यक्त करने की मानक SI इकाई क्या है?",
       "oe": [
-        "A-IV, B-III, C-II, D-I",
-        "A-III, B-I, C-IV, D-II",
-        "A-I, B-II, C-III, D-IV",
-        "A-II, B-IV, C-I, D-III"
+        "cmol(p+) per kg",
+        "dS per metre",
+        "mg per litre",
+        "kPa per bar"
       ],
       "oh": [
-        "A-IV, B-III, C-II, D-I",
-        "A-III, B-I, C-IV, D-II",
-        "A-I, B-II, C-III, D-IV",
-        "A-II, B-IV, C-I, D-III"
+        "cmol(p+) प्रति किग्रा",
+        "dS प्रति मीटर",
+        "मिग्रा प्रति लीटर",
+        "kPa प्रति बार"
       ],
       "a": 1,
-      "ee": "Correct match: A-III (Bitter gourd (Momordica charantia)), B-I (Matching dose to real-time canopy vigor), C-IV (Maximize light interception in high-density walls), D-II (Genetic advance (% mean)).",
-      "eh": "सही मिलान: A-III (करेला (Momordica charantia)), B-I (वास्तविक फसल हरियाली अनुसार खुराक देकर), C-IV (सघन पंक्तियों में अधिकतम प्रकाश अवशोषण), D-II (आनुवंशिक उन्नति (% माध्य))।"
+      "ee": "Electrical conductivity is expressed in deciSiemens per metre (dS/m), which is numerically identical to the older unit mmhos/cm.",
+      "eh": "विद्युत चालकता की मानक SI इकाई डेसी-सीमेंस प्रति मीटर (dS/m) है, जो पुरानी इकाई mmhos/cm के संख्यात्मक रूप से बराबर होती है।"
     },
     {
       "s": "A",
@@ -324,24 +324,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N57_N58",
-      "qe": "Which of the following statements accurately describes 'Imazethapyr' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'इमेज़ेथापायर' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Agronomy",
+      "qe": "Which dryland tillage operation creates small earthen cross-dams at regular intervals along furrows to trap rainwater in situ and prevent lateral runoff?",
+      "qh": "कौन सी शुष्कभूमि भूपरिष्करण क्रिया कूड़ों के भीतर नियमित अंतराल पर छोटे मिट्टी के अवरोध बनाकर वर्षा जल को स्व-स्थाने रोकती है?",
       "oe": [
-        "The first moult (J1 to J2) occurs inside the egg; the vermiform J2 hatches out as the motile infective stage and penetrates root tips.",
-        "KMS releases sulphur dioxide (SO₂), which bleaches anthocyanin pigments and corrodes tin cans; thus KMS is used in light-colored juices (lim",
-        "Seasonal calendars map monthly patterns of rainfall, cropping, pests, and labor; Venn (chapati) diagrams show institutional relationships; t",
-        "Imazethapyr (imidazolinone group, ALS inhibitor) is widely used at 75-100 g a.i./ha at 15-20 DAS in legumes (soybean, groundnut, pulses)."
+        "Stubble mulching",
+        "Blind hoeing",
+        "Subsoil ripping",
+        "Tied ridging"
       ],
       "oh": [
-        "प्रथम निर्मोचन (J1 से J2) अंडे के अंदर होता है; कृमि-रूप J2 बाहर निकलकर जड़ों में प्रवेश करने वाली संक्रामक अवस्था है।",
-        "KMS से निकली SO₂ एंथोसायनिन वर्णक का रंग उड़ा (ब्लीच) देती है; अतः गहरे रंग के उत्पादों में सोडियम बेंजोएट व हल्के रंग में KMS प्रयुक्त होता",
-        "मौसमी कैलेंडर मासिक वर्षा, फसल, श्रम व कीट पैटर्न दर्शाता है; वेन आरेख संस्थागत संबंध और ट्रांसेक्ट वॉक पारिस्थितिक क्षेत्र दर्शाता है।",
-        "इमेज़ेथापायर (ALS अवरोधक) सोयाबीन, मूँगफली व दलहनों में बुवाई के 15-20 दिन बाद अंकुरण-पश्चात नियंत्रण हेतु सर्वाधिक प्रचलित है।"
+        "स्टबल मल्चिंग",
+        "अंधी गुड़ाई",
+        "सबसॉइल रिपिंग",
+        "टाइड रिजिंग"
       ],
       "a": 3,
-      "ee": "Imazethapyr: Imazethapyr (imidazolinone group, ALS inhibitor) is widely used at 75-100 g a.i./ha at 15-20 DAS in legumes (soybean, groundnut, pulses).",
-      "eh": "इमेज़ेथापायर: इमेज़ेथापायर (ALS अवरोधक) सोयाबीन, मूँगफली व दलहनों में बुवाई के 15-20 दिन बाद अंकुरण-पश्चात नियंत्रण हेतु सर्वाधिक प्रचलित है।"
+      "ee": "Tied ridging (basin listing) forms miniature impounding basins along furrows, preventing runoff and maximizing in-situ moisture recharge in semi-arid alfisols.",
+      "eh": "टाइड रिजिंग (बेसिन लिस्टिंग) कूड़ों में छोटे बाँध बनाकर वर्षा जल का अपवाह रोकता है और स्व-स्थाने नमी संचित करता है।"
     },
     {
       "s": "A",
@@ -366,9 +366,9 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N57_N58",
-      "qe": "Match List-I with List-II:\nList-I: A. Rolling resistance, friction & wheel sli | B. Maintaining constant engine speed | C. Mrig bahar | D. Nickel\nList-II: I. The governor automatically adjusts fuel delivery to the in | II. Nickel (Ni) is the 17th essential element (functional cons | III. Power flow: IHP -> (-friction) -> BHP -> (-gearbox, rollin | IV. Mrig bahar flowers in June–July and yields sweet, pest-fre",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. घर्षण, रोलिंग प्रतिरोध व पहिया फिसलन | B. स्थिर इंजन गति बनाए रखना | C. मृग बहार | D. निकेल\nसूची-II: I. गवर्नर खेत में भार (लोड) घटने-बढ़ने पर ईंधन आपूर्ति को स्व | II. निकेल (Ni) 17वाँ आवश्यक पोषक तत्व है, जो यूरिएज़ एंजाइम का | III. ट्रांसमिशन घर्षण, मृदा रोलिंग प्रतिरोध व पहियों की फिसलन क | IV. मृग बहार (जून–जुलाई पुष्पन) से नवंबर–जनवरी में मीठे व कीट-",
+      "source_type": "Combined_N27_N28",
+      "qe": "Match List-I with List-II:\nList-I: A. Zea mays everta | B. Mitochondrial matrix | C. Giant cells | D. 2.5 mm or more\nList-II: I. Glycolysis occurs in the cytosol; Pyruvate enters the mito | II. IMD defines a meteorological rainy day as >= 2.5 mm rainfa | III. Maize groups: Everta = Popcorn; Saccharata = Sweet corn; I | IV. Meloidogyne induces 5–7 multinucleate Giant Cells via repe",
+      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. जिया मेज़ एवर्टा | B. माइटोकॉन्ड्रियल मैट्रिक्स | C. विशाल कोशिकाएँ (Giant cells) | D. 2.5 मिमी या अधिक\nसूची-II: I. ग्लाइकोलिसिस कोशिकाद्रव्य में जबकि लिंक अभिक्रिया व क्रेब् | II. IMD के अनुसार 24 घंटे में 2.5 मिमी या अधिक वर्षा होने पर उ | III. एवर्टा = पॉपकॉर्न, सैकेराटा = स्वीट कॉर्न, इंड्यूराटा = फ् | IV. मेलोइडोगाइन बिना कोशिका विभाजन के केंद्रक विभाजन से 'विशाल",
       "oe": [
         "A-I, B-II, C-III, D-IV",
         "A-III, B-I, C-IV, D-II",
@@ -382,29 +382,29 @@
         "A-IV, B-III, C-II, D-I"
       ],
       "a": 1,
-      "ee": "Correct match: A-III (Rolling resistance, friction & wheel slip), B-I (Maintaining constant engine speed), C-IV (Mrig bahar), D-II (Nickel).",
-      "eh": "सही मिलान: A-III (घर्षण, रोलिंग प्रतिरोध व पहिया फिसलन), B-I (स्थिर इंजन गति बनाए रखना), C-IV (मृग बहार), D-II (निकेल)।"
+      "ee": "Correct match: A-III (Zea mays everta), B-I (Mitochondrial matrix), C-IV (Giant cells), D-II (2.5 mm or more).",
+      "eh": "सही मिलान: A-III (जिया मेज़ एवर्टा), B-I (माइटोकॉन्ड्रियल मैट्रिक्स), C-IV (विशाल कोशिकाएँ (Giant cells)), D-II (2.5 मिमी या अधिक)।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N57_N58",
-      "qe": "Regarding Basidiomycetes (smuts and rusts) & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "बेसिडियोमाइसीट्स (कंड व रतुआ) एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "Subject_Test",
+      "qe": "In groundnut, which botanical growth habit type has a shorter duration (95–105 days), lacks seed dormancy, and matures synchronously at the plant base?",
+      "qh": "मूंगफली का कौन सा वानस्पतिक वृद्धि प्रकार कम अवधि (95–105 दिन) का होता है, जिसमें बीज सुषुप्तावस्था नहीं होती और फलियां जड़ के पास एक साथ पकती हैं?",
       "oe": [
-        "Basidiomycetes (smuts and rusts) — Oxathiins inhibit succinate dehydrogenase (Complex II) in Basidiomycetes: Carboxin",
-        "Maximize light interception in high-densit — Mrig bahar flowers in June–July and yields sweet, pest-free winter fruits (Nov–Jan",
-        "0.40–0.45 — Modern semi-dwarf wheat and rice achieve HI of ~0.40–0.45 (40–45%), whereas tradit",
-        "Mrig bahar — Mrig bahar flowers in June–July and yields sweet, pest-free winter fruits (Nov–Jan"
+        "Trailing wild type",
+        "Spreading type",
+        "Semi-spreading type",
+        "Bunch type"
       ],
       "oh": [
-        "बेसिडियोमाइसीट्स (कंड व रतुआ) — ऑक्साथीन कवकनाशी बेसिडियोमाइसीट्स के सक्सिनेट डिहाइड्रोजिनेज को रोकते हैं; कार्बोक",
-        "सघन पंक्तियों में अधिकतम प्रकाश अवशोषण — मृग बहार (जून–जुलाई पुष्पन) से नवंबर–जनवरी में मीठे व कीट-मुक्त शीतकालीन अमरूद मिल",
-        "0.40–0.45 — आधुनिक बौनी गेहूँ व धान किस्मों का हार्वेस्ट इंडेक्स ~0.40–0.45 (40–45%) होता है।",
-        "मृग बहार — मृग बहार (जून–जुलाई पुष्पन) से नवंबर–जनवरी में मीठे व कीट-मुक्त शीतकालीन अमरूद मिल"
+        "लता जंगली प्रकार",
+        "फैलने वाला प्रकार",
+        "अर्ध-फैलने वाला प्रकार",
+        "गुच्छेदार प्रकार"
       ],
-      "a": 1,
-      "ee": "'Maximize light interception in high-density walls' is mismatched; its correct fact is: Espalier and Tatura/V-trellis create narrow 2D fruiting walls that maximize light exposure, fruit color, .",
-      "eh": "'सघन पंक्तियों में अधिकतम प्रकाश अवशोषण' गलत सुमेलित है; सही तथ्य: एस्पालियर प्रणाली संकरी द्विमीय फलदायी दीवार बनाती है, जिससे सघन बागों में सूर्यप्रकाश, फल का रंग व तुड़ा।"
+      "a": 3,
+      "ee": "Bunch (erect/Spanish-Valencia, Arachis hypogaea ssp. fastigiata) matures in 95–105 days with no seed dormancy; Virginia spreading types (ssp. hypogaea) take 125–140 days with dormancy.",
+      "eh": "गुच्छेदार (Bunch) मूंगफली 95–105 दिन में पकती है और इसमें बीज सुषुप्तावस्था नहीं होती, जबकि फैलने वाली किस्मों में सुषुप्तावस्था होती है।"
     },
     {
       "s": "A",
@@ -471,45 +471,45 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N57_N58",
-      "qe": "Match List-I with List-II:\nList-I: A. 40% protein and 20% oil | B. Inactivate oxidative enzymes like peroxi | C. Linkage drag | D. 0.40–0.45\nList-II: I. Blanching inactivates peroxidase and catalase enzymes that | II. Modern semi-dwarf wheat and rice achieve HI of ~0.40–0.45  | III. Soybean seeds contain ~40–42% high-quality protein and ~20 | IV. Linkage drag refers to tightly linked deleterious chromoso",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. 40% प्रोटीन और 20% तेल | B. परॉक्सीडेज़ जैसे ऑक्सीकारी एंजाइम निष्क् | C. सहलग्नता कर्षण | D. 0.40–0.45\nसूची-II: I. ब्लांचिंग परॉक्सीडेज़ व कैटालेज़ एंजाइमों को निष्क्रिय कर  | II. आधुनिक बौनी गेहूँ व धान किस्मों का हार्वेस्ट इंडेक्स ~0.40 | III. सोयाबीन में लगभग 40–42% प्रोटीन और 20% तेल होता है (जबकि म | IV. सहलग्नता कर्षण (Linkage drag) में लक्ष्य जीन के निकट स्थित",
+      "source_type": "PDF",
+      "qe": "Under the National Programme for Organic Production (NPOP), which nodal agency administers organic accreditation and certification standards in India?",
+      "qh": "राष्ट्रीय जैविक उत्पादन कार्यक्रम (NPOP) के तहत भारत में जैविक प्रमाणीकरण मानकों का संचालन कौन सी नोडल एजेंसी करती है?",
       "oe": [
-        "A-II, B-IV, C-I, D-III",
-        "A-IV, B-III, C-II, D-I",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II"
+        "NABARD",
+        "FSSAI",
+        "APEDA",
+        "ICAR"
       ],
       "oh": [
-        "A-II, B-IV, C-I, D-III",
-        "A-IV, B-III, C-II, D-I",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II"
+        "नाबार्ड (NABARD)",
+        "एफएसएसएआई (FSSAI)",
+        "एपीडा (APEDA)",
+        "आईसीएआर (ICAR)"
       ],
-      "a": 3,
-      "ee": "Correct match: A-III (40% protein and 20% oil), B-I (Inactivate oxidative enzymes like peroxidase), C-IV (Linkage drag), D-II (0.40–0.45).",
-      "eh": "सही मिलान: A-III (40% प्रोटीन और 20% तेल), B-I (परॉक्सीडेज़ जैसे ऑक्सीकारी एंजाइम निष्क्रिय करना), C-IV (सहलग्नता कर्षण), D-II (0.40–0.45)।"
+      "a": 2,
+      "ee": "APEDA (Ministry of Commerce & Industry) implements NPOP (launched 2001) and regulates the 'India Organic' trademark.",
+      "eh": "एपीडा (APEDA) राष्ट्रीय जैविक उत्पादन कार्यक्रम (NPOP, 2001) का क्रियान्वयन और 'इंडिया ऑर्गेनिक' लोगो का नियमन करता है।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N57_N58",
-      "qe": "Regarding Marketed surplus & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "विपणित अधिशेष एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "Plant Pathology",
+      "qe": "The devastating Great Bengal Famine of 1943 (causing ~2 million deaths) was triggered by an epiphytotic of Brown Spot of Rice caused by:",
+      "qh": "1943 के विनाशकारी बंगाल अकाल (लगभग 20 लाख मृत्यु) का कारण बना धान का भूरा धब्बा (Brown Spot) रोग किस कवक से होता है?",
       "oe": [
-        "0.40–0.45 — Modern semi-dwarf wheat and rice achieve HI of ~0.40–0.45 (40–45%), whereas tradit",
-        "Marketed surplus — Marketable surplus = Total production − On-farm requirements (theoretical residual",
-        "Maximize light interception in high-densit — Only 100–150 g of botanical True Potato Seed (TPS) is needed to raise seedlings/se",
-        "100 to 150 grams — Only 100–150 g of botanical True Potato Seed (TPS) is needed to raise seedlings/se"
+        "Rhizoctonia solani",
+        "Magnaporthe oryzae",
+        "Xanthomonas oryzae",
+        "Bipolaris oryzae"
       ],
       "oh": [
-        "0.40–0.45 — आधुनिक बौनी गेहूँ व धान किस्मों का हार्वेस्ट इंडेक्स ~0.40–0.45 (40–45%) होता है।",
-        "विपणित अधिशेष — विपणन योग्य अधिशेष = कुल उत्पादन − खेत की आवश्यकता; विपणित अधिशेष = वास्तव में बेच",
-        "सघन पंक्तियों में अधिकतम प्रकाश अवशोषण — 1 हेक्टेयर क्षेत्र के लिए केवल 100–150 ग्राम ट्रू पोटैटो सीड (TPS) पर्याप्त होता ह",
-        "100 से 150 ग्राम — 1 हेक्टेयर क्षेत्र के लिए केवल 100–150 ग्राम ट्रू पोटैटो सीड (TPS) पर्याप्त होता ह"
+        "राइजोक्टोनिया सोलानी",
+        "मैग्नापोर्थे ओराइजी",
+        "जैंथोमोनास ओराइजी",
+        "बाइपोलैरिस ओराइजी"
       ],
-      "a": 2,
-      "ee": "'Maximize light interception in high-density walls' is mismatched; its correct fact is: Espalier and Tatura/V-trellis create narrow 2D fruiting walls that maximize light exposure, fruit color, .",
-      "eh": "'सघन पंक्तियों में अधिकतम प्रकाश अवशोषण' गलत सुमेलित है; सही तथ्य: एस्पालियर प्रणाली संकरी द्विमीय फलदायी दीवार बनाती है, जिससे सघन बागों में सूर्यप्रकाश, फल का रंग व तुड़ा।"
+      "a": 3,
+      "ee": "Brown spot of rice is caused by Bipolaris oryzae (formerly Helminthosporium oryzae); Irish Famine (1845) was caused by Late Blight of potato (Phytophthora infestans).",
+      "eh": "बंगाल अकाल (1943) धान के भूरे धब्बे (बाइपोलैरिस/हेल्मिंथोस्पोरियम ओराइजी) तथा आयरिश अकाल (1845) आलू के पछेती झुलसा से हुआ था।"
     },
     {
       "s": "A",

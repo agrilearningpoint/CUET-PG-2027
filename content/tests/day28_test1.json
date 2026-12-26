@@ -10,23 +10,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In H.H. Flor's gene-for-gene hypothesis (worked out in flax rust, Melampsora lini), an incompatible (resistant) host-pathogen reaction occurs ONLY when:",
-      "qh": "एच.एच. फ्लोर की जीन-फॉर-जीन परिकल्पना (अलसी का रतुआ, Melampsora lini) के अनुसार, प्रतिरोधी (असंगत) प्रतिक्रिया केवल तब होती है जब:",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Lagging strand during replication, Because DNA polymerase synthesizes only in 5'->3' direction, the 5'->3' template (lagging strand) is replicated discontinuous.\nStatement II: Brassica juncea (Indian mustard) is characterized as Myrosinase hydrolyzes sinigrin (a glucosinolate) into allyl isothiocyanate giving pungency; erucic acid is a long-chain .",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: प्रतिकृति के समय लैगिंग रज्जुक पर के संदर्भ में, DNA पॉलीमरेज़ केवल 5'→3' दिशा में संश्लेषण करता है, अतः लैगिंग रज्जुक पर असतत ओकाज़ाकी खंड बनते हैं जिन्हें DNA लाइगेज़ जोड़त।\nकथन II: ब्रैसिका जंसिया (भारतीय सरसों) की मुख्य विशेषता माइरोसिनेज़ एंजाइम सिनिग्रिन को एलाइल आइसोथियोसाइनेट में बदलता है जिससे सरसों तेल में तीखापन आता है; इरूसिक अम्ल एक वसा  है।",
       "oe": [
-        "Host R-gene meets pathogen Avr-gene",
-        "Host r-gene meets pathogen avr-gene",
-        "Host R-gene meets pathogen avr-gene",
-        "Host r-gene meets pathogen Avr-gene"
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct, Statement II is incorrect",
+        "Statement I is incorrect, Statement II is correct"
       ],
       "oh": [
-        "परपोषी R-जीन और रोगजनक Avr-जीन मिलें",
-        "परपोषी r-जीन और रोगजनक avr-जीन मिलें",
-        "परपोषी R-जीन और रोगजनक avr-जीन मिलें",
-        "परपोषी r-जीन और रोगजनक Avr-जीन मिलें"
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I और कथन II दोनों गलत हैं",
+        "कथन I सही है, कथन II गलत है",
+        "कथन I गलत है, कथन II सही है"
       ],
-      "a": 0,
-      "ee": "In Flor's gene-for-gene model, resistance (incompatibility) requires a matching dominant resistance gene (R) in the host and dominant avirulence gene (Avr) in the pathogen.",
-      "eh": "फ्लोर के मॉडल में प्रतिरोधकता (असंगतता) के लिए परपोषी में प्रभावी R-जीन और रोगजनक में प्रभावी Avr-जीन का मिलन आवश्यक है।"
+      "a": 2,
+      "ee": "Statement I is correct (Lagging strand during replication); Statement II mismatches Allyl isothiocyanate onto Brassica juncea (Indian mustard).",
+      "eh": "कथन I सही है (प्रतिकृति के समय लैगिंग रज्जुक पर); कथन II में एलाइल आइसोथियोसाइनेट की विशेषता ब्रैसिका जंसिया (भारतीय सरसों) पर गलत जोड़ी गई है।"
     },
     {
       "s": "A",

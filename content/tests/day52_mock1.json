@@ -576,24 +576,24 @@
     },
     {
       "s": "A",
-      "source_type": "Soil Science",
-      "qe": "In the biological nitrification sequence in well-aerated soils, the autotrophic bacteria Nitrosomonas and Nitrobacter respectively oxidize:",
-      "qh": "सुवातित मृदाओं में जैविक नाइट्रीकरण क्रम में स्वपोषी जीवाणु नाइट्रोसोमोनास और नाइट्रोबैक्टर क्रमशः किसका ऑक्सीकरण करते हैं?",
+      "source_type": "Plant Pathology",
+      "qe": "In plant disease epidemiology, 'Horizontal resistance' (Vanderplank) slows down an epidemic in the field primarily by reducing the:",
+      "qh": "पादप रोग महामारी विज्ञान (वेंडरप्लैंक) में 'क्षैतिज प्रतिरोध' (Horizontal resistance) खेत में महामारी की गति को मुख्य रूप से किसे घटाकर धीमा करता है?",
       "oe": [
-        "Organic N to NH4+, then to N2O",
-        "NO3- to NO2-, then NO2- to N2",
-        "N2 to NH3, then NH3 to urea",
-        "NH4+ to NO2-, then NO2- to NO3-"
+        "Host chromosome number (2n)",
+        "Initial inoculum level (x0)",
+        "Apparent infection rate (r)",
+        "Seed germination percentage"
       ],
       "oh": [
-        "कार्बनिक N को NH4+ में, फिर N2O में",
-        "NO3⁻ को NO2⁻ में, फिर NO2⁻ को N2 में",
-        "N2 को NH3 में, फिर NH3 को यूरिया में",
-        "NH4+ को NO2⁻ में, फिर NO2⁻ को NO3⁻ में"
+        "परपोषी गुणसूत्र संख्या (2n) को",
+        "प्रारंभिक संरोप स्तर (x0) को",
+        "आभासी संक्रमण दर (r) को",
+        "बीज अंकुरण प्रतिशतता को"
       ],
-      "a": 3,
-      "ee": "Nitrosomonas oxidizes ammonium (NH4+) to nitrite (NO2-), and Nitrobacter subsequently oxidizes nitrite (NO2-) to nitrate (NO3-).",
-      "eh": "नाइट्रोसोमोनास अमोनियम (NH4+) को नाइट्राइट (NO2⁻) में और नाइट्रोबैक्टर नाइट्राइट को नाइट्रेट (NO3⁻) में ऑक्सीकृत करता है।"
+      "a": 2,
+      "ee": "Vertical resistance lowers effective initial inoculum (x0) delaying epidemic start, whereas horizontal resistance lowers the apparent infection rate (r) slowing disease progress.",
+      "eh": "ऊर्ध्वाधर प्रतिरोध प्रारंभिक संरोप (x0) घटाता है, जबकि क्षैतिज प्रतिरोध आभासी संक्रमण दर (r) घटाकर महामारी को धीमा करता है।"
     },
     {
       "s": "A",

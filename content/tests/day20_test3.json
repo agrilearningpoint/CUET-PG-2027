@@ -72,45 +72,45 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N39_N40",
-      "qe": "Match List-I with List-II:\nList-I: A. Tomato fruit borer | B. Selective broadleaf herbicide | C. Rent of owned land and interest | D. Beauveria bassiana\nList-II: I. 2,4-D at herbicidal doses (>500 ppm) selectively kills dic | II. Beauveria bassiana causes white muscardine; Metarhizium an | III. Srinivasan et al. (IIHR) showed synchronized flowering of  | IV. CACP cost hierarchy: A1 (paid-out costs) -> A2 (A1 + rent ",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. टमाटर फल छेदक | B. चयनात्मक चौड़ी-पत्ती शाकनाशी | C. स्वयं की भूमि का किराया व ब्याज | D. ब्यूवेरिया बैसियाना\nसूची-II: I. अधिक सांद्रता पर 2,4-D अनाज फसलों में चौड़ी पत्ती वाले द्व | II. ब्यूवेरिया बैसियाना व्हाइट मस्कार्डिन रोग और मेटाराइज़ियम  | III. अफ्रीकन गेंदे के फूल टमाटर फल छेदक (Helicoverpa armigera)  | IV. लागत C2 में A2+FL के अतिरिक्त किसान की स्वयं की भूमि का अन",
+      "source_type": "Subject_Test",
+      "qe": "A Synthetic variety differs fundamentally from a Composite variety in cross-pollinated crops because the constituent inbreds of a synthetic variety are ALWAYS tested for:",
+      "qh": "पर-परागित फसलों में संश्लेषित (Synthetic) किस्म संयुक्त (Composite) किस्म से मूलतः भिन्न होती है क्योंकि इसके घटक अंतःप्रजात सदैव किसके लिए परीक्षित होते हैं?",
       "oe": [
-        "A-III, B-I, C-IV, D-II",
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV",
-        "A-IV, B-III, C-II, D-I"
+        "General combining ability",
+        "Specific combining ability",
+        "Recessive lethal genes",
+        "Cytoplasmic sterility"
       ],
       "oh": [
-        "A-III, B-I, C-IV, D-II",
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV",
-        "A-IV, B-III, C-II, D-I"
+        "सामान्य संयोजन क्षमता (GCA)",
+        "विशिष्ट संयोजन क्षमता (SCA)",
+        "अप्रभावी घातक जीन",
+        "कोशिकाद्रव्यी बंध्यता"
       ],
       "a": 0,
-      "ee": "Correct match: A-III (Tomato fruit borer), B-I (Selective broadleaf herbicide), C-IV (Rent of owned land and interest), D-II (Beauveria bassiana).",
-      "eh": "सही मिलान: A-III (टमाटर फल छेदक), B-I (चयनात्मक चौड़ी-पत्ती शाकनाशी), C-IV (स्वयं की भूमि का किराया व ब्याज), D-II (ब्यूवेरिया बैसियाना)।"
+      "ee": "Synthetic varieties are constituted from inbreds/lines tested for high General Combining Ability (GCA) via polycross/topcross; composites are not GCA-tested.",
+      "eh": "संश्लेषित किस्म के घटक उच्च सामान्य संयोजन क्षमता (GCA) हेतु परीक्षित होते हैं, जबकि कम्पोजिट में GCA परीक्षण अनिवार्य नहीं होता।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N39_N40",
-      "qe": "Regarding Concentric target-board brown rings & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "संकेंद्रित लक्ष्य-पट्ट (Target-board एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "New",
+      "qe": "What is the most effective Insecticide Resistance Management (IRM) tactic recommended by IRAC to delay target-site resistance in field crops?",
+      "qh": "खेत की फसलों में लक्ष्य-स्थल कीटनाशी प्रतिरोध को टालने हेतु IRAC द्वारा अनुशंसित सबसे प्रभावी प्रतिरोध प्रबंधन (IRM) रणनीति क्या है?",
       "oe": [
-        "Simple interest diseases — e-NWR allows farmers to store produce safely during post-harvest price lows and ob",
-        "Concentric target-board brown rings — Alternaria solani produces dark brown necrotic spots with concentric 'target-board",
-        "Pledge loan without distress sale — e-NWR allows farmers to store produce safely during post-harvest price lows and ob",
-        "25 percent juice, 40 percent TSS — FSSAI beverage standards: Squash >=25% juice & >=40% TSS; Cordial >=25% clarified "
+        "Increasing spray dose every week",
+        "Spraying sub-lethal prophylactic doses",
+        "Using one broad-spectrum molecule",
+        "Rotating different IRAC MoA groups"
       ],
       "oh": [
-        "सरल ब्याज रोग चक्र — e-NWR से किसान कटाई के समय कम दाम पर उपज बेचने से बचते हैं और गोदाम में रखी उपज पर",
-        "संकेंद्रित लक्ष्य-पट्ट (Target-board) छल्ल — ऑल्टरनेरिया सोलानाई पुरानी निचली पत्तियों पर संकेंद्रित छल्लों (Target-board) वाले",
-        "मजबूरी में बिक्री बिना बंधक ऋण — e-NWR से किसान कटाई के समय कम दाम पर उपज बेचने से बचते हैं और गोदाम में रखी उपज पर",
-        "25 प्रतिशत रस, 40 प्रतिशत TSS — स्क्वैश में न्यूनतम 25% रस व 40% TSS (कॉर्डियल 30% TSS, क्रश 55% TSS, सिरप 65% TSS"
+        "हर सप्ताह छिड़काव मात्रा बढ़ाना",
+        "अल्प-घातक निवारक छिड़काव करना",
+        "एक ही व्यापक अणु का उपयोग",
+        "विभिन्न IRAC क्रियाविधि समूहों का चक्रीकरण"
       ],
-      "a": 0,
-      "ee": "'Simple interest diseases' is mismatched; its correct fact is: Monocyclic diseases lack significant secondary spread within the same season and behave mathematically li.",
-      "eh": "'सरल ब्याज रोग चक्र' गलत सुमेलित है; सही तथ्य: एकचक्रिय रोगों में एक मौसम में द्वितीयक प्रसार नहीं होता, अतः इन्हें सरल ब्याज रोग (Simple Interest Disea।"
+      "a": 3,
+      "ee": "Rotating insecticides from distinct IRAC Mode-of-Action (MoA) groups across pest generations (rather than brand names of the same group) prevents continuous selection of one resistance allele.",
+      "eh": "विभिन्न पीढ़ियों में अलग-अलग IRAC क्रियाविधि (MoA) समूह के कीटनाशियों का अदल-बदल कर उपयोग प्रतिरोध विकास को रोकता है।"
     },
     {
       "s": "A",
@@ -135,24 +135,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N39_N40",
-      "qe": "Which of the following statements accurately describes 'Single urgent community problem' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'एकल तात्कालिक सामुदायिक समस्या' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Combined_N43_N44",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding ELISA assay, ELISA (Enzyme-Linked Immunosorbent Assay, introduced to plant virology by Clark & Adams, 1977) detects viral coat proteins wi.\nStatement II: Regarding Sindhu, Sindhu (Ratna x Alphonso) is the world's first seedless mango cultivar with an ultra-thin stone (~6-7 g) and free from spongy.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: एलाइजा (ELISA) परीक्षण के संदर्भ में, एलाइजा (ELISA) एंटीबॉडी-एंटीजन अभिक्रिया द्वारा पादप विषाणुओं की त्वरित पहचान करता है; बेयरमैन कीप सूत्रकृमि पृथक्करण हेतु है।\nकथन II: सिंधु के संदर्भ में, सिंधु (रत्ना × अल्फांसो) विश्व की पहली बीज-रहित आम की किस्म है जिसमें अत्यंत पतली गुठली होती है और स्पंजी ऊतक नहीं लगता।।",
       "oe": [
-        "An extension campaign (e.g., rat eradication, locust control, stubble management) mobilizes multiple channels intensively for a short period",
-        "Hedging shifts price risk from physical commodity holders to speculators by holding equal and opposite positions in spot and futures markets",
-        "Humic fractions: Fulvic acid = soluble in BOTH alkali and acid (lowest MW, yellow); Humic acid = soluble in alkali, insoluble in acid (dark ",
-        "Lab to Land Programme (LLP, 1979) targeted 50,000 small/marginal farm families on ICAR's Golden Jubilee; National Demonstration started in 1"
+        "Both Statement I and Statement II are correct",
+        "Statement I is incorrect, Statement II is correct",
+        "Statement I is correct, Statement II is incorrect",
+        "Both Statement I and Statement II are incorrect"
       ],
       "oh": [
-        "विस्तार अभियान (जैसे चूहा उन्मूलन या पराली प्रबंधन) किसी एक तात्कालिक व्यापक सामुदायिक समस्या के समाधान हेतु अल्पकाल में बहु-माध्यम से चलाया",
-        "हेजिंग में हाजिर और वायदा बाजार में विपरीत स्थिति लेकर मूल्य उतार-चढ़ाव के जोखिम से सुरक्षा प्राप्त की जाती है।",
-        "फल्विक अम्ल क्षार व अम्ल दोनों में घुलनशील; ह्यूमिक अम्ल क्षार में घुलनशील व अम्ल में अघुलनशील; ह्यूमिन दोनों में अघुलनशील होता है।",
-        "लैब टू लैंड कार्यक्रम (1979) ICAR की स्वर्ण जयंती पर लघु व सीमांत किसानों हेतु शुरू किया गया था।"
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I गलत है, कथन II सही है",
+        "कथन I सही है, कथन II गलत है",
+        "कथन I और कथन II दोनों गलत हैं"
       ],
       "a": 0,
-      "ee": "Single urgent community problem: An extension campaign (e.g., rat eradication, locust control, stubble management) mobilizes multiple channels intensively for a short period to solve one urgent widespread problem.",
-      "eh": "एकल तात्कालिक सामुदायिक समस्या: विस्तार अभियान (जैसे चूहा उन्मूलन या पराली प्रबंधन) किसी एक तात्कालिक व्यापक सामुदायिक समस्या के समाधान हेतु अल्पकाल में बहु-माध्यम से चलाया जाता है।"
+      "ee": "Both statements are verified: ELISA assay & Sindhu.",
+      "eh": "दोनों कथन सत्य हैं: एलाइजा (ELISA) परीक्षण और सिंधु।"
     },
     {
       "s": "A",
@@ -240,87 +240,87 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N39_N40",
-      "qe": "Which of the following statements accurately describes 'Dhurrin glycoside' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'धुरिन ग्लाइकोसाइड' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Ag Engineering & Statistics",
+      "qe": "In soil and water conservation engineering, 'Manning's Formula' (V = [1/n] R^(2/3) S^(1/2)) is routinely used to compute flow velocity inside:",
+      "qh": "मृदा एवं जल संरक्षण अभियांत्रिकी में 'मैनिंग का सूत्र' (V = [1/n] R^(2/3) S^(1/2)) नियमित रूप से किसमें जल प्रवाह वेग ज्ञात करने हेतु प्रयुक्त होता है?",
       "oe": [
-        "The wax-pellet thermostat valve blocks coolant circulation to the radiator until engine block coolant reaches ~80°C, preventing cold-wear an",
-        "Stage II starts where APP = MPP (EP = 1) and ends where MPP = 0 (TPP is max, EP = 0). Exact economic optimum occurs inside Stage II where MV",
-        "Indian Insecticides Rules toxicity bands (oral LD50 mg/kg): Red (1-50, Extremely toxic), Yellow (51-500, Highly toxic), Blue (501-5000, Mode",
-        "Young stressed sorghum accumulates dhurrin (a cyanogenic glycoside), which hydrolyzes to toxic HCN (prussic acid) in the rumen; safe harvest"
+        "Open irrigation channels and waterways",
+        "Pressurized drip emitter laterals",
+        "Submerged centrifugal pump impellers",
+        "Deep confined artesian aquifers"
       ],
       "oh": [
-        "थर्मोस्टेट वाल्व इंजन के ~80°C तापमान तक पहुँचने तक कूलेंट को रेडिएटर में जाने से रोकता है ताकि इंजन शीघ्र इष्टतम ताप पर आए।",
-        "चरण II (लोच 1 से 0 के बीच) तर्कसंगत क्षेत्र है; चरण I में उत्पादन बढ़ाना लाभकारी होता है और चरण III में MPP ऋणात्मक होता है।",
-        "भारतीय कीटनाशी नियम (मौखिक LD50): लाल (1-50), पीला (51-500), नीला (501-5000) तथा हरा (>5000 मिग्रा/किग्रा) होता है।",
-        "कच्ची व सूखाग्रस्त ज्वार में धुरिन नामक सायनोजेनिक ग्लाइकोसाइड होता है जो पशुओं में HCN विषाक्तता उत्पन्न करता है।"
-      ],
-      "a": 3,
-      "ee": "Dhurrin glycoside: Young stressed sorghum accumulates dhurrin (a cyanogenic glycoside), which hydrolyzes to toxic HCN (prussic acid) in the rumen; safe harvest is at 50% flowering.",
-      "eh": "धुरिन ग्लाइकोसाइड: कच्ची व सूखाग्रस्त ज्वार में धुरिन नामक सायनोजेनिक ग्लाइकोसाइड होता है जो पशुओं में HCN विषाक्तता उत्पन्न करता है।"
-    },
-    {
-      "s": "A",
-      "source_type": "Combined_N39_N40",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Safflower (Kusum), Safflower (Carthamus tinctorius) oil has ~78% linoleic acid (highest PUFA among edible oils), followed by sunflower (~68%)..\nStatement II: Regarding Rent of owned land and interest, CACP cost hierarchy: A1 (paid-out costs) -> A2 (A1 + rent for leased-in land) -> A2+FL (+ imputed family labour) -> C2 (+ ren.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: कुसुम (Safflower) के संदर्भ में, कुसुम (Safflower) के तेल में सर्वाधिक ~78% लिनोलिक अम्ल (PUFA) होता है, जो हृदय रोगियों के लिए लाभकारी है।।\nकथन II: स्वयं की भूमि का किराया व ब्याज के संदर्भ में, लागत C2 में A2+FL के अतिरिक्त किसान की स्वयं की भूमि का अनुमानित किराया और स्थायी पूँजी पर ब्याज भी शामिल होता है।।",
-      "oe": [
-        "Statement I is correct, Statement II is incorrect",
-        "Both Statement I and Statement II are incorrect",
-        "Statement I is incorrect, Statement II is correct",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "कथन I सही है, कथन II गलत है",
-        "कथन I और कथन II दोनों गलत हैं",
-        "कथन I गलत है, कथन II सही है",
-        "कथन I और कथन II दोनों सही हैं"
-      ],
-      "a": 3,
-      "ee": "Both statements are verified: Safflower (Kusum) & Rent of owned land and interest.",
-      "eh": "दोनों कथन सत्य हैं: कुसुम (Safflower) और स्वयं की भूमि का किराया व ब्याज।"
-    },
-    {
-      "s": "A",
-      "source_type": "Combined_N39_N40",
-      "qe": "Match List-I with List-II:\nList-I: A. Rye seedlings | B. Lab to Land Programme | C. Reciprocal translocation heterozygote | D. Lower capital cost and zero power depend\nList-II: I. Lab to Land Programme (LLP, 1979) targeted 50,000 small/ma | II. NVPH costs ~3–4 times less than fan-and-pad structures, re | III. Neubauer seedling method grows 100 rye (Secale cereale) se | IV. Reciprocal translocation heterozygotes (exchange between t",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. राई (Rye) के पौधे | B. लैब टू लैंड कार्यक्रम | C. पारस्परिक स्थानांतरण विषमयुग्मजी | D. कम पूँजी लागत और बिजली पर शून्य निर्भरता\nसूची-II: I. लैब टू लैंड कार्यक्रम (1979) ICAR की स्वर्ण जयंती पर लघु व | II. NVPH की लागत फैन-एंड-पैड से बहुत कम होती है और इसमें शीतलन | III. न्यूबॉयर विधि में उपलब्ध P और K के आकलन हेतु राई (Secale c | IV. दो असमजात गुणसूत्रों में पारस्परिक स्थानांतरण (Reciprocal ",
-      "oe": [
-        "A-III, B-I, C-IV, D-II",
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV",
-        "A-IV, B-III, C-II, D-I"
-      ],
-      "oh": [
-        "A-III, B-I, C-IV, D-II",
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV",
-        "A-IV, B-III, C-II, D-I"
+        "खुली सिंचाई नालियों व जलमार्गों में",
+        "दाबयुक्त ड्रिप लेटरल पाइपों में",
+        "जलमग्न अपकेंद्री पंप इम्पेलर में",
+        "गहरे सीमित आर्टेशियन जलभृतों में"
       ],
       "a": 0,
-      "ee": "Correct match: A-III (Rye seedlings), B-I (Lab to Land Programme), C-IV (Reciprocal translocation heterozygote), D-II (Lower capital cost and zero power dependence).",
-      "eh": "सही मिलान: A-III (राई (Rye) के पौधे), B-I (लैब टू लैंड कार्यक्रम), C-IV (पारस्परिक स्थानांतरण विषमयुग्मजी), D-II (कम पूँजी लागत और बिजली पर शून्य निर्भरता)।"
+      "ee": "Manning's equation governs uniform open-channel gravity flow (grassed waterways, lined/unlined canals) from roughness coefficient (n), hydraulic radius (R), and bed slope (S).",
+      "eh": "मैनिंग सूत्र खुली नालियों, घासयुक्त जलमार्गों व नहरों में गुरुत्वीय जल प्रवाह वेग की गणना करता है।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N39_N40",
-      "qe": "Regarding Student's t-test & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "स्टूडेंट t-टेस्ट एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "Plant Physiology",
+      "qe": "In C3 vs C4 leaf anatomy, what is the specific diagnostic feature of 'Kranz Anatomy' seen in cross-sections of maize, sorghum, and sugarcane leaves?",
+      "qh": "मक्का, ज्वार व गन्ने की पत्तियों की अनुप्रस्थ काट में दिखने वाली 'क्रैंज़ शरीररचना' (Kranz anatomy) का विशिष्ट नैदानिक लक्षण क्या है?",
       "oe": [
-        "10 : 1 to 12 : 1 — Stable humus sits near 10:1 to 12:1; soil microbes ~4:1 to 9:1; FYM ~20:1; legume ",
-        "Lab to Land Programme — Stable humus sits near 10:1 to 12:1; soil microbes ~4:1 to 9:1; FYM ~20:1; legume ",
-        "Student's t-test — Student's t-test (W.S. Gosset, 1908) applies to small samples (n < 30) with unknow",
-        "NADPH and Ribose-5-P — The oxidative phase of HMP shunt generates NADPH for reductive biosynthesis (lipid"
+        "Two palisade layers lacking spongy cells",
+        "Absence of vascular xylem and phloem",
+        "Wreath of thick-walled bundle-sheath cells",
+        "Stomata restricted only to upper surface"
       ],
       "oh": [
-        "10 : 1 से 12 : 1 — स्थिर मृदा ह्यूमस का C:N अनुपात 10:1 से 12:1, सूक्ष्मजीवों का ~8:1, गोबर खाद का ~2",
-        "लैब टू लैंड कार्यक्रम — स्थिर मृदा ह्यूमस का C:N अनुपात 10:1 से 12:1, सूक्ष्मजीवों का ~8:1, गोबर खाद का ~2",
-        "स्टूडेंट t-टेस्ट — स्टूडेंट t-टेस्ट (डब्ल्यू.एस. गोसेट) छोटे प्रतिदर्श (n < 30) व अज्ञात σ के लिए है,",
-        "NADPH और राइबोज़-5-फॉस्फेट — पेंटोज़ फॉस्फेट पथ वसा अम्ल संश्लेषण हेतु NADPH और न्यूक्लिक अम्ल निर्माण हेतु राइ"
+        "स्पंजी कोशिका-रहित दो पैलीसेड परतें",
+        "संवहनी जाइलम व फ्लोएम का अभाव",
+        "मोटी भित्ति वाली बंडल-शीथ कोशिकाओं का घेरा",
+        "केवल ऊपरी सतह पर सीमित रंध्र"
       ],
-      "a": 1,
-      "ee": "'Lab to Land Programme' is mismatched; its correct fact is: Lab to Land Programme (LLP, 1979) targeted 50,000 small/marginal farm families on ICAR's Golden Jubilee; .",
-      "eh": "'लैब टू लैंड कार्यक्रम' गलत सुमेलित है; सही तथ्य: लैब टू लैंड कार्यक्रम (1979) ICAR की स्वर्ण जयंती पर लघु व सीमांत किसानों हेतु शुरू किया गया था।।"
+      "a": 2,
+      "ee": "Kranz ('wreath') anatomy surrounds vascular bundles with large, chloroplast-rich, agranal/starch-storing bundle-sheath cells ringed by mesophyll cells—enabling C4 CO2 concentration.",
+      "eh": "क्रैंज़ शरीररचना में संवहन बंडलों के चारों ओर बड़े हरितलवक-युक्त बंडल-शीथ कोशिकाओं का माला जैसा घेरा होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Plant Physiology",
+      "qe": "In the Cohesion-Tension theory of ascent of sap (Dixon and Joly, 1894), the continuous water column inside xylem vessels resists breaking under negative pressure due to:",
+      "qh": "रसारोहण के ससंजन-तनाव सिद्धांत (डिक्सन व जॉली, 1894) के अनुसार जाइलम वाहिकाओं में निरंतर जल स्तंभ ऋणात्मक दाब में किस कारण नहीं टूटता?",
+      "oe": [
+        "Positive pressure from leaf stomata",
+        "Active ATP pumping by vessel walls",
+        "Hydrogen bonding between water molecules",
+        "Osmotic secretion of sucrose in xylem"
+      ],
+      "oh": [
+        "पत्ती के रंध्रों के धनात्मक दाब से",
+        "वाहिका भित्तियों द्वारा सक्रिय ATP पंप से",
+        "जल अणुओं के बीच हाइड्रोजन बंध से",
+        "जाइलम में सुक्रोज़ के परासरणी स्राव से"
+      ],
+      "a": 2,
+      "ee": "Strong intermolecular hydrogen bonds give water high cohesive tensile strength (>30 MPa) and adhesion to hydrophilic xylem walls, maintaining an unbroken sap column.",
+      "eh": "जल अणुओं के मध्य प्रबल हाइड्रोजन बंध (ससंजन) और जाइलम भित्ति से आसंजन के कारण तनाव में भी जल स्तंभ अटूट बना रहता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Combined_N35_N36",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Market-period supply of perishable farm goods is fixed for the day regardless of price changes, yielding a vertical supply curve with Elasticity of Supply \"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"शीघ्र नष्ट होने वाली कृषि वस्तुओं की अल्पकालिक दैनिक पूर्ति स्थिर होती है, जिससे पूर्ति वक्र ऊर्ध्वाधर (Es = 0, पूर्णतः बेलोचदार) होता है।\"?",
+      "oe": [
+        "Perfectly inelastic supply",
+        "Campbell–Stokes recorder",
+        "Striga asiatica",
+        "Pretilachlor"
+      ],
+      "oh": [
+        "पूर्णतः बेलोचदार पूर्ति",
+        "कैंपबेल–स्टोक्स रिकॉर्डर",
+        "स्ट्राइगा एशियाटिका",
+        "प्रीटिलाक्लोर"
+      ],
+      "a": 0,
+      "ee": "Verified concept: Perfectly inelastic supply — Market-period supply of perishable farm goods is fixed for the day regardless of price changes, yielding a vertical supply curve with Elasticity of Supply Es = 0 (perfectly inelastic).",
+      "eh": "सत्यापित तथ्य: पूर्णतः बेलोचदार पूर्ति — शीघ्र नष्ट होने वाली कृषि वस्तुओं की अल्पकालिक दैनिक पूर्ति स्थिर होती है, जिससे पूर्ति वक्र ऊर्ध्वाधर (Es = 0, पूर्णतः बेलोचदार) होता है।"
     },
     {
       "s": "A",
@@ -387,87 +387,87 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N39_N40",
-      "qe": "Match List-I with List-II:\nList-I: A. Selective broadleaf herbicide | B. psy and crtI genes | C. Bright Red (Extremely toxic) | D. Cynodon dactylon\nList-II: I. Golden Rice expresses phytoene synthase (psy, from daffodi | II. Doob / Bermuda grass (Cynodon dactylon, e.g., Selection-1) | III. 2,4-D at herbicidal doses (>500 ppm) selectively kills dic | IV. Indian Insecticides Rules toxicity bands (oral LD50 mg/kg)",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. चयनात्मक चौड़ी-पत्ती शाकनाशी | B. psy और crtI जीन | C. चमकीला लाल (अत्यधिक विषैला) | D. साइनोडोन डैक्टाइलॉन\nसूची-II: I. गोल्डन राइस में फाइटोईन सिंथेज़ (psy) और कैरोटीन डीसैचुरेज | II. दूब घास (साइनोडोन डैक्टाइलॉन) भारत के लॉन व खेल मैदानों हे | III. अधिक सांद्रता पर 2,4-D अनाज फसलों में चौड़ी पत्ती वाले द्व | IV. भारतीय कीटनाशी नियम (मौखिक LD50): लाल (1-50), पीला (51-500",
-      "oe": [
-        "A-IV, B-III, C-II, D-I",
-        "A-III, B-I, C-IV, D-II",
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV"
-      ],
-      "oh": [
-        "A-IV, B-III, C-II, D-I",
-        "A-III, B-I, C-IV, D-II",
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV"
-      ],
-      "a": 1,
-      "ee": "Correct match: A-III (Selective broadleaf herbicide), B-I (psy and crtI genes), C-IV (Bright Red (Extremely toxic)), D-II (Cynodon dactylon).",
-      "eh": "सही मिलान: A-III (चयनात्मक चौड़ी-पत्ती शाकनाशी), B-I (psy और crtI जीन), C-IV (चमकीला लाल (अत्यधिक विषैला)), D-II (साइनोडोन डैक्टाइलॉन)।"
-    },
-    {
-      "s": "A",
-      "source_type": "Combined_N39_N40",
-      "qe": "Regarding 6,000 litres & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "6,000 लीटर एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
-      "oe": [
-        "6,000 litres — Break-even output = Fixed Cost / (Price − AVC) = 1,20,000 / (50 − 30) = 1,20,000 /",
-        "Reciprocal translocation heterozygote — Stable humus sits near 10:1 to 12:1; soil microbes ~4:1 to 9:1; FYM ~20:1; legume ",
-        "Globodera rostochiensis — Potato Cyst Nematode / Golden Nematode (Globodera rostochiensis, first found by F.",
-        "10 : 1 to 12 : 1 — Stable humus sits near 10:1 to 12:1; soil microbes ~4:1 to 9:1; FYM ~20:1; legume "
-      ],
-      "oh": [
-        "6,000 लीटर — सम-विच्छेद उत्पादन = स्थिर लागत / (कीमत − AVC) = 1,20,000 / (50 − 30) = 6,000 लीटर",
-        "पारस्परिक स्थानांतरण विषमयुग्मजी — स्थिर मृदा ह्यूमस का C:N अनुपात 10:1 से 12:1, सूक्ष्मजीवों का ~8:1, गोबर खाद का ~2",
-        "ग्लोबोडेरा रोस्टोकिएन्सिस — आलू का सुनहरा सिस्ट सूत्रकृमि (Globodera rostochiensis) नीलगिरि (ऊटी, 1961) में पा",
-        "10 : 1 से 12 : 1 — स्थिर मृदा ह्यूमस का C:N अनुपात 10:1 से 12:1, सूक्ष्मजीवों का ~8:1, गोबर खाद का ~2"
-      ],
-      "a": 1,
-      "ee": "'Reciprocal translocation heterozygote' is mismatched; its correct fact is: Reciprocal translocation heterozygotes (exchange between two non-homologous chromosomes) form a pachytene.",
-      "eh": "'पारस्परिक स्थानांतरण विषमयुग्मजी' गलत सुमेलित है; सही तथ्य: दो असमजात गुणसूत्रों में पारस्परिक स्थानांतरण (Reciprocal translocation) विषमयुग्मजी पैकीटीन पर '+' आकृति।"
-    },
-    {
-      "s": "A",
-      "source_type": "Combined_N39_N40",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"T&V System was formulated by Daniel Benor (World Bank, 1974; piloted in Rajasthan Canal & Chambal command areas); Albert Mayer led Etawah Pilot Project (19\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"T&V प्रणाली डेनियल बेनोर (1974) द्वारा विकसित की गई; अल्बर्ट मेयर ने इटावा पायलट प्रोजेक्ट और स्पेंसर हैच ने मार्थंडम प्रोजेक्ट चलाया।\"?",
-      "oe": [
-        "Jethro Tull",
-        "Lower capital cost and zero power dependence",
-        "Stage II (EP between 0 and 1)",
-        "Daniel Benor"
-      ],
-      "oh": [
-        "जेथ्रो टुल",
-        "कम पूँजी लागत और बिजली पर शून्य निर्भरता",
-        "चरण II (EP मान 0 से 1 के बीच)",
-        "डेनियल बेनोर"
-      ],
-      "a": 3,
-      "ee": "Verified concept: Daniel Benor — T&V System was formulated by Daniel Benor (World Bank, 1974; piloted in Rajasthan Canal & Chambal command areas); Albert Mayer led Etawah Pilot Project (1948).",
-      "eh": "सत्यापित तथ्य: डेनियल बेनोर — T&V प्रणाली डेनियल बेनोर (1974) द्वारा विकसित की गई; अल्बर्ट मेयर ने इटावा पायलट प्रोजेक्ट और स्पेंसर हैच ने मार्थंडम प्रोजेक्ट चलाया।"
-    },
-    {
-      "s": "A",
-      "source_type": "Combined_N39_N40",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Simple interest diseases, Monocyclic diseases lack significant secondary spread within the same season and behave mathematically like simple interest; .\nStatement II: Regarding Alfred Marshall, Dupuit originated the idea, and Alfred Marshall formally developed and popularized Consumer's Surplus (= Willingness to pay −.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: सरल ब्याज रोग चक्र के संदर्भ में, एकचक्रिय रोगों में एक मौसम में द्वितीयक प्रसार नहीं होता, अतः इन्हें सरल ब्याज रोग (Simple Interest Disease) कहा जाता है।।\nकथन II: अल्फ्रेड मार्शल के संदर्भ में, उपभोक्ता की बचत (देने की तत्परता − वास्तविक भुगतान) की अवधारणा को अल्फ्रेड मार्शल ने अपनी पुस्तक 'प्रिंसिपल्स ऑफ इकोनॉमिक्स' ।",
+      "source_type": "Combined_N45_N46",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding SCB – DCCB – PACS, Short/medium-term cooperative credit is 3-tier: State Cooperative Bank (SCB) -> District Central Cooperative Bank (DCCB) -> P.\nStatement II: Regarding Nicotinic acetylcholine receptor, Neonicotinoids act as agonists on postsynaptic nicotinic acetylcholine receptors (nAChRs), mimicking acetylcholine and causin.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: SCB – DCCB – PACS के संदर्भ में, अल्प/मध्यकालीन सहकारी ऋण त्रि-स्तरीय (SCB – DCCB – PACS) है, जबकि दीर्घकालीन ऋण द्वि-स्तरीय (SCARDB – PCARDB) होता है।।\nकथन II: निकोटिनिक एसिटाइलकोलीन रिसेप्टर के संदर्भ में, नियोनिकोटिनॉइड निकोटिनिक एसिटाइलकोलीन रिसेप्टर (nAChR) के एगोनिस्ट हैं और मधुमक्खियों के लिए उच्च जोखिम पैदा करते हैं।।",
       "oe": [
         "Statement I is incorrect, Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
         "Both Statement I and Statement II are correct",
-        "Statement I is correct, Statement II is incorrect",
-        "Both Statement I and Statement II are incorrect"
+        "Statement I is correct, Statement II is incorrect"
       ],
       "oh": [
         "कथन I गलत है, कथन II सही है",
+        "कथन I और कथन II दोनों गलत हैं",
         "कथन I और कथन II दोनों सही हैं",
-        "कथन I सही है, कथन II गलत है",
-        "कथन I और कथन II दोनों गलत हैं"
+        "कथन I सही है, कथन II गलत है"
       ],
-      "a": 1,
-      "ee": "Both statements are verified: Simple interest diseases & Alfred Marshall.",
-      "eh": "दोनों कथन सत्य हैं: सरल ब्याज रोग चक्र और अल्फ्रेड मार्शल।"
+      "a": 2,
+      "ee": "Both statements are verified: SCB – DCCB – PACS & Nicotinic acetylcholine receptor.",
+      "eh": "दोनों कथन सत्य हैं: SCB – DCCB – PACS और निकोटिनिक एसिटाइलकोलीन रिसेप्टर।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Regarding Apis dorsata & related concepts, identify the INCORRECTly matched pair:",
+      "qh": "एपिस डोरसाटा एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "oe": [
+        "Base saturation percentage — Base Saturation Percentage (BSP) rises directly with soil pH; acidic Ultisols/Oxis",
+        "Apis dorsata — Apis dorsata (Rock bee / Giant honeybee) builds a single open vertical comb on tal",
+        "Nitrosomonas followed by Nitrobacter — Glyphosate inhibits 5-enolpyruvylshikimate-3-phosphate synthase (EPSPS) in the shi",
+        "EPSPS enzyme — Glyphosate inhibits 5-enolpyruvylshikimate-3-phosphate synthase (EPSPS) in the shi"
+      ],
+      "oh": [
+        "क्षार संतृप्ति प्रतिशतता — क्षार संतृप्ति प्रतिशतता (BSP) मृदा pH के साथ सीधे बढ़ती है; अम्लीय मृदाओं में BSP",
+        "एपिस डोरसाटा — एपिस डोरसाटा (रॉक बी / सारंग मक्खी) खुले में एक बड़ा छत्ता बनाती है और ~35–40 किग्",
+        "नाइट्रोसोमोनास के बाद नाइट्रोबैक्टर — ग्लाइफोसेट शिकिमेट पथ में EPSPS एंजाइम को अवरुद्ध कर एरोमैटिक अमीनो अम्लों के संश्",
+        "EPSPS एंजाइम — ग्लाइफोसेट शिकिमेट पथ में EPSPS एंजाइम को अवरुद्ध कर एरोमैटिक अमीनो अम्लों के संश्"
+      ],
+      "a": 2,
+      "ee": "'Nitrosomonas followed by Nitrobacter' is mismatched; its correct fact is: Nitrosomonas (and Nitrosospira) oxidize NH4+ to NO2−; Nitrobacter (and Nitrospira) oxidize NO2− to NO3− u.",
+      "eh": "'नाइट्रोसोमोनास के बाद नाइट्रोबैक्टर' गलत सुमेलित है; सही तथ्य: नाइट्रोसोमोनास अमोनियम को नाइट्राइट में और नाइट्रोबैक्टर नाइट्राइट को नाइट्रेट में ऑक्सीकृत करता है।।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "Which pioneering direct farmer-to-consumer marketing model—bypassing middlemen and providing stall space and electronic weighing to farmers—was launched in Tamil Nadu in 1999?",
+      "qh": "मध्यस्थों को हटाकर किसानों को सीधे उपभोक्ताओं को उपज बेचने हेतु स्टॉल व इलेक्ट्रॉनिक तौल सुविधा प्रदान करने वाला कौन सा मॉडल 1999 में तमिलनाडु में शुरू किया गया था?",
+      "oe": [
+        "Uzhavar Sandhai",
+        "Rythu Bazar",
+        "Apni Mandi",
+        "Shetkari Bazar"
+      ],
+      "oh": [
+        "उझावर संधाई",
+        "रायथु बाजार",
+        "अपनी मंडी",
+        "शेतकरी बाजार"
+      ],
+      "a": 0,
+      "ee": "Direct farmer markets in India: Apni Mandi (Punjab/Haryana, 1987), Rythu Bazar (Andhra Pradesh/Telangana, 1999), Uzhavar Sandhai (Tamil Nadu, 1999), Shetkari Bazar (Maharashtra), Raitha Santhe (Karnataka).",
+      "eh": "सीधे किसान बाजार: अपनी मंडी (पंजाब), रायथु बाजार (आंध्र प्रदेश), उझावर संधाई (तमिलनाडु, 1999) और शेतकरी बाजार (महाराष्ट्र)।"
+    },
+    {
+      "s": "A",
+      "source_type": "Horticulture",
+      "qe": "In spice crops, Cardamom (Elettaria cardamomum—'Queen of Spices', grown under Western Ghats forest shade) is pollinated predominantly by honeybees and suffers severely from which viral disease vectored by banana aphid?",
+      "qh": "'मसालों की रानी' छोटी इलायची (पश्चिमी घाट के छायादार बागों में उगाई जाने वाली) केले के काले माहू (Pentalonia nigronervosa) द्वारा फैलने वाले किस प्रमुख विषाणु रोग से ग्रस्त होती है?",
+      "oe": [
+        "Rhizome soft rot",
+        "Foot rot (Quick wilt)",
+        "Azhukal capsule rot",
+        "Katte (Mosaic) disease"
+      ],
+      "oh": [
+        "प्रकंद मृदु सड़न",
+        "फुट रॉट (क्विक विल्ट)",
+        "अझुकल कैप्सूल सड़न",
+        "कट्टे (मोज़ेक) रोग"
+      ],
+      "a": 3,
+      "ee": "Katte (Cardamom Mosaic Virus, Macluravirus) is transmitted by Pentalonia nigronervosa; Azhukal capsule rot is caused by Phytophthora meadii.",
+      "eh": "इलायची का कट्टे (मोज़ेक) विषाणु रोग पेंटालोनिया नाइग्रोनर्वोसा माहू से फैलता है, जबकि अझुकल सड़न फाइटोफ्थोरा से होता है।"
     },
     {
       "s": "A",
@@ -492,24 +492,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N39_N40",
-      "qe": "Regarding Thermostat valve & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "थर्मोस्टेट वाल्व एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "New",
+      "qe": "Which of the following statements accurately describes 'Bt var. israelensis' in CUET PG Agriculture?",
+      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'Bt var. इज़रायलेंसिस' के बारे में कौन-सा कथन सही है?",
       "oe": [
-        "Thermostat valve — The wax-pellet thermostat valve blocks coolant circulation to the radiator until e",
-        "40 to 50 percent — Aerobic rice uses specially bred varieties in non-puddled, non-saturated soils, sa",
-        "C.T. Patel — Protection of Plant Varieties and Farmers' Rights (PPV&FR) Act, 2001 (Authority es",
-        "PPV&FR Act, 2001 — Protection of Plant Varieties and Farmers' Rights (PPV&FR) Act, 2001 (Authority es"
+        "Excessive nitrogen fertilization produces lush succulent foliage under humid/shaded canopies that strongly favors rice leaf folder and BPH b",
+        "Bt host specificity: var. kurstaki & aizawai -> Lepidoptera; var. israelensis (Bti) -> Diptera (mosquitoes); var. tenebrionis (san diego) ->",
+        "Transplanting young seedlings before the 4th phyllochron preserves tillering potential and stimulates extensive aerobic root growth under al",
+        "Patch budding is commercial for thick-barked fruits like aonla, bael, jackfruit, walnut, and pecan; T-budding (shield budding) is standard f"
       ],
       "oh": [
-        "थर्मोस्टेट वाल्व — थर्मोस्टेट वाल्व इंजन के ~80°C तापमान तक पहुँचने तक कूलेंट को रेडिएटर में जाने से ",
-        "40 से 50 प्रतिशत — एरोबिक धान बिना पड्लिंग और खड़े पानी के उगाया जाता है, जिससे पारंपरिक धान की तुलना",
-        "सी.टी. पटेल — पौधा किस्म और कृषक अधिकार संरक्षण (PPV&FR) अधिनियम, 2001 प्रजनक अधिकारों के साथ-सा",
-        "PPV&FR अधिनियम, 2001 — पौधा किस्म और कृषक अधिकार संरक्षण (PPV&FR) अधिनियम, 2001 प्रजनक अधिकारों के साथ-सा"
+        "अत्यधिक नाइट्रोजन उर्वरक और छायादार आर्द्र वातावरण से कोमल पत्तियाँ बनती हैं, जिससे पत्ता लपेटक व BPH का प्रकोप बढ़ता है।",
+        "Bt कुर्स्ताकी लेपिडोप्टेरा पर, Bt इज़रायलेंसिस मच्छरों (डिप्टेरा) पर और Bt टेनेब्रियोनिस भृंगों (कोलिऑप्टेरा) पर प्रभावी होता है।",
+        "चौथे फाइलोक्रॉन से पहले युवा एकल पौध की रोपाई से कल्ले फूटने की क्षमता और जड़ विकास अधिकतम होता है।",
+        "मोटी छाल वाले आँवला, बेल, कटहल व अखरोट में पैच बडिंग, जबकि नींबू, गुलाब, बेर व आड़ू में टी-बडिंग (शील्ड बडिंग) प्रचलित है।"
       ],
-      "a": 2,
-      "ee": "'C.T. Patel' is mismatched; its correct fact is: Dr. C.T. Patel (Father of Hybrid Cotton) developed H-4 (G-67 × American Nectariless) in 1970; Varalaxmi (.",
-      "eh": "'सी.टी. पटेल' गलत सुमेलित है; सही तथ्य: डॉ. सी.टी. पटेल ने 1970 में H-4 (प्रथम अंतरा-प्रजातीय संकर) और बी.एच. कटारकी ने 1972 में वरालक्ष्मी विकसि।"
+      "a": 1,
+      "ee": "Bt var. israelensis: Bt host specificity: var. kurstaki & aizawai -> Lepidoptera; var. israelensis (Bti) -> Diptera (mosquitoes); var. tenebrionis (san diego) -> Coleoptera (beetles).",
+      "eh": "Bt var. इज़रायलेंसिस: Bt कुर्स्ताकी लेपिडोप्टेरा पर, Bt इज़रायलेंसिस मच्छरों (डिप्टेरा) पर और Bt टेनेब्रियोनिस भृंगों (कोलिऑप्टेरा) पर प्रभावी होता है।"
     },
     {
       "s": "A",

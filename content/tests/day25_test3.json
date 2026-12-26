@@ -30,87 +30,87 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Bright Blue, Blue triangle = Moderately Toxic (501–5000 mg/kg, 'DANGER'); Red = Extremely Toxic ('POISON' + skull); Yellow = Highly Toxic .\nStatement II: Aestivation is characterized as Holometabolous (complete metamorphosis) includes a pupal stage and occurs in Endopterygota (Lepidoptera, Coleoptera, Dip.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: चमकदार नीला के संदर्भ में, नीला त्रिभुज मध्यम विषैले (501–5000 मिग्रा/किग्रा, 'DANGER') कीटनाशियों को दर्शाता है, जबकि हरा 'CAUTION' दर्शाता है।।\nकथन II: ग्रीष्म निष्क्रियता (Aestivation) की मुख्य विशेषता होलोमेटाबोलस (पूर्ण कायांतरण) में प्यूपा अवस्था होती है, जो लेपिडोप्टेरा, कोलिऑप्टेरा, डिप्टेरा व हाइमेनोप्टेरा में पाया है।",
+      "source_type": "Horticulture",
+      "qe": "In post-harvest physiology, which group of fruits is strictly climacteric, exhibiting a sharp burst of respiration and ethylene during ripening?",
+      "qh": "तुड़ाई उपरांत दैहिकी में कौन सा फल समूह क्लाइमेक्टेरिक है, जो पकते समय श्वसन और एथिलीन में तीव्र उछाल दर्शाता है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect",
-        "Statement I is incorrect, Statement II is correct",
-        "Statement I is correct, Statement II is incorrect"
+        "Strawberry, cherry, and jamun",
+        "Citrus, grape, and litchi",
+        "Pineapple, pomegranate, and ber",
+        "Banana, mango, and papaya"
       ],
       "oh": [
-        "कथन I और कथन II दोनों सही हैं",
-        "कथन I और कथन II दोनों गलत हैं",
-        "कथन I गलत है, कथन II सही है",
-        "कथन I सही है, कथन II गलत है"
+        "स्ट्रॉबेरी, चेरी और जामुन",
+        "नींबू, अंगूर और लीची",
+        "अनानास, अनार और बेर",
+        "केला, आम और पपीता"
       ],
       "a": 3,
-      "ee": "Statement I is correct (Bright Blue); Statement II mismatches Holometabolous onto Aestivation.",
-      "eh": "कथन I सही है (चमकदार नीला); कथन II में होलोमेटाबोलस की विशेषता ग्रीष्म निष्क्रियता (Aestivation) पर गलत जोड़ी गई है।"
+      "ee": "Banana, mango, papaya, apple, and sapota are climacteric fruits that ripen after harvest; citrus, grape, litchi, pineapple, and pomegranate are non-climacteric.",
+      "eh": "केला, आम और पपीता क्लाइमेक्टेरिक फल हैं जो तुड़ाई के बाद भी पकते हैं; नींबू, अंगूर, लीची व अनार नॉन-क्लाइमेक्टेरिक हैं।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Match List-I with List-II:\nList-I: A. 75 kg·m/s (735.5 W) | B. Harden tuber skin and prevent late aphid | C. Neem cake | D. Day-neutral photo-insensitive short dura\nList-II: I. Dehaulming induces suberization (skin setting) reducing br | II. Sunflower is photo-insensitive (day-neutral) and thermo-in | III. 1 Metric HP = 75 kg·m/s = 735.5 Watts (4,500 kg·m/min); 1  | IV. Neem cake (5.2% N), castor cake, mahua cake, and karanj ca",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. 75 किग्रा·मी/से (735.5 W) | B. कंद का छिलका सख्त करने व माहू विषाणु रोक | C. नीम की खली | D. दिवस-निरपेक्ष (प्रकाश-असंवेदनशील) व अल्प\nसूची-II: I. डीहॉलमिंग से आलू का छिलका सख्त (सुबेराइज़ेशन) होता है जिसस | II. सूरजमुखी दिवस-निरपेक्ष (फोटो-इनसेंसिटिव) व अल्पकालीन (85–1 | III. 1 मीट्रिक एचपी = 75 किग्रा·मी/सेकंड = 735.5 वाट (और 1 ब्रि | IV. नीम की खली (5.2% N), अरंडी व महुआ की खली अखाद्य खलियाँ हैं",
+      "source_type": "Ag Engineering & Statistics",
+      "qe": "Which experimental design is statistically mandatory when there are TWO orthogonal fertility gradients (such as slope and irrigation channel direction) in a field?",
+      "qh": "जब खेत में दो परस्पर लंबवत उर्वरता प्रवणताएँ (जैसे ढलान और सिंचाई नाली की दिशा) हों, तो कौन सी प्रयोगात्मक अभिकल्पना अनिवार्य होती है?",
       "oe": [
-        "A-III, B-I, C-IV, D-II",
-        "A-IV, B-III, C-II, D-I",
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV"
+        "Completely Randomized Design",
+        "Latin Square Design (LSD)",
+        "Randomized Block Design",
+        "Split-Plot Design"
       ],
       "oh": [
-        "A-III, B-I, C-IV, D-II",
-        "A-IV, B-III, C-II, D-I",
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV"
-      ],
-      "a": 0,
-      "ee": "Correct match: A-III (75 kg·m/s (735.5 W)), B-I (Harden tuber skin and prevent late aphid virus), C-IV (Neem cake), D-II (Day-neutral photo-insensitive short duration).",
-      "eh": "सही मिलान: A-III (75 किग्रा·मी/से (735.5 W)), B-I (कंद का छिलका सख्त करने व माहू विषाणु रोकने हेतु), C-IV (नीम की खली), D-II (दिवस-निरपेक्ष (प्रकाश-असंवेदनशील) व अल्पकालीन)।"
-    },
-    {
-      "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Regarding Commercial H2SO4 & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "व्यावसायिक H2SO4 एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
-      "oe": [
-        "Holometabolous — Holometabolous (complete metamorphosis) includes a pupal stage and occurs in Endop",
-        "Shoot differentiation — High Cytokinin : Auxin -> Shoot formation (caulogenesis); High Auxin : Cytokinin -",
-        "Commercial H2SO4 — Commercial sulphuric acid (H2SO4 @ 100 ml/kg seed for 2–3 minutes followed by thor",
-        "Commission for Agricultural Costs & Prices — Holometabolous (complete metamorphosis) includes a pupal stage and occurs in Endop"
-      ],
-      "oh": [
-        "होलोमेटाबोलस — होलोमेटाबोलस (पूर्ण कायांतरण) में प्यूपा अवस्था होती है, जो लेपिडोप्टेरा, कोलिऑप्ट",
-        "प्ररोह (शूट) विभेदन — उच्च साइटोकाइनिन : ऑक्सिन अनुपात से प्ररोह (Shoot), उच्च ऑक्सिन : साइटोकाइनिन से ज",
-        "व्यावसायिक H2SO4 — कपास के बीजों की डिलिंटिंग व्यावसायिक सल्फ्यूरिक अम्ल (H2SO4 @ 100 मिली/किग्रा) से",
-        "कृषि लागत एवं मूल्य आयोग (CACP) — होलोमेटाबोलस (पूर्ण कायांतरण) में प्यूपा अवस्था होती है, जो लेपिडोप्टेरा, कोलिऑप्ट"
-      ],
-      "a": 3,
-      "ee": "'Commission for Agricultural Costs & Prices' is mismatched; its correct fact is: CACP (established 1965 as Agricultural Prices Commission, renamed 1985) recommends MSPs, while the Cabine.",
-      "eh": "'कृषि लागत एवं मूल्य आयोग (CACP)' गलत सुमेलित है; सही तथ्य: CACP (कृषि लागत एवं मूल्य आयोग) MSP की सिफारिश करता है और आर्थिक मामलों की मंत्रिमंडलीय समिति (CCEA) अंति।"
-    },
-    {
-      "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Pebrine (Nosema bombycis, protozoan/microsporidian) is transovarially transmitted and prevented by Pasteur's mother-moth examination; Grasserie is viral (N\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पेब्रिन (नोसेमा बॉम्बिसिस) अंडे द्वारा संचरित होता है और मादा-शलभ परीक्षण से रोका जाता है; ग्रैसेरी विषाणु जनित है।\"?",
-      "oe": [
-        "Siphoning proboscis",
-        "Pebrine",
-        "28 percent yield advantage",
-        "First 1 to 4 weeks after sowing"
-      ],
-      "oh": [
-        "साइफनिंग मुखांग",
-        "पेब्रिन",
-        "28 प्रतिशत उपज लाभ",
-        "बुवाई के प्रथम 1 से 4 सप्ताह में"
+        "पूर्णतः यादृच्छिक अभिकल्पना",
+        "लैटिन वर्ग अभिकल्पना (LSD)",
+        "यादृच्छिक खंड अभिकल्पना",
+        "विभाजित भूखंड अभिकल्पना"
       ],
       "a": 1,
-      "ee": "Verified concept: Pebrine — Pebrine (Nosema bombycis, protozoan/microsporidian) is transovarially transmitted and prevented by Pasteur's mother-moth examination; Grasserie is viral (NPV).",
-      "eh": "सत्यापित तथ्य: पेब्रिन — पेब्रिन (नोसेमा बॉम्बिसिस) अंडे द्वारा संचरित होता है और मादा-शलभ परीक्षण से रोका जाता है; ग्रैसेरी विषाणु जनित है।"
+      "ee": "Latin Square Design controls two-way heterogeneity (rows and columns) simultaneously, with r = c = t and Error df = (t - 1)(t - 2).",
+      "eh": "लैटिन वर्ग अभिकल्पना (LSD) पंक्तियों और स्तंभों दोनों दिशाओं की मृदा विषमता को एक साथ नियंत्रित करती है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Agronomy",
+      "qe": "Which weed biocontrol beetle (Chrysomelidae) was introduced into India from Mexico in 1983 by IIHR Bengaluru for classical biological suppression of Parthenium hysterophorus?",
+      "qh": "गाजर घास (Parthenium hysterophorus) के शास्त्रीय जैविक नियंत्रण हेतु 1983 में मेक्सिको से भारत लाया गया कौन सा भृंग व्यापक रूप से स्थापित हुआ?",
+      "oe": [
+        "Dactylopius tomentosus",
+        "Cyrtobagous salviniae",
+        "Neochetina bruchi",
+        "Zygogramma bicolorata"
+      ],
+      "oh": [
+        "डैक्टाइलोपियस टोमेंटोसस",
+        "सिर्टोबैगस सैल्विनियाई",
+        "नियोचेटिना ब्रूचाई",
+        "ज़ाइगोग्रामा बाइकोलोरेटा"
+      ],
+      "a": 3,
+      "ee": "Mexican beetle (Zygogramma bicolorata) defoliates Parthenium; Cyrtobagous controls Salvinia fern, Neochetina controls water hyacinth, and Dactylopius controls Opuntia prickly pear.",
+      "eh": "मेक्सिकन भृंग ज़ाइगोग्रामा बाइकोलोरेटा गाजर घास (पार्थेनियम) की पत्तियाँ खाकर उसका जैविक नियंत्रण करता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Plant Pathology",
+      "qe": "In the biological classification of plant-pathogenic fungi, 'White rust of crucifers' (Albugo candida) — which produces chalky white pustules and hypertrophied 'staghead' inflorescences — belongs to:",
+      "qh": "सरसों के फूलों को विकृत ('स्टैगहेड') व पत्तियों पर सफेद फफोले बनाने वाला 'सफेद रतुआ' (Albugo candida) किस वर्गिकी समूह से संबंधित है?",
+      "oe": [
+        "Oomycota (Stramenopila)",
+        "Basidiomycota (True rusts)",
+        "Ascomycota (Sac fungi)",
+        "Zygomycota (Pin molds)"
+      ],
+      "oh": [
+        "ओमाइकोटा (स्ट्रैमेनोपिला)",
+        "बेसीडियोमाइकोटा (सत्य रतुआ)",
+        "एस्कोमाइकोटा (थैली कवक)",
+        "ज़ाइगोमाइकोटा (पिन मोल्ड)"
+      ],
+      "a": 0,
+      "ee": "Despite its common name 'white rust', Albugo candida is NOT a true Basidiomycete rust; it is a diploid, cellulose-walled Oomycete controlled by metalaxyl.",
+      "eh": "नाम 'सफेद रतुआ' होने के बावजूद एल्ब्यूगो कैंडिडा सत्य रतुआ नहीं बल्कि एक ओमाइसीट (सेल्यूलोज़ भित्ति युक्त) है, जो मेटालैक्सिल से नियंत्रित होता है।"
     },
     {
       "s": "A",
@@ -135,24 +135,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Hue, Value, and Chroma, Munsell notation is always ordered as Hue (dominant spectral color, 10YR), Value (lightness/darkness, 4), and Chroma (color p.\nStatement II: Regarding Commission for Agricultural Costs & Prices, CACP (established 1965 as Agricultural Prices Commission, renamed 1985) recommends MSPs, while the Cabinet Committee on Econo.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: ह्यू, वैल्यू और क्रोमा के संदर्भ में, मंसेल संकेतन का क्रम सदैव ह्यू (मुख्य वर्ण, 10YR), वैल्यू (हल्कापन/गहरापन, 4) और क्रोमा (रंग की शुद्धता, 6) होता है।।\nकथन II: कृषि लागत एवं मूल्य आयोग (CACP) के संदर्भ में, CACP (कृषि लागत एवं मूल्य आयोग) MSP की सिफारिश करता है और आर्थिक मामलों की मंत्रिमंडलीय समिति (CCEA) अंतिम अनुमोदन करती है।।",
+      "source_type": "Combined_N35_N36",
+      "qe": "Match List-I with List-II:\nList-I: A. Single Seed Descent method | B. Bengaluru, Karnataka | C. Osmeterium | D. 0.32 (32%)\nList-II: I. Central Silk Board (CSB, est. 1948) is headquartered in Be | II. q² = 0.04 => q = 0.20 => p = 1 − 0.20 = 0.80 => Heterozygo | III. Single Seed Descent (Goulden, 1939; Brim, 1966) preserves  | IV. Papilionidae (swallowtail) larvae possess an eversible Y-s",
+      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. एकल बीज वंशक्रम (SSD) विधि | B. बेंगलुरु, कर्नाटक | C. ऑस्मेटेरियम | D. 0.32 (32%)\nसूची-II: I. केंद्रीय रेशम बोर्ड (CSB, 1948) का मुख्यालय बेंगलुरु में ह | II. q² = 0.04 => q = 0.20 => p = 0.80 => विषमयुग्मजी आवृत्ति 2 | III. एकल बीज वंशक्रम (SSD) विधि प्रत्येक पौधे से एक बीज लेकर ते | IV. पैपिलियोनिडी इल्लियां खतरे पर सिर के पीछे Y-आकार का दुर्गं",
       "oe": [
-        "Statement I is correct, Statement II is incorrect",
-        "Statement I is incorrect, Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "A-IV, B-III, C-II, D-I",
+        "A-I, B-II, C-III, D-IV",
+        "A-III, B-I, C-IV, D-II",
+        "A-II, B-IV, C-I, D-III"
       ],
       "oh": [
-        "कथन I सही है, कथन II गलत है",
-        "कथन I गलत है, कथन II सही है",
-        "कथन I और कथन II दोनों सही हैं",
-        "कथन I और कथन II दोनों गलत हैं"
+        "A-IV, B-III, C-II, D-I",
+        "A-I, B-II, C-III, D-IV",
+        "A-III, B-I, C-IV, D-II",
+        "A-II, B-IV, C-I, D-III"
       ],
       "a": 2,
-      "ee": "Both statements are verified: Hue, Value, and Chroma & Commission for Agricultural Costs & Prices.",
-      "eh": "दोनों कथन सत्य हैं: ह्यू, वैल्यू और क्रोमा और कृषि लागत एवं मूल्य आयोग (CACP)।"
+      "ee": "Correct match: A-III (Single Seed Descent method), B-I (Bengaluru, Karnataka), C-IV (Osmeterium), D-II (0.32 (32%)).",
+      "eh": "सही मिलान: A-III (एकल बीज वंशक्रम (SSD) विधि), B-I (बेंगलुरु, कर्नाटक), C-IV (ऑस्मेटेरियम), D-II (0.32 (32%))।"
     },
     {
       "s": "A",
@@ -219,87 +219,87 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Which of the following statements accurately describes 'Soil solarization with transparent polythene' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'पारदर्शी पॉलीथीन द्वारा मृदा सौरीकरण' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Soil Science",
+      "qe": "Which nutrient element is the central coordinating metal atom located at the core of the porphyrin ring of every chlorophyll molecule?",
+      "qh": "प्रत्येक क्लोरोफिल अणु के पोरफाइरिन वलय के केंद्र में स्थित केंद्रीय समन्वयक धातु परमाणु कौन सा पोषक तत्व है?",
       "oe": [
-        "Moistening beds and covering tightly with 25–50 micron transparent LDPE for 4–6 weeks raises soil temperature to 50–55°C, killing nematodes,",
-        "Holometabolous (complete metamorphosis) includes a pupal stage and occurs in Endopterygota (Lepidoptera, Coleoptera, Diptera, Hymenoptera).",
-        "DNA synthesis and histone replication occur strictly in the S (Synthesis) phase; chromosome number (2n) remains unchanged while DNA doubles ",
-        "Thin (25–50 µm) transparent LDPE sheets transmit shortwave solar radiation while trapping longwave heat (greenhouse effect), raising upper s"
+        "Iron atom (Fe)",
+        "Manganese (Mn)",
+        "Molybdenum (Mo)",
+        "Magnesium (Mg)"
       ],
       "oh": [
-        "नम क्यारियों को पारदर्शी पॉलीथीन से 4–6 सप्ताह ढकने (सौरीकरण) से मृदा ताप 50–55°C पहुँचकर सूत्रकृमि व रोगजनक नष्ट कर देता है।",
-        "होलोमेटाबोलस (पूर्ण कायांतरण) में प्यूपा अवस्था होती है, जो लेपिडोप्टेरा, कोलिऑप्टेरा, डिप्टेरा व हाइमेनोप्टेरा में पाया जाता है।",
-        "DNA संश्लेषण केवल S अवस्था में होता है; इसमें DNA की मात्रा 2C से 4C हो जाती है पर गुणसूत्र संख्या (2n) समान रहती है।",
-        "पतली पारदर्शी पॉलिथीन (25–50 माइक्रोन) लघु-तरंग सौर विकिरण को अंदर आने देती है और ऊष्मा रोककर ऊपरी मृदा तापमान 45–55°C तक बढ़ा देती है।"
-      ],
-      "a": 0,
-      "ee": "Soil solarization with transparent polythene: Moistening beds and covering tightly with 25–50 micron transparent LDPE for 4–6 weeks raises soil temperature to 50–55°C, killing nematodes, fungal propagules, and weed seeds safely; methyl bromide is banned.",
-      "eh": "पारदर्शी पॉलीथीन द्वारा मृदा सौरीकरण: नम क्यारियों को पारदर्शी पॉलीथीन से 4–6 सप्ताह ढकने (सौरीकरण) से मृदा ताप 50–55°C पहुँचकर सूत्रकृमि व रोगजनक नष्ट कर देता है।"
-    },
-    {
-      "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Inbreeding, Inbreeding (non-random mating) increases homozygotes and decreases heterozygotes WITHOUT changing allele frequencies p and q;.\nStatement II: Siphoning proboscis is characterized as Stay-green genotypes retain functional green leaf area and photosynthetic capacity longer during grain filling under hea.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: अंतःप्रजनन (Inbreeding) के संदर्भ में, अंतःप्रजनन (Inbreeding) एलील आवृत्ति (p, q) नहीं बदलता बल्कि केवल समयुग्मजता बढ़ाकर जीनप्ररूप अनुपात बदलता है।।\nकथन II: साइफनिंग मुखांग की मुख्य विशेषता स्टे-ग्रीन किस्में दाना भराव के दौरान क्लोरोफिल व प्रकाश-संश्लेषण को लंबे समय तक बनाए रखती हैं जिससे दाने का भार बढ़ता ह है।",
-      "oe": [
-        "Statement I is incorrect, Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Statement I is correct, Statement II is incorrect",
-        "Both Statement I and Statement II are correct"
-      ],
-      "oh": [
-        "कथन I गलत है, कथन II सही है",
-        "कथन I और कथन II दोनों गलत हैं",
-        "कथन I सही है, कथन II गलत है",
-        "कथन I और कथन II दोनों सही हैं"
-      ],
-      "a": 2,
-      "ee": "Statement I is correct (Inbreeding); Statement II mismatches Delaying chlorophyll breakdown and senescence onto Siphoning proboscis.",
-      "eh": "कथन I सही है (अंतःप्रजनन (Inbreeding)); कथन II में क्लोरोफिल क्षय व पर्ण जीर्णता को टालकर की विशेषता साइफनिंग मुखांग पर गलत जोड़ी गई है।"
-    },
-    {
-      "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Match List-I with List-II:\nList-I: A. Azadirachtin | B. Neem cake | C. Shoot differentiation | D. Bower system\nList-II: I. Neem cake (5.2% N), castor cake, mahua cake, and karanj ca | II. Bower (Overhead/Pandal) system gives the highest grape yie | III. Azadirachtin (a limonoid tetranortriterpenoid from neem ke | IV. High Cytokinin : Auxin -> Shoot formation (caulogenesis); ",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. एज़ाडिरेक्टिन | B. नीम की खली | C. प्ररोह (शूट) विभेदन | D. मचान प्रणाली\nसूची-II: I. नीम की खली (5.2% N), अरंडी व महुआ की खली अखाद्य खलियाँ हैं | II. मचान (Bower/Pandal) प्रणाली उष्णकटिबंधीय भारत में सर्वाधिक | III. नीम की निंबोली से प्राप्त एज़ाडिरेक्टिन कीटों में भोजन-निर | IV. उच्च साइटोकाइनिन : ऑक्सिन अनुपात से प्ररोह (Shoot), उच्च ऑ",
-      "oe": [
-        "A-II, B-IV, C-I, D-III",
-        "A-IV, B-III, C-II, D-I",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II"
-      ],
-      "oh": [
-        "A-II, B-IV, C-I, D-III",
-        "A-IV, B-III, C-II, D-I",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II"
+        "लौह परमाणु (Fe)",
+        "मैंगनीज (Mn)",
+        "मॉलिब्डेनम (Mo)",
+        "मैग्नीशियम (Mg)"
       ],
       "a": 3,
-      "ee": "Correct match: A-III (Azadirachtin), B-I (Neem cake), C-IV (Shoot differentiation), D-II (Bower system).",
-      "eh": "सही मिलान: A-III (एज़ाडिरेक्टिन), B-I (नीम की खली), C-IV (प्ररोह (शूट) विभेदन), D-II (मचान प्रणाली)।"
+      "ee": "Magnesium (Mg2+) sits at the center of the chlorophyll porphyrin ring; Fe is required for chlorophyll synthesis (not part of its structure); Mg deficiency causes interveinal chlorosis on older leaves.",
+      "eh": "मैग्नीशियम (Mg) क्लोरोफिल के पोरफाइरिन वलय का केंद्रीय परमाणु है; इसकी कमी से पुरानी पत्तियों में अंतःशिरीय क्लोरोसिस होता है।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Regarding Crumb / Granular structure & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "क्रम्ब / दानेदार संरचना एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "Subject_Test",
+      "qe": "In cucurbits (cucumber, bottle gourd, ridge gourd), which plant growth regulator is sprayed at the 2–4 true leaf stage to shift sex expression toward MORE FEMALE flowers and higher fruit yield?",
+      "qh": "खीरा और लौकी जैसी कद्दूवर्गीय फसलों में 2–4 वास्तविक पत्ती अवस्था पर किस वृद्धि नियामक के छिड़काव से मादा पुष्पों की संख्या व फल उपज बढ़ती है?",
       "oe": [
-        "Shoot differentiation — High Cytokinin : Auxin -> Shoot formation (caulogenesis); High Auxin : Cytokinin -",
-        "Crumb / Granular structure — Crumb (very porous) and granular structures maximize aeration, infiltration, and r",
-        "Neem cake — High Cytokinin : Auxin -> Shoot formation (caulogenesis); High Auxin : Cytokinin -",
-        "Papaya ringspot virus — Papaya Ringspot Virus (PRSV, Potyvirus) is non-persistently aphid-transmitted; Pap"
+        "Abscisic acid",
+        "Gibberellic acid",
+        "Silver nitrate",
+        "Ethrel (Ethephon)"
       ],
       "oh": [
-        "प्ररोह (शूट) विभेदन — उच्च साइटोकाइनिन : ऑक्सिन अनुपात से प्ररोह (Shoot), उच्च ऑक्सिन : साइटोकाइनिन से ज",
-        "क्रम्ब / दानेदार संरचना — क्रम्ब/दानेदार संरचना कृषि हेतु सर्वोत्तम है; स्तंभाकार संरचना क्षारीय मृदाओं में ",
-        "नीम की खली — उच्च साइटोकाइनिन : ऑक्सिन अनुपात से प्ररोह (Shoot), उच्च ऑक्सिन : साइटोकाइनिन से ज",
-        "पपीता रिंगस्पॉट विषाणु — पपीता रिंगस्पॉट विषाणु (PRSV) माहू द्वारा अस्थायी रूप से फैलता है, जबकि पपीता पर्ण"
+        "एब्सिसिक अम्ल",
+        "जिबरेलिक अम्ल",
+        "सिल्वर नाइट्रेट",
+        "इथ्रेल (इथेफॉन)"
       ],
-      "a": 2,
-      "ee": "'Neem cake' is mismatched; its correct fact is: Neem cake (5.2% N), castor cake, mahua cake, and karanj cake are non-edible oilcakes; neem cake suppresse.",
-      "eh": "'नीम की खली' गलत सुमेलित है; सही तथ्य: नीम की खली (5.2% N), अरंडी व महुआ की खली अखाद्य खलियाँ हैं; नीम खली नाइट्रीकरण को धीमा करती है और सूत्रकृ।"
+      "a": 3,
+      "ee": "Ethylene/Ethephon (and low NAA/MH) promotes femaleness (gynoecy) in cucurbits; Gibberellic acid (GA3) and Silver Nitrate (ethylene inhibitor) induce male flowers.",
+      "eh": "इथ्रेल (एथिलीन) कद्दूवर्गीय फसलों में मादा पुष्प बढ़ाता है, जबकि GA3 और सिल्वर नाइट्रेट नर पुष्प प्रेरित करते हैं।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Which mirid bug predator is a keystone natural enemy in Indian rice paddies that specifically preys on eggs and nymphs of brown planthopper (BPH) and green leafhopper?",
+      "qh": "भारतीय धान के खेतों में कौन सा मिरिड बग परभक्षी विशेष रूप से भूरे फुदके (BPH) और हरे फुदके के अंडों व निम्फ का भक्षण करता है?",
+      "oe": [
+        "Chrysoperla carnea",
+        "Cyrtorhinus lividipennis",
+        "Coccinella septempunctata",
+        "Bracon hebetor"
+      ],
+      "oh": [
+        "क्राइसोपर्ला कार्निया",
+        "सर्टोराइनस लिविडिपेनिस",
+        "कॉक्सिनेला सेप्टेम्पंक्टाटा",
+        "ब्रैकॉन हेबेटर"
+      ],
+      "a": 1,
+      "ee": "Green mirid bug (Cyrtorhinus lividipennis) tracks BPH populations closely; a ratio of 1 mirid bug per 2–5 BPH often eliminates the need for chemical sprays.",
+      "eh": "हरा मिरिड बग (Cyrtorhinus lividipennis) धान में BPH के अंडों व निम्फ का प्रमुख परभक्षी है; इसका संरक्षण हॉपरबर्न रोकता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "PDF",
+      "qe": "Blossom End Rot (BER) of tomato and pepper, and Bitter Pit of apple, are classic physiological disorders triggered by localized deficiency of:",
+      "qh": "टमाटर व मिर्च का ब्लॉसम एंड रॉट (BER) और सेब का बिटर पिट (Bitter Pit) किस पोषक तत्व की स्थानीय कमी से होने वाले प्रमुख विकार हैं?",
+      "oe": [
+        "Potassium",
+        "Calcium",
+        "Magnesium",
+        "Sulphur"
+      ],
+      "oh": [
+        "पोटैशियम",
+        "कैल्शियम",
+        "मैग्नीशियम",
+        "सल्फर"
+      ],
+      "a": 1,
+      "ee": "Calcium forms calcium pectate in the middle lamella; poor xylem transport to distal fruit tissue causes cell breakdown (Blossom End Rot in tomato, Bitter Pit in apple).",
+      "eh": "कैल्शियम कोशिका भित्ति के मध्य पटलिका में कैल्शियम पेक्टेट बनाता है; फल के सिरे तक कम पहुँचने से टमाटर में ब्लॉसम एंड रॉट व सेब में बिटर पिट होता है।"
     },
     {
       "s": "A",
@@ -345,24 +345,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Harden tuber skin and prevent late aphid virus, Dehaulming induces suberization (skin setting) reducing bruising/peeling during digging and stops aphid-transmitted viruses (.\nStatement II: Kaolinite is characterized as Tilling clay soils in the friable consistency range (below the lower plastic limit) yields crumbly aggregates without cl.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: कंद का छिलका सख्त करने व माहू विषाणु रोकने हेतु के संदर्भ में, डीहॉलमिंग से आलू का छिलका सख्त (सुबेराइज़ेशन) होता है जिससे खुदाई में छिलता नहीं और माहू द्वारा विषाणु कंदों में नहीं पहुँचते।\nकथन II: काओलिनाइट की मुख्य विशेषता चिकनी मिट्टी की जुताई भुरभुरी अवस्था (प्लास्टिक सीमा से नीचे) में करने पर बड़े ढेले नहीं बनते और सर्वोत्तम टिल्ट प्राप्त है।",
+      "source_type": "Subject_Test",
+      "qe": "In post-harvest value addition, the 'Angle of Repose' of a cereal grain (typically 23–28° for wheat, 30–36° for paddy) is a vital physical property used specifically to design:",
+      "qh": "कटाई-पश्चात अभियांत्रिकी में अनाज का 'विश्राम कोण' (Angle of repose—गेहूँ हेतु 23–28°, धान हेतु 30–36°) विशेष रूप से किसके डिजाइन में प्रयुक्त होता है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Statement I is correct, Statement II is incorrect",
-        "Both Statement I and Statement II are correct",
-        "Statement I is incorrect, Statement II is correct"
+        "Diesel engine fuel injectors",
+        "Storage hoppers and conveyors",
+        "Sprinkler riser heights",
+        "Tractor drawbar hitches"
       ],
       "oh": [
-        "कथन I और कथन II दोनों गलत हैं",
-        "कथन I सही है, कथन II गलत है",
-        "कथन I और कथन II दोनों सही हैं",
-        "कथन I गलत है, कथन II सही है"
+        "डीजल इंजन ईंधन इंजेक्टर",
+        "भंडारण हॉपर और कन्वेयर",
+        "स्प्रिंकलर राइज़र ऊंचाई",
+        "ट्रैक्टर ड्रॉबार हिच"
       ],
       "a": 1,
-      "ee": "Statement I is correct (Harden tuber skin and prevent late aphid virus); Statement II mismatches Friable consistency onto Kaolinite.",
-      "eh": "कथन I सही है (कंद का छिलका सख्त करने व माहू विषाणु रोकने हेतु); कथन II में भुरभुरी अवस्था (Friable Consistency) की विशेषता काओलिनाइट पर गलत जोड़ी गई है।"
+      "ee": "Angle of repose is the steepest slope angle at which heaped grain rests without sliding; hopper walls and gravity chutes must be steeper than the angle of repose for smooth discharge.",
+      "eh": "विश्राम कोण अनाज के ढेर का अधिकतम स्थिर ढाल है; साइलो हॉपर व शूट का ढाल इससे अधिक रखा जाता है ताकि अनाज सुगमता से फिसल सके।"
     },
     {
       "s": "A",
@@ -450,24 +450,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Phytoplasma (MLO), Sugarcane Grassy Shoot Disease is caused by a Phytoplasma (transmitted by leafhoppers Deltocephalus/aphids and infected setts.\nStatement II: Regarding Shoot differentiation, High Cytokinin : Auxin -> Shoot formation (caulogenesis); High Auxin : Cytokinin -> Root formation (rhizogenesis); Balanced/e.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: फाइटोप्लाज्मा (MLO) के संदर्भ में, गन्ने का ग्रासी शूट रोग फाइटोप्लाज्मा से होता है; बीज टुकड़ों का नम गर्म वायु उपचार (MHAT, 54°C पर 4 घंटे) इसे समाप्त करता है।\nकथन II: प्ररोह (शूट) विभेदन के संदर्भ में, उच्च साइटोकाइनिन : ऑक्सिन अनुपात से प्ररोह (Shoot), उच्च ऑक्सिन : साइटोकाइनिन से जड़ (Root) तथा संतुलित अनुपात से कैलस बनता ह।",
+      "source_type": "Genetics & Breeding",
+      "qe": "Which chromosomal mutation involves breaking and rejoining a single chromosome segment rotated by 180 degrees WITHOUT including the centromere?",
+      "qh": "किस गुणसूत्रीय उत्परिवर्तन में सेंट्रोमियर को शामिल किए बिना एक ही गुणसूत्र खंड टूटकर 180 डिग्री घूमकर पुनः जुड़ जाता है?",
       "oe": [
-        "Statement I is incorrect, Statement II is correct",
-        "Statement I is correct, Statement II is incorrect",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Reciprocal translocation",
+        "Pericentric inversion",
+        "Paracentric inversion",
+        "Robertsonian fusion"
       ],
       "oh": [
-        "कथन I गलत है, कथन II सही है",
-        "कथन I सही है, कथन II गलत है",
-        "कथन I और कथन II दोनों गलत हैं",
-        "कथन I और कथन II दोनों सही हैं"
+        "पारस्परिक स्थानांतरण",
+        "पेरीसेंट्रिक प्रतिलोमन",
+        "पैरासेंट्रिक प्रतिलोमन",
+        "रॉबर्टसोनियन संलयन"
       ],
-      "a": 3,
-      "ee": "Both statements are verified: Phytoplasma (MLO) & Shoot differentiation.",
-      "eh": "दोनों कथन सत्य हैं: फाइटोप्लाज्मा (MLO) और प्ररोह (शूट) विभेदन।"
+      "a": 2,
+      "ee": "Paracentric inversion lies entirely within one chromosome arm (excludes centromere; crossing over creates dicentric bridge + acentric fragment); Pericentric inversion includes the centromere.",
+      "eh": "पैरासेंट्रिक प्रतिलोमन में सेंट्रोमियर शामिल नहीं होता (एक ही भुजा में), जबकि पेरीसेंट्रिक प्रतिलोमन में सेंट्रोमियर शामिल रहता है।"
     },
     {
       "s": "A",
@@ -492,24 +492,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Regarding Abscisic acid & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "एब्सिसिक अम्ल एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "PDF",
+      "qe": "To prevent winter sunscald and summer sunburn bark cracking on exposed tree trunks in orchards, growers routinely coat the lower trunk with:",
+      "qh": "बागों में वृक्षों के खुले तनों को शीतकालीन सनस्कैल्ड और ग्रीष्मकालीन सनबर्न से छाल फटने से बचाने हेतु निचले तने पर क्या लेप किया जाता है?",
       "oe": [
-        "Friable consistency — Bower (Overhead/Pandal) system gives the highest grape yields in tropical India by",
-        "Bower system — Bower (Overhead/Pandal) system gives the highest grape yields in tropical India by",
-        "Abscisic acid — ABA (initially isolated as Dormin and Abscisin II) enforces seed/bud dormancy and ",
-        "Drip (Trickle) irrigation — Drip irrigation delivers water directly to the root zone at low pressure (1–2.5 kg"
+        "Whitewash (hydrated lime or Bordeaux paste)",
+        "Black coal tar or crude diesel oil",
+        "Concentrated urea slurry with molasses",
+        "Dark bitumen asphalt sealant coating"
       ],
       "oh": [
-        "भुरभुरी अवस्था (Friable Consistency) — मचान (Bower/Pandal) प्रणाली उष्णकटिबंधीय भारत में सर्वाधिक छत्र फैलाव व धूप सुरक्ष",
-        "मचान प्रणाली — मचान (Bower/Pandal) प्रणाली उष्णकटिबंधीय भारत में सर्वाधिक छत्र फैलाव व धूप सुरक्ष",
-        "एब्सिसिक अम्ल — एब्सिसिक अम्ल (डॉर्मिन/एब्सिसिन-II) कलिका व बीज सुषुप्तावस्था बनाए रखता है तथा तना",
-        "टपक (Drip) सिंचाई — टपक (ड्रिप) सिंचाई सीधे जड़ क्षेत्र में बूंद-बूंद जल देती है जिससे 90–95% दक्षता व"
+        "सफेद चूना पुताई या बोर्डो पेस्ट",
+        "काला कोलतार या कच्चा डीजल तेल",
+        "गुड़ मिश्रित सांद्र यूरिया घोल",
+        "गहरा बिटुमेन एस्फाल्ट लेप"
       ],
       "a": 0,
-      "ee": "'Friable consistency' is mismatched; its correct fact is: Tilling clay soils in the friable consistency range (below the lower plastic limit) yields crumbly aggreg.",
-      "eh": "'भुरभुरी अवस्था (Friable Consistency)' गलत सुमेलित है; सही तथ्य: चिकनी मिट्टी की जुताई भुरभुरी अवस्था (प्लास्टिक सीमा से नीचे) में करने पर बड़े ढेले नहीं बनते और सर्वोत्त।"
+      "ee": "Whitewashing (lime + copper sulphate / Bordeaux paste) reflects direct solar radiation, preventing sharp daytime trunk heating and bark splitting, while also deterring trunk borers.",
+      "eh": "सफेद चूना या बोर्डो पेस्ट सूर्य की किरणें परावर्तित कर तने को अधिक गर्म होने व छाल फटने से बचाता है तथा तना छेदक से सुरक्षा देता है।"
     },
     {
       "s": "A",

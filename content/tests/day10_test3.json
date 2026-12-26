@@ -93,24 +93,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N19_N20",
-      "qe": "Regarding Azospirillum & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "एजोस्पाइरिलम एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "Combined_N07_N08",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Small cardamom (Elettaria cardamomum) is the 'Queen of Spices' (family Zingiberaceae), whereas Black pepper (Piper nigrum) is the 'King of Spices'.\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"छोटी इलायची (Elettaria cardamomum) को मसालों की रानी तथा काली मिर्च (Piper nigrum) को मसालों का राजा कहा जाता है।\"?",
       "oe": [
-        "Multivalent pairing reduces seed fertility — Autotetraploids show larger vegetative organs (gigas effect, e.g., Pusa Giant bers",
-        "Azospirillum — Azospirillum brasilense/lipoferum forms associative symbiosis in roots of C4 cerea",
-        "Host R-gene meets pathogen Avr-gene — In Flor's gene-for-gene model, resistance (incompatibility) requires a matching do",
-        "Hematite (Fe2O3) — In Flor's gene-for-gene model, resistance (incompatibility) requires a matching do"
+        "Small cardamom (Elettaria cardamomum)",
+        "Novelty, Distinctness, Uniformity, Stability",
+        "Targeted grain yield",
+        "Variance ×4, SD ×2"
       ],
       "oh": [
-        "बहुसंयोजक युग्मन से बीज उर्वरता घटती है — स्व-चतुर्गुणितों में कायिक वृद्धि अधिक (गीगास प्रभाव, जैसे पूसा जायंट बरसीम) होती ",
-        "एजोस्पाइरिलम — एजोस्पाइरिलम ज्वार, बाजरा, मक्का व गन्ना जैसी C4 फसलों के लिए सर्वोत्तम सहचारी नाइ",
-        "परपोषी R-जीन और रोगजनक Avr-जीन मिलें — फ्लोर के मॉडल में प्रतिरोधकता (असंगतता) के लिए परपोषी में प्रभावी R-जीन और रोगजनक ",
-        "हेमेटाइट (Fe2O3) — फ्लोर के मॉडल में प्रतिरोधकता (असंगतता) के लिए परपोषी में प्रभावी R-जीन और रोगजनक "
+        "छोटी इलायची (Elettaria cardamomum)",
+        "नवीनता, विशिष्टता, एकरूपता, स्थिरता (NDUS)",
+        "लक्षित दाना उपज",
+        "प्रसरण 4 गुना, SD 2 गुना"
       ],
-      "a": 3,
-      "ee": "'Hematite (Fe2O3)' is mismatched; its correct fact is: Dehydrated iron oxide Hematite (Fe2O3) gives soils their red color, whereas hydrated iron oxyhydroxide Go.",
-      "eh": "'हेमेटाइट (Fe2O3)' गलत सुमेलित है; सही तथ्य: निर्जल लौह ऑक्साइड हेमेटाइट (Fe2O3) मृदा को लाल रंग और जलयोजित गोएथाइट (FeOOH) पीला-भूरा रंग प्रदान करता ।"
+      "a": 0,
+      "ee": "Verified concept: Small cardamom (Elettaria cardamomum) — Small cardamom (Elettaria cardamomum) is the 'Queen of Spices' (family Zingiberaceae), whereas Black pepper (Piper nigrum) is the 'King of Spices'.",
+      "eh": "सत्यापित तथ्य: छोटी इलायची (Elettaria cardamomum) — छोटी इलायची (Elettaria cardamomum) को मसालों की रानी तथा काली मिर्च (Piper nigrum) को मसालों का राजा कहा जाता है।"
     },
     {
       "s": "A",
@@ -135,24 +135,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N19_N20",
-      "qe": "Which of the following statements accurately describes 'Zero tillage' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'शून्य भूपरिष्करण' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Subject_Test",
+      "qe": "In Linear Programming (LP) applied to optimum farm resource allocation, the mathematical function representing total gross margin to be maximized is called the:",
+      "qh": "इष्टतम फार्म संसाधन आवंटन में लागू रैखिक प्रोग्रामिंग (LP) में अधिकतम किए जाने वाले कुल सकल मार्जिन के गणितीय फलन को क्या कहते हैं?",
       "oe": [
-        "Oxisols are highly weathered soils dominated by kaolinite and Fe/Al sesquioxides with very low CEC and a diagnostic oxic subsurface horizon.",
-        "IPM harmonizes cultural, biological, mechanical, and need-based chemical tactics to keep pest densities below the Economic Injury Level (EIL",
-        "High Cl− from MOP depresses starch accumulation in potato, impairs leaf burning quality in tobacco, and causes leaf scorch in chloride-sensi",
-        "Zero tillage (No-till, pioneered by Jethro Tull's antithesis / Triplett) eliminates primary tillage, opening only a narrow slit for seed/fer"
+        "Constraint equation",
+        "Slack variable",
+        "Non-negativity condition",
+        "Objective function"
       ],
       "oh": [
-        "ऑक्सीसोल्स सर्वाधिक अपक्षयित उष्णकटिबंधीय मृदाएँ हैं जिनमें ऑक्सीक संस्तर तथा लौह-एल्युमीनियम ऑक्साइड की प्रधानता होती है।",
-        "IPM का लक्ष्य कीट का पूर्ण उन्मूलन नहीं, बल्कि विभिन्न उपायों के समन्वय से कीट घनत्व को आर्थिक क्षति स्तर (EIL) के नीचे रखना है।",
-        "MOP का अतिरिक्त क्लोराइड आलू में स्टार्च घटाता है व तंबाकू की दहन गुणवत्ता बिगाड़ता है, अतः क्लोराइड-रहित SOP (50% K2O + 18% S) प्रयुक्त होत",
-        "शून्य भूपरिष्करण में प्राथमिक जुताई के बिना केवल बीज व उर्वरक के लिए संकीर्ण खाँचा खोला जाता है।"
+        "अवरोध समीकरण",
+        "स्लैक चर",
+        "अ-ऋणात्मकता शर्त",
+        "उद्देश्य फलन"
       ],
       "a": 3,
-      "ee": "Zero tillage: Zero tillage (No-till, pioneered by Jethro Tull's antithesis / Triplett) eliminates primary tillage, opening only a narrow slit for seed/fertilizer.",
-      "eh": "शून्य भूपरिष्करण: शून्य भूपरिष्करण में प्राथमिक जुताई के बिना केवल बीज व उर्वरक के लिए संकीर्ण खाँचा खोला जाता है।"
+      "ee": "An LP farm model has three components: Objective function (Max Z = sum cj·xj), linear resource constraints (A·x <= b), and non-negativity restrictions (xj >= 0).",
+      "eh": "रैखिक प्रोग्रामिंग के तीन घटक होते हैं: उद्देश्य फलन (Max Z), रैखिक संसाधन अवरोध और अ-ऋणात्मकता शर्त।"
     },
     {
       "s": "A",
@@ -177,45 +177,45 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N19_N20",
-      "qe": "Match List-I with List-II:\nList-I: A. Moisture Availability Index | B. Hematite (Fe2O3) | C. Graded bunding | D. Leaf area per unit time\nList-II: I. Dehydrated iron oxide Hematite (Fe2O3) gives soils their r | II. NAR = [(W2 − W1)/(t2 − t1)] × [(ln L2 − ln L1)/(L2 − L1)], | III. Moisture Availability Index (MAI = PD / PET, Hargreaves 19 | IV. Graded bunds (0.2–0.4% channel grade) safely dispose of ex",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. नमी उपलब्धता सूचकांक (MAI) | B. हेमेटाइट (Fe2O3) | C. श्रेणीबद्ध मेड़बंदी | D. पत्ती क्षेत्रफल प्रति इकाई समय\nसूची-II: I. निर्जल लौह ऑक्साइड हेमेटाइट (Fe2O3) मृदा को लाल रंग और जलय | II. NAR प्रति इकाई पत्ती क्षेत्रफल प्रति इकाई समय में शुष्क भा | III. नमी उपलब्धता सूचकांक (MAI = विश्वसनीय वर्षा / PET, हारग्री | IV. गहरी काली मृदाओं (कम पारगम्यता) में जलभराव रोकने हेतु समोच",
+      "source_type": "Combined_N37_N38",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Complete homozygosity in one generation, Doubling the chromosome complement of haploid microspores yields 100% homozygous true-breeding lines in a single step, saving.\nStatement II: Student's t-test is characterized as Hedging shifts price risk from physical commodity holders to speculators by holding equal and opposite positions in spot.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: एक ही पीढ़ी में पूर्ण समयुग्मजता प्राप्ति के संदर्भ में, अगुणित परागकोष से गुणसूत्र द्विगुणन द्वारा एक ही पीढ़ी में 100% समयुग्मजी शुद्ध वंशक्रम मिल जाते हैं, जिससे 5-6 पीढ़ियाँ बचती।\nकथन II: स्टूडेंट t-टेस्ट की मुख्य विशेषता हेजिंग में हाजिर और वायदा बाजार में विपरीत स्थिति लेकर मूल्य उतार-चढ़ाव के जोखिम से सुरक्षा प्राप्त की जाती है। है।",
       "oe": [
-        "A-IV, B-III, C-II, D-I",
-        "A-III, B-I, C-IV, D-II",
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV"
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct, Statement II is incorrect",
+        "Both Statement I and Statement II are correct",
+        "Statement I is incorrect, Statement II is correct"
       ],
       "oh": [
-        "A-IV, B-III, C-II, D-I",
-        "A-III, B-I, C-IV, D-II",
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV"
+        "कथन I और कथन II दोनों गलत हैं",
+        "कथन I सही है, कथन II गलत है",
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I गलत है, कथन II सही है"
       ],
       "a": 1,
-      "ee": "Correct match: A-III (Moisture Availability Index), B-I (Hematite (Fe2O3)), C-IV (Graded bunding), D-II (Leaf area per unit time).",
-      "eh": "सही मिलान: A-III (नमी उपलब्धता सूचकांक (MAI)), B-I (हेमेटाइट (Fe2O3)), C-IV (श्रेणीबद्ध मेड़बंदी), D-II (पत्ती क्षेत्रफल प्रति इकाई समय)।"
+      "ee": "Statement I is correct (Complete homozygosity in one generation); Statement II mismatches Hedging onto Student's t-test.",
+      "eh": "कथन I सही है (एक ही पीढ़ी में पूर्ण समयुग्मजता प्राप्ति); कथन II में हेजिंग (जोखिम बचाव) की विशेषता स्टूडेंट t-टेस्ट पर गलत जोड़ी गई है।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N19_N20",
-      "qe": "Regarding Standard heterosis & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "मानक (आर्थिक) संकर ओज एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "Soil Science",
+      "qe": "Which slow-release nitrogenous fertilizer is manufactured by coating urea granules with molten elemental sulphur (plus a wax sealant), supplying both N (~36%) and S (~16%)?",
+      "qh": "यूरिया के दानों पर पिघले तात्विक गंधक का लेप चढ़ाकर बनाया गया कौन सा मंद-विमोचन उर्वरक नाइट्रोजन (~36%) व सल्फर (~16%) दोनों देता है?",
       "oe": [
-        "Stage II only — Stage II (from max APP where APP = MPP, to max TPP where MPP = 0; Elasticity of pr",
-        "Standard heterosis — Standard (economic/useful) heterosis compares F1 over the best commercial check va",
-        "Vg/Vp and Va/Vp — Cross-pollinated species carry a heavy genetic load of masked deleterious recessiv",
-        "Deleterious recessive alleles in homozygot — Cross-pollinated species carry a heavy genetic load of masked deleterious recessiv"
+        "Sulphur Coated Urea",
+        "Urea Super Granule",
+        "Calcium Cyanamide",
+        "Urea Formaldehyde"
       ],
       "oh": [
-        "केवल अवस्था II — अवस्था II (अधिकतम APP जहाँ APP = MPP से अधिकतम TPP जहाँ MPP = 0 तक; 0 <= Ep <= 1) ",
-        "मानक (आर्थिक) संकर ओज — मानक (आर्थिक) संकर ओज F1 की तुलना सर्वोत्तम व्यावसायिक मानक किस्म से करता है, जो स",
-        "Vg/Vp और Va/Vp — पर-परागित फसलों में छिपे हुए हानिकारक अप्रभावी जीन होते हैं जो अंतःप्रजनन से समयुग",
-        "समयुग्मजी अवस्था में हानिकारक अप्रभावी जीन — पर-परागित फसलों में छिपे हुए हानिकारक अप्रभावी जीन होते हैं जो अंतःप्रजनन से समयुग"
+        "सल्फर लेपित यूरिया",
+        "यूरिया सुपर ग्रेन्यूल",
+        "कैल्शियम सायनामाइड",
+        "यूरिया फॉर्मैल्डिहाइड"
       ],
-      "a": 2,
-      "ee": "'Vg/Vp and Va/Vp' is mismatched; its correct fact is: H²_bs = Vg / Vp (total genetic / phenotypic variance); h²_ns = Va / Vp (additive genetic / phenotypic var.",
-      "eh": "'Vg/Vp और Va/Vp' गलत सुमेलित है; सही तथ्य: व्यापक वंशागतित्व = Vg/Vp और संकीर्ण वंशागतित्व = Va/Vp (जो चयन प्रतिक्रिया का सही अनुमान लगाता है)।।"
+      "a": 0,
+      "ee": "Sulphur Coated Urea (SCU, developed by TVA; India launched 'Urea Gold' 37% N + 17% S) slows urea dissolution while correcting widespread sulphur deficiency.",
+      "eh": "सल्फर लेपित यूरिया (भारत में 'यूरिया गोल्ड' 37% N + 17% S) नाइट्रोजन धीरे मुक्त करता है और सल्फर की कमी भी दूर करता है।"
     },
     {
       "s": "A",
@@ -240,24 +240,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N19_N20",
-      "qe": "Which of the following statements accurately describes 'High pH dissolves humus leaving a dark crust' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'उच्च pH ह्यूमस घोलकर सतह पर काली परत बनाता है' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "In the Holliday Model of homologous recombination, branch migration followed by symmetrical resolution produces either:",
+      "qh": "समजात पुनर्संयोजन के हॉलिडे मॉडल में ब्रांच माइग्रेशन के बाद सममित विभेदन से कौन से दो उत्पाद बन सकते हैं?",
       "oe": [
-        "Molybdenum (Mo) is an essential structural component of the Fe-Mo cofactor of nitrogenase enzyme responsible for biological N2 fixation.",
-        "Hadda / Epilachna beetle (Henosepilachna vigintioctopunctata, subfamily Epilachninae) scrapes green tissue in parallel ladder-like patterns,",
-        "At pH > 8.5 with high Na2CO3, dispersed soil organic matter (humus) dissolves in soil solution and deposits as a black/dark-brown crust upon",
-        "Residues with C:N > 30:1 force soil microbes to draw available mineral N from the soil solution to build biomass, causing temporary net immo"
+        "Aneuploid or Polyploid",
+        "Deletion or Inversion",
+        "Duplication or Ring",
+        "Splice or Patch products"
       ],
       "oh": [
-        "मोलिब्डेनम नाइट्रोजनेज एंजाइम के Fe-Mo सहकारक का अनिवार्य घटक है जो जैविक नाइट्रोजन स्थिरीकरण को बढ़ाता है।",
-        "हड्डा/एपिलैक्ना भृंग कॉक्सिनेलिडी परिवार का शाकाहारी अपवाद है जो बैंगन, आलू व करेले की पत्तियों को जालीदार (स्केलेटनाइज़) कर देता है।",
-        "pH > 8.5 और Na2CO3 की अधिकता से मृदा ह्यूमस घुलकर वाष्पीकरण के बाद सतह पर काली-भूरी पपड़ी के रूप में जम जाता है।",
-        "C:N अनुपात > 30:1 होने पर सूक्ष्मजीव मृदा से उपलब्ध नाइट्रोजन ग्रहण कर लेते हैं, जिससे अस्थायी नाइट्रोजन स्थिरीकरण (Immobilization) होता है।"
+        "असुगुणिता या बहुगुणिता",
+        "विलोपन या प्रतिलोमन",
+        "द्विगुणन या रिंग",
+        "स्प्लाइस या पैच उत्पाद"
       ],
-      "a": 2,
-      "ee": "High pH dissolves humus leaving a dark crust: At pH > 8.5 with high Na2CO3, dispersed soil organic matter (humus) dissolves in soil solution and deposits as a black/dark-brown crust upon surface evaporation.",
-      "eh": "उच्च pH ह्यूमस घोलकर सतह पर काली परत बनाता है: pH > 8.5 और Na2CO3 की अधिकता से मृदा ह्यूमस घुलकर वाष्पीकरण के बाद सतह पर काली-भूरी पपड़ी के रूप में जम जाता है।"
+      "a": 3,
+      "ee": "Depending on the plane of Holliday junction cleavage, resolution yields either crossover (Splice) or non-crossover heteroduplex (Patch) products.",
+      "eh": "हॉलिडे जंक्शन कटने के तल के आधार पर क्रॉसओवर (Splice) या नॉन-क्रॉसओवर (Patch) उत्पाद प्राप्त होते हैं।"
     },
     {
       "s": "A",
@@ -282,45 +282,45 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N19_N20",
-      "qe": "Match List-I with List-II:\nList-I: A. Pooling DNA of two extreme contrasting g | B. Joint linear regression model | C. Erwinia amylovora | D. Softwood grafting\nList-II: I. Eberhart & Russell (1966) compute 3 parameters: mean yield | II. Softwood grafting (on 45–60 day old seedlings) is the univ | III. BSA pools DNA from ~10-20 extreme resistant individuals an | IV. Erwinia amylovora causes fire blight of pome fruits (apple",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. दो चरम विपरीत समूहों के DNA को मिलाकर | B. संयुक्त रेखीय समाश्रयण मॉडल | C. इरविनिया एमाइलोवोरा | D. सॉफ्टवुड ग्राफ्टिंग\nसूची-II: I. एबरहार्ट व रसेल (1966) मॉडल में आदर्श स्थिर किस्म का माध्य | II. भारत में काजू का मानक व्यावसायिक प्रवर्धन 45–60 दिन के बीज | III. BSA में दो चरम विपरीत लक्षणों (जैसे अति-प्रतिरोधी व अति-सं | IV. इरविनिया एमाइलोवोरा सेब व नाशपाती का फायर ब्लाइट रोग करता ",
+      "source_type": "New",
+      "qe": "Under the Type of Farming classification, when a single enterprise (such as sugarcane or tea) contributes 50% or more of the total gross income of a farm, the farm is classified as:",
+      "qh": "खेती के प्रकार के वर्गीकरण में जब कोई एकल उद्यम (जैसे गन्ना या चाय) खेत की कुल सकल आय में 50% या अधिक योगदान देता है, तो उसे क्या कहा जाता है?",
       "oe": [
-        "A-II, B-IV, C-I, D-III",
-        "A-IV, B-III, C-II, D-I",
-        "A-III, B-I, C-IV, D-II",
-        "A-I, B-II, C-III, D-IV"
+        "Specialized farming",
+        "Diversified farming",
+        "Mixed farming",
+        "Ranching farming"
       ],
       "oh": [
-        "A-II, B-IV, C-I, D-III",
-        "A-IV, B-III, C-II, D-I",
-        "A-III, B-I, C-IV, D-II",
-        "A-I, B-II, C-III, D-IV"
+        "विशिष्ट खेती",
+        "विविधीकृत खेती",
+        "मिश्रित खेती",
+        "रैंचिंग खेती"
       ],
-      "a": 2,
-      "ee": "Correct match: A-III (Pooling DNA of two extreme contrasting groups), B-I (Joint linear regression model), C-IV (Erwinia amylovora), D-II (Softwood grafting).",
-      "eh": "सही मिलान: A-III (दो चरम विपरीत समूहों के DNA को मिलाकर), B-I (संयुक्त रेखीय समाश्रयण मॉडल), C-IV (इरविनिया एमाइलोवोरा), D-II (सॉफ्टवुड ग्राफ्टिंग)।"
+      "a": 0,
+      "ee": "Specialized farming = single enterprise contributes >=50% of gross farm income; Diversified farming = no single enterprise reaches 50%; Mixed farming = crops + livestock (>=10% from livestock).",
+      "eh": "विशिष्ट खेती में एकल उद्यम >=50% आय देता है; विविधीकृत खेती में कोई भी उद्यम 50% तक नहीं पहुँचता; मिश्रित खेती में फसल के साथ पशुपालन होता है।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N19_N20",
-      "qe": "Regarding Positive and negative & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "धनात्मक और ऋणात्मक एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "New",
+      "qe": "Which of the following statements accurately describes 'Acetosyringone' in CUET PG Agriculture?",
+      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'एसिटोसिरिंजोन' के बारे में कौन-सा कथन सही है?",
       "oe": [
-        "Oxygen deficit above 32°C — Blossom End Rot (BER) results from localized Calcium deficiency in developing frui",
-        "Positive and negative — For substitutes (tea & coffee), a price rise in one raises demand for the other (E",
-        "Calcium deficiency — Blossom End Rot (BER) results from localized Calcium deficiency in developing frui",
-        "Stage II only — Stage II (from max APP where APP = MPP, to max TPP where MPP = 0; Elasticity of pr"
+        "Citrus canker (Xanthomonas citri subsp. citri) produces corky lesions with yellow halos and spreads rapidly through wounds made by citrus le",
+        "A clear jelly gel forms only when pectin (~0.5–1.0%), acid (pH ~3.1–3.3), and sugar (~65% TSS) are properly balanced; excess acid causes syn",
+        "Bird perches invite insectivorous birds (drongos, mynas) to pick exposed bollworm larvae, while marigold/okra act as trap crops for Helicove",
+        "Wounded dicot tissues release acetosyringone (and hydroxy-acetosyringone), which binds the VirA sensor kinase and activates the vir regulon"
       ],
       "oh": [
-        "32°C से अधिक पर O2 कमी — ब्लॉसम एंड रॉट अनियमित सिंचाई व फल के सिरे तक कैल्शियम की कमी से होता है; 0.5% CaC",
-        "धनात्मक और ऋणात्मक — प्रतिस्थापन वस्तुओं के लिए आड़ी लोच धनात्मक (Ec > 0) तथा पूरक वस्तुओं के लिए ऋणात्",
-        "कैल्शियम की कमी — ब्लॉसम एंड रॉट अनियमित सिंचाई व फल के सिरे तक कैल्शियम की कमी से होता है; 0.5% CaC",
-        "केवल अवस्था II — अवस्था II (अधिकतम APP जहाँ APP = MPP से अधिकतम TPP जहाँ MPP = 0 तक; 0 <= Ep <= 1) "
+        "नींबू कैंकर (Xanthomonas citri) पीले घेरे वाले कॉर्क जैसे उभरे धब्बे बनाता है जो लीफ माइनर कीट के घावों से तेजी से फैलता है।",
+        "उत्तम जेली के लिए पेक्टिन (0.5–1%), अम्ल (pH ~3.2) और शर्करा (65%) का सटीक संतुलन आवश्यक है; अधिक अम्ल से जेली पानी छोड़ने लगती है।",
+        "पक्षी खूंटियों पर बैठकर सुंडियां खाते हैं और मेड़ पर गेंदा/भिंडी हेलिकोवर्पा व ईरियास के लिए ट्रैप फसल का कार्य करती हैं।",
+        "घायल द्विबीजपत्री ऊतक एसिटोसिरिंजोन स्रावित करते हैं जो VirA को सक्रिय कर T-DNA को पादप केंद्रक में स्थानांतरित करने की प्रक्रिया प्रारंभ कर"
       ],
-      "a": 0,
-      "ee": "'Oxygen deficit above 32°C' is mismatched; its correct fact is: High storage temperature (>32°C) accelerates tuber respiration faster than O2 can diffuse to the center, .",
-      "eh": "'32°C से अधिक पर O2 कमी' गलत सुमेलित है; सही तथ्य: उच्च भंडारण ताप (>32°C) व खराब वायु संचार से कंद के केंद्र में ऑक्सीजन की कमी हो जाती है, जिससे ब्लैक हार।"
+      "a": 3,
+      "ee": "Acetosyringone: Wounded dicot tissues release acetosyringone (and hydroxy-acetosyringone), which binds the VirA sensor kinase and activates the vir regulon to transfer T-DNA into plant nuclei.",
+      "eh": "एसिटोसिरिंजोन: घायल द्विबीजपत्री ऊतक एसिटोसिरिंजोन स्रावित करते हैं जो VirA को सक्रिय कर T-DNA को पादप केंद्रक में स्थानांतरित करने की प्रक्रिया प्रारंभ करता है।"
     },
     {
       "s": "A",
@@ -345,24 +345,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N19_N20",
-      "qe": "Which of the following statements accurately describes 'Grassy and ragged stunt' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'ग्रासी व रैग्ड स्टंट' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Combined_N45_N46",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding 0.30 (Relatively inelastic), |Ep| = % change in Q / % change in P = 6% / 20% = 0.30 (< 1), indicating relatively inelastic demand typical of essential far.\nStatement II: Brassinosteroids is characterized as Kresek (systemic vascular wilting 1–3 weeks after transplanting) causes complete death of rice hills; cut leaf stems in .",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: 0.30 (सापेक्षतः बेलोचदार) के संदर्भ में, मांग की कीमत लोच = 6% / 20% = 0.30 (< 1), जो आवश्यक कृषि जिंसों की सापेक्षतः बेलोचदार मांग को दर्शाती है।।\nकथन II: ब्रैसिनोस्टेरॉइड्स की मुख्य विशेषता रोपाई के 1–3 सप्ताह बाद पौधे का पूर्ण मुरझाना क्रेसेक अवस्था कहलाता है; कटे तने को पानी में डालने पर दूधिया जीवाणु स्राव है।",
       "oe": [
-        "Ballasting increases weight on the drive wheels, minimizing wheel slippage (target 10–15% in tilled soil) and improving drawbar pull and fue",
-        "High storage temperature (>32°C) accelerates tuber respiration faster than O2 can diffuse to the center, causing asphyxiation and black hear",
-        "Bursicon triggers cuticular tanning (sclerotization) and wing expansion immediately after adult emergence; eclosion hormone initiates sheddi",
-        "BPH transmits Rice Grassy Stunt Virus (RGSV) and Rice Ragged Stunt Virus (RRSV); Rice Tungro Virus is transmitted by green leafhopper (Nepho"
+        "Statement I is incorrect, Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Statement I is correct, Statement II is incorrect"
       ],
       "oh": [
-        "बैलास्टिंग से पिछले पहियों पर भार बढ़ता है जिससे पहियों की फिसलन घटती है और कर्षण शक्ति व ईंधन दक्षता बढ़ती है।",
-        "उच्च भंडारण ताप (>32°C) व खराब वायु संचार से कंद के केंद्र में ऑक्सीजन की कमी हो जाती है, जिससे ब्लैक हार्ट होता है।",
-        "बर्सिकॉन हार्मोन निर्मोचन के तुरंत बाद क्यूटिकल के कठोर होने (टैनिंग) और पंख फैलने की प्रक्रिया को नियंत्रित करता है।",
-        "भूरा फुदका ग्रासी स्टंट व रैग्ड स्टंट विषाणु फैलाता है, जबकि हरा फुदका (Nephotettix) धान टुंगरो विषाणु का वाहक है।"
+        "कथन I गलत है, कथन II सही है",
+        "कथन I और कथन II दोनों गलत हैं",
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I सही है, कथन II गलत है"
       ],
       "a": 3,
-      "ee": "Grassy and ragged stunt: BPH transmits Rice Grassy Stunt Virus (RGSV) and Rice Ragged Stunt Virus (RRSV); Rice Tungro Virus is transmitted by green leafhopper (Nephotettix virescens).",
-      "eh": "ग्रासी व रैग्ड स्टंट: भूरा फुदका ग्रासी स्टंट व रैग्ड स्टंट विषाणु फैलाता है, जबकि हरा फुदका (Nephotettix) धान टुंगरो विषाणु का वाहक है।"
+      "ee": "Statement I is correct (0.30 (Relatively inelastic)); Statement II mismatches Kresek phase onto Brassinosteroids.",
+      "eh": "कथन I सही है (0.30 (सापेक्षतः बेलोचदार)); कथन II में क्रेसेक अवस्था की विशेषता ब्रैसिनोस्टेरॉइड्स पर गलत जोड़ी गई है।"
     },
     {
       "s": "A",
@@ -513,24 +513,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N19_N20",
-      "qe": "Regarding Net nitrogen immobilization & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "शुद्ध नाइट्रोजन स्थिरीकरण एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "Soil Science",
+      "qe": "Which phosphatic fertilizer contains water-soluble phosphorus (16% P2O5) along with ~12% Sulphur and ~19% Calcium, making it superior to DAP for oilseeds and pulses on S-deficient soils?",
+      "qh": "किस फास्फेटिक उर्वरक में 16% जल-घुलनशील P2O5 के साथ ~12% सल्फर और ~19% कैल्शियम होता है, जो सल्फर-कमी वाली मृदाओं में तिलहन व दलहन हेतु DAP से श्रेष्ठ है?",
       "oe": [
-        "Photosystem II (P680) — PS-II (reaction centre P680) houses the Mn4CaO5 oxygen-evolving complex (requiring",
-        "Molybdenum — Molybdenum (Mo) is an essential structural component of the Fe-Mo cofactor of nitr",
-        "Net nitrogen immobilization — Residues with C:N > 30:1 force soil microbes to draw available mineral N from the ",
-        "Phytoplasma — Molybdenum (Mo) is an essential structural component of the Fe-Mo cofactor of nitr"
+        "Diammonium Phosphate (DAP)",
+        "Triple Super Phosphate (TSP)",
+        "Single Super Phosphate (SSP)",
+        "Monoammonium Phosphate (MAP)"
       ],
       "oh": [
-        "प्रकाश-तंत्र II (P680) — PS-II (प्रतिक्रिया केंद्र P680) के ल्यूमेन भाग में Mn2+ व Cl− की उपस्थिति में जल क",
-        "मोलिब्डेनम — मोलिब्डेनम नाइट्रोजनेज एंजाइम के Fe-Mo सहकारक का अनिवार्य घटक है जो जैविक नाइट्रोज",
-        "शुद्ध नाइट्रोजन स्थिरीकरण — C:N अनुपात > 30:1 होने पर सूक्ष्मजीव मृदा से उपलब्ध नाइट्रोजन ग्रहण कर लेते हैं, ज",
-        "फाइटोप्लाज्मा — मोलिब्डेनम नाइट्रोजनेज एंजाइम के Fe-Mo सहकारक का अनिवार्य घटक है जो जैविक नाइट्रोज"
+        "डाइअमोनियम फॉस्फेट (DAP)",
+        "ट्रिपल सुपर फॉस्फेट (TSP)",
+        "सिंगल सुपर फॉस्फेट (SSP)",
+        "मोनोअमोनियम फॉस्फेट (MAP)"
       ],
-      "a": 3,
-      "ee": "'Phytoplasma' is mismatched; its correct fact is: Sugarcane Grassy Shoot (SCGS) is caused by a phloem-limited Phytoplasma transmitted by aphids/delphacids .",
-      "eh": "'फाइटोप्लाज्मा' गलत सुमेलित है; सही तथ्य: गन्ना घासी प्ररोह रोग फाइटोप्लाज्मा से होता है और 54°C पर आर्द्र गर्म वायु उपचार (MHAT) द्वारा बीज गन्ने ।"
+      "a": 2,
+      "ee": "SSP is manufactured by treating rock phosphate with H2SO4, yielding monocalcium phosphate (16% P2O5) + gypsum (~12% S, ~19-21% Ca) — ideal for groundnut, mustard, and soybean.",
+      "eh": "रॉक फॉस्फेट पर H2SO4 की क्रिया से बना सिंगल सुपर फॉस्फेट (SSP) 16% P2O5 के साथ 12% सल्फर व 19% कैल्शियम देता है, जो तिलहन हेतु श्रेष्ठ है।"
     }
   ]
 }

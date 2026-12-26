@@ -9,24 +9,24 @@
   "questions": [
     {
       "s": "A",
-      "source_type": "Combined_N27_N28",
-      "qe": "Regarding Abnormal pollination under low temp  & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "कम तापमान (<13°C) पर असामान्य परागण  एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "Subject_Test",
+      "qe": "Under the IW/CPE ratio approach to irrigation scheduling, if 60 mm irrigation depth is applied whenever cumulative pan evaporation reaches 75 mm, the IW/CPE ratio is:",
+      "qh": "सिंचाई निर्धारण के IW/CPE अनुपात दृष्टिकोण में यदि 75 मिमी संचयी पैन वाष्पीकरण पर 60 मिमी सिंचाई दी जाती है, तो IW/CPE अनुपात क्या होगा?",
       "oe": [
-        "Abnormal pollination under low temp (<13°C — Low temperatures (<13°C) during flower bud differentiation disrupt normal pistil/o",
-        "Disease pentagon — Host + Pathogen + Environment = Disease Triangle; + Time = Disease Pyramid/Tetrahe",
-        "Gurugram, Haryana — Host + Pathogen + Environment = Disease Triangle; + Time = Disease Pyramid/Tetrahe",
-        "K translocates to young sinks — Potassium is highly phloem-mobile; under shortage, plants remobilize K+ from older"
+        "0.60",
+        "0.75",
+        "0.80",
+        "1.25"
       ],
       "oh": [
-        "कम तापमान (<13°C) पर असामान्य परागण से — पुष्प कली विभेदन के समय कम तापमान (<13°C) से अंडाशय विकृत हो जाता है, जिससे टमाटर ",
-        "रोग पंचभुज — पोषी + रोगजनक + पर्यावरण = रोग त्रिभुज; समय जोड़ने पर पिरामिड और मानव हस्तक्षेप (5",
-        "गुरुग्राम, हरियाणा — पोषी + रोगजनक + पर्यावरण = रोग त्रिभुज; समय जोड़ने पर पिरामिड और मानव हस्तक्षेप (5",
-        "K नई वृद्धि की ओर स्थानांतरित होता है — पोटैशियम फ्लोएम में अत्यधिक चल होता है; कमी होने पर यह पुरानी पत्तियों से नई कलिका"
+        "0.60",
+        "0.75",
+        "0.80",
+        "1.25"
       ],
       "a": 2,
-      "ee": "'Gurugram, Haryana' is mismatched; its correct fact is: National Horticulture Board (NHB, established 1984) is headquartered in Gurugram, Haryana under the Minis.",
-      "eh": "'गुरुग्राम, हरियाणा' गलत सुमेलित है; सही तथ्य: राष्ट्रीय बागवानी बोर्ड (NHB, स्थापना 1984) का मुख्यालय गुरुग्राम (हरियाणा) में स्थित है।।"
+      "ee": "IW/CPE = Irrigation Water depth (60 mm) / Cumulative Pan Evaporation (75 mm) = 0.80, which is a common scheduling ratio for wheat.",
+      "eh": "IW/CPE = 60 / 75 = 0.80; गेहूँ जैसी फसलों में 0.80–0.90 अनुपात पर सिंचाई अनुशंसित की जाती है।"
     },
     {
       "s": "A",
@@ -72,66 +72,66 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N27_N28",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding 200 metres, For hybrid maize, IMSCS mandates 400 m isolation for Foundation seed and 200 m isolation for Certified seed (can be reduced w.\nStatement II: White earhead is characterized as AIF offers 3% p.a. interest subvention on loans up to Rs 2 crore for a maximum period of 7 years, plus CGTMSE credit gua.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: 200 मीटर के संदर्भ में, संकर मक्का में आधार बीज हेतु 400 मीटर तथा प्रमाणित बीज हेतु 200 मीटर न्यूनतम पृथक्करण दूरी अनिवार्य है।।\nकथन II: सफेद बाली की मुख्य विशेषता AIF योजना में ₹2 करोड़ तक के ऋण पर अधिकतम 7 वर्षों हेतु 3% वार्षिक ब्याज अनुदान और CGTMSE क्रेडिट गारंटी कवरेज दिया जाता है।",
+      "source_type": "PDF",
+      "qe": "At the exact boundary separating Stage I and Stage II of the classical production function, which mathematical relationship holds between Average Physical Product (APP), Marginal Physical Product (MPP), and Elasticity of Production (Ep)?",
+      "qh": "शास्त्रीय उत्पादन फलन में अवस्था I और अवस्था II को अलग करने वाली ठीक सीमा पर औसत भौतिक उत्पाद (APP), सीमांत भौतिक उत्पाद (MPP) और उत्पादन लोच (Ep) के बीच क्या संबंध होता है?",
       "oe": [
-        "Statement I is incorrect, Statement II is correct",
-        "Statement I is correct, Statement II is incorrect",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "MPP = 0 and Ep = 0",
+        "MPP = APP and Ep = 1",
+        "MPP > APP and Ep > 1",
+        "MPP < APP and Ep < 0"
       ],
       "oh": [
-        "कथन I गलत है, कथन II सही है",
-        "कथन I सही है, कथन II गलत है",
-        "कथन I और कथन II दोनों सही हैं",
-        "कथन I और कथन II दोनों गलत हैं"
+        "MPP = 0 और Ep = 0",
+        "MPP = APP और Ep = 1",
+        "MPP > APP और Ep > 1",
+        "MPP < APP और Ep < 0"
       ],
       "a": 1,
-      "ee": "Statement I is correct (200 metres); Statement II mismatches 3% up to Rs 2 crore onto White earhead.",
-      "eh": "कथन I सही है (200 मीटर); कथन II में ₹2 करोड़ तक 3% की विशेषता सफेद बाली पर गलत जोड़ी गई है।"
+      "ee": "Stage I ends and Stage II begins where APP is maximum, MPP cuts APP from above (MPP = APP), and Ep = MPP / APP = 1.",
+      "eh": "अवस्था I की समाप्ति और अवस्था II के प्रारंभ बिंदु पर APP अधिकतम होता है, MPP = APP होता है और Ep = MPP/APP = 1 होता है।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N27_N28",
-      "qe": "Match List-I with List-II:\nList-I: A. Waste recycling and year-round income st | B. Appressorium | C. 3% up to Rs 2 crore | D. Singer and Nicolson\nList-II: I. Appressorium adheres tightly and develops high turgor (gly | II. S.J. Singer and G.L. Nicolson (1972) proposed the Fluid Mo | III. IFS links synergistic enterprises so byproducts of one (cr | IV. AIF offers 3% p.a. interest subvention on loans up to Rs 2",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. अपशिष्ट पुनर्चक्रण व वर्षभर आय स्थिरता | B. एप्रेसोरियम | C. ₹2 करोड़ तक 3% | D. सिंगर व निकोलसन\nसूची-II: I. एप्रेसोरियम उच्च स्फीति दाब से उपत्वचा भेदता है, जबकि हॉस् | II. सिंगर व निकोलसन (1972) ने तरल मोज़ेक मॉडल दिया; डेनिएली-डे | III. IFS में एक उद्यम का अपशिष्ट दूसरे का आगत बनता है, जिससे वर | IV. AIF योजना में ₹2 करोड़ तक के ऋण पर अधिकतम 7 वर्षों हेतु 3%",
+      "source_type": "Combined_N13_N14",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"3 turns fix 3 CO2 into 6 G3P molecules: 1 G3P (3C) is exported as net gain, while 5 G3P (15C) regenerate 3 RuBP (15C). Exporting 1 hexose (6C) takes 6 turn\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"3 चक्करों में 3 CO2 से 6 G3P बनते हैं, जिनमें से 1 G3P शुद्ध उत्पाद के रूप में बाहर जाता है और 5 G3P पुनः 3 RuBP बनाते हैं।\"?",
       "oe": [
-        "A-IV, B-III, C-II, D-I",
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II"
+        "Sulphate of Potash (K2SO4, 50% K2O)",
+        "Large population, random mating, no evolutionary forces",
+        "Tympanal organ",
+        "3 turns (3 CO2)"
       ],
       "oh": [
-        "A-IV, B-III, C-II, D-I",
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II"
+        "सल्फेट ऑफ पोटाश (K2SO4, 50% K2O)",
+        "विशाल समष्टि, यादृच्छिक संगम, शून्य विकास बल",
+        "टिम्पैनल अंग",
+        "3 चक्कर (3 CO2)"
       ],
       "a": 3,
-      "ee": "Correct match: A-III (Waste recycling and year-round income stability), B-I (Appressorium), C-IV (3% up to Rs 2 crore), D-II (Singer and Nicolson).",
-      "eh": "सही मिलान: A-III (अपशिष्ट पुनर्चक्रण व वर्षभर आय स्थिरता), B-I (एप्रेसोरियम), C-IV (₹2 करोड़ तक 3%), D-II (सिंगर व निकोलसन)।"
+      "ee": "Verified concept: 3 turns (3 CO2) — 3 turns fix 3 CO2 into 6 G3P molecules: 1 G3P (3C) is exported as net gain, while 5 G3P (15C) regenerate 3 RuBP (15C). Exporting 1 hexose (6C) takes 6 turns.",
+      "eh": "सत्यापित तथ्य: 3 चक्कर (3 CO2) — 3 चक्करों में 3 CO2 से 6 G3P बनते हैं, जिनमें से 1 G3P शुद्ध उत्पाद के रूप में बाहर जाता है और 5 G3P पुनः 3 RuBP बनाते हैं।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N27_N28",
-      "qe": "Regarding Exopterygota & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "एक्सोप्टेरीगोटा एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "Genetics & Plant Breeding",
+      "qe": "In plant breeding for durable disease resistance, a 'Multiline Variety' (developed by Jensen 1952 & Borlaug 1959 in oats and wheat) is constituted by mixing seeds of several:",
+      "qh": "टिकाऊ रोग प्रतिरोधकता हेतु विकसित 'मल्टीलाइन किस्म' (जेनसन/बोरलॉग) किन पंक्तियों के बीजों को मिलाकर बनाई जाती है?",
       "oe": [
-        "WDG is dust-free and easier to measure — WDG (dry flowables) form dust-free granules that pour cleanly without inhalation h",
-        "Nitrosomonas — Step 1: NH4+ -> NO2- by Nitrosomonas; Step 2: NO2- -> NO3- by Nitrobacter; Pseudom",
-        "Validamycin — WDG (dry flowables) form dust-free granules that pour cleanly without inhalation h",
-        "Exopterygota — Exopterygota (Hemimetabola) develop wing pads externally (Orthoptera, Hemiptera, I"
+        "F1 hybrids with sterile cytoplasm",
+        "Unrelated landraces from diverse regions",
+        "Isogenic lines differing in R-genes",
+        "Mutant tetraploid sibling clones"
       ],
       "oh": [
-        "WDG धूल-रहित व मापने में सुरक्षित है — WDG धूल-रहित दाने होते हैं जिन्हें मिलाते समय श्वसन जोखिम नहीं होता और वे पानी में",
-        "नाइट्रोसोमोनास — नाइट्रोसोमोनास अमोनियम (NH4+) को नाइट्राइट (NO2-) में तथा नाइट्रोबैक्टर नाइट्राइट ",
-        "वैलिडामाइसिन — WDG धूल-रहित दाने होते हैं जिन्हें मिलाते समय श्वसन जोखिम नहीं होता और वे पानी में",
-        "एक्सोप्टेरीगोटा — एक्सोप्टेरीगोटा में पंख बाहर से विकसित होते हैं (अपूर्ण कायांतरण), जबकि एंडोप्टेरी"
+        "बंध्य कोशिकाद्रव्य वाले F1 संकर",
+        "विभिन्न क्षेत्रों की असंबंधित देशी किस्में",
+        "विभिन्न R-जीन वाली आइसोजेनिक लाइनें",
+        "उत्परिवर्तित चतुर्गुणित क्लोन"
       ],
       "a": 2,
-      "ee": "'Validamycin' is mismatched; its correct fact is: Validamycin (Sheathmar, produced by Streptomyces hygroscopicus) inhibits trehalase in Rhizoctonia solani,.",
-      "eh": "'वैलिडामाइसिन' गलत सुमेलित है; सही तथ्य: वैलिडामाइसिन (शीथमार) Rhizoctonia solani में ट्रेहैलेज एंजाइम रोकता है, जबकि कासुगामाइसिन धान के ब्लास्ट ।"
+      "ee": "Multiline varieties blend Near-Isogenic Lines (NILs) identical in agronomic traits (height, maturity, grain quality) but carrying different vertical resistance genes to buffer rust races.",
+      "eh": "मल्टीलाइन किस्म में सस्य गुणों में समान लेकिन भिन्न प्रतिरोध जीन (R-genes) वाली आइसोजेनिक लाइनों के बीज मिलाए जाते हैं।"
     },
     {
       "s": "A",
@@ -177,24 +177,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N27_N28",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Phosphorus, Phosphorus is an integral component of ATP, ADP, DNA, RNA, and phospholipids; its deficiency causes purpling of older leaves .\nStatement II: Regarding Complementary enterprise relationship, Complementary enterprises have a positive marginal rate of product substitution (MRPS > 0); supplementary have MRPS = 0 (no e.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: फॉस्फोरस के संदर्भ में, फॉस्फोरस ATP, DNA, RNA और फॉस्फोलिपिड का मुख्य घटक है; इसकी कमी से पुरानी पत्तियों पर बैंगनी रंगत और जड़ों का कमजोर विकास होत।\nकथन II: पूरक उद्यम संबंध (Complementary) के संदर्भ में, पूरक उद्यमों में एक के विस्तार से दूसरे का उत्पादन भी बढ़ता है; संपूरक में कोई प्रभाव नहीं पड़ता तथा प्रतिस्पर्धी में दूसरा घ।",
+      "source_type": "Subject_Test",
+      "qe": "In calculating the weight of one hectare-furrow slice (15 cm depth) of a normal arable soil (BD = 1.48 g/cm³), the standard accepted weight used in soil chemistry is:",
+      "qh": "सामान्य कृषि मृदा की एक हेक्टेयर-कूड़ परत (15 सेमी गहराई, BD ≈ 1.48 ग्राम/सेमी³) का मृदा रसायन में मान्य मानक भार कितना होता है?",
       "oe": [
-        "Statement I is correct, Statement II is incorrect",
-        "Both Statement I and Statement II are incorrect",
-        "Statement I is incorrect, Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "1.0 × 10^6 kg",
+        "1.50 × 10^5 kg",
+        "4.50 × 10^6 kg",
+        "2.24 × 10^6 kg"
       ],
       "oh": [
-        "कथन I सही है, कथन II गलत है",
-        "कथन I और कथन II दोनों गलत हैं",
-        "कथन I गलत है, कथन II सही है",
-        "कथन I और कथन II दोनों सही हैं"
+        "1.0 × 10^6 किग्रा",
+        "1.50 × 10^5 किग्रा",
+        "4.50 × 10^6 किग्रा",
+        "2.24 × 10^6 किग्रा"
       ],
       "a": 3,
-      "ee": "Both statements are verified: Phosphorus & Complementary enterprise relationship.",
-      "eh": "दोनों कथन सत्य हैं: फॉस्फोरस और पूरक उद्यम संबंध (Complementary)।"
+      "ee": "1 hectare furrow slice (10,000 m² × 0.15 m = 1,500 m³) weighs approximately 2.24 × 10^6 kg (2.24 million kg, or 2 million lbs/acre).",
+      "eh": "1 हेक्टेयर-कूड़ परत (15 सेमी गहराई) का मानक भार 2.24 × 10^6 किग्रा (22.4 लाख किग्रा) माना जाता है।"
     },
     {
       "s": "A",
@@ -219,24 +219,24 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Chilling injury (0–15°C, no ice formation) damages tropical crops (banana, mango, rice, cucumber) via membrane lipid phase transition; freezing injury (<0°\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"शीत क्षति 0–15°C (बिना बर्फ बने) पर झिल्ली लिपिड सख्त होने से होती है, जबकि हिम क्षति 0°C से नीचे बर्फ क्रिस्टल बनने से होती है।\"?",
+      "source_type": "New",
+      "qe": "According to Edgar Dale's Cone of Experience in agricultural communication, learners retain the HIGHEST proportion of knowledge through:",
+      "qh": "कृषि संचार में एडगर डेल के अनुभव शंकु (Cone of Experience) के अनुसार, सीखने वाले सर्वाधिक ज्ञान किस माध्यम से धारण करते हैं?",
       "oe": [
-        "Scraping pod wall and eating seeds",
-        "Sclerospora graminicola",
-        "Above freezing point (0 to 15°C)",
-        "K translocates to young sinks"
+        "Listening to radio broadcasts",
+        "Reading printed farm bulletins",
+        "Direct purposeful experience",
+        "Viewing static wall charts"
       ],
       "oh": [
-        "फली भित्ति खुरचकर व बीज खाकर",
-        "स्क्लेरोस्पोरा ग्रैमिनिकोला",
-        "हिमांक से ऊपर (0 से 15°C)",
-        "K नई वृद्धि की ओर स्थानांतरित होता है"
+        "रेडियो प्रसारण सुनना",
+        "मुद्रित कृषि पत्रिका पढ़ना",
+        "प्रत्यक्ष सप्रयोजन अनुभव",
+        "स्थिर दीवार चार्ट देखना"
       ],
       "a": 2,
-      "ee": "Verified concept: Above freezing point (0 to 15°C) — Chilling injury (0–15°C, no ice formation) damages tropical crops (banana, mango, rice, cucumber) via membrane lipid phase transition; freezing injury (<0°C) involves extracellular/intracellular ice formation.",
-      "eh": "सत्यापित तथ्य: हिमांक से ऊपर (0 से 15°C) — शीत क्षति 0–15°C (बिना बर्फ बने) पर झिल्ली लिपिड सख्त होने से होती है, जबकि हिम क्षति 0°C से नीचे बर्फ क्रिस्टल बनने से होती है।"
+      "ee": "Edgar Dale's Cone places Direct Purposeful Experience ('learning by doing') at the broad base (~90% retention) and abstract verbal/reading symbols at the apex (~10%).",
+      "eh": "डेल के अनुभव शंकु के आधार पर प्रत्यक्ष सप्रयोजन अनुभव ('करके सीखना') होता है जिससे सर्वाधिक (~90%) ज्ञान स्थायी रहता है।"
     },
     {
       "s": "A",
@@ -261,45 +261,45 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Sprouting broccoli (Brassica oleracea var. italica), Sprouting broccoli (var. italica) is a nutrient-dense cole crop rich in glucoraphanin (precursor of sulforaphane), vitamin C,.\nStatement II: Regarding Mitochondrial matrix, Glycolysis occurs in the cytosol; Pyruvate enters the mitochondrial matrix where PDH converts it to Acetyl-CoA + CO2 + NADH f.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: अंकुरित ब्रोकोली (var. italica) के संदर्भ में, ब्रोकोली (Brassica oleracea var. italica) कैंसर-रोधी सल्फोराफेन, विटामिन-C और कैरोटीनॉइड्स से समृद्ध प्रमुख कोल सब्जी है।।\nकथन II: माइटोकॉन्ड्रियल मैट्रिक्स के संदर्भ में, ग्लाइकोलिसिस कोशिकाद्रव्य में जबकि लिंक अभिक्रिया व क्रेब्स चक्र माइटोकॉन्ड्रियल मैट्रिक्स में संपन्न होते हैं।।",
+      "source_type": "Ag Economics & Extension",
+      "qe": "Which agricultural marketing institution in India provides electronic national integration of existing APMC mandis to create a unified national market for farm produce?",
+      "qh": "भारत में कौन सा कृषि विपणन मंच विद्यमान APMC मंडियों को इलेक्ट्रॉनिक रूप से जोड़कर कृषि उपज हेतु एकीकृत राष्ट्रीय बाजार प्रदान करता है?",
       "oe": [
-        "Statement I is correct, Statement II is incorrect",
-        "Both Statement I and Statement II are correct",
-        "Statement I is incorrect, Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "e-NAM (Electronic National Agriculture Market)",
+        "NAFED (National Agricultural Cooperative)",
+        "APEDA (Export Development Authority)",
+        "CWC (Central Warehousing Corporation)"
       ],
       "oh": [
-        "कथन I सही है, कथन II गलत है",
-        "कथन I और कथन II दोनों सही हैं",
-        "कथन I गलत है, कथन II सही है",
-        "कथन I और कथन II दोनों गलत हैं"
+        "ई-नाम (e-NAM राष्ट्रीय कृषि बाजार)",
+        "नेफेड (NAFED सहकारी संघ)",
+        "एपीडा (APEDA निर्यात प्राधिकरण)",
+        "केंद्रीय भंडारण निगम (CWC)"
       ],
-      "a": 1,
-      "ee": "Both statements are verified: Sprouting broccoli (Brassica oleracea var. italica) & Mitochondrial matrix.",
-      "eh": "दोनों कथन सत्य हैं: अंकुरित ब्रोकोली (var. italica) और माइटोकॉन्ड्रियल मैट्रिक्स।"
+      "a": 0,
+      "ee": "Launched in April 2016 and implemented by SFAC, e-NAM networks APMC mandis across India for transparent online bidding and price discovery.",
+      "eh": "अप्रैल 2016 में प्रारंभ और SFAC द्वारा संचालित ई-नाम (e-NAM) देश की APMC मंडियों को ऑनलाइन जोड़कर पारदर्शी मूल्य निर्धारण करता है।"
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Match List-I with List-II:\nList-I: A. Clonal selection | B. 50% | C. 2.5 mm or more | D. Promote lateral branching\nList-II: I. Recombination frequency never exceeds 50% (even if a cross | II. Nipping breaks apical dominance (auxin suppression), stimu | III. Clonal selection identifies superior genotypes/somatic mut | IV. IMD defines a meteorological rainy day as >= 2.5 mm rainfa",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. क्लोनल चयन विधि | B. 50% | C. 2.5 मिमी या अधिक | D. पार्श्व शाखाएँ बढ़ाना\nसूची-II: I. पुनर्संयोजन आवृत्ति कभी 50% से अधिक नहीं हो सकती क्योंकि 1 | II. निपिंग से शीर्ष प्रभाविता टूटती है जिससे अधिक पार्श्व शाखा | III. क्लोनल चयन कायिक रूप से प्रवर्धित विषमयुग्मजी फसलों में श् | IV. IMD के अनुसार 24 घंटे में 2.5 मिमी या अधिक वर्षा होने पर उ",
+      "source_type": "Subject_Test",
+      "qe": "In the biological two-step nitrification process in aerated soils, which chemoautotrophic bacterium oxidizes ammonium (NH4+) specifically to nitrite (NO2-)?",
+      "qh": "वायवीय मृदाओं में द्वि-चरणीय जैविक नाइट्रीकरण प्रक्रिया में कौन सा रसायनस्वपोषी जीवाणु अमोनियम (NH4+) को विशेष रूप से नाइट्राइट (NO2-) में ऑक्सीकृत करता है?",
       "oe": [
-        "A-IV, B-III, C-II, D-I",
-        "A-III, B-I, C-IV, D-II",
-        "A-I, B-II, C-III, D-IV",
-        "A-II, B-IV, C-I, D-III"
+        "Clostridium",
+        "Nitrobacter",
+        "Pseudomonas",
+        "Nitrosomonas"
       ],
       "oh": [
-        "A-IV, B-III, C-II, D-I",
-        "A-III, B-I, C-IV, D-II",
-        "A-I, B-II, C-III, D-IV",
-        "A-II, B-IV, C-I, D-III"
+        "क्लोस्ट्रीडियम",
+        "नाइट्रोबैक्टर",
+        "स्यूडोमोनास",
+        "नाइट्रोसोमोनास"
       ],
-      "a": 1,
-      "ee": "Correct match: A-III (Clonal selection), B-I (50%), C-IV (2.5 mm or more), D-II (Promote lateral branching).",
-      "eh": "सही मिलान: A-III (क्लोनल चयन विधि), B-I (50%), C-IV (2.5 मिमी या अधिक), D-II (पार्श्व शाखाएँ बढ़ाना)।"
+      "a": 3,
+      "ee": "Step 1: NH4+ -> NO2- by Nitrosomonas; Step 2: NO2- -> NO3- by Nitrobacter; Pseudomonas/Bacillus carry out anaerobic denitrification.",
+      "eh": "नाइट्रोसोमोनास अमोनियम (NH4+) को नाइट्राइट (NO2-) में तथा नाइट्रोबैक्टर नाइट्राइट को नाइट्रेट (NO3-) में बदलता है।"
     },
     {
       "s": "A",
@@ -388,44 +388,44 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Match List-I with List-II:\nList-I: A. White earhead | B. Alpha-terthienyl | C. Cellulose and glucans | D. Anguina tritici\nList-II: I. Tagetes (marigold) roots release alpha-terthienyl, a poten | II. Anguina tritici (seed gall nematode) forms dark galls repl | III. Yellow stem borer kills central shoots in young plants (de | IV. Oomycetes have cellulose + β-glucan cell walls (no chitin)",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. सफेद बाली | B. अल्फा-टर्थिएनिल | C. सेल्युलोज़ और ग्लूकैन | D. एंगुइना ट्रिटिसाई\nसूची-II: I. गेंदे की जड़ें अल्फा-टर्थिएनिल नामक सूत्रकृमिनाशी यौगिक स् | II. एंगुइना ट्रिटिसाई गेहूँ में ईयर कॉकल (बीज गांठ) बनाता है औ | III. पीला तना छेदक प्रारंभिक अवस्था में डेडहार्ट और बाली निकलने | IV. ऊमाइसीट्स की कोशिका भित्ति सेल्युलोज़ व ग्लूकैन से बनी होत",
+      "qe": "Regional Rural Banks (RRBs) were first established on 2 October 1975 (starting with Prathama Bank at Moradabad, UP) with share capital jointly subscribed by Central Government, Sponsor Bank, and State Government in the ratio of:",
+      "qh": "क्षेत्रीय ग्रामीण बैंकों (RRBs) की स्थापना 2 अक्टूबर 1975 को (प्रथम बैंक: प्रथमा बैंक, मुरादाबाद) हुई। इनकी अंश पूंजी में केंद्र सरकार, प्रायोजक बैंक और राज्य सरकार का योगदान अनुपात क्या है?",
       "oe": [
-        "A-II, B-IV, C-I, D-III",
-        "A-III, B-I, C-IV, D-II",
-        "A-IV, B-III, C-II, D-I",
-        "A-I, B-II, C-III, D-IV"
+        "40 : 40 : 20",
+        "50 : 25 : 25",
+        "60 : 25 : 15",
+        "50 : 35 : 15"
       ],
       "oh": [
-        "A-II, B-IV, C-I, D-III",
-        "A-III, B-I, C-IV, D-II",
-        "A-IV, B-III, C-II, D-I",
-        "A-I, B-II, C-III, D-IV"
+        "40 : 40 : 20",
+        "50 : 25 : 25",
+        "60 : 25 : 15",
+        "50 : 35 : 15"
       ],
-      "a": 1,
-      "ee": "Correct match: A-III (White earhead), B-I (Alpha-terthienyl), C-IV (Cellulose and glucans), D-II (Anguina tritici).",
-      "eh": "सही मिलान: A-III (सफेद बाली), B-I (अल्फा-टर्थिएनिल), C-IV (सेल्युलोज़ और ग्लूकैन), D-II (एंगुइना ट्रिटिसाई)।"
+      "a": 3,
+      "ee": "RRB equity shareholding ratio is strictly 50% Central Government : 35% Sponsor Bank : 15% State Government (under the RRB Act, 1976).",
+      "eh": "क्षेत्रीय ग्रामीण बैंकों की पूंजी संरचना 50% केंद्र सरकार : 35% प्रायोजक बैंक : 15% राज्य सरकार के अनुपात में होती है।"
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Regarding Complementary enterprise relationshi & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "पूरक उद्यम संबंध (Complementary) एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "New",
+      "qe": "Soil loss tolerance limit (T-value)—the maximum rate of annual soil erosion that permits sustainable crop productivity indefinitely—for deep fertile Indian soils is typically set at:",
+      "qh": "गहरी उपजाऊ भारतीय मृदाओं हेतु मृदा हानि सहनशीलता सीमा (T-मान)—अर्थात् अधिकतम वार्षिक अपरदन जो टिकाऊ उत्पादकता बनाए रखे—सामान्यतः कितनी मानी जाती है?",
       "oe": [
-        "2.5 mm or more — IMD defines a meteorological rainy day as >= 2.5 mm rainfall in 24 hours; a crop r",
-        "Girdling — Girdling/Ringing interrupts downward phloem transport while leaving xylem intact, ",
-        "Complementary enterprise relationship — Complementary enterprises have a positive marginal rate of product substitution (M",
-        "Giant cells — IMD defines a meteorological rainy day as >= 2.5 mm rainfall in 24 hours; a crop r"
+        "1.0 to 2.0 t/ha/yr",
+        "25.0 to 35.0 t/ha/yr",
+        "7.5 to 12.5 t/ha/yr",
+        "45.0 to 60.0 t/ha/yr"
       ],
       "oh": [
-        "2.5 मिमी या अधिक — IMD के अनुसार 24 घंटे में 2.5 मिमी या अधिक वर्षा होने पर उसे आधिकारिक 'वर्षा दिवस'",
-        "गर्डलिंग — गर्डलिंग (वलयन) में फ्लोएम का पतला वलय हटाने से ऊपर कार्बोहाइड्रेट संचित होकर पुष्",
-        "पूरक उद्यम संबंध (Complementary) — पूरक उद्यमों में एक के विस्तार से दूसरे का उत्पादन भी बढ़ता है; संपूरक में कोई प्र",
-        "विशाल कोशिकाएँ (Giant cells) — IMD के अनुसार 24 घंटे में 2.5 मिमी या अधिक वर्षा होने पर उसे आधिकारिक 'वर्षा दिवस'"
+        "1.0 से 2.0 टन/हे./वर्ष",
+        "25.0 से 35.0 टन/हे./वर्ष",
+        "7.5 से 12.5 टन/हे./वर्ष",
+        "45.0 से 60.0 टन/हे./वर्ष"
       ],
-      "a": 3,
-      "ee": "'Giant cells' is mismatched; its correct fact is: Meloidogyne induces 5–7 multinucleate Giant Cells via repeated nuclear division without cytokinesis (and .",
-      "eh": "'विशाल कोशिकाएँ (Giant cells)' गलत सुमेलित है; सही तथ्य: मेलोइडोगाइन बिना कोशिका विभाजन के केंद्रक विभाजन से 'विशाल कोशिकाएँ' बनाता है, जबकि सिस्ट सूत्रकृमि सिंसि।"
+      "a": 2,
+      "ee": "Standard T-value ranges from 2.5 t/ha/yr (shallow fragile soils) up to 11.2–12.5 t/ha/yr (deep alluvial soils); India's national average erosion rate is ~16.4 t/ha/yr.",
+      "eh": "गहरी मृदाओं के लिए T-मान 7.5 से 12.5 टन/हे./वर्ष (मानक 11.2 टन/हे./वर्ष) है, जबकि भारत में औसत मृदा अपरदन लगभग 16.4 टन/हे./वर्ष है।"
     },
     {
       "s": "A",
@@ -513,24 +513,24 @@
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Regarding Mitochondrial matrix & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "माइटोकॉन्ड्रियल मैट्रिक्स एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "Combined_N47_N48",
+      "qe": "Which of the following statements accurately describes 'Energy of growth available for infection' in CUET PG Agriculture?",
+      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'संक्रमण हेतु रोगजनक की उपलब्ध वृद्धि ऊर्जा' के बारे में कौन-सा कथन सही है?",
       "oe": [
-        "Mitochondrial matrix — Glycolysis occurs in the cytosol; Pyruvate enters the mitochondrial matrix where P",
-        "Rice blast (Magnaporthe oryzae) — Nipping breaks apical dominance (auxin suppression), stimulating vigorous secondar",
-        "Entisols and Inceptisols — Indo-Gangetic alluvial soils are predominantly Entisols (no diagnostic subsurface ",
-        "Promote lateral branching — Nipping breaks apical dominance (auxin suppression), stimulating vigorous secondar"
+        "Hen & Chicken (Millerandage) in grapes is caused by Boron deficiency; Pink berry in Thompson Seedless is a high-temperature anthocyanin/oxid",
+        "Draft control senses soil resistance via the top link and automatically raises/lowers the implement to maintain constant tractor load; posit",
+        "S.D. Garrett (1956) defined Inoculum Potential as 'the energy of growth of a pathogen available for infection of a host at the surface of th",
+        "Pure Indian mustard requires 4–5 kg/ha seed (mixed/intercrop with wheat needs ~1.5–2 kg/ha)."
       ],
       "oh": [
-        "माइटोकॉन्ड्रियल मैट्रिक्स — ग्लाइकोलिसिस कोशिकाद्रव्य में जबकि लिंक अभिक्रिया व क्रेब्स चक्र माइटोकॉन्ड्रियल म",
-        "धान का झोंका (Magnaporthe oryzae) — निपिंग से शीर्ष प्रभाविता टूटती है जिससे अधिक पार्श्व शाखाएँ और अधिक फलियां बनती ह",
-        "एंटीसोल्स और इनसेप्टीसोल्स — गंगा के मैदान की जलोढ़ मृदाएं मुख्यतः एंटीसोल्स और इनसेप्टीसोल्स (भारत में सर्वाधि",
-        "पार्श्व शाखाएँ बढ़ाना — निपिंग से शीर्ष प्रभाविता टूटती है जिससे अधिक पार्श्व शाखाएँ और अधिक फलियां बनती ह"
+        "अंगूर का हेन एंड चिकन विकार बोरॉन की कमी व असमान परागण से होता है, जिसमें गुच्छे में छोटे-बड़े दाने एक साथ दिखते हैं।",
+        "ड्राफ्ट नियंत्रण प्रणाली टॉप लिंक द्वारा मृदा प्रतिरोध भाँपकर हल की गहराई स्वतः नियंत्रित करती है, जबकि स्थिति नियंत्रण निश्चित ऊँचाई बनाए र",
+        "एस.डी. गैरेट (1956) के अनुसार इनोकुलम पोटेंशियल पोषी अंग की सतह पर संक्रमण हेतु उपलब्ध रोगजनक की वृद्धि ऊर्जा है।",
+        "शुद्ध सरसों की बीज दर 4–5 किग्रा/हे और गेहूँ के साथ मिश्रित बुवाई में 1.5–2 किग्रा/हे होती है।"
       ],
-      "a": 1,
-      "ee": "'Rice blast (Magnaporthe oryzae)' is mismatched; its correct fact is: Rice blast (Magnaporthe oryzae / Pyricularia oryzae) produces characteristic spindle/eye-shaped leaf spot.",
-      "eh": "'धान का झोंका (Magnaporthe oryzae)' गलत सुमेलित है; सही तथ्य: धान का झोंका (ब्लास्ट) पत्ती पर आँख/नाव जैसे धब्बे और बाली के आधार पर गर्दन सड़न पैदा करता है जिससे दाने ।"
+      "a": 2,
+      "ee": "Energy of growth available for infection: S.D. Garrett (1956) defined Inoculum Potential as 'the energy of growth of a pathogen available for infection of a host at the surface of the host organ to be infected'.",
+      "eh": "संक्रमण हेतु रोगजनक की उपलब्ध वृद्धि ऊर्जा: एस.डी. गैरेट (1956) के अनुसार इनोकुलम पोटेंशियल पोषी अंग की सतह पर संक्रमण हेतु उपलब्ध रोगजनक की वृद्धि ऊर्जा है।"
     },
     {
       "s": "A",
@@ -597,45 +597,45 @@
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Match List-I with List-II:\nList-I: A. 3% up to Rs 2 crore | B. Sclerospora graminicola | C. Leucinodes orbonalis | D. ARDC (Agricultural Refinance Corp)\nList-II: I. Downy mildew / Green ear of bajra is caused by Sclerospora | II. NABARD (12 July 1982) absorbed the Agricultural Credit Dep | III. AIF offers 3% p.a. interest subvention on loans up to Rs 2 | IV. Brinjal shoot and fruit borer (Leucinodes orbonalis, Cramb",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. ₹2 करोड़ तक 3% | B. स्क्लेरोस्पोरा ग्रैमिनिकोला | C. ल्यूसीनोड्स ऑर्बोनेलिस | D. ARDC (कृषि पुनर्वित्त एवं विकास निगम)\nसूची-II: I. बाजरे का हरित बाली (मृदुरोमिल आसिता) रोग स्क्लेरोस्पोरा ग् | II. 1982 में नाबार्ड ने RBI के कृषि ऋण विभाग (ACD), RPCC और AR | III. AIF योजना में ₹2 करोड़ तक के ऋण पर अधिकतम 7 वर्षों हेतु 3% | IV. बैंगन का तना एवं फल छेदक (Leucinodes orbonalis) प्ररोहों क",
+      "source_type": "PDF",
+      "qe": "Rashtriya Krishi Vikas Yojana (RKVY), launched in 2007–08 to incentivize states to increase public investment in agriculture and later revamped as RKVY-RAFTAAR (2017–18), primarily focuses on:",
+      "qh": "कृषि में सार्वजनिक निवेश बढ़ाने हेतु 2007–08 में प्रारंभ और 2017–18 में RKVY-RAFTAAR के रूप में पुनर्गठित 'राष्ट्रीय कृषि विकास योजना' मुख्य रूप से किस पर केंद्रित है?",
       "oe": [
-        "A-II, B-IV, C-I, D-III",
-        "A-IV, B-III, C-II, D-I",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II"
+        "Free tractor distribution",
+        "Agri-infrastructure & startups",
+        "Mandatory export tariffs",
+        "Direct MSP cash transfer"
       ],
       "oh": [
-        "A-II, B-IV, C-I, D-III",
-        "A-IV, B-III, C-II, D-I",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II"
+        "निःशुल्क ट्रैक्टर वितरण",
+        "कृषि ढांचा और कृषि-उद्यमिता",
+        "अनिवार्य निर्यात शुल्क",
+        "प्रत्यक्ष MSP नकद हस्तांतरण"
       ],
-      "a": 3,
-      "ee": "Correct match: A-III (3% up to Rs 2 crore), B-I (Sclerospora graminicola), C-IV (Leucinodes orbonalis), D-II (ARDC (Agricultural Refinance Corp)).",
-      "eh": "सही मिलान: A-III (₹2 करोड़ तक 3%), B-I (स्क्लेरोस्पोरा ग्रैमिनिकोला), C-IV (ल्यूसीनोड्स ऑर्बोनेलिस), D-II (ARDC (कृषि पुनर्वित्त एवं विकास निगम))।"
+      "a": 1,
+      "ee": "RKVY-RAFTAAR (Remunerative Approaches for Agriculture and Allied Sector Rejuvenation) funds state-specific agricultural infrastructure, value chains, and agri-startup/agripreneurship incubation.",
+      "eh": "RKVY-RAFTAAR राज्य-विशिष्ट कृषि बुनियादी ढांचा निर्माण, मूल्य श्रृंखला और कृषि-स्टार्टअप एवं उद्यमिता को बढ़ावा देने पर केंद्रित है।"
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Regarding 50% & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "50% एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "Horticulture",
+      "qe": "In the commercial cultivation of black pepper (Piper nigrum) in Kerala and Karnataka, the preferred living standard (support tree) for climbing vines is:",
+      "qh": "केरल और कर्नाटक में काली मिर्च (Piper nigrum) की व्यावसायिक खेती में बेलों को चढ़ाने हेतु सर्वाधिक प्रचलित जीवित सहारा वृक्ष (Standard) कौन सा है?",
       "oe": [
-        "50% — Recombination frequency never exceeds 50% (even if a crossover occurs in 100% of m",
-        "10 cM — Gene-to-centromere distance = (% SDS asci) / 2 = 20 / 2 = 10 cM (because only half",
-        "Male Drosophila — Student's t-test (W.S. Gosset, 1908) tests significance between 2 sample means whe",
-        "Student's t-test — Student's t-test (W.S. Gosset, 1908) tests significance between 2 sample means whe"
+        "Eucalyptus globulus (Blue gum)",
+        "Erythrina indica (Dadap) / Silver oak",
+        "Pinus wallichiana (Blue pine)",
+        "Acacia nilotica (Babul tree)"
       ],
       "oh": [
-        "50% — पुनर्संयोजन आवृत्ति कभी 50% से अधिक नहीं हो सकती क्योंकि 1 क्रॉसओवर में 4 में से क",
-        "10 cM — सेंट्रोमियर से दूरी = (% SDS एस्काई) / 2 = 20 / 2 = 10 cM होती है।",
-        "नर ड्रोसोफिला — छोटे नमूने (n < 30) में दो माध्यों की तुलना हेतु स्टूडेंट का t-परीक्षण (गोसेट, 190",
-        "स्टूडेंट का t-परीक्षण — छोटे नमूने (n < 30) में दो माध्यों की तुलना हेतु स्टूडेंट का t-परीक्षण (गोसेट, 190"
+        "यूकेलिप्टस ग्लोबुलस (नीलगिरि)",
+        "एरिथ्रिना इंडिका (ददप) / सिल्वर ओक",
+        "पाइनस वालिचियाना (नीला चीड़)",
+        "अकेशिया निलोटिका (बबूल वृक्ष)"
       ],
-      "a": 2,
-      "ee": "'Male Drosophila' is mismatched; its correct fact is: Crossing over is completely absent in Male Drosophila (and Female silkworm, Bombyx mori), resulting in co.",
-      "eh": "'नर ड्रोसोफिला' गलत सुमेलित है; सही तथ्य: नर ड्रोसोफिला (तथा मादा रेशमकीट) में क्रॉसिंग ओवर पूर्णतः अनुपस्थित होता है जिससे पूर्ण सहलग्नता दिखती है।"
+      "a": 1,
+      "ee": "Dadap (Erythrina indica), Silver oak (Grevillea robusta), and Garuga pinnata serve as ideal live standards for black pepper vines; black pepper is propagated by runner shoots.",
+      "eh": "काली मिर्च की बेलों के लिए ददप (एरिथ्रिना इंडिका) व सिल्वर ओक (ग्रेविलिया रोबस्टा) प्रमुख जीवित सहारा वृक्ष हैं।"
     },
     {
       "s": "A",
@@ -660,24 +660,24 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Brown spot of rice' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'धान का भूरा धब्बा रोग' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Combined_N31_N32",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Genotype frequencies: AA = p² = (0.6)² = 0.36 -> 360; Aa = 2pq = 0.48 -> 480; aa = q² = 0.16 -> 160.\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"AA = p² = (0.6)² = 0.36 अर्थात 1000 × 0.36 = 360 जीव; Aa = 480 तथा aa = 160 जीव।\"?",
       "oe": [
-        "VAM fungal hyphae extend far beyond the root depletion zone, dramatically improving mobilization and uptake of immobile Phosphorus (and Zn/C",
-        "Contour farming creates miniature ridges/furrows perpendicular to slope, slowing runoff velocity, increasing infiltration, and reducing eros",
-        "Brown spot of rice caused by Bipolaris oryzae (Helminthosporium oryzae / Cochliobolus miyabeanus) caused the 1943 Bengal Famine, aggravated ",
-        "Griffing's 4 diallel methods: Method 1 (parents + F1s + reciprocals) = p²; Method 2 (parents + F1s) = p(p+1)/2; Method 3 (F1s + reciprocals)"
+        "Sharbati Sonora",
+        "Rice–Wheat",
+        "360 individuals",
+        "Right mandible"
       ],
       "oh": [
-        "VAM कवक के तंतु जड़ क्षेत्र से दूर जाकर अचल फॉस्फोरस (तथा Zn/Cu) का अवशोषण और सूखा सहनशीलता बढ़ाते हैं।",
-        "समोच्च खेती (Contour farming) ढलान के आर-पार समान ऊँचाई पर जुताई कर अपवाह वेग घटाती है और अपरदन ~50% कम करती है।",
-        "बाइपोलैरिस ओराइज़ी (हेल्मिन्थोस्पोरियम ओराइज़ी) द्वारा होने वाले धान के भूरे धब्बे रोग ने 1943 का बंगाल अकाल उत्पन्न किया था।",
-        "ग्रिफिंग विधि-4 (केवल एक-तरफा F1) = p(p−1)/2; विधि-1 = p²; विधि-2 = p(p+1)/2; विधि-3 = p(p−1)।"
+        "शरबती सोनोरा",
+        "धान–गेहूँ",
+        "360 जीव",
+        "दायाँ मैंडिबल"
       ],
       "a": 2,
-      "ee": "Brown spot of rice: Brown spot of rice caused by Bipolaris oryzae (Helminthosporium oryzae / Cochliobolus miyabeanus) caused the 1943 Bengal Famine, aggravated by poor soil nutrition and cyclones.",
-      "eh": "धान का भूरा धब्बा रोग: बाइपोलैरिस ओराइज़ी (हेल्मिन्थोस्पोरियम ओराइज़ी) द्वारा होने वाले धान के भूरे धब्बे रोग ने 1943 का बंगाल अकाल उत्पन्न किया था।"
+      "ee": "Verified concept: 360 individuals — Genotype frequencies: AA = p² = (0.6)² = 0.36 -> 360; Aa = 2pq = 0.48 -> 480; aa = q² = 0.16 -> 160.",
+      "eh": "सत्यापित तथ्य: 360 जीव — AA = p² = (0.6)² = 0.36 अर्थात 1000 × 0.36 = 360 जीव; Aa = 480 तथा aa = 160 जीव।"
     },
     {
       "s": "A",
@@ -702,24 +702,24 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Match List-I with List-II:\nList-I: A. K translocates to young sinks | B. 100 times | C. Entisols and Inceptisols | D. NH4+ to NO2-, then NO2- to NO3-\nList-II: I. Because pH is logarithmic (base 10), each 1-unit drop incr | II. Nitrosomonas oxidizes ammonium (NH4+) to nitrite (NO2-), a | III. Potassium is highly phloem-mobile; under shortage, plants  | IV. Indo-Gangetic alluvial soils are predominantly Entisols (n",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. K नई वृद्धि की ओर स्थानांतरित होता है | B. 100 गुना | C. एंटीसोल्स और इनसेप्टीसोल्स | D. NH4+ को NO2⁻ में, फिर NO2⁻ को NO3⁻ में\nसूची-II: I. pH पैमाना लघुगणकीय होने से 2 इकाई की गिरावट (6.5 से 4.5) अ | II. नाइट्रोसोमोनास अमोनियम (NH4+) को नाइट्राइट (NO2⁻) में और न | III. पोटैशियम फ्लोएम में अत्यधिक चल होता है; कमी होने पर यह पुर | IV. गंगा के मैदान की जलोढ़ मृदाएं मुख्यतः एंटीसोल्स और इनसेप्ट",
+      "source_type": "Subject_Test",
+      "qe": "In pedigree analysis and population genetics, the probability that two alleles at a locus in an individual are identical by descent from a common ancestor is called:",
+      "qh": "वंशावली व समष्टि आनुवंशिकी में किसी जीव के एक लोकस पर स्थित दोनों अलीलों के एक ही पूर्वज से प्राप्त होने की प्रायिकता क्या कहलाती है?",
       "oe": [
-        "A-I, B-II, C-III, D-IV",
-        "A-IV, B-III, C-II, D-I",
-        "A-III, B-I, C-IV, D-II",
-        "A-II, B-IV, C-I, D-III"
+        "Selection differential",
+        "Inbreeding coefficient",
+        "Correlation coefficient",
+        "Heritability estimate"
       ],
       "oh": [
-        "A-I, B-II, C-III, D-IV",
-        "A-IV, B-III, C-II, D-I",
-        "A-III, B-I, C-IV, D-II",
-        "A-II, B-IV, C-I, D-III"
+        "चयन अंतराल",
+        "अंतःप्रजनन गुणांक",
+        "सहसंबंध गुणांक",
+        "वंशागतित्व अनुमान"
       ],
-      "a": 2,
-      "ee": "Correct match: A-III (K translocates to young sinks), B-I (100 times), C-IV (Entisols and Inceptisols), D-II (NH4+ to NO2-, then NO2- to NO3-).",
-      "eh": "सही मिलान: A-III (K नई वृद्धि की ओर स्थानांतरित होता है), B-I (100 गुना), C-IV (एंटीसोल्स और इनसेप्टीसोल्स), D-II (NH4+ को NO2⁻ में, फिर NO2⁻ को NO3⁻ में)।"
+      "a": 1,
+      "ee": "Wright's Inbreeding Coefficient (F) quantifies the probability of autozygosity (alleles identical by descent), ranging from 0 (random mating) to 1 (complete homozygosity).",
+      "eh": "राइट का अंतःप्रजनन गुणांक (F) एक ही पूर्वज से समान अलील (Identity by descent) आने की प्रायिकता मापता है।"
     },
     {
       "s": "A",
@@ -912,24 +912,24 @@
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Match List-I with List-II:\nList-I: A. Thysanoptera | B. 1.00 ha/hr | C. Monitoring uses 5/ha; mass trapping uses | D. Mycoparasitism and antibiosis\nList-II: I. Theoretical Field Capacity (TFC) = (Width in m × Speed in  | II. Trichoderma coils around host hyphae secreting chitinases/ | III. Thysanoptera (thrips; 'thysano' = fringe, 'ptera' = wing)  | IV. Pheromone monitoring requires ~5 traps/ha to detect ETL ca",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. थाइसैनोप्टेरा | B. 1.00 हे./घंटा | C. निगरानी हेतु 5/हेक्टेयर; मास ट्रैपिंग हे | D. कवक-परजीविता और प्रतिजैविकता\nसूची-II: I. सैद्धांतिक क्षेत्र क्षमता = (चौड़ाई मी × गति किमी/घंटा) /  | II. ट्राइकोडर्मा कवक-परजीविता (काइटिनेज़/ग्लूकेनेज़ स्राव), प् | III. थाइसैनोप्टेरा (थ्रिप्स) में झालरदार पंख व थैलीनुमा पाद होत | IV. निगरानी हेतु लगभग 5 फेरोमोन ट्रैप/हेक्टेयर पर्याप्त हैं, ज",
+      "source_type": "PDF",
+      "qe": "The phenomenon of 'Devernalisation'—reversing the cold-induced vernalised state back to the non-flowering vegetative state—occurs when vernalised seeds are immediately exposed to:",
+      "qh": "'विवसंतीकरण' (Devernalisation)—शीत-प्रेरित वसंतीकृत अवस्था को पुनः पुष्पन-रहित कायिक अवस्था में पलटना—तब होता है जब वसंतीकृत बीजों को तुरंत किसके संपर्क में रखा जाए?",
       "oe": [
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II",
-        "A-IV, B-III, C-II, D-I"
+        "Blue monochromatic light",
+        "High temperature (30–40°C)",
+        "Gibberellin foliar spray",
+        "Sub-zero freezing (−2°C)"
       ],
       "oh": [
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II",
-        "A-IV, B-III, C-II, D-I"
+        "नीले एकवर्णी प्रकाश",
+        "उच्च तापमान (30–40°C)",
+        "जिबरेलिन पर्णीय छिड़काव",
+        "शून्य से नीचे हिमीकरण (−2°C)"
       ],
-      "a": 2,
-      "ee": "Correct match: A-III (Thysanoptera), B-I (1.00 ha/hr), C-IV (Monitoring uses 5/ha; mass trapping uses 15–25+/ha), D-II (Mycoparasitism and antibiosis).",
-      "eh": "सही मिलान: A-III (थाइसैनोप्टेरा), B-I (1.00 हे./घंटा), C-IV (निगरानी हेतु 5/हेक्टेयर; मास ट्रैपिंग हेतु 15–25+/हेक्टेयर), D-II (कवक-परजीविता और प्रतिजैविकता)।"
+      "a": 1,
+      "ee": "High temperature (30–40°C) immediately after chilling erases vernalisation (devernalisation); conversely, Gibberellic acid (GA3) can substitute for cold requirement in many biennial/rosette plants.",
+      "eh": "शीत उपचार के तुरंत बाद उच्च तापमान (30–40°C) देने से वसंतीकरण प्रभाव नष्ट (विवसंतीकरण) हो जाता है, जबकि GA3 कई पौधों में शीत आवश्यकता का विकल्प बन सकता है।"
     },
     {
       "s": "A",
@@ -1059,24 +1059,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N29_N30",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Because pH is logarithmic (base 10), each 1-unit drop increases [H+] 10-fold; a 2-unit drop (6.5 -> 4.5) increases acidity 10^2 = 100 times.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"pH पैमाना लघुगणकीय होने से 2 इकाई की गिरावट (6.5 से 4.5) अम्लता में 10² = 100 गुना वृद्धि दर्शाती है।\"?",
+      "source_type": "Subject_Test",
+      "qe": "In Post-Harvest Technology, 'Pre-cooling' immediately after harvesting perishable fruits and vegetables (grapes, strawberries, cut roses) is carried out specifically to remove:",
+      "qh": "अंगूर, स्ट्रॉबेरी और कट गुलाब जैसी शीघ्र खराब होने वाली उपज की तुड़ाई के तुरंत बाद 'प्री-कूलिंग' मुख्यतः क्या हटाने के लिए की जाती है?",
       "oe": [
-        "Autopolyploid",
-        "100 times",
-        "NH4+ to NO2-, then NO2- to NO3-",
-        "Guava and apple clonal stocks"
+        "Seed moisture",
+        "Surface wax",
+        "Internal pectin",
+        "Field heat"
       ],
       "oh": [
-        "स्व-बहुगुणित",
-        "100 गुना",
-        "NH4+ को NO2⁻ में, फिर NO2⁻ को NO3⁻ में",
-        "अमरूद एवं सेब क्लोनल मूलवृंत"
+        "बीज की नमी",
+        "सतही मोम",
+        "आंतरिक पेक्टिन",
+        "खेत की ऊष्मा"
       ],
-      "a": 1,
-      "ee": "Verified concept: 100 times — Because pH is logarithmic (base 10), each 1-unit drop increases [H+] 10-fold; a 2-unit drop (6.5 -> 4.5) increases acidity 10^2 = 100 times.",
-      "eh": "सत्यापित तथ्य: 100 गुना — pH पैमाना लघुगणकीय होने से 2 इकाई की गिरावट (6.5 से 4.5) अम्लता में 10² = 100 गुना वृद्धि दर्शाती है।"
+      "a": 3,
+      "ee": "Rapid removal of field heat (via forced-air cooling, hydro-cooling, or vacuum cooling for leafy greens) cuts respiration rate, water loss, and ethylene production immediately.",
+      "eh": "प्री-कूलिंग तुड़ाई के तुरंत बाद खेत की ऊष्मा (Field heat) निकालकर श्वसन दर और भार हानि को तेजी से घटाती है।"
     },
     {
       "s": "A",
@@ -1101,45 +1101,45 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N29_N30",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Anguina tritici, Anguina tritici (seed gall nematode) forms dark galls replacing wheat grains and carries Clavibacter tritici; brine flotation.\nStatement II: ARDC (Agricultural Refinance Corp) is characterized as Teleomorph = sexual state; Anamorph = asexual state; Holomorph = the whole fungus in all its morphs. Since 2013 (Melbour.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: एंगुइना ट्रिटिसाई के संदर्भ में, एंगुइना ट्रिटिसाई गेहूँ में ईयर कॉकल (बीज गांठ) बनाता है और जीवाणु के साथ मिलकर टुंडू रोग फैलाता है; 20% नमक के घोल से इसे अल।\nकथन II: ARDC (कृषि पुनर्वित्त एवं विकास निगम) की मुख्य विशेषता टेलीओमोर्फ लैंगिक अवस्था, एनामोर्फ अलैंगिक अवस्था तथा होलोमोर्फ संपूर्ण कवक को दर्शाता है। है।",
+      "source_type": "New",
+      "qe": "Which of the following statements accurately describes 'Translocation' in CUET PG Agriculture?",
+      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'स्थानांतरण' के बारे में कौन-सा कथन सही है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Statement I is correct, Statement II is incorrect",
-        "Statement I is incorrect, Statement II is correct",
-        "Both Statement I and Statement II are correct"
+        "Reciprocal translocation exchanges segments between non-homologues (forming quadrivalent rings/chains at metaphase I); Inversion rotates a s",
+        "Only the soft, unsclerotized endocuticle (chitin + arthropodin) is digested by chitinase and protease during moulting; sclerotized exocuticl",
+        "DAP contains 18% N (all in ammoniacal NH4+ form) and 46% P2O5 (41% water-soluble) with 0% K2O.",
+        "2023 was celebrated globally as the International Year of Millets (IYM 2023); India branded millets as 'Shree Anna'."
       ],
       "oh": [
-        "कथन I और कथन II दोनों गलत हैं",
-        "कथन I सही है, कथन II गलत है",
-        "कथन I गलत है, कथन II सही है",
-        "कथन I और कथन II दोनों सही हैं"
+        "स्थानांतरण में दो असमजात गुणसूत्रों के खंड बदलते हैं, जबकि प्रतिलोमन (Inversion) में एक ही गुणसूत्र का खंड 180° घूमता है।",
+        "निर्मोचन में केवल कोमल एंडोक्यूटिकल का पाचन व पुनः अवशोषण होता है, जबकि कठोर एक्सोक्यूटिकल व एपिक्यूटिकल केंचुली के रूप में उतर जाते हैं।",
+        "DAP में 18% नाइट्रोजन (अमोनियाकल रूप) और 46% P2O5 (फास्फोरस) होता है, जबकि पोटैशियम 0% होता है।",
+        "वर्ष 2023 को संयुक्त राष्ट्र द्वारा अंतर्राष्ट्रीय मिलेट्स वर्ष घोषित किया गया था; भारत में इन्हें 'श्री अन्न' कहा गया।"
       ],
-      "a": 1,
-      "ee": "Statement I is correct (Anguina tritici); Statement II mismatches Teleomorph and Anamorph onto ARDC (Agricultural Refinance Corp).",
-      "eh": "कथन I सही है (एंगुइना ट्रिटिसाई); कथन II में टेलीओमोर्फ और एनामोर्फ की विशेषता ARDC (कृषि पुनर्वित्त एवं विकास निगम) पर गलत जोड़ी गई है।"
+      "a": 0,
+      "ee": "Translocation: Reciprocal translocation exchanges segments between non-homologues (forming quadrivalent rings/chains at metaphase I); Inversion rotates a segment 180° within one chromosome.",
+      "eh": "स्थानांतरण: स्थानांतरण में दो असमजात गुणसूत्रों के खंड बदलते हैं, जबकि प्रतिलोमन (Inversion) में एक ही गुणसूत्र का खंड 180° घूमता है।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N29_N30",
-      "qe": "Match List-I with List-II:\nList-I: A. Girdling | B. 6 ATP | C. Mycoparasitism and antibiosis | D. Incomplete dominance\nList-II: I. Per 6 CO2 fixed (1 glucose): Reduction phase uses 12 ATP + | II. Incomplete dominance (Carl Correns) produces an intermedia | III. Girdling/Ringing interrupts downward phloem transport whil | IV. Trichoderma coils around host hyphae secreting chitinases/",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. गर्डलिंग | B. 6 ATP | C. कवक-परजीविता और प्रतिजैविकता | D. अपूर्ण प्रभाविता\nसूची-II: I. 6 CO2 स्थिरीकरण में अपचयन चरण में 12 ATP तथा 6 RuBP के पुन | II. अपूर्ण प्रभाविता (कार्ल कॉरेंस) में मध्यवर्ती लक्षण (गुलाब | III. गर्डलिंग (वलयन) में फ्लोएम का पतला वलय हटाने से ऊपर कार्बो | IV. ट्राइकोडर्मा कवक-परजीविता (काइटिनेज़/ग्लूकेनेज़ स्राव), प्",
+      "source_type": "Subject_Test",
+      "qe": "In greenhouse cultivation of parthenocarpic slicing cucumber (e.g., Kian, Hilton), why are insect pollinators strictly excluded by 40-mesh insect-proof netting?",
+      "qh": "ग्रीनहाउस में पार्थेनोकार्पिक खीरे (जैसे कियान, हिल्टन) की खेती में 40-मेश कीट-रोधी जाली लगाकर परागणकारी कीटों को क्यों बाहर रखा जाता है?",
       "oe": [
-        "A-IV, B-III, C-II, D-I",
-        "A-I, B-II, C-III, D-IV",
-        "A-II, B-IV, C-I, D-III",
-        "A-III, B-I, C-IV, D-II"
+        "Pollination causes bitter deformed fruits",
+        "Bees destroy the polythene roof",
+        "Pollination stops vegetative growth",
+        "Insects cause blossom end rot"
       ],
       "oh": [
-        "A-IV, B-III, C-II, D-I",
-        "A-I, B-II, C-III, D-IV",
-        "A-II, B-IV, C-I, D-III",
-        "A-III, B-I, C-IV, D-II"
+        "परागण से कड़वे व टेढ़े फल बनते हैं",
+        "मधुमक्खियाँ पॉलीथीन छत फाड़ती हैं",
+        "परागण से वानस्पतिक वृद्धि रुकती है",
+        "कीट ब्लॉसम एंड रॉट पैदा करते हैं"
       ],
-      "a": 3,
-      "ee": "Correct match: A-III (Girdling), B-I (6 ATP), C-IV (Mycoparasitism and antibiosis), D-II (Incomplete dominance).",
-      "eh": "सही मिलान: A-III (गर्डलिंग), B-I (6 ATP), C-IV (कवक-परजीविता और प्रतिजैविकता), D-II (अपूर्ण प्रभाविता)।"
+      "a": 0,
+      "ee": "Gynoecious parthenocarpic greenhouse cucumbers set seedless fruits without pollination; if pollinated by bees, seeds form, causing club-shaped bitter unmarketable fruits.",
+      "eh": "पार्थेनोकार्पिक खीरे बिना परागण के सीधे बीज-रहित फल देते हैं; परागण होने पर बीज बनते हैं जिससे फल टेढ़े व कड़वे हो जाते हैं।"
     },
     {
       "s": "A",
@@ -1206,24 +1206,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N29_N30",
-      "qe": "Match List-I with List-II:\nList-I: A. Entisols and Inceptisols | B. Soil available nutrient via isotopic dil | C. Mycoparasitism and antibiosis | D. Hind-leg tibia\nList-II: I. A-value = B(1 − y)/y, where B is applied labeled fertilize | II. Honeybee hind legs are modified for pollen collection: the | III. Indo-Gangetic alluvial soils are predominantly Entisols (n | IV. Trichoderma coils around host hyphae secreting chitinases/",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. एंटीसोल्स और इनसेप्टीसोल्स | B. समस्थानिक तनुकरण से मृदा उपलब्ध पोषक | C. कवक-परजीविता और प्रतिजैविकता | D. पश्च-पैर का टिबिया\nसूची-II: I. A-मान = B(1 − y)/y, जो समस्थानिक (जैसे 32P) उर्वरक की तुलन | II. मधुमक्खी के पश्च-पैर के टिबिया की अवतल बाहरी सतह पराग टोकर | III. गंगा के मैदान की जलोढ़ मृदाएं मुख्यतः एंटीसोल्स और इनसेप्ट | IV. ट्राइकोडर्मा कवक-परजीविता (काइटिनेज़/ग्लूकेनेज़ स्राव), प्",
+      "source_type": "Subject_Test",
+      "qe": "In drip fertigation, which simple differential-pressure hydraulic device creates a vacuum across a constricted throat to suck liquid fertilizer directly into the main irrigation line without electricity?",
+      "qh": "ड्रिप फर्टिगेशन में कौन सा सरल दाब-अंतर उपकरण संकरे गले में निर्वात बनाकर बिना बिजली के तरल उर्वरक को सीधे मुख्य सिंचाई लाइन में खींचता है?",
       "oe": [
-        "A-IV, B-III, C-II, D-I",
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II"
+        "Piston dosing pump",
+        "Venturi injector",
+        "Centrifugal booster",
+        "Non-return foot valve"
       ],
       "oh": [
-        "A-IV, B-III, C-II, D-I",
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II"
+        "पिस्टन डोज़िंग पंप",
+        "वेंचुरी इंजेक्टर",
+        "अपकेंद्री बूस्टर",
+        "नॉन-रिटर्न फुट वाल्व"
       ],
-      "a": 3,
-      "ee": "Correct match: A-III (Entisols and Inceptisols), B-I (Soil available nutrient via isotopic dilution), C-IV (Mycoparasitism and antibiosis), D-II (Hind-leg tibia).",
-      "eh": "सही मिलान: A-III (एंटीसोल्स और इनसेप्टीसोल्स), B-I (समस्थानिक तनुकरण से मृदा उपलब्ध पोषक), C-IV (कवक-परजीविता और प्रतिजैविकता), D-II (पश्च-पैर का टिबिया)।"
+      "a": 1,
+      "ee": "A Venturi injector operates on Bernoulli's principle—velocity increases and pressure drops below atmospheric at the throat, drawing fertilizer solution smoothly into the manifold.",
+      "eh": "वेंचुरी इंजेक्टर बर्नौली सिद्धांत पर कार्य करता है और बिना बिजली के संकरे गले में दाब घटाकर तरल उर्वरक को लाइन में मिलाता है।"
     },
     {
       "s": "A",
@@ -1248,24 +1248,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N29_N30",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Contour farming creates miniature ridges/furrows perpendicular to slope, slowing runoff velocity, increasing infiltration, and reducing erosion up to 50% o\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"समोच्च खेती (Contour farming) ढलान के आर-पार समान ऊँचाई पर जुताई कर अपवाह वेग घटाती है और अपरदन ~50% कम करती है।\"?",
+      "source_type": "Subject_Test",
+      "qe": "In conservation agriculture practiced across the Indo-Gangetic Plains, retaining at least what percentage of crop residue on the soil surface after planting is mandatory?",
+      "qh": "सिंधु-गंगा के मैदानों में प्रचलित संरक्षण कृषि (Conservation Agriculture) में बुवाई के बाद मृदा सतह पर कम से कम कितने प्रतिशत फसल अवशेष बनाए रखना अनिवार्य है?",
       "oe": [
-        "Contour farming",
-        "Allelochemical release inhibiting weeds",
-        "NH4+ to NO2-, then NO2- to NO3-",
-        "Protects nitrogenase from free O2"
+        "30 percent",
+        "15 percent",
+        "45 percent",
+        "60 percent"
       ],
       "oh": [
-        "समोच्च खेती (कंटूर)",
-        "खरपतवार रोकने वाले एलीलोकेमिकल स्राव से",
-        "NH4+ को NO2⁻ में, फिर NO2⁻ को NO3⁻ में",
-        "नाइट्रोजिनेस को मुक्त O2 से बचाता है"
+        "30 प्रतिशत",
+        "15 प्रतिशत",
+        "45 प्रतिशत",
+        "60 प्रतिशत"
       ],
       "a": 0,
-      "ee": "Verified concept: Contour farming — Contour farming creates miniature ridges/furrows perpendicular to slope, slowing runoff velocity, increasing infiltration, and reducing erosion up to 50% on gentle slopes.",
-      "eh": "सत्यापित तथ्य: समोच्च खेती (कंटूर) — समोच्च खेती (Contour farming) ढलान के आर-पार समान ऊँचाई पर जुताई कर अपवाह वेग घटाती है और अपरदन ~50% कम करती है।"
+      "ee": "FAO defines conservation tillage/agriculture by maintaining >=30% permanent organic soil cover along with minimal mechanical soil disturbance and crop diversification.",
+      "eh": "FAO के अनुसार संरक्षण कृषि में बुवाई के बाद मृदा सतह पर कम से कम 30% फसल अवशेष आवरण आवश्यक है।"
     },
     {
       "s": "A",
@@ -1332,24 +1332,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N29_N30",
-      "qe": "Regarding ARDC (Agricultural Refinance Corp) & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "ARDC (कृषि पुनर्वित्त एवं विकास निगम एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "Soil Science",
+      "qe": "According to Stokes' law used in mechanical analysis of soil texture, the settling velocity of a spherical soil particle in water is directly proportional to:",
+      "qh": "मृदा कणाकार के यांत्रिक विश्लेषण में प्रयुक्त स्टोक्स के नियम के अनुसार, जल में गोलाकार मृदा कण का अवसादन वेग किसके सीधे अनुक्रमानुपाती होता है?",
       "oe": [
-        "ARDC (Agricultural Refinance Corp) — NABARD (12 July 1982) absorbed the Agricultural Credit Department (ACD), Rural Pla",
-        "Hemelytra — Hemelytra (corium + clavus + membrane) are diagnostic of Heteroptera; tegmina occu",
-        "Two-row barley — Two-row barley (Hordeum distichon) has uniform, plump kernels with higher starch a",
-        "Reciprocal Recurrent Selection — Hemelytra (corium + clavus + membrane) are diagnostic of Heteroptera; tegmina occu"
+        "Square of particle radius",
+        "Cube of particle radius",
+        "Square root of radius",
+        "Inverse of water viscosity"
       ],
       "oh": [
-        "ARDC (कृषि पुनर्वित्त एवं विकास निगम) — 1982 में नाबार्ड ने RBI के कृषि ऋण विभाग (ACD), RPCC और ARDC (1963) के कार्यों को ",
-        "हेमीएलिट्रा — हेमीएलिट्रा हेटेरोप्टेरा की पहचान है; टेग्मिना ऑर्थोप्टेरा में, एलिट्रा कोलियोप्टे",
-        "दो-पंक्ति वाला जौ — दो-पंक्ति वाला जौ (Hordeum distichon) अधिक स्टार्च और एकसमान मोटे दानों के कारण मा",
-        "व्युत्क्रम आवर्ती चयन — हेमीएलिट्रा हेटेरोप्टेरा की पहचान है; टेग्मिना ऑर्थोप्टेरा में, एलिट्रा कोलियोप्टे"
+        "कण की त्रिज्या के वर्ग के",
+        "कण की त्रिज्या के घन के",
+        "त्रिज्या के वर्गमूल के",
+        "जल की श्यानता के व्युत्क्रम के"
       ],
-      "a": 3,
-      "ee": "'Reciprocal Recurrent Selection' is mismatched; its correct fact is: Reciprocal Recurrent Selection (Comstock, Robinson & Harvey, 1949) improves both additive (GCA) and non-a.",
-      "eh": "'व्युत्क्रम आवर्ती चयन' गलत सुमेलित है; सही तथ्य: व्युत्क्रम आवर्ती चयन (कॉमस्टॉक, रॉबिन्सन और हार्वे, 1949) दो आबादियों को पारस्परिक परीक्षक बनाकर GCA और ।"
+      "a": 0,
+      "ee": "Stokes' law states v = [2 g r^2 (dp - dw)] / (9 eta), meaning settling velocity increases with the square of particle radius (r^2).",
+      "eh": "स्टोक्स के नियम के अनुसार अवसादन वेग कण की त्रिज्या के वर्ग (r²) के सीधे अनुक्रमानुपाती होता है।"
     },
     {
       "s": "A",
@@ -1416,87 +1416,87 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N29_N30",
-      "qe": "Match List-I with List-II:\nList-I: A. Concentrated H2SO4 | B. To allow lead time for control | C. Mulberry silk (Bombyx mori) | D. Goodness of fit of ratios\nList-II: I. ETL is the operational density at which control measures m | II. Chi-square tests goodness of fit (e.g., Mendelian 9:3:3:1  | III. Acid delinting uses commercial concentrated H2SO4 (100 ml/ | IV. Mulberry silk (led by Karnataka, Andhra Pradesh, West Beng",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. सांद्र सल्फ्यूरिक अम्ल | B. नियंत्रण क्रिया हेतु समय मिलने के लिए | C. शहतूत रेशम (बॉम्बिक्स मोरी) | D. अनुपातों की समंजन सुष्ठुता\nसूची-II: I. ETL पर नियंत्रण शुरू करने से इतना समय मिल जाता है कि बढ़ती | II. काई-वर्ग (χ²) परीक्षण मेंडेलियन अनुपातों की समंजन सुष्ठुता | III. कपास बीज की डिलिंटिंग हेतु 100 मिली सांद्र H2SO4 प्रति किग | IV. शहतूत रेशम (कर्नाटक अग्रणी) भारत के कुल रेशम उत्पादन का ~7",
+      "source_type": "Genetics & Breeding",
+      "qe": "Which molecular technique separates DNA fragments strictly by molecular weight/size across an agarose gel matrix under an applied electric field?",
+      "qh": "कौन सी आणविक तकनीक विद्युत क्षेत्र के अंतर्गत एगारोज़ जेल मैट्रिक्स में DNA खंडों को सटीक रूप से उनके आणविक भार/आकार के अनुसार पृथक करती है?",
       "oe": [
-        "A-III, B-I, C-IV, D-II",
-        "A-I, B-II, C-III, D-IV",
-        "A-IV, B-III, C-II, D-I",
-        "A-II, B-IV, C-I, D-III"
+        "Gel electrophoresis",
+        "Density centrifugation",
+        "Affinity chromatography",
+        "Mass spectrometry"
       ],
       "oh": [
-        "A-III, B-I, C-IV, D-II",
-        "A-I, B-II, C-III, D-IV",
-        "A-IV, B-III, C-II, D-I",
-        "A-II, B-IV, C-I, D-III"
+        "जेल इलेक्ट्रोफोरेसिस",
+        "घनत्व अपकेंद्रण",
+        "बंधुता क्रोमैटोग्राफी",
+        "द्रव्यमान स्पेक्ट्रोमेट्री"
       ],
       "a": 0,
-      "ee": "Correct match: A-III (Concentrated H2SO4), B-I (To allow lead time for control), C-IV (Mulberry silk (Bombyx mori)), D-II (Goodness of fit of ratios).",
-      "eh": "सही मिलान: A-III (सांद्र सल्फ्यूरिक अम्ल), B-I (नियंत्रण क्रिया हेतु समय मिलने के लिए), C-IV (शहतूत रेशम (बॉम्बिक्स मोरी)), D-II (अनुपातों की समंजन सुष्ठुता)।"
+      "ee": "Negatively charged DNA phosphate backbones migrate toward the positive anode; smaller fragments move faster through agarose pores and are visualized with EtBr/SYBR Safe under UV.",
+      "eh": "जेल इलेक्ट्रोफोरेसिस में ऋणावेशित DNA खंड धनात्मक एनोड की ओर गति करते हैं और छोटे खंड बड़े खंडों से तेजी से आगे बढ़ते हैं।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N29_N30",
-      "qe": "Regarding Phosphorus & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "फॉस्फोरस एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "Combined_N37_N38",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Stokes' Law: v = [2 g (ρp − ρw) r²] / (9 η). Settling velocity (v) is proportional to r² (square of particle radius) and inversely proportional to viscosit\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्टोक्स नियम के अनुसार कण का अवसादन वेग उसकी त्रिज्या के वर्ग (r²) के सीधे समानुपाती होता है।\"?",
       "oe": [
-        "Soil erodibility factor — Bread wheat (AABBDD) is an allohexaploid combining A (T. urartu), B (Ae. speltoide",
-        "Phosphorus — VAM fungal hyphae extend far beyond the root depletion zone, dramatically improvin",
-        "Allohexaploid — Bread wheat (AABBDD) is an allohexaploid combining A (T. urartu), B (Ae. speltoide",
-        "Coefficient of variation — Coefficient of Variation (CV = [SD / Mean] x 100%) is dimensionless, enabling vali"
+        "2 revolutions and 4 strokes",
+        "Daniel Benor",
+        "Stage II (EP between 0 and 1)",
+        "Square of particle radius"
       ],
       "oh": [
-        "मृदा अपरदनीयता कारक — रोटी गेहूँ (AABBDD) तीन भिन्न जीनोम से बना पर-षट्गुणित (Allohexaploid) है, जबकि आल",
-        "फॉस्फोरस — VAM कवक के तंतु जड़ क्षेत्र से दूर जाकर अचल फॉस्फोरस (तथा Zn/Cu) का अवशोषण और सूखा",
-        "पर-षट्गुणित — रोटी गेहूँ (AABBDD) तीन भिन्न जीनोम से बना पर-षट्गुणित (Allohexaploid) है, जबकि आल",
-        "विचरण गुणांक (CV) — विचरण गुणांक (CV = [SD/माध्य] × 100%) इकाई-रहित माप है, जिससे भिन्न इकाइयों वाले ल"
+        "2 चक्कर और 4 स्ट्रोक",
+        "डेनियल बेनोर",
+        "चरण II (EP मान 0 से 1 के बीच)",
+        "कण त्रिज्या के वर्ग"
+      ],
+      "a": 3,
+      "ee": "Verified concept: Square of particle radius — Stokes' Law: v = [2 g (ρp − ρw) r²] / (9 η). Settling velocity (v) is proportional to r² (square of particle radius) and inversely proportional to viscosity (η).",
+      "eh": "सत्यापित तथ्य: कण त्रिज्या के वर्ग — स्टोक्स नियम के अनुसार कण का अवसादन वेग उसकी त्रिज्या के वर्ग (r²) के सीधे समानुपाती होता है।"
+    },
+    {
+      "s": "A",
+      "source_type": "Entomology",
+      "qe": "Which stored-grain insect pest is an internal feeder whose adult has a prominent snout (rostrum) and infests whole wheat, rice, and maize grains?",
+      "qh": "कौन सा भंडारित अनाज कीट आंतरिक भक्षक है जिसके वयस्क में स्पष्ट थूथन (Rostrum) होता है और जो साबुत गेहूँ, धान व मक्का को क्षति पहुँचाता है?",
+      "oe": [
+        "Sitophilus oryzae",
+        "Tribolium castaneum",
+        "Trogoderma granarium",
+        "Oryzaephilus surinamensis"
+      ],
+      "oh": [
+        "सिटोफिलस ओराइज़ी",
+        "ट्राइबोलियम कास्टेनियम",
+        "ट्रोगोडर्मा ग्रैनेरियम",
+        "ओराइज़ेफिलस सुरिनेमेंसिस"
       ],
       "a": 0,
-      "ee": "'Soil erodibility factor' is mismatched; its correct fact is: USLE factors: R = Rainfall erosivity, K = Soil erodibility, L = Slope length, S = Slope steepness, C = Cr.",
-      "eh": "'मृदा अपरदनीयता कारक' गलत सुमेलित है; सही तथ्य: USLE में R = वर्षा अपरदन क्षमता, K = मृदा अपरदनीयता, L = ढाल लंबाई, S = ढाल तीव्रता, C = फसल प्रबंधन और P।"
+      "ee": "Rice weevil (Sitophilus oryzae) is a primary internal feeder with a curved rostrum; Tribolium is a secondary flour feeder and Trogoderma is an external feeder.",
+      "eh": "चावल का घुन (Sitophilus oryzae) प्राथमिक आंतरिक भक्षक है जिसमें स्पष्ट थूथन होता है; ट्राइबोलियम द्वितीयक आटा कीट है।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N29_N30",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Per 6 CO2 fixed (1 glucose): Reduction phase uses 12 ATP + 12 NADPH; Regeneration of 6 RuBP from 6 Ru5P via phosphoribulokinase consumes 6 ATP (Total = 18 \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"6 CO2 स्थिरीकरण में अपचयन चरण में 12 ATP तथा 6 RuBP के पुनरुत्पादन में 6 ATP (कुल 18 ATP) खर्च होते हैं।\"?",
+      "source_type": "New",
+      "qe": "In pineapple (Ananas comosus), which type of vegetative propagule produces the EARLIEST fruiting crop (within 15–18 months of planting)?",
+      "qh": "अनानास (Ananas comosus) में किस प्रकार का वानस्पतिक प्रवर्ध रोपण के बाद सबसे अगेती (15–18 माह में) फलन देता है?",
       "oe": [
-        "SOS1 Na⁺/H⁺ antiporter",
-        "Cost-push inflation",
-        "6 ATP",
-        "Allelochemical release inhibiting weeds"
+        "Crowns (fruit top)",
+        "Suckers (basal/axillary)",
+        "Slips (peduncle base)",
+        "Stump stem discs"
       ],
       "oh": [
-        "SOS1 Na⁺/H⁺ एंटीपोर्टर",
-        "लागत-जनित मुद्रास्फीति",
-        "6 ATP",
-        "खरपतवार रोकने वाले एलीलोकेमिकल स्राव से"
-      ],
-      "a": 2,
-      "ee": "Verified concept: 6 ATP — Per 6 CO2 fixed (1 glucose): Reduction phase uses 12 ATP + 12 NADPH; Regeneration of 6 RuBP from 6 Ru5P via phosphoribulokinase consumes 6 ATP (Total = 18 ATP).",
-      "eh": "सत्यापित तथ्य: 6 ATP — 6 CO2 स्थिरीकरण में अपचयन चरण में 12 ATP तथा 6 RuBP के पुनरुत्पादन में 6 ATP (कुल 18 ATP) खर्च होते हैं।"
-    },
-    {
-      "s": "A",
-      "source_type": "Combined_N29_N30",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Monitoring uses 5/ha; mass trapping uses 15–25+/ha, Pheromone monitoring requires ~5 traps/ha to detect ETL catches, whereas mass trapping requires 15–25+ (up to 100 for brinjal.\nStatement II: Regarding Soil erodibility factor, USLE factors: R = Rainfall erosivity, K = Soil erodibility, L = Slope length, S = Slope steepness, C = Crop/cover management,.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: निगरानी हेतु 5/हेक्टेयर; मास ट्रैपिंग हेतु 15–25+/हेक्टेयर के संदर्भ में, निगरानी हेतु लगभग 5 फेरोमोन ट्रैप/हेक्टेयर पर्याप्त हैं, जबकि सामूहिक ट्रैपिंग हेतु 15–25 या अधिक ट्रैप/हेक्टेयर लगाए जाते है।\nकथन II: मृदा अपरदनीयता कारक के संदर्भ में, USLE में R = वर्षा अपरदन क्षमता, K = मृदा अपरदनीयता, L = ढाल लंबाई, S = ढाल तीव्रता, C = फसल प्रबंधन और P = संरक्षण उपाय है।।",
-      "oe": [
-        "Statement I is incorrect, Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Statement I is correct, Statement II is incorrect",
-        "Both Statement I and Statement II are incorrect"
-      ],
-      "oh": [
-        "कथन I गलत है, कथन II सही है",
-        "कथन I और कथन II दोनों सही हैं",
-        "कथन I सही है, कथन II गलत है",
-        "कथन I और कथन II दोनों गलत हैं"
+        "क्राउन (फल शीर्ष)",
+        "सकर्स (आधारीय/कक्षीय)",
+        "स्लिप्स (पुष्पवृंत आधार)",
+        "स्टंप तना चकतियाँ"
       ],
       "a": 1,
-      "ee": "Both statements are verified: Monitoring uses 5/ha; mass trapping uses 15–25+/ha & Soil erodibility factor.",
-      "eh": "दोनों कथन सत्य हैं: निगरानी हेतु 5/हेक्टेयर; मास ट्रैपिंग हेतु 15–25+/हेक्टेयर और मृदा अपरदनीयता कारक।"
+      "ee": "Time to fruiting in pineapple: Suckers (15–18 months, fastest) < Slips (18–20 months, most uniform) < Crowns (22–24 months, slowest).",
+      "eh": "अनानास में फलन अवधि: सकर्स (15–18 माह, सबसे तेज) < स्लिप्स (18–20 माह) < क्राउन (22–24 माह, सबसे धीमा)।"
     },
     {
       "s": "A",
@@ -1563,45 +1563,45 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N29_N30",
-      "qe": "Which of the following statements accurately describes 'Coconut (Cocos nucifera)' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'नारियल (Cocos nucifera)' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Subject_Test",
+      "qe": "Which breeding method is specifically suited to transfer a SINGLE dominant or recessive disease-resistance gene from an unadapted donor into an elite commercial variety?",
+      "qh": "किसी असमान दाता से केवल एकल रोग-प्रतिरोधी जीन को एक उत्कृष्ट व्यावसायिक किस्म में स्थानांतरित करने हेतु कौन सी प्रजनन विधि सर्वाधिक उपयुक्त है?",
       "oe": [
-        "Subsurface tile (perforated pipe) drainage removes excess gravitational water from the root zone, lowers the water table, and enables salt l",
-        "ABA (derived from C40 carotenoid violaxanthin -> xanthoxin) induces LEA proteins for desiccation tolerance, prevents vivipary (pre-harvest s",
-        "Bispyribac-sodium (Nominee Gold, 25 g a.i./ha at 15–25 DAS/DAT) is an ALS inhibitor giving broad-spectrum post-emergence weed control in ric",
-        "Coconut (Kalpavriksha) has cross-pollinated Tall (West Coast Tall) and largely self-pollinated Dwarf (Chowghat Orange Dwarf) types, with hig"
+        "Bulk method",
+        "Backcross method",
+        "Mass selection",
+        "Recurrent selection"
       ],
       "oh": [
-        "उप-सतह टाइल जल निकास जड़ क्षेत्र से अतिरिक्त गुरुत्वीय जल निकालकर जल स्तर घटाता है और लवण निक्षालन संभव बनाता है।",
-        "कैरोटीनॉइड से बना एब्सिसिक अम्ल (ABA) बीज में शुष्कन सहिष्णुता और सुसुप्ति बनाए रखकर समय-पूर्व अंकुरण (विविपैरी) रोकता है।",
-        "बिस्पाइरीबैक-सोडियम (25 ग्राम सक्रिय तत्व/हे.) धान में घास, मोथा व चौड़ी पत्ती खरपतवारों का व्यापक अंकुरण-पश्चात नियंत्रण करता है।",
-        "नारियल को कल्पवृक्ष कहा जाता है; इसकी लंबी (Tall) किस्में पर-परागित होती हैं और इसे प्रति वृक्ष सर्वाधिक पोटैशियम की आवश्यकता होती है।"
+        "बल्क प्रजनन विधि",
+        "प्रतीप संकरण विधि",
+        "समूह चयन विधि",
+        "आवर्ती चयन विधि"
       ],
-      "a": 3,
-      "ee": "Coconut (Cocos nucifera): Coconut (Kalpavriksha) has cross-pollinated Tall (West Coast Tall) and largely self-pollinated Dwarf (Chowghat Orange Dwarf) types, with high potassium demand.",
-      "eh": "नारियल (Cocos nucifera): नारियल को कल्पवृक्ष कहा जाता है; इसकी लंबी (Tall) किस्में पर-परागित होती हैं और इसे प्रति वृक्ष सर्वाधिक पोटैशियम की आवश्यकता होती है।"
+      "a": 1,
+      "ee": "Backcross breeding (Harlan & Pope, 1922) recovers >98% of the recurrent parent genome after 5–6 backcrosses while retaining the single target gene from the donor.",
+      "eh": "प्रतीप संकरण (Backcross) विधि में 5–6 बार आवर्ती जनक से संकरण कर केवल एक वांछित जीन को उत्कृष्ट किस्म में डाला जाता है।"
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Teleomorph and Anamorph, Teleomorph = sexual state; Anamorph = asexual state; Holomorph = the whole fungus in all its morphs. Since 2013 (Melbourne Co.\nStatement II: Regarding Incomplete dominance, Incomplete dominance (Carl Correns) produces an intermediate phenotype (pink) with identical 1:2:1 phenotypic and genotypic r.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: टेलीओमोर्फ और एनामोर्फ के संदर्भ में, टेलीओमोर्फ लैंगिक अवस्था, एनामोर्फ अलैंगिक अवस्था तथा होलोमोर्फ संपूर्ण कवक को दर्शाता है।।\nकथन II: अपूर्ण प्रभाविता के संदर्भ में, अपूर्ण प्रभाविता (कार्ल कॉरेंस) में मध्यवर्ती लक्षण (गुलाबी) बनता है और F2 में लक्षणप्ररूप व जीनप्ररूप दोनों 1:2:1 होते हैं।।",
+      "source_type": "Subject_Test",
+      "qe": "Why is the maximum practical suction lift of a centrifugal irrigation pump installed above a well limited to roughly 6.0 to 7.0 metres at sea level?",
+      "qh": "कुएं के ऊपर लगे अपकेंद्री सिंचाई पंप की अधिकतम व्यावहारिक सक्शन ऊंचाई (Suction lift) समुद्र तल पर लगभग 6.0 से 7.0 मीटर तक ही क्यों सीमित रहती है?",
       "oe": [
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct",
-        "Statement I is incorrect, Statement II is correct",
-        "Statement I is correct, Statement II is incorrect"
+        "Motor shaft torque limit",
+        "Atmospheric pressure and cavitation",
+        "Impeller blade diameter limit",
+        "Delivery pipe wall thickness"
       ],
       "oh": [
-        "कथन I और कथन II दोनों गलत हैं",
-        "कथन I और कथन II दोनों सही हैं",
-        "कथन I गलत है, कथन II सही है",
-        "कथन I सही है, कथन II गलत है"
+        "मोटर शाफ्ट टॉर्क सीमा",
+        "वायुमंडलीय दाब और कैविटेशन",
+        "इम्पेलर ब्लेड व्यास सीमा",
+        "डिलीवरी पाइप मोटाई सीमा"
       ],
       "a": 1,
-      "ee": "Both statements are verified: Teleomorph and Anamorph & Incomplete dominance.",
-      "eh": "दोनों कथन सत्य हैं: टेलीओमोर्फ और एनामोर्फ और अपूर्ण प्रभाविता।"
+      "ee": "At sea level, 1 atm supports 10.33 m water column; subtracting vapour pressure, friction losses, and NPSH leaves a practical suction limit of ~6.5 m before cavitation occurs.",
+      "eh": "समुद्र तल पर वायुमंडलीय दाब 10.33 मी जल स्तंभ के बराबर है; वाष्प दाब व घर्षण हानि घटाने पर ~6.5 मी से अधिक ऊंचाई पर कैविटेशन होने लगता है।"
     },
     {
       "s": "A",
@@ -1668,24 +1668,24 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Mycoparasitism and antibiosis' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'कवक-परजीविता और प्रतिजैविकता' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Combined_N05_N06",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding 200 kg, Urea required = (92 × 100) / 46 = 200 kg/ha..\nStatement II: Regarding Sub-surface tile drainage, Sub-surface tile/pipe drainage lowers the perched water table below the root zone without wasting cultivable surface area or .",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: 200 किग्रा के संदर्भ में, आवश्यक यूरिया = (92 × 100) / 46 = 200 किग्रा प्रति हेक्टेयर।।\nकथन II: भूमिगत टाइल जल निकास के संदर्भ में, भूमिगत टाइल जल निकास कृषि योग्य सतह बर्बाद किए बिना और मशीनों में बाधा डाले बिना जल स्तर को नीचे लाता है।।",
       "oe": [
-        "Silk consists of ~75–80% insoluble Fibroin (inner twin brins) cemented together by ~20–25% water-soluble Sericin (outer gum removed during d",
-        "Early blight (Alternaria solani) produces dry necrotic lesions with concentric ridges (target-board effect) on senescing lower foliage under",
-        "Soil Health Card tests 12 parameters: pH, EC, OC (3 physical/chemical); N, P, K (3 macro); S (1 secondary); Zn, Fe, Cu, Mn, B (5 micro).",
-        "Trichoderma coils around host hyphae secreting chitinases/glucanases (mycoparasitism), produces gliotoxin/viridin (antibiosis), and outcompe"
+        "Statement I is incorrect, Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct, Statement II is incorrect"
       ],
       "oh": [
-        "रेशम में ~75–80% अघुलनशील फाइब्रोइन (भीतरी तंतु) तथा ~20–25% घुलनशील सेरिसिन (बाहरी गोंद) होता है।",
-        "अगेती झुलसा (Alternaria solani) निचली पुरानी पत्तियों पर संकेंद्रित छल्लों वाले सूखे धब्बे (टारगेट-बोर्ड) बनाता है।",
-        "मृदा स्वास्थ्य कार्ड में 12 मानक जाँचे जाते हैं: pH, EC, OC (3), N, P, K (3), S (1), तथा Zn, Fe, Cu, Mn, B (5 सूक्ष्म तत्व)।",
-        "ट्राइकोडर्मा कवक-परजीविता (काइटिनेज़/ग्लूकेनेज़ स्राव), प्रतिजैविकता (ग्लियोटॉक्सिन) और जड़-क्षेत्र प्रतिस्पर्धा द्वारा रोगजनकों को दबाता है"
+        "कथन I गलत है, कथन II सही है",
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I और कथन II दोनों गलत हैं",
+        "कथन I सही है, कथन II गलत है"
       ],
-      "a": 3,
-      "ee": "Mycoparasitism and antibiosis: Trichoderma coils around host hyphae secreting chitinases/glucanases (mycoparasitism), produces gliotoxin/viridin (antibiosis), and outcompetes pathogens for rhizosphere space.",
-      "eh": "कवक-परजीविता और प्रतिजैविकता: ट्राइकोडर्मा कवक-परजीविता (काइटिनेज़/ग्लूकेनेज़ स्राव), प्रतिजैविकता (ग्लियोटॉक्सिन) और जड़-क्षेत्र प्रतिस्पर्धा द्वारा रोगजनकों को दबाता है।"
+      "a": 1,
+      "ee": "Both statements are verified: 200 kg & Sub-surface tile drainage.",
+      "eh": "दोनों कथन सत्य हैं: 200 किग्रा और भूमिगत टाइल जल निकास।"
     },
     {
       "s": "A",
@@ -1711,23 +1711,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Match List-I with List-II:\nList-I: A. To allow lead time for control | B. Mulberry silk (Bombyx mori) | C. Increase leaf area for photosynthesis | D. Remove field heat and slow respiration\nList-II: I. Mulberry silk (led by Karnataka, Andhra Pradesh, West Beng | II. Rapid removal of field heat immediately cuts respiration r | III. ETL is the operational density at which control measures m | IV. Shoot bending maintains a large photosynthetic 'lung canop",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. नियंत्रण क्रिया हेतु समय मिलने के लिए | B. शहतूत रेशम (बॉम्बिक्स मोरी) | C. प्रकाश संश्लेषण पर्ण क्षेत्र बढ़ाने हेतु | D. खेत की ऊष्मा हटाकर श्वसन धीमा करना\nसूची-II: I. शहतूत रेशम (कर्नाटक अग्रणी) भारत के कुल रेशम उत्पादन का ~7 | II. प्री-कूलिंग खेत की ऊष्मा तुरंत निकालकर श्वसन दर, जल हानि,  | III. ETL पर नियंत्रण शुरू करने से इतना समय मिल जाता है कि बढ़ती | IV. शाखा मोड़ने (बेंडिंग) से नीचे का पर्ण क्षेत्र बढ़ता है जो ",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Trichogramma spp. (Hymenoptera: Trichogrammatidae) are tiny wasp egg parasitoids mass-reared on Corcyra cephalonica eggs and distributed as Tricho-cards.\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ट्राइकोग्रामा सूक्ष्म अंड परजीवी ततैया हैं जिन्हें कॉर्सायरा अंडों पर पालकर ट्राइको-कार्ड के रूप में खेत में छोड़ा जाता है।\"?",
       "oe": [
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV",
-        "A-IV, B-III, C-II, D-I",
-        "A-III, B-I, C-IV, D-II"
+        "Hydrothermal heating to 45-55°C in topsoil",
+        "Egg endoparasitoids",
+        "Karnal and Nagpur",
+        "Law of Diminishing Returns"
       ],
       "oh": [
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV",
-        "A-IV, B-III, C-II, D-I",
-        "A-III, B-I, C-IV, D-II"
+        "ऊपरी मृदा का 45-55°C तक जलतापीय तापन",
+        "अंड अंतः-परजीवी",
+        "करनाल और नागपुर",
+        "ह्रासमान प्रतिफल का नियम"
       ],
-      "a": 3,
-      "ee": "Correct match: A-III (To allow lead time for control), B-I (Mulberry silk (Bombyx mori)), C-IV (Increase leaf area for photosynthesis), D-II (Remove field heat and slow respiration).",
-      "eh": "सही मिलान: A-III (नियंत्रण क्रिया हेतु समय मिलने के लिए), B-I (शहतूत रेशम (बॉम्बिक्स मोरी)), C-IV (प्रकाश संश्लेषण पर्ण क्षेत्र बढ़ाने हेतु), D-II (खेत की ऊष्मा हटाकर श्वसन धीमा करना)।"
+      "a": 1,
+      "ee": "Verified concept: Egg endoparasitoids — Trichogramma spp. (Hymenoptera: Trichogrammatidae) are tiny wasp egg parasitoids mass-reared on Corcyra cephalonica eggs and distributed as Tricho-cards.",
+      "eh": "सत्यापित तथ्य: अंड अंतः-परजीवी — ट्राइकोग्रामा सूक्ष्म अंड परजीवी ततैया हैं जिन्हें कॉर्सायरा अंडों पर पालकर ट्राइको-कार्ड के रूप में खेत में छोड़ा जाता है।"
     },
     {
       "s": "A",
@@ -1774,23 +1774,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Autopolyploid' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'स्व-बहुगुणित' के बारे में कौन-सा कथन सही है?",
+      "qe": "What is the ideal orientation of the ridge line of a single-span freestanding greenhouse in India (Northern Hemisphere) to ensure uniform sunlight distribution and wind resistance?",
+      "qh": "उत्तरी गोलार्ध (भारत) में एकल-स्पैन ग्रीनहाउस की रिज रेखा का आदर्श अभिविन्यास (Orientation) एकसमान धूप व पवन प्रतिरोध हेतु क्या होना चाहिए?",
       "oe": [
-        "Autopolyploids (e.g., potato 4x, banana 3x, berseem Pusa Giant 4x) multiply genomes of a single species; Allopolyploids combine distinct spe",
-        "Genotype frequencies: AA = p² = (0.6)² = 0.36 -> 360; Aa = 2pq = 0.48 -> 480; aa = q² = 0.16 -> 160.",
-        "Honeybee hind legs are modified for pollen collection: the broad concave outer surface of the hind tibia ringed with hairs forms the corbicu",
-        "Silk consists of ~75–80% insoluble Fibroin (inner twin brins) cemented together by ~20–25% water-soluble Sericin (outer gum removed during d"
+        "Strictly facing South-East",
+        "East–West orientation",
+        "North-East to South-West",
+        "North–South orientation"
       ],
       "oh": [
-        "स्व-बहुगुणित (Autopolyploid) में एक ही प्रजाति के गुणसूत्र सेट गुणित होते हैं (आलू, केला, पूसा जायंट बरसीम)।",
-        "AA = p² = (0.6)² = 0.36 अर्थात 1000 × 0.36 = 360 जीव; Aa = 480 तथा aa = 160 जीव।",
-        "मधुमक्खी के पश्च-पैर के टिबिया की अवतल बाहरी सतह पराग टोकरी (कॉर्बिकुला) बनाती है।",
-        "रेशम में ~75–80% अघुलनशील फाइब्रोइन (भीतरी तंतु) तथा ~20–25% घुलनशील सेरिसिन (बाहरी गोंद) होता है।"
+        "केवल दक्षिण-पूर्व की ओर",
+        "पूर्व–पश्चिम दिशा",
+        "उत्तर-पूर्व से दक्षिण-पश्चिम",
+        "उत्तर–दक्षिण दिशा"
       ],
-      "a": 0,
-      "ee": "Autopolyploid: Autopolyploids (e.g., potato 4x, banana 3x, berseem Pusa Giant 4x) multiply genomes of a single species; Allopolyploids combine distinct species' genomes (wheat, Brassica juncea).",
-      "eh": "स्व-बहुगुणित: स्व-बहुगुणित (Autopolyploid) में एक ही प्रजाति के गुणसूत्र सेट गुणित होते हैं (आलू, केला, पूसा जायंट बरसीम)।"
+      "a": 3,
+      "ee": "North–South ridge orientation allows the sun's shadow from structural gutters/trusses to sweep uniformly across crops from morning to evening, preventing fixed shade bands (except very high latitudes >40°N where E–W is used).",
+      "eh": "उत्तर–दक्षिण अभिविन्यास से सूर्य के साथ छाया दिनभर घूमती रहती है, जिससे सभी पौधों को एकसमान प्रकाश मिलता है।"
     },
     {
       "s": "A",
@@ -1837,23 +1837,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Regarding Ascochyta rabiei & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "एस्कोकाइटा रैबियाई एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In commercial mango export and storage, keeping mature Alphonso or Dashehari mangoes at 2–4°C causes dark skin pitting, uneven ripening, and off-flavor due to:",
+      "qh": "व्यावसायिक आम भंडारण व निर्यात में परिपक्व अल्फांसो या दशहरी आम को 2–4°C पर रखने से छिलके पर काले धब्बे, असमान पक्वता और खराब स्वाद किस कारण होता है?",
       "oe": [
-        "Building soil organic carbon — INM sustains soil organic carbon (SOC), improves aggregate stability, lowers bulk ",
-        "Epigeal germination — INM sustains soil organic carbon (SOC), improves aggregate stability, lowers bulk ",
-        "Ascochyta rabiei — Ascochyta rabiei (teleomorph Didymella rabiei) causes devastating blight in NW Ind",
-        "Low-aphid period (Oct–Dec) — Seed Plot Technique plants seed potatoes in Oct–Dec when aphid vectors (Myzus pers"
+        "Accelerated ethylene over-ripening in cold air",
+        "Chilling injury below critical 10–13°C threshold",
+        "Anaerobic fermentation from excess oxygen",
+        "Excessive sugar crystallization inside pulp"
       ],
       "oh": [
-        "मृदा जैविक कार्बन बढ़ाकर — INM से मृदा जैविक कार्बन (SOC), सूक्ष्मजीवी सक्रियता, जल धारण क्षमता और सूक्ष्म पो",
-        "उपरिभूमिक (एपीजियल) अंकुरण — INM से मृदा जैविक कार्बन (SOC), सूक्ष्मजीवी सक्रियता, जल धारण क्षमता और सूक्ष्म पो",
-        "एस्कोकाइटा रैबियाई — एस्कोकाइटा रैबियाई चने में झुलसा रोग (संकेंद्रित धब्बे) करता है; फ्यूजेरियम उकठा औ",
-        "कम-माहू अवधि (अक्टू–दिसं) — सीड प्लॉट तकनीक (पुष्करनाथ, 1967) में कम माहू (Myzus persicae) अवधि अक्टूबर–दिसंबर"
+        "ठंडी हवा में तीव्र एथिलीन अति-पक्वन",
+        "10–13°C क्रांतिक सीमा से नीचे शीत क्षति",
+        "अतिरिक्त ऑक्सीजन से अवायवीय किण्वन",
+        "गूदे के भीतर अत्यधिक शर्करा क्रिस्टलीकरण"
       ],
       "a": 1,
-      "ee": "'Epigeal germination' is mismatched; its correct fact is: Epigeal (cotyledons above ground via hypocotyl elongation): cotton, soybean, bean, castor, onion. Hypogea.",
-      "eh": "'उपरिभूमिक (एपीजियल) अंकुरण' गलत सुमेलित है; सही तथ्य: उपरिभूमिक (Epigeal) अंकुरण में बीजपत्र मृदा से ऊपर आ जाते हैं (कपास, सोयाबीन, अरंडी); अधोभूमिक में नीचे र।"
+      "ee": "Tropical fruits (mango, banana, papaya) suffer chilling injury below 10–13°C; optimal cold storage for mature green mango is 12–13°C at 85–90% RH (vs 0–1°C for temperate apples).",
+      "eh": "उष्णकटिबंधीय फलों (आम, केला, पपीता) में 10–13°C से नीचे शीत क्षति होती है; आम का आदर्श भंडारण ताप 12–13°C (85–90% RH) है।"
     },
     {
       "s": "A",
@@ -1879,23 +1879,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Abscisic acid' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'एब्सिसिक अम्ल' के बारे में कौन-सा कथन सही है?",
+      "qe": "In the wheat cultivar 'Hope', stomata open late in the morning after dew has evaporated, preventing stem rust entry. This mechanism is classified as:",
+      "qh": "गेहूँ की 'होप' किस्म में रंध्र सुबह ओस सूखने के बाद देर से खुलते हैं जिससे तना रतुआ का प्रवेश रुकता है। यह तंत्र क्या कहलाता है?",
       "oe": [
-        "Soil Health Card tests 12 parameters: pH, EC, OC (3 physical/chemical); N, P, K (3 macro); S (1 secondary); Zn, Fe, Cu, Mn, B (5 micro).",
-        "ABA (derived from C40 carotenoid violaxanthin -> xanthoxin) induces LEA proteins for desiccation tolerance, prevents vivipary (pre-harvest s",
-        "Greasy cutworm (Agrotis ipsilon, Noctuidae) larvae are nocturnal feeders that sever tender stems of chickpea, potato, and vegetables at the ",
-        "Coefficient of Variation (CV = [SD / Mean] x 100%) is dimensionless, enabling valid comparison of relative variability across traits with di"
+        "Functional resistance",
+        "Biochemical resistance",
+        "Hypersensitive immunity",
+        "Disease tolerance"
       ],
       "oh": [
-        "मृदा स्वास्थ्य कार्ड में 12 मानक जाँचे जाते हैं: pH, EC, OC (3), N, P, K (3), S (1), तथा Zn, Fe, Cu, Mn, B (5 सूक्ष्म तत्व)।",
-        "कैरोटीनॉइड से बना एब्सिसिक अम्ल (ABA) बीज में शुष्कन सहिष्णुता और सुसुप्ति बनाए रखकर समय-पूर्व अंकुरण (विविपैरी) रोकता है।",
-        "कटवर्म (Agrotis ipsilon) की चिकनी धूसर इल्ली रात्रिचर होती है जो चने व आलू के कोमल तनों को भूमि सतह से काट देती है।",
-        "विचरण गुणांक (CV = [SD/माध्य] × 100%) इकाई-रहित माप है, जिससे भिन्न इकाइयों वाले लक्षणों की सापेक्ष परिवर्तनशीलता की तुलना होती है।"
+        "क्रियात्मक प्रतिरोध",
+        "जैव-रासायनिक प्रतिरोध",
+        "अतिसंवेदनशील प्रतिरक्षा",
+        "रोग सहिष्णुता"
       ],
-      "a": 1,
-      "ee": "Abscisic acid: ABA (derived from C40 carotenoid violaxanthin -> xanthoxin) induces LEA proteins for desiccation tolerance, prevents vivipary (pre-harvest sprouting), and maintains seed dormancy.",
-      "eh": "एब्सिसिक अम्ल: कैरोटीनॉइड से बना एब्सिसिक अम्ल (ABA) बीज में शुष्कन सहिष्णुता और सुसुप्ति बनाए रखकर समय-पूर्व अंकुरण (विविपैरी) रोकता है।"
+      "a": 0,
+      "ee": "Functional resistance depends on physiological timing (like delayed stomatal opening) that prevents germ tubes from entering during the critical dew period.",
+      "eh": "क्रियात्मक प्रतिरोध (Functional Resistance) रंध्रों के देर से खुलने जैसी शारीरिक प्रक्रिया पर आधारित है जो संक्रमण को रोकती है।"
     },
     {
       "s": "A",
@@ -1983,45 +1983,45 @@
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Mulberry silk (Bombyx mori)' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'शहतूत रेशम (बॉम्बिक्स मोरी)' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Soil Science",
+      "qe": "In a submerged rice soil, the redox potential (Eh) drops progressively from +400 mV to below -200 mV; which electron acceptor is reduced FIRST after molecular O2 is exhausted?",
+      "qh": "जलमग्न धान मृदा में अपचयोपचय विभव (Eh) +400 mV से घटकर -200 mV नीचे जाता है; O2 समाप्त होने के बाद सबसे पहले कौन सा इलेक्ट्रॉन ग्राही अपचयित होता है?",
       "oe": [
-        "Mulberry silk (led by Karnataka, Andhra Pradesh, West Bengal, Tamil Nadu) accounts for ~70–75% of India's silk output, followed by Eri (~20%",
-        "Chi-square tests goodness of fit (e.g., Mendelian 9:3:3:1 segregation ratios) and independence of attributes in contingency tables (df = (r−",
-        "Net reproductive rate R0 = sum(lx * mx) is the average number of female offspring produced per female per generation; R0 > 1 indicates popul",
-        "Thrips possess only three piercing stylets—the left mandible and two maxillary laciniae—as the right mandible is completely absent; they als"
+        "Sulphate (SO4²- to H2S)",
+        "Ferric iron (Fe3+ to Fe2+)",
+        "Nitrate (NO3- to N2)",
+        "Carbon dioxide (CO2 to CH4)"
       ],
       "oh": [
-        "शहतूत रेशम (कर्नाटक अग्रणी) भारत के कुल रेशम उत्पादन का ~70–75% हिस्सा है, इसके बाद एरी, टसर और मूगा रेशम आते हैं।",
-        "काई-वर्ग (χ²) परीक्षण मेंडेलियन अनुपातों की समंजन सुष्ठुता (Goodness of fit) और गुणों की स्वतंत्रता की जांच करता है।",
-        "शुद्ध प्रजनन दर R0 = sum(lx * mx) प्रति मादा उत्पन्न मादा संततियों की औसत संख्या है; R0 > 1 होने पर जनसंख्या बढ़ती है।",
-        "थ्रिप्स में दायाँ मैंडिबल पूर्णतः अनुपस्थित होता है और केवल बायाँ मैंडिबल व दो मैक्सिलरी स्टाइलेट भोजन खुरचकर रस चूसते हैं।"
+        "सल्फेट (SO4²⁻ से H2S)",
+        "फेरिक लौह (Fe3+ से Fe2+)",
+        "नाइट्रेट (NO3⁻ से N2)",
+        "कार्बन डाइऑक्साइड (CO2 से CH4)"
       ],
-      "a": 0,
-      "ee": "Mulberry silk (Bombyx mori): Mulberry silk (led by Karnataka, Andhra Pradesh, West Bengal, Tamil Nadu) accounts for ~70–75% of India's silk output, followed by Eri (~20%), Tasar (~5–7%), and Muga (~0.5–1%).",
-      "eh": "शहतूत रेशम (बॉम्बिक्स मोरी): शहतूत रेशम (कर्नाटक अग्रणी) भारत के कुल रेशम उत्पादन का ~70–75% हिस्सा है, इसके बाद एरी, टसर और मूगा रेशम आते हैं।"
+      "a": 2,
+      "ee": "Sequential thermodynamic reduction order in flooded soils: O2 -> NO3- (+220 mV) -> Mn4+ -> Fe3+ (+120 mV) -> SO4²- (-150 mV) -> CO2/CH4 (-250 mV).",
+      "eh": "जलमग्न मृदा में क्रमिक अपचयन क्रम: O2 → NO3⁻ → Mn4+ → Fe3+ → SO4²⁻ → CO2 (मीथेन) होता है।"
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Allohexaploid, Bread wheat (AABBDD) is an allohexaploid combining A (T. urartu), B (Ae. speltoides-like), and D (Ae. tauschii) genomes; Pota.\nStatement II: Fibroin and Sericin is characterized as Antagonism occurs when excess of one nutrient inhibits uptake/translocation of another (e.g., high P induces Zn/Fe defic.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: पर-षट्गुणित के संदर्भ में, रोटी गेहूँ (AABBDD) तीन भिन्न जीनोम से बना पर-षट्गुणित (Allohexaploid) है, जबकि आलू स्व-चतुर्गुणित है।।\nकथन II: फाइब्रोइन और सेरिसिन की मुख्य विशेषता जब एक पोषक तत्व की अधिकता दूसरे तत्व के अवशोषण को अवरुद्ध करे (जैसे P से Zn की कमी), तो उसे विरोध (Antagonism) कहते हैं। है।",
+      "source_type": "Plant Physiology",
+      "qe": "In phloem translocation explained by Munch's pressure-flow hypothesis, bulk flow of sucrose from source to sink is driven by:",
+      "qh": "मंच की दाब-प्रवाह परिकल्पना के अनुसार, स्रोत से सिंक की ओर फ्लोएम में सुक्रोज़ का थोक प्रवाह किसके द्वारा संचालित होता है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Statement I is correct, Statement II is incorrect",
-        "Statement I is incorrect, Statement II is correct",
-        "Both Statement I and Statement II are incorrect"
+        "Turgor pressure gradient",
+        "Transpirational tension pull",
+        "Root osmotic guttation",
+        "Capillary xylem adhesion"
       ],
       "oh": [
-        "कथन I और कथन II दोनों सही हैं",
-        "कथन I सही है, कथन II गलत है",
-        "कथन I गलत है, कथन II सही है",
-        "कथन I और कथन II दोनों गलत हैं"
+        "स्फीति दाब प्रवणता द्वारा",
+        "वाष्पोत्सर्जन तनाव खिंचाव द्वारा",
+        "जड़ परासरणी बिंदुस्राव द्वारा",
+        "केशिका जाइलम आसंजन द्वारा"
       ],
-      "a": 1,
-      "ee": "Statement I is correct (Allohexaploid); Statement II mismatches Antagonism onto Fibroin and Sericin.",
-      "eh": "कथन I सही है (पर-षट्गुणित); कथन II में विरोध (एंटागोनिज़्म) की विशेषता फाइब्रोइन और सेरिसिन पर गलत जोड़ी गई है।"
+      "a": 0,
+      "ee": "Active phloem loading at the source lowers water potential, drawing in water and raising turgor pressure; unloading at the sink lowers turgor, driving mass flow.",
+      "eh": "स्रोत पर सक्रिय सुक्रोज़ लोडिंग से स्फीति दाब बढ़ता है और सिंक पर घटता है, यही स्फीति दाब प्रवणता फ्लोएम प्रवाह चलाती है।"
     },
     {
       "s": "A",
@@ -2046,24 +2046,24 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Regarding Glossa & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "ग्लॉसा एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "Subject_Test",
+      "qe": "In irrigation scheduling and conveyance, 'Conveyance Efficiency' (Ec) specifically measures water losses occurring between:",
+      "qh": "सिंचाई अभियांत्रिकी में 'वहन दक्षता' (Conveyance Efficiency, Ec) विशेष रूप से किन दो बिंदुओं के बीच होने वाली जल हानि को मापती है?",
       "oe": [
-        "Low-aphid period (Oct–Dec) — Seed Plot Technique plants seed potatoes in Oct–Dec when aphid vectors (Myzus pers",
-        "Glossa — The glossa (part of the labium) forms a hairy retractable tongue tipped by a spoon",
-        "Subsurface tile — Seed Plot Technique plants seed potatoes in Oct–Dec when aphid vectors (Myzus pers",
-        "Right mandible — Thrips possess only three piercing stylets—the left mandible and two maxillary lac"
+        "Root zone and deep aquifer",
+        "Water source and field turnout",
+        "Field turnout and plant canopy",
+        "Leaf stomata and atmosphere"
       ],
       "oh": [
-        "कम-माहू अवधि (अक्टू–दिसं) — सीड प्लॉट तकनीक (पुष्करनाथ, 1967) में कम माहू (Myzus persicae) अवधि अक्टूबर–दिसंबर",
-        "ग्लॉसा — लेबियम का ग्लॉसा भाग रोमदार जीभ (फ्लैबेलम युक्त) बनाता है जो फूलों से मकरंद चाटने ",
-        "उप-सतह टाइल प्रणाली — सीड प्लॉट तकनीक (पुष्करनाथ, 1967) में कम माहू (Myzus persicae) अवधि अक्टूबर–दिसंबर",
-        "दायाँ मैंडिबल — थ्रिप्स में दायाँ मैंडिबल पूर्णतः अनुपस्थित होता है और केवल बायाँ मैंडिबल व दो मैक"
+        "जड़-क्षेत्र और गहरे जलभृत",
+        "जल स्रोत और खेत के प्रवेश बिंदु",
+        "खेत प्रवेश और फसल छत्र",
+        "पर्ण रंध्र और वायुमंडल"
       ],
-      "a": 2,
-      "ee": "'Subsurface tile' is mismatched; its correct fact is: Subsurface tile (perforated pipe) drainage removes excess gravitational water from the root zone, lowers .",
-      "eh": "'उप-सतह टाइल प्रणाली' गलत सुमेलित है; सही तथ्य: उप-सतह टाइल जल निकास जड़ क्षेत्र से अतिरिक्त गुरुत्वीय जल निकालकर जल स्तर घटाता है और लवण निक्षालन संभव ब।"
+      "a": 1,
+      "ee": "Ec = (Wf / Wd) × 100, where Wf is water delivered to the field and Wd is water diverted from the canal/pump source (lining canals raises Ec).",
+      "eh": "वहन दक्षता Ec = (खेत तक पहुँचा जल / स्रोत से छोड़ा गया जल) × 100; पक्की नालियों से यह दक्षता बढ़ती है।"
     },
     {
       "s": "A",
@@ -2088,24 +2088,24 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Epigeal germination' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'उपरिभूमिक (एपीजियल) अंकुरण' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Relative weed, Relative weeds are other crop species growing out of place (e.g., wheat in chickpea); rogues are off-type plants of the SAME .\nStatement II: Alkaline midgut pH is characterized as Degeneracy (redundancy) means 61 sense codons code for 20 amino acids, explained largely by Crick's Wobble Hypothesis at.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: सापेक्ष खरपतवार के संदर्भ में, दूसरे फसल के पौधे सापेक्ष खरपतवार (Relative weed) कहलाते हैं, जबकि उसी फसल की अन्य किस्म के पौधे रोग (Rogue) कहलाते हैं।।\nकथन II: क्षारीय मध्यआंत्र pH की मुख्य विशेषता अपह्रासिता (Degeneracy) के कारण 61 कोडॉन 20 अमीनो अम्लों को कूटबद्ध करते हैं; यह तीसरे क्षार पर वॉबल युग्मन से समझाया जा है।",
       "oe": [
-        "Net reproductive rate R0 = sum(lx * mx) is the average number of female offspring produced per female per generation; R0 > 1 indicates popul",
-        "Benzoylphenylureas like diflubenzuron, novaluron, and lufenuron inhibit chitin synthesis during moulting; methoprene is a JH analogue; spino",
-        "Epigeal (cotyledons above ground via hypocotyl elongation): cotton, soybean, bean, castor, onion. Hypogeal (cotyledons remain underground vi",
-        "Standardizing via Z = (X − μ) / σ yields Mean = 0 and Variance = SD = 1, enabling universal lookup in standard normal probability tables."
+        "Statement I is incorrect, Statement II is correct",
+        "Both Statement I and Statement II are correct",
+        "Statement I is correct, Statement II is incorrect",
+        "Both Statement I and Statement II are incorrect"
       ],
       "oh": [
-        "शुद्ध प्रजनन दर R0 = sum(lx * mx) प्रति मादा उत्पन्न मादा संततियों की औसत संख्या है; R0 > 1 होने पर जनसंख्या बढ़ती है।",
-        "डाइफ्लूबेंज़्यूरॉन व नोवाल्यूरॉन काइटिन संश्लेषण अवरोधक हैं जो निर्मोचन रोकते हैं, जबकि मेथोप्रीन जुवेनाइल हार्मोन एनालॉग है।",
-        "उपरिभूमिक (Epigeal) अंकुरण में बीजपत्र मृदा से ऊपर आ जाते हैं (कपास, सोयाबीन, अरंडी); अधोभूमिक में नीचे रहते हैं (गेहूँ, चना, मटर)।",
-        "Z = (X − μ) / σ द्वारा मानकीकरण करने पर माध्य = 0 और मानक विचलन = 1 प्राप्त होता है।"
+        "कथन I गलत है, कथन II सही है",
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I सही है, कथन II गलत है",
+        "कथन I और कथन II दोनों गलत हैं"
       ],
       "a": 2,
-      "ee": "Epigeal germination: Epigeal (cotyledons above ground via hypocotyl elongation): cotton, soybean, bean, castor, onion. Hypogeal (cotyledons remain underground via epicotyl): rice, wheat, maize, pea, chickpea, mango.",
-      "eh": "उपरिभूमिक (एपीजियल) अंकुरण: उपरिभूमिक (Epigeal) अंकुरण में बीजपत्र मृदा से ऊपर आ जाते हैं (कपास, सोयाबीन, अरंडी); अधोभूमिक में नीचे रहते हैं (गेहूँ, चना, मटर)।"
+      "ee": "Statement I is correct (Relative weed); Statement II mismatches Degeneracy onto Alkaline midgut pH.",
+      "eh": "कथन I सही है (सापेक्ष खरपतवार); कथन II में अपह्रासिता (डीजेनरेसी) की विशेषता क्षारीय मध्यआंत्र pH पर गलत जोड़ी गई है।"
     }
   ]
 }

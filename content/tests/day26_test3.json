@@ -9,24 +9,24 @@
   "questions": [
     {
       "s": "A",
-      "source_type": "Combined_N51_N52",
-      "qe": "Which of the following statements accurately describes '4 to 5 kg/ha' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '4 से 5 किग्रा/हे.' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Genetics & Plant Breeding",
+      "qe": "In seed storage physiology, 'Recalcitrant Seeds' (such as mango, litchi, jackfruit, cocoa, and rubber) CANNOT be stored in conventional −20°C seed gene banks because they:",
+      "qh": "बीज भंडारण कार्यिकी में 'रिकैल्सिट्रेंट बीज' (आम, लीची, कटहल, रबड़) पारंपरिक −20°C बीज जीन बैंकों में क्यों संग्रहित नहीं किए जा सकते?",
       "oe": [
-        "Consumer Surplus = Total willingness to pay minus actual amount paid = area under the demand curve above the horizontal market price line; P",
-        "Phosphofructokinase (PFK-1) is the primary allosteric pacemaker enzyme of glycolysis, inhibited by high ATP/citrate and activated by AMP/ADP",
-        "Pure Indian mustard requires 4–5 kg/ha seed (1.5–2 kg/ha when intercropped with wheat/chickpea), thinned at 15–20 DAS to 30×10–15 cm spacing",
-        "Sorghum shoot fly lays white cigar-shaped eggs on undersides of seedling leaves (7-28 DAS); early monsoon sowing and higher seed rate (12 kg"
+        "Possess impermeable hard stony coats",
+        "Lose viability upon drying or freezing",
+        "Require 5 years of dry after-ripening",
+        "Contain zero embryonic starch reserves"
       ],
       "oh": [
-        "उपभोक्ता अधिशेष = देने की तत्परता − वास्तविक भुगतान = मांग वक्र के नीचे और बाजार मूल्य रेखा के ऊपर का क्षेत्रफल।",
-        "फॉस्फोफ्रक्टोकाइनेज़ (PFK-1) ग्लाइकोलिसिस का मुख्य दर-निर्धारक नियामक एंजाइम है।",
-        "शुद्ध भारतीय सरसों की मानक बीज दर 4–5 किग्रा/हेक्टेयर (अंतःफसली में 1.5–2 किग्रा/हे.) होती है।",
-        "ज्वार प्ररोह मक्खी बुवाई के 1-4 सप्ताह में डेड हार्ट बनाती है; मानसून के साथ समय पर अगेती बुवाई से इसका प्रकोप टाला जा सकता है।"
+        "अभेद्य कठोर पथरीले आवरण वाले होते हैं",
+        "सुखाने या जमाने पर जीवनक्षमता खो देते हैं",
+        "5 वर्ष शुष्क परिपक्वता चाहते हैं",
+        "इनमें भ्रूणीय स्टार्च भंडार नहीं होता"
       ],
-      "a": 2,
-      "ee": "4 to 5 kg/ha: Pure Indian mustard requires 4–5 kg/ha seed (1.5–2 kg/ha when intercropped with wheat/chickpea), thinned at 15–20 DAS to 30×10–15 cm spacing.",
-      "eh": "4 से 5 किग्रा/हे.: शुद्ध भारतीय सरसों की मानक बीज दर 4–5 किग्रा/हेक्टेयर (अंतःफसली में 1.5–2 किग्रा/हे.) होती है।"
+      "a": 1,
+      "ee": "Recalcitrant seeds are desiccation- and chilling-sensitive (die below 20–30% moisture); they are conserved via field gene banks, in-vitro slow growth, or embryonic-axis cryopreservation in liquid N2 (−196°C).",
+      "eh": "रिकैल्सिट्रेंट बीज शुष्कन व हिमीकरण के प्रति संवेदनशील होते हैं; इन्हें फील्ड जीन बैंक या द्रव नाइट्रोजन (−196°C) में भ्रूण अक्ष द्वारा संरक्षित करते हैं।"
     },
     {
       "s": "A",
@@ -72,24 +72,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N51_N52",
-      "qe": "Regarding Siphoning proboscis & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "साइफनिंग मुखांग एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "New",
+      "qe": "The link reaction (oxidative decarboxylation) connecting Glycolysis in the cytosol to the Krebs cycle in the mitochondrial matrix converts pyruvate into Acetyl-CoA via which multienzyme complex?",
+      "qh": "कोशिकाद्रव्य के ग्लाइकोलाइसिस को माइटोकॉन्ड्रियल मैट्रिक्स के क्रेब्स चक्र से जोड़ने वाली योजक अभिक्रिया में पाइरूवेट को एसिटिल-CoA में कौन सा बहु-एंजाइम संकुल बदलता है?",
       "oe": [
-        "Balwant Rai Mehta Committee — Balwant Rai Mehta Committee (1957) recommended the 3-tier Panchayati Raj (Gram Pan",
-        "Curbing ammonia volatilization and denitri — Balwant Rai Mehta Committee (1957) recommended the 3-tier Panchayati Raj (Gram Pan",
-        "Indole-3-butyric acid — IBA (Indole-3-butyric acid) is the most effective rooting hormone because it resis",
-        "Siphoning proboscis — Lepidoptera adults = Siphoning (coiled proboscis formed by maxillary galeae); Hemi"
+        "Hexokinase complex",
+        "RuBisCO activase complex",
+        "Pyruvate dehydrogenase complex",
+        "Nitrate reductase complex"
       ],
       "oh": [
-        "बलवंत राय मेहता समिति — बलवंत राय मेहता समिति (1957) ने त्रि-स्तरीय पंचायती राज (ग्राम पंचायत, पंचायत समित",
-        "अमोनिया वाष्पीकरण और विनाइट्रीकरण घटाकर — बलवंत राय मेहता समिति (1957) ने त्रि-स्तरीय पंचायती राज (ग्राम पंचायत, पंचायत समित",
-        "इंडोल-3-ब्यूटायरिक अम्ल — IBA (इंडोल-3-ब्यूटायरिक अम्ल) जड़ें निकालने के लिए सर्वश्रेष्ठ है क्योंकि यह IAA ऑ",
-        "साइफनिंग मुखांग — तितली/पतंगे में साइफनिंग (मुड़ी शुंडिका), माहू/मच्छर में वेधन-चूषण, मक्खी में स्पं"
+        "हेक्सोकाइनेज संकुल",
+        "रुबिस्को एक्टिवेस संकुल",
+        "पाइरूवेट डिहाइड्रोजिनेज संकुल",
+        "नाइट्रेट रिडक्टेस संकुल"
       ],
-      "a": 1,
-      "ee": "'Curbing ammonia volatilization and denitrification' is mismatched; its correct fact is: Placing USG 5-7 cm deep keeps NH4+ in the reduced zone away from the oxidized surface layer, drastically .",
-      "eh": "'अमोनिया वाष्पीकरण और विनाइट्रीकरण घटाकर' गलत सुमेलित है; सही तथ्य: अपचयित क्षेत्र में 5-7 सेमी गहराई पर यूरिया रखने से NH4+ ऑक्सीकृत परत के संपर्क में नहीं आता, जिससे वाष्प।"
+      "a": 2,
+      "ee": "Pyruvate dehydrogenase complex (requiring Mg2+, TPP/Vit B1, lipoic acid, CoA, FAD, NAD+) converts 2 Pyruvate -> 2 Acetyl-CoA + 2 CO2 + 2 NADH in the mitochondrial matrix.",
+      "eh": "पाइरूवेट डिहाइड्रोजिनेज संकुल (Mg2+, TPP, CoA, NAD+ सहकारक) माइटोकॉन्ड्रियल मैट्रिक्स में पाइरूवेट को एसिटिल-CoA + CO2 + NADH में बदलता है।"
     },
     {
       "s": "A",
@@ -261,45 +261,45 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N51_N52",
-      "qe": "Match List-I with List-II:\nList-I: A. Greenhouse thermal trapping | B. Balwant Rai Mehta Committee | C. Maintain iron in insoluble ferric form | D. 10 female : 1 male\nList-II: I. Balwant Rai Mehta Committee (1957) recommended the 3-tier  | II. Pointed gourd (Parwal) is dioecious and vegetatively propa | III. Thin (25–50 µm) transparent LDPE sheets transmit shortwave | IV. Under oxidized aerobic conditions, iron stays as insoluble",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. ग्रीनहाउस ऊष्मीय प्रग्रहण | B. बलवंत राय मेहता समिति | C. लौह को अघुलनशील फेरिक रूप में रखते हैं | D. 10 मादा : 1 नर\nसूची-II: I. बलवंत राय मेहता समिति (1957) ने त्रि-स्तरीय पंचायती राज (ग | II. परवल एकलिंगाश्रयी फसल है; पर्याप्त परागण हेतु खेत में लगभग | III. पतली पारदर्शी पॉलिथीन (25–50 माइक्रोन) लघु-तरंग सौर विकिरण | IV. वायवीय ऑक्सीकृत मृदा में लौह अघुलनशील Fe3+ (फेरिक) रूप में",
+      "source_type": "Combined_N21_N22",
+      "qe": "Which of the following statements accurately describes 'Irrigates only furrows leaving crown zone aerated' in CUET PG Agriculture?",
+      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'केवल कूड़ों में सिंचाई कर जड़-क्षेत्र हवादार रखती है' के बारे में कौन-सा कथन सही है?",
       "oe": [
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II",
-        "A-IV, B-III, C-II, D-I"
+        "Triazoles (demethylation inhibitors, DMIs) block C14-demethylase in fungal ergosterol synthesis, disrupting membrane integrity; benzimidazol",
+        "Sir Albert Howard pioneered the Indore composting method; Rudolf Steiner founded Biodynamic farming; Masanobu Fukuoka pioneered Natural Farm",
+        "Stage II (from max APP where APP = MPP, to max TPP where MPP = 0; Elasticity of production 0 <= Ep <= 1) is the only rational zone of produc",
+        "FIRB grows 2–3 rows of wheat on raised beds while water moves through narrow furrows, saving 25–30% irrigation water and seed while strength"
       ],
       "oh": [
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II",
-        "A-IV, B-III, C-II, D-I"
+        "ट्रायाज़ोल कवकनाशी कवक कोशिका झिल्ली के अनिवार्य घटक एर्गोस्टेरॉल के संश्लेषण को अवरुद्ध करते हैं; कार्बेन्डाजिम बीटा-ट्यूबलिन पर कार्य करता",
+        "सर अल्बर्ट हॉवर्ड ने इंदौर विधि दी; रुडोल्फ स्टाइनर ने बायोडायनामिक और मसानोबू फुकुओका ने प्राकृतिक खेती की शुरुआत की।",
+        "अवस्था II (अधिकतम APP जहाँ APP = MPP से अधिकतम TPP जहाँ MPP = 0 तक; 0 <= Ep <= 1) ही उत्पादन का एकमात्र तर्कसंगत क्षेत्र है।",
+        "FIRB में पानी केवल संकरी नालियों में बहता है जिससे 25–30% जल बचता है, जड़-क्षेत्र हवादार रहता है और फसल गिरती नहीं।"
       ],
-      "a": 2,
-      "ee": "Correct match: A-III (Greenhouse thermal trapping), B-I (Balwant Rai Mehta Committee), C-IV (Maintain iron in insoluble ferric form), D-II (10 female : 1 male).",
-      "eh": "सही मिलान: A-III (ग्रीनहाउस ऊष्मीय प्रग्रहण), B-I (बलवंत राय मेहता समिति), C-IV (लौह को अघुलनशील फेरिक रूप में रखते हैं), D-II (10 मादा : 1 नर)।"
+      "a": 3,
+      "ee": "Irrigates only furrows leaving crown zone aerated: FIRB grows 2–3 rows of wheat on raised beds while water moves through narrow furrows, saving 25–30% irrigation water and seed while strengthening culm anchorage.",
+      "eh": "केवल कूड़ों में सिंचाई कर जड़-क्षेत्र हवादार रखती है: FIRB में पानी केवल संकरी नालियों में बहता है जिससे 25–30% जल बचता है, जड़-क्षेत्र हवादार रहता है और फसल गिरती नहीं।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N51_N52",
-      "qe": "Regarding Shoot differentiation & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "प्ररोह (शूट) विभेदन एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "Genetics & Breeding",
+      "qe": "Which breeding technique transfers a desired gene from a donor into a recurrent parent WHILE using flanking/foreground/background DNA markers to recover >98% recurrent genome in just 2–3 backcrosses?",
+      "qh": "कौन सी आधुनिक प्रजनन तकनीक DNA मार्करों की सहायता से केवल 2–3 प्रतीप संकरणों में ही >98% आवर्ती जनक जीनोम पुनः प्राप्त कर वांछित जीन स्थानांतरित करती है?",
       "oe": [
-        "Autotriploidy — At the Point of Inflection (inside Stage I), TPP changes curvature from concave up",
-        "10 female : 1 male — Pointed gourd (Parwal) is dioecious and vegetatively propagated via vine cuttings;",
-        "Shoot differentiation — High Cytokinin : Auxin -> Shoot formation (caulogenesis); High Auxin : Cytokinin -",
-        "Point of inflection — At the Point of Inflection (inside Stage I), TPP changes curvature from concave up"
+        "Bulk Population Breeding",
+        "Conventional Pedigree Method",
+        "Reciprocal Recurrent Selection",
+        "Marker-Assisted Backcrossing"
       ],
       "oh": [
-        "स्व-त्रिगुणिता — नति-परिवर्तन बिंदु (अवस्था I के भीतर) पर MPP अधिकतम होता है और TPP की ढाल बढ़ती दर",
-        "10 मादा : 1 नर — परवल एकलिंगाश्रयी फसल है; पर्याप्त परागण हेतु खेत में लगभग 10 मादा : 1 नर पौधे (10",
-        "प्ररोह (शूट) विभेदन — उच्च साइटोकाइनिन : ऑक्सिन अनुपात से प्ररोह (Shoot), उच्च ऑक्सिन : साइटोकाइनिन से ज",
-        "नति-परिवर्तन बिंदु — नति-परिवर्तन बिंदु (अवस्था I के भीतर) पर MPP अधिकतम होता है और TPP की ढाल बढ़ती दर"
+        "बल्क समष्टि प्रजनन विधि",
+        "पारंपरिक वंशावली प्रजनन",
+        "पारस्परिक आवर्ती चयन विधि",
+        "मार्कर-सहायक प्रतीप संकरण"
       ],
-      "a": 0,
-      "ee": "'Autotriploidy' is mismatched; its correct fact is: Autotriploids (3x) form irregular trivalents/univalents during meiosis, producing unbalanced sterile game.",
-      "eh": "'स्व-त्रिगुणिता' गलत सुमेलित है; सही तथ्य: स्व-त्रिगुणित (3x) पौधों में अर्धसूत्री विभाजन अनियमित होने से युग्मक बंध्य होते हैं और बीज-रहित फल बनते ।"
+      "a": 3,
+      "ee": "MABC uses foreground (target gene), recombinant (breaking linkage drag), and background (recurrent genome) markers to halve backcrossing time (e.g., Improved Pusa Basmati 1, Swarna-Sub1).",
+      "eh": "MABC तकनीक में अग्रभूमि व पृष्ठभूमि DNA मार्करों से लिंकेज ड्रैग हटता है और केवल 2–3 बैकक्रॉस में (जैसे स्वर्णा-सब1) किस्म तैयार हो जाती है।"
     },
     {
       "s": "A",
@@ -366,45 +366,45 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N51_N52",
-      "qe": "Match List-I with List-II:\nList-I: A. Day-neutral photo-insensitive short dura | B. Phosphofructokinase | C. Echinochloa crus-galli | D. Candidatus Liberibacter asiaticus\nList-II: I. Phosphofructokinase (PFK-1) is the primary allosteric pace | II. Candidatus Liberibacter asiaticus (phloem-limited Gram-neg | III. Sunflower is photo-insensitive (day-neutral) and thermo-in | IV. Barnyard grass (Echinochloa crus-galli / E. colona) exhibi",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. दिवस-निरपेक्ष (प्रकाश-असंवेदनशील) व अल्प | B. फॉस्फोफ्रक्टोकाइनेज़ (PFK) | C. इकाइनोक्लोआ क्रस-गैली (सांवा) | D. कैंडिडेटस लिबेरीबैक्टर एशियाटिकस\nसूची-II: I. फॉस्फोफ्रक्टोकाइनेज़ (PFK-1) ग्लाइकोलिसिस का मुख्य दर-निर् | II. कैंडिडेटस लिबेरीबैक्टर एशियाटिकस (सिट्रस साइला वाहक) सिट्र | III. सूरजमुखी दिवस-निरपेक्ष (फोटो-इनसेंसिटिव) व अल्पकालीन (85–1 | IV. सांवा (Echinochloa crus-galli) धान के पौधों जैसा दिखता है,",
+      "source_type": "Subject_Test",
+      "qe": "Which chromosomal structural aberration involves a 180-degree reversal of a chromosome segment that INCLUDES the centromere?",
+      "qh": "किस गुणसूत्रीय संरचनात्मक विचलन में गुणसूत्र खंड का 180 डिग्री उलटाव होता है जिसमें सेंट्रोमीयर भी शामिल रहता है?",
       "oe": [
-        "A-IV, B-III, C-II, D-I",
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II"
+        "Pericentric inversion",
+        "Paracentric inversion",
+        "Reciprocal translocation",
+        "Terminal deletion"
       ],
       "oh": [
-        "A-IV, B-III, C-II, D-I",
-        "A-II, B-IV, C-I, D-III",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II"
+        "पेरिसेंट्रिक व्युत्क्रमण",
+        "पैरासेंट्रिक व्युत्क्रमण",
+        "पारस्परिक स्थानांतरण",
+        "अंतिम विलोपन"
       ],
-      "a": 3,
-      "ee": "Correct match: A-III (Day-neutral photo-insensitive short duration), B-I (Phosphofructokinase), C-IV (Echinochloa crus-galli), D-II (Candidatus Liberibacter asiaticus).",
-      "eh": "सही मिलान: A-III (दिवस-निरपेक्ष (प्रकाश-असंवेदनशील) व अल्पकालीन), B-I (फॉस्फोफ्रक्टोकाइनेज़ (PFK)), C-IV (इकाइनोक्लोआ क्रस-गैली (सांवा)), D-II (कैंडिडेटस लिबेरीबैक्टर एशियाटिकस)।"
+      "a": 0,
+      "ee": "Pericentric inversion includes the centromere (often altering arm ratio); paracentric inversion excludes the centromere (forming dicentric bridges and acentric fragments).",
+      "eh": "पेरिसेंट्रिक व्युत्क्रमण में सेंट्रोमीयर शामिल होता है, जबकि पैरासेंट्रिक में सेंट्रोमीयर बाहर रहता है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N51_N52",
-      "qe": "Regarding First 1 to 4 weeks after sowing & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "बुवाई के प्रथम 1 से 4 सप्ताह में एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Match List-I with List-II:\nList-I: A. Well-developed corm with narrow vigorous | B. Flat fan nozzle | C. Specialized farming | D. High CO2 in bundle sheath\nList-II: I. Flat fan and flood jet nozzles deliver large uniform dropl | II. Kranz anatomy concentrates CO2 inside thick-walled bundle- | III. Sword suckers have a strong conical rhizome/corm and narro | IV. Specialized farming = single enterprise contributes >=50%",
+      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. सुविकसित घनकंद व संकीर्ण ओजस्वी पत्तियां | B. फ्लैट फैन नोज़ल | C. विशिष्ट खेती | D. बंडल शीथ में उच्च CO2 सांद्रता\nसूची-II: I. फ्लैट फैन व फ्लड जेट नोज़ल शाकनाशी हेतु सर्वोत्तम हैं, जबक | II. क्रैंज शारीरिकी में बंडल शीथ कोशिकाओं के भीतर CO2 पंप होकर | III. स्वॉर्ड सकर में सुदृढ़ घनकंद (Corm) और संकीर्ण पत्तियां हो | IV. विशिष्ट खेती में एकल उद्यम >=50% आय देता है; विविधीकृत खेत",
       "oe": [
-        "Thicker and more drought-adapted — Lower SLA (= higher SLW, Specific Leaf Weight) means denser, thicker leaves with h",
-        "First 1 to 4 weeks after sowing — Sorghum shoot fly lays white cigar-shaped eggs on undersides of seedling leaves (7",
-        "1,01,880 litres — 1 cusec = 28.3 litres/second. In 1 hour (3,600 seconds), total water delivered = 2",
-        "American bollworm — 1 cusec = 28.3 litres/second. In 1 hour (3,600 seconds), total water delivered = 2"
+        "A-II, B-IV, C-I, D-III",
+        "A-IV, B-III, C-II, D-I",
+        "A-III, B-I, C-IV, D-II",
+        "A-I, B-II, C-III, D-IV"
       ],
       "oh": [
-        "अधिक मोटी एवं सूखा-अनुकूलित — कम SLA (अर्थात् उच्च SLW) मोटी, सघन और सूखा-सहिष्णु पत्तियों का संकेत है जिनकी जल-",
-        "बुवाई के प्रथम 1 से 4 सप्ताह में — ज्वार प्ररोह मक्खी बुवाई के 1-4 सप्ताह में डेड हार्ट बनाती है; मानसून के साथ समय प",
-        "1,01,880 लीटर — 1 क्यूसेक = 28.3 लीटर/सेकंड; 1 घंटे (3600 सेकंड) में 28.3 × 3600 = 1,01,880 लीटर ज",
-        "अमेरिकन बॉलवर्म — 1 क्यूसेक = 28.3 लीटर/सेकंड; 1 घंटे (3600 सेकंड) में 28.3 × 3600 = 1,01,880 लीटर ज"
+        "A-II, B-IV, C-I, D-III",
+        "A-IV, B-III, C-II, D-I",
+        "A-III, B-I, C-IV, D-II",
+        "A-I, B-II, C-III, D-IV"
       ],
-      "a": 3,
-      "ee": "'American bollworm' is mismatched; its correct fact is: Helicoverpa armigera (American bollworm) makes clean circular holes in squares and bolls with its anterio.",
-      "eh": "'अमेरिकन बॉलवर्म' गलत सुमेलित है; सही तथ्य: अमेरिकन बॉलवर्म (Helicoverpa armigera) टिंडे में गोल छेद कर केवल सिर अंदर डालता है और शेष शरीर बाहर रहता ।"
+      "a": 2,
+      "ee": "Correct match: A-III (Well-developed corm with narrow vigorous leaves), B-I (Flat fan nozzle), C-IV (Specialized farming), D-II (High CO2 in bundle sheath).",
+      "eh": "सही मिलान: A-III (सुविकसित घनकंद व संकीर्ण ओजस्वी पत्तियां), B-I (फ्लैट फैन नोज़ल), C-IV (विशिष्ट खेती), D-II (बंडल शीथ में उच्च CO2 सांद्रता)।"
     },
     {
       "s": "A",
@@ -429,45 +429,45 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N51_N52",
-      "qe": "Which of the following statements accurately describes 'Curbing ammonia volatilization and denitrification' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'अमोनिया वाष्पीकरण और विनाइट्रीकरण घटाकर' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding dS per metre, Electrical conductivity is expressed in deciSiemens per metre (dS/m), which is numerically identical to the older unit mmhos/.\nStatement II: Regarding Net Worth = Total Assets - Total Liabilities, Balance Sheet (Net Worth Statement) captures stock solvency at a point in time (Assets - Liabilities = Net Worth/Equity); Inc.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: dS प्रति मीटर के संदर्भ में, विद्युत चालकता की मानक SI इकाई डेसी-सीमेंस प्रति मीटर (dS/m) है, जो पुरानी इकाई mmhos/cm के संख्यात्मक रूप से बराबर होती है।।\nकथन II: नेट वर्थ = कुल परिसंपत्तियाँ - कुल देयताएँ के संदर्भ में, तुलन-पत्र (Balance Sheet) किसी निश्चित तिथि पर नेट वर्थ = कुल परिसंपत्तियाँ - कुल देयताएँ दर्शाता है, जबकि आय विवरण एक अवधि क।",
       "oe": [
-        "Sorghum shoot fly attacks seedlings 1–4 weeks after emergence (1–6 leaf stage); early sowing with monsoon onset and high seed rate help esca",
-        "Candidatus Liberibacter asiaticus (phloem-limited Gram-negative bacterium) causes HLB and is vectored by Asian citrus psylla (Diaphorina cit",
-        "Placing USG 5-7 cm deep keeps NH4+ in the reduced zone away from the oxidized surface layer, drastically cutting NH3 volatilization and nitr",
-        "Amrapali (Dashehari x Neelum) is dwarf, regular-bearing, rich in beta-carotene, and ideal for HDP at 2.5 x 2.5 m (1600 plants/ha); Mallika i"
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct",
+        "Statement I is correct, Statement II is incorrect",
+        "Statement I is incorrect, Statement II is correct"
       ],
       "oh": [
-        "ज्वार तना मक्खी अंकुरण के 1 से 4 सप्ताह के भीतर पौधों पर आक्रमण कर डेड हार्ट बनाती है; अगेती बुवाई इससे बचाव करती है।",
-        "कैंडिडेटस लिबेरीबैक्टर एशियाटिकस (सिट्रस साइला वाहक) सिट्रस ग्रीनिंग (HLB) करता है, जबकि ज़ाइलेला जाइलम-सीमित है।",
-        "अपचयित क्षेत्र में 5-7 सेमी गहराई पर यूरिया रखने से NH4+ ऑक्सीकृत परत के संपर्क में नहीं आता, जिससे वाष्पीकरण व विनाइट्रीकरण हानि रुकती है।",
-        "आम्रपाली (दशहरी × नीलम) बौनी, नियमित फलन देने वाली और उच्च-घनत्व बागवानी (1600 पौधे/हे.) हेतु सर्वश्रेष्ठ किस्म है।"
+        "कथन I और कथन II दोनों गलत हैं",
+        "कथन I और कथन II दोनों सही हैं",
+        "कथन I सही है, कथन II गलत है",
+        "कथन I गलत है, कथन II सही है"
       ],
-      "a": 2,
-      "ee": "Curbing ammonia volatilization and denitrification: Placing USG 5-7 cm deep keeps NH4+ in the reduced zone away from the oxidized surface layer, drastically cutting NH3 volatilization and nitrification-denitrification losses.",
-      "eh": "अमोनिया वाष्पीकरण और विनाइट्रीकरण घटाकर: अपचयित क्षेत्र में 5-7 सेमी गहराई पर यूरिया रखने से NH4+ ऑक्सीकृत परत के संपर्क में नहीं आता, जिससे वाष्पीकरण व विनाइट्रीकरण हानि रुकती है।"
+      "a": 1,
+      "ee": "Both statements are verified: dS per metre & Net Worth = Total Assets - Total Liabilities.",
+      "eh": "दोनों कथन सत्य हैं: dS प्रति मीटर और नेट वर्थ = कुल परिसंपत्तियाँ - कुल देयताएँ।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N51_N52",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Bower system, Bower (Overhead/Pandal) system gives the highest grape yields in tropical India by providing maximum canopy spread and shade .\nStatement II: Regarding Polyphenol oxidase, Polyphenol Oxidase (PPO, a copper-containing enzyme) oxidizes o-diphenols to o-quinones which polymerize into brown melanins;.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: मचान प्रणाली के संदर्भ में, मचान (Bower/Pandal) प्रणाली उष्णकटिबंधीय भारत में सर्वाधिक छत्र फैलाव व धूप सुरक्षा के कारण अंगूर की अधिकतम उपज देती है।।\nकथन II: पॉलीफिनॉल ऑक्सीडेज़ के संदर्भ में, पॉलीफिनॉल ऑक्सीडेज़ (PPO, ताँबा-युक्त एंजाइम) हवा की उपस्थिति में फिनोल को भूरे रंग के मेलानिन में बदलता है।।",
+      "source_type": "Soil Science",
+      "qe": "Which soil-dwelling free-living blue-green algae (Cyanobacteria) genera are mass-multiplied in shallow open troughs and applied at 10 kg/ha in flooded rice to fix 20–30 kg N/ha?",
+      "qh": "उथले खुले हौजों में गुणित कर जलमग्न धान में 10 किग्रा/हे. की दर से डाले जाने वाले कौन से नील-हरित शैवाल (BGA) 20–30 किग्रा N/हे. स्थिर करते हैं?",
       "oe": [
-        "Statement I is incorrect, Statement II is correct",
-        "Statement I is correct, Statement II is incorrect",
-        "Both Statement I and Statement II are incorrect",
-        "Both Statement I and Statement II are correct"
+        "Nostoc and Anabaena",
+        "Rhizobium and Frankia",
+        "Glomus and Gigaspora",
+        "Bacillus and Pseudomonas"
       ],
       "oh": [
-        "कथन I गलत है, कथन II सही है",
-        "कथन I सही है, कथन II गलत है",
-        "कथन I और कथन II दोनों गलत हैं",
-        "कथन I और कथन II दोनों सही हैं"
+        "नॉस्टॉक एवं एनाबीना",
+        "राइजोबियम एवं फ्रैंकिया",
+        "ग्लोमस एवं गिगास्पोरा",
+        "बैसिलस एवं स्यूडोमोनास"
       ],
-      "a": 3,
-      "ee": "Both statements are verified: Bower system & Polyphenol oxidase.",
-      "eh": "दोनों कथन सत्य हैं: मचान प्रणाली और पॉलीफिनॉल ऑक्सीडेज़।"
+      "a": 0,
+      "ee": "BGA consortium (Nostoc, Anabaena, Aulosira, Tolypothrix) fixes atmospheric N2 inside thick-walled anaerobic heterocysts in sunlit flooded paddy fields.",
+      "eh": "नॉस्टॉक, एनाबीना, ऑलोसिरा व टॉलीपोथ्रिक्स नील-हरित शैवाल (BGA) अपने हेटेरोसिस्ट में धान खेतों में 20–30 किग्रा N/हे. स्थिर करते हैं।"
     },
     {
       "s": "A",

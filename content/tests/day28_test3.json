@@ -30,45 +30,45 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N55_N56",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Independent of origin and scale, Correlation coefficient r is completely independent of change of origin and scale (except sign flips if one variable is multi.\nStatement II: PKVY is characterized as Cellulose has β-(1→4) linkages forming rigid microfibrils in plant cell walls; starch (amylose/amylopectin) and glycogen.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: मूल बिंदु व पैमाने से स्वतंत्र के संदर्भ में, सहसंबंध गुणांक r मूल बिंदु और पैमाने के परिवर्तन से पूर्णतः स्वतंत्र होता है, जबकि प्रतिगमन गुणांक पैमाने पर निर्भर करता है।।\nकथन II: पीकेवीवाई (PKVY) की मुख्य विशेषता सेल्यूलोज में β-(1→4) बंध होते हैं जो पादप कोशिका भित्ति बनाते हैं, जबकि स्टार्च (एमाइलोज/एमाइलोपेक्टिन) में α-बंध होते  है।",
+      "source_type": "New",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding 80 mm, IW / CPE = 0.75 => CPE = IW / 0.75 = 60 / 0.75 = 80 mm..\nStatement II: Azotobacter chroococcum is characterized as Allolactose acts as an inducer, binding the lac repressor and causing a conformational change so it detaches from the op.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: 80 मिमी के संदर्भ में, IW / CPE = 0.75 => CPE = 60 / 0.75 = 80 मिमी संचयी वाष्पीकरण होने पर सिंचाई दी जाएगी।।\nकथन II: एजोटोबैक्टर क्रोकोकम की मुख्य विशेषता एलोलैक्टोज़ प्रेरक के रूप में दमनकारी प्रोटीन से जुड़कर उसे ऑपरेटर से अलग कर देता है, जिससे अनुलेखन प्रारंभ होता है। है।",
       "oe": [
-        "Statement I is correct, Statement II is incorrect",
-        "Both Statement I and Statement II are correct",
         "Both Statement I and Statement II are incorrect",
-        "Statement I is incorrect, Statement II is correct"
+        "Statement I is correct, Statement II is incorrect",
+        "Statement I is incorrect, Statement II is correct",
+        "Both Statement I and Statement II are correct"
       ],
       "oh": [
-        "कथन I सही है, कथन II गलत है",
-        "कथन I और कथन II दोनों सही हैं",
         "कथन I और कथन II दोनों गलत हैं",
-        "कथन I गलत है, कथन II सही है"
+        "कथन I सही है, कथन II गलत है",
+        "कथन I गलत है, कथन II सही है",
+        "कथन I और कथन II दोनों सही हैं"
       ],
-      "a": 0,
-      "ee": "Statement I is correct (Independent of origin and scale); Statement II mismatches Cellulose onto PKVY.",
-      "eh": "कथन I सही है (मूल बिंदु व पैमाने से स्वतंत्र); कथन II में सेल्यूलोज की विशेषता पीकेवीवाई (PKVY) पर गलत जोड़ी गई है।"
+      "a": 1,
+      "ee": "Statement I is correct (80 mm); Statement II mismatches Allolactose binds and inactivates repressor onto Azotobacter chroococcum.",
+      "eh": "कथन I सही है (80 मिमी); कथन II में एलोलैक्टोज़ दमनकारी को निष्क्रिय कर दे की विशेषता एजोटोबैक्टर क्रोकोकम पर गलत जोड़ी गई है।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N55_N56",
-      "qe": "Match List-I with List-II:\nList-I: A. −0.8 MPa; water enters cell | B. Inbreeding depression | C. Sesbania rostrata | D. Simple Sequence Repeats\nList-II: I. Inbreeding depression occurs as homozygosity rises (F appr | II. SSRs (microsatellites) are PCR-based, co-dominant, highly  | III. Ψw = Ψs + Ψp = −1.4 + 0.6 = −0.8 MPa. Water moves from hig | IV. Sesbania rostrata (stem-nodulating dhaincha) carries Azorh",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. −0.8 MPa; जल कोशिका में घुसेगा | B. अंतःप्रजनन अवनमन | C. सेस्बेनिया रोस्ट्रेटा | D. सरल अनुक्रम पुनरावृत्ति (SSR)\nसूची-II: I. अंतःप्रजनन अवनमन (Inbreeding depression) में समयुग्मजता बढ | II. SSR (माइक्रोसैटेलाइट) सह-प्रभावी, PCR-आधारित और उच्च बहुरू | III. Ψw = Ψs + Ψp = −1.4 + 0.6 = −0.8 MPa। जल उच्च जल विभव (−0. | IV. सेस्बेनिया रोस्ट्रेटा तना व जड़ दोनों पर ग्रंथियाँ (एजोराइ",
+      "source_type": "PDF",
+      "qe": "W. Johannsen (1903) established the 'Pure-Line Theory'—proving that variation within a pure line is purely environmental and non-heritable—using which crop?",
+      "qh": "डब्ल्यू. जोहान्सन (1903) ने किस फसल पर प्रयोग करके 'शुद्ध वंशक्रम सिद्धांत' सिद्ध किया कि शुद्ध वंशक्रम के भीतर विविधता केवल पर्यावरणीय होती है?",
       "oe": [
-        "A-IV, B-III, C-II, D-I",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II",
-        "A-II, B-IV, C-I, D-III"
+        "Garden pea",
+        "Barley",
+        "Bread wheat",
+        "Princess French bean"
       ],
       "oh": [
-        "A-IV, B-III, C-II, D-I",
-        "A-I, B-II, C-III, D-IV",
-        "A-III, B-I, C-IV, D-II",
-        "A-II, B-IV, C-I, D-III"
+        "उद्यान मटर",
+        "जौ",
+        "रोटी गेहूँ",
+        "प्रिंसेस फ्रेंच बीन"
       ],
-      "a": 2,
-      "ee": "Correct match: A-III (−0.8 MPa; water enters cell), B-I (Inbreeding depression), C-IV (Sesbania rostrata), D-II (Simple Sequence Repeats).",
-      "eh": "सही मिलान: A-III (−0.8 MPa; जल कोशिका में घुसेगा), B-I (अंतःप्रजनन अवनमन), C-IV (सेस्बेनिया रोस्ट्रेटा), D-II (सरल अनुक्रम पुनरावृत्ति (SSR))।"
+      "a": 3,
+      "ee": "Johannsen worked on seed weight in 'Princess' variety of French bean (Phaseolus vulgaris) and coined gene, genotype, and phenotype.",
+      "eh": "जोहान्सन ने फ्रेंच बीन (Phaseolus vulgaris) की 'प्रिंसेस' किस्म के बीज भार पर प्रयोग कर शुद्ध वंशक्रम सिद्धांत दिया।"
     },
     {
       "s": "A",
@@ -135,24 +135,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N55_N56",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Candidatus Liberibacter asiaticus, Candidatus Liberibacter asiaticus (phloem-limited Gram-negative bacterium) causes HLB and is vectored by Asian citrus psylla .\nStatement II: Regarding Cauliflower, Cauliflower is highly sensitive to Mo deficiency (whiptail, especially below pH 5.5) and B deficiency (curd browning and holl.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: कैंडिडेटस लिबेरीबैक्टर एशियाटिकस के संदर्भ में, कैंडिडेटस लिबेरीबैक्टर एशियाटिकस (सिट्रस साइला वाहक) सिट्रस ग्रीनिंग (HLB) करता है, जबकि ज़ाइलेला जाइलम-सीमित है।।\nकथन II: फूलगोभी के संदर्भ में, फूलगोभी मॉलिब्डेनम की कमी (व्हिपटेल) और बोरॉन की कमी (ब्राउनिंग व खोखला तना) के प्रति अत्यधिक संवेदनशील होती है।।",
+      "source_type": "Agronomy",
+      "qe": "Which meteorological instrument installed inside a Stevenson screen at 1.25 m height measures Relative Humidity indirectly through the depression between two thermometer bulbs?",
+      "qh": "1.25 मीटर ऊँचाई पर स्टीवेंसन स्क्रीन के भीतर लगा कौन सा मौसम उपकरण दो थर्मामीटर बल्बों के तापमान अंतर से सापेक्ष आर्द्रता मापता है?",
       "oe": [
-        "Statement I is correct, Statement II is incorrect",
-        "Statement I is incorrect, Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Both Statement I and Statement II are incorrect"
+        "Campbell-Stokes recorder",
+        "Dry-wet bulb psychrometer",
+        "Cup anemometer gauge",
+        "USWB Class A evaporimeter"
       ],
       "oh": [
-        "कथन I सही है, कथन II गलत है",
-        "कथन I गलत है, कथन II सही है",
-        "कथन I और कथन II दोनों सही हैं",
-        "कथन I और कथन II दोनों गलत हैं"
+        "कैंपबेल-स्टोक्स रिकॉर्डर",
+        "शुष्क-आर्द्र बल्ब साइक्रोमीटर",
+        "कप एनीमोमीटर गेज",
+        "USWB क्लास A वाष्पीमापी"
       ],
-      "a": 2,
-      "ee": "Both statements are verified: Candidatus Liberibacter asiaticus & Cauliflower.",
-      "eh": "दोनों कथन सत्य हैं: कैंडिडेटस लिबेरीबैक्टर एशियाटिकस और फूलगोभी।"
+      "a": 1,
+      "ee": "Dry- and wet-bulb psychrometer measures RH; Campbell-Stokes measures bright sunshine hours; Cup anemometer measures wind speed; Class A pan measures evaporation.",
+      "eh": "शुष्क-आर्द्र बल्ब साइक्रोमीटर सापेक्ष आर्द्रता, कैंपबेल-स्टोक्स धूप घंटे और कप एनीमोमीटर हवा की गति मापता है।"
     },
     {
       "s": "A",
@@ -240,24 +240,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N55_N56",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Folder, Print extension hierarchy: Leaflet (1 unfolded sheet, 1–2 pages) -> Folder (1 folded sheet, 4–12 pages) -> Pamphlet (3–12 sti.\nStatement II: Regarding Breeder seed, Breeder seed is monitored by a joint inspection team (breeder, NSC, SSCA) rather than certified by SSCA, carrying a golden ye.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: फोल्डर (Folder) के संदर्भ में, मुद्रित विस्तार सामग्री: लीफलेट (1 बिना मुड़ा पन्ना), फोल्डर (मुड़ा हुआ 4–12 पृष्ठ), पैम्फलेट (सिला हुआ) और बुलेटिन (विस्तृत ।\nकथन II: प्रजनक बीज के संदर्भ में, प्रजनक बीज (Breeder seed) का प्रमाणीकरण SSCA नहीं करता, बल्कि प्रजनक की सीधी निगरानी में उत्पादित कर सुनहरा पीला टैग लगाया जा।",
+      "source_type": "Plant Physiology",
+      "qe": "In lipid biochemistry, 'Saponification Number' measures the average molecular weight (chain length) of fatty acids in a vegetable oil, whereas 'Iodine Number' directly quantifies:",
+      "qh": "वसा जैव-रसायन में 'साबुनीकरण संख्या' वसा अम्लों की औसत शृंखला लंबाई मापती है, जबकि 'आयोडीन संख्या' (Iodine number) सीधे किसे मापती है?",
       "oe": [
-        "Both Statement I and Statement II are correct",
-        "Statement I is incorrect, Statement II is correct",
-        "Both Statement I and Statement II are incorrect",
-        "Statement I is correct, Statement II is incorrect"
+        "Total sterol and wax content",
+        "Free fatty acid rancidity acidity",
+        "Degree of unsaturation (double bonds)",
+        "Volatile short-chain butyric acid"
       ],
       "oh": [
-        "कथन I और कथन II दोनों सही हैं",
-        "कथन I गलत है, कथन II सही है",
-        "कथन I और कथन II दोनों गलत हैं",
-        "कथन I सही है, कथन II गलत है"
+        "कुल स्टेरॉल और मोम सामग्री",
+        "मुक्त वसा अम्ल विकृतगंधिता अम्लता",
+        "असंतृप्ति की मात्रा (द्वि-बंध संख्या)",
+        "वाष्पशील लघु-शृंखला ब्यूटिरिक अम्ल"
       ],
-      "a": 0,
-      "ee": "Both statements are verified: Folder & Breeder seed.",
-      "eh": "दोनों कथन सत्य हैं: फोल्डर (Folder) और प्रजनक बीज।"
+      "a": 2,
+      "ee": "Iodine Number = grams of I2 absorbed per 100 g oil—higher iodine value indicates more C=C double bonds (higher unsaturation, e.g., linseed > soybean > groundnut > coconut oil).",
+      "eh": "आयोडीन संख्या (प्रति 100 ग्राम तेल द्वारा अवशोषित आयोडीन) तेल में द्वि-बंधों (असंतृप्ति) की मात्रा दर्शाती है (अलसी > सोयाबीन > नारियल)।"
     },
     {
       "s": "A",
@@ -366,45 +366,45 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N55_N56",
-      "qe": "Match List-I with List-II:\nList-I: A. Ratna × Alphonso | B. Additive variance | C. Hypersensitive response | D. Second-stage juvenile (J2)\nList-II: I. Narrow-sense heritability h² = VA / VP (predicts response  | II. The first moult (J1 to J2) occurs inside the egg; the verm | III. Sindhu (Ratna × Alphonso) has an ultra-thin papery stone ( | IV. Hypersensitive Response (HR) is rapid localized programmed",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. रत्ना × अल्फांसो | B. योज्य प्रसरण (VA) | C. अतिसंवेदनशील प्रतिक्रिया | D. द्वितीय-अवस्था किशोर (J2)\nसूची-II: I. संकीर्ण-अर्थ वंशागतित्व = VA / VP (योज्य प्रसरण / कुल लक्ष | II. प्रथम निर्मोचन (J1 से J2) अंडे के अंदर होता है; कृमि-रूप J | III. सिंधु (रत्ना × अल्फांसो) में अत्यंत पतली कागजी गुठली (~6–7 | IV. अतिसंवेदनशील प्रतिक्रिया (HR) R–Avr पहचान से प्रेरित स्थान",
+      "source_type": "PDF",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"For 2 additive gene pairs (4 alleles), binomial expansion (1+1)^4 gives 5 phenotypic classes in the ratio 1:4:6:4:1 (for 3 pairs: 1:6:15:20:15:6:1).\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"दो योज्य जीन जोड़ों के लिए द्विपद विस्तार से 5 रंग श्रेणियाँ 1 : 4 : 6 : 4 : 1 अनुपात में प्राप्त होती हैं।\"?",
       "oe": [
-        "A-III, B-I, C-IV, D-II",
-        "A-I, B-II, C-III, D-IV",
-        "A-II, B-IV, C-I, D-III",
-        "A-IV, B-III, C-II, D-I"
+        "Sharp drop in glucose consumption",
+        "1 : 4 : 6 : 4 : 1",
+        "Inhibiting acetylcholinesterase",
+        "4–5 kg/ha"
       ],
       "oh": [
-        "A-III, B-I, C-IV, D-II",
-        "A-I, B-II, C-III, D-IV",
-        "A-II, B-IV, C-I, D-III",
-        "A-IV, B-III, C-II, D-I"
+        "ग्लूकोज उपभोग में तीव्र गिरावट आती है",
+        "1 : 4 : 6 : 4 : 1",
+        "एसिटाइलकोलीनएस्टरेज़ अवरोधन",
+        "4–5 किग्रा/हे"
       ],
-      "a": 0,
-      "ee": "Correct match: A-III (Ratna × Alphonso), B-I (Additive variance), C-IV (Hypersensitive response), D-II (Second-stage juvenile (J2)).",
-      "eh": "सही मिलान: A-III (रत्ना × अल्फांसो), B-I (योज्य प्रसरण (VA)), C-IV (अतिसंवेदनशील प्रतिक्रिया), D-II (द्वितीय-अवस्था किशोर (J2))।"
+      "a": 1,
+      "ee": "Verified concept: 1 : 4 : 6 : 4 : 1 — For 2 additive gene pairs (4 alleles), binomial expansion (1+1)^4 gives 5 phenotypic classes in the ratio 1:4:6:4:1 (for 3 pairs: 1:6:15:20:15:6:1).",
+      "eh": "सत्यापित तथ्य: 1 : 4 : 6 : 4 : 1 — दो योज्य जीन जोड़ों के लिए द्विपद विस्तार से 5 रंग श्रेणियाँ 1 : 4 : 6 : 4 : 1 अनुपात में प्राप्त होती हैं।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N55_N56",
-      "qe": "Regarding Cauliflower & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "फूलगोभी एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "source_type": "Soil Science",
+      "qe": "In acid soil reclamation (pH < 5.5), why is 'Agricultural Limestone' (CaCO3) or Dolomite (CaMg(CO3)2) applied rather than Gypsum (CaSO4·2H2O)?",
+      "qh": "अम्लीय मृदा सुधार (pH < 5.5) में जिप्सम (CaSO4·2H2O) के बजाय कृषि चूना पत्थर (CaCO3) या डोलोमाइट क्यों डाला जाता है?",
       "oe": [
-        "Minimum points — Bollgard-I contained single-gene cry1Ac; Bollgard-II pyramids cry1Ac + cry2Ab, who",
-        "Sugarcane — CACP recommends MSP for 22 crops (14 Kharif + 6 Rabi + 2 commercial: copra & raw j",
-        "Cauliflower — Cauliflower is highly sensitive to Mo deficiency (whiptail, especially below pH 5.",
-        "cry1Ac and cry2Ab — Bollgard-I contained single-gene cry1Ac; Bollgard-II pyramids cry1Ac + cry2Ab, who"
+        "Carbonate neutralizes H+ and precipitates Al3+",
+        "Gypsum raises soil pH above 9.0",
+        "Limestone dissolves only in saline water",
+        "Dolomite supplies soluble sulphuric acid"
       ],
       "oh": [
-        "न्यूनतम बिंदुओं पर — बोलगार्ड-I में केवल cry1Ac था, जबकि बोलगार्ड-II में cry1Ac और cry2Ab दोनों जीन संक",
-        "गन्ना — CACP 22 फसलों (14 खरीफ + 6 रबी + खोपरा व जूट) के लिए MSP तथा गन्ने के लिए वैधानिक ",
-        "फूलगोभी — फूलगोभी मॉलिब्डेनम की कमी (व्हिपटेल) और बोरॉन की कमी (ब्राउनिंग व खोखला तना) के प्",
-        "cry1Ac और cry2Ab — बोलगार्ड-I में केवल cry1Ac था, जबकि बोलगार्ड-II में cry1Ac और cry2Ab दोनों जीन संक"
+        "कार्बोनेट H+ उदासीन कर Al3+ अवक्षेपित करता है",
+        "जिप्सम मृदा pH को 9.0 से ऊपर ले जाता है",
+        "चूना पत्थर केवल लवणीय जल में घुलता है",
+        "डोलोमाइट घुलनशील सल्फ्यूरिक अम्ल देता है"
       ],
       "a": 0,
-      "ee": "'Minimum points' is mismatched; its correct fact is: Whenever MC < AC, AC falls; whenever MC > AC, AC rises; therefore MC must intersect both AVC and ATC from.",
-      "eh": "'न्यूनतम बिंदुओं पर' गलत सुमेलित है; सही तथ्य: जब MC < AC हो तो AC घटता है और जब MC > AC हो तो AC बढ़ता है, अतः MC हमेशा AVC और ATC को उनके न्यूनतम बिंद।"
+      "ee": "Gypsum is a neutral salt that supplies Ca2+ without raising pH; CaCO3/dolomite produces OH−/HCO3− that neutralizes active H+ and precipitates toxic Al3+ as Al(OH)3.",
+      "eh": "जिप्सम उदासीन लवण है जो pH नहीं बढ़ाता; चूना पत्थर के कार्बोनेट H+ को उदासीन कर विषाक्त Al3+ को Al(OH)3 के रूप में अवक्षेपित करते हैं।"
     },
     {
       "s": "A",
@@ -450,45 +450,45 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N55_N56",
-      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Cnaphalocrocis medinalis, Rice leaf folder (Cnaphalocrocis medinalis) folds single leaves longitudinally and scrapes mesophyll; Dicladispa armigera (ri.\nStatement II: Regarding Simple Sequence Repeats, SSRs (microsatellites) are PCR-based, co-dominant, highly polymorphic, and reproducible, unlike dominant markers such as RAPD.",
-      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: नेफैलोक्रेसिस मेडिनैलिस के संदर्भ में, धान का पत्ती लपेटक (Cnaphalocrocis medinalis) पत्ती को नलीनुमा मोड़कर क्लोरोफिल खुरचता है, जिससे सफेद कागज़ी धारियाँ बन जाती ।\nकथन II: सरल अनुक्रम पुनरावृत्ति (SSR) के संदर्भ में, SSR (माइक्रोसैटेलाइट) सह-प्रभावी, PCR-आधारित और उच्च बहुरूपी मार्कर हैं, जबकि RAPD, AFLP व ISSR प्रभावी मार्कर हैं।।",
+      "source_type": "PDF",
+      "qe": "When treating pulse or oilseed seeds with fungicide, insecticide, and Rhizobium biofertilizer before sowing, the scientifically mandated FIR sequence is:",
+      "qh": "बुवाई से पूर्व दलहन या तिलहन बीज को कवकनाशी, कीटनाशक और राइजोबियम से उपचारित करने का वैज्ञानिक FIR क्रम क्या है?",
       "oe": [
-        "Statement I is incorrect, Statement II is correct",
-        "Both Statement I and Statement II are correct",
-        "Statement I is correct, Statement II is incorrect",
-        "Both Statement I and Statement II are incorrect"
+        "Fertilizer, Insecticide, Rhizobium",
+        "Fungicide, Insecticide, Rhizobium",
+        "Fungicide, Inoculant, Rodenticide",
+        "Fumigant, Insecticide, Rhizobium"
       ],
       "oh": [
-        "कथन I गलत है, कथन II सही है",
-        "कथन I और कथन II दोनों सही हैं",
-        "कथन I सही है, कथन II गलत है",
-        "कथन I और कथन II दोनों गलत हैं"
+        "उर्वरक, कीटनाशक, राइजोबियम",
+        "कवकनाशी, कीटनाशक, राइजोबियम",
+        "कवकनाशी, कल्चर, कृंतकनाशी",
+        "धूम्रक, कीटनाशक, राइजोबियम"
       ],
       "a": 1,
-      "ee": "Both statements are verified: Cnaphalocrocis medinalis & Simple Sequence Repeats.",
-      "eh": "दोनों कथन सत्य हैं: नेफैलोक्रेसिस मेडिनैलिस और सरल अनुक्रम पुनरावृत्ति (SSR)।"
+      "ee": "FIR stands for Fungicide first, Insecticide second, and Rhizobium last (at least 24 hours later or just before sowing) to minimize chemical toxicity to live bacteria.",
+      "eh": "FIR का अर्थ पहले कवकनाशी (F), फिर कीटनाशक (I) और अंत में राइजोबियम (R) है ताकि जीवित जीवाणुओं पर रासायनिक विषैलापन कम रहे।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N55_N56",
-      "qe": "Match List-I with List-II:\nList-I: A. Foreground and background DNA selection | B. e-NAM (Electronic National Agriculture M | C. Preventing lodging and conserving moistu | D. Polyethylene glycol (PEG)\nList-II: I. Launched in April 2016 and implemented by SFAC, e-NAM netw | II. PEG (Polyethylene glycol, MW 1500–6000) combined with high | III. Foreground selection tracks the target R-gene (xa13/Xa21), | IV. Trench planting anchors deep root systems resisting lodgin",
-      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. फोरग्राउंड और बैकग्राउंड DNA चयन द्वारा | B. ई-नाम (e-NAM राष्ट्रीय कृषि बाजार) | C. गिरने से बचाव व नमी संरक्षण से | D. पॉलीइथाइलीन ग्लाइकॉल (PEG)\nसूची-II: I. अप्रैल 2016 में प्रारंभ और SFAC द्वारा संचालित ई-नाम (e-NA | II. पॉलीइथाइलीन ग्लाइकॉल (PEG) उच्च Ca2+ के साथ प्रोटोप्लास्ट  | III. MABC में फोरग्राउंड चयन लक्ष्य जीन को और बैकग्राउंड चयन आव | IV. ट्रेंच बुवाई से जड़ें गहरी जमने पर गन्ना गिरता नहीं और पलव",
+      "source_type": "Subject_Test",
+      "qe": "In a dihybrid cross (AaBb × AaBb) exhibiting complementary gene action (as in sweet pea flower colour, Bateson & Punnett), the F2 phenotypic ratio is:",
+      "qh": "मीठी मटर के पुष्प रंग (बेटसन व पनेट) जैसी पूरक जीन क्रिया (Complementary gene action) वाले द्विसंकर क्रॉस (AaBb × AaBb) में F2 लक्षणप्ररूप अनुपात क्या होता है?",
       "oe": [
-        "A-I, B-II, C-III, D-IV",
-        "A-IV, B-III, C-II, D-I",
-        "A-II, B-IV, C-I, D-III",
-        "A-III, B-I, C-IV, D-II"
+        "12 : 3 : 1",
+        "9 : 3 : 4",
+        "9 : 7",
+        "15 : 1"
       ],
       "oh": [
-        "A-I, B-II, C-III, D-IV",
-        "A-IV, B-III, C-II, D-I",
-        "A-II, B-IV, C-I, D-III",
-        "A-III, B-I, C-IV, D-II"
+        "12 : 3 : 1",
+        "9 : 3 : 4",
+        "9 : 7",
+        "15 : 1"
       ],
-      "a": 3,
-      "ee": "Correct match: A-III (Foreground and background DNA selection), B-I (e-NAM (Electronic National Agriculture Market)), C-IV (Preventing lodging and conserving moisture), D-II (Polyethylene glycol (PEG)).",
-      "eh": "सही मिलान: A-III (फोरग्राउंड और बैकग्राउंड DNA चयन द्वारा), B-I (ई-नाम (e-NAM राष्ट्रीय कृषि बाजार)), C-IV (गिरने से बचाव व नमी संरक्षण से), D-II (पॉलीइथाइलीन ग्लाइकॉल (PEG))।"
+      "a": 2,
+      "ee": "Complementary genes = 9:7; Supplementary/Recessive epistasis = 9:3:4; Dominant epistasis = 12:3:1; Duplicate dominant genes = 15:1.",
+      "eh": "पूरक जीन अनुपात 9:7, अप्रभावी एपिस्टैसिस 9:3:4, प्रभावी एपिस्टैसिस 12:3:1 और डुप्लीकेट जीन 15:1 होता है।"
     },
     {
       "s": "A",
