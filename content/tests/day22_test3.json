@@ -157,23 +157,23 @@
     {
       "s": "A",
       "source_type": "Combined_N35_N36",
-      "qe": "Regarding Minimal head loss and self-cleaning & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "न्यूनतम शीर्ष हानि और स्वतः सफाई एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Atrazine, widely used as a pre-emergence herbicide in maize and sorghum, inhibits photosynthesis by blocking electron transport at:",
+      "qh": "मक्का व ज्वार में प्रयुक्त पूर्व-उद्भव शाकनाशी एट्राजीन किस स्थल पर इलेक्ट्रॉन परिवहन को रोककर प्रकाश संश्लेषण बाधित करता है?",
       "oe": [
-        "Striga asiatica — Striga (witchweed, partial root parasite) requires host-derived strigolactones to",
-        "Atrazine — Striga (witchweed, partial root parasite) requires host-derived strigolactones to",
-        "Minimal head loss and self-cleaning — Parshall flumes operate with very small head loss (suitable for flat grades) and h",
-        "Iron and aluminium oxides — Intense laterization leaches silica and basic cations (Ca, Mg, K), leaving behind"
+        "Ferredoxin site of PS-I",
+        "RuBisCO active site",
+        "QB binding site of PS-II",
+        "ATP synthase F0 channel"
       ],
       "oh": [
-        "स्ट्राइगा एशियाटिका — स्ट्राइगा (आंशिक जड़ परजीवी) पोषी जड़ों के स्ट्राइगोलैक्टोन से अंकुरित होता है; कप",
-        "एट्राज़ीन — स्ट्राइगा (आंशिक जड़ परजीवी) पोषी जड़ों के स्ट्राइगोलैक्टोन से अंकुरित होता है; कप",
-        "न्यूनतम शीर्ष हानि और स्वतः सफाई — पार्शल फ्लूम में शीर्ष हानि (Head loss) बहुत कम होती है और तेज वेग के कारण गाद नही",
-        "लोहा एवं एल्यूमिनियम ऑक्साइड — लैटेराइजेशन में सिलिका व क्षार निक्षालित हो जाते हैं तथा मृदा लोहा व एल्यूमिनियम ऑ"
+        "PS-I के फेरेडॉक्सिन स्थल पर",
+        "RuBisCO सक्रिय स्थल पर",
+        "PS-II के QB बंधन स्थल पर",
+        "ATP सिंथेज F0 चैनल पर"
       ],
-      "a": 1,
-      "ee": "'Atrazine' is mismatched; its correct fact is: Atrazine (0.5–1.0 kg a.i./ha PE) blocks electron flow at the QB binding site of PS-II; maize and sorghum .",
-      "eh": "'एट्राज़ीन' गलत सुमेलित है; सही तथ्य: एट्राज़ीन (ट्राइएज़ीन समूह) PS-II में इलेक्ट्रॉन प्रवाह अवरुद्ध करता है; मक्का व ज्वार इसे चयापचय द्वारा ।"
+      "a": 2,
+      "ee": "Atrazine binds the D1 protein QB site of Photosystem II, halting electron flow; maize tolerates it via rapid GST-mediated detoxification.",
+      "eh": "एट्राजीन PS-II के D1 प्रोटीन के QB स्थल से जुड़कर इलेक्ट्रॉन प्रवाह रोकता है; मक्का इसे GST एंजाइम द्वारा निष्क्रिय कर सहन कर लेता है।"
     },
     {
       "s": "A",
@@ -283,23 +283,23 @@
     {
       "s": "A",
       "source_type": "Combined_N43_N44",
-      "qe": "Regarding Darjeeling hills & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "दार्जिलिंग पहाड़ियां एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "If the Coefficient of Coincidence (CoC) between two chromosome intervals is 0.65, what is the Interference value and its meaning?",
+      "qh": "यदि दो गुणसूत्र अंतरालों के बीच सहसंयोग गुणांक (CoC) 0.65 है, तो व्यतिकरण (Interference) का मान व अर्थ क्या होगा?",
       "oe": [
-        "SCB – DCCB – PACS — Short/medium-term cooperative credit is 3-tier: State Cooperative Bank (SCB) -> Di",
-        "0.35, one crossover suppresses another — Short/medium-term cooperative credit is 3-tier: State Cooperative Bank (SCB) -> Di",
-        "Darjeeling hills — Potato wart (Synchytrium endobioticum, Chytridiomycota) is quarantined to Darjeeli",
-        "Each 1 kg N adds 18.5 kg/ha yield — The regression slope b = dY/dX represents the expected change in dependent variabl"
+        "0.35; one crossover suppresses another",
+        "0.00; complete linkage is present",
+        "1.65; negative interference dominates",
+        "0.65; crossovers occur independently"
       ],
       "oh": [
-        "SCB – DCCB – PACS — अल्प/मध्यकालीन सहकारी ऋण त्रि-स्तरीय (SCB – DCCB – PACS) है, जबकि दीर्घकालीन ऋण द्",
-        "0.35, एक विनिमय दूसरे को दबाता है — अल्प/मध्यकालीन सहकारी ऋण त्रि-स्तरीय (SCB – DCCB – PACS) है, जबकि दीर्घकालीन ऋण द्",
-        "दार्जिलिंग पहाड़ियां — आलू वार्ट रोग दार्जिलिंग पहाड़ियों तक और सुनहरा सिस्ट सूत्रकृमि नीलगिरि पहाड़ियों ",
-        "प्रति 1 किग्रा N से 18.5 किग्रा/हे. उपज वृ — समाश्रयण गुणांक b (ढाल) स्वतंत्र चर X में प्रति इकाई वृद्धि पर आश्रित चर Y में होन"
+        "0.35; एक क्रॉसिंग ओवर दूसरे को दबाता है",
+        "0.00; पूर्ण सहलग्नता उपस्थित है",
+        "1.65; ऋणात्मक व्यतिकरण प्रभावी है",
+        "0.65; क्रॉसिंग ओवर स्वतंत्र होते हैं"
       ],
-      "a": 1,
-      "ee": "'0.35, one crossover suppresses another' is mismatched; its correct fact is: Interference I = 1 − C = 1 − 0.65 = 0.35 (positive interference: a crossover in one region reduces the ch.",
-      "eh": "'0.35, एक विनिमय दूसरे को दबाता है' गलत सुमेलित है; सही तथ्य: व्यतिकरण I = 1 − C = 1 − 0.65 = 0.35 (धनात्मक व्यतिकरण: एक क्रॉसओवर पास में दूसरे क्रॉसओवर की संभावना 35%।"
+      "a": 0,
+      "ee": "Interference I = 1 − CoC = 1 − 0.65 = 0.35. A positive value means 35% of expected double crossovers are suppressed.",
+      "eh": "व्यतिकरण I = 1 − CoC = 1 − 0.65 = 0.35 (धनात्मक), अर्थात अपेक्षित द्वैत क्रॉसिंग ओवर में से 35% रुक जाते हैं।"
     },
     {
       "s": "A",
@@ -325,23 +325,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Regarding Shorten internodes and prevent lodgi & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "पर्व छोटा कर फसल गिरना रोकना एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "What is the standard commercial vegetative propagation method for true-to-type multiplication of date palm (Phoenix dactylifera)?",
+      "qh": "खजूर (फीनिक्स डैक्टाइलिफेरा) के मातृ-समान व्यावसायिक वानस्पतिक प्रवर्धन की मानक विधि कौन-सी है?",
       "oe": [
-        "Shorten internodes and prevent lodging — CCC (Cycocel) is an anti-gibberellin growth retardant that reduces internode lengt",
-        "Kaolinite — Kaolinite (1:1 non-expanding) dominates weathered Red and Laterite soils; Vermicul",
-        "Offshoot separation — Sriniketan (1921) by Rabindranath Tagore & L. Elmhirst; Gurgaon (1920) by F.L. Bra",
-        "Sriniketan Project — Sriniketan (1921) by Rabindranath Tagore & L. Elmhirst; Gurgaon (1920) by F.L. Bra"
+        "Offshoot separation",
+        "T-budding",
+        "Softwood cutting",
+        "Air layering"
       ],
       "oh": [
-        "पर्व छोटा कर फसल गिरना रोकना — CCC (साइकोसेल) जिबरेलिन-रोधी रसायन है जो पर्व की लंबाई घटाकर गेहूँ व कपास में फसल",
-        "काओलिनाइट — काओलिनाइट 1:1 न फैलने वाला खनिज है जिसमें हाइड्रोजन बंध होते हैं और यह लाल व लैटेर",
-        "ऑफशूट पृथक्करण — श्रीनिकेतन (1921) रवींद्रनाथ टैगोर, गुड़गांव एफ.एल. ब्रेन, मार्थंडम स्पेंसर हैच और",
-        "श्रीनिकेतन परियोजना — श्रीनिकेतन (1921) रवींद्रनाथ टैगोर, गुड़गांव एफ.एल. ब्रेन, मार्थंडम स्पेंसर हैच और"
+        "ऑफशूट (सकर्स) पृथक्करण",
+        "T-कलिकायन",
+        "कोमल काष्ठ कलम",
+        "गूटी (एयर लेयरिंग)"
       ],
-      "a": 2,
-      "ee": "'Offshoot separation' is mismatched; its correct fact is: Date palm is dioecious and heterozygous; commercial female cultivars (Barhee, Medjool, Khadrawy) are prop.",
-      "eh": "'ऑफशूट पृथक्करण' गलत सुमेलित है; सही तथ्य: खजूर एकलिंगाश्रयी है; अतः व्यावसायिक मादा बागान हेतु आधार से निकलने वाले ऑफशूट (या ऊतक संवर्धन) का प्रयोग।"
+      "a": 0,
+      "ee": "Because date palm is dioecious and heterozygous, commercial female cultivars (Barhee, Medjool) are propagated true-to-type via offshoots (suckers) or tissue culture.",
+      "eh": "खजूर एकलिंगाश्रयी व विषमयुग्मज होने से इसकी व्यावसायिक मादा किस्मों का प्रवर्धन ऑफशूट पृथक्करण या ऊतक संवर्धन द्वारा किया जाता है।"
     },
     {
       "s": "A",

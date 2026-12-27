@@ -94,23 +94,23 @@
     {
       "s": "A",
       "source_type": "Combined_N35_N36",
-      "qe": "Regarding Minimal head loss and self-cleaning & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "न्यूनतम शीर्ष हानि और स्वतः सफाई एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Atrazine, widely used as a pre-emergence herbicide in maize and sorghum, inhibits photosynthesis by blocking electron transport at:",
+      "qh": "मक्का व ज्वार में प्रयुक्त पूर्व-उद्भव शाकनाशी एट्राजीन किस स्थल पर इलेक्ट्रॉन परिवहन को रोककर प्रकाश संश्लेषण बाधित करता है?",
       "oe": [
-        "Striga asiatica — Striga (witchweed, partial root parasite) requires host-derived strigolactones to ",
-        "Atrazine — Striga (witchweed, partial root parasite) requires host-derived strigolactones to ",
-        "Minimal head loss and self-cleaning — Parshall flumes operate with very small head loss (suitable for flat grades) and h",
-        "Iron and aluminium oxides — Intense laterization leaches silica and basic cations (Ca, Mg, K), leaving behind "
+        "Ferredoxin site of PS-I",
+        "RuBisCO active site",
+        "QB binding site of PS-II",
+        "ATP synthase F0 channel"
       ],
       "oh": [
-        "स्ट्राइगा एशियाटिका — स्ट्राइगा (आंशिक जड़ परजीवी) पोषी जड़ों के स्ट्राइगोलैक्टोन से अंकुरित होता है; कप",
-        "एट्राज़ीन — स्ट्राइगा (आंशिक जड़ परजीवी) पोषी जड़ों के स्ट्राइगोलैक्टोन से अंकुरित होता है; कप",
-        "न्यूनतम शीर्ष हानि और स्वतः सफाई — पार्शल फ्लूम में शीर्ष हानि (Head loss) बहुत कम होती है और तेज वेग के कारण गाद नही",
-        "लोहा एवं एल्यूमिनियम ऑक्साइड — लैटेराइजेशन में सिलिका व क्षार निक्षालित हो जाते हैं तथा मृदा लोहा व एल्यूमिनियम ऑ"
+        "PS-I के फेरेडॉक्सिन स्थल पर",
+        "RuBisCO सक्रिय स्थल पर",
+        "PS-II के QB बंधन स्थल पर",
+        "ATP सिंथेज F0 चैनल पर"
       ],
-      "a": 1,
-      "ee": "'Atrazine' is mismatched; its correct fact is: Atrazine (0.5–1.0 kg a.i./ha PE) blocks electron flow at the QB binding site of PS-II; maize and sorghum .",
-      "eh": "'एट्राज़ीन' गलत सुमेलित है; सही तथ्य: एट्राज़ीन (ट्राइएज़ीन समूह) PS-II में इलेक्ट्रॉन प्रवाह अवरुद्ध करता है; मक्का व ज्वार इसे चयापचय द्वारा ।"
+      "a": 2,
+      "ee": "Atrazine binds the D1 protein QB site of Photosystem II, halting electron flow; maize tolerates it via rapid GST-mediated detoxification.",
+      "eh": "एट्राजीन PS-II के D1 प्रोटीन के QB स्थल से जुड़कर इलेक्ट्रॉन प्रवाह रोकता है; मक्का इसे GST एंजाइम द्वारा निष्क्रिय कर सहन कर लेता है।"
     },
     {
       "s": "A",
@@ -199,23 +199,23 @@
     {
       "s": "A",
       "source_type": "Combined_N35_N36",
-      "qe": "Regarding Thinning excess plants and suppressi & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "अतिरिक्त पौधे विरल करना व खरपतवार दब एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In Eastern India's three-season rice calendar, which growing season corresponds to the winter (Kharif) rice crop sown June–July and harvested Nov–Dec?",
+      "qh": "पूर्वी भारत के तीन-मौसम धान कैलेंडर में जून–जुलाई में बोई व नवंबर–दिसंबर में काटी जाने वाली मुख्य शीतकालीन (खरीफ) धान की फसल को क्या कहते हैं?",
       "oe": [
-        "November to May — Round dance signals food <50–100 m (no direction); Waggle dance signals food >100 ",
-        "More than 100 metres away — Round dance signals food <50–100 m (no direction); Waggle dance signals food >100 ",
-        "Thinning excess plants and suppressing wee — Beushening (Odisha/Chhattisgarh/Jharkhand) incorporates germinated weeds as green ",
-        "Cuticulin and wax layers — Moulting fluid (chitinase + protease) digests only the old endocuticle; the outer "
+        "Boro",
+        "Aman",
+        "Gora",
+        "Aus"
       ],
       "oh": [
-        "नवंबर से मई — राउंड नृत्य पास के (<50–100 मी) भोजन हेतु तथा वैगल नृत्य >100 मी दूर स्थित भोजन की",
-        "100 मीटर से अधिक दूर — राउंड नृत्य पास के (<50–100 मी) भोजन हेतु तथा वैगल नृत्य >100 मी दूर स्थित भोजन की",
-        "अतिरिक्त पौधे विरल करना व खरपतवार दबाना — ब्यूशेनिंग (ओडिशा/छत्तीसगढ़) में खड़े जल में हल्की जुताई से खरपतवार दबकर हरी खाद ब",
-        "क्यूटिकुलिन और मोम परतें — निर्मोचन द्रव केवल पुरानी एंडोक्यूटिकल को पचाता है; एपिक्यूटिकल में काइटिन नहीं हो"
+        "बोरो (Boro)",
+        "अमन (Aman)",
+        "गोरा (Gora)",
+        "औस (Aus)"
       ],
-      "a": 0,
-      "ee": "'November to May' is mismatched; its correct fact is: Eastern India's three rice seasons: Aus (autumn, May–Sept), Aman (winter/Kharif, June–Dec), and Boro (sum.",
-      "eh": "'नवंबर से मई' गलत सुमेलित है; सही तथ्य: बोरो धान नवंबर–दिसंबर में बोकर अप्रैल–मई में काटा जाता है; अधिक सूर्यप्रकाश के कारण इसकी उत्पादकता सर्वाध।"
+      "a": 1,
+      "ee": "Eastern India rice seasons: Aus (autumn, May–Sept), Aman (winter/main Kharif, June–Dec), and Boro (summer/spring irrigated, Nov–May).",
+      "eh": "पूर्वी भारत में धान के मौसम: औस (शरद, मई–सितंबर), अमन (मुख्य खरीफ, जून–दिसंबर) और बोरो (ग्रीष्म/सिंचित, नवंबर–मई)।"
     },
     {
       "s": "A",
@@ -304,23 +304,23 @@
     {
       "s": "A",
       "source_type": "Combined_N35_N36",
-      "qe": "Regarding Adoption of high-yielding seed techn & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "उच्च उपज वाली नई बीज तकनीक का अंगीकर एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "According to Justus von Liebig's Law of the Minimum (barrel analogy), crop growth is controlled by the essential nutrient that is:",
+      "qh": "जस्टस वॉन लिबिग के न्यूनतमता नियम (बैरल सिद्धांत) के अनुसार, फसल की वृद्धि किस आवश्यक पोषक तत्व द्वारा नियंत्रित होती है?",
       "oe": [
-        "Adoption of high-yielding seed technology — Cost-reducing technological breakthroughs (HYV seeds, precision irrigation) shift ",
-        "Priming — Priming expels trapped air from the centrifugal pump casing/suction pipe so the ro",
-        "Present in the relatively lowest supply — Conventional zero-till drills choke in heavy loose combine-harvested paddy straw; ",
-        "Drills wheat directly into heavy loose pad — Conventional zero-till drills choke in heavy loose combine-harvested paddy straw; "
+        "Absorbed solely through leaf stomata",
+        "Present in the highest total amount",
+        "Present in the relatively lowest supply",
+        "Applied most recently as top-dressing"
       ],
       "oh": [
-        "उच्च उपज वाली नई बीज तकनीक का अंगीकरण — उच्च उपज तकनीक अपनाने से प्रति इकाई लागत घटती है जिससे संपूर्ण पूर्ति वक्र दाईं ओर",
-        "प्राइमिंग — प्राइमिंग द्वारा केसिंग व सक्शन पाइप से हवा बाहर निकाली जाती है ताकि इम्पेलर निर्व",
-        "सापेक्ष रूप से न्यूनतम मात्रा में उपलब्ध ह — पारंपरिक ज़ीरो-टिल ड्रिल भारी पराली में फँस जाती है, जबकि हैप्पी सीडर पराली हटाकर ",
-        "भारी ढीली धान की पराली में सीधे गेहूँ बोना — पारंपरिक ज़ीरो-टिल ड्रिल भारी पराली में फँस जाती है, जबकि हैप्पी सीडर पराली हटाकर "
+        "केवल पर्ण रंध्रों से अवशोषित",
+        "सर्वाधिक कुल मात्रा में उपलब्ध",
+        "सापेक्ष रूप से सबसे कम मात्रा में उपलब्ध",
+        "टॉप-ड्रेसिंग में सबसे हाल में दिया गया"
       ],
       "a": 2,
-      "ee": "'Present in the relatively lowest supply' is mismatched; its correct fact is: Justus von Liebig's barrel analogy shows that even if all other nutrients are abundant, yield cannot rise.",
-      "eh": "'सापेक्ष रूप से न्यूनतम मात्रा में उपलब्ध हो' गलत सुमेलित है; सही तथ्य: लिबिग के नियम के अनुसार अन्य सभी पोषक तत्व प्रचुर होने पर भी उपज उसी तत्व द्वारा सीमित होती है जो आवश्यकत।"
+      "ee": "Liebig's Law states that even if all other nutrients are abundant, yield is limited by the single essential nutrient present in the lowest relative supply.",
+      "eh": "लिबिग के नियम के अनुसार अन्य सभी तत्व प्रचुर होने पर भी उपज उस एक पोषक तत्व से सीमित होती है जो सापेक्ष रूप से सबसे कम उपलब्ध हो।"
     },
     {
       "s": "A",
@@ -409,23 +409,23 @@
     {
       "s": "A",
       "source_type": "Combined_N35_N36",
-      "qe": "Regarding Guttation & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "बिंदुस्राव एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In the STCR (Soil Test Crop Response) targeted-yield equation, fertilizer requirement is computed using three parameters: nutrient requirement per quintal grain, soil efficiency, and:",
+      "qh": "मृदा परीक्षण फसल अनुक्रिया (STCR) लक्षित उपज समीकरण में उर्वरक आवश्यकता की गणना किन तीन घटकों से की जाती है?",
       "oe": [
-        "Guttation — Guttation (discovered by Bergerstein) occurs through hydathodes driven by positive",
-        "Single guide RNA — Single guide RNA (sgRNA) hybridizes with the complementary 20-bp target DNA adjace",
-        "Crop nutrient need, soil & fertilizer effi — Doubling the chromosome complement of haploid microspores yields 100% homozygous t",
-        "Complete homozygosity in one generation — Doubling the chromosome complement of haploid microspores yields 100% homozygous t"
+        "Average air temperature",
+        "Seed rate efficiency",
+        "Subsoil clay percentage",
+        "Fertilizer nutrient efficiency"
       ],
       "oh": [
-        "बिंदुस्राव — बिंदुस्राव (Guttation) उच्च मूल दाब व कम वाष्पोत्सर्जन के समय जलरंध्रों (Hydathode",
-        "सिंगल गाइड RNA — सिंगल गाइड RNA (sgRNA) PAM अनुक्रम के समीप लक्षित DNA से जुड़कर Cas9 एंजाइम को सटी",
-        "फसल मांग, मृदा व उर्वरक दक्षता — अगुणित परागकोष से गुणसूत्र द्विगुणन द्वारा एक ही पीढ़ी में 100% समयुग्मजी शुद्ध वं",
-        "एक ही पीढ़ी में पूर्ण समयुग्मजता प्राप्ति — अगुणित परागकोष से गुणसूत्र द्विगुणन द्वारा एक ही पीढ़ी में 100% समयुग्मजी शुद्ध वं"
+        "औसत वायु तापमान",
+        "बीज दर दक्षता",
+        "अधोमृदा मृत्तिका प्रतिशत",
+        "उर्वरक पोषक तत्व दक्षता"
       ],
-      "a": 2,
-      "ee": "'Crop nutrient need, soil & fertilizer efficiency' is mismatched; its correct fact is: STCR targeted yield equation uses Nutrient Requirement (NR, kg/q), Soil Efficiency (%Cs), and Fertilizer .",
-      "eh": "'फसल मांग, मृदा व उर्वरक दक्षता' गलत सुमेलित है; सही तथ्य: STCR समीकरण में प्रति क्विंटल पोषक आवश्यकता (NR), मृदा योगदान (%Cs) और उर्वरक दक्षता (%Cf) को मिलाकर लक्ष।"
+      "a": 3,
+      "ee": "Ramamoorthy's STCR equation uses (1) Nutrient Requirement (NR), (2) Contribution from Soil (CS), and (3) Contribution from Fertilizer (CF) to prescribe targeted-yield doses.",
+      "eh": "राममूर्ति का STCR समीकरण (1) पोषक तत्व आवश्यकता (NR), (2) मृदा से योगदान (CS) तथा (3) उर्वरक से योगदान (CF) पर आधारित है।"
     },
     {
       "s": "A",

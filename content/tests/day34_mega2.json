@@ -52,23 +52,23 @@
     {
       "s": "A",
       "source_type": "Combined_N21_N22",
-      "qe": "Regarding Unsuitable for irrigation & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "सिंचाई हेतु अनुपयुक्त एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which pair of approximate albedo (solar reflectivity) values correctly represents fresh snow versus a dark ploughed bare soil or dense water surface?",
+      "qh": "ताजी बर्फ बनाम गहरे जल/जुती हुई काली मृदा के एल्बीडो (सौर परावर्तन) का सही युग्म कौन-सा है?",
       "oe": [
-        "200% — Gross Cropped Area = 2.0 + 1.5 + 0.5 = 4.0 ha; Net Cultivated Area = 2.0 ha; Cropp",
-        "75–90% and 5–10% — Embryo rescue excises the immature hybrid embryo before endosperm degeneration and",
-        "Unsuitable for irrigation — RSC classification (Eaton): <1.25 meq/L = Safe; 1.25–2.5 meq/L = Marginal; >2.5 me",
-        "Embryo rescue — Embryo rescue excises the immature hybrid embryo before endosperm degeneration and"
+        "20–25% and 80–90%",
+        "5–10% and 50–60%",
+        "45–55% and 40–50%",
+        "75–90% and 5–10%"
       ],
       "oh": [
-        "200% — सकल बोया क्षेत्र = 2.0 + 1.5 + 0.5 = 4.0 हे; शुद्ध क्षेत्र = 2.0 हे; सस्य सघनता = ",
-        "75–90% और 5–10% — भ्रूण बचाव (Embryo rescue) में अविकसित संकर भ्रूण को निकालकर कृत्रिम पोषक माध्यम प",
-        "सिंचाई हेतु अनुपयुक्त — ईटन वर्गीकरण के अनुसार RSC <1.25 सुरक्षित, 1.25–2.5 सीमांत तथा >2.5 meq/L सिंचाई ह",
-        "भ्रूण बचाव तकनीक — भ्रूण बचाव (Embryo rescue) में अविकसित संकर भ्रूण को निकालकर कृत्रिम पोषक माध्यम प"
+        "20–25% और 80–90%",
+        "5–10% और 50–60%",
+        "45–55% और 40–50%",
+        "75–90% और 5–10%"
       ],
-      "a": 1,
-      "ee": "'75–90% and 5–10%' is mismatched; its correct fact is: Fresh snow reflects 75–90% of solar radiation (highest albedo), green crops reflect 20–25%, desert sand 3.",
-      "eh": "'75–90% और 5–10%' गलत सुमेलित है; सही तथ्य: ताजी बर्फ का एल्बिडो सर्वाधिक (75–90%) और नम काली मिट्टी का न्यूनतम (5–10%) होता है।।"
+      "a": 3,
+      "ee": "Fresh snow has the highest natural albedo (~75–90%), green crop canopies reflect ~20–25%, and deep water/wet dark soil reflect only ~5–10%.",
+      "eh": "ताजी बर्फ का एल्बीडो सर्वाधिक (~75–90%), हरी फसल का ~20–25% तथा गहरे जल/गीली काली मिट्टी का केवल ~5–10% होता है।"
     },
     {
       "s": "A",
@@ -157,23 +157,23 @@
     {
       "s": "A",
       "source_type": "Combined_N21_N22",
-      "qe": "Regarding Oriental fruit fly & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "ओरिएंटल फल मक्खी एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Why must gynoecious parthenocarpic cucumber hybrids grown in protected polyhouses be strictly isolated from pollinating insects?",
+      "qh": "संरक्षित पॉलीहाउस में उगाई जाने वाली स्त्रीलिंगी अनिषेकफलित (Gynoecious parthenocarpic) खीरा संकर किस्मों को परागणकारी कीटों से क्यों बचाना चाहिए?",
       "oe": [
-        "Pollination causes bitter deformed fruits — Placing Urea Supergranules (USG) or using ammoniacal fertilizers in the anaerobic ",
-        "Durum wheat × Rye — Hexaploid Triticale (AABBRR) = Tetraploid durum wheat (T. durum, AABB) × Diploid r",
-        "Urea supergranules — Placing Urea Supergranules (USG) or using ammoniacal fertilizers in the anaerobic ",
-        "Oriental fruit fly — Methyl eugenol is a parapheromone lure used in Male Annihilation Technique (MAT) a"
+        "Pollination prevents vine germination",
+        "Parthenocarpy requires zero sunlight",
+        "Pollination causes bitter deformed fruits",
+        "Insects eat all female flowers overnight"
       ],
       "oh": [
-        "परागण से कड़वे व टेढ़े फल बनते हैं — यूरिया सुपरग्रेन्यूल्स (USG) को अपचयित क्षेत्र में रखने से नाइट्रीकरण व विनाइट्रीक",
-        "ड्यूरम गेहूँ × राई — षट्गुणित ट्रिटिकेल = चतुर्गुणित ड्यूरम गेहूँ (AABB) × द्विगुणित राई (RR) का एम्फीड",
-        "यूरिया सुपरग्रेन्यूल्स — यूरिया सुपरग्रेन्यूल्स (USG) को अपचयित क्षेत्र में रखने से नाइट्रीकरण व विनाइट्रीक",
-        "ओरिएंटल फल मक्खी — मिथाइल यूजीनॉल ओरिएंटल फल मक्खी (Bactrocera dorsalis) के नरों को आकर्षित करता है, "
+        "परागण से बेल का अंकुरण रुक जाता है",
+        "अनिषेकफलन को बिल्कुल धूप नहीं चाहिए",
+        "परागण से फल कड़वे व विकृत हो जाते हैं",
+        "कीट रात भर में सभी मादा फूल खा जाते हैं"
       ],
-      "a": 0,
-      "ee": "'Pollination causes bitter deformed fruits' is mismatched; its correct fact is: Gynoecious parthenocarpic greenhouse cucumbers set seedless fruits without pollination; if pollinated by .",
-      "eh": "'परागण से कड़वे व टेढ़े फल बनते हैं' गलत सुमेलित है; सही तथ्य: पार्थेनोकार्पिक खीरे बिना परागण के सीधे बीज-रहित फल देते हैं; परागण होने पर बीज बनते हैं जिससे फल टेढ़े व।"
+      "a": 2,
+      "ee": "In parthenocarpic greenhouse cucumbers, unwanted pollination triggers seed formation causing swollen, bitter, crooked fruits of poor market value.",
+      "eh": "अनिषेकफलित खीरे में अवांछित परागण से बीज बन जाते हैं जिससे फल टेढ़े, विकृत और कड़वे होकर बाजार मूल्य खो देते हैं।"
     },
     {
       "s": "A",
@@ -472,23 +472,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Regarding Strongly acidic soils (pH < 5.5) & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "अत्यधिक अम्लीय मृदाओं (pH < 5.5) में एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which omega-3 polyunsaturated fatty acid constitutes about 50–55% of linseed (flaxseed) oil?",
+      "qh": "अलसी (लिनसीड) के तेल में लगभग 50–55% मात्रा में कौन-सा ओमेगा-3 बहुअसंतृप्त वसा अम्ल पाया जाता है?",
       "oe": [
-        "Clipping seedling leaf tips — Yellow stem borer females lay buff-colored hair-covered egg masses near leaf tips;",
-        "Alpha-linolenic acid — Capsaicin is synthesized and stored in glands on the placenta and internal cross-w",
-        "Placenta and dissepiments — Capsaicin is synthesized and stored in glands on the placenta and internal cross-w",
-        "Strongly acidic soils (pH < 5.5) — Acidic soil H+ ions dissolve tricalcium phosphate in finely ground rock phosphate "
+        "Erucic acid",
+        "Lauric acid",
+        "Oleic acid",
+        "Alpha-linolenic acid"
       ],
       "oh": [
-        "पौध की पत्तियों के सिरे काटना — पीला तना छेदक पत्तियों के सिरों पर अंडे देता है; रोपाई से पहले पौध के ऊपरी सिरे का",
-        "अल्फा-लिनोलेनिक अम्ल — कैप्सेसिन फल के प्लेसेंटा व आंतरिक पट पर सर्वाधिक होता है (बीज में नहीं); मिर्च का",
-        "प्लेसेंटा और आंतरिक पट (Septa) — कैप्सेसिन फल के प्लेसेंटा व आंतरिक पट पर सर्वाधिक होता है (बीज में नहीं); मिर्च का",
-        "अत्यधिक अम्लीय मृदाओं (pH < 5.5) में — अम्लीय मृदाओं (pH < 5.5) के H+ आयन बारीक पिसे रॉक फॉस्फेट को धीरे-धीरे घोलकर उपलब्"
+        "इरूसिक अम्ल",
+        "लॉरिक अम्ल",
+        "ओलिक अम्ल",
+        "अल्फा-लिनोलेनिक अम्ल"
       ],
-      "a": 1,
-      "ee": "'Alpha-linolenic acid' is mismatched; its correct fact is: Linseed oil contains ~50–55% alpha-linolenic acid (18:3, omega-3); Oleic acid is 18:1 (olive/groundnut); .",
-      "eh": "'अल्फा-लिनोलेनिक अम्ल' गलत सुमेलित है; सही तथ्य: अलसी के तेल में 50–55% अल्फा-लिनोलेनिक अम्ल (18:3, ओमेगा-3) होता है; ओलिक (18:1) व लिनोलिक (18:2) अम्ल है।"
+      "a": 3,
+      "ee": "Linseed oil is rich in alpha-linolenic acid (18:3, omega-3; ~50–55%), which gives it rapid drying properties for paints and varnishes.",
+      "eh": "अलसी के तेल में अल्फा-लिनोलेनिक अम्ल (18:3, ओमेगा-3; ~50–55%) प्रचुर होता है, जिसके कारण यह पेंट और वार्निश के लिए शुष्कन तेल है।"
     },
     {
       "s": "A",
@@ -556,23 +556,23 @@
     {
       "s": "A",
       "source_type": "Combined_N07_N08",
-      "qe": "Regarding Banana, mango, and papaya & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "केला, आम और पपीता एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Who is regarded as the pioneer of modern zero-tillage (no-till) research in the United States during the 1950s–60s?",
+      "qh": "1950–60 के दशक में संयुक्त राज्य अमेरिका में आधुनिक शून्य भूपरिष्करण (Zero tillage) अनुसंधान का अग्रणी किसे माना जाता है?",
       "oe": [
-        "Jasmonic acid and ethylene pathway — Unlike SA-dependent SAR, ISR induced by root-colonizing PGPR relies on Jasmonic Ac",
-        "Proline — Proline (along with glycine betaine and mannitol) acts as an osmoprotectant, stabi",
-        "Glubler B. Triplett — Proline (along with glycine betaine and mannitol) acts as an osmoprotectant, stabi",
-        "Banana, mango, and papaya — Banana, mango, papaya, apple, and sapota are climacteric fruits that ripen after h"
+        "Justus von Liebig",
+        "G.B. Triplett",
+        "Jethro Tull",
+        "M.S. Swaminathan"
       ],
       "oh": [
-        "जैस्मोनिक अम्ल व एथिलीन मार्ग — SAR के विपरीत, लाभकारी राइजोबैक्टीरिया द्वारा प्रेरित ISR जैस्मोनिक अम्ल (JA) और ए",
-        "प्रोलीन — प्रोलीन (और ग्लाइसीन बीटेन) अजैविक तनाव में परासरणी संतुलन, झिल्ली स्थायित्व और RO",
-        "ग्लबलर बी. ट्रिपलेट — प्रोलीन (और ग्लाइसीन बीटेन) अजैविक तनाव में परासरणी संतुलन, झिल्ली स्थायित्व और RO",
-        "केला, आम और पपीता — केला, आम और पपीता क्लाइमेक्टेरिक फल हैं जो तुड़ाई के बाद भी पकते हैं; नींबू, अंगूर"
+        "जस्टस वॉन लिबिग",
+        "जी.बी. ट्रिपलेट",
+        "जेथ्रो टुल",
+        "एम.एस. स्वामीनाथन"
       ],
-      "a": 2,
-      "ee": "'Glubler B. Triplett' is mismatched; its correct fact is: Glubler B. Triplett (along with D.M. Van Doren) pioneered modern zero-tillage research; Edward Faulkner a.",
-      "eh": "'ग्लबलर बी. ट्रिपलेट' गलत सुमेलित है; सही तथ्य: ग्लबलर बी. ट्रिपलेट को आधुनिक शून्य जुताई का जनक माना जाता है, जबकि एडवर्ड फॉल्कनर ने 'प्लोमैन्स फॉली' लि।"
+      "a": 1,
+      "ee": "Glubler B. Triplett (with D.M. Van Doren) pioneered modern no-till crop production research in Ohio, USA.",
+      "eh": "जी.बी. ट्रिपलेट (डी.एम. वैन डोरेन सहित) को आधुनिक शून्य भूपरिष्करण अनुसंधान का प्रणेता माना जाता है।"
     },
     {
       "s": "A",
@@ -787,23 +787,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Regarding 200% & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "200% एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Over 95% of total water absorbed by actively transpiring crop plants enters the roots via which mechanism?",
+      "qh": "सक्रिय वाष्पोत्सर्जन करने वाले फसल पौधों में कुल जल अवशोषण का 95% से अधिक भाग किस तंत्र द्वारा होता है?",
       "oe": [
-        "Passive transpirational pull — Strobilurins bind the Qo site of cytochrome bc1 complex (Complex III) in mitochond",
-        "Well-decomposed humus — Humus has the highest CEC (150–300 cmol(p+)/kg), followed by vermiculite (100–150)",
-        "Mitochondrial electron transport — Strobilurins bind the Qo site of cytochrome bc1 complex (Complex III) in mitochond",
-        "200% — Gross Cropped Area = 2.0 + 1.5 + 0.5 = 4.0 ha; Net Cultivated Area = 2.0 ha; Cropp"
+        "Nocturnal stomatal absorption",
+        "Active ATP-driven pumping",
+        "Direct cuticle condensation",
+        "Passive transpirational pull"
       ],
       "oh": [
-        "निष्क्रिय वाष्पोत्सर्जन खिंचाव — स्ट्रोबिलुरिन माइटोकॉन्ड्रियल श्वसन के साइटोक्रोम bc1 कॉम्प्लेक्स के Qo स्थल से जु",
-        "पूर्णतः अपघटित ह्यूमस — ह्यूमस की CEC सर्वाधिक (150–300 cmol(p+)/kg) होती है, इसके बाद वर्मिक्युलाइट (100–",
-        "माइटोकॉन्ड्रियल इलेक्ट्रॉन परिवहन — स्ट्रोबिलुरिन माइटोकॉन्ड्रियल श्वसन के साइटोक्रोम bc1 कॉम्प्लेक्स के Qo स्थल से जु",
-        "200% — सकल बोया क्षेत्र = 2.0 + 1.5 + 0.5 = 4.0 हे; शुद्ध क्षेत्र = 2.0 हे; सस्य सघनता = "
+        "रात्रिकालीन रंध्रीय अवशोषण",
+        "सक्रिय ATP-चालित पंपिंग",
+        "प्रत्यक्ष क्यूटिकल संघनन",
+        "निष्क्रिय वाष्पोत्सर्जन खिंचाव"
       ],
-      "a": 0,
-      "ee": "'Passive transpirational pull' is mismatched; its correct fact is: Passive absorption (>95–98%) is driven by negative tension generated in leaves by transpiration and requi.",
-      "eh": "'निष्क्रिय वाष्पोत्सर्जन खिंचाव' गलत सुमेलित है; सही तथ्य: निष्क्रिय अवशोषण (>95%) पत्तियों में वाष्पोत्सर्जन से उत्पन्न ऋणात्मक तनाव द्वारा होता है; सक्रिय अवशोषण ।"
+      "a": 3,
+      "ee": "Passive absorption driven by negative xylem tension (cohesion–tension transpirational pull) accounts for >95–98% of water uptake in terrestrial plants.",
+      "eh": "वाष्पोत्सर्जन से उत्पन्न ऋणात्मक जाइलम तनाव (संसंजन-तनाव सिद्धांत) द्वारा निष्क्रिय जल अवशोषण कुल अवशोषण का >95% होता है।"
     },
     {
       "s": "A",
@@ -892,23 +892,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Regarding 1.5% maximum biuret & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "अधिकतम 1.5% बाइयूरेट एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which agricultural extension teaching method popularized by Seaman A. Knapp specifically teaches farmers 'how to do' a new skill through learning by doing?",
+      "qh": "सीमैन ए. नैप द्वारा लोकप्रिय की गई कौन-सी प्रसार शिक्षण विधि किसानों को 'करके सीखने' के माध्यम से कौशल 'कैसे करें' सिखाती है?",
       "oe": [
-        "1.5% maximum biuret — Biuret (NH2-CO-NH-CO-NH2, formed by heating urea >132°C) is phytotoxic; FCO caps b",
-        "Method demonstration — Paraquat (bipyridylium cation) binds tightly to negatively charged soil clay collo",
-        "Paraquat — Paraquat (bipyridylium cation) binds tightly to negatively charged soil clay collo",
-        "Well-decomposed humus — Humus has the highest CEC (150–300 cmol(p+)/kg), followed by vermiculite (100–150)"
+        "Method demonstration",
+        "Result demonstration",
+        "Mass radio broadcast",
+        "Circular letter"
       ],
       "oh": [
-        "अधिकतम 1.5% बाइयूरेट — FCO (1985) के अनुसार मृदा प्रयोग हेतु यूरिया में बाइयूरेट अधिकतम 1.5% तथा पर्ण छिड",
-        "विधि प्रदर्शन — पैराक्वाट धनावेशित होने के कारण मिट्टी के ऋणावेशित क्ले कणों से तुरंत चिपककर निष्क",
-        "पैराक्वाट — पैराक्वाट धनावेशित होने के कारण मिट्टी के ऋणावेशित क्ले कणों से तुरंत चिपककर निष्क",
-        "पूर्णतः अपघटित ह्यूमस — ह्यूमस की CEC सर्वाधिक (150–300 cmol(p+)/kg) होती है, इसके बाद वर्मिक्युलाइट (100–"
+        "विधि प्रदर्शन (Method demonstration)",
+        "परिणाम प्रदर्शन (Result demonstration)",
+        "रेडियो प्रसारण",
+        "परिपत्र"
       ],
-      "a": 1,
-      "ee": "'Method demonstration' is mismatched; its correct fact is: Method demonstration teaches 'how to do' a skill (learning by doing; introduced by Seaman Knapp); Result .",
-      "eh": "'विधि प्रदर्शन' गलत सुमेलित है; सही तथ्य: विधि प्रदर्शन (Method demonstration) किसी कौशल को 'कैसे करें' सिखाता है, जबकि परिणाम प्रदर्शन पूरी फसल अव।"
+      "a": 0,
+      "ee": "Method demonstration teaches 'how to do' a skill in a short session (learning by doing); Result demonstration proves 'why' over a full crop season.",
+      "eh": "विधि प्रदर्शन सिखाता है 'कैसे करें' (कम समय में कौशल), जबकि परिणाम प्रदर्शन पूरे फसल मौसम में सिद्ध करता है 'क्यों करें'।"
     },
     {
       "s": "A",
@@ -997,23 +997,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Regarding Zygogramma bicolorata & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "जाइगोग्रामा बाइकोलोराटा एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In the Murda (leaf curl) complex of chilli, downward leaf curling accompanied by shortened petioles and brittle shiny leaves is caused by:",
+      "qh": "मिर्च के मुरदा रोग संकुल में पत्तियों का नीचे की ओर मुड़ना तथा डंठल छोटा होना किसके प्रकोप का विशिष्ट लक्षण है?",
       "oe": [
-        "Crown Root Initiation (CRI) — Crown Root Initiation (CRI, 20–25 DAS) is the single most critical irrigation stag",
-        "Papaya filler + legume vegetable intercrop — Short-statured, precocious fillers (papaya, phalsa, dwarf banana) and shallow-root",
-        "Downward leaf curling — Crown Root Initiation (CRI, 20–25 DAS) is the single most critical irrigation stag",
-        "Zygogramma bicolorata — Zygogramma bicolorata controls Parthenium; Neochetina spp. control water hyacinth;"
+        "Broad mites (Polyphagotarsonemus)",
+        "Jassids (Amrasca)",
+        "Aphids (Myzus persicae)",
+        "Thrips (Scirtothrips dorsalis)"
       ],
       "oh": [
-        "शीर्ष जड़ बनना (CRI) — शीर्ष जड़ अवस्था (CRI, बुवाई के 20–25 दिन बाद) गेहूँ की सबसे महत्वपूर्ण सिंचाई अवस",
-        "पपीता पूरक + दलहनी सब्जी अंतःफसल — पपीता/फालसा जैसे पूरक और लोबिया/मटर जैसी दलहनी अंतःफसलें नाइट्रोजन स्थिरीकरण व अति",
-        "नीचे की ओर पत्ती मुड़ना — शीर्ष जड़ अवस्था (CRI, बुवाई के 20–25 दिन बाद) गेहूँ की सबसे महत्वपूर्ण सिंचाई अवस",
-        "जाइगोग्रामा बाइकोलोराटा — जाइगोग्रामा बाइकोलोराटा गाजर घास को नियंत्रित करता है; नियोचेटिना जलकुंभी और सिरटो"
+        "पीले माइट्स (पॉलीफैगोटार्सोनीमस)",
+        "जैसिड (अमरास्का)",
+        "माहूँ (मायजस पर्सिकी)",
+        "थ्रिप्स (सिरटोथ्रिप्स)"
       ],
-      "a": 2,
-      "ee": "'Downward leaf curling' is mismatched; its correct fact is: In chilli Murda complex: Thrips -> upward curling (boat-shaped) + elongated petioles; Broad/yellow mite -.",
-      "eh": "'नीचे की ओर पत्ती मुड़ना' गलत सुमेलित है; सही तथ्य: मिर्च में थ्रिप्स से पत्तियाँ ऊपर की ओर मुड़ती हैं, जबकि पीली मकड़ी (माइट) से पत्तियाँ नीचे की ओर मुड़ती ।"
+      "a": 0,
+      "ee": "In chilli Murda complex: Mites cause downward curling + short petioles; Thrips cause upward (boat-shaped) curling + elongated petioles.",
+      "eh": "मिर्च के मुरदा संकुल में माइट्स से पत्ती नीचे मुड़ती है (छोटे डंठल), जबकि थ्रिप्स से पत्ती ऊपर नाव जैसी मुड़ती है।"
     },
     {
       "s": "A",
@@ -1312,23 +1312,23 @@
     {
       "s": "A",
       "source_type": "Combined_N23_N24",
-      "qe": "Regarding Long-term investment credit & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "दीर्घकालीन निवेश ऋण एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which soil colloidal material possesses the highest Cation Exchange Capacity (150–300 cmol(p+)/kg) on a mass basis?",
+      "qh": "द्रव्यमान के आधार पर किस मृदा कोलाइडल पदार्थ की धनायन विनिमय क्षमता (CEC) सर्वाधिक (150–300 cmol(p+)/kg) होती है?",
       "oe": [
-        "Pusa Srijan (Aneuploid-82) — Pusa Srijan (Aneuploid No. 82, a tetrasomic) is the premier dwarfing rootstock for",
-        "Long-term investment credit — Agricultural credit tenure: Short-term (<15–18 months: seeds/fertilizers/KCC); Med",
-        "Well-decomposed humus — Pseudomonas fluorescens suppresses Fusarium, Pythium, and Rhizoctonia via fluoresc",
-        "Pseudomonas fluorescens — Pseudomonas fluorescens suppresses Fusarium, Pythium, and Rhizoctonia via fluoresc"
+        "Iron oxide",
+        "Montmorillonite",
+        "Kaolinite",
+        "Well-decomposed humus"
       ],
       "oh": [
-        "पूसा सृजन (एन्यूप्लॉइड-82) — पूसा सृजन (एन्यूप्लॉइड-82) अमरूद का प्रमुख बौना मूलवृंत है, जबकि पूसा नन्हा पपीते ",
-        "दीर्घकालीन निवेश ऋण — ऋण अवधि: अल्पकालीन (<15–18 माह), मध्यकालीन (15 माह–5 वर्ष: पशु/यंत्र) और दीर्घकाली",
-        "पूर्णतः अपघटित ह्यूमस — स्यूडोमोनास फ्लोरोसेंस सिडेरोफोर (आयरन अवरोधन), 2,4-DAPG व प्रेरित प्रणालीगत प्रति",
-        "स्यूडोमोनास फ्लोरोसेंस — स्यूडोमोनास फ्लोरोसेंस सिडेरोफोर (आयरन अवरोधन), 2,4-DAPG व प्रेरित प्रणालीगत प्रति"
+        "लौह ऑक्साइड",
+        "मॉन्टमोरिलोनाइट",
+        "काओलिनाइट",
+        "सुविघटित ह्यूमस"
       ],
-      "a": 2,
-      "ee": "'Well-decomposed humus' is mismatched; its correct fact is: Humus has the highest CEC (150–300 cmol(p+)/kg), followed by vermiculite (100–150), montmorillonite (80–1.",
-      "eh": "'पूर्णतः अपघटित ह्यूमस' गलत सुमेलित है; सही तथ्य: ह्यूमस की CEC सर्वाधिक (150–300 cmol(p+)/kg) होती है, इसके बाद वर्मिक्युलाइट (100–150), मॉन्टमोरिलोनाइट (।"
+      "a": 3,
+      "ee": "Typical CEC order (cmol(p+)/kg): Humus (150–300) > Vermiculite (100–150) > Montmorillonite (80–120) > Illite (15–40) > Kaolinite (3–15).",
+      "eh": "CEC क्रम: ह्यूमस (150–300) > वर्मीक्यूलाइट (100–150) > मॉन्टमोरिलोनाइट (80–120) > इलाइट (15–40) > काओलिनाइट (3–15)।"
     },
     {
       "s": "A",
@@ -1732,23 +1732,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Regarding Metsulfuron-methyl & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "मेटसल्फ्यूरॉन-मेथिल एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which grape rootstock (Vitis champinii) is widely recommended in India for conferring strong tolerance to salinity, drought, and nematodes?",
+      "qh": "भारत में अंगूर की लवणता, सूखा एवं सूत्रकृमि के प्रति उत्कृष्ट सहिष्णुता हेतु कौन-सा मूलवृंत (Vitis champinii) अनुशंसित है?",
       "oe": [
-        "Dogridge — LER = (30/40) + (10/20) = 0.75 + 0.50 = 1.25, indicating a 25% land-use efficiency",
-        "Metsulfuron-methyl — Metsulfuron-methyl (Algrip, 4 g a.i./ha) targets broadleaf weeds in wheat; Clodina",
-        "Agro-ecosystem analysis — Farmer Field Schools (FFS, originated in Indonesia 1989) empower farmers to observ",
-        "1.25 — LER = (30/40) + (10/20) = 0.75 + 0.50 = 1.25, indicating a 25% land-use efficiency"
+        "Riparia Gloire",
+        "M9",
+        "St. George",
+        "Dogridge"
       ],
       "oh": [
-        "डॉगरिज — LER = (30/40) + (10/20) = 0.75 + 0.50 = 1.25, जो एकल फसल पर 25% भूमि बचत दर्शाता ह",
-        "मेटसल्फ्यूरॉन-मेथिल — मेटसल्फ्यूरॉन-मेथिल (4 ग्राम/हे.) चौड़ी पत्ती खरपतवारों के लिए तथा क्लोडिनोफॉप व प",
-        "कृषि-पारिस्थितिकी विश्लेषण (AESA) — फार्मर फील्ड स्कूल (FFS) में किसान साप्ताहिक कृषि-पारिस्थितिकी तंत्र विश्लेषण (AES",
-        "1.25 — LER = (30/40) + (10/20) = 0.75 + 0.50 = 1.25, जो एकल फसल पर 25% भूमि बचत दर्शाता ह"
+        "रिपारिया ग्लॉयर",
+        "M9",
+        "सेंट जॉर्ज",
+        "डॉगरिज (Dogridge)"
       ],
-      "a": 0,
-      "ee": "'Dogridge' is mismatched; its correct fact is: Dogridge (Vitis champinii) and 110R/Salt Creek impart strong salt, drought, and nematode tolerance in gra.",
-      "eh": "'डॉगरिज' गलत सुमेलित है; सही तथ्य: डॉगरिज (Vitis champinii) अंगूर का प्रमुख लवण, सूखा व सूत्रकृमि-सहिष्णु मूलवृंत है; कुरुक्कन आम का बहुभ्रू।"
+      "a": 3,
+      "ee": "Dogridge (Vitis champinii) imparts strong salt, drought, and root-knot nematode tolerance to commercial seedless table grape cultivars in India.",
+      "eh": "डॉगरिज मूलवृंत (Vitis champinii) भारतीय अंगूर किस्मों को लवणता, सूखा और जड़-गाँठ सूत्रकृमि के प्रति उच्च सहिष्णुता प्रदान करता है।"
     },
     {
       "s": "A",
@@ -1942,23 +1942,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Regarding Prominent yellow halo around brown s & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "भूरे धब्बों के चारों ओर स्पष्ट पीला  एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Physiological damage occurring in tropical crops (banana, mango, papaya) at temperatures ABOVE freezing (typically 0–13°C) is called:",
+      "qh": "उष्णकटिबंधीय फलों (केला, आम, पपीता) में हिमांक से ऊपर (सामान्यतः 0–13°C) तापमान पर होने वाली कार्यिकीय क्षति क्या कहलाती है?",
       "oe": [
-        "Chilling injury — Iodine Number = grams of I2 absorbed per 100 g oil—higher iodine value indicates m",
-        "Degree of unsaturation (double bonds) — Iodine Number = grams of I2 absorbed per 100 g oil—higher iodine value indicates m",
-        "Beauveria bassiana — Beauveria bassiana produces white powdery conidia on cadavers (white muscardine); ",
-        "Prominent yellow halo around brown spots — Early leaf spot appears 2–3 weeks after sowing with sub-circular reddish-brown spo"
+        "Heat stroke",
+        "Sunscald",
+        "Chilling injury",
+        "Freezing injury"
       ],
       "oh": [
-        "द्रुतशीतन क्षति — आयोडीन संख्या (प्रति 100 ग्राम तेल द्वारा अवशोषित आयोडीन) तेल में द्वि-बंधों (असंत",
-        "असंतृप्ति की मात्रा (द्वि-बंध संख्या) — आयोडीन संख्या (प्रति 100 ग्राम तेल द्वारा अवशोषित आयोडीन) तेल में द्वि-बंधों (असंत",
-        "ब्यूवेरिया बैसियाना — ब्यूवेरिया बैसियाना सफेद मस्कार्डाइन और मेटाराइज़ियम एनिसोप्ली हरा मस्कार्डाइन रोग",
-        "भूरे धब्बों के चारों ओर स्पष्ट पीला घेरा — अगेती टिक्का में भूरे धब्बों के चारों ओर स्पष्ट पीला घेरा होता है, जबकि पछेती टिक्"
+        "ऊष्मा आघात",
+        "सनस्कैल्ड",
+        "चिलिंग क्षति (Chilling injury)",
+        "हिमीकरण क्षति"
       ],
-      "a": 0,
-      "ee": "'Chilling injury' is mismatched; its correct fact is: Chilling injury occurs ABOVE freezing point (typically 0–13°C) in tropical/subtropical crops (banana <13°.",
-      "eh": "'द्रुतशीतन क्षति' गलत सुमेलित है; सही तथ्य: द्रुतशीतन क्षति (Chilling injury) हिमांक से ऊपर (0–13°C) उष्णकटिबंधीय फलों में कोशिका झिल्ली क्षति के कार।"
+      "a": 2,
+      "ee": "Chilling injury occurs above 0°C (no ice formation) due to membrane lipid phase transition, causing pitting, skin browning, and failure to ripen.",
+      "eh": "चिलिंग क्षति 0°C से ऊपर (बिना बर्फ बने) झिल्ली वसा के जमने से होती है जिससे छिलके पर धब्बे व असमान पकना देखा जाता है।"
     },
     {
       "s": "A",

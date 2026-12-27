@@ -199,23 +199,23 @@
     {
       "s": "A",
       "source_type": "Combined_N39_N40",
-      "qe": "Regarding 50% shade net & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "50% शेड नेट एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In genetic linkage mapping, positive chromosomal interference (Coefficient of Coincidence < 1) indicates that one crossover event:",
+      "qh": "आनुवंशिक सहलग्नता मानचित्रण में धनात्मक व्यतिकरण (CoC < 1) यह दर्शाता है कि एक क्रॉसिंग ओवर घटना:",
       "oe": [
-        "Scirpophaga excerptalis — Sugarcane top borer (Scirpophaga excerptalis) tunnels through the midrib into the ",
-        "Increases nearby crossovers — Sugarcane top borer (Scirpophaga excerptalis) tunnels through the midrib into the ",
-        "50% shade net — 50% shade net (green or white/black) is the general-purpose standard for vegetable",
-        "18.0 percent — Sodic soil — ESP = (Exch. Na⁺ / CEC) × 100 = (4.5 / 25) × 100 = 18.0%. Since ESP > 15%, the soi"
+        "Creates reciprocal translocations",
+        "Increases nearby crossovers",
+        "Stops mitosis in interphase",
+        "Suppresses adjacent crossovers"
       ],
       "oh": [
-        "सिर्पोफैगा एक्सर्पटैलिस — गन्ना चोटी छेदक (Scirpophaga excerptalis) मध्यशिरा से बढ़वार बिंदु को नष्ट कर शॉट ",
-        "निकटवर्ती क्रॉसओवर बढ़ता है — गन्ना चोटी छेदक (Scirpophaga excerptalis) मध्यशिरा से बढ़वार बिंदु को नष्ट कर शॉट ",
-        "50% शेड नेट — 50% शेड नेट सब्जियों, नर्सरी व कठोरीकरण हेतु सर्वाधिक प्रयुक्त है; एंथूरियम/ऑर्किड",
-        "18.0 प्रतिशत — सोडिक मृदा — ESP = (विनिमयशील Na⁺ / CEC) × 100 = (4.5 / 25) × 100 = 18.0%। ESP > 15% होने के का"
+        "पारस्परिक स्थानांतरण बनाती है",
+        "समीपवर्ती क्रॉसिंग ओवर बढ़ाती है",
+        "इंटरफेज में समसूत्री विभाजन रोकती है",
+        "समीपवर्ती क्रॉसिंग ओवर को दबाती है"
       ],
-      "a": 1,
-      "ee": "'Increases nearby crossovers' is mismatched; its correct fact is: Positive interference (CoC < 1) suppresses adjacent crossovers (most eukaryotes); negative interference (.",
-      "eh": "'निकटवर्ती क्रॉसओवर बढ़ता है' गलत सुमेलित है; सही तथ्य: ऋणात्मक हस्तक्षेप (CoC > 1) में एक क्रॉसओवर दूसरे निकटवर्ती क्रॉसओवर की संभावना बढ़ाता है।।"
+      "a": 3,
+      "ee": "Interference (I = 1 − CoC). When CoC < 1, I is positive, meaning one chiasma inhibits the occurrence of a second crossover nearby.",
+      "eh": "व्यतिकरण (I = 1 − CoC); जब CoC < 1 हो तो I धनात्मक होता है, अर्थात एक क्रॉसिंग ओवर अपने समीप दूसरे क्रॉसिंग ओवर को रोकता है।"
     },
     {
       "s": "A",
@@ -409,23 +409,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Regarding Apis dorsata & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "एपिस डोरसाटा एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which pair of chemoautotrophic soil bacteria carries out the two sequential oxidation steps of nitrification (NH4+ → NO2− → NO3−)?",
+      "qh": "मृदा में नाइट्रीकरण के दो क्रमिक ऑक्सीकरण चरण (NH4+ → NO2− → NO3−) किस रसायनस्वपोषी जीवाणु युग्म द्वारा किए जाते हैं?",
       "oe": [
-        "Base saturation percentage — Base Saturation Percentage (BSP) rises directly with soil pH; acidic Ultisols/Oxis",
-        "Apis dorsata — Apis dorsata (Rock bee / Giant honeybee) builds a single open vertical comb on tal",
-        "Nitrosomonas followed by Nitrobacter — Glyphosate inhibits 5-enolpyruvylshikimate-3-phosphate synthase (EPSPS) in the shi",
-        "EPSPS enzyme — Glyphosate inhibits 5-enolpyruvylshikimate-3-phosphate synthase (EPSPS) in the shi"
+        "Nitrosomonas followed by Nitrobacter",
+        "Clostridium followed by Azospirillum",
+        "Rhizobium followed by Azotobacter",
+        "Pseudomonas followed by Bacillus"
       ],
       "oh": [
-        "क्षार संतृप्ति प्रतिशतता — क्षार संतृप्ति प्रतिशतता (BSP) मृदा pH के साथ सीधे बढ़ती है; अम्लीय मृदाओं में BSP",
-        "एपिस डोरसाटा — एपिस डोरसाटा (रॉक बी / सारंग मक्खी) खुले में एक बड़ा छत्ता बनाती है और ~35–40 किग्",
-        "नाइट्रोसोमोनास के बाद नाइट्रोबैक्टर — ग्लाइफोसेट शिकिमेट पथ में EPSPS एंजाइम को अवरुद्ध कर एरोमैटिक अमीनो अम्लों के संश्",
-        "EPSPS एंजाइम — ग्लाइफोसेट शिकिमेट पथ में EPSPS एंजाइम को अवरुद्ध कर एरोमैटिक अमीनो अम्लों के संश्"
+        "नाइट्रोसोमोनास के बाद नाइट्रोबैक्टर",
+        "क्लॉस्ट्रिडियम के बाद एजोस्पाइरिलम",
+        "राइजोबियम के बाद एजोटोबैक्टर",
+        "स्यूडोमोनास के बाद बैसिलस"
       ],
-      "a": 2,
-      "ee": "'Nitrosomonas followed by Nitrobacter' is mismatched; its correct fact is: Nitrosomonas (and Nitrosospira) oxidize NH4+ to NO2−; Nitrobacter (and Nitrospira) oxidize NO2− to NO3− u.",
-      "eh": "'नाइट्रोसोमोनास के बाद नाइट्रोबैक्टर' गलत सुमेलित है; सही तथ्य: नाइट्रोसोमोनास अमोनियम को नाइट्राइट में और नाइट्रोबैक्टर नाइट्राइट को नाइट्रेट में ऑक्सीकृत करता है।।"
+      "a": 0,
+      "ee": "Nitrosomonas (and Nitrosospira) oxidize ammonium (NH4+) to nitrite (NO2−); Nitrobacter then oxidizes nitrite to nitrate (NO3−).",
+      "eh": "नाइट्रोसोमोनास अमोनियम (NH4+) को नाइट्राइट (NO2−) में और नाइट्रोबैक्टर नाइट्राइट को नाइट्रेट (NO3−) में ऑक्सीकृत करता है।"
     },
     {
       "s": "A",

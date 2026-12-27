@@ -52,23 +52,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Regarding Golden Acre & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "गोल्डन एकर एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "When lipids (fats/oils) serve as the primary respiratory substrate in germinating seeds, the Respiratory Quotient (RQ) is approximately:",
+      "qh": "अंकुरित होते बीजों में जब वसा/तेल मुख्य श्वसन क्रियाधार होते हैं, तो श्वसन गुणांक (RQ) लगभग कितना होता है?",
       "oe": [
-        "Water activity (aw) below 0.65 — Drying cereal grains to 12-14% moisture lowers equilibrium relative humidity / wat",
-        "Approximately 0.7 — RIDF (Rural Infrastructure Development Fund, established 1995–96 with NABARD) mobi",
-        "Rural Infrastructure Development Fund — RIDF (Rural Infrastructure Development Fund, established 1995–96 with NABARD) mobi",
-        "Golden Acre — Golden Acre and Pride of India are premier early round-headed cabbages; Pusa Drumh"
+        "1.0",
+        "1.2",
+        "2.0",
+        "0.7"
       ],
       "oh": [
-        "जल सक्रियता (aw) 0.65 से नीचे लाकर — अनाज को 12-14% नमी तक सुखाने से जल सक्रियता (aw) 0.65 से नीचे आ जाती है, जिससे भंड",
-        "लगभग 0.7 — RIDF (1995–96, नाबार्ड द्वारा प्रबंधित) में वाणिज्यिक बैंकों के PSL लक्ष्य की कमी",
-        "ग्रामीण बुनियादी ढांचा विकास कोष — RIDF (1995–96, नाबार्ड द्वारा प्रबंधित) में वाणिज्यिक बैंकों के PSL लक्ष्य की कमी",
-        "गोल्डन एकर — गोल्डन एकर व प्राइड ऑफ इंडिया अगेती गोल किस्में हैं, जबकि पूसा ड्रमहेड पछेती चपटे"
+        "1.0",
+        "1.2",
+        "2.0",
+        "0.7"
       ],
-      "a": 1,
-      "ee": "'Approximately 0.7' is mismatched; its correct fact is: RQ values: Carbohydrates = 1.0; Fats/oils = ~0.7; Proteins = ~0.8–0.9; Organic acids (malic/oxalic) = >1..",
-      "eh": "'लगभग 0.7' गलत सुमेलित है; सही तथ्य: श्वसन गुणांक (RQ): कार्बोहाइड्रेट = 1.0, वसा/तिलहन = ~0.7, प्रोटीन = ~0.8–0.9 तथा कार्बनिक अम्ल = >1.0 हो।"
+      "a": 3,
+      "ee": "Fats contain less oxygen per carbon atom than carbohydrates, so complete oxidation consumes more O2 than CO2 released, giving RQ ≈ 0.7.",
+      "eh": "वसा में कार्बोहाइड्रेट की तुलना में कम ऑक्सीजन होती है, अतः पूर्ण ऑक्सीकरण में CO2 से अधिक O2 लगती है और RQ लगभग 0.7 रहता है।"
     },
     {
       "s": "A",
@@ -199,23 +199,23 @@
     {
       "s": "A",
       "source_type": "Combined_N45_N46",
-      "qe": "Regarding Breaking soil capillary continuity t & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "सतह तक केशिका निरंतरता तोड़कर एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Spinosyns (such as spinosad and spinetoram), derived from Saccharopolyspora spinosa, act on which insect nervous system target?",
+      "qh": "सैकेरोपॉलीस्पोरा स्पाइनोसा से प्राप्त स्पाइनोसिन्स (स्पाइनोसैड/स्पाइनेटोरम) कीट तंत्रिका तंत्र के किस लक्ष्य पर कार्य करते हैं?",
       "oe": [
-        "High humidity and excess nitrogen — False smut (Lakshmi disease) is an emerging flowering-stage disease favoured by hi",
-        "Ustilaginoidea virens (False smut) — False smut (Ustilaginoidea virens) transforms individual spikelets into spore ball",
-        "Spinosyns — False smut (Lakshmi disease) is an emerging flowering-stage disease favoured by hi",
-        "Breaking soil capillary continuity to surf — Creating a loose 2-5 cm dry soil layer disrupts capillary pores reaching the evapo"
+        "Ryanodine calcium channel",
+        "Acetylcholinesterase enzyme",
+        "Nicotinic acetylcholine receptor",
+        "Juvenile hormone receptor"
       ],
       "oh": [
-        "उच्च आर्द्रता और अधिक नाइट्रोजन — धान का आभासी कंडुआ बाली निकलते समय उच्च आर्द्रता, वर्षा और अत्यधिक नाइट्रोजन उर्वर",
-        "Ustilaginoidea virens (आभासी कंड) — आभासी कंड (Ustilaginoidea virens) धान के दानों को मखमली बीजाणु गोलों में बदल देता",
-        "स्पिनोसिन्स — धान का आभासी कंडुआ बाली निकलते समय उच्च आर्द्रता, वर्षा और अत्यधिक नाइट्रोजन उर्वर",
-        "सतह तक केशिका निरंतरता तोड़कर — ऊपरी 2-5 सेमी मिट्टी भुरभुरी करने से केशिका नलियाँ टूट जाती हैं और दरारें बंद हो ज"
+        "रायानोडाइन कैल्शियम चैनल",
+        "एसिटिलकोलीनेस्टरेज एंजाइम",
+        "निकोटिनिक एसिटिलकोलीन ग्राही",
+        "जुवेनाइल हार्मोन ग्राही"
       ],
       "a": 2,
-      "ee": "'Spinosyns' is mismatched; its correct fact is: Spinosyns (spinosad, spinetoram) are bio-fermentation insecticides allosterically activating nAChR and GA.",
-      "eh": "'स्पिनोसिन्स' गलत सुमेलित है; सही तथ्य: स्पिनोसिन्स (स्पिनोसैड, स्पिनेटोराम) जैव-किण्वन कीटनाशी हैं जो थ्रिप्स व इल्लियों पर प्रभावी और पर्यावरण ।"
+      "ee": "Spinosyns are bio-fermentation insecticides that allosterically activate nicotinic acetylcholine receptors (IRAC Group 5), causing hyperexcitation and paralysis.",
+      "eh": "स्पाइनोसिन्स जैव-किण्वन कीटनाशक हैं जो निकोटिनिक एसिटिलकोलीन ग्राही (IRAC ग्रुप 5) को सक्रिय कर कीट में अतिउत्तेजना व पक्षाघात उत्पन्न करते हैं।"
     },
     {
       "s": "A",
@@ -346,23 +346,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Regarding Barley and sugar beet & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "जौ और चुकंदर एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Among soil humic fractions, which one possesses the lowest molecular weight, highest oxygen content, and highest Cation Exchange Capacity (CEC)?",
+      "qh": "मृदा ह्यूमिक अंशों में सबसे कम आणविक भार, सर्वाधिक ऑक्सीजन मात्रा तथा उच्चतम धनायन विनिमय क्षमता (CEC) किसकी होती है?",
       "oe": [
-        "Barley and sugar beet — Barley (Hordeum vulgare), sugar beet, cotton, and date palm are highly salt-tolera",
-        "Slowest (minimal) factor — Blackman's Law of Limiting Factors states that the rate of a multi-factor process ",
-        "Fulvic acid fraction — Ginning % = (Weight of Lint / Weight of Seed Cotton) × 100; Seed Index = weight of",
-        "Lint separated from seed-cotton (Kapas) — Ginning % = (Weight of Lint / Weight of Seed Cotton) × 100; Seed Index = weight of"
+        "Humin",
+        "Humic acid",
+        "Fulvic acid",
+        "Cellulose"
       ],
       "oh": [
-        "जौ और चुकंदर — जौ, चुकंदर, कपास और खजूर अत्यधिक लवण-सहिष्णु हैं, जबकि चना, मूँग, मटर, प्याज व स्ट",
-        "सबसे धीमे (न्यूनतम) कारक द्वारा — ब्लैकमैन के नियम के अनुसार, बहु-कारक प्रक्रिया की दर सदैव उस कारक से नियंत्रित होत",
-        "फल्विक अम्ल अंश — ओटाई प्रतिशत = (रुई का भार / बीज-युक्त कपास का भार) × 100।",
-        "बिनौला-युक्त कपास से प्राप्त रुई (लिंट) — ओटाई प्रतिशत = (रुई का भार / बीज-युक्त कपास का भार) × 100।"
+        "ह्यूमिन",
+        "ह्यूमिक अम्ल",
+        "फल्विक अम्ल",
+        "सेलूलोज"
       ],
       "a": 2,
-      "ee": "'Fulvic acid fraction' is mismatched; its correct fact is: Fulvic acid is yellow-brown, lowest in molecular weight, highest in CEC/oxygen groups, and soluble in bot.",
-      "eh": "'फल्विक अम्ल अंश' गलत सुमेलित है; सही तथ्य: फल्विक अम्ल क्षार व अम्ल दोनों में घुलनशील होता है और इसका अणुभार सबसे कम होता है; ह्यूमिक अम्ल अम्ल में ।"
+      "ee": "Fulvic acid is the smallest, most oxidized, most acid-rich humic fraction with the highest CEC per unit mass and solubility across all pH levels.",
+      "eh": "फल्विक अम्ल सबसे कम अणुभार व सर्वाधिक ऑक्सीजन युक्त ह्यूमिक अंश है, जिसकी CEC प्रति इकाई भार सबसे अधिक होती है।"
     },
     {
       "s": "A",
@@ -556,23 +556,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Regarding Square of particle radius & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "कण की त्रिज्या के वर्ग के एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Why do vegetable oils rich in unsaturated fatty acids (linoleic, linolenic) remain liquid at room temperature compared to saturated fats?",
+      "qh": "असंतृप्त वसा अम्लों (लिनोलिक, लिनोलेनिक) से भरपूर वनस्पति तेल संतृप्त वसा की तुलना में कमरे के तापमान पर द्रव क्यों रहते हैं?",
       "oe": [
-        "Square of particle radius — Stokes' Law: v = [2 g r² (ρp − ρw)] / (9 η); settling velocity is proportional to ",
-        "Soil convective heat — Convective heat radiating from bare soil inactivates ripening amylase enzymes in A",
-        "68% TSS and 45% fruit pulp — FPO/FSSAI standards: Jam = 68% TSS, 45% fruit; Jelly/Marmalade = 65% TSS, 45% frui",
-        "Unsaturated fatty acids (cis bonds) — Convective heat radiating from bare soil inactivates ripening amylase enzymes in A"
+        "Cis double bonds prevent tight packing",
+        "Hydroxyl groups form crystal lattices",
+        "Shorter chains contain ionic charges",
+        "Trans bonds raise melting point sharply"
       ],
       "oh": [
-        "कण की त्रिज्या के वर्ग के — स्टोक्स नियम के अनुसार कण का अवसादन वेग कण की त्रिज्या के वर्ग (r²) के समानुपाती ह",
-        "मृदा संवहनी ऊष्मा — खुली मृदा से निकलने वाली संवहनी ऊष्मा अल्फांसो में एमाइलेज़ एंजाइम निष्क्रिय कर स्",
-        "68% TSS एवं 45% फल गूदा — FPO मानक: जैम = 68% TSS, 45% फल; जेली = 65% TSS, 45% फल; स्क्वैश = 40% TSS, 25% रस",
-        "असंतृप्त वसा अम्लों (सिस द्वि-बंध) से — खुली मृदा से निकलने वाली संवहनी ऊष्मा अल्फांसो में एमाइलेज़ एंजाइम निष्क्रिय कर स्"
+        "सिस (cis) द्विबंध कसाव भरी पैकिंग रोकते हैं",
+        "हाइड्रॉक्सिल समूह क्रिस्टल जाल बनाते हैं",
+        "छोटी श्रृंखलाओं में आयनिक आवेश होते हैं",
+        "ट्रांस बंध गलनांक बहुत बढ़ा देते हैं"
       ],
-      "a": 3,
-      "ee": "'Unsaturated fatty acids (cis bonds)' is mismatched; its correct fact is: Cis double bonds in unsaturated fatty acids (linoleic, linolenic) create kinks preventing tight packing, .",
-      "eh": "'असंतृप्त वसा अम्लों (सिस द्वि-बंध) से' गलत सुमेलित है; सही तथ्य: असंतृप्त वसा अम्लों के सिस द्वि-बंध झिल्ली को जमने से रोकते हैं, जिससे ठंडे तापमान में भी तरलता और शीत-सह।"
+      "a": 0,
+      "ee": "Cis double bonds introduce rigid kinks in fatty acid chains that prevent tight van der Waals packing, thereby lowering the melting point.",
+      "eh": "सिस द्विबंध वसा अम्ल श्रृंखला में मोड़ (kinks) बनाते हैं जिससे अणु कसकर नहीं जुड़ पाते और गलनांक कम रहता है।"
     },
     {
       "s": "A",
@@ -661,23 +661,23 @@
     {
       "s": "A",
       "source_type": "Combined_N13_N14",
-      "qe": "Regarding Blocking downward phloem transport o & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "फ्लोएम द्वारा शर्करा का नीचे संवहन र एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "What is the standard harvest maturity index for gladiolus cut flower spikes intended for distant market transport?",
+      "qh": "दूरस्थ बाजार परिवहन हेतु ग्लेडियोलस के कटे फूलों के स्पाइक की कटाई की मानक परिपक्वता अवस्था क्या है?",
       "oe": [
-        "Lowermost 1–2 florets showing colour — FPO/FSSAI standards: Jam = 68% TSS, 45% fruit; Jelly/Marmalade = 65% TSS, 45% frui",
-        "Cotesia flavipes — Cotesia (Apanteles) flavipes is a larval endoparasitoid of Chilo borers; Epiricani",
-        "Blocking downward phloem transport of suga — Girdling interrupts phloem transport while keeping xylem intact, accumulating carb",
-        "68% TSS and 45% fruit pulp — FPO/FSSAI standards: Jam = 68% TSS, 45% fruit; Jelly/Marmalade = 65% TSS, 45% frui"
+        "Uppermost terminal bud starting to dry",
+        "Lowermost 1–2 florets showing colour",
+        "All florets completely open on spike",
+        "Zero florets showing any petal colour"
       ],
       "oh": [
-        "निचली 1–2 कलियों पर रंग दिखते ही — FPO मानक: जैम = 68% TSS, 45% फल; जेली = 65% TSS, 45% फल; स्क्वैश = 40% TSS, 25% रस",
-        "कोटेसिया फ्लैविपेस — कोटेसिया फ्लैविपेस गन्ना छेदक लार्वा का अंतःपरजीवी है; एपिरिकैनिया पाइरिला का और ए",
-        "फ्लोएम द्वारा शर्करा का नीचे संवहन रोककर — गर्डलिंग जाइलम को सुरक्षित रखते हुए फ्लोएम परिवहन रोकती है, जिससे वलय के ऊपर कार्ब",
-        "68% TSS एवं 45% फल गूदा — FPO मानक: जैम = 68% TSS, 45% फल; जेली = 65% TSS, 45% फल; स्क्वैश = 40% TSS, 25% रस"
+        "ऊपरी शीर्ष कली सूखने लगने पर",
+        "निचली 1–2 कलियों में रंग दिखते ही",
+        "स्पाइक की सभी कलियाँ पूरी खिलने पर",
+        "किसी भी कली में रंग न आने पर"
       ],
-      "a": 0,
-      "ee": "'Lowermost 1–2 florets showing colour' is mismatched; its correct fact is: Harvesting gladiolus spikes when the basal 1–2 florets just show petal colour ('tight-bud/colour-break st.",
-      "eh": "'निचली 1–2 कलियों पर रंग दिखते ही' गलत सुमेलित है; सही तथ्य: जब स्पाइक की निचली 1–2 कलियों पर रंग दिखने लगे, तब कटाई करने से परिवहन क्षति रुकती है और फूलदान में सभी क।"
+      "a": 1,
+      "ee": "Harvesting gladiolus spikes when the basal 1–2 florets show colour minimizes petal bruising in transit and maximizes subsequent opening in the vase.",
+      "eh": "निचली 1–2 कलियों में रंग आते ही कटाई करने से परिवहन में क्षति घटती है और फूलदान में शेष कलियाँ क्रमशः खिलती रहती हैं।"
     },
     {
       "s": "A",
@@ -724,23 +724,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Regarding Helping people help themselves & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "लोगों को स्वयं अपनी मदद करने में सहा एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which official seed quality verification test grows a representative seed sample alongside an authentic check variety to determine genetic purity?",
+      "qh": "आनुवंशिक शुद्धता (Genetic purity) की जाँच हेतु प्रामाणिक मानक किस्म के साथ बीज नमूने को खेत में उगाकर किया जाने वाला परीक्षण क्या कहलाता है?",
       "oe": [
-        "Field grow-out test — Stooling (mound layering) and wedge grafting are widely recommended for clonal gua",
-        "Sodic or alkali soil — Sodic (alkali) soils have ECe < 4 dS/m, ESP > 15%, and pH > 8.5, causing clay disp",
-        "Stooling or mound layering — Stooling (mound layering) and wedge grafting are widely recommended for clonal gua",
-        "Helping people help themselves — Extension education is an out-of-school, voluntary, democratic educational process"
+        "Tetrazolium (TZ) test",
+        "Grow-Out Test (GOT)",
+        "Blotter paper test",
+        "Electrical conductivity test"
       ],
       "oh": [
-        "क्षेत्र ग्रो-आउट परीक्षण — अमरूद के क्लोनल प्रवर्धन हेतु स्टूलिंग (माउंड लेयरिंग) और वेज ग्राफ्टिंग सर्वाधिक",
-        "सोडिक या क्षारीय मृदा — क्षारीय (सोडिक) मृदा में EC < 4 dS/m, ESP > 15% और pH > 8.5 होता है; इसके सुधार हे",
-        "स्टूलिंग या माउंड लेयरिंग — अमरूद के क्लोनल प्रवर्धन हेतु स्टूलिंग (माउंड लेयरिंग) और वेज ग्राफ्टिंग सर्वाधिक",
-        "लोगों को स्वयं अपनी मदद करने में सहायता — विस्तार शिक्षा एक स्वैच्छिक लोकतांत्रिक प्रक्रिया है जिसका मूल दर्शन 'लोगों को स्व"
+        "टेट्राजोलियम (TZ) परीक्षण",
+        "ग्रो-आउट टेस्ट (GOT)",
+        "ब्लॉटर पेपर परीक्षण",
+        "विद्युत चालकता परीक्षण"
       ],
-      "a": 0,
-      "ee": "'Field grow-out test' is mismatched; its correct fact is: The Grow-Out Test (GOT) raises a representative sample of the seed lot alongside an authentic control sam.",
-      "eh": "'क्षेत्र ग्रो-आउट परीक्षण' गलत सुमेलित है; सही तथ्य: ग्रो-आउट टेस्ट (GOT) में बीज लॉट के नमूने को मानक नियंत्रित किस्म के साथ खेत में उगाकर विजातीय पौधों की प।"
+      "a": 1,
+      "ee": "The Grow-Out Test (GOT) raises ~400 plants from the seed lot beside an authentic check to detect off-types and confirm genetic purity (essential for hybrids).",
+      "eh": "ग्रो-आउट टेस्ट (GOT) में प्रामाणिक चेक किस्म के साथ नमूने के पौधे उगाकर ऑफ-टाइप्स की पहचान व आनुवंशिक शुद्धता सत्यापित की जाती है।"
     },
     {
       "s": "A",
@@ -766,23 +766,23 @@
     {
       "s": "A",
       "source_type": "Combined_N13_N14",
-      "qe": "Regarding Alpha-(1->6) glycosidic bond & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "अल्फा-(1→6) ग्लाइकोसिडिक बंध एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Acid sulphate (Kari) coastal soils become extremely acidic upon drainage and aeration primarily due to the oxidation of:",
+      "qh": "तटीय अम्ल सल्फेट (कारी) मृदाएँ जल निकास व वातन के बाद अत्यधिक अम्लीय मुख्यतः किसके ऑक्सीकरण से होती हैं?",
       "oe": [
-        "Hydrogen bonds between base pairs — Complementary bases pair via 2 hydrogen bonds (A=T) and 3 hydrogen bonds (G≡C); ph",
-        "Alpha-(1->6) glycosidic bond — Amylose has linear α-(1→4) chains; Amylopectin has α-(1→4) chains with α-(1→6) bra",
-        "68% TSS and 45% fruit pulp — FPO/FSSAI standards: Jam = 68% TSS, 45% fruit; Jelly/Marmalade = 65% TSS, 45% frui",
-        "Iron pyrite into sulfuric acid — FPO/FSSAI standards: Jam = 68% TSS, 45% fruit; Jelly/Marmalade = 65% TSS, 45% frui"
+        "Dolomite (CaMg(CO3)2)",
+        "Gypsum (CaSO4)",
+        "Iron pyrite (FeS2)",
+        "Calcium carbonate (CaCO3)"
       ],
       "oh": [
-        "क्षार युग्मों के बीच हाइड्रोजन बंध — दोनों DNA रज्जुक पूरक क्षारों के बीच हाइड्रोजन बंधों (A=T में 2, G≡C में 3) से जुड",
-        "अल्फा-(1→6) ग्लाइकोसिडिक बंध — एमाइलोज में रेखीय α-(1→4) बंध जबकि एमाइलोपेक्टिन में मुख्य श्रृंखला α-(1→4) और शाख",
-        "68% TSS एवं 45% फल गूदा — FPO मानक: जैम = 68% TSS, 45% फल; जेली = 65% TSS, 45% फल; स्क्वैश = 40% TSS, 25% रस",
-        "लौह पाइराइट का सल्फ्यूरिक अम्ल में — FPO मानक: जैम = 68% TSS, 45% फल; जेली = 65% TSS, 45% फल; स्क्वैश = 40% TSS, 25% रस"
+        "डोलोमाइट (CaMg(CO3)2)",
+        "जिप्सम (CaSO4)",
+        "आयरन पाइराइट (FeS2)",
+        "कैल्शियम कार्बोनेट (CaCO3)"
       ],
-      "a": 3,
-      "ee": "'Iron pyrite into sulfuric acid' is mismatched; its correct fact is: When waterlogged coastal Kari soils are drained and aerated, reduced iron sulfides/pyrite (FeS2) oxidize .",
-      "eh": "'लौह पाइराइट का सल्फ्यूरिक अम्ल में' गलत सुमेलित है; सही तथ्य: जलमग्न तटीय कारी मृदाओं में जल-निकास से लौह पाइराइट (FeS2) ऑक्सीकृत होकर सल्फ्यूरिक अम्ल (H2SO4) और पीला ।"
+      "a": 2,
+      "ee": "When waterlogged Kari soils are drained and aerated, reduced iron pyrite (FeS2) oxidizes to sulphuric acid (H2SO4) and yellow jarosite, dropping pH below 4.0.",
+      "eh": "जलभराव वाली कारी मृदाओं से जल निकास होने पर आयरन पाइराइट (FeS2) का ऑक्सीकरण सल्फ्यूरिक अम्ल (H2SO4) व पीले जैरोसाइट में हो जाता है, जिससे pH 4.0 से नीचे गिर जाता है।"
     },
     {
       "s": "A",
@@ -1249,23 +1249,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Regarding Banana Bunchy Top Virus & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "केला बंची टॉप विषाणु एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which biochemical reagent is classically used to detect the presence of reducing sugars via formation of a brick-red Cu2O precipitate?",
+      "qh": "ईंट-लाल Cu2O अवक्षेप बनने के माध्यम से अपचायक शर्कराओं (Reducing sugars) की पहचान हेतु कौन-सा अभिकर्मक प्रयुक्त होता है?",
       "oe": [
-        "Banana Bunchy Top Virus — Banana Bunchy Top Virus (BBTV, Nanoviridae, ssDNA) is vectored by Pentalonia nigro",
-        "Benedict's reagent — The Seeds Act was passed on 29 December 1966, Seeds Rules framed in 1968, and the ",
-        "2 October 1969 — The Seeds Act was passed on 29 December 1966, Seeds Rules framed in 1968, and the ",
-        "Calcium pectate — Middle lamella is composed mainly of Calcium and Magnesium pectate; fruit ripening"
+        "Benedict's reagent",
+        "Biuret reagent",
+        "Iodine solution",
+        "Ninhydrin reagent"
       ],
       "oh": [
-        "केला बंची टॉप विषाणु — केला बंची टॉप विषाणु (BBTV) काली माहू पेंटालोनिया नाइग्रोनर्वोसा से फैलता है और पत",
-        "बेनेडिक्ट अभिकर्मक — बीज अधिनियम 29 दिसंबर 1966 को पारित हुआ, बीज नियम 1968 में बने, और यह अधिनियम 2 अक",
-        "2 अक्टूबर 1969 — बीज अधिनियम 29 दिसंबर 1966 को पारित हुआ, बीज नियम 1968 में बने, और यह अधिनियम 2 अक",
-        "कैल्शियम पेक्टेट — मध्य पटलिका मुख्यतः कैल्शियम एवं मैग्नीशियम पेक्टेट की बनी होती है; फल पकने पर यह "
+        "बेनेडिक्ट अभिकर्मक",
+        "बायुरेट अभिकर्मक",
+        "आयोडीन विलयन",
+        "निनहाइड्रिन अभिकर्मक"
       ],
-      "a": 1,
-      "ee": "'Benedict's reagent' is mismatched; its correct fact is: Benedict's/Fehling's test detects reducing sugars; Biuret detects peptide bonds/proteins; Ninhydrin detec.",
-      "eh": "'बेनेडिक्ट अभिकर्मक' गलत सुमेलित है; सही तथ्य: बेनेडिक्ट/फेहलिंग परीक्षण अपचायक शर्करा, बाययूरेट प्रोटीन, निनहाइड्रिन अमीनो अम्ल और सूडान III वसा की पहच।"
+      "a": 0,
+      "ee": "Benedict's/Fehling's reagent detects reducing sugars (Cu2+ → brick-red Cu2O). Biuret detects peptide bonds, ninhydrin detects amino acids, and iodine detects starch.",
+      "eh": "बेनेडिक्ट अभिकर्मक अपचायक शर्करा की जाँच करता है; बायुरेट प्रोटीन/पेप्टाइड बंध, निनहाइड्रिन अमीनो अम्ल व आयोडीन स्टार्च की जाँच करता है।"
     },
     {
       "s": "A",
@@ -1564,23 +1564,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Regarding Japanese mint (Mentha arvensis) & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "जापानी पुदीना एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In gibberellin signal transduction, binding of bioactive GA to the nuclear receptor GID1 triggers degradation of which growth-repressing proteins?",
+      "qh": "जिबरेलिन संकेत संचरण में, सक्रिय GA के नाभिकीय ग्राही GID1 से जुड़ने पर किन वृद्धि-अवरोधक प्रोटीनों का विघटन होता है?",
       "oe": [
-        "Gibberellin-GID1 complex — Helilure attracts Helicoverpa armigera; Spodolure attracts Spodoptera litura; Goss",
-        "Japanese mint (Mentha arvensis) — Mentha arvensis (Japanese mint, e.g., CIM-Kranti, Kosi) makes India the world's la",
-        "Helilure — Helilure attracts Helicoverpa armigera; Spodolure attracts Spodoptera litura; Goss",
-        "Least relative quantity — Liebig's Barrel analogy: Yield is limited by the single most deficient essential n"
+        "JAZ proteins",
+        "AUX/IAA proteins",
+        "DELLA proteins",
+        "NPR1 proteins"
       ],
       "oh": [
-        "जिबरेलिन-GID1 संकुल — हेलील्योर हेलिकोवर्पा आर्मिजेरा हेतु, स्पोडोल्योर स्पोडोप्टेरा लिटुरा हेतु और गॉसि",
-        "जापानी पुदीना — जापानी पुदीना (Mentha arvensis) की खेती से भारत विश्व में प्राकृतिक मेंथॉल का सबसे",
-        "हेलील्योर — हेलील्योर हेलिकोवर्पा आर्मिजेरा हेतु, स्पोडोल्योर स्पोडोप्टेरा लिटुरा हेतु और गॉसि",
-        "सबसे कम सापेक्ष मात्रा — लीबिग के न्यूनतम नियम के अनुसार फसल की उपज उस एक आवश्यक पोषक तत्व द्वारा सीमित होत"
+        "JAZ प्रोटीन",
+        "AUX/IAA प्रोटीन",
+        "DELLA प्रोटीन",
+        "NPR1 प्रोटीन"
       ],
-      "a": 0,
-      "ee": "'Gibberellin-GID1 complex' is mismatched; its correct fact is: Gibberellin binds nuclear receptor GID1, recruiting the SCF^SLY1 ubiquitin ligase to degrade DELLA repres.",
-      "eh": "'जिबरेलिन-GID1 संकुल' गलत सुमेलित है; सही तथ्य: जिबरेलिन GID1 ग्राही से जुड़कर DELLA दमनकारी प्रोटीन को नष्ट करता है; हरित क्रांति के Rht1/Rht2 गेहूँ जीन।"
+      "a": 2,
+      "ee": "The GA–GID1 complex recruits SCF^SLY1 ubiquitin ligase to polyubiquitinate and degrade nuclear DELLA repressors, activating GA-responsive growth genes.",
+      "eh": "GA–GID1 संकुल SCF^SLY1 लाइगेज को जोड़कर DELLA अवरोधक प्रोटीनों का विघटन कराता है जिससे वृद्धि संबंधी जीन सक्रिय हो जाते हैं।"
     },
     {
       "s": "A",
@@ -1774,23 +1774,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Regarding 2 October 1969 & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "2 अक्टूबर 1969 एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In the insect tracheal respiratory system, which spiral cuticular thickenings prevent tracheal tubes from collapsing under internal pressure?",
+      "qh": "कीटों के श्वास नाल (Tracheal) तंत्र में, कौन-सी सर्पिल क्यूटिकुलर वलय नलिकाओं को पिचकने से बचाती हैं?",
       "oe": [
-        "2 October 1969 — The Seeds Act was passed on 29 December 1966, Seeds Rules framed in 1968, and the ",
-        "Vertical suction — Vertical suction (3–5 mm) pulls the plough downward to maintain depth; horizontal ",
-        "Least relative quantity — Liebig's Barrel analogy: Yield is limited by the single most deficient essential n",
-        "Taenidia — Liebig's Barrel analogy: Yield is limited by the single most deficient essential n"
+        "Ommatidia",
+        "Taenidia",
+        "Apodemes",
+        "Malpighian tubules"
       ],
       "oh": [
-        "2 अक्टूबर 1969 — बीज अधिनियम 29 दिसंबर 1966 को पारित हुआ, बीज नियम 1968 में बने, और यह अधिनियम 2 अक",
-        "ऊर्ध्वाधर सक्शन — ऊर्ध्वाधर सक्शन (3–5 मिमी) हल को मिट्टी में गहराई तक धँसाता है, जबकि क्षैतिज सक्शन",
-        "सबसे कम सापेक्ष मात्रा — लीबिग के न्यूनतम नियम के अनुसार फसल की उपज उस एक आवश्यक पोषक तत्व द्वारा सीमित होत",
-        "टीनीडिया — लीबिग के न्यूनतम नियम के अनुसार फसल की उपज उस एक आवश्यक पोषक तत्व द्वारा सीमित होत"
+        "ओमेटिडिया",
+        "टीनिडिया (Taenidia)",
+        "एपोडीम्स",
+        "मैल्पीघियन नलिकाएँ"
       ],
-      "a": 3,
-      "ee": "'Taenidia' is mismatched; its correct fact is: Taenidia are spiral cuticular thickenings keeping tracheae open; gaseous exchange with tissues occurs at .",
-      "eh": "'टीनीडिया' गलत सुमेलित है; सही तथ्य: टीनीडिया सर्पिलाकार काइटिन वलय हैं जो श्वासनली को खुला रखते हैं; वास्तविक गैस विनिमय सूक्ष्म ट्रैकियोल्स ।"
+      "a": 1,
+      "ee": "Taenidia are helical cuticular thickenings lining the insect tracheae that maintain lumen patency while permitting flexibility.",
+      "eh": "टीनिडिया कीट श्वास नलिकाओं के भीतर सर्पिल मोटाई वाली संरचनाएँ हैं जो नलिकाओं को खुला व लचीला बनाए रखती हैं।"
     },
     {
       "s": "A",
@@ -1816,23 +1816,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Regarding Expanding root zone for P & Zn & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "P व Zn हेतु जड़ क्षेत्र विस्तार कर एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Diurnal insects that require sharp visual acuity in bright sunlight typically possess which type of compound eye?",
+      "qh": "तेज धूप में उच्च दृश्य तीक्ष्णता की आवश्यकता वाले दिनचर कीटों में सामान्यतः किस प्रकार की संयुक्त आँख पाई जाती है?",
       "oe": [
-        "C. capsularis and C. olitorius — Corchorus capsularis = White jute (bitter leaves, tolerates waterlogging); Corchor",
-        "Apposition eye — NADEP composting uses an above-ground perforated brick tank (10 × 6 × 3 ft) filled",
-        "Continuous aerobic aeration — NADEP composting uses an above-ground perforated brick tank (10 × 6 × 3 ft) filled",
-        "Expanding root zone for P & Zn — VAM fungi form extraradical hyphal networks that dramatically increase root explor"
+        "Simple stemma only",
+        "Apposition eye",
+        "Superposition eye",
+        "Dorsal ocellus only"
       ],
       "oh": [
-        "C. कैप्सुलरिस व C. ओलिटोरियस — Corchorus capsularis सफेद जूट है (जलभराव सहिष्णु) और C. olitorius टोसा जूट है (उच्",
-        "एपोज़िशन नेत्र — नाडेप टैंक की छिद्रयुक्त दीवारें निरंतर वायु संचार (वायवीय अपघटन) सुनिश्चित करती ह",
-        "निरंतर वायवीय वायु संचार — नाडेप टैंक की छिद्रयुक्त दीवारें निरंतर वायु संचार (वायवीय अपघटन) सुनिश्चित करती ह",
-        "P व Zn हेतु जड़ क्षेत्र विस्तार कर — VAM कवक के तंतु जड़ क्षेत्र का विस्तार करके फॉस्फोरस (P), जिंक (Zn) और कॉपर (Cu) ज"
+        "केवल स्टेमा नेत्र",
+        "एप्पोजिशन नेत्र",
+        "सुपरपोजिशन नेत्र",
+        "केवल पृष्ठ ओसेलस"
       ],
       "a": 1,
-      "ee": "'Apposition eye' is mismatched; its correct fact is: Apposition eyes (diurnal insects) isolate light per ommatidium for high acuity; superposition eyes (noctu.",
-      "eh": "'एपोज़िशन नेत्र' गलत सुमेलित है; सही तथ्य: एपोज़िशन नेत्र (दिनचर कीट) उच्च स्पष्टता वाली छवि बनाते हैं, जबकि सुपरपोज़िशन नेत्र (रात्रिचर शलभ) कम प्र।"
+      "ee": "Apposition eyes (diurnal insects like honeybees and butterflies) optically isolate each ommatidium via pigment cells for sharp mosaic vision.",
+      "eh": "एप्पोजिशन नेत्र (मधुमक्खी व तितली जैसे दिनचर कीट) प्रत्येक ओमेटिडियम को वर्णक कोशिकाओं से अलग रखकर तीव्र स्पष्ट दृष्टि देते हैं।"
     },
     {
       "s": "A",
@@ -1879,23 +1879,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Regarding Photosystem II (P680) & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "प्रकाश तंत्र II (P680) एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Why is the Economic Threshold Level (ETL) set below the Economic Injury Level (EIL) in Integrated Pest Management?",
+      "qh": "एकीकृत नाशीजीव प्रबंधन (IPM) में आर्थिक दहलीज स्तर (ETL) को आर्थिक क्षति स्तर (EIL) से नीचे क्यों रखा जाता है?",
       "oe": [
-        "Photosystem II (P680) — The Oxygen-Evolving Complex (OEC, Mn4CaO5 cluster) associated with PS-II (P680) sp",
-        "Inhibits flowering completely — A night-break flash of Red light (660 nm) converts Pr -> Pfr, inhibiting flowering",
-        "Xanthomonas citri pv. malvacearum — Xanthomonas citri pv. malvacearum (formerly X. axonopodis pv. malvacearum) causes ",
-        "Allow lead time before EIL is breached — A night-break flash of Red light (660 nm) converts Pr -> Pfr, inhibiting flowering"
+        "To maximize synthetic pesticide usage",
+        "To allow lead time before EIL is breached",
+        "To ensure complete eradication of the pest",
+        "To delay scouting until harvest time"
       ],
       "oh": [
-        "प्रकाश तंत्र II (P680) — जल का प्रकाश-अपघटन PS-II (P680) से जुड़े ऑक्सीजन-उत्सर्जक संकुल (Mn, Ca, Cl) पर हो",
-        "पुष्पन को पूर्णतः रोक देती है — रात के बीच लाल प्रकाश (660 nm) Pr को Pfr में बदलकर अल्प-दिवसीय पौधों में पुष्पन रो",
-        "ज़ैंथोमोनास सिट्राई pv. माल्वेसिएरम — ज़ैंथोमोनास माल्वेसिएरम कपास में कोणीय पर्ण धब्बा (ब्लैक आर्म) रोग करता है; बीज का",
-        "EIL पार होने से पहले नियंत्रण समय मिले — रात के बीच लाल प्रकाश (660 nm) Pr को Pfr में बदलकर अल्प-दिवसीय पौधों में पुष्पन रो"
+        "रासायनिक कीटनाशकों का उपयोग बढ़ाने के लिए",
+        "EIL पार होने से पहले नियंत्रण हेतु समय देने के लिए",
+        "नाशीजीव के पूर्ण उन्मूलन को सुनिश्चित करने हेतु",
+        "कटाई तक निगरानी को टालने के लिए"
       ],
-      "a": 3,
-      "ee": "'Allow lead time before EIL is breached' is mismatched; its correct fact is: ETL (Action Threshold) triggers control early enough so treatment takes effect before the rising pest pop.",
-      "eh": "'EIL पार होने से पहले नियंत्रण समय मिले' गलत सुमेलित है; सही तथ्य: ETL पर नियंत्रण शुरू करने से पर्याप्त समय मिल जाता है ताकि बढ़ती कीट आबादी आर्थिक क्षति स्तर (EIL) तक न प।"
+      "a": 1,
+      "ee": "ETL (Action Threshold) triggers control measures early enough so treatments suppress the pest population before it reaches EIL and causes economic loss.",
+      "eh": "ETL (क्रिया दहलीज) पर नियंत्रण करने से कीट संख्या EIL तक पहुँचने और आर्थिक नुकसान करने से पहले ही नियंत्रित हो जाती है।"
     },
     {
       "s": "A",
@@ -1963,23 +1963,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Regarding Calcium pectate & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "कैल्शियम पेक्टेट एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Active, dorsoventrally flattened predatory insect larvae with well-developed thoracic legs, prognathous jaws, and no abdominal prolegs are termed:",
+      "qh": "सक्रिय, चपटे परभक्षी कीट लार्वा जिनमें सुविकसित वक्षीय पैर, आगे मुड़े जबड़े व उदरीय प्रोलेग्स अनुपस्थित होते हैं, क्या कहलाते हैं?",
       "oe": [
-        "Calcium pectate — Middle lamella is composed mainly of Calcium and Magnesium pectate; fruit ripening",
-        "Sutton and Boveri — Walter Sutton and Theodor Boveri (1902) proposed the Chromosomal Theory; T.H. Morg",
-        "108 to 280 kg K/ha — Available K ratings (as elemental K): Low < 108 kg/ha (or < 118/120 kg K2O/ha), Me",
-        "Campodeiform larva — Available K ratings (as elemental K): Low < 108 kg/ha (or < 118/120 kg K2O/ha), Me"
+        "Apodous",
+        "Campodeiform",
+        "Scarabaeiform",
+        "Eruciform"
       ],
       "oh": [
-        "कैल्शियम पेक्टेट — मध्य पटलिका मुख्यतः कैल्शियम एवं मैग्नीशियम पेक्टेट की बनी होती है; फल पकने पर यह ",
-        "सटन और बोवेरी — सटन और बोवेरी (1902) ने गुणसूत्रीय सिद्धांत दिया और टी.एच. मॉर्गन ने ड्रोसोफिला पर",
-        "108 से 280 किग्रा K/हे. — उपलब्ध पोटैशियम (K): निम्न < 108, मध्यम 108–280 तथा उच्च > 280 किग्रा/हे.; उपलब्ध ",
-        "कैंपोडीफॉर्म लार्वा — उपलब्ध पोटैशियम (K): निम्न < 108, मध्यम 108–280 तथा उच्च > 280 किग्रा/हे.; उपलब्ध "
+        "एपोडस (पादरहित)",
+        "कैम्पोडीफॉर्म",
+        "स्केरैबीफॉर्म",
+        "एरूसीफॉर्म"
       ],
-      "a": 3,
-      "ee": "'Campodeiform larva' is mismatched; its correct fact is: Campodeiform larvae are active, flattened predators with thoracic legs and no prolegs (ladybird beetles, .",
-      "eh": "'कैंपोडीफॉर्म लार्वा' गलत सुमेलित है; सही तथ्य: कैंपोडीफॉर्म लार्वा सक्रिय शिकारी होते हैं जिनमें केवल वक्षीय पैर होते हैं; एरूसीफॉर्म (इल्ली) में उदर प्।"
+      "a": 1,
+      "ee": "Campodeiform larvae (e.g., ladybird beetles, lacewings/Chrysoperla) are agile predators; eruciform are caterpillars; scarabaeiform are C-shaped white grubs.",
+      "eh": "कैम्पोडीफॉर्म लार्वा (लेडीबर्ड, क्राइसोपर्ला) सक्रिय परभक्षी होते हैं; एरूसीफॉर्म सूँड़ियाँ व स्केरैबीफॉर्म C-आकार के सफेद ग्रब होते हैं।"
     },
     {
       "s": "A",
@@ -2068,23 +2068,23 @@
     {
       "s": "A",
       "source_type": "Combined_N15_N16",
-      "qe": "Regarding Compress and induce flocculation & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "सिकुड़कर ऊर्णन प्रेरित करती है एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In international agricultural trade, exporting a commodity below its domestic market price or cost of production is termed:",
+      "qh": "अंतर्राष्ट्रीय कृषि व्यापार में किसी उत्पाद को उसके घरेलू बाजार मूल्य या उत्पादन लागत से कम पर निर्यात करना क्या कहलाता है?",
       "oe": [
-        "Convective heat from orchard soil — Convective heat radiated from exposed orchard soil damages ripening Alphonso fruit",
-        "Dehydrogenase activity — Soil dehydrogenase activity and microbial biomass carbon respond rapidly to organi",
-        "Compress and induce flocculation — Higher valence (Ca2+ vs Na+) and higher electrolyte concentration compress the dif",
-        "Dumping — Soil dehydrogenase activity and microbial biomass carbon respond rapidly to organi"
+        "Dumping",
+        "Arbitrage",
+        "Hedging",
+        "Tariffication"
       ],
       "oh": [
-        "बाग की मृदा से संवहनी ऊष्मा — खुली मृदा से निकलने वाली संवहनी ऊष्मा अल्फांसो में स्पंजी ऊतक पैदा करती है; पलवार ",
-        "डिहाइड्रोजिनेज सक्रियता — मृदा डिहाइड्रोजिनेज एंजाइम सक्रियता और सूक्ष्मजीवी जैवभार कार्बन संरक्षण कृषि पर स",
-        "सिकुड़कर ऊर्णन प्रेरित करती है — द्विसंयोजी Ca2+ मिलाने से डिफ्यूज डबल लेयर सिकुड़ जाती है और क्ले कण आपस में जुड़क",
-        "डंपिंग — मृदा डिहाइड्रोजिनेज एंजाइम सक्रियता और सूक्ष्मजीवी जैवभार कार्बन संरक्षण कृषि पर स"
+        "डंपिंग",
+        "आर्बिट्राज",
+        "हेजिंग",
+        "प्रशुल्कीकरण"
       ],
-      "a": 3,
-      "ee": "'Dumping' is mismatched; its correct fact is: Dumping is predatory below-cost or below-domestic-price export; importing nations may legally impose Anti.",
-      "eh": "'डंपिंग' गलत सुमेलित है; सही तथ्य: डंपिंग घरेलू मूल्य या लागत से कम कीमत पर निर्यात करने की अनुचित प्रथा है, जिसके विरुद्ध आयातक देश WTO निय।"
+      "a": 0,
+      "ee": "Dumping is predatory below-cost or below-home-price export; under WTO rules, importing nations can impose anti-dumping duties if domestic industry suffers injury.",
+      "eh": "डंपिंग घरेलू मूल्य या लागत से कम पर निर्यात करना है; घरेलू उद्योग को नुकसान होने पर WTO नियमों के तहत एंटी-डंपिंग शुल्क लगाया जा सकता है।"
     },
     {
       "s": "A",

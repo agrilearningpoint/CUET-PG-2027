@@ -94,44 +94,44 @@
     {
       "s": "A",
       "source_type": "Combined_N17_N18",
-      "qe": "Regarding Sporisorium scitamineum & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "स्पोरीसोरियम सिटैमीनियम एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In crop growth analysis, Crop Growth Rate (CGR) equals Net Assimilation Rate (NAR) multiplied by which parameter?",
+      "qh": "फसल वृद्धि विश्लेषण में, फसल वृद्धि दर (CGR) किस गुणांक के साथ शुद्ध स्वांगीकरण दर (NAR) के गुणनफल के बराबर होती है?",
       "oe": [
-        "Leaf Area Index (LAI) — Boron deficiency impairs pollen tube growth and fertilization in grapes, producing",
-        "Pooling DNA of two extreme contrasting gro — BSA pools DNA from ~10-20 extreme resistant individuals and ~10-20 extreme suscept",
-        "Sporisorium scitamineum — Sporisorium scitamineum (formerly Ustilago scitaminea) causes sugarcane whip smut;",
-        "Boron — Boron deficiency impairs pollen tube growth and fertilization in grapes, producing"
+        "Leaf Area Ratio (LAR)",
+        "Relative Growth Rate (RGR)",
+        "Harvest Index (HI)",
+        "Leaf Area Index (LAI)"
       ],
       "oh": [
-        "पर्ण क्षेत्रफल सूचकांक (LAI) — बोरॉन की कमी से पराग नली की वृद्धि बाधित होती है, जिससे गुच्छे में बड़े और छोटे बी",
-        "दो चरम विपरीत समूहों के DNA को मिलाकर — BSA में दो चरम विपरीत लक्षणों (जैसे अति-प्रतिरोधी व अति-संवेदनशील) के पौधों के DNA",
-        "स्पोरीसोरियम सिटैमीनियम — स्पोरीसोरियम (अस्टिलागो) सिटैमीनियम गन्ने में चाबुक कंडुआ करता है; बीज टुकड़ों का ",
-        "बोरॉन — बोरॉन की कमी से पराग नली की वृद्धि बाधित होती है, जिससे गुच्छे में बड़े और छोटे बी"
+        "पर्ण क्षेत्र अनुपात (LAR)",
+        "सापेक्ष वृद्धि दर (RGR)",
+        "कटाई सूचकांक (HI)",
+        "पर्ण क्षेत्र सूचकांक (LAI)"
       ],
-      "a": 0,
-      "ee": "'Leaf Area Index (LAI)' is mismatched; its correct fact is: Fundamental growth identity: CGR = NAR × LAI, therefore NAR = CGR / LAI; Harvest Index (HI) = (Economic y.",
-      "eh": "'पर्ण क्षेत्रफल सूचकांक (LAI)' गलत सुमेलित है; सही तथ्य: मूल वृद्धि समीकरण: CGR = NAR × LAI, अतः NAR = CGR / LAI होता है।।"
+      "a": 3,
+      "ee": "The fundamental growth identity is CGR = NAR × LAI, meaning biomass gain per unit land area depends on both photosynthetic efficiency and canopy size.",
+      "eh": "मौलिक वृद्धि सूत्र CGR = NAR × LAI है, अर्थात प्रति इकाई भूमि पर शुष्क भार वृद्धि प्रकाश संश्लेषण दक्षता और पर्ण क्षेत्र दोनों पर निर्भर करती है।"
     },
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Regarding Approximately 0.7 & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "लगभग 0.7 एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which pre-emergence herbicide is widely recommended at 1.0 kg a.i./ha in direct-seeded rice (DSR) for broad-spectrum grassy weed control?",
+      "qh": "सीधी बुवाई वाले धान (DSR) में घास कुल के खरपतवारों के नियंत्रण हेतु 1.0 किग्रा स.त./हेक्टेयर की दर से कौन-सा पूर्व-उद्भव शाकनाशी प्रयुक्त होता है?",
       "oe": [
-        "Light toxic sclerotia float and get skimme — Ergot sclerotia have lower specific gravity than healthy bajra seeds, so they floa",
-        "Impact and rubbing action — Rasp-bar or spike-tooth threshing cylinders rotate at high peripheral speed agains",
-        "Pendimethalin — Ergot sclerotia have lower specific gravity than healthy bajra seeds, so they floa",
-        "Approximately 0.7 — Fats require more O2 relative to CO2 released during oxidation, yielding RQ ~ 0.7"
+        "Glyphosate",
+        "Paraquat",
+        "Pendimethalin",
+        "2,4-D ethyl ester"
       ],
       "oh": [
-        "हल्के विषैले स्क्लेरोशिया तैरकर अलग हो जात — अरगट के हल्के विषैले स्क्लेरोशिया 10–20% नमक के घोल में तैरने लगते हैं जिन्हें छान",
-        "प्रभाव और रगड़ क्रिया द्वारा — रैस्प-बार या स्पाइक-टूथ सिलेंडर स्थिर कॉनकेव के विरुद्ध घूमकर आघात (Impact) और रगड",
-        "पेंडीमेथालिन — अरगट के हल्के विषैले स्क्लेरोशिया 10–20% नमक के घोल में तैरने लगते हैं जिन्हें छान",
-        "लगभग 0.7 — वसा के ऑक्सीकरण में मुक्त CO2 की तुलना में अधिक O2 प्रयुक्त होती है, अतः RQ लगभग 0"
+        "ग्लाइफोसेट",
+        "पैराक्वाट",
+        "पेंडिमेथालिन",
+        "2,4-डी एथिल एस्टर"
       ],
       "a": 2,
-      "ee": "'Pendimethalin' is mismatched; its correct fact is: Pendimethalin (1.0 kg a.i./ha PE) or Pretilachlor with safener is widely used in DSR; Bispyribac-sodium (.",
-      "eh": "'पेंडीमेथालिन' गलत सुमेलित है; सही तथ्य: सीधी बुवाई वाले धान में अंकुरण-पूर्व पेंडीमेथालिन तथा अंकुरण-पश्चात बिस्पाइरीबैक-सोडियम का प्रयोग किया जा।"
+      "ee": "Pendimethalin (1.0 kg a.i./ha pre-emergence) inhibits microtubule assembly and effectively controls germinating annual grasses in direct-seeded rice.",
+      "eh": "पेंडिमेथालिन (1.0 किग्रा स.त./हेक्टेयर पूर्व-उद्भव) सूक्ष्मनलिका निर्माण रोककर DSR में अंकुरित होने वाली एकवर्षीय घासों को नियंत्रित करता है।"
     },
     {
       "s": "A",
@@ -199,23 +199,23 @@
     {
       "s": "A",
       "source_type": "Combined_N17_N18",
-      "qe": "Regarding Gene-for-gene hypothesis & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "जीन-फॉर-जीन परिकल्पना एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which segment of the Agrobacterium tumefaciens Ti plasmid, flanked by 25-bp direct border repeats, is transferred into the plant genome?",
+      "qh": "एग्रोबैक्टीरियम ट्यूमेफेसियंस के Ti प्लाज्मिड का कौन-सा भाग 25-bp बॉर्डर रिपीट्स से घिरा होकर पादप जीनोम में स्थानांतरित होता है?",
       "oe": [
-        "T-DNA region — Standard (economic/useful) heterosis compares F1 over the best commercial check va",
-        "Standard heterosis — Standard (economic/useful) heterosis compares F1 over the best commercial check va",
-        "1 / 64 — For n heterozygous loci, the probability of the all-recessive genotype is (1/4)^n ",
-        "Gene-for-gene hypothesis — Flor's Gene-for-Gene hypothesis explains Vertical (race-specific, monogenic) resis"
+        "T-DNA region",
+        "Virulence (vir) region",
+        "Opine catabolism region",
+        "Origin of replication (ori)"
       ],
       "oh": [
-        "T-DNA क्षेत्र — मानक (आर्थिक) संकर ओज F1 की तुलना सर्वोत्तम व्यावसायिक मानक किस्म से करता है, जो स",
-        "मानक (आर्थिक) संकर ओज — मानक (आर्थिक) संकर ओज F1 की तुलना सर्वोत्तम व्यावसायिक मानक किस्म से करता है, जो स",
-        "1 / 64 — n विषमयुग्मज जोड़ों के लिए समयुग्मज अप्रभावी की प्रायिकता (1/4)^n = (1/4)^3 = 1/64",
-        "जीन-फॉर-जीन परिकल्पना — फ्लोर की जीन-फॉर-जीन परिकल्पना ऊर्ध्वाधर (प्रजाति-विशिष्ट) प्रतिरोध समझाती है: रोग"
+        "T-DNA क्षेत्र",
+        "वायरुलेंस (vir) क्षेत्र",
+        "ओपाइन अपचय क्षेत्र",
+        "प्रतिकृति उद्गम (ori)"
       ],
       "a": 0,
-      "ee": "'T-DNA region' is mismatched; its correct fact is: The T-DNA (Transfer DNA), flanked by 25-bp left and right border repeats, is transferred into the plant n.",
-      "eh": "'T-DNA क्षेत्र' गलत सुमेलित है; सही तथ्य: 25-bp बाईं व दाईं सीमा से घिरा T-DNA खंड vir जीनों की सहायता से पादप केंद्रक जीनोम में समाकलित होता है।।"
+      "ee": "The T-DNA (Transfer DNA) region flanked by 25-bp left and right borders is excised by Vir proteins and stably integrated into the host plant chromosome.",
+      "eh": "25-bp बाएँ व दाएँ बॉर्डर से घिरा T-DNA क्षेत्र Vir प्रोटीनों द्वारा काटकर परपोषी पादप गुणसूत्र में स्थायी रूप से जुड़ जाता है।"
     },
     {
       "s": "A",
@@ -304,23 +304,23 @@
     {
       "s": "A",
       "source_type": "Combined_N17_N18",
-      "qe": "Regarding 0.005 M DTPA (pH 7.3) & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "0.005 M DTPA (pH 7.3) एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "The genetic phenomenon in which a single gene influences multiple seemingly unrelated phenotypic traits is termed:",
+      "qh": "वह आनुवंशिक परिघटना जिसमें एक ही जीन अनेक भिन्न लक्षणप्ररूप गुणों को प्रभावित करता है, क्या कहलाती है?",
       "oe": [
-        "0.005 M DTPA (pH 7.3) — DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA, pH 7.3) extracts Zn, Fe, Cu, Mn; ho",
-        "Host R-gene meets pathogen Avr-gene — In Flor's gene-for-gene model, resistance (incompatibility) requires a matching do",
-        "Grassy and ragged stunt — BPH transmits Rice Grassy Stunt Virus (RGSV) and Rice Ragged Stunt Virus (RRSV); R",
-        "Pleiotropy — BPH transmits Rice Grassy Stunt Virus (RGSV) and Rice Ragged Stunt Virus (RRSV); R"
+        "Incomplete dominance",
+        "Polygenic inheritance",
+        "Epistasis",
+        "Pleiotropy"
       ],
       "oh": [
-        "0.005 M DTPA (pH 7.3) — DTPA (pH 7.3) से Zn, Fe, Cu, Mn; गर्म जल से बोरॉन; 0.15% CaCl2 से सल्फर तथा अम्लीय",
-        "परपोषी R-जीन और रोगजनक Avr-जीन मिलें — फ्लोर के मॉडल में प्रतिरोधकता (असंगतता) के लिए परपोषी में प्रभावी R-जीन और रोगजनक ",
-        "ग्रासी व रैग्ड स्टंट — भूरा फुदका ग्रासी स्टंट व रैग्ड स्टंट विषाणु फैलाता है, जबकि हरा फुदका (Nephotetti",
-        "बहुप्रभाविता (Pleiotropy) — भूरा फुदका ग्रासी स्टंट व रैग्ड स्टंट विषाणु फैलाता है, जबकि हरा फुदका (Nephotetti"
+        "अपूर्ण प्रभाविता",
+        "बहुजीनी वंशागति",
+        "एपिस्टेसिस",
+        "प्लीओट्रॉपी"
       ],
       "a": 3,
-      "ee": "'Pleiotropy' is mismatched; its correct fact is: Pleiotropy = one gene affecting multiple traits (contrasted with polygenic inheritance = many genes affec.",
-      "eh": "'बहुप्रभाविता (Pleiotropy)' गलत सुमेलित है; सही तथ्य: एक जीन द्वारा अनेक लक्षणों का नियंत्रण बहुप्रभाविता (Pleiotropy) कहलाता है, जबकि अनेक जीनों द्वारा एक लक्।"
+      "ee": "Pleiotropy occurs when one gene controls multiple traits (e.g., phenylketonuria in humans or white-eye pleiotropic effects in Drosophila).",
+      "eh": "प्लीओट्रॉपी में एक जीन कई लक्षणों को नियंत्रित करता है, जबकि बहुजीनी वंशागति में अनेक जीन मिलकर एक मात्रात्मक लक्षण को नियंत्रित करते हैं।"
     },
     {
       "s": "A",
@@ -409,23 +409,23 @@
     {
       "s": "A",
       "source_type": "Combined_N17_N18",
-      "qe": "Regarding ICPH 2671 & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "ICPH 2671 एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which conservation tillage system eliminates primary ploughing and plants seeds directly into anchored surface crop residue?",
+      "qh": "कौन-सी संरक्षण भूपरिष्करण प्रणाली प्राथमिक जुताई को समाप्त कर फसल अवशेषों के बीच सीधे बुवाई करती है?",
       "oe": [
-        "Zero tillage — Active dehydrogenases in living embryo cells reduce colourless soluble TTC into re",
-        "ICPH 2671 — ICPH 2671 is the world's first CMS-based pigeonpea hybrid (released in MP, 2010); ",
-        "Red formazan — Active dehydrogenases in living embryo cells reduce colourless soluble TTC into re",
-        "Oxygen deficit above 32°C — High storage temperature (>32°C) accelerates tuber respiration faster than O2 can "
+        "Clean fallow tillage",
+        "Zero tillage",
+        "Conventional tillage",
+        "Deep subsoiling"
       ],
       "oh": [
-        "शून्य भूपरिष्करण — जीवित कोशिकाओं के डिहाइड्रोजनेज़ एंजाइम रंगहीन TTC को अघुलनशील लाल फॉर्मैज़न में ब",
-        "ICPH 2671 — ICPH 2671 विश्व का पहला CMS-आधारित अरहर संकर है, जबकि ICPH 8 (1991) पहला GMS-आधारि",
-        "लाल फॉर्मैज़न — जीवित कोशिकाओं के डिहाइड्रोजनेज़ एंजाइम रंगहीन TTC को अघुलनशील लाल फॉर्मैज़न में ब",
-        "32°C से अधिक पर O2 कमी — उच्च भंडारण ताप (>32°C) व खराब वायु संचार से कंद के केंद्र में ऑक्सीजन की कमी हो ज"
+        "स्वच्छ परती जुताई",
+        "शून्य भूपरिष्करण (Zero tillage)",
+        "पारंपरिक भूपरिष्करण",
+        "गहरी सबसॉइलिंग"
       ],
-      "a": 0,
-      "ee": "'Zero tillage' is mismatched; its correct fact is: Zero tillage (No-till, pioneered by Jethro Tull's antithesis / Triplett) eliminates primary tillage, open.",
-      "eh": "'शून्य भूपरिष्करण' गलत सुमेलित है; सही तथ्य: शून्य भूपरिष्करण में प्राथमिक जुताई के बिना केवल बीज व उर्वरक के लिए संकीर्ण खाँचा खोला जाता है।।"
+      "a": 1,
+      "ee": "Zero tillage (no-till) leaves crop residues on the surface, lowers fuel and time cost, conserves soil moisture, and reduces erosion and Phalaris minor emergence.",
+      "eh": "शून्य भूपरिष्करण (जीरो टिलेज) में फसल अवशेष सतह पर रहते हैं, ईंधन व समय की बचत होती है, नमी संरक्षण बढ़ता है और मृदा अपरदन घटता है।"
     },
     {
       "s": "A",
@@ -514,23 +514,23 @@
     {
       "s": "A",
       "source_type": "Combined_N53_N54",
-      "qe": "Regarding Individual plant selection begins ea & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "व्यक्तिगत पौध चयन F2 से ही प्रारंभ ह एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In the Tetrazolium (TZ) seed viability test, dehydrogenase enzymes in living cells reduce colourless TTC into which coloured compound?",
+      "qh": "टेट्राजोलियम (TZ) बीज जीवनक्षमता परीक्षण में जीवित कोशिकाओं के डिहाइड्रोजिनेज एंजाइम रंगहीन TTC को किस रंगीन यौगिक में बदल देते हैं?",
       "oe": [
-        "Decreasing returns to scale — In Cobb–Douglas Y = a·X1^b1·X2^b2, sum of exponents (b1 + b2) represents returns t",
-        "Individual plant selection begins early at — Pedigree breeding keeps detailed parent-progeny records from F2 onward, allowing r",
-        "Insoluble red triphenyl formazan — Gall midge maggot feeding induces hypertrophy of the leaf sheath into a hollow 'si",
-        "Silver shoot — Gall midge maggot feeding induces hypertrophy of the leaf sheath into a hollow 'si"
+        "Green chlorophyllide complex",
+        "Yellow potassium chromate",
+        "Insoluble red triphenyl formazan",
+        "Soluble blue indophenol"
       ],
       "oh": [
-        "पैमाने के घटते प्रतिफल — कॉब-डगलस फलन में घातांकों का योग (b1 + b2) पैमाने के प्रतिफल बताता है: >1 बढ़ते, =",
-        "व्यक्तिगत पौध चयन F2 से ही प्रारंभ हो जाता — वंशावली विधि में F2 से ही जनक-संतति अभिलेख रखकर व्यक्तिगत चयन किया जाता है, जिससे",
-        "अघुलनशील लाल ट्राइफेनिल फॉर्माज़ैन — गॉल मिज मैगट के भक्षण से पर्ण आच्छद खोखले 'सिल्वर शूट' या प्याजी पत्ती में बदल जात",
-        "सिल्वर शूट — गॉल मिज मैगट के भक्षण से पर्ण आच्छद खोखले 'सिल्वर शूट' या प्याजी पत्ती में बदल जात"
+        "हरा क्लोरोफिलाइड संकुल",
+        "पीला पोटेशियम क्रोमेट",
+        "अविलेय लाल ट्राइफेनिल फॉर्मेजन",
+        "विलेय नीला इंडोफिनॉल"
       ],
       "a": 2,
-      "ee": "'Insoluble red triphenyl formazan' is mismatched; its correct fact is: Dehydrogenase enzymes in respiring viable cells reduce colorless 2,3,5-triphenyl tetrazolium chloride (TT.",
-      "eh": "'अघुलनशील लाल ट्राइफेनिल फॉर्माज़ैन' गलत सुमेलित है; सही तथ्य: जीवित कोशिकाओं के डिहाइड्रोजनेज़ एंजाइम रंगहीन TTC को अघुलनशील लाल ट्राइफेनिल फॉर्माज़ैन में अपचयित करते ।"
+      "ee": "Respiring viable tissues produce dehydrogenase enzymes that reduce colourless 2,3,5-triphenyl tetrazolium chloride (TTC) to insoluble red triphenyl formazan.",
+      "eh": "जीवित श्वसनशील ऊतकों में डिहाइड्रोजिनेज एंजाइम रंगहीन TTC को अविलेय लाल ट्राइफेनिल फॉर्मेजन में अपचयित करते हैं।"
     }
   ]
 }

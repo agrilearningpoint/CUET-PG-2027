@@ -94,23 +94,23 @@
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "Regarding Agriculture Insurance Company of Ind & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "एग्रीकल्चर इंश्योरेंस कंपनी ऑफ इंडिय एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "As per FPO/FSSAI specifications, a Ready-to-Serve (RTS) fruit beverage must contain at least:",
+      "qh": "FPO/FSSAI मानकों के अनुसार रेडी-टू-सर्व (RTS) फल पेय में न्यूनतम कितना TSS एवं फल रस होना आवश्यक है?",
       "oe": [
-        "Pectin and hemicellulose gums — Anaerobic/aerobic bacteria (Clostridium, Bacillus spp. at ~34°C) hydrolyze pectin ",
-        "RTS: 10% TSS, 10% juice; Squash: 40% TSS,  — Anaerobic/aerobic bacteria (Clostridium, Bacillus spp. at ~34°C) hydrolyze pectin ",
-        "Agriculture Insurance Company of India — Agriculture Insurance Company of India Ltd. (AIC, HQ New Delhi) took over NAIS in ",
-        "400 to 700 nm — PAR spans 400–700 nm (visible spectrum, ~45–50% of total incoming solar radiation)"
+        "10% TSS and 10% fruit juice",
+        "65% TSS and 45% fruit juice",
+        "20% TSS and 20% fruit juice",
+        "40% TSS and 25% fruit juice"
       ],
       "oh": [
-        "पेक्टिन और हेमीसेल्युलोज गोंद — रेटिंग में सूक्ष्मजीव रेशों को तने से बांधने वाले पेक्टिन व गोंद को गला देते हैं ज",
-        "RTS: 10% TSS, 10% रस; स्क्वैश: 40% TSS, 25 — रेटिंग में सूक्ष्मजीव रेशों को तने से बांधने वाले पेक्टिन व गोंद को गला देते हैं ज",
-        "एग्रीकल्चर इंश्योरेंस कंपनी ऑफ इंडिया — एग्रीकल्चर इंश्योरेंस कंपनी ऑफ इंडिया लिमिटेड (AIC, मुख्यालय नई दिल्ली) भारत में P",
-        "400 से 700 nm — प्रकाश संश्लेषी सक्रिय विकिरण (PAR) की सीमा 400 से 700 नैनोमीटर होती है।"
+        "10% TSS तथा 10% फल रस",
+        "65% TSS तथा 45% फल रस",
+        "20% TSS तथा 20% फल रस",
+        "40% TSS तथा 25% फल रस"
       ],
-      "a": 1,
-      "ee": "'RTS: 10% TSS, 10% juice; Squash: 40% TSS, 25% juice' is mismatched; its correct fact is: RTS beverage = >=10% TSS and >=10% fruit juice (5% for lime); Fruit Squash = >=40% TSS and >=25% fruit ju.",
-      "eh": "'RTS: 10% TSS, 10% रस; स्क्वैश: 40% TSS, 25% रस' गलत सुमेलित है; सही तथ्य: RTS पेय में न्यूनतम 10% TSS व 10% रस तथा स्क्वैश में न्यूनतम 40% TSS व 25% फल रस होना अनिवार्य है।।"
+      "a": 0,
+      "ee": "RTS beverages require at least 10% TSS and 10% fruit juice (5% for lime juice), whereas squash requires 40% TSS and 25% fruit juice.",
+      "eh": "RTS पेय के लिए न्यूनतम 10% TSS व 10% फल रस (नींबू हेतु 5%) आवश्यक है, जबकि स्क्वैश में 40% TSS व 25% फल रस होता है।"
     },
     {
       "s": "A",
@@ -409,23 +409,23 @@
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "Regarding RTS: 10% TSS, 10% juice; Squash: 40% & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "RTS: 10% TSS, 10% रस; स्क्वैश: 40% T एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In honeybee communication, the waggle dance is performed by foragers to indicate food sources located:",
+      "qh": "मधुमक्खियों के संचार में, श्रमिक मक्खियाँ वैगल नृत्य (Waggle dance) किस दूरी पर स्थित भोजन स्रोत को दर्शाने के लिए करती हैं?",
       "oe": [
-        "RTS: 10% TSS, 10% juice; Squash: 40% TSS,  — RTS beverage = >=10% TSS and >=10% fruit juice (5% for lime); Fruit Squash = >=40%",
-        "N.I. Vavilov — Nikolai Vavilov proposed 8 main centers (and 3 sub-centers) of origin of cultivate",
-        "Phosphofructokinase — Phosphofructokinase-1 (PFK-1) is the committed, rate-limiting pacemaker enzyme of ",
-        "Beyond 100 meters with sun direction — Nikolai Vavilov proposed 8 main centers (and 3 sub-centers) of origin of cultivate"
+        "Within 25 meters without direction",
+        "Beyond 100 meters with sun direction",
+        "Below 50 meters at night only",
+        "Inside the brood comb only"
       ],
       "oh": [
-        "RTS: 10% TSS, 10% रस; स्क्वैश: 40% TSS, 25 — RTS पेय में न्यूनतम 10% TSS व 10% रस तथा स्क्वैश में न्यूनतम 40% TSS व 25% फल रस ह",
-        "एन.आई. वैविलोव — एन.आई. वैविलोव ने जंगली संबंधियों व स्थानीय किस्मों की अधिकतम विविधता के आधार पर 8",
-        "फॉस्फोफ्रक्टोकाइनेज़ — फॉस्फोफ्रक्टोकाइनेज़ (PFK-1) ग्लाइकोलिसिस का प्रमुख गति-नियामक (Pacemaker) एंजाइम ",
-        "100 मीटर से दूर सूर्य की दिशा सहित — एन.आई. वैविलोव ने जंगली संबंधियों व स्थानीय किस्मों की अधिकतम विविधता के आधार पर 8"
+        "25 मीटर के भीतर बिना दिशा के",
+        "100 मीटर से अधिक दूर सूर्य की दिशा सहित",
+        "केवल रात्रि में 50 मीटर से कम दूरी पर",
+        "केवल ब्रूड कोष्ठ के अंदर"
       ],
-      "a": 3,
-      "ee": "'Beyond 100 meters with sun direction' is mismatched; its correct fact is: Round dance signals food within ~50-100 m (no direction); Waggle dance signals food beyond ~100 m, encodi.",
-      "eh": "'100 मीटर से दूर सूर्य की दिशा सहित' गलत सुमेलित है; सही तथ्य: राउंड डांस ~50-100 मी के भीतर भोजन बताता है, जबकि वैगल नृत्य >100 मी दूर भोजन की दूरी और सूर्य के सापेक्ष।"
+      "a": 1,
+      "ee": "The round dance communicates food within ~50–100 m without direction; the waggle dance communicates both distance and direction relative to the sun for sources beyond 100 m.",
+      "eh": "राउंड नृत्य ~50–100 मीटर के भीतर भोजन दर्शाता है (बिना दिशा); वैगल नृत्य 100 मीटर से दूर स्थित भोजन की दूरी और सूर्य के सापेक्ष दिशा दोनों बताता है।"
     },
     {
       "s": "A",
@@ -493,44 +493,44 @@
     {
       "s": "A",
       "source_type": "Combined_N13_N14",
-      "qe": "Regarding Alpha-(1->6) glycosidic bond & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "अल्फा-(1→6) ग्लाइकोसिडिक बंध एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Acid sulphate (Kari) coastal soils become extremely acidic upon drainage and aeration primarily due to the oxidation of:",
+      "qh": "तटीय अम्ल सल्फेट (कारी) मृदाएँ जल निकास व वातन के बाद अत्यधिक अम्लीय मुख्यतः किसके ऑक्सीकरण से होती हैं?",
       "oe": [
-        "Hydrogen bonds between base pairs — Complementary bases pair via 2 hydrogen bonds (A=T) and 3 hydrogen bonds (G≡C); ph",
-        "Alpha-(1->6) glycosidic bond — Amylose has linear α-(1→4) chains; Amylopectin has α-(1→4) chains with α-(1→6) bra",
-        "68% TSS and 45% fruit pulp — FPO/FSSAI standards: Jam = 68% TSS, 45% fruit; Jelly/Marmalade = 65% TSS, 45% frui",
-        "Iron pyrite into sulfuric acid — FPO/FSSAI standards: Jam = 68% TSS, 45% fruit; Jelly/Marmalade = 65% TSS, 45% frui"
+        "Dolomite (CaMg(CO3)2)",
+        "Gypsum (CaSO4)",
+        "Iron pyrite (FeS2)",
+        "Calcium carbonate (CaCO3)"
       ],
       "oh": [
-        "क्षार युग्मों के बीच हाइड्रोजन बंध — दोनों DNA रज्जुक पूरक क्षारों के बीच हाइड्रोजन बंधों (A=T में 2, G≡C में 3) से जुड",
-        "अल्फा-(1→6) ग्लाइकोसिडिक बंध — एमाइलोज में रेखीय α-(1→4) बंध जबकि एमाइलोपेक्टिन में मुख्य श्रृंखला α-(1→4) और शाख",
-        "68% TSS एवं 45% फल गूदा — FPO मानक: जैम = 68% TSS, 45% फल; जेली = 65% TSS, 45% फल; स्क्वैश = 40% TSS, 25% रस",
-        "लौह पाइराइट का सल्फ्यूरिक अम्ल में — FPO मानक: जैम = 68% TSS, 45% फल; जेली = 65% TSS, 45% फल; स्क्वैश = 40% TSS, 25% रस"
+        "डोलोमाइट (CaMg(CO3)2)",
+        "जिप्सम (CaSO4)",
+        "आयरन पाइराइट (FeS2)",
+        "कैल्शियम कार्बोनेट (CaCO3)"
       ],
-      "a": 3,
-      "ee": "'Iron pyrite into sulfuric acid' is mismatched; its correct fact is: When waterlogged coastal Kari soils are drained and aerated, reduced iron sulfides/pyrite (FeS2) oxidize .",
-      "eh": "'लौह पाइराइट का सल्फ्यूरिक अम्ल में' गलत सुमेलित है; सही तथ्य: जलमग्न तटीय कारी मृदाओं में जल-निकास से लौह पाइराइट (FeS2) ऑक्सीकृत होकर सल्फ्यूरिक अम्ल (H2SO4) और पीला ।"
+      "a": 2,
+      "ee": "When waterlogged Kari soils are drained and aerated, reduced iron pyrite (FeS2) oxidizes to sulphuric acid (H2SO4) and yellow jarosite, dropping pH below 4.0.",
+      "eh": "जलभराव वाली कारी मृदाओं से जल निकास होने पर आयरन पाइराइट (FeS2) का ऑक्सीकरण सल्फ्यूरिक अम्ल (H2SO4) व पीले जैरोसाइट में हो जाता है, जिससे pH 4.0 से नीचे गिर जाता है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "Regarding Inceptisols & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "इनसेप्टिसॉल्स (Inceptisols) एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "For proper gel formation (gelation) in fruit jelly preparation, which pH range is considered optimum?",
+      "qh": "फल जेली निर्माण में उत्तम जेल (Gelation) बनने के लिए कौन-सा pH परास सर्वोत्तम माना जाता है?",
       "oe": [
-        "UAA, UAG, and UGA — UAA (ochre), UAG (amber), and UGA (opal) signal translation termination via releas",
-        "Organic acid (pH 3.1–3.3) — UAA (ochre), UAG (amber), and UGA (opal) signal translation termination via releas",
-        "Inceptisols — In India, Inceptisols cover ~39.7% (largest, mostly alluvial plains with cambic B)",
-        "Mode = 3 Median − 2 Mean — In a moderately skewed distribution, Mean − Mode = 3(Mean − Median), which rearran"
+        "pH 5.5–6.0",
+        "pH 2.0–2.4",
+        "pH 3.1–3.3",
+        "pH 4.5–5.0"
       ],
       "oh": [
-        "UAA, UAG और UGA — UAA, UAG और UGA तीन समापन (स्टॉप) कोडॉन हैं; AUG प्रारंभ कोडॉन है जो मेथियोनीन को ",
-        "कार्बनिक अम्ल (pH 3.1–3.3) — UAA, UAG और UGA तीन समापन (स्टॉप) कोडॉन हैं; AUG प्रारंभ कोडॉन है जो मेथियोनीन को ",
-        "इनसेप्टिसॉल्स (Inceptisols) — भारत में सर्वाधिक क्षेत्र इनसेप्टिसॉल्स (~39.7%) का है, इसके बाद एंटिसॉल्स (~28.1%",
-        "बहुलक = 3 माध्यिका − 2 माध्य — मध्यम विषम बंटन में माध्य − बहुलक = 3(माध्य − माध्यिका) होता है, जिससे बहुलक = 3 म"
+        "pH 5.5–6.0",
+        "pH 2.0–2.4",
+        "pH 3.1–3.3",
+        "pH 4.5–5.0"
       ],
-      "a": 1,
-      "ee": "'Organic acid (pH 3.1–3.3)' is mismatched; its correct fact is: Optimum jelly gelation requires Pectin (0.5–1.0%), Sugar (65–68% TSS), and Acid (0.5–0.75%, pH 3.1–3.3); .",
-      "eh": "'कार्बनिक अम्ल (pH 3.1–3.3)' गलत सुमेलित है; सही तथ्य: उत्तम जेली हेतु पेक्टिन (0.5–1%), शर्करा (65%) व अम्ल (pH 3.1–3.3) का संतुलन अनिवार्य है; पेक्टिन जांच जे।"
+      "a": 2,
+      "ee": "Optimum jelly gelation requires pectin (0.5–1.0%), sugar (65–68% TSS), and organic acid maintaining pH 3.1–3.3.",
+      "eh": "उत्तम जेली बनने के लिए पेक्टिन (0.5–1.0%), शर्करा (65–68% TSS) और कार्बनिक अम्ल द्वारा नियंत्रित pH 3.1–3.3 आवश्यक है।"
     }
   ]
 }

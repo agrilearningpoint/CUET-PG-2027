@@ -136,23 +136,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Regarding 25 and 100 & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "25 और 100 एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In the Universal Soil Loss Equation (USLE: A = R × K × L × S × C × P), what does the factor 'K' represent?",
+      "qh": "सार्वभौम मृदा क्षति समीकरण (USLE: A = R × K × L × S × C × P) में 'K' कारक किसे दर्शाता है?",
       "oe": [
-        "Yellow rust (Puccinia striiformis) — Yellow/stripe rust (P. striiformis) forms linear lemon-yellow stripes; Brown/leaf ",
-        "25 and 100 — 1 meiosis in microsporogenesis yields 4 functional pollen grains (100/4 = 25), whe",
-        "Aggressivity index — Aggressivity (McGilchrist, 1965) measures how much the relative yield increase in ",
-        "Soil erodibility factor — Aggressivity (McGilchrist, 1965) measures how much the relative yield increase in "
+        "Soil erodibility factor",
+        "Support practice factor",
+        "Rainfall erosivity factor",
+        "Slope length factor"
       ],
       "oh": [
-        "पीला रतुआ (Puccinia striiformis) — पीला रतुआ (P. striiformis) पत्तियों पर सीधी पीली धारियाँ बनाता है, जबकि भूरा रतुआ ",
-        "25 और 100 — 1 अर्धसूत्री विभाजन से 4 परागकण (25 विभाजन = 100 परागकण) पर केवल 1 कार्यशील अंडकोश",
-        "आक्रामकता सूचकांक — आक्रामकता सूचकांक (Aggressivity) अंतःफसली में एक घटक फसल की दूसरी फसल पर प्रतिस्पर",
-        "मृदा अपरदनीयता कारक — आक्रामकता सूचकांक (Aggressivity) अंतःफसली में एक घटक फसल की दूसरी फसल पर प्रतिस्पर"
+        "मृदा अपरदनीयता (Erodibility) कारक",
+        "संरक्षण अभ्यास कारक",
+        "वर्षा अपरदन क्षमता (Erosivity) कारक",
+        "ढलान लंबाई कारक"
       ],
-      "a": 3,
-      "ee": "'Soil erodibility factor' is mismatched; its correct fact is: USLE (Wischmeier & Smith): R = Rainfall erosivity, K = Soil erodibility, LS = Slope length & steepness, C.",
-      "eh": "'मृदा अपरदनीयता कारक' गलत सुमेलित है; सही तथ्य: USLE में R वर्षा अपरदनशीलता, K मृदा अपरदनीयता, LS ढलान, C फसल प्रबंधन तथा P संरक्षण अभ्यास कारक को दर्शात।"
+      "a": 0,
+      "ee": "USLE (Wischmeier & Smith): R = rainfall erosivity, K = soil erodibility, LS = topographic slope length/steepness, C = cover/management, P = support practice.",
+      "eh": "USLE में R = वर्षा अपरदन क्षमता, K = मृदा अपरदनीयता, LS = ढलान कारक, C = फसल प्रबंधन तथा P = संरक्षण अभ्यास।"
     },
     {
       "s": "A",
@@ -430,44 +430,44 @@
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "Regarding Zinc & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "जस्ता (जिंक) एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "The introduced Mexican chrysomelid beetle Zygogramma bicolorata is a classical biological control agent targeting which invasive weed?",
+      "qh": "मेक्सिको से लाया गया क्राइसोमेलिड भृंग जाइगोग्रामा बाइकोलोराटा किस आक्रामक खरपतवार के जैविक नियंत्रण हेतु प्रयुक्त होता है?",
       "oe": [
-        "Xanthomonas axonopodis punicae — Xanthomonas axonopodis pv. punicae (oily spot / telia blight) causes up to 60–80%",
-        "Parthenium hysterophorus — Superoxide Dismutase (SOD) dismutates O2•− into H2O2, and Catalase (CAT) / Ascorba",
-        "Zinc — All-India ICAR-IISS surveys confirm Zinc (~36.5% soils deficient) is India's most",
-        "SOD and Catalase — Superoxide Dismutase (SOD) dismutates O2•− into H2O2, and Catalase (CAT) / Ascorba"
+        "Eichhornia crassipes",
+        "Parthenium hysterophorus",
+        "Cyperus rotundus",
+        "Lantana camara"
       ],
       "oh": [
-        "जैंथोमोनास एक्सोनोपोडिस प्यूनिसी — अनार का तैलीय धब्बा/जीवाणु झुलसा जैंथोमोनास एक्सोनोपोडिस प्यूनिसी से होता है।",
-        "पार्थेनियम हिस्टेरोफोरस — सुपरऑक्साइड डिसम्यूटेज़ (SOD) सुपरऑक्साइड को H2O2 में तथा कैटालेज़/परऑक्सीडेज़ H2O",
-        "जस्ता (जिंक) — ICAR-IISS सर्वेक्षण के अनुसार भारत में जिंक (~36.5% मृदाएँ) सर्वाधिक व्यापक सूक्ष्",
-        "SOD एवं कैटालेज़ — सुपरऑक्साइड डिसम्यूटेज़ (SOD) सुपरऑक्साइड को H2O2 में तथा कैटालेज़/परऑक्सीडेज़ H2O"
+        "आइकॉर्निया क्रैसिपेस (जलकुंभी)",
+        "पार्थेनियम हिस्टेरोफोरस (गाजर घास)",
+        "साइपेरस रोटंडस (मोथा)",
+        "लैंटाना कमारा"
       ],
       "a": 1,
-      "ee": "'Parthenium hysterophorus' is mismatched; its correct fact is: Zygogramma bicolorata defoliates Parthenium (carrot grass); Neochetina spp. targets Eichhornia; Crocidose.",
-      "eh": "'पार्थेनियम हिस्टेरोफोरस' गलत सुमेलित है; सही तथ्य: ज़ाइगोग्रामा बाइकोलोराटा गाजर घास (Parthenium) का जैविक शत्रु है; नियोचेटिना जलकुंभी और डैक्टाइलोपियस नाग।"
+      "ee": "Zygogramma bicolorata defoliates Parthenium hysterophorus (carrot grass); Neochetina weevils target water hyacinth (Eichhornia crassipes).",
+      "eh": "जाइगोग्रामा बाइकोलोराटा गाजर घास (पार्थेनियम) को नष्ट करता है, जबकि निओकेटिना घुन जलकुंभी के जैविक नियंत्रण में प्रयुक्त होता है।"
     },
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Regarding Kresek phase & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "क्रेसेक अवस्था एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Substitution of a lower-valence cation (e.g., Al3+ for Si4+ or Mg2+ for Al3+) inside the crystal lattice of silicate clay minerals generates:",
+      "qh": "सिलिकेट मृत्तिका खनिजों की क्रिस्टल जालक में उच्च संयोजकता वाले धनायन के स्थान पर निम्न संयोजकता धनायन (जैसे Si4+ के स्थान पर Al3+) आने से उत्पन्न होता है:",
       "oe": [
-        "Yellow rust (Puccinia striiformis) — Yellow/stripe rust (P. striiformis) forms linear lemon-yellow stripes; Brown/leaf ",
-        "Permanent negative charge — Yellow/stripe rust (P. striiformis) forms linear lemon-yellow stripes; Brown/leaf ",
-        "Kresek phase — Kresek (systemic vascular wilting 1–3 weeks after transplanting) causes complete d",
-        "Sulphur — Sulphur (absorbed as SO4²-) is integral to cysteine, methionine, coenzyme-A, and g"
+        "Permanent negative charge",
+        "Zero net surface charge",
+        "Temporary neutral dipole",
+        "pH-dependent positive charge"
       ],
       "oh": [
-        "पीला रतुआ (Puccinia striiformis) — पीला रतुआ (P. striiformis) पत्तियों पर सीधी पीली धारियाँ बनाता है, जबकि भूरा रतुआ ",
-        "स्थायी ऋणात्मक आवेश — पीला रतुआ (P. striiformis) पत्तियों पर सीधी पीली धारियाँ बनाता है, जबकि भूरा रतुआ ",
-        "क्रेसेक अवस्था — रोपाई के 1–3 सप्ताह बाद पौधे का पूर्ण मुरझाना क्रेसेक अवस्था कहलाता है; कटे तने को",
-        "सल्फर (गंधक) — सल्फर (SO4²⁻ रूप में अवशोषित) सिस्टीन व मेथियोनीन का घटक है और तिलहनी फसलों में ते"
+        "स्थायी ऋणात्मक आवेश",
+        "शून्य शुद्ध सतही आवेश",
+        "अस्थायी उदासीन द्विध्रुव",
+        "pH-आधारित धनात्मक आवेश"
       ],
-      "a": 1,
-      "ee": "'Permanent negative charge' is mismatched; its correct fact is: Isomorphous substitution (higher-valency cation replaced by lower-valency cation of similar size) creates.",
-      "eh": "'स्थायी ऋणात्मक आवेश' गलत सुमेलित है; सही तथ्य: उच्च संयोजकता वाले धनायन का निम्न संयोजकता वाले धनायन से प्रतिस्थापन क्ले पर स्थायी ऋणात्मक आवेश उत्पन्न ।"
+      "a": 0,
+      "ee": "Isomorphous substitution creates permanent, pH-independent negative charge inside 2:1 clay lattices (like montmorillonite and vermiculite).",
+      "eh": "समआकृतिक प्रतिस्थापन (Isomorphous substitution) 2:1 मृत्तिका खनिजों में स्थायी तथा pH-स्वतंत्र ऋणात्मक आवेश उत्पन्न करता है।"
     },
     {
       "s": "A",
@@ -556,23 +556,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Regarding Systemics act at a single target sit & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "प्रणालीगत केवल एकल लक्ष्य पर कार्य क एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Who defined Inoculum Potential as 'the energy of growth of a parasite available for infection of a host at the surface of the host organ'?",
+      "qh": "इनोकुलम पोटेंशियल (Inoculum Potential) को 'परपोषी सतह पर संक्रमण हेतु परजीवी की वृद्धि ऊर्जा' के रूप में किसने परिभाषित किया?",
       "oe": [
-        "Pseudomonas striata & Aspergillus awamori — Bacillus megaterium var. phosphaticum, Pseudomonas striata (bacteria), and Aspergi",
-        "Energy of growth available for infection — Bacillus megaterium var. phosphaticum, Pseudomonas striata (bacteria), and Aspergi",
-        "Systemics act at a single target site — Single-site systemic fungicides can be bypassed by a single point mutation in the ",
-        "Maternal cytoplasmic inheritance — Organellar genes (chloroplast/mitochondrial DNA) are transmitted almost exclusivel"
+        "H.H. Flor",
+        "E.J. Butler",
+        "S.D. Garrett",
+        "J.E. Vanderplank"
       ],
       "oh": [
-        "स्यूडोमोनास स्ट्रिएटा व एस्परजिलस अवामोरी — स्यूडोमोनास स्ट्रिएटा, बैसिलस मेगाटेरियम (जीवाणु) तथा एस्परजिलस अवामोरी (कवक) कार्",
-        "संक्रमण हेतु रोगजनक की उपलब्ध वृद्धि ऊर्जा — स्यूडोमोनास स्ट्रिएटा, बैसिलस मेगाटेरियम (जीवाणु) तथा एस्परजिलस अवामोरी (कवक) कार्",
-        "प्रणालीगत केवल एकल लक्ष्य पर कार्य करते है — प्रणालीगत कवकनाशी एकल एंजाइम लक्ष्य पर कार्य करते हैं जहाँ एक उत्परिवर्तन से प्रति",
-        "मातृ कोशिकाद्रव्यी वंशागति — हरितलवक व माइटोकॉन्ड्रियल DNA अंडाणु कोशिकाद्रव्य से संतान में जाते हैं, जिससे व्य"
+        "एच.एच. फ्लोर",
+        "ई.जे. बटलर",
+        "एस.डी. गैरेट",
+        "जे.ई. वांडरप्लांक"
       ],
-      "a": 1,
-      "ee": "'Energy of growth available for infection' is mismatched; its correct fact is: S.D. Garrett (1956) defined Inoculum Potential as 'the energy of growth of a pathogen available for infec.",
-      "eh": "'संक्रमण हेतु रोगजनक की उपलब्ध वृद्धि ऊर्जा' गलत सुमेलित है; सही तथ्य: एस.डी. गैरेट (1956) के अनुसार इनोकुलम पोटेंशियल पोषी अंग की सतह पर संक्रमण हेतु उपलब्ध रोगजनक की वृद्धि ऊ।"
+      "a": 2,
+      "ee": "S.D. Garrett (1956) defined inoculum potential as the energy of growth available for infection at the host surface, integrating inoculum density and vigour.",
+      "eh": "एस.डी. गैरेट (1956) ने इनोकुलम पोटेंशियल को परपोषी सतह पर संक्रमण के लिए उपलब्ध परजीवी की वृद्धि ऊर्जा के रूप में परिभाषित किया।"
     },
     {
       "s": "A",
@@ -661,23 +661,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Regarding Aggressivity index & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "आक्रामकता सूचकांक एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which class of carotenoid-derived plant hormones simultaneously inhibits axillary shoot branching and acts as a root-exuded signal stimulating arbuscular mycorrhizal fungi and Striga germination?",
+      "qh": "कैरोटिनॉइड से व्युत्पन्न कौन-सा पादप हार्मोन पार्श्व शाखाओं को रोकता है तथा जड़ से स्रावित होकर माइकोराइजा व स्ट्राइगा अंकुरण को प्रेरित करता है?",
       "oe": [
-        "Strigolactones — Visual single-plant selection in F2 fails for low-heritability quantitative traits",
-        "F4–F5 replicated progeny testing — Visual single-plant selection in F2 fails for low-heritability quantitative traits",
-        "Aggressivity index — Aggressivity (McGilchrist, 1965) measures how much the relative yield increase in ",
-        "1 : 4 : 6 : 4 : 1 — For 2 additive gene pairs (4 alleles), binomial expansion (1+1)^4 gives 5 phenotyp"
+        "Strigolactones",
+        "Cytokinins",
+        "Brassinosteroids",
+        "Salicylates"
       ],
       "oh": [
-        "स्ट्रिगोलैक्टोन्स — निम्न वंशागतित्व वाले मात्रात्मक लक्षणों के लिए F2 दृश्य चयन अप्रभावी होता है; F4–",
-        "F4–F5 में पुनरावृत्त संतति परीक्षण — निम्न वंशागतित्व वाले मात्रात्मक लक्षणों के लिए F2 दृश्य चयन अप्रभावी होता है; F4–",
-        "आक्रामकता सूचकांक — आक्रामकता सूचकांक (Aggressivity) अंतःफसली में एक घटक फसल की दूसरी फसल पर प्रतिस्पर",
-        "1 : 4 : 6 : 4 : 1 — दो योज्य जीन जोड़ों के लिए द्विपद विस्तार से 5 रंग श्रेणियाँ 1 : 4 : 6 : 4 : 1 अनु"
+        "स्ट्राइगोलैक्टोन्स",
+        "साइटोकाइनिन",
+        "ब्रैसिनोस्टेरॉइड्स",
+        "सैलिसिलेट्स"
       ],
       "a": 0,
-      "ee": "'Strigolactones' is mismatched; its correct fact is: Strigolactones inhibit axillary shoot branching, promote arbuscular mycorrhizal hyphal branching under P .",
-      "eh": "'स्ट्रिगोलैक्टोन्स' गलत सुमेलित है; सही तथ्य: स्ट्रिगोलैक्टोन्स पार्श्व शाखा वृद्धि रोकते हैं, VAM कवक सहजीवन बढ़ाते हैं तथा परजीवी स्ट्राइगा बीजों के ।"
+      "ee": "Strigolactones act internally to suppress shoot branching and externally in the rhizosphere to trigger AM fungal hyphal branching and parasitic Striga seed germination.",
+      "eh": "स्ट्राइगोलैक्टोन्स पौधे के भीतर शाखा वृद्धि रोकते हैं और मृदा में माइकोराइजा कवक व परजीवी स्ट्राइगा के अंकुरण को प्रेरित करते हैं।"
     },
     {
       "s": "A",
@@ -955,23 +955,23 @@
     {
       "s": "A",
       "source_type": "Combined_N47_N48",
-      "qe": "Regarding Prothoracic gland & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "प्रोथोरेसिक ग्रंथि एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which form of parthenogenesis produces exclusively female offspring without fertilization, as seen in summer generations of aphids?",
+      "qh": "निषेचन के बिना केवल मादा संतति उत्पन्न करने वाली अनिषेकजनन (Parthenogenesis) क्रिया, जो गर्मियों में माहूँ में दिखती है, क्या कहलाती है?",
       "oe": [
-        "Knowledge -> Persuasion -> Decision -> Imp — Rogers' revised 5-stage Innovation-Decision Process: Knowledge -> Persuasion -> De",
-        "Draft control system — Draft control senses soil resistance via the top link and automatically raises/low",
-        "Prothoracic gland — Brain neurosecretory cells -> PTTH (via corpora cardiaca) -> stimulates Prothoraci",
-        "Thelytoky — Draft control senses soil resistance via the top link and automatically raises/low"
+        "Thelytoky",
+        "Arrhenotoky",
+        "Polyembryony",
+        "Amphitoky"
       ],
       "oh": [
-        "ज्ञान → अनुनय → निर्णय → कार्यान्वयन → पुष — रोजर्स की संशोधित नवाचार-निर्णय प्रक्रिया का क्रम: ज्ञान → अनुनय → निर्णय → कार्या",
-        "ड्राफ्ट नियंत्रण प्रणाली — ड्राफ्ट नियंत्रण प्रणाली टॉप लिंक द्वारा मृदा प्रतिरोध भाँपकर हल की गहराई स्वतः नि",
-        "प्रोथोरेसिक ग्रंथि — मस्तिष्क का PTTH प्रोथोरेसिक ग्रंथि को एक्डाइसोन स्रावित करने हेतु प्रेरित करता है",
-        "थेलिटोकी — ड्राफ्ट नियंत्रण प्रणाली टॉप लिंक द्वारा मृदा प्रतिरोध भाँपकर हल की गहराई स्वतः नि"
+        "थेलीटोकी",
+        "ऐरेहिनोटोकी",
+        "बहुभ्रूणता",
+        "एम्फीटोकी"
       ],
-      "a": 3,
-      "ee": "'Thelytoky' is mismatched; its correct fact is: Thelytoky produces only females (aphids in summer); arrhenotoky produces only haploid males (honeybee dro.",
-      "eh": "'थेलिटोकी' गलत सुमेलित है; सही तथ्य: थेलिटोकी में केवल मादाएं (माहू), एरेहिनोटोकी में केवल नर (मधुमक्खी ड्रोन) और एम्फिटोकी में दोनों लिंग उत्।"
+      "a": 0,
+      "ee": "Thelytoky yields only females (e.g., aphids in summer); arrhenotoky yields haploid males (honeybee drones); amphitoky yields either sex.",
+      "eh": "थेलीटोकी से केवल मादा (माहूँ), ऐरेहिनोटोकी से केवल नर (मधुमक्खी ड्रोन) तथा एम्फीटोकी से दोनों लिंग उत्पन्न होते हैं।"
     },
     {
       "s": "A",
@@ -1270,23 +1270,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Regarding NABARD & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "नाबार्ड (NABARD) एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In India's rainfed agriculture classification based on annual rainfall, what is the rainfall range defining 'Dryland Farming'?",
+      "qh": "वार्षिक वर्षा के आधार पर भारतीय वर्षा-आधारित कृषि वर्गीकरण में 'शुष्कभूमि खेती' (Dryland farming) का वर्षा परास कितना होता है?",
       "oe": [
-        "NABARD — National Bank for Agriculture and Rural Development (NABARD, HQ Mumbai) was establ",
-        "Chisel plough — A chisel plough or subsoiler shatters compacted plough soles at 30–50 cm depth wit",
-        "750–1150 mm — Albugo candida belongs to Oomycetes (Peronosporales), producing chains of zoospora",
-        "Oomycete fungus-like organism — Albugo candida belongs to Oomycetes (Peronosporales), producing chains of zoospora"
+        "750–1150 mm",
+        "1150–1500 mm",
+        "Above 2000 mm",
+        "Less than 750 mm"
       ],
       "oh": [
-        "नाबार्ड (NABARD) — नाबार्ड (मुख्यालय मुंबई) की स्थापना 12 जुलाई 1982 को बी. शिवरामन समिति (CRAFICARD)",
-        "चिज़ल हल — चिज़ल हल (Chisel plough) मृदा को पलटे बिना 30–50 सेमी गहराई पर सख्त परत तोड़कर जल ",
-        "750–1150 मिमी — एल्बुगो कैंडिडा ओमाइसिटी (पेरनोस्पोरेल्स) है जिसमें ऊस्पोर बनते हैं, अतः इस पर मेट",
-        "ओमाइसिटी कवक-सदृश जीव — एल्बुगो कैंडिडा ओमाइसिटी (पेरनोस्पोरेल्स) है जिसमें ऊस्पोर बनते हैं, अतः इस पर मेट"
+        "750–1150 मिमी",
+        "1150–1500 मिमी",
+        "2000 मिमी से अधिक",
+        "750 मिमी से कम"
       ],
-      "a": 2,
-      "ee": "'750–1150 mm' is mismatched; its correct fact is: Dry farming: <750 mm (LGP <75 days); Dryland farming: 750–1150 mm (LGP 75–120 days); Rainfed farming: >11.",
-      "eh": "'750–1150 मिमी' गलत सुमेलित है; सही तथ्य: शुष्क खेती: <750 मिमी; शुष्क भूमि खेती: 750–1150 मिमी; वर्षा आधारित खेती: >1150 मिमी।।"
+      "a": 0,
+      "ee": "Classification: Dry farming < 750 mm (LGP <75 days); Dryland farming 750–1150 mm (LGP 75–120 days); Rainfed farming > 1150 mm (LGP >120 days).",
+      "eh": "वर्गीकरण: शुष्क खेती <750 मिमी; शुष्कभूमि खेती 750–1150 मिमी; वर्षा-आधारित खेती >1150 मिमी वार्षिक वर्षा।"
     },
     {
       "s": "A",
@@ -1333,23 +1333,23 @@
     {
       "s": "A",
       "source_type": "Combined_N45_N46",
-      "qe": "Regarding Podzolization & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "पॉडजोलीकरण एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which antioxidant enzyme forms the first line of defence against reactive oxygen species (ROS) by dismutating superoxide radicals into H2O2 and O2?",
+      "qh": "कौन-सा एंटीऑक्सीडेंट एंजाइम सुपरऑक्साइड मूलकों को H2O2 व O2 में बदलकर ROS के विरुद्ध प्रथम रक्षा पंक्ति बनाता है?",
       "oe": [
-        "Podzolization — Podzolization removes sesquioxides (Fe2O3, Al2O3) and humus under acidic condition",
-        "Barley (Hordeum vulgare) — Two-row barley (Hordeum vulgare) is the premier malting cereal due to high diastat",
-        "Superoxide dismutase (SOD) — Chrysanthemum (Queen of the East) is a classic quantitative short-day plant; growe",
-        "Chrysanthemum (Dendranthema) — Chrysanthemum (Queen of the East) is a classic quantitative short-day plant; growe"
+        "Nitrate reductase",
+        "Ascorbate peroxidase",
+        "Superoxide dismutase (SOD)",
+        "Catalase"
       ],
       "oh": [
-        "पॉडजोलीकरण — पॉडजोलीकरण में अम्लीय परिस्थिति में Fe/Al ऑक्साइड व ह्यूमस नीचे निक्षालित हो जाते",
-        "जौ (Hordeum vulgare) — जौ (Hordeum vulgare) में उच्च एमाइलेज़ सक्रियता के कारण यह माल्ट उद्योग का प्रमुख",
-        "सुपरऑक्साइड डिसम्यूटेज़ (SOD) — गुलदाउदी (पूर्व की रानी) अल्प-प्रदीप्तिकाली फसल है; ब्लैकआउट पर्दों से कृत्रिम लघु",
-        "गुलदाउदी (क्राइसैंथिमम) — गुलदाउदी (पूर्व की रानी) अल्प-प्रदीप्तिकाली फसल है; ब्लैकआउट पर्दों से कृत्रिम लघु"
+        "नाइट्रेट रिडक्टेज",
+        "एस्कॉर्बेट पेरोक्सीडेज",
+        "सुपरऑक्साइड डिसम्यूटेज (SOD)",
+        "कैटालेज"
       ],
       "a": 2,
-      "ee": "'Superoxide dismutase (SOD)' is mismatched; its correct fact is: SOD is the first line of enzymatic ROS defense (2 O2•- + 2 H+ -> H2O2 + O2), after which Catalase (CAT) a.",
-      "eh": "'सुपरऑक्साइड डिसम्यूटेज़ (SOD)' गलत सुमेलित है; सही तथ्य: सुपरऑक्साइड डिसम्यूटेज़ (SOD) प्रथम रक्षा पंक्ति के रूप में O2•⁻ को H2O2 में बदलता है, जिसे बाद में कैटाल।"
+      "ee": "Superoxide dismutase (SOD) catalyzes 2 O2•− + 2 H+ → H2O2 + O2, acting as the first enzymatic barrier against oxidative stress in plants.",
+      "eh": "सुपरऑक्साइड डिसम्यूटेज (SOD) 2 O2•− + 2 H+ → H2O2 + O2 अभिक्रिया उत्प्रेरित कर ऑक्सीडेटिव तनाव में प्रथम एंजाइमिक रक्षा प्रदान करता है।"
     },
     {
       "s": "A",
@@ -1963,23 +1963,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Regarding Shorten internodes and prevent lodgi & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "पर्व छोटा कर फसल गिरना रोकना एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "What is the standard commercial vegetative propagation method for true-to-type multiplication of date palm (Phoenix dactylifera)?",
+      "qh": "खजूर (फीनिक्स डैक्टाइलिफेरा) के मातृ-समान व्यावसायिक वानस्पतिक प्रवर्धन की मानक विधि कौन-सी है?",
       "oe": [
-        "Shorten internodes and prevent lodging — CCC (Cycocel) is an anti-gibberellin growth retardant that reduces internode lengt",
-        "Kaolinite — Kaolinite (1:1 non-expanding) dominates weathered Red and Laterite soils; Vermicul",
-        "Offshoot separation — Sriniketan (1921) by Rabindranath Tagore & L. Elmhirst; Gurgaon (1920) by F.L. Bra",
-        "Sriniketan Project — Sriniketan (1921) by Rabindranath Tagore & L. Elmhirst; Gurgaon (1920) by F.L. Bra"
+        "Offshoot separation",
+        "T-budding",
+        "Softwood cutting",
+        "Air layering"
       ],
       "oh": [
-        "पर्व छोटा कर फसल गिरना रोकना — CCC (साइकोसेल) जिबरेलिन-रोधी रसायन है जो पर्व की लंबाई घटाकर गेहूँ व कपास में फसल ",
-        "काओलिनाइट — काओलिनाइट 1:1 न फैलने वाला खनिज है जिसमें हाइड्रोजन बंध होते हैं और यह लाल व लैटेर",
-        "ऑफशूट पृथक्करण — श्रीनिकेतन (1921) रवींद्रनाथ टैगोर, गुड़गांव एफ.एल. ब्रेन, मार्थंडम स्पेंसर हैच और",
-        "श्रीनिकेतन परियोजना — श्रीनिकेतन (1921) रवींद्रनाथ टैगोर, गुड़गांव एफ.एल. ब्रेन, मार्थंडम स्पेंसर हैच और"
+        "ऑफशूट (सकर्स) पृथक्करण",
+        "T-कलिकायन",
+        "कोमल काष्ठ कलम",
+        "गूटी (एयर लेयरिंग)"
       ],
-      "a": 2,
-      "ee": "'Offshoot separation' is mismatched; its correct fact is: Date palm is dioecious and heterozygous; commercial female cultivars (Barhee, Medjool, Khadrawy) are prop.",
-      "eh": "'ऑफशूट पृथक्करण' गलत सुमेलित है; सही तथ्य: खजूर एकलिंगाश्रयी है; अतः व्यावसायिक मादा बागान हेतु आधार से निकलने वाले ऑफशूट (या ऊतक संवर्धन) का प्रयोग।"
+      "a": 0,
+      "ee": "Because date palm is dioecious and heterozygous, commercial female cultivars (Barhee, Medjool) are propagated true-to-type via offshoots (suckers) or tissue culture.",
+      "eh": "खजूर एकलिंगाश्रयी व विषमयुग्मज होने से इसकी व्यावसायिक मादा किस्मों का प्रवर्धन ऑफशूट पृथक्करण या ऊतक संवर्धन द्वारा किया जाता है।"
     },
     {
       "s": "A",
@@ -2068,23 +2068,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Regarding Boring into terminal shoots causing  & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "शीर्ष प्ररोह में छेद कर मुरझाना व झु एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "During Meiosis I prophase, crossing over (genetic recombination) mediated by recombination nodules occurs specifically at which substage?",
+      "qh": "अर्धसूत्री विभाजन I के प्रोफेज के दौरान, जीन विनिमय (Crossing over) विशेष रूप से किस उप-अवस्था में संपन्न होता है?",
       "oe": [
-        "Pachytene — Female mango mealybugs lay eggs in soil during May; wrapping 25-30 cm wide 400-gau",
-        "Alkathene slippery trunk banding — Female mango mealybugs lay eggs in soil during May; wrapping 25-30 cm wide 400-gau",
-        "Boring into terminal shoots causing flarin — Earias vittella / E. insulana (spotted bollworms) cause 'shoot boring/drooping' in",
-        "SPS Agreement — SPS (Agreement on the Application of Sanitary and Phytosanitary Measures) governs "
+        "Zygotene",
+        "Diakinesis",
+        "Pachytene",
+        "Leptotene"
       ],
       "oh": [
-        "पैकीटीन — दिसंबर में आम के तने के चारों ओर 25-30 सेमी चौड़ी चिकनी एल्काथीन (पॉलीथीन) पट्टी व",
-        "तने पर फिसलनदार एल्काथीन पट्टी बाँधकर — दिसंबर में आम के तने के चारों ओर 25-30 सेमी चौड़ी चिकनी एल्काथीन (पॉलीथीन) पट्टी व",
-        "शीर्ष प्ररोह में छेद कर मुरझाना व झुकना पै — चित्तीदार बॉलवर्म (Earias vittella) प्रारंभिक अवस्था में कपास के कोमल शीर्ष प्ररोह",
-        "SPS समझौता — SPS (स्वच्छता एवं पादप-स्वच्छता उपाय समझौता) खाद्य सुरक्षा, कीटनाशक MRL व पादप संग"
+        "जाइगोटीन",
+        "डायाकाइनेसिस",
+        "पैकीटीन",
+        "लेप्टोटीन"
       ],
-      "a": 0,
-      "ee": "'Pachytene' is mismatched; its correct fact is: Zygotene = synapsis (bivalent/synaptonemal complex); Pachytene = crossing over (recombination nodules); D.",
-      "eh": "'पैकीटीन' गलत सुमेलित है; सही तथ्य: ज़ाइगोटीन में सिनैप्सिस, पैकीटीन में क्रॉसिंग ओवर, डिप्लोटीन में कायाज़्मेटा और डायकाइनेसिस में टर्मिनलाइ।"
+      "a": 2,
+      "ee": "Zygotene = synapsis (pairing of homologues); Pachytene = crossing over between non-sister chromatids; Diplotene = chiasmata visible as homologues separate.",
+      "eh": "जाइगोटीन में युग्मन (Synapsis), पैकीटीन में जीन विनिमय (Crossing over) और डिप्लोटीन में कायज्मेटा स्पष्ट दिखाई देते हैं।"
     },
     {
       "s": "A",

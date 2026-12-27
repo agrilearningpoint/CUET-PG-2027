@@ -73,23 +73,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Regarding Tensiometer & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "टेंसियोमीटर एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In R.H. Painter's classification of host-plant resistance to insects, adverse effects on pest biology, survival, or fecundity after feeding define:",
+      "qh": "कीटों के प्रति परपोषी पादप प्रतिरोध के आर.एच. पेंटर वर्गीकरण में, भोजन करने के बाद कीट की वृद्धि, जीवित रहने या प्रजनन पर प्रतिकूल प्रभाव कहलाता है:",
       "oe": [
-        "Top working — Top working (using cleft, bark, or veneer grafting on dehorned scaffold branches) ",
-        "Antibiosis — Top working (using cleft, bark, or veneer grafting on dehorned scaffold branches) ",
-        "Tensiometer — Tensiometers (irrometers) lose water column continuity via air entry beyond ~0.85 ",
-        "White and Azur blue — Indian seed tag colors: Breeder seed = Golden yellow; Foundation seed = White; Cer"
+        "Escape",
+        "Antibiosis",
+        "Antixenosis",
+        "Tolerance"
       ],
       "oh": [
-        "टॉप वर्किंग — टॉप वर्किंग द्वारा पुराने या निम्न कोटि के वृक्षों की शाखाओं पर उत्कृष्ट किस्म की ",
-        "एंटीबायोसिस (प्रतिजीविता) — टॉप वर्किंग द्वारा पुराने या निम्न कोटि के वृक्षों की शाखाओं पर उत्कृष्ट किस्म की ",
-        "टेंसियोमीटर — टेंसियोमीटर केवल 0 से 0.85 बार तनाव तक कार्य करता है (इससे अधिक पर वायु प्रवेश हो ",
-        "सफेद और एज़्योर नीला — भारतीय बीज टैग रंग: प्रजनक बीज = सुनहरा पीला, आधार बीज = सफेद, प्रमाणित बीज = एज़्"
+        "पलायन (Escape)",
+        "एंटीबायोसिस",
+        "एंटीजेनोसिस",
+        "सहिष्णुता (Tolerance)"
       ],
       "a": 1,
-      "ee": "'Antibiosis' is mismatched; its correct fact is: Painter's three mechanisms: Non-preference/Antixenosis (host avoided for feeding/oviposition), Antibiosis.",
-      "eh": "'एंटीबायोसिस (प्रतिजीविता)' गलत सुमेलित है; सही तथ्य: एंटीबायोसिस में पौधे के रसायन कीट की वृद्धि व प्रजनन घटाते हैं, एंटीज़ीनोसिस में कीट पौधे से बचता है, और ।"
+      "ee": "Painter's three mechanisms: Antixenosis (non-preference for feeding/oviposition), Antibiosis (negative physiological effect on pest), and Tolerance (plant recovers despite damage).",
+      "eh": "पेंटर के तीन तंत्र: एंटीजेनोसिस (अरुचि), एंटीबायोसिस (कीट जैविकी पर प्रतिकूल प्रभाव) और सहिष्णुता (क्षति सहकर उपज बनाए रखना)।"
     },
     {
       "s": "A",
@@ -283,23 +283,23 @@
     {
       "s": "A",
       "source_type": "Combined_N03_N04",
-      "qe": "Regarding Competition and induced resistance & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "प्रतिस्पर्धा व प्रेरित प्रतिरोधकता एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Internal fruit necrosis in aonla (cv. Francis) and black tip/internal necrosis in mango are commonly linked to deficiency of:",
+      "qh": "आँवला (किस्म फ्रांसिस) में आंतरिक फल ऊतकक्षय (Internal necrosis) किस सूक्ष्म पोषक तत्व की कमी से होता है?",
       "oe": [
-        "Leaf Area Index — Leaf Area Index (Watson, 1947) = Total Leaf Area / Ground Area. Optimal LAI for ma",
-        "Competition and induced resistance — Trichoderma colonizes the rhizosphere aggressively, outcompetes pathogens for spac",
-        "Boron deficiency — Leaf Area Index (Watson, 1947) = Total Leaf Area / Ground Area. Optimal LAI for ma",
-        "Repressor protein — Allolactose binds to the lac repressor protein (encoded by lacI), causing a confor"
+        "Zinc",
+        "Copper",
+        "Manganese",
+        "Boron"
       ],
       "oh": [
-        "पर्ण क्षेत्र सूचकांक (LAI) — पर्ण क्षेत्र सूचकांक (वाटसन, 1947) = कुल पर्ण क्षेत्र / भूमि क्षेत्रफल; अनाज फसलों",
-        "प्रतिस्पर्धा व प्रेरित प्रतिरोधकता — ट्राइकोडर्मा राइजोस्फीयर में तीव्र प्रतिस्पर्धा, काइटिनेज़ द्वारा परजीविता और पौधो",
-        "बोरॉन की कमी — पर्ण क्षेत्र सूचकांक (वाटसन, 1947) = कुल पर्ण क्षेत्र / भूमि क्षेत्रफल; अनाज फसलों",
-        "दमनकारी प्रोटीन — एलोलैक्टोज दमनकारी (Repressor) प्रोटीन से जुड़कर उसे निष्क्रिय कर देता है जिससे ऑप"
+        "जिंक",
+        "ताँबा",
+        "मैंगनीज",
+        "बोरॉन"
       ],
-      "a": 2,
-      "ee": "'Boron deficiency' is mismatched; its correct fact is: Boron deficiency causes brown necrotic tissues inside aonla (Francis) and mango fruits; foliar spray of 0.",
-      "eh": "'बोरॉन की कमी' गलत सुमेलित है; सही तथ्य: बोरॉन की कमी से आँवला (फ्रांसिस) और आम के गूदे में भूरा ऊतकक्षय होता है; सितंबर–अक्टूबर में 0.6% बोरेक्स ।"
+      "a": 3,
+      "ee": "Boron deficiency causes brown necrotic tissue inside aonla (cv. Francis) and mango fruits; foliar spray of 0.6% borax corrects it effectively.",
+      "eh": "बोरॉन की कमी से आँवला (फ्रांसिस) व आम में आंतरिक ऊतकक्षय होता है; 0.6% बोरेक्स के पर्णीय छिड़काव से इसका निवारण होता है।"
     },
     {
       "s": "A",
@@ -598,23 +598,23 @@
     {
       "s": "A",
       "source_type": "Combined_N03_N04",
-      "qe": "Regarding Early majority and late majority & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "प्रारंभिक बहुमत व विलंबित बहुमत एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Which major tephritid fruit fly pest of mango lays eggs beneath the fruit peel and is monitored/trapped with methyl eugenol?",
+      "qh": "आम का कौन-सा प्रमुख फल मक्खी कीट छिलके के नीचे अंडे देता है और मेथिल यूजेनॉल ट्रैप से नियंत्रित/मॉनिटर किया जाता है?",
       "oe": [
-        "Bactrocera dorsalis (Fruit fly) — Propping/trashing prevents lodging during strong monsoon winds, which otherwise lo",
-        "Prevent crop lodging — Propping/trashing prevents lodging during strong monsoon winds, which otherwise lo",
-        "Early majority and late majority — Rogers' adopter shares: Innovators (2.5%), Early Adopters (13.5%), Early Majority ",
-        "0.5 M NaHCO3 at pH 8.5 — Olsen's method uses 0.5 M NaHCO3 (pH 8.5) for neutral/alkaline/calcareous soils; B"
+        "Rastrococcus iceryoides",
+        "Amritodus atkinsoni",
+        "Sternochetus mangiferae",
+        "Bactrocera dorsalis"
       ],
       "oh": [
-        "बैक्ट्रोसेरा डॉर्सैलिस (फल मक्खी) — रैपिंग व प्रॉपिंग से तेज हवाओं में गन्ना गिरने (Lodging) से बचता है और शर्करा की म",
-        "फसल गिरने से रोकना — रैपिंग व प्रॉपिंग से तेज हवाओं में गन्ना गिरने (Lodging) से बचता है और शर्करा की म",
-        "प्रारंभिक बहुमत व विलंबित बहुमत — रोजर्स के वर्ग: नवप्रवर्तक 2.5%, प्रारंभिक अंगीकरणकर्ता 13.5%, प्रारंभिक बहुमत 34%",
-        "pH 8.5 पर 0.5 M NaHCO3 — क्षारीय व चूनायुक्त मृदाओं के लिए ओल्सन विधि (0.5 M NaHCO3, pH 8.5) और अम्लीय मृदा"
+        "रास्ट्रोकोकस आइसेरियोइड्स",
+        "एम्रिटोडस एटकिंसोनी",
+        "स्टर्नोकीटस मैंगीफेरी",
+        "बैक्ट्रोसेरा डॉर्सेलिस"
       ],
-      "a": 0,
-      "ee": "'Bactrocera dorsalis (Fruit fly)' is mismatched; its correct fact is: Oriental fruit fly (Bactrocera dorsalis) oviposits beneath fruit skin; maggots feed on pulp causing rotti.",
-      "eh": "'बैक्ट्रोसेरा डॉर्सैलिस (फल मक्खी)' गलत सुमेलित है; सही तथ्य: आम की फल मक्खी (Bactrocera dorsalis) फल के गूदे को सड़ाती है; नर मक्खियों को फँसाने हेतु मिथाइल यूजेनॉल फ।"
+      "a": 3,
+      "ee": "Oriental fruit fly (Bactrocera dorsalis) oviposits under the skin causing fruit rotting and premature drop; male annihilation uses methyl eugenol lures.",
+      "eh": "ओरिएंटल फल मक्खी (बैक्ट्रोसेरा डॉर्सेलिस) फल के छिलके के नीचे अंडे देती है; नरों को आकर्षित करने हेतु मेथिल यूजेनॉल का उपयोग होता है।"
     },
     {
       "s": "A",
@@ -808,23 +808,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Regarding Leaf Area Index & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "पर्ण क्षेत्र सूचकांक (LAI) एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In the E. coli lac operon model, allolactose (the natural inducer) activates transcription by binding directly to the:",
+      "qh": "ई. कोलाई के लैक ओपेरॉन मॉडल में, प्राकृतिक प्रेरक एलोलैक्टोज सीधे किससे जुड़कर अनुलेखन (Transcription) को सक्रिय करता है?",
       "oe": [
-        "Leaf Area Index — Leaf Area Index (Watson, 1947) = Total Leaf Area / Ground Area. Optimal LAI for ma",
-        "Repressor protein — Melanized appressoria accumulate glycerol to generate huge turgor pressure pushing",
-        "181 trees (100 permanent + 81 filler) — A 10×10 grid of permanent trees (100 trees) forms 9×9 = 81 enclosed squares, each ",
-        "Appressorium — Melanized appressoria accumulate glycerol to generate huge turgor pressure pushing"
+        "RNA polymerase sigma",
+        "Operator DNA",
+        "Promoter DNA",
+        "Repressor protein"
       ],
       "oh": [
-        "पर्ण क्षेत्र सूचकांक (LAI) — पर्ण क्षेत्र सूचकांक (वाटसन, 1947) = कुल पर्ण क्षेत्र / भूमि क्षेत्रफल; अनाज फसलों",
-        "दमनकारी प्रोटीन — मेलैनाइज्ड एप्रेसोरियम अत्यधिक स्फीति दाब बनाकर क्यूटिकल को भेदता है, जबकि हॉस्टोर",
-        "181 वृक्ष (100 स्थायी + 81 पूरक) — 10×10 स्थायी वृक्षों (100) के बीच 9×9 = 81 वर्ग बनते हैं, अतः 81 पूरक वृक्ष मिलाकर",
-        "एप्रेसोरियम — मेलैनाइज्ड एप्रेसोरियम अत्यधिक स्फीति दाब बनाकर क्यूटिकल को भेदता है, जबकि हॉस्टोर"
+        "RNA पॉलीमरेज सिग्मा",
+        "ऑपरेटर DNA",
+        "प्रोमोटर DNA",
+        "रिप्रेसर प्रोटीन"
       ],
-      "a": 1,
-      "ee": "'Repressor protein' is mismatched; its correct fact is: Allolactose binds to the lac repressor protein (encoded by lacI), causing a conformational change that pr.",
-      "eh": "'दमनकारी प्रोटीन' गलत सुमेलित है; सही तथ्य: एलोलैक्टोज दमनकारी (Repressor) प्रोटीन से जुड़कर उसे निष्क्रिय कर देता है जिससे ऑपरेटर मुक्त होकर अनुलेखन।"
+      "a": 3,
+      "ee": "Allolactose binds the lacI-encoded repressor protein, altering its shape so it detaches from the operator and allows RNA polymerase to transcribe lacZ, lacY, lacA.",
+      "eh": "एलोलैक्टोज lacI रिप्रेसर प्रोटीन से जुड़कर उसकी आकृति बदल देता है, जिससे वह ऑपरेटर से अलग हो जाता है और अनुलेखन प्रारंभ होता है।"
     },
     {
       "s": "A",
@@ -934,23 +934,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Regarding Rs 72,000 per year & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "₹72,000 प्रति वर्ष एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Excess cytosolic sodium (Na+) toxicity in crop plants primarily disrupts cellular homeostasis of which essential macronutrient due to similar hydrated ionic radius?",
+      "qh": "फसल पौधों की कोशिकाओं में अतिरिक्त सोडियम (Na+) समान जलयोजित आयनिक त्रिज्या के कारण मुख्यतः किस आवश्यक पोषक तत्व के संतुलन को बिगाड़ता है?",
       "oe": [
-        "Base saturation percentage — Base Saturation Percentage (BSP) rises directly with soil pH; acidic Ultisols/Oxis",
-        "Potassium (K⁺) — Base Saturation Percentage (BSP) rises directly with soil pH; acidic Ultisols/Oxis",
-        "Rs 72,000 per year — Straight-Line Annual Depreciation = (Purchase Price − Salvage Value) / Useful Life",
-        "Grow-out test — Grow-Out Test (GOT) evaluates morphological traits of grown-out plants against aut"
+        "Potassium (K+)",
+        "Sulphur (S)",
+        "Iron (Fe)",
+        "Boron (B)"
       ],
       "oh": [
-        "क्षार संतृप्ति प्रतिशतता — क्षार संतृप्ति प्रतिशतता (BSP) मृदा pH के साथ सीधे बढ़ती है; अम्लीय मृदाओं में BSP",
-        "पोटैशियम (K⁺) — क्षार संतृप्ति प्रतिशतता (BSP) मृदा pH के साथ सीधे बढ़ती है; अम्लीय मृदाओं में BSP",
-        "₹72,000 प्रति वर्ष — सीधी रेखा विधि से वार्षिक मूल्यह्रास = (क्रय मूल्य − अवशेष मूल्य) / उपयोगी जीवन =",
-        "ग्रो-आउट परीक्षण — ग्रो-आउट परीक्षण (GOT) में नमूना बीजों को खेत में उगाकर मानक किस्म से तुलना कर आनु"
+        "पोटेशियम (K+)",
+        "गंधक (S)",
+        "लोहा (Fe)",
+        "बोरॉन (B)"
       ],
-      "a": 1,
-      "ee": "'Potassium (K⁺)' is mismatched; its correct fact is: Na⁺ has a similar hydrated ionic radius to K⁺, disrupting cytosolic K⁺/Na⁺ homeostasis and inhibiting K⁺-.",
-      "eh": "'पोटैशियम (K⁺)' गलत सुमेलित है; सही तथ्य: Na⁺ की जलयोजित त्रिज्या K⁺ के समान होने से यह K⁺ का स्थान ले लेता है और K⁺-निर्भर एंजाइमों व प्रोटीन संश्।"
+      "a": 0,
+      "ee": "Na+ competes with K+ for membrane transporters and enzymatic binding sites, disrupting K+/Na+ homeostasis critical for stomatal and enzyme function.",
+      "eh": "Na+ आयन K+ के साथ झिल्ली वाहकों और एंजाइम स्थलों हेतु प्रतिस्पर्धा करता है, जिससे कोशिकीय K+/Na+ संतुलन बिगड़ जाता है।"
     },
     {
       "s": "A",
@@ -1018,23 +1018,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Regarding NDUS criteria & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "NDUS मानदंड एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Olsen's method for estimating available soil phosphorus in neutral, alkaline, and calcareous soils uses which extractant?",
+      "qh": "उदासीन, क्षारीय एवं चूनायुक्त मृदाओं में उपलब्ध फॉस्फोरस मापन की ओल्सन विधि में कौन-सा निष्कर्षक प्रयुक्त होता है?",
       "oe": [
-        "0.5 M NaHCO3 at pH 8.5 — All-India ICAR-IISS surveys confirm Zinc (~36.5% soils deficient) is India's most ",
-        "NDUS criteria — A new variety must satisfy Novelty, Distinctness, Uniformity, and Stability (NDUS)",
-        "Zinc — All-India ICAR-IISS surveys confirm Zinc (~36.5% soils deficient) is India's most ",
-        "Drop to negative values — Well-aerated upland soils have Eh +400 to +700 mV; under submergence, sequential r"
+        "0.5 M NaHCO3 at pH 8.5",
+        "0.005 M DTPA at pH 7.3",
+        "0.03 N NH4F + 0.025 N HCl",
+        "1 N neutral ammonium acetate"
       ],
       "oh": [
-        "pH 8.5 पर 0.5 M NaHCO3 — ICAR-IISS सर्वेक्षण के अनुसार भारत में जिंक (~36.5% मृदाएँ) सर्वाधिक व्यापक सूक्ष्",
-        "NDUS मानदंड — नई किस्म के पंजीकरण हेतु नवीनता, विशिष्टता, एकरूपता और स्थिरता (NDUS) मानदंड पूरा ",
-        "जस्ता (जिंक) — ICAR-IISS सर्वेक्षण के अनुसार भारत में जिंक (~36.5% मृदाएँ) सर्वाधिक व्यापक सूक्ष्",
-        "ऋणात्मक मान तक गिरता है — जलमग्न अवायवीय मृदा में क्रमिक अपचयन के कारण रेडॉक्स विभव (Eh) गिरकर −200 से −300 "
+        "0.5 M NaHCO3 (pH 8.5)",
+        "0.005 M DTPA (pH 7.3)",
+        "0.03 N NH4F + 0.025 N HCl",
+        "1 N उदासीन अमोनियम एसीटेट"
       ],
       "a": 0,
-      "ee": "'0.5 M NaHCO3 at pH 8.5' is mismatched; its correct fact is: Olsen's method uses 0.5 M NaHCO3 (pH 8.5) for neutral/alkaline/calcareous soils; Bray & Kurtz No. 1 (0.03.",
-      "eh": "'pH 8.5 पर 0.5 M NaHCO3' गलत सुमेलित है; सही तथ्य: क्षारीय व चूनायुक्त मृदाओं के लिए ओल्सन विधि (0.5 M NaHCO3, pH 8.5) और अम्लीय मृदाओं के लिए ब्रे-1 विधि (।"
+      "ee": "Olsen's method (1954) uses 0.5 M NaHCO3 (pH 8.5) for alkaline/calcareous soils; Bray & Kurtz No. 1 (NH4F + HCl) is used for acidic soils.",
+      "eh": "ओल्सन विधि (1954) में क्षारीय/चूनायुक्त मृदा हेतु 0.5 M NaHCO3 (pH 8.5) तथा अम्लीय मृदा हेतु ब्रे-1 (NH4F + HCl) उपयोग किया जाता है।"
     },
     {
       "s": "A",
@@ -1165,23 +1165,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Regarding Sardar L-49 & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "सरदार एल-49 एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "The sugarcane intercultural operation of tying adjacent clumps together with dried lower leaves at 6–7 months of age to prevent lodging is called:",
+      "qh": "गन्ने को गिरने से बचाने के लिए 6–7 माह की आयु पर सूखी निचली पत्तियों से आस-पास के गुच्छों को बाँधने की क्रिया क्या कहलाती है?",
       "oe": [
-        "Sardar L-49 — Sardar (Lucknow-49 / L-49) was selected by Dr. G.S. Cheema from Allahabad Safeda s",
-        "Propping (Wrapping) — Breeder seed (produced directly under the originating plant breeder's supervision)",
-        "Three-way cross hybrid — (A × B) × C = Three-way cross hybrid; (A × B) × (C × D) = Double cross; A × OPV =",
-        "Breeder seed — Breeder seed (produced directly under the originating plant breeder's supervision)"
+        "Ratooning",
+        "Propping (Wrapping)",
+        "Topping",
+        "Detasseling"
       ],
       "oh": [
-        "सरदार एल-49 — सरदार (लखनऊ-49) का चयन पुणे में इलाहाबाद सफेदा से किया गया था और यह भारत की सर्वाध",
-        "बंधाई (Propping) — प्रजनक बीज (सुनहरा पीला टैग) का औपचारिक प्रमाणीकरण SSCA नहीं करती, बल्कि प्रजनक की",
-        "त्रि-मार्गी संकर — (A × B) × C को त्रि-मार्गी संकर (Three-way cross) कहते हैं, जबकि (A × B) × (C × D)",
-        "प्रजनक बीज — प्रजनक बीज (सुनहरा पीला टैग) का औपचारिक प्रमाणीकरण SSCA नहीं करती, बल्कि प्रजनक की"
+        "पेड़ी लेना (रैटूनिंग)",
+        "प्रॉपिंग (रैपिंग/बँधाई)",
+        "टॉपिंग",
+        "डीटैसलिंग"
       ],
       "a": 1,
-      "ee": "'Propping (Wrapping)' is mismatched; its correct fact is: Propping/wrapping ties adjacent sugarcane clumps together at 6–7 months age to prevent lodging and preser.",
-      "eh": "'बंधाई (Propping)' गलत सुमेलित है; सही तथ्य: प्रॉपिंग/बंधाई में गन्ने के थानों को आपस में बाँध दिया जाता है जिससे फसल गिरती नहीं और सुक्रोज़ की हानि र।"
+      "ee": "Propping/wrapping at 6–7 months binds canes together using lower dry trash to resist strong winds and prevent lodging.",
+      "eh": "प्रॉपिंग/बँधाई में 6–7 माह पर सूखी निचली पत्तियों से गन्ने के गुच्छों को बाँधा जाता है ताकि तेज हवा में फसल न गिरे।"
     },
     {
       "s": "A",
@@ -1228,23 +1228,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Regarding Incomplete penetrance & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "अपूर्ण पेनेट्रेंस एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "Externally seed-borne smut diseases (such as covered smut of barley and grain smut of sorghum) are effectively controlled by:",
+      "qh": "बाह्य बीज-जनित कंडुआ रोगों (जैसे जौ का आवृत कंडुआ एवं ज्वार का दाना कंडुआ) का प्रभावी नियंत्रण किसके द्वारा होता है?",
       "oe": [
-        "Incomplete penetrance — Penetrance is the percentage of individuals with a given genotype who show the ass",
-        "Sulphur or thiram seed dressing — Bitter gourd (Momordica charantia) contains momordicin, charantin, and polypeptide",
-        "Bitter gourd — Bitter gourd (Momordica charantia) contains momordicin, charantin, and polypeptide",
-        "Milky grain-filling stage — Nymphs and adults of Leptocorisa acuta suck sap exclusively from developing grains"
+        "Foliar copper spray at harvest",
+        "Sulphur or thiram seed dressing",
+        "Soil flooding before flowering",
+        "Hot water treatment only"
       ],
       "oh": [
-        "अपूर्ण पेनेट्रेंस — जब किसी जीनप्ररूप वाले कुछ जीवों में लक्षण बिल्कुल प्रकट न हो, तो उसे अपूर्ण पेनेट",
-        "गंधक या थायरम बीजोपचार — करेला (Momordica charantia) में मोमोर्डिसिन व कैरैंटिन होते हैं जो मधुमेह (रक्त शर",
-        "करेला — करेला (Momordica charantia) में मोमोर्डिसिन व कैरैंटिन होते हैं जो मधुमेह (रक्त शर",
-        "दुग्धावस्था — गंधी बग के निम्फ व वयस्क दुग्धावस्था में बनते दानों का रस चूसकर उन्हें खोखला कर दे"
+        "कटाई पर पर्णीय कॉपर छिड़काव",
+        "गंधक या थीरम द्वारा बीजोपचार",
+        "पुष्पन पूर्व खेत में जलभराव",
+        "केवल उष्ण जल उपचार"
       ],
       "a": 1,
-      "ee": "'Sulphur or thiram seed dressing' is mismatched; its correct fact is: Externally seed-borne smuts (sorghum grain smut, barley covered smut, wheat stinking smut) are cheaply co.",
-      "eh": "'गंधक या थायरम बीजोपचार' गलत सुमेलित है; सही तथ्य: बाह्य बीज-जनित कंडुआ रोगों को 4 ग्राम/किग्रा गंधक चूर्ण या 2–3 ग्राम/किग्रा थायरम से शुष्क बीजोपचार द्वार।"
+      "ee": "Because spores adhere externally to the seed coat, surface seed dressing with sulphur, thiram, or carboxin effectively controls externally seed-borne smuts.",
+      "eh": "चूँकि बीजाणु बीज चोल के बाहर चिपके रहते हैं, अतः गंधक, थीरम या कार्बोक्सिन से बीजोपचार इन रोगों को प्रभावी रूप से नियंत्रित करता है।"
     },
     {
       "s": "A",
@@ -1543,23 +1543,23 @@
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "Regarding Zinc & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "जस्ता (जिंक) एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "The introduced Mexican chrysomelid beetle Zygogramma bicolorata is a classical biological control agent targeting which invasive weed?",
+      "qh": "मेक्सिको से लाया गया क्राइसोमेलिड भृंग जाइगोग्रामा बाइकोलोराटा किस आक्रामक खरपतवार के जैविक नियंत्रण हेतु प्रयुक्त होता है?",
       "oe": [
-        "Xanthomonas axonopodis punicae — Xanthomonas axonopodis pv. punicae (oily spot / telia blight) causes up to 60–80% ",
-        "Parthenium hysterophorus — Superoxide Dismutase (SOD) dismutates O2•− into H2O2, and Catalase (CAT) / Ascorba",
-        "Zinc — All-India ICAR-IISS surveys confirm Zinc (~36.5% soils deficient) is India's most ",
-        "SOD and Catalase — Superoxide Dismutase (SOD) dismutates O2•− into H2O2, and Catalase (CAT) / Ascorba"
+        "Eichhornia crassipes",
+        "Parthenium hysterophorus",
+        "Cyperus rotundus",
+        "Lantana camara"
       ],
       "oh": [
-        "जैंथोमोनास एक्सोनोपोडिस प्यूनिसी — अनार का तैलीय धब्बा/जीवाणु झुलसा जैंथोमोनास एक्सोनोपोडिस प्यूनिसी से होता है।",
-        "पार्थेनियम हिस्टेरोफोरस — सुपरऑक्साइड डिसम्यूटेज़ (SOD) सुपरऑक्साइड को H2O2 में तथा कैटालेज़/परऑक्सीडेज़ H2O",
-        "जस्ता (जिंक) — ICAR-IISS सर्वेक्षण के अनुसार भारत में जिंक (~36.5% मृदाएँ) सर्वाधिक व्यापक सूक्ष्",
-        "SOD एवं कैटालेज़ — सुपरऑक्साइड डिसम्यूटेज़ (SOD) सुपरऑक्साइड को H2O2 में तथा कैटालेज़/परऑक्सीडेज़ H2O"
+        "आइकॉर्निया क्रैसिपेस (जलकुंभी)",
+        "पार्थेनियम हिस्टेरोफोरस (गाजर घास)",
+        "साइपेरस रोटंडस (मोथा)",
+        "लैंटाना कमारा"
       ],
       "a": 1,
-      "ee": "'Parthenium hysterophorus' is mismatched; its correct fact is: Zygogramma bicolorata defoliates Parthenium (carrot grass); Neochetina spp. targets Eichhornia; Crocidose.",
-      "eh": "'पार्थेनियम हिस्टेरोफोरस' गलत सुमेलित है; सही तथ्य: ज़ाइगोग्रामा बाइकोलोराटा गाजर घास (Parthenium) का जैविक शत्रु है; नियोचेटिना जलकुंभी और डैक्टाइलोपियस नाग।"
+      "ee": "Zygogramma bicolorata defoliates Parthenium hysterophorus (carrot grass); Neochetina weevils target water hyacinth (Eichhornia crassipes).",
+      "eh": "जाइगोग्रामा बाइकोलोराटा गाजर घास (पार्थेनियम) को नष्ट करता है, जबकि निओकेटिना घुन जलकुंभी के जैविक नियंत्रण में प्रयुक्त होता है।"
     },
     {
       "s": "A",
@@ -2047,23 +2047,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Regarding Milky grain-filling stage & related concepts, identify the INCORRECTly matched pair:",
-      "qh": "दुग्धावस्था एवं संबंधित अवधारणाओं में से गलत सुमेलित युग्म पहचानें:",
+      "qe": "In post-harvest floriculture, loading freshly cut flower stems with a high-sucrose solution (plus germicide/STS) for a short duration before storage or transit is called:",
+      "qh": "पुष्प उत्पादन के बाद कटे फूलों के डंठलों को भंडारण/परिवहन से पूर्व कुछ समय तक उच्च सुक्रोज विलयन में रखने की क्रिया क्या कहलाती है?",
       "oe": [
-        "Pulsing — Liming precipitates toxic soluble Al3+ and Mn2+ as insoluble hydroxides, improves ",
-        "Yields many rooted shoots cheaply — In stooling, headed-back mother stools produce abundant etiolated basal shoots tha",
-        "Milky grain-filling stage — Nymphs and adults of Leptocorisa acuta suck sap exclusively from developing grains",
-        "Eliminates Al3+ and Mn2+ toxicity — Liming precipitates toxic soluble Al3+ and Mn2+ as insoluble hydroxides, improves "
+        "Curing",
+        "Blanching",
+        "Tinting",
+        "Pulsing"
       ],
       "oh": [
-        "पल्सिंग — चूना डालने से विषाक्त Al3+ व Mn2+ अवक्षेपित हो जाते हैं, P व Mo की प्राप्यता बढ़ती",
-        "सस्ते में अनेक जड़युक्त प्ररोह देती है — स्टूलिंग (ढेर दाब) में मातृ पौधे को काटकर मिट्टी चढ़ाने से कम लागत में बड़ी संख्या",
-        "दुग्धावस्था — गंधी बग के निम्फ व वयस्क दुग्धावस्था में बनते दानों का रस चूसकर उन्हें खोखला कर दे",
-        "Al3+ एवं Mn2+ विषाक्तता घटती है — चूना डालने से विषाक्त Al3+ व Mn2+ अवक्षेपित हो जाते हैं, P व Mo की प्राप्यता बढ़ती"
+        "क्योरिंग",
+        "ब्लांचिंग",
+        "टिंटिंग",
+        "पल्सिंग"
       ],
-      "a": 0,
-      "ee": "'Pulsing' is mismatched; its correct fact is: Pulsing loads cut stems with high sucrose (plus silver thiosulphate/8-HQC to block ethylene and bacteria).",
-      "eh": "'पल्सिंग' गलत सुमेलित है; सही तथ्य: पल्सिंग में कटे पुष्प डंठलों को उच्च सुक्रोज व जीवाणुनाशी घोल में रखकर उनकी वेस-लाइफ (ताजगी आयु) बढ़ाई जा।"
+      "a": 3,
+      "ee": "Pulsing loads cut stems with high sucrose (plus silver thiosulphate or 8-HQC to block ethylene and microbes) to extend vase life and promote bud opening.",
+      "eh": "पल्सिंग में कटे फूलों को उच्च सुक्रोज (व एथिलीन अवरोधक/जीवाणुनाशक) विलयन में रखा जाता है ताकि फूलदान आयु बढ़े और कलियाँ खिलें।"
     },
     {
       "s": "A",
