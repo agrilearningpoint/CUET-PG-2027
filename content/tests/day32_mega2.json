@@ -303,24 +303,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N09_N10",
-      "qe": "Which of the following statements accurately describes 'Leghemoglobin' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'लेगहीमोग्लोबिन' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "In the Panchagavya liquid organic formulation widely adopted in Tamil Nadu, which ingredient is NOT one of the five cow-derived components?",
+      "qh": "तमिलनाडु में प्रचलित 'पंचगव्य' तरल जैविक घोल में गाय से प्राप्त पाँच तत्वों में निम्नलिखित में से कौन सा शामिल नहीं है?",
       "oe": [
-        "Leghemoglobin (oxygen scavenger in legume root nodules) keeps free O2 extremely low to protect O2-labile nitrogenase while supplying bound O",
-        "Standard (economic/useful) heterosis measures F1 superiority over the best commercially cultivated check variety, determining practical farm",
-        "The District Level Technical Committee (DLTC)—chaired by the District Collector/DCCB with agriculture experts and bankers—fixes crop-wise Sc",
-        "Downy mildew caused by Sclerospora graminicola produces the characteristic 'Green Ear' symptom in pearl millet."
+        "Cow dung",
+        "Cow horn ash",
+        "Cow ghee",
+        "Cow urine"
       ],
       "oh": [
-        "लेगहीमोग्लोबिन (गुलाबी ऑक्सीजन अपमार्जक) नाइट्रोजनेज एंजाइम को ऑक्सीजन से बचाता है और बैक्टेरॉइड श्वसन हेतु नियंत्रित O2 देता है।",
-        "मानक या आर्थिक संकर ओज (Standard heterosis) सर्वोत्तम प्रचलित मानक किस्म (चेक) की तुलना में F1 की श्रेष्ठता मापता है।",
-        "जिला स्तरीय तकनीकी समिति (DLTC) प्रतिवर्ष प्रत्येक जिले में फसल-वार 'स्केल ऑफ फाइनेंस' (प्रति हेक्टेयर ऋण सीमा) निर्धारित करती है।",
-        "स्क्लेरोस्पोरा ग्रैमिनिकोला द्वारा होने वाला मृदुरोमिल आसिता रोग बाजरे में 'हरित बाली' (Green Ear) लक्षण उत्पन्न करता है।"
+        "गाय का गोबर",
+        "सींग की राख",
+        "गाय का घी",
+        "गोमूत्र"
       ],
-      "a": 0,
-      "ee": "Leghemoglobin: Leghemoglobin (oxygen scavenger in legume root nodules) keeps free O2 extremely low to protect O2-labile nitrogenase while supplying bound O2 for bacteroid respiration.",
-      "eh": "लेगहीमोग्लोबिन: लेगहीमोग्लोबिन (गुलाबी ऑक्सीजन अपमार्जक) नाइट्रोजनेज एंजाइम को ऑक्सीजन से बचाता है और बैक्टेरॉइड श्वसन हेतु नियंत्रित O2 देता है।"
+      "a": 1,
+      "ee": "Panchagavya consists of cow dung, cow urine, milk, curd, and ghee—cow horn ash is NOT part of Panchagavya.",
+      "eh": "पंचगव्य में गोबर, गोमूत्र, दूध, दही और घी शामिल होते हैं; सींग की राख इसमें शामिल नहीं होती।"
     },
     {
       "s": "A",
@@ -618,45 +618,45 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Chytridiomycota' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'काइट्रिडियोमाइकोटा' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Under PGS-India organic certification, the 'PGS-India Green' logo is awarded to produce coming from farms that are:",
+      "qh": "PGS-India जैविक प्रमाणीकरण के तहत 'PGS-India Green' लोगो किस प्रकार के फार्म की उपज को दिया जाता है?",
       "oe": [
-        "Only the adult Oryctes rhinoceros beetle damages the coconut crown (grubs breed harmlessly in FYM/manure pits); Oryctes nudivirus (OrNV) and",
-        "Geniculate (elbowed) antennae occur in ants, bees, and Curculionidae weevils; moniliform (beaded) in termites; lamellate in scarab/white gru",
-        "Chytridiomycota (chytrids like Synchytrium endobioticum and Olpidium) are true fungi (chitin walls) uniquely retaining a single posterior wh",
-        "(A × B) × C = Three-way cross hybrid; (A × B) × (C × D) = Double cross; A × OPV = Top cross; A × B = Single cross."
+        "Hydroponic units",
+        "Fully organic (3+ yrs)",
+        "In conversion period",
+        "Export-only estates"
       ],
       "oh": [
-        "नारियल के गैंडा भृंग का केवल वयस्क ही शीर्ष को क्षति पहुँचाता है (जिससे पत्तियों में V-आकार का कटाव दिखता है); लार्वा गोबर के गड्ढों में पलत",
-        "जेनिकुलेट (कोहनीनुमा) श्रृंगिका मधुमक्खी, चींटी व घुन में; मोनिलीफॉर्म दीमक में और लैमेलेट सफेद लट भृंग में पाई जाती है।",
-        "काइट्रिडियोमाइकोटा (जैसे Synchytrium endobioticum) सत्य कवकों का एकमात्र समूह है जिनमें एकल पश्च व्हिपलैश कशाभिका वाले जूस्पोर बनते हैं।",
-        "(A × B) × C को त्रि-मार्गी संकर (Three-way cross) कहते हैं, जबकि (A × B) × (C × D) द्वि-संकर कहलाता है।"
+        "हाइड्रोपोनिक इकाइयाँ",
+        "पूर्णतः जैविक (3+ वर्ष)",
+        "रूपांतरण अवधि में",
+        "निर्यात-केवल बागान"
       ],
       "a": 2,
-      "ee": "Chytridiomycota: Chytridiomycota (chytrids like Synchytrium endobioticum and Olpidium) are true fungi (chitin walls) uniquely retaining a single posterior whiplash flagellum on zoospores.",
-      "eh": "काइट्रिडियोमाइकोटा: काइट्रिडियोमाइकोटा (जैसे Synchytrium endobioticum) सत्य कवकों का एकमात्र समूह है जिनमें एकल पश्च व्हिपलैश कशाभिका वाले जूस्पोर बनते हैं।"
+      "ee": "PGS-India Green denotes produce under the conversion period, whereas PGS-India Organic denotes fully certified organic produce.",
+      "eh": "PGS-India Green रूपांतरण अवधि वाले फार्म को और PGS-India Organic पूर्ण प्रमाणित जैविक फार्म को मिलता है।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N37_N38",
-      "qe": "Which of the following statements accurately describes 'H. Nilsson-Ehle' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'एच. निल्सन-एहले' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "In Satellite-based Precision Farming, which Indian geospatial constellation provides regional positioning accuracy across India for VRT tractors?",
+      "qh": "उपग्रह-आधारित परिशुद्ध खेती में VRT ट्रैक्टरों हेतु भारत में क्षेत्रीय स्थिति सटीकता कौन सा भारतीय उपग्रह समूह देता है?",
       "oe": [
-        "H. Nilsson-Ehle (1909) proved polygenic inheritance in wheat kernel colour (1:4:6:4:1 for 2 genes; 1:6:15:20:15:6:1 for 3 genes); Johannsen",
-        "Rotylenchulus reniformis (reniform = kidney-shaped) is a semi-endoparasitic nematode widely distributed in Indian cotton/pulse belts; Pratyl",
-        "Theoretical Field Capacity TFC = (W × S) / 10 = (2.0 × 5.0) / 10 = 1.00 ha/h; Effective Field Capacity EFC = TFC × 0.80 = 0.80 ha/h.",
-        "Molybdenum deficiency causes Whiptail in cauliflower (and scald in beans) because Mo is essential for nitrate reductase and nitrogenase enzy"
+        "GLONASS",
+        "BeiDou",
+        "Galileo",
+        "NavIC"
       ],
       "oh": [
-        "एच. निल्सन-एहले (1909) ने गेहूँ के दाने के रंग में बहु-कारक परिकल्पना दी, जबकि जोहान्सन ने शुद्ध वंशक्रम सिद्धांत दिया।",
-        "रोटिलेंकुलस रेनीफॉर्मिस (गुर्दाकार सूत्रकृमि) अर्ध-अंतःपरजीवी है जो कपास, अरंडी व पपीते को क्षति पहुँचाता है; प्रैटाइलेंकस रूट-लीजन सूत्रकृम",
-        "सैद्धांतिक क्षमता TFC = (2.0 × 5.0) / 10 = 1.00 हे./घं.; प्रभावी क्षमता EFC = 1.00 × 0.80 = 0.80 हेक्टेयर/घंटा।",
-        "फूलगोभी में व्हिपटेल विकार मोलिब्डेनम की कमी से होता है क्योंकि यह नाइट्रेट रिडक्टेस एंजाइम का आवश्यक घटक है।"
+        "ग्लोनास",
+        "बेइदोउ",
+        "गैलीलियो",
+        "नाविक (NavIC)"
       ],
-      "a": 0,
-      "ee": "H. Nilsson-Ehle: H. Nilsson-Ehle (1909) proved polygenic inheritance in wheat kernel colour (1:4:6:4:1 for 2 genes; 1:6:15:20:15:6:1 for 3 genes); Johannsen gave the Pure-Line theory (1903).",
-      "eh": "एच. निल्सन-एहले: एच. निल्सन-एहले (1909) ने गेहूँ के दाने के रंग में बहु-कारक परिकल्पना दी, जबकि जोहान्सन ने शुद्ध वंशक्रम सिद्धांत दिया।"
+      "a": 3,
+      "ee": "NavIC (IRNSS) is India's indigenous regional navigation satellite system offering precision positioning over India and a 1,500 km surrounding buffer.",
+      "eh": "नाविक (NavIC/IRNSS) भारत की स्वदेशी क्षेत्रीय नेविगेशन उपग्रह प्रणाली है।"
     },
     {
       "s": "A",
@@ -723,24 +723,24 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes '-0.7 MPa' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '-0.7 MPa' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Which bio-agent fungus is most widely used in organic farming for seed treatment (4–6 g/kg seed) to suppress soil-borne damping-off and wilt pathogens?",
+      "qh": "जैविक खेती में मृदा-जनित आर्द्रगलन (Damping-off) और उकठा रोकने हेतु बीजोपचार (4–6 ग्रा/किग्रा) में किस जैव-कवक का सर्वाधिक उपयोग होता है?",
       "oe": [
-        "Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).",
-        "Daniel Benor designed the T&V system (launched first in Rajasthan Canal & Chambal areas) featuring a single line of command, fortnightly tra",
-        "Water potential Ψw = Ψs + Ψp = -1.2 + 0.5 = -0.7 MPa; water always moves passively from higher (less negative) to lower (more negative) Ψw.",
-        "Agrobacterium tumefaciens transfers T-DNA from its Ti plasmid carrying auxin/cytokinin and opine genes into wounded plant cells; A. rhizogen"
+        "Trichoderma viride",
+        "Beauveria bassiana",
+        "Metarhizium anisopliae",
+        "Nomuraea rileyi"
       ],
       "oh": [
-        "प्वासों बंटन में माध्य = प्रसरण = λ होता है, जबकि द्विपद (Binomial) बंटन में माध्य हमेशा प्रसरण से बड़ा (np > npq) होता है।",
-        "डेनियल बेनोर ने T&V प्रणाली विकसित की जिसमें एकल आदेश श्रृंखला, पाक्षिक प्रशिक्षण और संपर्क किसानों की व्यवस्था थी।",
-        "जल विभव Ψw = Ψs + Ψp = -1.2 + 0.5 = -0.7 MPa होता है।",
-        "एग्रोबैक्टीरियम ट्यूमेफेसिएंस अपने Ti प्लाज्मिड से T-DNA स्थानांतरित कर क्राउन गॉल ट्यूमर बनाता है; A. राइज़ोजेनेस Ri प्लाज्मिड से हेयरी रूट"
+        "ट्राइकोडर्मा विरिडी",
+        "ब्यूवेरिया बेसियाना",
+        "मेटाराइज़ियम एनीसोप्ली",
+        "नोमुरिया रिलेई"
       ],
-      "a": 2,
-      "ee": "-0.7 MPa: Water potential Ψw = Ψs + Ψp = -1.2 + 0.5 = -0.7 MPa; water always moves passively from higher (less negative) to lower (more negative) Ψw.",
-      "eh": "-0.7 MPa: जल विभव Ψw = Ψs + Ψp = -1.2 + 0.5 = -0.7 MPa होता है।"
+      "a": 0,
+      "ee": "Trichoderma viride / T. harzianum are fungal antagonists against soil-borne plant pathogens; Beauveria and Metarhizium are entomopathogenic fungi.",
+      "eh": "ट्राइकोडर्मा विरिडी/हार्ज़ियानम पादप रोगजनकों का जैव-नियंत्रक कवक है, जबकि ब्यूवेरिया व मेटाराइज़ियम कीटनाशी कवक हैं।"
     },
     {
       "s": "A",
@@ -829,23 +829,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Propping (Wrapping)' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'बंधाई (Propping)' के बारे में कौन-सा कथन सही है?",
+      "qe": "According to FAO, which soil enzyme/microbial indicator responds most rapidly to shifts from conventional tillage to Conservation Agriculture?",
+      "qh": "FAO के अनुसार, पारंपरिक जुताई से संरक्षण कृषि में बदलाव होने पर कौन सा मृदा सूचक सबसे तेजी से प्रतिक्रिया देता है?",
       "oe": [
-        "White grub (Holotrichia consanguinea) has a characteristic C-shaped scarabaeiform grub that feeds on roots; adults emerge on neem/khejri tre",
-        "Breeder seed (produced directly under the originating plant breeder's supervision) carries a golden yellow tag signed by the breeder and is ",
-        "Radopholus similis causes blackhead/toppling disease of banana (and slow wilt of black pepper & spreading decline of citrus); managed by par",
-        "Propping/wrapping ties adjacent sugarcane clumps together at 6–7 months age to prevent lodging and preserve sucrose content."
+        "Soil texture",
+        "Dehydrogenase activity",
+        "Quartz percentage",
+        "Parent rock depth"
       ],
       "oh": [
-        "सफेद लट (होलोट्राइकिया) का C-आकार का लार्वा जड़ों को काटता है; मानसून की पहली वर्षा बाद इसके वयस्क भृंग नीम/खेजड़ी पर एकत्र होते हैं।",
-        "प्रजनक बीज (सुनहरा पीला टैग) का औपचारिक प्रमाणीकरण SSCA नहीं करती, बल्कि प्रजनक की देखरेख में संयुक्त निगरानी दल इसका निरीक्षण करता है।",
-        "रैडोफोलस सिमिलिस केले का ब्लैकहेड/टॉपलिंग रोग करता है; प्रकंद छीलने व 55°C गर्म जल उपचार से इसका प्रबंधन होता है।",
-        "प्रॉपिंग/बंधाई में गन्ने के थानों को आपस में बाँध दिया जाता है जिससे फसल गिरती नहीं और सुक्रोज़ की हानि रुकती है।"
+        "मृदा बनावट",
+        "डिहाइड्रोजिनेज सक्रियता",
+        "क्वार्ट्ज प्रतिशत",
+        "मूल चट्टान गहराई"
       ],
-      "a": 3,
-      "ee": "Propping (Wrapping): Propping/wrapping ties adjacent sugarcane clumps together at 6–7 months age to prevent lodging and preserve sucrose content.",
-      "eh": "बंधाई (Propping): प्रॉपिंग/बंधाई में गन्ने के थानों को आपस में बाँध दिया जाता है जिससे फसल गिरती नहीं और सुक्रोज़ की हानि रुकती है।"
+      "a": 1,
+      "ee": "Soil dehydrogenase activity and microbial biomass carbon respond rapidly to organic matter retention and reduced disturbance.",
+      "eh": "मृदा डिहाइड्रोजिनेज एंजाइम सक्रियता और सूक्ष्मजीवी जैवभार कार्बन संरक्षण कृषि पर सबसे तेजी से सकारात्मक प्रतिक्रिया देते हैं।"
     },
     {
       "s": "A",
@@ -934,23 +934,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Gypsum (CaSO4·2H2O)' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'जिप्सम (CaSO4·2H2O)' के बारे में कौन-सा कथन सही है?",
+      "qe": "In the National Mission on Natural Farming (NMNF), 'Whapasa' refers to which soil-zone microclimate condition?",
+      "qh": "राष्ट्रीय प्राकृतिक खेती मिशन (NMNF) में 'वापसा' (Whapasa) मृदा क्षेत्र की किस सूक्ष्म-जलवायु अवस्था को दर्शाता है?",
       "oe": [
-        "(A × B) × C = Three-way cross hybrid; (A × B) × (C × D) = Double cross; A × OPV = Top cross; A × B = Single cross.",
-        "Old World diploids (2n=26): G. arboreum & G. herbaceum; New World allotetraploids (2n=52): G. hirsutum (upland, >90% India area) & G. barbad",
-        "Gypsum supplies soluble Ca2+ that displaces Na+ from clay micelles to form leachable Na2SO4; limestone is insoluble at alkaline pH and is us",
-        "Vigorous rootstocks like Rough lemon (Citrus jambhiri) promote rapid growth, low TSS, and severe granulation; spraying 2,4-D + lime + ZnSO4 "
+        "Standing flood water",
+        "Complete soil dryness",
+        "Water vapour & air mix",
+        "Deep frozen subsoil"
       ],
       "oh": [
-        "(A × B) × C को त्रि-मार्गी संकर (Three-way cross) कहते हैं, जबकि (A × B) × (C × D) द्वि-संकर कहलाता है।",
-        "जी. अर्बोरियम व जी. हर्बेसियम द्विगुणित (2n=26) देसी कपास हैं, जबकि जी. हिरसुटम व जी. बार्बेडेंस चतुर्गुणित (2n=52) हैं।",
-        "जिप्सम घुलनशील Ca2+ प्रदान करता है जो क्ले से Na+ को हटाकर निक्षालन योग्य Na2SO4 बनाता है; चूना अम्लीय मृदा के सुधार में प्रयुक्त होता है।",
-        "रफ लेमन जैसे तीव्र वृद्धि वाले मूलवृंत पर ग्रेन्यूलेशन अधिक होता है; चूना, जिंक सल्फेट व 2,4-D का छिड़काव इसे कम करता है।"
+        "खड़ा हुआ बाढ़ का पानी",
+        "मिट्टी की पूर्ण शुष्कता",
+        "जलवाष्प और वायु का संतुलन",
+        "गहरी जमी हुई उपमृदा"
       ],
       "a": 2,
-      "ee": "Gypsum (CaSO4·2H2O): Gypsum supplies soluble Ca2+ that displaces Na+ from clay micelles to form leachable Na2SO4; limestone is insoluble at alkaline pH and is used for acid soils.",
-      "eh": "जिप्सम (CaSO4·2H2O): जिप्सम घुलनशील Ca2+ प्रदान करता है जो क्ले से Na+ को हटाकर निक्षालन योग्य Na2SO4 बनाता है; चूना अम्लीय मृदा के सुधार में प्रयुक्त होता है।"
+      "ee": "Whapasa is the optimal equilibrium where soil pores hold equal proportions of air and water vapour, reducing irrigation demand by up to 50%.",
+      "eh": "वापसा वह अवस्था है जहाँ मिट्टी के रंध्रों में वायु और जलवाष्प दोनों संतुलित मात्रा में मौजूद रहते हैं।"
     },
     {
       "s": "A",
@@ -1038,24 +1038,24 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Thylakoid lumen' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'थायलाकोइड ल्यूमेन में' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Which remote-sensing spectral index is specifically preferred over NDVI during dense canopy closure because it resists signal saturation?",
+      "qh": "घने फसल आवरण के दौरान सिग्नल संतृप्ति (Saturation) से बचने के लिए NDVI के स्थान पर किस स्पेक्ट्रल सूचकांक को प्राथमिकता दी जाती है?",
       "oe": [
-        "Edible parts: Litchi = Fleshy aril; Citrus = Juicy placental hairs; Apple/Pear = Fleshy thalamus; Mango/Papaya = Mesocarp; Pomegranate = Jui",
-        "Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the stroma",
-        "Mitochondria and plastids (chloroplasts) contain circular prokaryotic-like DNA and 70S ribosomes (Endosymbiotic theory).",
-        "Bahar treatment forces resting followed by synchronized flowering in the preferred season: Ambe bahar (Jan–Feb), Mrig bahar (Jun–Jul), or Ha"
+        "MNDWI",
+        "SAVI",
+        "NDBI",
+        "EVI"
       ],
       "oh": [
-        "लीची का खाने योग्य भाग एरिल, नींबू का रसदार रोम, सेब का पुष्पासन (थैलेमस), आम का मध्यफलभित्ति तथा अनार का रसदार बीजावरण है।",
-        "जल-अपघटन और प्लास्टोक्विनोन द्वारा H+ आयन थायलाकोइड ल्यूमेन में संचित होते हैं; उनके स्ट्रोमा में लौटने पर ATP सिंथेज़ ATP बनाता है।",
-        "माइटोकॉन्ड्रिया और क्लोरोप्लास्ट (लवक) में अपना वृत्ताकार DNA और 70S राइबोसोम होने से वे अर्ध-स्वायत्त कहलाते हैं।",
-        "बहार उपचार द्वारा पौधों को विश्राम देकर वांछित मौसम—अंबे (जन-फर), मृग (जून-जुल) या हस्त (सित-अक्टू)—में एकसमान फलन लिया जाता है।"
+        "MNDWI",
+        "SAVI",
+        "NDBI",
+        "EVI"
       ],
-      "a": 1,
-      "ee": "Thylakoid lumen: Water splitting and plastoquinone (PQ) translocation pump H+ into the thylakoid lumen (acidifying it to pH ~5); H+ efflux back to the stroma through CF0–CF1 drives ATP synthesis.",
-      "eh": "थायलाकोइड ल्यूमेन में: जल-अपघटन और प्लास्टोक्विनोन द्वारा H+ आयन थायलाकोइड ल्यूमेन में संचित होते हैं; उनके स्ट्रोमा में लौटने पर ATP सिंथेज़ ATP बनाता है।"
+      "a": 3,
+      "ee": "Enhanced Vegetation Index (EVI) corrects for atmospheric aerosol interference and avoids saturation under high-LAI dense crop canopies.",
+      "eh": "एन्हांस्ड वेजिटेशन इंडेक्स (EVI) घने फसल आवरण में संतृप्त नहीं होता और वायुमंडलीय प्रभावों को भी सुधारता है।"
     },
     {
       "s": "A",
@@ -1248,24 +1248,24 @@
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Dhara Mustard Hybrid-11' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'धारा मस्टर्ड हाइब्रिड-11' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Which semi-dwarfing gene was introduced into high-yielding tropical Indica rice cultivars (e.g., IR-8, Jaya) from the Taiwanese line Dee-Geo-Woo-Gen?",
+      "qh": "ताइवानी वंशक्रम डी-जियो-वू-जेन (Dee-Geo-Woo-Gen) से उच्च उपज वाली धान किस्मों (जैसे IR-8, जया) में कौन सा बौनापन जीन डाला गया था?",
       "oe": [
-        "DMH-11 (Varuna bn 3.6 × Early Heera-2 bs 2.99) uses barnase (causes male sterility in tapetum) and barstar (restores fertility) from Bacillu",
-        "PRSV (Potyvirus) is transmitted non-persistently by Aphis gossypii and Myzus persicae; Rainbow papaya in Hawaii was the first commercial vir",
-        "Bahar treatment forces resting followed by synchronized flowering in the preferred season: Ambe bahar (Jan–Feb), Mrig bahar (Jun–Jul), or Ha",
-        "Excessive nitrogen fertilization produces lush succulent foliage under humid/shaded canopies that strongly favors rice leaf folder and BPH b"
+        "sd-1 (DGWG)",
+        "Norin-10",
+        "Rht-B1",
+        "O2 (Opaque-2)"
       ],
       "oh": [
-        "धारा मस्टर्ड हाइब्रिड-11 (DMH-11) में बार्नेज़ (नर बंध्यता) और बार्स्टार (उर्वरता पुनर्स्थापन) जीन प्रणाली प्रयुक्त हुई है।",
-        "पपीता रिंगस्पॉट वायरस (PRSV, पॉटीवायरस) माहूँ द्वारा अस्थायी रूप से फैलता है और फलों पर छल्ले व पत्तियों को धागेनुमा (शूस्ट्रिंग) बना देता ह",
-        "बहार उपचार द्वारा पौधों को विश्राम देकर वांछित मौसम—अंबे (जन-फर), मृग (जून-जुल) या हस्त (सित-अक्टू)—में एकसमान फलन लिया जाता है।",
-        "अत्यधिक नाइट्रोजन उर्वरक और छायादार आर्द्र वातावरण से कोमल पत्तियाँ बनती हैं, जिससे पत्ता लपेटक व BPH का प्रकोप बढ़ता है।"
+        "sd-1 (DGWG)",
+        "नोरिन-10",
+        "Rht-B1",
+        "ओपेक-2 (O2)"
       ],
       "a": 0,
-      "ee": "Dhara Mustard Hybrid-11: DMH-11 (Varuna bn 3.6 × Early Heera-2 bs 2.99) uses barnase (causes male sterility in tapetum) and barstar (restores fertility) from Bacillus amyloliquefaciens.",
-      "eh": "धारा मस्टर्ड हाइब्रिड-11: धारा मस्टर्ड हाइब्रिड-11 (DMH-11) में बार्नेज़ (नर बंध्यता) और बार्स्टार (उर्वरता पुनर्स्थापन) जीन प्रणाली प्रयुक्त हुई है।"
+      "ee": "The sd-1 gene from Dee-Geo-Woo-Gen gave semi-dwarf stature to rice; Norin-10 (Rht-B1/Rht-D1) gave semi-dwarfing in wheat.",
+      "eh": "धान में बौनापन जीन sd-1 (डी-जियो-वू-जेन) से और गेहूँ में नोरिन-10 (Rht-B1/Rht-D1) से आया था।"
     },
     {
       "s": "A",
@@ -1311,24 +1311,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N29_N30",
-      "qe": "Which of the following statements accurately describes 'Wreath of thick-walled bundle-sheath cells' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'मोटी भित्ति वाली बंडल-शीथ कोशिकाओं का घेरा' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "What is the optimum seed rate required per hectare for transplanting rice using the Dapog nursery method?",
+      "qh": "डैपोग (Dapog) नर्सरी विधि से धान की रोपाई करने के लिए प्रति हेक्टेयर आदर्श बीज दर कितनी होती है?",
       "oe": [
-        "Kranz ('wreath') anatomy surrounds vascular bundles with large, chloroplast-rich, agranal/starch-storing bundle-sheath cells ringed by mesop",
-        "Malpighian tubules (terrestrial insects are uricotelic to conserve water) extract waste from haemolymph into the hindgut; Gastric caecae aid",
-        "Triazoles (propiconazole/difenoconazole) or mancozeb mixed with petroleum mineral oil (0.5–1% sticker/fungistatic oil) plus de-leafing sever",
-        "Vertisols (self-mulching black soils) exhibit deep wide cracks on drying and slickensides due to smectite clay; Inceptisols are the most ext"
+        "20–25 kg/ha",
+        "40–45 kg/ha",
+        "60–75 kg/ha",
+        "90–100 kg/ha"
       ],
       "oh": [
-        "क्रैंज़ शरीररचना में संवहन बंडलों के चारों ओर बड़े हरितलवक-युक्त बंडल-शीथ कोशिकाओं का माला जैसा घेरा होता है।",
-        "माल्पीघी नलिकाएँ कीटों का प्रमुख उत्सर्जी अंग हैं जो जल संरक्षण हेतु यूरिक अम्ल का उत्सर्जन करती हैं।",
-        "प्रोपिकोनाजोल या मैनकोजेब के साथ खनिज तेल (1%) का छिड़काव और संक्रमित पुरानी पत्तियां हटाना सिगाटोका का प्रमुख नियंत्रण है।",
-        "वर्टिसोल गहरी काली दरारयुक्त मृदाएँ हैं जिनमें स्लिकेंसाइड्स बनते हैं; भारत में सर्वाधिक क्षेत्रफल इनसेप्टिसोल का है।"
+        "20–25 किग्रा/हे",
+        "40–45 किग्रा/हे",
+        "60–75 किग्रा/हे",
+        "90–100 किग्रा/हे"
       ],
-      "a": 0,
-      "ee": "Wreath of thick-walled bundle-sheath cells: Kranz ('wreath') anatomy surrounds vascular bundles with large, chloroplast-rich, agranal/starch-storing bundle-sheath cells ringed by mesophyll cells—enabling C4 CO2 concentration.",
-      "eh": "मोटी भित्ति वाली बंडल-शीथ कोशिकाओं का घेरा: क्रैंज़ शरीररचना में संवहन बंडलों के चारों ओर बड़े हरितलवक-युक्त बंडल-शीथ कोशिकाओं का माला जैसा घेरा होता है।"
+      "a": 1,
+      "ee": "Dapog uses ~3 kg/m² over 25–30 m² (roughly 75–90 kg/ha total; standard wet bed 20–25 kg/ha for hybrids/SRI 5–8 kg/ha). Note: standard raised wet-bed is 40–45 kg/ha for inbreds.",
+      "eh": "सामान्य वेट-बेड विधि में इनब्रेड धान की बीज दर 40–45 किग्रा/हे (संकर 15–20, SRI 5–8 किग्रा/हे) होती है।"
     },
     {
       "s": "A",
@@ -1353,24 +1353,24 @@
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Bt var. israelensis' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'Bt var. इज़रायलेंसिस' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "In the System of Rice Intensification (SRI), seedlings are transplanted at which exact age and hill spacing?",
+      "qh": "धान की गहन प्रणाली (SRI) में पौध की रोपाई किस सटीक आयु और दूरी पर की जाती है?",
       "oe": [
-        "Excessive nitrogen fertilization produces lush succulent foliage under humid/shaded canopies that strongly favors rice leaf folder and BPH b",
-        "Bt host specificity: var. kurstaki & aizawai -> Lepidoptera; var. israelensis (Bti) -> Diptera (mosquitoes); var. tenebrionis (san diego) ->",
-        "Transplanting young seedlings before the 4th phyllochron preserves tillering potential and stimulates extensive aerobic root growth under al",
-        "Patch budding is commercial for thick-barked fruits like aonla, bael, jackfruit, walnut, and pecan; T-budding (shield budding) is standard f"
+        "30–35 days; 15×15 cm",
+        "21–25 days; 20×10 cm",
+        "8–12 days; 25×25 cm",
+        "40–45 days; 30×15 cm"
       ],
       "oh": [
-        "अत्यधिक नाइट्रोजन उर्वरक और छायादार आर्द्र वातावरण से कोमल पत्तियाँ बनती हैं, जिससे पत्ता लपेटक व BPH का प्रकोप बढ़ता है।",
-        "Bt कुर्स्ताकी लेपिडोप्टेरा पर, Bt इज़रायलेंसिस मच्छरों (डिप्टेरा) पर और Bt टेनेब्रियोनिस भृंगों (कोलिऑप्टेरा) पर प्रभावी होता है।",
-        "चौथे फाइलोक्रॉन से पहले युवा एकल पौध की रोपाई से कल्ले फूटने की क्षमता और जड़ विकास अधिकतम होता है।",
-        "मोटी छाल वाले आँवला, बेल, कटहल व अखरोट में पैच बडिंग, जबकि नींबू, गुलाब, बेर व आड़ू में टी-बडिंग (शील्ड बडिंग) प्रचलित है।"
+        "30–35 दिन; 15×15 सेमी",
+        "21–25 दिन; 20×10 सेमी",
+        "8–12 दिन; 25×25 सेमी",
+        "40–45 दिन; 30×15 सेमी"
       ],
-      "a": 1,
-      "ee": "Bt var. israelensis: Bt host specificity: var. kurstaki & aizawai -> Lepidoptera; var. israelensis (Bti) -> Diptera (mosquitoes); var. tenebrionis (san diego) -> Coleoptera (beetles).",
-      "eh": "Bt var. इज़रायलेंसिस: Bt कुर्स्ताकी लेपिडोप्टेरा पर, Bt इज़रायलेंसिस मच्छरों (डिप्टेरा) पर और Bt टेनेब्रियोनिस भृंगों (कोलिऑप्टेरा) पर प्रभावी होता है।"
+      "a": 2,
+      "ee": "SRI uses young single seedlings (8–12 days old, 2-leaf stage) planted widely at 25×25 cm in moist (non-flooded) aerobic soil.",
+      "eh": "SRI में 8–12 दिन की एकल पौध को 25×25 सेमी की दूरी पर नम (बिना जलभराव) मिट्टी में रोपा जाता है।"
     },
     {
       "s": "A",
@@ -1458,24 +1458,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N11_N12",
-      "qe": "Which of the following statements accurately describes 'Ti (Tumor-inducing) plasmid' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'Ti (ट्यूमर-प्रेरक) प्लाज्मिड' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Khaira disease of lowland rice, characterized by rusty-brown spots on older leaves and stunted growth, is caused by deficiency of:",
+      "qh": "धान का खैरा रोग, जिसमें पुरानी पत्तियों पर कत्थई-भूरे धब्बे और बौनी वृद्धि दिखती है, किस पोषक तत्व की कमी से होता है?",
       "oe": [
-        "Agrobacterium tumefaciens transfers T-DNA from its Ti plasmid carrying auxin/cytokinin and opine genes into wounded plant cells; A. rhizogen",
-        "Real Value (RV) = (Purity % × Germination %) / 100 = (96 × 85) / 100 = 81.6%. Seed lots with RV < 70% are generally not recommended for sowi",
-        "Actinomycetes (especially Streptomyces spp.) produce the volatile sesquiterpene 'geosmin' that gives freshly wetted soil its characteristic ",
-        "Plasmopara viticola causes grapevine downy mildew (against which Bordeaux mixture was discovered); Uncinula necator causes powdery mildew; E"
+        "Iron",
+        "Boron",
+        "Manganese",
+        "Zinc"
       ],
       "oh": [
-        "एग्रोबैक्टीरियम ट्यूमेफेसिएंस अपने Ti प्लाज्मिड से T-DNA स्थानांतरित कर क्राउन गॉल ट्यूमर बनाता है; A. राइज़ोजेनेस Ri प्लाज्मिड से हेयरी रूट",
-        "बीज का वास्तविक मान = (भौतिक शुद्धता % × अंकुरण %) / 100 = (96 × 85) / 100 = 81.6%। 70% से कम मान वाले बीज बुवाई हेतु उपयुक्त नहीं माने जाते",
-        "एक्टिनोमाइसीट्स (स्ट्रेप्टोमाइसीज) जियोस्मिन यौगिक बनाते हैं जिससे पहली बारिश या जुताई पर मिट्टी की सोंधी खुशबू आती है।",
-        "प्लाज्मोपारा विटीकोला अंगूर का मृदुरोमिल आसिता (डाउनी मिल्ड्यू) करता है; अनसिनुला नेकेटर चूर्णिल आसिता फैलाता है।"
+        "लौह (Fe)",
+        "बोरॉन (B)",
+        "मैंगनीज (Mn)",
+        "जस्ता (Zn)"
       ],
-      "a": 0,
-      "ee": "Ti (Tumor-inducing) plasmid: Agrobacterium tumefaciens transfers T-DNA from its Ti plasmid carrying auxin/cytokinin and opine genes into wounded plant cells; A. rhizogenes carries the Ri plasmid causing hairy root.",
-      "eh": "Ti (ट्यूमर-प्रेरक) प्लाज्मिड: एग्रोबैक्टीरियम ट्यूमेफेसिएंस अपने Ti प्लाज्मिड से T-DNA स्थानांतरित कर क्राउन गॉल ट्यूमर बनाता है; A. राइज़ोजेनेस Ri प्लाज्मिड से हेयरी रूट बनाता है।"
+      "a": 3,
+      "ee": "Khaira disease (discovered by Y.L. Nene at Pantnagar, 1966) is caused by Zinc deficiency; managed by 0.5% ZnSO4 + 0.25% lime spray.",
+      "eh": "खैरा रोग (वाई.एल. नेने, 1966) जस्ता (Zn) की कमी से होता है; उपचार हेतु 0.5% ZnSO4 का छिड़काव किया जाता है।"
     },
     {
       "s": "A",
@@ -1563,24 +1563,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N11_N12",
-      "qe": "Which of the following statements accurately describes 'Regulate flowering to one profitable season' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'पुष्पन को एक लाभदायक मौसम में नियंत्रित करना' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "In the Indo-Gangetic Plains, what is the standard botanical name and family of bread wheat (covering ~87% of India's wheat area)?",
+      "qh": "सिंधु-गंगा के मैदानों में उगाए जाने वाले रोटी गेहूँ (भारत के ~87% गेहूँ क्षेत्र) का सही वानस्पतिक नाम व गुणसूत्र संख्या क्या है?",
       "oe": [
-        "Dixon & Jolly's Cohesion-Tension (Transpiration Pull) theory relies on hydrogen-bond cohesion between water molecules, adhesion to xylem wal",
-        "Smut fungi (Ustilaginomycetes, Basidiomycota) form dark thick-walled Teliospores (also called brand spores/chlamydospores) which undergo kar",
-        "Bahar treatment forces resting followed by synchronized flowering in the preferred season: Ambe bahar (Jan–Feb), Mrig bahar (Jun–Jul), or Ha",
-        "Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bolls where mature larv"
+        "Triticum aestivum (2n=42)",
+        "Triticum durum (2n=28)",
+        "Triticum dicoccum (2n=28)",
+        "Triticum monococcum (2n=14)"
       ],
       "oh": [
-        "डिक्सन व जॉली का ससंजन-तनाव सिद्धांत जल अणुओं के ससंजन, जाइलम भित्ति से आसंजन और वाष्पोत्सर्जन खिंचाव पर आधारित है।",
-        "स्मट (कंडुआ) कवक काले मोटी भित्ति वाले टीलियोस्पोर बनाते हैं जो अंकुरित होकर प्रोमाइसीलियम (बेसिडियम) और बेसिडियोस्पोर बनाते हैं।",
-        "बहार उपचार द्वारा पौधों को विश्राम देकर वांछित मौसम—अंबे (जन-फर), मृग (जून-जुल) या हस्त (सित-अक्टू)—में एकसमान फलन लिया जाता है।",
-        "गुलाबी सुंडी (Pectinophora gossypiella) फूलों को रोसेट बनाती है और टिंडों में दो बीजों को जोड़कर डबल सीड में सुषुप्त रहती है।"
+        "ट्रिटिकम एस्टिवम (2n=42)",
+        "ट्रिटिकम ड्यूरम (2n=28)",
+        "ट्रिटिकम डाइकोकम (2n=28)",
+        "ट्रिटिकम मोनोकोकम (2n=14)"
       ],
-      "a": 2,
-      "ee": "Regulate flowering to one profitable season: Bahar treatment forces resting followed by synchronized flowering in the preferred season: Ambe bahar (Jan–Feb), Mrig bahar (Jun–Jul), or Hasta bahar (Sep–Oct).",
-      "eh": "पुष्पन को एक लाभदायक मौसम में नियंत्रित करना: बहार उपचार द्वारा पौधों को विश्राम देकर वांछित मौसम—अंबे (जन-फर), मृग (जून-जुल) या हस्त (सित-अक्टू)—में एकसमान फलन लिया जाता है।"
+      "a": 0,
+      "ee": "Triticum aestivum (2n=6x=42, hexaploid bread wheat) occupies ~87%; T. durum (2n=28, macaroni wheat) ~12%; T. dicoccum (emmer) ~1%.",
+      "eh": "ट्रिटिकम एस्टिवम (षट्गुणित, 2n=42) भारत के ~87% गेहूँ क्षेत्र पर उगाया जाता है; ड्यूरम ~12% क्षेत्र पर होता है।"
     },
     {
       "s": "A",
@@ -1668,24 +1668,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N11_N12",
-      "qe": "Which of the following statements accurately describes 'Black heart of potato' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'आलू का ब्लैक हार्ट' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "In dwarf Mexican wheat varieties, which sowing depth is strictly recommended so that the coleoptile emerges cleanly and crown roots form properly?",
+      "qh": "बौनी मेक्सिकन गेहूँ किस्मों में कोलियोप्टाइल के सही अंकुरण और शीर्ष जड़ विकास हेतु बुवाई की आदर्श गहराई कितनी रखी जाती है?",
       "oe": [
-        "Fluted roller metering adjusts seed rate by changing exposed flute length; inclined plate planters are preferred for precision single-seed p",
-        "Terrestrial insects are uricotelic: they precipitate insoluble uric acid in the rectum after reabsorbing water and potassium ions.",
-        "PEP carboxylase fixes HCO3- onto PEP to form oxaloacetate (4C) in mesophyll cells without binding O2, virtually eliminating photorespiration",
-        "Black heart occurs due to poor ventilation/sub-oxidation at high storage temperatures (>30°C); Hollow heart results from rapid irregular gro"
+        "2–3 cm",
+        "4–5 cm",
+        "7–8 cm",
+        "10–12 cm"
       ],
       "oh": [
-        "फ्लूटेड रोलर तंत्र गेहूँ व सोयाबीन की ड्रिलिंग हेतु सर्वाधिक प्रयुक्त है, जबकि इंक्लाइंड प्लेट प्लांटर मक्का/मूंगफली की सटीक बुवाई हेतु है।",
-        "स्थलीय कीट यूरिकोटेलिक होते हैं जो मलाशय में जल पुनः अवशोषित कर अघुलनशील यूरिक अम्ल का उत्सर्जन करते हैं।",
-        "PEP कार्बोक्सिलेज़ पर्णमध्योतक कोशिकाओं में CO2 को ऑक्सैलोएसीटेट में स्थिर करता है और O2 से नहीं जुड़ता, जिससे प्रकाश-श्वसन रुकता है।",
-        "खराब वायुसंचार व >30°C तापमान पर ऑक्सीजन की कमी से आलू में ब्लैक हार्ट होता है; प्रकाश में रखने से हरापन (सोलेनिन) आता है।"
+        "2–3 सेमी",
+        "4–5 सेमी",
+        "7–8 सेमी",
+        "10–12 सेमी"
       ],
-      "a": 3,
-      "ee": "Black heart of potato: Black heart occurs due to poor ventilation/sub-oxidation at high storage temperatures (>30°C); Hollow heart results from rapid irregular growth/excess N; Greening produces toxic solanine in light.",
-      "eh": "आलू का ब्लैक हार्ट: खराब वायुसंचार व >30°C तापमान पर ऑक्सीजन की कमी से आलू में ब्लैक हार्ट होता है; प्रकाश में रखने से हरापन (सोलेनिन) आता है।"
+      "a": 1,
+      "ee": "Dwarf wheat has a short coleoptile (~5 cm), so sowing deeper than 5 cm causes poor emergence; optimal depth is 4–5 cm.",
+      "eh": "बौने गेहूँ का कोलियोप्टाइल छोटा (~5 सेमी) होता है, इसलिए 4–5 सेमी से अधिक गहराई पर बुवाई से अंकुरण गिर जाता है।"
     },
     {
       "s": "A",
@@ -1773,24 +1773,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N11_N12",
-      "qe": "Which of the following statements accurately describes '81.6 percent' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '81.6 प्रतिशत' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "The classic high-yielding rice variety 'Jaya', hailed as India's 'Miracle Rice', was developed by Dr. S.V.S. Shastry from which cross?",
+      "qh": "भारत का 'चमत्कारी धान' (Miracle Rice) कहलाने वाली किस्म 'जया' डॉ. एस.वी.एस. शास्त्री द्वारा किस संकरण से विकसित की गई थी?",
       "oe": [
-        "Quizalofop-ethyl and Fenoxaprop-p-ethyl inhibit ACCase, selectively killing grassy weeds in broadleaf crops; 2,4-D and Metsulfuron target br",
-        "Under PPV&FR Act 2001: Trees & Vines get max 18 years (9 + 9 renewal); Field/other crops get max 15 years (6 + 9 renewal); Extant varieties ",
-        "Real Value (RV) = (Purity % × Germination %) / 100 = (96 × 85) / 100 = 81.6%. Seed lots with RV < 70% are generally not recommended for sowi",
-        "Excessive nitrogen fertilization produces lush succulent foliage under humid/shaded canopies that strongly favors rice leaf folder and BPH b"
+        "Peta × DGWG",
+        "IR-8 × Basmati-370",
+        "TN-1 × T-141",
+        "TN-1 × Mahsuri"
       ],
       "oh": [
-        "क्विज़ालोफॉप-एथिल एक ACCase अवरोधक है जो चौड़ी पत्ती वाली फसलों में घासीय खरपतवारों को चयनात्मक रूप से नष्ट करता है।",
-        "PPV&FR अधिनियम 2001 में वृक्ष व बेलों को अधिकतम 18 वर्ष और क्षेत्र फसलों को अधिकतम 15 वर्ष का संरक्षण मिलता है।",
-        "बीज का वास्तविक मान = (भौतिक शुद्धता % × अंकुरण %) / 100 = (96 × 85) / 100 = 81.6%। 70% से कम मान वाले बीज बुवाई हेतु उपयुक्त नहीं माने जाते",
-        "अत्यधिक नाइट्रोजन उर्वरक और छायादार आर्द्र वातावरण से कोमल पत्तियाँ बनती हैं, जिससे पत्ता लपेटक व BPH का प्रकोप बढ़ता है।"
+        "पेटा × DGWG",
+        "IR-8 × बासमती-370",
+        "TN-1 × T-141",
+        "TN-1 × महसूरी"
       ],
       "a": 2,
-      "ee": "81.6 percent: Real Value (RV) = (Purity % × Germination %) / 100 = (96 × 85) / 100 = 81.6%. Seed lots with RV < 70% are generally not recommended for sowing.",
-      "eh": "81.6 प्रतिशत: बीज का वास्तविक मान = (भौतिक शुद्धता % × अंकुरण %) / 100 = (96 × 85) / 100 = 81.6%। 70% से कम मान वाले बीज बुवाई हेतु उपयुक्त नहीं माने जाते।"
+      "ee": "Jaya = TN-1 × T-141 (outyielded IR-8); IR-8 = Peta × DGWG (world's miracle rice developed at IRRI, 1966).",
+      "eh": "जया = TN-1 × T-141 (भारत का चमत्कारी धान), जबकि IR-8 = पेटा × DGWG (विश्व का चमत्कारी धान)।"
     },
     {
       "s": "A",
@@ -1878,24 +1878,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N11_N12",
-      "qe": "Which of the following statements accurately describes 'Pink bollworm' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'गुलाबी सुंडी' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "What is the optimum temperature range during grain-filling in wheat to avoid forced maturity and shrivelled grains (terminal heat stress)?",
+      "qh": "गेहूँ में दाना भरते समय समय-पूर्व पकाव और सिकुड़े दानों (टर्मिनल हीट स्ट्रेस) से बचने के लिए आदर्श तापमान सीमा क्या है?",
       "oe": [
-        "Stokes' Law: v = [2 g r² (ρp − ρw)] / (9 η); settling velocity is proportional to r² (or d²), so sand settles in seconds while clay stays su",
-        "Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bolls where mature larv",
-        "The M (spindle assembly) checkpoint at Metaphase prevents premature sister-chromatid separation and aneuploidy until all kinetochores achiev",
-        "SSR (Simple Sequence Repeats) and SNP markers are co-dominant and highly reproducible; RAPD, AFLP, and ISSR are predominantly dominant marke"
+        "10–14 °C",
+        "16–20 °C",
+        "30–34 °C",
+        "23–25 °C"
       ],
       "oh": [
-        "स्टोक्स नियम के अनुसार कण का अवसादन वेग कण की त्रिज्या के वर्ग (r²) के समानुपाती होता है।",
-        "गुलाबी सुंडी (Pectinophora gossypiella) फूलों को रोसेट बनाती है और टिंडों में दो बीजों को जोड़कर डबल सीड में सुषुप्त रहती है।",
-        "मेटाफेज़ पर स्पिंडल संयोजन (M) जांच बिंदु सभी क्रोमैटिड्स के स्पिंडल से सही जुड़ाव की पुष्टि के बाद ही एनाफेज़ शुरू होने देता है।",
-        "SSR (माइक्रोसैटेलाइट) व SNP सह-प्रभावी मार्कर हैं जो विषमयुग्मजी की पहचान करते हैं, जबकि RAPD व AFLP प्रभावी मार्कर हैं।"
+        "10–14 °C",
+        "16–20 °C",
+        "30–34 °C",
+        "23–25 °C"
       ],
-      "a": 1,
-      "ee": "Pink bollworm: Pink bollworm (Pectinophora gossypiella, Gelechiidae) webs flower petals into rosettes and forms double seeds inside bolls where mature larvae diapause.",
-      "eh": "गुलाबी सुंडी: गुलाबी सुंडी (Pectinophora gossypiella) फूलों को रोसेट बनाती है और टिंडों में दो बीजों को जोड़कर डबल सीड में सुषुप्त रहती है।"
+      "a": 3,
+      "ee": "Ideal wheat temperatures: germination 20–25 °C, tillering 16–20 °C, and grain filling 23–25 °C; above 30 °C causes terminal heat stress.",
+      "eh": "गेहूँ में अंकुरण 20–25 °C, कल्ले निकलना 16–20 °C और दाना भराव 23–25 °C पर सर्वोत्तम होता है।"
     },
     {
       "s": "A",
@@ -1984,23 +1984,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Plasmopara viticola' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'प्लाज्मोपारा विटीकोला' के बारे में कौन-सा कथन सही है?",
+      "qe": "In the rice nitrogen-use efficiency practice called 'Deep Placement', which slow-release form is inserted 7–10 cm into the reduced zone of puddled soil?",
+      "qh": "धान में नाइट्रोजन उपयोग दक्षता बढ़ाने हेतु पडल मिट्टी के अपचयित क्षेत्र (7–10 सेमी) में कौन सा उर्वरक रूप गहराई में रखा जाता है?",
       "oe": [
-        "Dixon & Jolly's Cohesion-Tension (Transpiration Pull) theory relies on hydrogen-bond cohesion between water molecules, adhesion to xylem wal",
-        "Aluminium phosphide (Celphos/Phostoxin tablets) reacts with moisture to liberate toxic phosphine gas (PH3) that penetrates grain bulks and k",
-        "Bordeaux mixture (1%) = 1 kg CuSO4·5H2O + 1 kg CaO (quicklime) + 100 L water (original 5 lb : 5 lb : 50 gal); Burgundy mixture substitutes s",
-        "Plasmopara viticola causes grapevine downy mildew (against which Bordeaux mixture was discovered); Uncinula necator causes powdery mildew; E"
+        "Urea supergranules",
+        "Ammonium nitrate",
+        "Calcium ammonium nitrate",
+        "Sodium nitrate"
       ],
       "oh": [
-        "डिक्सन व जॉली का ससंजन-तनाव सिद्धांत जल अणुओं के ससंजन, जाइलम भित्ति से आसंजन और वाष्पोत्सर्जन खिंचाव पर आधारित है।",
-        "एल्यूमिनियम फॉस्फाइड (सेल्फॉस) नमी से अभिक्रिया कर फॉस्फीन (PH3) गैस छोड़ता है जो भंडारित अनाज के सभी कीट अवस्थाओं को नष्ट कर देती है।",
-        "बोर्डो मिश्रण में कॉपर सल्फेट, चूना (CaO) और जल प्रयुक्त होता है; बरगंडी मिश्रण में चूने के स्थान पर सोडियम कार्बोनेट लेते हैं।",
-        "प्लाज्मोपारा विटीकोला अंगूर का मृदुरोमिल आसिता (डाउनी मिल्ड्यू) करता है; अनसिनुला नेकेटर चूर्णिल आसिता फैलाता है।"
+        "यूरिया सुपरग्रेन्यूल्स",
+        "अमोनियम नाइट्रेट",
+        "कैल्शियम अमोनियम नाइट्रेट",
+        "सोडियम नाइट्रेट"
       ],
-      "a": 3,
-      "ee": "Plasmopara viticola: Plasmopara viticola causes grapevine downy mildew (against which Bordeaux mixture was discovered); Uncinula necator causes powdery mildew; Elsinoe ampelina causes anthracnose.",
-      "eh": "प्लाज्मोपारा विटीकोला: प्लाज्मोपारा विटीकोला अंगूर का मृदुरोमिल आसिता (डाउनी मिल्ड्यू) करता है; अनसिनुला नेकेटर चूर्णिल आसिता फैलाता है।"
+      "a": 0,
+      "ee": "Placing Urea Supergranules (USG) or using ammoniacal fertilizers in the anaerobic reduced zone stops nitrification-denitrification loss.",
+      "eh": "यूरिया सुपरग्रेन्यूल्स (USG) को अपचयित क्षेत्र में रखने से नाइट्रीकरण व विनाइट्रीकरण द्वारा होने वाली N हानि रुक जाती है।"
     },
     {
       "s": "A",
@@ -2089,23 +2089,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Excessive nitrogen and shaded fields' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'अत्यधिक नाइट्रोजन व छायादार खेत' के बारे में कौन-सा कथन सही है?",
+      "qe": "Which test is used to confirm the protein quality and baking strength of bread wheat flour based on gluten elasticity?",
+      "qh": "रोटी गेहूँ के आटे में ग्लूटेन लोच के आधार पर प्रोटीन गुणवत्ता व बेकिंग शक्ति की जाँच के लिए कौन सा परीक्षण प्रयुक्त होता है?",
       "oe": [
-        "Triticum durum (tetraploid AABB, ~10–12% of India's wheat area) thrives in MP, Gujarat, Maharashtra, and Karnataka due to drought hardiness ",
-        "Epiricania melanoleuca (Lepidoptera: Epipyropidae) is a highly successful nymphal-adult ectoparasitoid of sugarcane Pyrilla in India.",
-        "The M (spindle assembly) checkpoint at Metaphase prevents premature sister-chromatid separation and aneuploidy until all kinetochores achiev",
-        "Excessive nitrogen fertilization produces lush succulent foliage under humid/shaded canopies that strongly favors rice leaf folder and BPH b"
+        "Tetrazolium test",
+        "Pelshenke test",
+        "Brix reading",
+        "Iodine test"
       ],
       "oh": [
-        "ड्यूरम (कठिया) गेहूँ सूखा सहनशील व पीला रतुआ प्रतिरोधी होता है तथा सूजी/पास्ता उद्योग हेतु सर्वोत्तम है।",
-        "एपिरिकैनिया मेलैनोल्यूका भारत में गन्ना पाइरिला के शिशुओं व वयस्कों का अत्यंत सफल बाह्य-परजीवी है।",
-        "मेटाफेज़ पर स्पिंडल संयोजन (M) जांच बिंदु सभी क्रोमैटिड्स के स्पिंडल से सही जुड़ाव की पुष्टि के बाद ही एनाफेज़ शुरू होने देता है।",
-        "अत्यधिक नाइट्रोजन उर्वरक और छायादार आर्द्र वातावरण से कोमल पत्तियाँ बनती हैं, जिससे पत्ता लपेटक व BPH का प्रकोप बढ़ता है।"
+        "टेट्राज़ोलियम परीक्षण",
+        "पेलशेंके परीक्षण",
+        "ब्रिक्स रीडिंग",
+        "आयोडीन परीक्षण"
       ],
-      "a": 3,
-      "ee": "Excessive nitrogen and shaded fields: Excessive nitrogen fertilization produces lush succulent foliage under humid/shaded canopies that strongly favors rice leaf folder and BPH buildup.",
-      "eh": "अत्यधिक नाइट्रोजन व छायादार खेत: अत्यधिक नाइट्रोजन उर्वरक और छायादार आर्द्र वातावरण से कोमल पत्तियाँ बनती हैं, जिससे पत्ता लपेटक व BPH का प्रकोप बढ़ता है।"
+      "a": 1,
+      "ee": "Pelshenke (fermentation time) test and Sedimentation value evaluate wheat gluten strength and bread-making quality.",
+      "eh": "पेलशेंके परीक्षण गेहूँ के आटे में ग्लूटेन की शक्ति और रोटी बनाने की गुणवत्ता निर्धारित करता है।"
     }
   ]
 }

@@ -9,24 +9,24 @@
   "questions": [
     {
       "s": "A",
-      "source_type": "Combined_N55_N56",
-      "qe": "Which of the following statements accurately describes 'Only ATP (no NADPH or O2)' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'केवल ATP (कोई NADPH/O2 नहीं)' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "At which soil moisture constant is water held at a matric tension of −0.33 bar (−1/3 atm) in medium-textured soils after excess gravitational water has drained?",
+      "qh": "अतिरिक्त गुरुत्वीय जल के निकल जाने के बाद मध्यम बनावट वाली मृदाओं में −0.33 बार (−1/3 atm) तनाव पर धारित जल किस मृदा नमी स्थिरांक को दर्शाता है?",
       "oe": [
-        "Kaolin (5%) is a reflectant; PMA and Atrazine are stomatal closing; Mobil leaf/hexadecanol are film-forming; Cycocel (CCC) is a growth retar",
-        "Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water splittin",
-        "SSRs (microsatellites) are PCR-based, co-dominant, highly polymorphic, and reproducible, unlike dominant markers such as RAPD, AFLP, and ISS",
-        "Campoletis chlorideae parasitizes 2nd–3rd instar Helicoverpa larvae in chickpea and cotton; conserving it via bird perches and avoiding earl"
+        "Field capacity",
+        "Saturation capacity",
+        "Permanent wilting point",
+        "Hygroscopic coefficient"
       ],
       "oh": [
-        "काओलिन परावर्तक (Reflectant) है; PMA/एट्राज़ीन रंध्र बंद करने वाले, हेक्साडेकेनॉल फिल्म बनाने वाले और CCC वृद्धि अवरोधक हैं।",
-        "चक्रीय प्रकाश-फॉस्फोरिलीकरण में केवल ATP बनता है; इसमें न तो जल का अपघटन (O2) होता है और न ही NADPH का निर्माण होता है।",
-        "SSR (माइक्रोसैटेलाइट) सह-प्रभावी, PCR-आधारित और उच्च बहुरूपी मार्कर हैं, जबकि RAPD, AFLP व ISSR प्रभावी मार्कर हैं।",
-        "कैम्पोलेटिस क्लोरिडी चने में हेलिकोवर्पा के छोटे लार्वा पर परजीविता करता है; इसका संरक्षण चना IPM का महत्वपूर्ण अंग है।"
+        "क्षेत्र क्षमता (Field Capacity)",
+        "संतृप्ति क्षमता",
+        "स्थायी म्लानि बिंदु",
+        "आर्द्रताग्राही गुणांक"
       ],
-      "a": 1,
-      "ee": "Only ATP (no NADPH or O2): Cyclic electron flow (P700 -> FRS -> Fd -> Cyt b6f -> PC -> P700) generates a proton gradient for ATP synthesis only; neither water splitting (O2) nor NADP+ reduction occurs.",
-      "eh": "केवल ATP (कोई NADPH/O2 नहीं): चक्रीय प्रकाश-फॉस्फोरिलीकरण में केवल ATP बनता है; इसमें न तो जल का अपघटन (O2) होता है और न ही NADPH का निर्माण होता है।"
+      "a": 0,
+      "ee": "Field Capacity = −0.33 bar (upper limit of available water); Permanent Wilting Point = −15 bar (lower limit); Hygroscopic Coefficient = −31 bar.",
+      "eh": "क्षेत्र क्षमता −0.33 बार पर, स्थायी म्लानि बिंदु −15 बार पर और आर्द्रताग्राही गुणांक −31 बार पर होता है।"
     },
     {
       "s": "A",
@@ -114,24 +114,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N55_N56",
-      "qe": "Which of the following statements accurately describes 'Insoluble red triphenyl formazan' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'अघुलनशील लाल ट्राइफेनिल फॉर्माज़ैन' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "In Wheat, if a farmer has water available for ONLY ONE irrigation during the entire crop season, which growth stage is the most critical for scheduling it?",
+      "qh": "गेहूँ की फसल में यदि किसान के पास पूरे मौसम में केवल एक सिंचाई के लिए पानी उपलब्ध हो, तो सबसे क्रांतिक अवस्था कौन सी है?",
       "oe": [
-        "Fe-EDDHA remains stable up to pH 9–10 (ideal for calcareous soils); Fe-EDTA loses stability above pH 6.5 as Ca2+ displaces Fe3+.",
-        "Dehydrogenase enzymes in respiring viable cells reduce colorless 2,3,5-triphenyl tetrazolium chloride (TTC) into red, water-insoluble triphe",
-        "Hypersensitive Response (HR) is rapid localized programmed cell death triggered by R–Avr recognition (Effector-Triggered Immunity), starving",
-        "Whenever MC < AC, AC falls; whenever MC > AC, AC rises; therefore MC must intersect both AVC and ATC from below at their respective minimum "
+        "Late tillering stage",
+        "Crown Root Initiation (CRI)",
+        "Booting / Flowering stage",
+        "Dough maturity stage"
       ],
       "oh": [
-        "Fe-EDDHA pH 9–10 तक स्थिर रहता है (चूनायुक्त मृदाओं हेतु सर्वोत्तम), जबकि Fe-EDTA pH 6.5 के ऊपर अस्थिर हो जाता है।",
-        "जीवित कोशिकाओं के डिहाइड्रोजनेज़ एंजाइम रंगहीन TTC को अघुलनशील लाल ट्राइफेनिल फॉर्माज़ैन में अपचयित करते हैं।",
-        "अतिसंवेदनशील प्रतिक्रिया (HR) R–Avr पहचान से प्रेरित स्थानीयकृत कोशिका मृत्यु है, जो बायोट्रोफ रोगजनकों को पोषण से वंचित कर संक्रमण रोकती है",
-        "जब MC < AC हो तो AC घटता है और जब MC > AC हो तो AC बढ़ता है, अतः MC हमेशा AVC और ATC को उनके न्यूनतम बिंदुओं पर काटता है।"
+        "अंतिम कल्ले निकलना",
+        "शीर्ष जड़ बनना (CRI)",
+        "बाली निकलना / पुष्पन",
+        "दूधिया / आटा अवस्था"
       ],
       "a": 1,
-      "ee": "Insoluble red triphenyl formazan: Dehydrogenase enzymes in respiring viable cells reduce colorless 2,3,5-triphenyl tetrazolium chloride (TTC) into red, water-insoluble triphenyl formazan.",
-      "eh": "अघुलनशील लाल ट्राइफेनिल फॉर्माज़ैन: जीवित कोशिकाओं के डिहाइड्रोजनेज़ एंजाइम रंगहीन TTC को अघुलनशील लाल ट्राइफेनिल फॉर्माज़ैन में अपचयित करते हैं।"
+      "ee": "Crown Root Initiation (CRI, 20–25 DAS) is the single most critical irrigation stage in wheat; missing it causes the steepest grain yield drop.",
+      "eh": "शीर्ष जड़ अवस्था (CRI, बुवाई के 20–25 दिन बाद) गेहूँ की सबसे महत्वपूर्ण सिंचाई अवस्था है।"
     },
     {
       "s": "A",
@@ -219,24 +219,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N55_N56",
-      "qe": "Which of the following statements accurately describes 'Venturi injector' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'वेंचुरी इंजेक्टर' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Which pressurized irrigation method achieves the highest water application efficiency (~90–95%) and is best suited for wide-spaced orchards, sugarcane, and saline water?",
+      "qh": "कौन सी दाबयुक्त सिंचाई विधि सर्वाधिक जल उपयोग दक्षता (~90–95%) प्रदान करती है और बागानों, गन्ने व लवणीय जल हेतु सर्वोत्तम है?",
       "oe": [
-        "In Cobb–Douglas Y = a·X1^b1·X2^b2, sum of exponents (b1 + b2) represents returns to scale: >1 increasing, =1 constant, <1 decreasing returns",
-        "A Venturi injector operates on Bernoulli's principle—velocity increases and pressure drops below atmospheric at the throat, drawing fertiliz",
-        "Sheet erosion ('death of farmers') removes the finest organic matter and clay uniformly without visible channels; progression follows Splash",
-        "Azolla pinnata is a free-floating aquatic fern symbiotically housing Anabaena azollae, fixing 30-50 kg N/ha per rice crop while suppressing "
+        "Check basin irrigation",
+        "Furrow irrigation",
+        "Drip (Trickle) irrigation",
+        "Sprinkler irrigation"
       ],
       "oh": [
-        "कॉब-डगलस फलन में घातांकों का योग (b1 + b2) पैमाने के प्रतिफल बताता है: >1 बढ़ते, =1 स्थिर और <1 घटते प्रतिफल।",
-        "वेंचुरी इंजेक्टर बर्नौली सिद्धांत पर कार्य करता है और बिना बिजली के संकरे गले में दाब घटाकर तरल उर्वरक को लाइन में मिलाता है।",
-        "परत अपरदन (Sheet erosion) को 'किसान की मृत्यु' कहा जाता है क्योंकि यह बिना दिखे ही ऊपरी उपजाऊ मृदा की पतली परत बहा ले जाता है।",
-        "एज़ोला पिन्नेटा एक जलीय फर्न है जो एनाबीना एज़ोली के सहजीवन से धान के खेत में 30-50 किग्रा N/हेक्टेयर स्थिर करता है।"
+        "क्यारी विधि सिंचाई",
+        "कूंड (Furrow) सिंचाई",
+        "टपक (Drip) सिंचाई",
+        "फव्वारा (Sprinkler) सिंचाई"
       ],
-      "a": 1,
-      "ee": "Venturi injector: A Venturi injector operates on Bernoulli's principle—velocity increases and pressure drops below atmospheric at the throat, drawing fertilizer solution smoothly into the manifold.",
-      "eh": "वेंचुरी इंजेक्टर: वेंचुरी इंजेक्टर बर्नौली सिद्धांत पर कार्य करता है और बिना बिजली के संकरे गले में दाब घटाकर तरल उर्वरक को लाइन में मिलाता है।"
+      "a": 2,
+      "ee": "Drip irrigation delivers water directly to the root zone at low pressure (1–2.5 kg/cm²), saving 40–70% water with 90–95% application efficiency.",
+      "eh": "टपक (ड्रिप) सिंचाई सीधे जड़ क्षेत्र में बूंद-बूंद जल देती है जिससे 90–95% दक्षता व 40–70% पानी की बचत होती है।"
     },
     {
       "s": "A",
@@ -324,24 +324,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N55_N56",
-      "qe": "Which of the following statements accurately describes 'Inbreeding depression' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'अंतःप्रजनन अवनमन' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "The Tensiometer (Irrometer) reliably measures soil matric potential only up to which upper tension limit before air entry breaks the water column?",
+      "qh": "टेंसियोमीटर (इरोमीटर) जल स्तंभ टूटने से पहले किस अधिकतम तनाव सीमा तक मृदा मैट्रिक विभव को विश्वसनीय रूप से मापता है?",
       "oe": [
-        "Sesbania rostrata (stem-nodulating dhaincha) carries Azorhizobium caulinodans nodules on both stem and roots, tolerating standing water well",
-        "The governor automatically adjusts fuel delivery to the injectors whenever field draft load fluctuates, keeping engine RPM steady at the thr",
-        "Oxathiins inhibit succinate dehydrogenase (Complex II) in Basidiomycetes: Carboxin excels against smuts (loose smut) and Oxycarboxin against",
-        "Inbreeding depression occurs as homozygosity rises (F approaches 1), unmasking deleterious recessive alleles; highest in alfalfa, carrot, ma"
+        "0.33 bar",
+        "15.0 bar",
+        "5.00 bar",
+        "0.85 bar"
       ],
       "oh": [
-        "सेस्बेनिया रोस्ट्रेटा तना व जड़ दोनों पर ग्रंथियाँ (एजोराइजोबियम) बनाती है और जलमग्न खेतों में उत्कृष्ट प्रदर्शन करती है।",
-        "गवर्नर खेत में भार (लोड) घटने-बढ़ने पर ईंधन आपूर्ति को स्वचालित रूप से नियंत्रित कर इंजन की गति (RPM) स्थिर रखता है।",
-        "ऑक्साथीन कवकनाशी बेसिडियोमाइसीट्स के सक्सिनेट डिहाइड्रोजिनेज को रोकते हैं; कार्बोक्सिन कंड तथा ऑक्सीकार्बोक्सिन रतुआ में प्रभावी है।",
-        "अंतःप्रजनन अवनमन (Inbreeding depression) में समयुग्मजता बढ़ने से हानिकारक अप्रभावी जीन प्रकट होकर ओज घटा देते हैं।"
+        "0.33 बार",
+        "15.0 बार",
+        "5.00 बार",
+        "0.85 बार"
       ],
       "a": 3,
-      "ee": "Inbreeding depression: Inbreeding depression occurs as homozygosity rises (F approaches 1), unmasking deleterious recessive alleles; highest in alfalfa, carrot, maize, onion.",
-      "eh": "अंतःप्रजनन अवनमन: अंतःप्रजनन अवनमन (Inbreeding depression) में समयुग्मजता बढ़ने से हानिकारक अप्रभावी जीन प्रकट होकर ओज घटा देते हैं।"
+      "ee": "Tensiometers work effectively from 0 to 0.85 bar (85 kPa), making them ideal for sandy soils and frequent-irrigation vegetable crops.",
+      "eh": "टेंसियोमीटर केवल 0 से 0.85 बार तक सटीक कार्य करता है, अतः यह बलुई मिट्टी व सब्जियों की सिंचाई निर्धारण हेतु उपयुक्त है।"
     },
     {
       "s": "A",
@@ -429,24 +429,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N55_N56",
-      "qe": "Which of the following statements accurately describes 'In conversion period' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'रूपांतरण अवधि में' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "In the climatological approach of irrigation scheduling (IW/CPE ratio), if Irrigation Water (IW) depth is 60 mm and the recommended IW/CPE ratio is 0.75, at what Cumulative Pan Evaporation (CPE) should irrigation be applied?",
+      "qh": "सिंचाई निर्धारण के जलवायु दृष्टिकोण (IW/CPE अनुपात) में यदि सिंचाई जल गहराई (IW) 60 मिमी और अनुशंसित IW/CPE अनुपात 0.75 हो, तो कितने संचयी पैन वाष्पीकरण (CPE) पर सिंचाई करनी चाहिए?",
       "oe": [
-        "The edible part of litchi (and rambutan/pomegranate seed coat) is a fleshy aril; mango/papaya is mesocarp, apple/pear is thalamus, and citru",
-        "PGS-India Green denotes produce under the conversion period, whereas PGS-India Organic denotes fully certified organic produce.",
-        "Garner and Allard (1920) discovered photoperiodism in Maryland Mammoth tobacco & Biloxi soybean; Borthwick & Hendricks discovered phytochrom",
-        "Standard 1% Bordeaux mixture uses 1 kg CuSO4 + 1 kg Quicklime (CaO) + 100 litres Water (5:5:50 in pounds/gallons), tested with a bright iron"
+        "80 mm",
+        "60 mm",
+        "45 mm",
+        "90 mm"
       ],
       "oh": [
-        "लीची का खाद्य भाग मांसल एरिल होता है; आम व पपीते का मध्यफलभित्ति, सेब का पुष्पासन तथा नींबू का रसीले रोम होते हैं।",
-        "PGS-India Green रूपांतरण अवधि वाले फार्म को और PGS-India Organic पूर्ण प्रमाणित जैविक फार्म को मिलता है।",
-        "गार्नर और एलार्ड (1920) ने दीप्तिकालिता खोजी, बॉर्थविक व हेंड्रिक्स ने फाइटोक्रोम खोजा तथा लाइसेन्को ने वसंतीकरण शब्द दिया।",
-        "1% बोर्डो मिश्रण 1 किग्रा नीला थोथा (CuSO4) + 1 किग्रा बिना बुझा चूना + 100 लीटर जल से बनाया जाता है।"
+        "80 मिमी",
+        "60 मिमी",
+        "45 मिमी",
+        "90 मिमी"
       ],
-      "a": 1,
-      "ee": "In conversion period: PGS-India Green denotes produce under the conversion period, whereas PGS-India Organic denotes fully certified organic produce.",
-      "eh": "रूपांतरण अवधि में: PGS-India Green रूपांतरण अवधि वाले फार्म को और PGS-India Organic पूर्ण प्रमाणित जैविक फार्म को मिलता है।"
+      "a": 0,
+      "ee": "CPE = IW / Ratio = 60 / 0.75 = 80 mm. When cumulative USWB Class A pan evaporation reaches 80 mm, 60 mm irrigation is applied.",
+      "eh": "CPE = IW / अनुपात = 60 / 0.75 = 80 मिमी संचयी वाष्पीकरण होने पर अगली सिंचाई दी जाती है।"
     },
     {
       "s": "A",

@@ -9,24 +9,24 @@
   "questions": [
     {
       "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Which of the following statements accurately describes 'Elongate rachis and enlarge berry size' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'गुच्छा लंबा करना व दाना आकार बढ़ाना' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "The 13 : 3 F2 dihybrid ratio observed in White Leghorn × White Wyandotte poultry feather colour and rice anthocyanin pigmentation represents:",
+      "qh": "व्हाइट लेगहॉर्न × व्हाइट वायनडॉट मुर्गी के पंख रंग और धान के एंथोसायनिन में प्राप्त 13 : 3 F2 अनुपात किसे दर्शाता है?",
       "oe": [
-        "Wide fluctuations in soil moisture (prolonged dry spell followed by heavy rain/irrigation) cause rapid inner xylem expansion that splits the",
-        "GA3 stretches the rachis (reducing bunch compactness/rot), thins excess blossoms, and markedly increases berry size and export grade of seed",
-        "Instead of the desired cabbage head and radish taproot, Raphanobrassica inherited inedible radish foliage and fibrous cabbage roots.",
-        "In Split-Plot Design, sub-plot treatments and Main × Sub interactions have smaller experimental error (Error b) and more error df, hence hig"
+        "Duplicate dominant",
+        "Masking epistasis",
+        "Inhibitory epistasis",
+        "Complementary action"
       ],
       "oh": [
-        "लंबे सूखे के बाद अचानक भारी सिंचाई या वर्षा से जड़ों में तीव्र जल अवशोषण होता है जिससे बाहरी परत फट जाती है।",
-        "GA3 अंगूर के गुच्छे को लंबा कर सघनता घटाता है तथा बीज-रहित दानों के आकार और निर्यात गुणवत्ता में उल्लेखनीय वृद्धि करता है।",
-        "वांछित पत्तागोभी के शीर्ष और मूली की जड़ के बजाय इसमें मूली की पत्तियाँ और पत्तागोभी की रेशेदार जड़ विकसित हुई।",
-        "स्प्लिट-प्लॉट अभिकल्प में उप-भूखंड कारक और मुख्य × उप अन्योन्यक्रिया का आकलन मुख्य-भूखंड की तुलना में अधिक सटीकता से होता है।"
+        "डुप्लीकेट प्रभावी",
+        "मास्किंग एपिस्टैसिस",
+        "अवरोधक एपिस्टैसिस",
+        "पूरक क्रिया"
       ],
-      "a": 1,
-      "ee": "Elongate rachis and enlarge berry size: GA3 stretches the rachis (reducing bunch compactness/rot), thins excess blossoms, and markedly increases berry size and export grade of seedless grapes.",
-      "eh": "गुच्छा लंबा करना व दाना आकार बढ़ाना: GA3 अंगूर के गुच्छे को लंबा कर सघनता घटाता है तथा बीज-रहित दानों के आकार और निर्यात गुणवत्ता में उल्लेखनीय वृद्धि करता है।"
+      "a": 2,
+      "ee": "13:3 = Inhibitory gene interaction (dominant inhibitor 'I' suppresses colour gene 'C'); 12:3:1 = Masking (dominant) epistasis.",
+      "eh": "13:3 अवरोधक (Inhibitory) जीन अंतःक्रिया है जहाँ प्रभावी अवरोधक जीन I रंग जीन C की अभिव्यक्ति रोकता है।"
     },
     {
       "s": "A",
@@ -114,24 +114,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Which of the following statements accurately describes 'Calcium Ammonium Nitrate' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'कैल्शियम अमोनियम नाइट्रेट (CAN)' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Who coined the terms 'Genetics', 'Allele', 'Homozygous', 'Heterozygous', and 'Epistasis' in the early 20th century?",
+      "qh": "20वीं सदी के प्रारंभ में 'जेनेटिक्स', 'एलील', 'समयुग्मजी', 'विषमयुग्मजी' और 'एपिस्टैसिस' शब्द किसने दिए थे?",
       "oe": [
-        "Taramira (Eruca sativa) is the hardiest, most drought- and salinity-tolerant Brassica-group oilseed grown on marginal rainfed sandy soils of",
-        "CAN (Kisan Khad, 25-26% N) has half NH4+-N and half NO3--N with dolomitic limestone filler, giving a neutral residual effect on soil pH.",
-        "Kusumi strain thrives on Kusum (Schleichera oleosa), yields light-colored superior lac, and has two crops: Aghani and Jethwi. Rangeeni strai",
-        "T × D and D × T hybrids combine precocity (bearing in 3.5–4 years vs 7–8 years for talls) with high nut count and superior copra/oil content"
+        "W. Johannsen",
+        "R.A. Fisher",
+        "T.H. Morgan",
+        "W. Bateson"
       ],
       "oh": [
-        "तारामीरा (Eruca sativa) सर्वाधिक सूखा व लवणता सहिष्णु रबी तिलहन है जिसे राजस्थान व हरियाणा की सीमांत रेतीली भूमि में उगाया जाता है।",
-        "CAN (किसान खाद, 25-26% N) में आधा अमोनियाकल और आधा नाइट्रेट नाइट्रोजन होता है तथा यह मृदा में उदासीन प्रभाव रखता है।",
-        "कुसुमी प्रजाति कुसुम वृक्ष पर पलती है और अगहनी व जेठवी फसलें देती है; रंगीनी प्रजाति पलाश/बेर पर पलती है और बैसाखी व कतकी फसलें देती है।",
-        "नारियल के टॉल × ड्वार्फ संकरों में अगेती फलन (3.5–4 वर्ष) और उच्च कोपरा व तेल उपज दोनों गुण एक साथ मिलते हैं।"
+        "डब्ल्यू. जोहान्सन",
+        "आर.ए. फिशर",
+        "टी.एच. मॉर्गन",
+        "डब्ल्यू. बेटसन"
       ],
-      "a": 1,
-      "ee": "Calcium Ammonium Nitrate: CAN (Kisan Khad, 25-26% N) has half NH4+-N and half NO3--N with dolomitic limestone filler, giving a neutral residual effect on soil pH.",
-      "eh": "कैल्शियम अमोनियम नाइट्रेट (CAN): CAN (किसान खाद, 25-26% N) में आधा अमोनियाकल और आधा नाइट्रेट नाइट्रोजन होता है तथा यह मृदा में उदासीन प्रभाव रखता है।"
+      "a": 3,
+      "ee": "William Bateson coined Genetics (1905), Allele, Homozygous, Heterozygous, and Epistasis; W. Johannsen coined Gene, Genotype, and Phenotype (1909).",
+      "eh": "विलियम बेटसन ने जेनेटिक्स, एलील व एपिस्टैसिस शब्द दिए, जबकि जोहान्सन ने जीन, जीनोटाइप व फीनोटाइप शब्द दिए।"
     },
     {
       "s": "A",
@@ -324,24 +324,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Which of the following statements accurately describes 'Direct assimilates to uniform large fruits' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'पोषक तत्वों को एकसमान बड़े फलों की ओर मोड़ने' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "In the 9 : 6 : 1 F2 dihybrid ratio (fruit shape in summer squash: disc, sphere, long), the underlying non-allelic gene interaction is:",
+      "qh": "समर स्क्वैश के फल आकार में प्राप्त 9 : 6 : 1 F2 अनुपात (डिस्क, गोलाकार, लंबा) किस गैर-एलीलिक जीन अंतःक्रिया का परिणाम है?",
       "oe": [
-        "Single-stem (tomato) or 2-to-4-stem (capsicum) pruning with vertical trellising optimizes light, air circulation, fruit size, and vertical s",
-        "U's triangle: B. juncea (AABB, 36) = B. rapa (AA, 20) x B. nigra (BB, 16); B. napus (AACC, 38) = AA x CC; B. carinata (BBCC, 34) = BB x CC.",
-        "SAR depends on Salicylic Acid (SA) accumulation and Pathogenesis-Related (PR) proteins; Induced Systemic Resistance (ISR) triggered by PGPR ",
-        "Xanthomonas oryzae pv. oryzae causes bacterial leaf blight; vascular clogging in young seedlings produces systemic wilting called kresek and"
+        "Polymeric (Additive)",
+        "Complementary",
+        "Recessive epistasis",
+        "Duplicate recessive"
       ],
       "oh": [
-        "एकल-तना (टमाटर) या 2–4 तना (शिमला मिर्च) सधाई से प्रकाश, वायु संचार और एकसमान बड़े उच्च-गुणवत्ता फलों का उत्पादन होता है।",
-        "यू के त्रिभुज के अनुसार भारतीय सरसों (B. juncea, AABB, 2n=36) ब्रैसिका रापा (AA) और ब्रैसिका नाइग्रा (BB) से बनी है।",
-        "SAR सैलिसिलिक अम्ल (SA) व PR प्रोटीन पर निर्भर है, जबकि PGPR द्वारा प्रेरित ISR जैस्मोनिक अम्ल व एथिलीन पथ से चलता है।",
-        "ज़ैंथोमोनास ओराइज़ी द्वारा जनित जीवाणु पत्ती झुलसा की प्रारंभिक और सर्वाधिक घातक म्लानि अवस्था को क्रेसेक कहते हैं।"
+        "पॉलीमेरिक (योगात्मक)",
+        "पूरक क्रिया",
+        "अप्रभावी एपिस्टैसिस",
+        "डुप्लीकेट अप्रभावी"
       ],
       "a": 0,
-      "ee": "Direct assimilates to uniform large fruits: Single-stem (tomato) or 2-to-4-stem (capsicum) pruning with vertical trellising optimizes light, air circulation, fruit size, and vertical space utilization inside polyhouses.",
-      "eh": "पोषक तत्वों को एकसमान बड़े फलों की ओर मोड़ने: एकल-तना (टमाटर) या 2–4 तना (शिमला मिर्च) सधाई से प्रकाश, वायु संचार और एकसमान बड़े उच्च-गुणवत्ता फलों का उत्पादन होता है।"
+      "ee": "In polymeric/additive gene action (9:6:1), either dominant gene alone gives the same intermediate phenotype (sphere), while both together intensify it (disc).",
+      "eh": "पॉलीमेरिक/योगात्मक क्रिया (9:6:1) में कोई एक प्रभावी जीन समान मध्यवर्ती लक्षण देता है और दोनों मिलकर प्रभाव बढ़ाते हैं।"
     },
     {
       "s": "A",
@@ -429,24 +429,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N33_N34",
-      "qe": "Which of the following statements accurately describes 'Collective input buying and marketing' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'सामूहिक आगत क्रय और विपणन' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "The percentage of individuals with a specific mutant genotype that actually display the expected phenotype is defined as:",
+      "qh": "किसी विशिष्ट उत्परिवर्ती जीनप्ररूप वाले व्यक्तियों का वह प्रतिशत जो वास्तव में अपेक्षित लक्षणप्ररूप प्रदर्शित करता है, क्या कहलाता है?",
       "oe": [
-        "Skoog and Miller showed that a high Cytokinin:Auxin ratio triggers shoot morphogenesis in callus culture, whereas a high Auxin:Cytokinin rat",
-        "Pendimethalin (1.0 kg a.i./ha PE) inhibits microtubule assembly (root growth) and is safe across pulses, oilseeds, cotton, and vegetables.",
-        "F1 is genetically uniform (heterozygous), whereas F2 expresses maximum recombination and phenotypic variability, allowing effective single-p",
-        "FPOs aggregate smallholders to achieve economies of scale in bulk input procurement, value addition, credit access, and collective bargainin"
+        "Expressivity",
+        "Penetrance",
+        "Heritability",
+        "Pleiotropy"
       ],
       "oh": [
-        "साइटोकाइनिन कोशिका विभाजन और प्ररोह निर्माण प्रेरित करता है; ऊतक संवर्धन में उच्च साइटोकाइनिन:ऑक्सिन अनुपात प्ररोह और उच्च ऑक्सिन:साइटोकाइनि",
-        "पेंडीमेथालिन एक अंकुरण-पूर्व डाइनाइट्रोएनिलिन शाकनाशी है जो दलहन, तिलहन और कपास में सुरक्षित व्यापक नियंत्रण देता है।",
-        "F1 आनुवंशिक रूप से एकसमान होता है, जबकि F2 में अधिकतम पुनर्संयोजन और विविधता प्रकट होती है, जिससे एकल पादप चयन संभव होता है।",
-        "FPO लघु किसानों को संगठित कर थोक में सस्ते आगत खरीदने, मूल्य संवर्धन और उपज के सामूहिक विपणन से पैमाने की मितव्ययिता प्रदान करते हैं।"
+        "एक्सप्रेसिविटी",
+        "पेनेट्रेंस",
+        "वंशागतित्व",
+        "प्लियोट्रॉपी"
       ],
-      "a": 3,
-      "ee": "Collective input buying and marketing: FPOs aggregate smallholders to achieve economies of scale in bulk input procurement, value addition, credit access, and collective bargaining in output markets.",
-      "eh": "सामूहिक आगत क्रय और विपणन: FPO लघु किसानों को संगठित कर थोक में सस्ते आगत खरीदने, मूल्य संवर्धन और उपज के सामूहिक विपणन से पैमाने की मितव्ययिता प्रदान करते हैं।"
+      "a": 1,
+      "ee": "Penetrance = proportion (%) of carriers expressing the trait (all-or-none); Expressivity = degree/severity of trait expression among those showing it.",
+      "eh": "पेनेट्रेंस दर्शाता है कि कितने प्रतिशत जीव लक्षण दिखाते हैं, जबकि एक्सप्रेसिविटी लक्षण की तीव्रता/मात्रा को दर्शाती है।"
     },
     {
       "s": "A",
@@ -534,24 +534,24 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Sudden heavy irrigation after dry spell' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'सूखे के बाद अचानक भारी सिंचाई से' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Which statistical goodness-of-fit test is routinely applied in Mendelian genetics to verify whether observed F2 counts conform to expected segregation ratios?",
+      "qh": "मेंडेलियन आनुवंशिकी में यह जाँचने हेतु कि प्रेक्षित F2 संख्याएँ अपेक्षित अनुपात से मेल खाती हैं या नहीं, कौन सा सांख्यिकीय परीक्षण प्रयुक्त होता है?",
       "oe": [
-        "Subbiah & Asija (1956) oxidizes easily mineralizable soil organic N using 0.32% KMnO4 + 2.5% NaOH, distilling NH3 into boric acid to estimat",
-        "IRR is the discount rate at which NPW = 0 and BCR = 1. Since NPW > 0 and BCR > 1 at 12%, the project's IRR exceeds the 12% opportunity cost ",
-        "Wide fluctuations in soil moisture (prolonged dry spell followed by heavy rain/irrigation) cause rapid inner xylem expansion that splits the",
-        "Elasticity of production Ep = MPP / APP. When MPP > APP, Ep > 1 (Stage I, irrational); at APP max, Ep = 1; in Stage II (rational), 0 < Ep < "
+        "Student's t-test",
+        "ANOVA F-test",
+        "Chi-square test",
+        "Duncan's MRT"
       ],
       "oh": [
-        "सुब्बैया व असीजा की क्षारीय KMnO4 विधि से उपलब्ध नाइट्रोजन, ओल्सन/ब्रे से P, अमोनियम एसीटेट से K तथा CaCl2 टर्बिडिमेट्री से सल्फर मापते हैं।",
-        "IRR वह बट्टा दर है जहाँ NPW = 0 होता है; चूंकि 12% पर NPW > 0 और BCR > 1 है, अतः IRR निश्चित रूप से 12% से अधिक होगी।",
-        "लंबे सूखे के बाद अचानक भारी सिंचाई या वर्षा से जड़ों में तीव्र जल अवशोषण होता है जिससे बाहरी परत फट जाती है।",
-        "उत्पादन लोच Ep = MPP / APP; जब MPP > APP हो तो Ep > 1 (चरण I, अतार्किक क्षेत्र) होता है।"
+        "स्टूडेंट t-टेस्ट",
+        "एनोवा F-टेस्ट",
+        "काई-स्क्वायर परीक्षण",
+        "डंकन MRT"
       ],
       "a": 2,
-      "ee": "Sudden heavy irrigation after dry spell: Wide fluctuations in soil moisture (prolonged dry spell followed by heavy rain/irrigation) cause rapid inner xylem expansion that splits the outer cortex; boron deficiency worsens it.",
-      "eh": "सूखे के बाद अचानक भारी सिंचाई से: लंबे सूखे के बाद अचानक भारी सिंचाई या वर्षा से जड़ों में तीव्र जल अवशोषण होता है जिससे बाहरी परत फट जाती है।"
+      "ee": "Pearson's Chi-square (χ² = Σ(O − E)² / E) tests goodness-of-fit for categorical Mendelian ratios.",
+      "eh": "काई-स्क्वायर परीक्षण (χ² = Σ(O−E)²/E) मेंडेलियन अनुपातों की उपयुक्तता (Goodness-of-fit) जाँचने हेतु प्रयुक्त होता है।"
     },
     {
       "s": "A",
@@ -745,23 +745,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'GCA by additive; SCA by non-additive action' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'GCA योगात्मक से; SCA अयोगात्मक जीन क्रिया से' के बारे में कौन-सा कथन सही है?",
+      "qe": "In Mendel's garden pea (Pisum sativum) experiments, how many pairs of contrasting characters did he study and how many chromosomes (2n) does pea possess?",
+      "qh": "मेंडल ने उद्यान मटर (Pisum sativum) में कितने विपरीत लक्षण जोड़ों का अध्ययन किया था और मटर में द्विगुणित गुणसूत्र संख्या (2n) कितनी होती है?",
       "oe": [
-        "Xanthomonas oryzae pv. oryzae causes bacterial leaf blight; vascular clogging in young seedlings produces systemic wilting called kresek and",
-        "Rhizobium trifolii nodulates Berseem/clovers; R. meliloti nodulates Lucerne (alfalfa) & fenugreek; Bradyrhizobium japonicum nodulates Soybea",
-        "Heterosis types: Average/Relative = over mid-parent; Heterobeltiosis (Fonseca & Patterson, 1968) = over better parent; Economic/Standard het",
-        "GCA reflects average performance of a line in hybrid combinations (additive & additive × additive variance), while SCA reflects specific cro"
+        "5 pairs; 2n = 12",
+        "7 pairs; 2n = 16",
+        "14 pairs; 2n = 14",
+        "7 pairs; 2n = 14"
       ],
       "oh": [
-        "ज़ैंथोमोनास ओराइज़ी द्वारा जनित जीवाणु पत्ती झुलसा की प्रारंभिक और सर्वाधिक घातक म्लानि अवस्था को क्रेसेक कहते हैं।",
-        "बरसीम में राइजोबियम ट्राइफोली, रिजका में राइजोबियम मेलिलोटी और सोयाबीन में ब्रैडीराइजोबियम जैपोनिकम प्रयुक्त होता है।",
-        "श्रेष्ठतर जनक (Better parent) से अधिक संकर ओज को हेटेरोबेल्टियोसिस और व्यावसायिक चेक किस्म से अधिक को मानक/आर्थिक संकर ओज कहते हैं।",
-        "GCA योगात्मक (Additive) जीन क्रिया से और SCA अयोगात्मक (प्रभाविता एवं प्रबलता) जीन क्रिया से नियंत्रित होती है।"
+        "5 जोड़े; 2n = 12",
+        "7 जोड़े; 2n = 16",
+        "14 जोड़े; 2n = 14",
+        "7 जोड़े; 2n = 14"
       ],
       "a": 3,
-      "ee": "GCA by additive; SCA by non-additive action: GCA reflects average performance of a line in hybrid combinations (additive & additive × additive variance), while SCA reflects specific cross deviation (dominance & epistasis).",
-      "eh": "GCA योगात्मक से; SCA अयोगात्मक जीन क्रिया से: GCA योगात्मक (Additive) जीन क्रिया से और SCA अयोगात्मक (प्रभाविता एवं प्रबलता) जीन क्रिया से नियंत्रित होती है।"
+      "ee": "Mendel studied 7 contrasting traits in Pisum sativum (2n = 14, haploid n = 7; located on 4 different chromosomes: 1, 4, 5, and 7).",
+      "eh": "मेंडल ने मटर (2n = 14) में 7 जोड़े विपरीत लक्षणों का अध्ययन किया था।"
     },
     {
       "s": "A",
@@ -807,66 +807,66 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N27_N28",
-      "qe": "Which of the following statements accurately describes 'Mango' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'आम' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "In Cytoplasmic (Extra-nuclear) Inheritance, such as Mirabilis leaf variegation or CMS in maize/rice, reciprocal crosses yield:",
+      "qh": "कोशिकाद्रव्यी (अतिरिक्त-केंद्रकीय) वंशागति, जैसे मक्का/धान में CMS, में व्युत्क्रम क्रॉस (Reciprocal Crosses) का परिणाम कैसा होता है?",
       "oe": [
-        "Veneer grafting is the commercial standard for mango in North India; softwood grafting (Wedge) is preferred in Western/South India and cashe",
-        "Nonsense mutation creates a stop codon (truncating the polypeptide); Missense substitutes a different amino acid; Silent codes for the same",
-        "Bending non-productive shoots creates a horizontal 'photosynthetic lung' that feeds the root system and stimulates thick, long-stemmed expor",
-        "Marigold (Tagetes erecta / T. patula) leads India's loose flower area and is commercially extracted for xanthophyll (lutein) pigments; it al"
+        "Maternal-type F1 progenies",
+        "Identical F1 progenies",
+        "Paternal-type F1 progenies",
+        "3:1 F2 segregation"
       ],
       "oh": [
-        "उत्तर भारत में आम के लिए वीनियर ग्राफ्टिंग प्रमुख है, जबकि पश्चिम/दक्षिण भारत में सॉफ्टवुड और कोंकण में एपिकोटाइल (स्टोन) ग्राफ्टिंग प्रचलित",
-        "नॉनसेंस उत्परिवर्तन स्टॉप कोडॉन बनाता है, मिससेंस अलग अमीनो अम्ल बनाता है और साइलेंट वही अमीनो अम्ल बनाता है।",
-        "कमजोर शाखाओं को नीचे झुकाने से वे 'प्रकाश-संश्लेषण फेफड़े' का काम कर जड़ों को पोषण देती हैं और निर्यात-योग्य लंबी मुख्य शाखाएँ निकलती हैं।",
-        "गेंदा भारत की सर्वाधिक क्षेत्रफल वाली लूज-फ्लावर फसल है; इससे ल्यूटिन वर्णक निकाला जाता है और यह सूत्रकृमि भी घटाता है।"
+        "मातृ-समान F1 संतति",
+        "समान F1 संतति",
+        "पितृ-समान F1 संतति",
+        "3:1 F2 पृथक्करण"
       ],
       "a": 0,
-      "ee": "Mango: Veneer grafting is the commercial standard for mango in North India; softwood grafting (Wedge) is preferred in Western/South India and cashew; epicotyl (stone) grafting is popular in Konkan.",
-      "eh": "आम: उत्तर भारत में आम के लिए वीनियर ग्राफ्टिंग प्रमुख है, जबकि पश्चिम/दक्षिण भारत में सॉफ्टवुड और कोंकण में एपिकोटाइल (स्टोन) ग्राफ्टिंग प्रचलित है।"
-    },
-    {
-      "s": "A",
-      "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Ribulose-1,5-bisphosphate' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'राइबुलोज-1,5-बाइफॉस्फेट' के बारे में कौन-सा कथन सही है?",
-      "oe": [
-        "Rice gall midge (Orseolia oryzae, Cecidomyiidae) induces tubular silver shoots/onion leaves; Yellow stem borer (Scirpophaga) causes dead hea",
-        "Soil thermal damping causes diurnal temperature amplitude to decay exponentially with depth while the maximum temperature occurs progressive",
-        "RuBP (5C) is carboxylated by RuBisCO to form two molecules of 3-PGA (3C, first stable product of C3 cycle); PEP (3C) is the primary CO2 acce",
-        "Amrapali = Dashehari × Neelum (dwarf, regular bearer, high beta-carotene); its reciprocal cross Neelum × Dashehari produced Mallika."
-      ],
-      "oh": [
-        "धान का गॉल मिज (ऑर्सियोलिया ओराइजी) सिल्वर शूट बनाता है; पीला तना छेदक डेड हार्ट/सफेद बाली और BPH हॉपर बर्न करता है।",
-        "गहराई बढ़ने के साथ दैनिक तापमान का उतार-चढ़ाव (आयाम) चरघातांकी रूप से घटता है और अधिकतम तापमान का समय (Phase lag) पीछे खिसकता जाता है।",
-        "C3 चक्र में RuBP (5C) प्राथमिक CO2 ग्राही है और 3-PGA (3C) पहला स्थायी उत्पाद बनता है।",
-        "आम्रपाली = दशहरी × नीलम (बौनी, नियमित फलन); इसके व्युत्क्रम संकरण नीलम × दशहरी से मल्लिका विकसित हुई।"
-      ],
-      "a": 2,
-      "ee": "Ribulose-1,5-bisphosphate: RuBP (5C) is carboxylated by RuBisCO to form two molecules of 3-PGA (3C, first stable product of C3 cycle); PEP (3C) is the primary CO2 acceptor in C4/CAM plants.",
-      "eh": "राइबुलोज-1,5-बाइफॉस्फेट: C3 चक्र में RuBP (5C) प्राथमिक CO2 ग्राही है और 3-PGA (3C) पहला स्थायी उत्पाद बनता है।"
+      "ee": "Because cytoplasm (mitochondria/chloroplasts) is transmitted almost exclusively via the female egg cell, reciprocal crosses differ and F1 strictly resembles the female parent.",
+      "eh": "कोशिकाद्रव्य मुख्यतः मादा अंडकोशिका से आता है, इसलिए व्युत्क्रम क्रॉस भिन्न होते हैं और F1 सदैव मादा जनक के समान होती है।"
     },
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'It combined radish tops with cabbage roots' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'इसमें मूली की पत्तियाँ और पत्तागोभी की जड़ थी' के बारे में कौन-सा कथन सही है?",
+      "qe": "The Chromosomal Theory of Inheritance, which parallelized chromosome behavior in meiosis with Mendel's factors, was independently proposed in 1902 by:",
+      "qh": "वंशागति का गुणसूत्रीय सिद्धांत, जिसने अर्धसूत्री विभाजन में गुणसूत्र व्यवहार को मेंडल के कारकों से जोड़ा, 1902 में किसने प्रस्तावित किया?",
       "oe": [
-        "Sword suckers have a strong conical rhizome/corm and narrow sword-like leaves yielding heavy bunches; water suckers have weak corms and broa",
-        "AWD (using a perforated pani-pipe to re-irrigate when water drops 15 cm below surface) saves 20–30% water and slashes anaerobic CH4 emission",
-        "Alluvial soils (~143 Mha, ~43% of India) rank first in area, followed by Red soils (~18.5%), Black soils (~15%), and Laterite soils.",
-        "Instead of the desired cabbage head and radish taproot, Raphanobrassica inherited inedible radish foliage and fibrous cabbage roots."
+        "Morgan and Sturtevant",
+        "Sutton and Boveri",
+        "Beadle and Tatum",
+        "Jacob and Monod"
       ],
       "oh": [
-        "स्वॉर्ड सकर में सुदृढ़ घनकंद (Corm) और संकीर्ण पत्तियां होती हैं जो भारी घौंद देती हैं, जबकि वॉटर सकर कमजोर उपज देते हैं।",
-        "AWD (पानी-पाइप विधि) से 20–30% सिंचाई जल की बचत होती है और अवायवीय मीथेन (CH4) उत्सर्जन 30–50% तक घटता है।",
-        "जलोढ़ मृदाएँ भारत में सर्वाधिक क्षेत्रफल (~43%) घेरती हैं, जिसके बाद लाल व काली मृदाओं का स्थान आता है।",
-        "वांछित पत्तागोभी के शीर्ष और मूली की जड़ के बजाय इसमें मूली की पत्तियाँ और पत्तागोभी की रेशेदार जड़ विकसित हुई।"
+        "मॉर्गन और स्टर्टेवेंट",
+        "सटन और बोवेरी",
+        "बीडल और टैटम",
+        "जैकब और मोनोड"
       ],
-      "a": 3,
-      "ee": "It combined radish tops with cabbage roots: Instead of the desired cabbage head and radish taproot, Raphanobrassica inherited inedible radish foliage and fibrous cabbage roots.",
-      "eh": "इसमें मूली की पत्तियाँ और पत्तागोभी की जड़ थी: वांछित पत्तागोभी के शीर्ष और मूली की जड़ के बजाय इसमें मूली की पत्तियाँ और पत्तागोभी की रेशेदार जड़ विकसित हुई।"
+      "a": 1,
+      "ee": "Walter Sutton and Theodor Boveri (1902) proposed the Chromosomal Theory; T.H. Morgan later provided experimental proof using Drosophila.",
+      "eh": "सटन और बोवेरी (1902) ने गुणसूत्रीय सिद्धांत दिया और टी.एच. मॉर्गन ने ड्रोसोफिला पर इसका प्रायोगिक प्रमाण दिया।"
+    },
+    {
+      "s": "A",
+      "source_type": "New",
+      "qe": "In a cross involving multiple alleles (n alleles at a single autosomal locus), the total number of possible diploid genotypes in a population equals:",
+      "qh": "एक ही ऑटोसोमल जीन स्थल पर बहु-एलील (n एलील) होने पर किसी समष्टि में संभव कुल द्विगुणित जीनप्ररूपों की संख्या का सूत्र क्या है?",
+      "oe": [
+        "n(n − 1) / 2",
+        "2^n",
+        "n(n + 1) / 2",
+        "3^n"
+      ],
+      "oh": [
+        "n(n − 1) / 2",
+        "2^n",
+        "n(n + 1) / 2",
+        "3^n"
+      ],
+      "a": 2,
+      "ee": "Total genotypes = n(n + 1)/2 (e.g., for ABO blood group n=3 -> 3×4/2 = 6 genotypes: 3 homozygotes + 3 heterozygotes).",
+      "eh": "कुल जीनप्ररूप = n(n + 1)/2 होते हैं (जैसे ABO रक्त समूह में n=3 पर 6 जीनप्ररूप बनते हैं)।"
     },
     {
       "s": "A",
@@ -954,24 +954,24 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Mrig bahar' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'मृग बहार' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Which classical gene interaction produces the 9 : 3 : 4 F2 ratio (such as coat colour in Labrador retrievers and mice)?",
+      "qh": "कौन सी शास्त्रीय जीन अंतःक्रिया 9 : 3 : 4 का F2 अनुपात (जैसे चूहों व लैब्राडोर कुत्तों के रंग में) उत्पन्न करती है?",
       "oe": [
-        "F_cal > F_tab(0.01) rejects H0 at the 1% level (**), proving highly significant differences among treatment means; post-hoc CD/Tukey then id",
-        "Mrig bahar (flowering June–July, harvest Nov–Jan) avoids summer drought and fruit-fly peaks; Ambe bahar flowers Jan–Feb; Hasta bahar flowers",
-        "Anton de Bary is the Father of Modern Plant Pathology & Mycology; E.J. Butler is the Father of Indian Plant Pathology; T.J. Burrill discover",
-        "Dominance hypothesis (Davenport, Bruce, Jones — linked dominant genes) attributes heterosis to dominant alleles masking deleterious recessiv"
+        "Dominant epistasis",
+        "Inhibitory epistasis",
+        "Duplicate dominant",
+        "Recessive epistasis"
       ],
       "oh": [
-        "F_cal > F_tab(0.01) होने पर H0 अस्वीकृत होती है और उपचारों के बीच अत्यधिक सार्थक अंतर (**) सिद्ध होता है।",
-        "मृग बहार (पुष्पन जून–जुलाई, तुड़ाई नवंबर–जनवरी) में सर्वोत्तम गुणवत्ता व न्यूनतम फल मक्खी प्रकोप होता है।",
-        "एंटोन डी बैरी आधुनिक पादप रोग विज्ञान के जनक हैं; ई.जे. बटलर भारतीय पादप रोग विज्ञान के जनक और बुरिल ने प्रथम जीवाणु पादप रोग खोजा।",
-        "प्रभाविता परिकल्पना के अनुसार प्रभावी जीन हानिकारक अप्रभावी जीनों को ढँककर संकर ओज पैदा करते हैं; शल व ईस्ट ने अति-प्रभाविता दी।"
+        "प्रभावी एपिस्टैसिस",
+        "अवरोधक एपिस्टैसिस",
+        "डुप्लीकेट प्रभावी",
+        "अप्रभावी एपिस्टैसिस"
       ],
-      "a": 1,
-      "ee": "Mrig bahar: Mrig bahar (flowering June–July, harvest Nov–Jan) avoids summer drought and fruit-fly peaks; Ambe bahar flowers Jan–Feb; Hasta bahar flowers Sept–Oct.",
-      "eh": "मृग बहार: मृग बहार (पुष्पन जून–जुलाई, तुड़ाई नवंबर–जनवरी) में सर्वोत्तम गुणवत्ता व न्यूनतम फल मक्खी प्रकोप होता है।"
+      "a": 3,
+      "ee": "Recessive (Supplementary) epistasis (9:3:4) occurs when a homozygous recessive genotype at one locus (aa) masks the expression of alleles at the second locus.",
+      "eh": "अप्रभावी एपिस्टैसिस (9:3:4) में एक स्थल का समयुग्मजी अप्रभावी जीन (aa) दूसरे स्थल के जीन के प्रभाव को ढक देता है।"
     },
     {
       "s": "A",
@@ -996,24 +996,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N27_N28",
-      "qe": "Which of the following statements accurately describes 'Copper carbonate, red lead, lanolin' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'कॉपर कार्बोनेट, सिंदूर, लैनोलिन' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "The first experimental evidence of genetic linkage (originally called 'Coupling and Repulsion') was reported in 1906 in Sweet Pea (Lathyrus odoratus) by:",
+      "qh": "1906 में मीठी मटर (Lathyrus odoratus) में आनुवंशिक सहलग्नता ('कपलिंग एवं रिपल्शन') का प्रथम प्रायोगिक प्रमाण किसने प्रस्तुत किया था?",
       "oe": [
-        "IMD declares Moderate Meteorological Drought when seasonal rainfall deficit is 26-50% below normal, and Severe Drought when deficit exceeds",
-        "Chaubattia paste (developed by V.B. Singh at Chaubattia, Almora) mixes 800 g copper carbonate + 800 g red lead + 1 L raw linseed oil or lano",
-        "Furrow Irrigated Raised Bed (FIRB) planting saves 25–30% irrigation water, cuts seed/N rate by 20–25%, and reduces Phalaris minor and lodgin",
-        "Ber (like phalsa and grape) bears fruits on current season's new growth; pruning back 25-50% of previous season's shoots in April-May stimul"
+        "Bateson and Punnett",
+        "T.H. Morgan",
+        "A.H. Sturtevant",
+        "C.B. Bridges"
       ],
       "oh": [
-        "IMD के अनुसार सामान्य से 26-50% वर्षा कमी होने पर मध्यम सूखा तथा 50% से अधिक कमी होने पर गंभीर मौसम संबंधी सूखा घोषित होता है।",
-        "चौबटिया पेस्ट (अल्मोड़ा में विकसित) में कॉपर कार्बोनेट, लाल सिंदूर और लैनोलिन या कच्चे अलसी के तेल का मिश्रण होता है।",
-        "FIRB (उठी हुई क्यारी एवं कूड़) प्रणाली से 25–30% सिंचाई जल बचता है तथा फसल गिरने व मंडूसी की समस्या घटती है।",
-        "बेर, फालसा और अंगूर में फल वर्तमान मौसम की नई शाखाओं पर आते हैं, अतः अप्रैल-मई में भारी छँटाई से नई फलन शाखाएँ निकलती हैं।"
+        "बेटसन और पनेट",
+        "टी.एच. मॉर्गन",
+        "ए.एच. स्टर्टेवेंट",
+        "सी.बी. ब्रिजेस"
       ],
-      "a": 1,
-      "ee": "Copper carbonate, red lead, lanolin: Chaubattia paste (developed by V.B. Singh at Chaubattia, Almora) mixes 800 g copper carbonate + 800 g red lead + 1 L raw linseed oil or lanolin.",
-      "eh": "कॉपर कार्बोनेट, सिंदूर, लैनोलिन: चौबटिया पेस्ट (अल्मोड़ा में विकसित) में कॉपर कार्बोनेट, लाल सिंदूर और लैनोलिन या कच्चे अलसी के तेल का मिश्रण होता है।"
+      "a": 0,
+      "ee": "Bateson & Punnett (1906) discovered coupling/repulsion (7:1:1:7 ratio) in sweet pea; T.H. Morgan (1910) coined 'Linkage' and explained it on chromosomes.",
+      "eh": "बेटसन व पनेट (1906) ने मीठी मटर में सहलग्नता की खोज की, जबकि टी.एच. मॉर्गन (1910) ने इसे 'लिंकेज' नाम दिया।"
     },
     {
       "s": "A",
@@ -1060,23 +1060,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Bacterial leaf blight' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'जीवाणु पत्ती झुलसा (BLB)' के बारे में कौन-सा कथन सही है?",
+      "qe": "The first genetic linkage map (of the Drosophila X-chromosome) using recombination frequencies was constructed in 1913 by:",
+      "qh": "पुनर्संयोजन आवृत्ति (Recombination Frequency) का उपयोग करके 1913 में ड्रोसोफिला का पहला आनुवंशिक मानचित्र किसने बनाया था?",
       "oe": [
-        "Xanthomonas oryzae pv. oryzae causes bacterial leaf blight; vascular clogging in young seedlings produces systemic wilting called kresek and",
-        "Proline and glycine betaine are key compatible osmolytes accumulated during drought/salinity stress for osmotic adjustment and ROS scavengin",
-        "Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces malfor",
-        "Beushening (Biasi) thins excess seedlings, incorporates submerged weeds, stimulates root pruning/tillering, and redistributes gaps in rainfe"
+        "T.H. Morgan",
+        "A.H. Sturtevant",
+        "H.J. Muller",
+        "Barbara McClintock"
       ],
       "oh": [
-        "ज़ैंथोमोनास ओराइज़ी द्वारा जनित जीवाणु पत्ती झुलसा की प्रारंभिक और सर्वाधिक घातक म्लानि अवस्था को क्रेसेक कहते हैं।",
-        "प्रोलाइन और ग्लाइसिन बीटेन प्रमुख संगत ऑस्मोलाइट हैं जो सूखा/लवणता तनाव में परासरणी समायोजन द्वारा कोशिका स्फीति बचाते हैं।",
-        "अक्टूबर में पुष्प कलिका विभेदन पर 200 ppm NAA छिड़काव और कलिका फूटते समय एक बार पुष्प हटाना (डिब्लॉसमिंग) प्रभावी है।",
-        "ब्यूसैनिंग (बियासी) से खरपतवार दब जाते हैं, अतिरिक्त पौधे छँटकर समान वितरण होता है और कल्ले फूटने की दर बढ़ती है।"
+        "टी.एच. मॉर्गन",
+        "ए.एच. स्टर्टेवेंट",
+        "एच.जे. मुलर",
+        "बारबरा मैकक्लिंटॉक"
       ],
-      "a": 0,
-      "ee": "Bacterial leaf blight: Xanthomonas oryzae pv. oryzae causes bacterial leaf blight; vascular clogging in young seedlings produces systemic wilting called kresek and bacterial ooze in water.",
-      "eh": "जीवाणु पत्ती झुलसा (BLB): ज़ैंथोमोनास ओराइज़ी द्वारा जनित जीवाणु पत्ती झुलसा की प्रारंभिक और सर्वाधिक घातक म्लानि अवस्था को क्रेसेक कहते हैं।"
+      "a": 1,
+      "ee": "Alfred H. Sturtevant (Morgan's undergraduate student) built the first linkage map in 1913, defining 1% recombination = 1 map unit (1 cM).",
+      "eh": "ए.एच. स्टर्टेवेंट ने 1913 में पहला लिंकेज मैप बनाया और 1% पुनर्संयोजन = 1 सेंटीमॉर्गन (cM) निर्धारित किया।"
     },
     {
       "s": "A",
@@ -1207,23 +1207,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes '85% or higher' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '85% या अधिक' के बारे में कौन-सा कथन सही है?",
+      "qe": "What is the theoretical MAXIMUM recombination frequency observable between any two linked genes on the same chromosome in a two-point test cross?",
+      "qh": "एक ही गुणसूत्र पर स्थित किन्हीं दो जीनों के बीच द्वि-बिंदु परीक्षण क्रॉस में अधिकतम सैद्धांतिक पुनर्संयोजन आवृत्ति कितनी हो सकती है?",
       "oe": [
-        "Christiansen's Uniformity Coefficient Cu = 100 × [1 − (sum |X − X̄| / (n · X̄))]; a Cu >= 85% indicates satisfactory sprinkler overlap and d",
-        "2023 was celebrated globally as the International Year of Millets (IYM 2023); India branded millets as 'Shree Anna'.",
-        "Rectangular layout keeps wider row-to-row distance than plant-to-plant distance (e.g., 6 m × 4 m), facilitating tractor movement and intercr",
-        "Sheath blight (Rhizoctonia solani, teleomorph Thanatephorus cucumeris) thrives under dense high-nitrogen canopies and forms easily detached"
+        "25%",
+        "75%",
+        "50%",
+        "100%"
       ],
       "oh": [
-        "क्रिश्चियनसन एकरूपता गुणांक (Cu) का मान 85% या अधिक होना संतोषजनक फव्वारा जल वितरण का मानक है।",
-        "वर्ष 2023 को संयुक्त राष्ट्र द्वारा अंतर्राष्ट्रीय मिलेट्स वर्ष घोषित किया गया था; भारत में इन्हें 'श्री अन्न' कहा गया।",
-        "आयताकार प्रणाली में पंक्ति-से-पंक्ति की दूरी पौधे-से-पौधे से अधिक रखी जाती है, जिससे एक दिशा में ट्रैक्टर व अंतःफसल सुगम होती है।",
-        "शीथ ब्लाइट (Rhizoctonia solani) अधिक नाइट्रोजन व सघन फसल में पर्ण आच्छद पर कोबरा-त्वचा जैसे धब्बे और भूरे स्क्लेरोशिया बनाता है।"
+        "25%",
+        "75%",
+        "50%",
+        "100%"
       ],
-      "a": 0,
-      "ee": "85% or higher: Christiansen's Uniformity Coefficient Cu = 100 × [1 − (sum |X − X̄| / (n · X̄))]; a Cu >= 85% indicates satisfactory sprinkler overlap and distribution uniformity.",
-      "eh": "85% या अधिक: क्रिश्चियनसन एकरूपता गुणांक (Cu) का मान 85% या अधिक होना संतोषजनक फव्वारा जल वितरण का मानक है।"
+      "a": 2,
+      "ee": "Recombination frequency never exceeds 50% (even if a crossover occurs in 100% of meioses, only 2 of 4 chromatids recombine = 50%).",
+      "eh": "पुनर्संयोजन आवृत्ति कभी 50% से अधिक नहीं हो सकती क्योंकि 1 क्रॉसओवर में 4 में से केवल 2 क्रोमैटिड ही भाग लेते हैं।"
     },
     {
       "s": "A",
@@ -1374,24 +1374,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Which of the following statements accurately describes 'Dr. S.K. Roy and R.K. Khurdiya' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'डॉ. एस.के. रॉय एवं आर.के. खुर्दिया' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "In a diploid crop species with somatic chromosome number 2n = 20 (such as Maize), what is the maximum number of linkage groups?",
+      "qh": "2n = 20 गुणसूत्र संख्या वाली द्विगुणित फसल (जैसे मक्का) में सहलग्नता समूहों (Linkage Groups) की अधिकतम संख्या कितनी होगी?",
       "oe": [
-        "Stay-green genotypes retain functional green leaf area and photosynthetic capacity longer during grain filling under heat/drought stress, in",
-        "ZECC (S.K. Roy & R.K. Khurdiya, IARI) works on evaporative cooling, lowering inside temperature by 10–15°C below ambient while maintaining 9",
-        "Holometabolous (complete metamorphosis) includes a pupal stage and occurs in Endopterygota (Lepidoptera, Coleoptera, Diptera, Hymenoptera).",
-        "Azadirachtin (a limonoid tetranortriterpenoid from neem kernels) disrupts ecdysteroid/JH balance, causing antifeedancy and failed molting in"
+        "5",
+        "40",
+        "20",
+        "10"
       ],
       "oh": [
-        "स्टे-ग्रीन किस्में दाना भराव के दौरान क्लोरोफिल व प्रकाश-संश्लेषण को लंबे समय तक बनाए रखती हैं जिससे दाने का भार बढ़ता है।",
-        "ZECC (एस.के. रॉय एवं खुर्दिया, IARI) वाष्पीकरण शीतलन पर आधारित है, जो बिजली के बिना ताप 10–15°C कम और आर्द्रता 90–95% रखता है।",
-        "होलोमेटाबोलस (पूर्ण कायांतरण) में प्यूपा अवस्था होती है, जो लेपिडोप्टेरा, कोलिऑप्टेरा, डिप्टेरा व हाइमेनोप्टेरा में पाया जाता है।",
-        "नीम की निंबोली से प्राप्त एज़ाडिरेक्टिन कीटों में भोजन-निरोधन और निर्मोचन (मोल्टिंग) अवरोध उत्पन्न करता है।"
+        "5",
+        "40",
+        "20",
+        "10"
       ],
-      "a": 1,
-      "ee": "Dr. S.K. Roy and R.K. Khurdiya: ZECC (S.K. Roy & R.K. Khurdiya, IARI) works on evaporative cooling, lowering inside temperature by 10–15°C below ambient while maintaining 90–95% RH without electricity.",
-      "eh": "डॉ. एस.के. रॉय एवं आर.के. खुर्दिया: ZECC (एस.के. रॉय एवं खुर्दिया, IARI) वाष्पीकरण शीतलन पर आधारित है, जो बिजली के बिना ताप 10–15°C कम और आर्द्रता 90–95% रखता है।"
+      "a": 3,
+      "ee": "Number of linkage groups equals the haploid chromosome number (n). For Maize (2n=20), n = 10 linkage groups (in XY males, n+1).",
+      "eh": "सहलग्नता समूहों की संख्या अगुणित गुणसूत्र संख्या (n) के बराबर होती है; मक्का (2n=20) में 10 सहलग्नता समूह होते हैं।"
     },
     {
       "s": "A",
@@ -1752,45 +1752,45 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N51_N52",
-      "qe": "Which of the following statements accurately describes 'Flat fan nozzle' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'फ्लैट फैन नोज़ल' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "In a two-point test cross producing 1,000 progeny (420 AB, 430 ab, 75 Ab, 75 aB), what is the map distance between loci A and B?",
+      "qh": "द्वि-बिंदु परीक्षण क्रॉस की 1,000 संततियों (420 AB, 430 ab, 75 Ab, 75 aB) में जीन A और B के बीच मानचित्र दूरी कितनी होगी?",
       "oe": [
-        "Flat fan and flood jet nozzles deliver large uniform droplets with minimal drift, ideal for soil-applied herbicides; hollow cone nozzles are",
-        "Federer's Augmented Block Design (1956) replicates only the standard check varieties across blocks to estimate block effects and error, whil",
-        "Crop loans up to Rs 3 lakh are offered at 7% p.a. (with interest subvention to banks), plus a 3% Prompt Repayment Incentive (PRI) for timely",
-        "Type I error (α, level of significance, producer's risk) = Rejecting true H0; Type II error (β, consumer's risk) = Failing to reject false H"
+        "15.0 cM",
+        "7.5 cM",
+        "30.0 cM",
+        "42.5 cM"
       ],
       "oh": [
-        "फ्लैट फैन व फ्लड जेट नोज़ल शाकनाशी हेतु सर्वोत्तम हैं, जबकि हॉलो कोन नोज़ल कीटनाशी व कवकनाशी छिड़काव के लिए उपयुक्त हैं।",
-        "फेडरर का ऑगमेंटेड ब्लॉक अभिकल्प (1956) केवल मानक चेक किस्मों की पुनरावृत्ति कर सैकड़ों अपुनरावृत्त नई लाइनों का सटीक मूल्यांकन करता है।",
-        "₹3 लाख तक के फसल ऋण पर 7% ब्याज दर है, और समय पर भुगतान करने पर 3% अतिरिक्त प्रोत्साहन (PRI) मिलने से प्रभावी ब्याज दर केवल 4% प्रति वर्ष रह",
-        "सत्य H0 को अस्वीकार करना प्रकार I त्रुटि (α) तथा असत्य H0 को स्वीकार करना प्रकार II त्रुटि (β) कहलाता है।"
+        "15.0 cM",
+        "7.5 cM",
+        "30.0 cM",
+        "42.5 cM"
       ],
       "a": 0,
-      "ee": "Flat fan nozzle: Flat fan and flood jet nozzles deliver large uniform droplets with minimal drift, ideal for soil-applied herbicides; hollow cone nozzles are for insecticides/fungicides.",
-      "eh": "फ्लैट फैन नोज़ल: फ्लैट फैन व फ्लड जेट नोज़ल शाकनाशी हेतु सर्वोत्तम हैं, जबकि हॉलो कोन नोज़ल कीटनाशी व कवकनाशी छिड़काव के लिए उपयुक्त हैं।"
+      "ee": "Recombinants = 75 + 75 = 150 out of 1,000 -> RF = (150 / 1000) × 100 = 15.0% = 15.0 centiMorgans (cM).",
+      "eh": "पुनर्संयोजक = 75 + 75 = 150; मानचित्र दूरी = (150 / 1000) × 100 = 15.0 सेंटीमॉर्गन (cM)।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N59_N60",
-      "qe": "Which of the following statements accurately describes 'Azolla pinnata' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'एज़ोला पिन्नेटा' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "When two dominant alleles reside on one homologous chromosome and both recessive alleles on the other (AB / ab), this linkage phase is termed:",
+      "qh": "जब दोनों प्रभावी एलील एक समजात गुणसूत्र पर और दोनों अप्रभावी एलील दूसरे पर हों (AB / ab), तो इस अवस्था को क्या कहते हैं?",
       "oe": [
-        "Rangpur lime (Citrus limonia) is vigorous, drought-hardy, and tolerant to tristeza virus and Phytophthora, making it the premier rootstock f",
-        "Azolla pinnata is a free-floating aquatic fern symbiotically housing Anabaena azollae, fixing 30-50 kg N/ha per rice crop while suppressing",
-        "Genetic Advance as % of Mean (GAM) combined with high heritability (Johnson et al., 1955) is the most reliable indicator of additive gene ac",
-        "PEG (Polyethylene glycol, MW 1500–6000) combined with high Ca2+ and high pH (9–10) induces agglutination and fusion of enzymatically isolate"
+        "Repulsion (Trans)",
+        "Coupling (Cis)",
+        "Complete linkage",
+        "Balanced lethal"
       ],
       "oh": [
-        "रंगपुर लाइम ट्रिस्टेज़ा विषाणु, फाइटोफ्थोरा और सूखे के प्रति सहिष्णु होने के कारण संतरा व माल्टा का सर्वश्रेष्ठ मूलवृंत है।",
-        "एज़ोला पिन्नेटा एक जलीय फर्न है जो एनाबीना एज़ोली के सहजीवन से धान के खेत में 30-50 किग्रा N/हेक्टेयर स्थिर करता है।",
-        "उच्च वंशागतित्व के साथ उच्च आनुवंशिक उन्नति (% माध्य) योगात्मक जीन क्रिया और प्रभावी चयन का सर्वोत्तम सूचक है।",
-        "पॉलीइथाइलीन ग्लाइकॉल (PEG) उच्च Ca2+ के साथ प्रोटोप्लास्ट संलयन (कायिक संकरण) हेतु सर्वाधिक प्रयुक्त रसायन है।"
+        "प्रतिकर्षण (Trans)",
+        "युग्मन (Cis)",
+        "पूर्ण सहलग्नता",
+        "संतुलित घातक"
       ],
       "a": 1,
-      "ee": "Azolla pinnata: Azolla pinnata is a free-floating aquatic fern symbiotically housing Anabaena azollae, fixing 30-50 kg N/ha per rice crop while suppressing aquatic weeds.",
-      "eh": "एज़ोला पिन्नेटा: एज़ोला पिन्नेटा एक जलीय फर्न है जो एनाबीना एज़ोली के सहजीवन से धान के खेत में 30-50 किग्रा N/हेक्टेयर स्थिर करता है।"
+      "ee": "AB/ab = Coupling (Cis) phase; Ab/aB = Repulsion (Trans) phase.",
+      "eh": "AB/ab अवस्था को कपलिंग (Cis) और Ab/aB अवस्था को रिपल्शन (Trans) कहा जाता है।"
     },
     {
       "s": "A",

@@ -345,24 +345,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N23_N24",
-      "qe": "Which of the following statements accurately describes 'Fusarium fujikuroi' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'फ्यूजेरियम फुजीकुरोई' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Cultivating arable food crops in the spaces between hedgerows of pruned leguminous trees such as Leucaena leucocephala or Gliricidia sepium is termed:",
+      "qh": "सुबबूल (Leucaena leucocephala) या ग्लिरिसिडिया जैसे दलहनी वृक्षों की कतारों के बीच के गलियारों में खाद्यान्न फसलें उगाना क्या कहलाता है?",
       "oe": [
-        "Sorghum (Jowar) is universally called the 'Camel Crop' of dryland agriculture because of its motor cells (bulliform cells) that roll leaves ",
-        "Fusarium fujikuroi (syn. Gibberella fujikuroi / F. moniliforme) secretes gibberellic acid causing abnormal internodal elongation, pale lanky",
-        "Chaubattia paste (developed by V.B. Singh at Chaubattia, Almora) mixes 800 g copper carbonate + 800 g red lead + 1 L raw linseed oil or lano",
-        "Sporophytic Self-Incompatibility (SSI, Hughes & Babcock 1950) occurs in Brassicaceae/Asteraceae with stigma-surface rejection; Gametophytic "
+        "Ley farming",
+        "Taungya system",
+        "Strip cropping",
+        "Alley cropping"
       ],
       "oh": [
-        "ज्वार (Sorghum) को सूखा सहने की अद्भुत क्षमता के कारण शुष्क कृषि की 'ऊँट फसल' (Camel Crop) कहा जाता है।",
-        "फ्यूजेरियम फुजीकुरोई (जिबरेला फुजीकुरोई) जिबरेलिक अम्ल स्रावित कर पौधों को असामान्य लंबा व पीला बना देता है।",
-        "चौबटिया पेस्ट (अल्मोड़ा में विकसित) में कॉपर कार्बोनेट, लाल सिंदूर और लैनोलिन या कच्चे अलसी के तेल का मिश्रण होता है।",
-        "बीजाणुद्भिद स्व-अनिषेच्यता (SSI) सरसों/पत्तागोभी (ब्रैसीकेसी) में और युग्मकोद्भिद (GSI) सोलानेसी/पोएसी में पाई जाती है।"
+        "ले फार्मिंग",
+        "टॉन्ग्या प्रणाली",
+        "पट्टीदार खेती",
+        "एले क्रॉपिंग"
       ],
-      "a": 1,
-      "ee": "Fusarium fujikuroi: Fusarium fujikuroi (syn. Gibberella fujikuroi / F. moniliforme) secretes gibberellic acid causing abnormal internodal elongation, pale lanky seedlings, and adventitious roots at nodes.",
-      "eh": "फ्यूजेरियम फुजीकुरोई: फ्यूजेरियम फुजीकुरोई (जिबरेला फुजीकुरोई) जिबरेलिक अम्ल स्रावित कर पौधों को असामान्य लंबा व पीला बना देता है।"
+      "a": 3,
+      "ee": "Alley cropping (hedgerow intercropping) pairs pruned N-fixing tree rows with arable alleys; Ley farming rotates grain crops with grass/legume pastures.",
+      "eh": "एले क्रॉपिंग में दलहनी पेड़ों की कतारों के बीच फसल उगाई जाती है, जबकि ले फार्मिंग में अनाज के साथ चारा घास का चक्रण होता है।"
     },
     {
       "s": "A",
@@ -450,24 +450,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N23_N24",
-      "qe": "Which of the following statements accurately describes 'Fluctuating high temperatures' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'उच्च व अस्थिर तापमान' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "In the Replacement Series of intercropping, if the calculated Aggressivity value (A_ab) equals ZERO, what does it signify about the two component crops?",
+      "qh": "अंतरफसल की प्रतिस्थापन श्रृंखला (Replacement Series) में यदि आक्रामकता मान (Aggressivity, A_ab) शून्य (0) हो, तो यह दोनों घटक फसलों के बारे में क्या दर्शाता है?",
       "oe": [
-        "Acidithiobacillus (Thiobacillus) thiooxidans oxidizes S -> H2SO4 (SO4²⁻) aerobically; Desulfovibrio reduces SO4²⁻ to toxic H2S under waterlo",
-        "Cue-lure attracts melon fruit fly (B. cucurbitae); Methyl eugenol attracts oriental/mango fruit fly (B. dorsalis); Gossyplure targets pink b",
-        "Heat Shock Proteins (HSP70, HSP90, small HSPs) refold denatured proteins under thermal stress; LEA proteins mainly protect cells during seed",
-        "Temperature fluctuations (too warm or sudden cold during curd initiation) and poor-quality seed induce riceyness, fuzziness, and leafy bract"
+        "Both crops are equally competitive",
+        "Crop B strongly dominates Crop A",
+        "Crop A strongly dominates Crop B",
+        "Both crops show mutual synergism"
       ],
       "oh": [
-        "थायोबैसिलस थायोऑक्सीडैन्स वायवीय रूप से सल्फर को सल्फ्यूरिक अम्ल/सल्फेट में बदलता है, जबकि डेसल्फोविब्रियो जलभराव में सल्फेट को H2S में अपचय",
-        "क्यू-ल्यूर कद्दूवर्गीय फल मक्खी (B. cucurbitae), मिथाइल यूजेनॉल आम की फल मक्खी, गॉसीप्ल्यूर गुलाबी सुंडी और हेलील्यूर हेलिकोवर्पा हेतु प्रयु",
-        "हीट शॉक प्रोटीन (HSPs) आणविक चैपरोन के रूप में उच्च तापमान पर प्रोटीन की संरचना को विकृत होने से बचाते हैं।",
-        "कर्ड निर्माण के समय तापमान में उतार-चढ़ाव (अधिक गर्मी) व निम्न गुणवत्ता के बीज से फूलगोभी में राइसीनेस व फज़ीनेस होती है।"
+        "दोनों फसलें समान रूप से प्रतिस्पर्धी हैं",
+        "फसल B, फसल A पर हावी है",
+        "फसल A, फसल B पर हावी है",
+        "दोनों फसलों में परस्पर सहक्रिया है"
       ],
-      "a": 3,
-      "ee": "Fluctuating high temperatures: Temperature fluctuations (too warm or sudden cold during curd initiation) and poor-quality seed induce riceyness, fuzziness, and leafy bracts in cauliflower.",
-      "eh": "उच्च व अस्थिर तापमान: कर्ड निर्माण के समय तापमान में उतार-चढ़ाव (अधिक गर्मी) व निम्न गुणवत्ता के बीज से फूलगोभी में राइसीनेस व फज़ीनेस होती है।"
+      "a": 0,
+      "ee": "Aggressivity (McGilchrist, 1965) = 0 indicates equal competitive ability; A_ab > 0 means A dominates B, and A_ab < 0 means B dominates A.",
+      "eh": "A_ab = 0 का अर्थ है दोनों फसलें बराबर प्रतिस्पर्धी हैं; धनात्मक मान A का और ऋणात्मक मान B का प्रभुत्व दिखाता है।"
     },
     {
       "s": "A",

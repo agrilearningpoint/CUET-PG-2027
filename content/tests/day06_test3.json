@@ -30,24 +30,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N11_N12",
-      "qe": "Which of the following statements accurately describes 'Chickpea and Lentil' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'चना एवं मसूर' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "To shatter a compacted sub-surface plough pan located at 35–45 cm depth without inverting the fertile topsoil, an agronomist should recommend:",
+      "qh": "उपजाऊ ऊपरी मिट्टी को पलटे बिना 35–45 सेमी गहराई पर बनी सख्त जुताई परत (Plough Pan) को तोड़ने के लिए सस्य वैज्ञानिक किस उपकरण की अनुशंसा करेगा?",
       "oe": [
-        "Midgut (mesenteron) is endodermal, lined by epithelial cells without cuticular intima, and is the principal site of enzyme secretion and nut",
-        "Crop WUE = Economic Yield / ET, whereas Field WUE = Economic Yield / WR (where WR = ET + deep percolation + application losses).",
-        "Chickpea, lentil, and grasspea (lathyrus) thrive on residual soil moisture in rice fallows of MP, Chhattisgarh, Bihar, and West Bengal.",
-        "Drip irrigation delivers water directly to the root zone at low pressure, minimizing evaporation/runoff and pushing salts to the periphery o"
+        "Sub-soiler plough",
+        "Heavy disc plough",
+        "Tractor-drawn rotavator",
+        "Disc harrow"
       ],
       "oh": [
-        "मध्यांत्र (मेसेंटेरॉन) एंडोडर्मल होता है, इसमें काइटिन परत नहीं होती और यहीं मुख्य पाचन व पोषक अवशोषण होता है।",
-        "फसल WUE = उपज / वाष्पोत्सर्जन (ET), जबकि खेत WUE = उपज / कुल जल आवश्यकता (WR) होती है।",
-        "चना, मसूर और खेसारी गहरी जड़ प्रणाली के कारण मध्य व पूर्वी भारत की धान-परती भूमि की अवशिष्ट नमी में उत्कृष्ट उपज देते हैं।",
-        "टपक सिंचाई सीधे जड़ क्षेत्र में जल पहुँचाकर 90-95% दक्षता देती है और लवणों को गीले क्षेत्र की परिधि पर धकेल देती है।"
+        "सब-सॉइलर हल",
+        "भारी डिस्क हल",
+        "ट्रैक्टर चालित रोटावेटर",
+        "डिस्क हैरो"
       ],
-      "a": 2,
-      "ee": "Chickpea and Lentil: Chickpea, lentil, and grasspea (lathyrus) thrive on residual soil moisture in rice fallows of MP, Chhattisgarh, Bihar, and West Bengal.",
-      "eh": "चना एवं मसूर: चना, मसूर और खेसारी गहरी जड़ प्रणाली के कारण मध्य व पूर्वी भारत की धान-परती भूमि की अवशिष्ट नमी में उत्कृष्ट उपज देते हैं।"
+      "a": 0,
+      "ee": "A sub-soiler shatters deep compacted hardpans (35–60 cm) without bringing infertile subsoil to the surface; disc ploughs invert soil at shallower depths.",
+      "eh": "सब-सॉइलर ऊपरी उपजाऊ मिट्टी को पलटे बिना 35–60 सेमी गहराई तक कठोर परत को तोड़ देता है।"
     },
     {
       "s": "A",
@@ -450,24 +450,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N11_N12",
-      "qe": "Which of the following statements accurately describes 'Pyranometer' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'पाइरैनोमीटर' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Which combination of non-selective burn-down herbicides is most widely recommended prior to direct seeding in a Zero-Tillage field?",
+      "qh": "शून्य जुताई (Zero Tillage) वाले खेत में सीधी बुवाई से पहले खड़े खरपतवारों को साफ करने (Burn-down) हेतु किन नॉन-सेलेक्टिव शाकनाशियों का सर्वाधिक उपयोग होता है?",
       "oe": [
-        "Standard groundnut shelling percentage is ~70–75% (oil content ~45–50%, protein ~26%).",
-        "Pyranometer measures global shortwave solar radiation (W/m²); anemometer measures wind speed, hygrometer measures humidity, and lysimeter me",
-        "Using two unique enzymes—isocitrate lyase and malate synthase—the glyoxylate cycle bypasses the two decarboxylation steps of the TCA cycle t",
-        "At incipient plasmolysis (flaccid state), Ψp = 0, so Ψw = Ψs. At full turgidity, Ψp = −Ψs and Ψw = 0."
+        "Pendimethalin or Atrazine",
+        "Paraquat or Glyphosate",
+        "Isoproturon or Sulfosulfuron",
+        "Metribuzin or Clodinafop"
       ],
       "oh": [
-        "मूंगफली का मानक शेलिंग प्रतिशत 70–75%, तेल 45–50% तथा प्रोटीन लगभग 26% होता है।",
-        "पाइरैनोमीटर कुल सौर विकिरण, एनीमोमीटर पवन गति, हाइग्रोमीटर आर्द्रता तथा लाइसीमीटर वाष्पोत्सर्जन (ET) मापता है।",
-        "आइसोसाइट्रेट लायेज व मैलेट सिंथेज़ एंजाइमों द्वारा ग्लाइऑक्सीलेट चक्र संचित वसा (एसिटिल-CoA) को अंकुरण हेतु कार्बोहाइड्रेट (सुक्रोज) में बदल",
-        "प्रारंभिक जीवद्रव्यकुंचन (श्लथ अवस्था) में Ψp = 0 होता है, अतः Ψw = Ψs; पूर्ण स्फीति अवस्था में Ψw = 0 होता है।"
+        "पेंडीमेथालिन या एट्राज़ीन",
+        "पैराक्वाट या ग्लाइफोसेट",
+        "आइसोप्रोट्यूरॉन या सल्फोसल्फ्यूरॉन",
+        "मेट्रीब्यूज़िन या क्लोडिनाफॉप"
       ],
       "a": 1,
-      "ee": "Pyranometer: Pyranometer measures global shortwave solar radiation (W/m²); anemometer measures wind speed, hygrometer measures humidity, and lysimeter measures evapotranspiration.",
-      "eh": "पाइरैनोमीटर: पाइरैनोमीटर कुल सौर विकिरण, एनीमोमीटर पवन गति, हाइग्रोमीटर आर्द्रता तथा लाइसीमीटर वाष्पोत्सर्जन (ET) मापता है।"
+      "ee": "Paraquat (contact) and Glyphosate (systemic) are non-selective burn-down herbicides with negligible soil residual activity, ideal before zero-till drilling.",
+      "eh": "पैराक्वाट (संपर्क) और ग्लाइफोसेट (प्रणालीगत) नॉन-सेलेक्टिव शाकनाशी हैं जिनका मिट्टी में अवशेष प्रभाव नगण्य होता है।"
     },
     {
       "s": "A",
@@ -513,24 +513,24 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'A-2, B-3, C-1, D-4' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'A-2, B-3, C-1, D-4' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Blind hoeing / blind tillage is a specialized intercultural practice most commonly adopted in which pair of crops?",
+      "qh": "अंधी जुताई (Blind Hoeing / Blind Tillage) एक विशिष्ट अंतःसस्य क्रिया है, जो मुख्यतः किस फसल युग्म में अपनाई जाती है?",
       "oe": [
-        "Normal distribution empirical rule: ±1σ covers 68.26%, ±2σ covers 95.44%, and ±3σ covers 99.73% of observations; skewness = 0 and kurtosis β",
-        "Methionine -> SAM -> ACC (via ACC synthase, rate-limiting) -> Ethylene (via ACC oxidase, requiring O2). AVG and AOA inhibit ACC synthase.",
-        "Planning Commission = 15 ACZs; NBSS&LUP = 20 AERs and 60 AESRs; NARP (ICAR) = 127 Agro-Climatic Zones.",
-        "Complementary genes = 9:7; Supplementary/Recessive epistasis = 9:3:4; Dominant epistasis = 12:3:1; Duplicate dominant genes = 15:1."
+        "Rice and Wheat",
+        "Mustard and Chickpea",
+        "Sugarcane and Potato",
+        "Soybean and Groundnut"
       ],
       "oh": [
-        "सामान्य बंटन में ±1σ के भीतर 68.26%, ±2σ में 95.44% और ±3σ के भीतर 99.73% प्रेक्षण आते हैं।",
-        "मेथियोनीन -> SAM -> ACC (ACC सिंथेज, दर-निर्धारक) -> एथिलीन (ACC ऑक्सीडेज, ऑक्सीजन आवश्यक)।",
-        "योजना आयोग = 15, NBSS&LUP = 20 AER व 60 AESR, तथा NARP (ICAR) = 127 कृषि-जलवायु क्षेत्र।",
-        "पूरक जीन अनुपात 9:7, अप्रभावी एपिस्टैसिस 9:3:4, प्रभावी एपिस्टैसिस 12:3:1 और डुप्लीकेट जीन 15:1 होता है।"
+        "धान और गेहूँ",
+        "सरसों और चना",
+        "गन्ना और आलू",
+        "सोयाबीन और मूँगफली"
       ],
       "a": 2,
-      "ee": "A-2, B-3, C-1, D-4: Planning Commission = 15 ACZs; NBSS&LUP = 20 AERs and 60 AESRs; NARP (ICAR) = 127 Agro-Climatic Zones.",
-      "eh": "A-2, B-3, C-1, D-4: योजना आयोग = 15, NBSS&LUP = 20 AER व 60 AESR, तथा NARP (ICAR) = 127 कृषि-जलवायु क्षेत्र।"
+      "ee": "Slow-emerging crops like sugarcane and potato benefit from blind hoeing after planting but before emergence to break surface crust and uproot early weeds.",
+      "eh": "गन्ना और आलू जैसी देर से अंकुरित होने वाली फसलों में बुवाई के बाद व अंकुरण से पहले पपड़ी तोड़ने हेतु अंधी जुताई की जाती है।"
     }
   ]
 }

@@ -178,23 +178,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Matches crop demand and cuts leaching/volatilization' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'फसल मांग से मेल व निक्षालन/वाष्पीकरण हानि घटती है' के बारे में कौन-सा कथन सही है?",
+      "qe": "Cotton fibre fineness (linear density) is universally measured in micrograms per inch using which unit and instrument?",
+      "qh": "कपास के रेशे की बारीकी (Fineness) को माइक्रोग्राम प्रति इंच में किस इकाई द्वारा मापा जाता है?",
       "oe": [
-        "Joint products (grain & straw, milk & manure, lint & cottonseed) arise together from the same production process and are treated as a single",
-        "Synchronizing split N applications with active tillering (driving panicle number) and panicle initiation (driving spikelets/panicle) lifts N",
-        "Kaolin (white clay) acts as a reflectant antitranspirant increasing leaf albedo and lowering leaf temperature; PMA/ABA are stomatal closing;",
-        "Each CO2 fixed in C3 requires 3 ATP + 2 NADPH => 6 CO2 = 18 ATP + 12 NADPH; C4 plants spend 2 extra ATP per CO2 in the C4 pump => 30 ATP + 1"
+        "Micronaire value",
+        "Denier value",
+        "Brix reading",
+        "Staple index"
       ],
       "oh": [
-        "संयुक्त उत्पाद (दाना व भूसा, रेशा व बिनौला) एक ही प्रक्रिया से एक साथ उत्पन्न होते हैं और खेत नियोजन में एक ही उद्यम माने जाते हैं।",
-        "सक्रिय कल्ले व बाली प्रारंभन पर विभाजित नाइट्रोजन देने से निक्षालन व वाष्पीकरण हानि घटती है और नाइट्रोजन उपयोग दक्षता (NUE) बढ़ती है।",
-        "केओलिन (सफेद मिट्टी) परावर्तक वाष्पोत्सर्जन-रोधी है जो पत्ती का तापमान घटाता है; PMA/ABA रंध्र बंद करते हैं और साइकोसेल वृद्धि मंदक है।",
-        "C3 चक्र में प्रति CO2 3 ATP + 2 NADPH लगते हैं, अतः 1 ग्लूकोज हेतु 18 ATP + 12 NADPH (C4 में 30 ATP + 12 NADPH)।"
+        "माइक्रोनेयर मान",
+        "डेनियर मान",
+        "ब्रिक्स रीडिंग",
+        "स्टेपल इंडेक्स"
       ],
-      "a": 1,
-      "ee": "Matches crop demand and cuts leaching/volatilization: Synchronizing split N applications with active tillering (driving panicle number) and panicle initiation (driving spikelets/panicle) lifts Nitrogen Use Efficiency (NUE) from ~30% to >45%.",
-      "eh": "फसल मांग से मेल व निक्षालन/वाष्पीकरण हानि घटती है: सक्रिय कल्ले व बाली प्रारंभन पर विभाजित नाइट्रोजन देने से निक्षालन व वाष्पीकरण हानि घटती है और नाइट्रोजन उपयोग दक्षता (NUE) बढ़ती है।"
+      "a": 0,
+      "ee": "Micronaire value (measured by air-flow Micronaire instrument) expresses cotton fibre fineness and maturity (ideal range 3.5–4.9 µg/inch).",
+      "eh": "माइक्रोनेयर मान (माइक्रोग्राम/इंच) कपास के रेशे की बारीकी व परिपक्वता को दर्शाता है (आदर्श मान 3.5–4.9)।"
     },
     {
       "s": "A",
@@ -471,24 +471,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N37_N38",
-      "qe": "Which of the following statements accurately describes 'H. Nilsson-Ehle' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'एच. निल्सन-एहले' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Delinting of fuzzy cotton seeds prior to mechanical sowing is performed using which chemical treatment to dissolve fuzz and improve germination?",
+      "qh": "यांत्रिक बुवाई से पहले रोएंदार कपास के बीजों से रुआँ हटाने (Delinting) हेतु किस रसायन का उपयोग किया जाता है?",
       "oe": [
-        "H. Nilsson-Ehle (1909) proved polygenic inheritance in wheat kernel colour (1:4:6:4:1 for 2 genes; 1:6:15:20:15:6:1 for 3 genes); Johannsen ",
-        "Rotylenchulus reniformis (reniform = kidney-shaped) is a semi-endoparasitic nematode widely distributed in Indian cotton/pulse belts; Pratyl",
-        "Theoretical Field Capacity TFC = (W × S) / 10 = (2.0 × 5.0) / 10 = 1.00 ha/h; Effective Field Capacity EFC = TFC × 0.80 = 0.80 ha/h.",
-        "Molybdenum deficiency causes Whiptail in cauliflower (and scald in beans) because Mo is essential for nitrate reductase and nitrogenase enzy"
+        "Dilute nitric acid",
+        "Commercial H2SO4",
+        "Sodium hydroxide",
+        "Potassium permanganate"
       ],
       "oh": [
-        "एच. निल्सन-एहले (1909) ने गेहूँ के दाने के रंग में बहु-कारक परिकल्पना दी, जबकि जोहान्सन ने शुद्ध वंशक्रम सिद्धांत दिया।",
-        "रोटिलेंकुलस रेनीफॉर्मिस (गुर्दाकार सूत्रकृमि) अर्ध-अंतःपरजीवी है जो कपास, अरंडी व पपीते को क्षति पहुँचाता है; प्रैटाइलेंकस रूट-लीजन सूत्रकृम",
-        "सैद्धांतिक क्षमता TFC = (2.0 × 5.0) / 10 = 1.00 हे./घं.; प्रभावी क्षमता EFC = 1.00 × 0.80 = 0.80 हेक्टेयर/घंटा।",
-        "फूलगोभी में व्हिपटेल विकार मोलिब्डेनम की कमी से होता है क्योंकि यह नाइट्रेट रिडक्टेस एंजाइम का आवश्यक घटक है।"
+        "तनु नाइट्रिक अम्ल",
+        "व्यावसायिक H2SO4",
+        "सोडियम हाइड्रॉक्साइड",
+        "पोटेशियम परमैंगनेट"
       ],
-      "a": 0,
-      "ee": "H. Nilsson-Ehle: H. Nilsson-Ehle (1909) proved polygenic inheritance in wheat kernel colour (1:4:6:4:1 for 2 genes; 1:6:15:20:15:6:1 for 3 genes); Johannsen gave the Pure-Line theory (1903).",
-      "eh": "एच. निल्सन-एहले: एच. निल्सन-एहले (1909) ने गेहूँ के दाने के रंग में बहु-कारक परिकल्पना दी, जबकि जोहान्सन ने शुद्ध वंशक्रम सिद्धांत दिया।"
+      "a": 1,
+      "ee": "Commercial sulphuric acid (H2SO4 @ 100 ml/kg seed for 2–3 minutes followed by thorough washing & lime neutralization) delints cotton seed cleanly.",
+      "eh": "कपास के बीजों की डिलिंटिंग व्यावसायिक सल्फ्यूरिक अम्ल (H2SO4 @ 100 मिली/किग्रा) से की जाती है।"
     },
     {
       "s": "A",
@@ -681,24 +681,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N37_N38",
-      "qe": "Which of the following statements accurately describes 'Guttation driven by root pressure' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'मूल दाब से प्रेरित बिंदुस्राव' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Which two cultivated jute species are commonly known as 'White Jute' and 'Tossa Jute' respectively?",
+      "qh": "जूट की किन दो कृषि प्रजातियों को क्रमशः 'सफेद जूट' (White Jute) और 'टोसा जूट' (Tossa Jute) कहा जाता है?",
       "oe": [
-        "Sir T.S. Venkatraman (Sugarcane Wizard) & C.A. Barber at SBI Coimbatore bred Co-205, pioneering nobelization; C.T. Patel bred Hybrid-4 cotto",
-        "Joint products (grain & straw, milk & manure, lint & cottonseed) arise together from the same production process and are treated as a single",
-        "The Happy Seeder cuts and lifts standing rice straw, drills wheat directly into bare soil beneath, and deposits the straw as surface mulch c",
-        "Guttation occurs through specialized permanently open pores (hydathodes) when positive root pressure pushes xylem sap upward while low vapor"
+        "C. olitorius and C. capsularis",
+        "H. cannabinus and H. sabdariffa",
+        "C. capsularis and C. olitorius",
+        "C. juncea and C. capsularis"
       ],
       "oh": [
-        "टी.एस. वेंकटरमण (SBI कोयंबटूर) ने गन्ने का नोबिलाइजेशन किया, जबकि सी.टी. पटेल ने कपास का पहला संकर H-4 विकसित किया।",
-        "संयुक्त उत्पाद (दाना व भूसा, रेशा व बिनौला) एक ही प्रक्रिया से एक साथ उत्पन्न होते हैं और खेत नियोजन में एक ही उद्यम माने जाते हैं।",
-        "हैप्पी सीडर धान की खड़ी पराली को काटकर सतह पर मल्च के रूप में बिछाता है और सीधे नीचे गेहूँ की बुवाई करता है।",
-        "कम वाष्पोत्सर्जन व अधिक मृदा नमी में धनात्मक मूल दाब के कारण जलरंध्रों से द्रव बूँदों के रूप में जल निकलने को बिंदुस्राव (Guttation) कहते है"
+        "C. ओलिटोरियस व C. कैप्सुलरिस",
+        "H. कैनाबिनस व H. सबदारिफा",
+        "C. कैप्सुलरिस व C. ओलिटोरियस",
+        "C. जंसिया व C. कैप्सुलरिस"
       ],
-      "a": 3,
-      "ee": "Guttation driven by root pressure: Guttation occurs through specialized permanently open pores (hydathodes) when positive root pressure pushes xylem sap upward while low vapor deficit limits transpiration.",
-      "eh": "मूल दाब से प्रेरित बिंदुस्राव: कम वाष्पोत्सर्जन व अधिक मृदा नमी में धनात्मक मूल दाब के कारण जलरंध्रों से द्रव बूँदों के रूप में जल निकलने को बिंदुस्राव (Guttation) कहते हैं।"
+      "a": 2,
+      "ee": "Corchorus capsularis = White jute (bitter leaves, tolerates waterlogging); Corchorus olitorius = Tossa jute (sweet leaves, finer stronger fibre, upland).",
+      "eh": "Corchorus capsularis सफेद जूट है (जलभराव सहिष्णु) और C. olitorius टोसा जूट है (उच्च गुणवत्ता वाला रेशा)।"
     },
     {
       "s": "A",
@@ -786,24 +786,24 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Coleoptera' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'कोलिऑप्टेरा' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Which physiological disorder in Cotton manifests as reddening of leaves (anthocyanin accumulation) under nitrogen/magnesium deficiency and sudden cold nights?",
+      "qh": "कपास में नाइट्रोजन/मैग्नीशियम की कमी और अचानक ठंडी रातों के कारण पत्तियों के लाल होने का दैहिक विकार क्या कहलाता है?",
       "oe": [
-        "Slightly acidic pH (5.5–6.5) ensures peak availability of micronutrients (Fe, Mn, Zn, B) and P; EC of 1.5–2.5 dS/m supplies balanced nutriti",
-        "Ethephon releases ethylene that forces >95% of pineapple plants to flower synchronously within 35–45 days, enabling scheduled uniform harves",
-        "Barbara McClintock discovered Activator (Ac, autonomous) and Dissociation (Ds, non-autonomous) controlling elements in maize chromosomes.",
-        "Coleoptera (beetles and weevils) is the largest order (~350,000+ species), characterized by chitinized elytra meeting in a straight mid-dors"
+        "Tirak (Bad boll opening)",
+        "Little leaf",
+        "Crinkle leaf",
+        "Red leaf (Lal Patti)"
       ],
       "oh": [
-        "हल्का अम्लीय pH (5.5–6.5) सूक्ष्म पोषक तत्वों की उपलब्धता सुनिश्चित करता है और EC 1.5–2.5 dS/m लवण क्षति के बिना संतुलित पोषण देता है।",
-        "इथेफॉन से निकलने वाली एथिलीन 95% से अधिक अनानास पौधों में एकसाथ समकालिक पुष्पन व कटाई सुनिश्चित करती है।",
-        "बारबरा मैक्लिंटॉक ने मक्का में Ac (Activator) और Ds (Dissociation) ट्रांसपोजेबल तत्वों की खोज की थी।",
-        "कोलिऑप्टेरा (भृंग व घुन) सबसे बड़ा कीट गण है जिसमें कठोर एलिट्रा पीठ पर सीधी रेखा में मिलते हैं।"
+        "तिराक (अधूरी गूलर खुलना)",
+        "लिटिल लीफ",
+        "क्रिंकल लीफ",
+        "लाल पत्ती (Red Leaf)"
       ],
       "a": 3,
-      "ee": "Coleoptera: Coleoptera (beetles and weevils) is the largest order (~350,000+ species), characterized by chitinized elytra meeting in a straight mid-dorsal line.",
-      "eh": "कोलिऑप्टेरा: कोलिऑप्टेरा (भृंग व घुन) सबसे बड़ा कीट गण है जिसमें कठोर एलिट्रा पीठ पर सीधी रेखा में मिलते हैं।"
+      "ee": "Red Leaf (Lal Patti) is caused by N/Mg deficiency & low night temp (corrected by 2% urea + 1% MgSO4); Tirak is premature bad boll opening in sandy/saline soils.",
+      "eh": "लाल पत्ती (Red Leaf) N/Mg की कमी से होती है, जबकि तिराक (Tirak) लवणीय/बलुई मिट्टी में गूलर का अधूरा खुलना है।"
     },
     {
       "s": "A",
@@ -891,24 +891,24 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Toxic concentration in air/water killing 50%' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'वायु/जल में 50% जीव मारने वाली सांद्रता' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Which persistent toxic compound found in cottonseed cake restricts its feeding to non-ruminants (poultry and swine)?",
+      "qh": "बिनौले की खली (Cottonseed cake) में पाया जाने वाला कौन सा विषाक्त यौगिक इसे मुर्गी व सूअर (गैर-जुगाली पशुओं) को खिलाने से रोकता है?",
       "oe": [
-        "GP1 = same species (easy crossing, fertile F1); GP2 = related species (partial sterility, possible gene transfer); GP3 = distant wild relati",
-        "E.J. Butler published 'Fungi and Disease in Plants' (1918), earning the title Father of Indian Plant Pathology; B.B. Mundkur founded the Ind",
-        "The first KVK was established in 1974 at Puducherry (Pondicherry) under TNAU Coimbatore based on the Mohan Singh Mehta Committee (1974).",
-        "LD50 (mg/kg body weight) measures administered oral/dermal dose; LC50 (ppm or mg/L) measures ambient concentration in air (fumigants) or wat"
+        "Gossypol",
+        "Dhurrin",
+        "Mimosine",
+        "Saponin"
       ],
       "oh": [
-        "प्राथमिक पूल (GP1) में सहज संकरण, द्वितीयक (GP2) में आंशिक कठिनाई तथा तृतीयक (GP3) में भ्रूण बचाव जैसी विशेष तकनीकें आवश्यक होती हैं।",
-        "ई.जे. बटलर की प्रसिद्ध पुस्तक 'फंजाई एंड डिज़ीज़ इन प्लांट्स' (1918) ने भारतीय पादप रोग विज्ञान की नींव रखी।",
-        "भारत का प्रथम कृषि विज्ञान केंद्र (KVK) 1974 में मोहन सिंह मेहता समिति की सिफारिश पर पुदुच्चेरी में स्थापित हुआ था।",
-        "LD50 (मिग्रा/किग्रा शरीर भार) मौखिक/त्वचीय खुराक मापता है, जबकि LC50 (ppm/मिग्रा प्रति ली) वायु या जल में घातक सांद्रता मापता है।"
+        "गॉसिपॉल",
+        "धुर्रिन",
+        "मिमोसिन",
+        "सैपोनिन"
       ],
-      "a": 3,
-      "ee": "Toxic concentration in air/water killing 50%: LD50 (mg/kg body weight) measures administered oral/dermal dose; LC50 (ppm or mg/L) measures ambient concentration in air (fumigants) or water (fish/aquatic toxicity) killing 50% of test organisms.",
-      "eh": "वायु/जल में 50% जीव मारने वाली सांद्रता: LD50 (मिग्रा/किग्रा शरीर भार) मौखिक/त्वचीय खुराक मापता है, जबकि LC50 (ppm/मिग्रा प्रति ली) वायु या जल में घातक सांद्रता मापता है।"
+      "a": 0,
+      "ee": "Gossypol (polyphenolic pigment in cottonseed glands) is toxic to monogastrics; Mimosine is in Subabul; Saponin is in Lucerne.",
+      "eh": "बिनौले में गॉसिपॉल होता है; सुबबूल में मिमोसिन और रिजका में सैपोनिन पाया जाता है।"
     },
     {
       "s": "A",
@@ -997,23 +997,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Sustainable Sugarcane Initiative' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'सस्टेनेबल शुगरकेन इनिशिएटिव' के बारे में कौन-सा कथन सही है?",
+      "qe": "Which objectionable weed is strictly associated with Berseem (Trifolium alexandrinum) seed lots and is separated using a 5% common salt solution?",
+      "qh": "बरसीम (Trifolium alexandrinum) के बीज के साथ जुड़ा कौन सा आपत्तिजनक खरपतवार 5% नमक के घोल द्वारा अलग किया जाता है?",
       "oe": [
-        "E.J. Butler published 'Fungi and Disease in Plants' (1918), earning the title Father of Indian Plant Pathology; B.B. Mundkur founded the Ind",
-        "SSI (Sustainable Sugarcane Initiative) uses chip-budded seedlings raised in trays, cutting seed cane requirement by 75–80% and enabling inte",
-        "A moderately permeable shelterbelt reduces wind velocity up to 2–5H on the windward side and 15–20H (up to 25–30H under optimal porosity) on",
-        "Social mobility is the shift in social status (vertical: upward/downward; horizontal: same status level); cultural lag (Ogburn) is the delay"
+        "Cuscuta reflexa",
+        "Cichorium intybus",
+        "Argemone mexicana",
+        "Avena fatua"
       ],
       "oh": [
-        "ई.जे. बटलर की प्रसिद्ध पुस्तक 'फंजाई एंड डिज़ीज़ इन प्लांट्स' (1918) ने भारतीय पादप रोग विज्ञान की नींव रखी।",
-        "SSI (सस्टेनेबल शुगरकेन इनिशिएटिव) में एक-आँख बड-चिप पौध से 75–80% बीज गन्ना बचता है और टपक सिंचाई व अंतःफसल संभव होती है।",
-        "एक प्रभावी शेल्टरबेल्ट पवन-अभिमुख दिशा में 2–5H तथा पवन-विमुख (लीward) दिशा में 15–20H दूरी तक वायु वेग को कम करता है।",
-        "सामाजिक गतिशीलता (Social mobility) सामाजिक स्तर में परिवर्तन है, जबकि सांस्कृतिक विलंबन तकनीक के मुकाबले संस्कृति का पिछड़ना है।"
+        "अमरबेल",
+        "कासनी",
+        "सत्यानाशी",
+        "जंगली जई"
       ],
       "a": 1,
-      "ee": "Sustainable Sugarcane Initiative: SSI (Sustainable Sugarcane Initiative) uses chip-budded seedlings raised in trays, cutting seed cane requirement by 75–80% and enabling intercropping + drip fertigation.",
-      "eh": "सस्टेनेबल शुगरकेन इनिशिएटिव: SSI (सस्टेनेबल शुगरकेन इनिशिएटिव) में एक-आँख बड-चिप पौध से 75–80% बीज गन्ना बचता है और टपक सिंचाई व अंतःफसल संभव होती है।"
+      "ee": "Chicory / Kasni (Cichorium intybus) seeds float in 5% NaCl brine while heavier berseem seeds sink; Cuscuta is the objectionable weed of Lucerne.",
+      "eh": "कासनी (Cichorium intybus) बरसीम का आपत्तिजनक खरपतवार है जिसे 5% नमक के घोल में तैराकर अलग करते हैं।"
     },
     {
       "s": "A",
@@ -1081,23 +1081,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'MPP = APP and Ep = 1' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'MPP = APP और Ep = 1' के बारे में कौन-सा कथन सही है?",
+      "qe": "Excessive grazing of young lush Lucerne (Medicago sativa) by cattle can cause fatal frothy bloat (Tympanites) primarily due to:",
+      "qh": "पशुओं द्वारा कोमल रिजका (Lucerne) अधिक चर लेने पर जानलेवा अफारा (Bloat/Tympanites) मुख्यतः किस तत्व के कारण होता है?",
       "oe": [
-        "Phytoalexins (Müller & Börger, 1940) are inducible post-infection antimicrobial compounds (pisatin, phaseollin, rishitin, gossypol); prohibi",
-        "Combining short-wavelength red light (~650 nm, exciting PS-II) with far-red light (>680 nm, exciting PS-I) dramatically reversed the 'red dr",
-        "Ordinary R² never decreases when adding even useless variables; Adjusted R² penalizes loss of degrees of freedom and increases only if a new",
-        "Stage I ends and Stage II begins where APP is maximum, MPP cuts APP from above (MPP = APP), and Ep = MPP / APP = 1."
+        "Dhurrin",
+        "Oxalates",
+        "Saponins",
+        "Tannins"
       ],
       "oh": [
-        "फाइटोएलेक्सिन्स (पिसाटिन, रिशिटिन, फैजियोलिन) संक्रमण के बाद प्रेरित होने वाले रोगाणुरोधी यौगिक हैं, जबकि प्रोहिबिटिन्स पूर्व-निर्मित होते ह",
-        "लाल प्रकाश (~650 nm) और सुदूर-लाल प्रकाश (>680 nm) एक साथ देने पर प्रकाश संश्लेषण में अचानक वृद्धि ने PS-I व PS-II की पुष्टि की।",
-        "सामान्य R² बेकार चर जोड़ने पर भी बढ़ता है, जबकि समायोजित R² स्वातंत्र्य कोटि की हानि पर दंड लगाकर केवल उपयोगी चरों को ही महत्व देता है।",
-        "अवस्था I की समाप्ति और अवस्था II के प्रारंभ बिंदु पर APP अधिकतम होता है, MPP = APP होता है और Ep = MPP/APP = 1 होता है।"
+        "धुर्रिन",
+        "ऑक्सैलेट",
+        "सैपोनिन",
+        "टैनिन"
       ],
-      "a": 3,
-      "ee": "MPP = APP and Ep = 1: Stage I ends and Stage II begins where APP is maximum, MPP cuts APP from above (MPP = APP), and Ep = MPP / APP = 1.",
-      "eh": "MPP = APP और Ep = 1: अवस्था I की समाप्ति और अवस्था II के प्रारंभ बिंदु पर APP अधिकतम होता है, MPP = APP होता है और Ep = MPP/APP = 1 होता है।"
+      "a": 2,
+      "ee": "Soluble proteins and saponins in lush young lucerne create stable foam trapping rumen gases (frothy bloat).",
+      "eh": "कोमल रिजका में उपस्थित सैपोनिन व घुलनशील प्रोटीन पशु के रूमेन में झागदार अफारा (Bloat) पैदा करते हैं।"
     },
     {
       "s": "A",
@@ -1185,24 +1185,24 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Puducherry' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'पुदुच्चेरी' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "ICAR–Central Institute for Cotton Research (CICR) is headquartered at:",
+      "qh": "ICAR–केंद्रीय कपास अनुसंधान संस्थान (CICR) का मुख्यालय कहाँ स्थित है?",
       "oe": [
-        "Factor-Product relationship (how much to produce) = Law of Diminishing Returns (MVP = MIC); Factor-Factor (how to produce) = Least Cost Comb",
-        "Mid-season corrections during mid-season drought include thinning plant stand (removing every 3rd row for fodder), dust/straw mulching, weed",
-        "The Happy Seeder cuts and lifts standing rice straw, drills wheat directly into bare soil beneath, and deposits the straw as surface mulch c",
-        "The first KVK was established in 1974 at Puducherry (Pondicherry) under TNAU Coimbatore based on the Mohan Singh Mehta Committee (1974)."
+        "Coimbatore, Tamil Nadu",
+        "Barrackpore, West Bengal",
+        "Lucknow, Uttar Pradesh",
+        "Nagpur, Maharashtra"
       ],
       "oh": [
-        "साधन-उत्पाद संबंध (कितना उत्पादन करें) ह्रासमान प्रतिफल नियम (MVP = MIC) द्वारा निर्देशित होता है।",
-        "मध्य-मौसम सूखे में पौध संख्या विरलन (तीसरी पंक्ति हटाना), पलवार बिछाना, निराई और 2% KCl छिड़काव जैसे सुधार किए जाते हैं।",
-        "हैप्पी सीडर धान की खड़ी पराली को काटकर सतह पर मल्च के रूप में बिछाता है और सीधे नीचे गेहूँ की बुवाई करता है।",
-        "भारत का प्रथम कृषि विज्ञान केंद्र (KVK) 1974 में मोहन सिंह मेहता समिति की सिफारिश पर पुदुच्चेरी में स्थापित हुआ था।"
+        "कोयंबटूर, तमिलनाडु",
+        "बैरकपुर, पश्चिम बंगाल",
+        "लखनऊ, उत्तर प्रदेश",
+        "नागपुर, महाराष्ट्र"
       ],
       "a": 3,
-      "ee": "Puducherry: The first KVK was established in 1974 at Puducherry (Pondicherry) under TNAU Coimbatore based on the Mohan Singh Mehta Committee (1974).",
-      "eh": "पुदुच्चेरी: भारत का प्रथम कृषि विज्ञान केंद्र (KVK) 1974 में मोहन सिंह मेहता समिति की सिफारिश पर पुदुच्चेरी में स्थापित हुआ था।"
+      "ee": "CICR is at Nagpur; SBI (Sugarcane Breeding) is at Coimbatore; IISR (Sugarcane Research) is at Lucknow; CRIJAF (Jute) is at Barrackpore.",
+      "eh": "CICR नागपुर में, SBI कोयंबटूर में, IISR लखनऊ में और CRIJAF (जूट) बैरकपुर में स्थित है।"
     },
     {
       "s": "A",
@@ -1291,23 +1291,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Social mobility' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'सामाजिक गतिशीलता' के बारे में कौन-सा कथन सही है?",
+      "qe": "Which cell organelle is bounded by a SINGLE membrane and contains hydrolytic enzymes active at acidic pH (~5.0), earning it the name 'Suicidal Bag'?",
+      "qh": "कौन सा कोशिकांग एकल झिल्ली (Single Membrane) से घिरा होता है और अम्लीय pH (~5.0) पर सक्रिय जल-अपघटनी एंजाइम रखने के कारण 'आत्मघाती थैली' कहलाता है?",
       "oe": [
-        "Neem triterpenes (azadirachtin/epinimbin) inhibit Nitrosomonas bacteria, slowing NH4+ -> NO3− nitrification and extending nitrogen availabil",
-        "Ascorbic acid (Vitamin C) and Glutathione form the ascorbate-glutathione cycle in chloroplasts, neutralizing reactive oxygen species (H2O2) ",
-        "Social mobility is the shift in social status (vertical: upward/downward; horizontal: same status level); cultural lag (Ogburn) is the delay",
-        "Mancozeb (Dithane M-45, Indofil M-45) is a multi-site protectant fungicide widely used against blights and leaf spots with minimal resistanc"
+        "Lysosome",
+        "Peroxisome",
+        "Mitochondrion",
+        "Chloroplast"
       ],
       "oh": [
-        "नीम के ट्राइटरपीन नाइट्रोसोमोनास जीवाणु को रोककर नाइट्रीकरण धीमा करते हैं, जिससे नाइट्रेट निक्षालन व गैसीय हानि घटती है।",
-        "विटामिन C (एस्कॉर्बिक अम्ल) हरितलवक में एस्कॉर्बेट-ग्लूटाथियोन चक्र द्वारा हानिकारक H2O2 को निष्क्रिय करता है।",
-        "सामाजिक गतिशीलता (Social mobility) सामाजिक स्तर में परिवर्तन है, जबकि सांस्कृतिक विलंबन तकनीक के मुकाबले संस्कृति का पिछड़ना है।",
-        "मैंकोजेब (डायथेन M-45) जिंक व मैंगनीज युक्त बहु-स्थल संपर्क कवकनाशी है जो झुलसा व पर्ण धब्बा रोगों में अत्यंत प्रभावी है।"
+        "लाइसोसोम",
+        "परऑक्सीसोम",
+        "माइटोकॉन्ड्रिया",
+        "क्लोरोप्लास्ट"
       ],
-      "a": 2,
-      "ee": "Social mobility: Social mobility is the shift in social status (vertical: upward/downward; horizontal: same status level); cultural lag (Ogburn) is the delay of non-material culture behind technology.",
-      "eh": "सामाजिक गतिशीलता: सामाजिक गतिशीलता (Social mobility) सामाजिक स्तर में परिवर्तन है, जबकि सांस्कृतिक विलंबन तकनीक के मुकाबले संस्कृति का पिछड़ना है।"
+      "a": 0,
+      "ee": "Lysosomes (discovered by Christian de Duve, 1955) are single-membrane vesicles rich in acid hydrolases; mitochondria and chloroplasts are double-membrane.",
+      "eh": "लाइसोसोम (क्रिश्चियन डी ड्यूवे, 1955) एकल झिल्ली युक्त अंगक हैं जिनमें अम्लीय हाइड्रोलेज एंजाइम होते हैं।"
     },
     {
       "s": "A",
@@ -1395,24 +1395,24 @@
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'High cytokinin to auxin ratio' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'उच्च साइटोकाइनिन से ऑक्सिन अनुपात' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "During which specific sub-phase of Meiosis Prophase I does genetic Crossing Over (reciprocal exchange of chromatid segments) take place?",
+      "qh": "अर्धसूत्री विभाजन (Meiosis) के प्रोफेज़-I की किस विशिष्ट उप-अवस्था में जीन विनिमय (Crossing Over) संपन्न होता है?",
       "oe": [
-        "Amrapali (developed by IARI, New Delhi) is uniquely suited for HDP at 2.5 m × 2.5 m (1,600 plants/ha) in triangular/square geometry, vs 10m ",
-        "Ordinary R² never decreases when adding even useless variables; Adjusted R² penalizes loss of degrees of freedom and increases only if a new",
-        "Distress sale occurs when marketed surplus exceeds marketable surplus (MS < Marketed) due to urgent cash needs and lack of storage/credit.",
-        "High cytokinin : auxin ratio induces shooting (caulogenesis); high auxin : cytokinin induces rooting (rhizogenesis); intermediate/balanced r"
+        "Zygotene",
+        "Pachytene",
+        "Diplotene",
+        "Diakinesis"
       ],
       "oh": [
-        "IARI द्वारा विकसित आम्रपाली आम की सघन बागवानी 2.5 × 2.5 मी (1,600 पौधे/हेक्टेयर) पर की जाती है, जबकि सामान्य आम 10 × 10 मी पर लगता है।",
-        "सामान्य R² बेकार चर जोड़ने पर भी बढ़ता है, जबकि समायोजित R² स्वातंत्र्य कोटि की हानि पर दंड लगाकर केवल उपयोगी चरों को ही महत्व देता है।",
-        "मजबूरी बिक्री (Distress sale) तब होती है जब नकदी संकट के कारण विपणित अधिशेष, विपणन योग्य अधिशेष से अधिक हो जाता है।",
-        "उच्च साइटोकाइनिन : ऑक्सिन अनुपात से प्ररोह (शूट), उच्च ऑक्सिन : साइटोकाइनिन से जड़ (रूट) और संतुलित अनुपात से कैलस बनता है।"
+        "ज़ाइगोटीन",
+        "पैकीटीन",
+        "डिप्लोटीन",
+        "डायकाइनेसिस"
       ],
-      "a": 3,
-      "ee": "High cytokinin to auxin ratio: High cytokinin : auxin ratio induces shooting (caulogenesis); high auxin : cytokinin induces rooting (rhizogenesis); intermediate/balanced ratio promotes undifferentiated callus growth.",
-      "eh": "उच्च साइटोकाइनिन से ऑक्सिन अनुपात: उच्च साइटोकाइनिन : ऑक्सिन अनुपात से प्ररोह (शूट), उच्च ऑक्सिन : साइटोकाइनिन से जड़ (रूट) और संतुलित अनुपात से कैलस बनता है।"
+      "a": 1,
+      "ee": "Zygotene = synapsis (bivalent/synaptonemal complex); Pachytene = crossing over (recombination nodules); Diplotene = chiasmata visible; Diakinesis = terminalization.",
+      "eh": "ज़ाइगोटीन में सिनैप्सिस, पैकीटीन में क्रॉसिंग ओवर, डिप्लोटीन में कायाज़्मेटा और डायकाइनेसिस में टर्मिनलाइज़ेशन होता है।"
     },
     {
       "s": "A",
@@ -1500,24 +1500,24 @@
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Happy Seeder technology' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'हैप्पी सीडर तकनीक' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Which stage of Mitosis is universally preferred by cytogeneticists for counting chromosome number and studying karyotype morphology?",
+      "qh": "गुणसूत्रों की संख्या गिनने और कैरियोटाइप आकारिकी का अध्ययन करने हेतु कोशिका वैज्ञानिकों द्वारा समसूत्री विभाजन की कौन सी अवस्था सर्वोत्तम मानी जाती है?",
       "oe": [
-        "Bollgard-I contained only Cry1Ac; Bollgard-II pyramids Cry1Ac + Cry2Ab targeting distinct midgut binding sites in Helicoverpa and Earias.",
-        "In Apocrita, the 1st abdominal segment (propodeum) fuses with the thorax, so the waist constriction occurs between the 1st and 2nd abdominal",
-        "The Happy Seeder cuts and lifts standing rice straw, drills wheat directly into bare soil beneath, and deposits the straw as surface mulch c",
-        "Flacherie is a bacterial/viral complex (Infectious Flacherie Virus, Densovirus, Bacillus/Streptococcus) triggered by high temperature, humid"
+        "Prophase",
+        "Anaphase",
+        "Metaphase",
+        "Telophase"
       ],
       "oh": [
-        "बोलगार्ड-I में केवल Cry1Ac था, जबकि बोलगार्ड-II में Cry1Ac + Cry2Ab जीन पिरामिडिंग से दोहरी सुरक्षा मिलती है।",
-        "एपोक्राइटा में प्रथम उदर खंड (प्रोपोडियम) वक्ष से जुड़ जाता है, अतः कमर का संकुचन प्रथम व द्वितीय उदर खंड के बीच होता है।",
-        "हैप्पी सीडर धान की खड़ी पराली को काटकर सतह पर मल्च के रूप में बिछाता है और सीधे नीचे गेहूँ की बुवाई करता है।",
-        "फ्लैचेरी जीवाणु व विषाणु संक्रमण (IFV, बैसिलस/स्ट्रेप्टोकोकस) का संयुक्त रोग है जो उच्च ताप, आर्द्रता और खराब पत्तियों से बढ़ता है।"
+        "प्रोफेज़",
+        "एनाफेज़",
+        "मेटाफेज़",
+        "टीलोफेज़"
       ],
       "a": 2,
-      "ee": "Happy Seeder technology: The Happy Seeder cuts and lifts standing rice straw, drills wheat directly into bare soil beneath, and deposits the straw as surface mulch conserving moisture and suppressing weeds.",
-      "eh": "हैप्पी सीडर तकनीक: हैप्पी सीडर धान की खड़ी पराली को काटकर सतह पर मल्च के रूप में बिछाता है और सीधे नीचे गेहूँ की बुवाई करता है।"
+      "ee": "At Metaphase, chromosomes reach maximum condensation and align distinctly along the equatorial plate; Anaphase is best for studying chromosome shapes (V, L, J, I).",
+      "eh": "मेटाफेज़ में गुणसूत्र अधिकतम संघनित होकर मध्य रेखा पर व्यवस्थित होते हैं, जबकि एनाफेज़ में उनके आकार (V, L, J, I) दिखते हैं।"
     },
     {
       "s": "A",
@@ -1794,24 +1794,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N39_N40",
-      "qe": "Which of the following statements accurately describes '15H to 20H distance' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '15H से 20H दूरी तक' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "In the Eukaryotic Cell Cycle, during which exact phase of Interphase does DNA replication (doubling of DNA content from 2C to 4C) occur?",
+      "qh": "यूकैरियोटिक कोशिका चक्र में इंटरफेज़ की किस सटीक अवस्था में DNA प्रतिकृति (DNA की मात्रा 2C से 4C होना) संपन्न होती है?",
       "oe": [
-        "Subsurface drainage lowers a perched/high water table below the crop root zone and facilitates leaching of soluble salts in saline-waterlogg",
-        "By definition, conservation tillage maintains >=30% crop residue cover on the soil surface after planting to reduce water and wind erosion.",
-        "Van Bemmelen factor = 1.724, assuming soil organic matter contains approximately 58% organic carbon (100 / 58 = 1.724).",
-        "A moderately permeable shelterbelt reduces wind velocity up to 2–5H on the windward side and 15–20H (up to 25–30H under optimal porosity) on"
+        "G1 phase",
+        "G0 phase",
+        "G2 phase",
+        "S phase"
       ],
       "oh": [
-        "भूमिगत जल निकास जड़-क्षेत्र से ऊंचे भूजल स्तर को नीचे लाता है और लवणीय जलभराव वाली भूमि में लवण निक्षालन में सहायक है।",
-        "संरक्षण भूपरिष्करण में बुवाई के बाद कम से कम 30% मृदा सतह फसल अवशेषों से ढकी रहती है, जिससे अपरदन रुकता है।",
-        "वैन बेमेलेन गुणांक 1.724 है, क्योंकि यह माना जाता है कि मृदा जैविक पदार्थ में लगभग 58% जैविक कार्बन होता है (100 / 58 = 1.724)।",
-        "एक प्रभावी शेल्टरबेल्ट पवन-अभिमुख दिशा में 2–5H तथा पवन-विमुख (लीward) दिशा में 15–20H दूरी तक वायु वेग को कम करता है।"
+        "G1 अवस्था",
+        "G0 अवस्था",
+        "G2 अवस्था",
+        "S अवस्था"
       ],
       "a": 3,
-      "ee": "15H to 20H distance: A moderately permeable shelterbelt reduces wind velocity up to 2–5H on the windward side and 15–20H (up to 25–30H under optimal porosity) on the leeward side.",
-      "eh": "15H से 20H दूरी तक: एक प्रभावी शेल्टरबेल्ट पवन-अभिमुख दिशा में 2–5H तथा पवन-विमुख (लीward) दिशा में 15–20H दूरी तक वायु वेग को कम करता है।"
+      "ee": "DNA synthesis and histone replication occur strictly in the S (Synthesis) phase; chromosome number (2n) remains unchanged while DNA doubles (2C -> 4C).",
+      "eh": "DNA संश्लेषण केवल S अवस्था में होता है; इसमें DNA की मात्रा 2C से 4C हो जाती है पर गुणसूत्र संख्या (2n) समान रहती है।"
     },
     {
       "s": "A",
@@ -1899,24 +1899,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N39_N40",
-      "qe": "Which of the following statements accurately describes 'Lysine and Tryptophan' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'लाइसिन एवं ट्रिप्टोफैन' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Which two eukaryotic cell organelles are classified as 'Semi-autonomous' because they possess their own circular DNA and 70S ribosomes?",
+      "qh": "अपना स्वयं का वृत्ताकार DNA और 70S राइबोसोम रखने के कारण किन दो यूकैरियोटिक कोशिकांगों को 'अर्ध-स्वायत्त' (Semi-autonomous) कहा जाता है?",
       "oe": [
-        "The standard firing order for 4-cylinder inline tractor engines is 1–3–4–2 (or 1–2–4–3), ensuring even 180° firing intervals and balanced cr",
-        "QPM carries the opaque-2 (o2) gene with endosperm modifiers, nearly doubling Lysine and Tryptophan content in maize endosperm.",
-        "Golden Acre and Pride of India are premier early round-headed cabbages; Pusa Drumhead is a late, large flat-headed black-leg-tolerant variet",
-        "Commission for Agricultural Costs and Prices (CACP, originally Agricultural Prices Commission 1965, renamed 1985) recommends MSPs; CCEA take"
+        "Mitochondria and Plastids",
+        "Ribosome and Golgi",
+        "Lysosome and Vacuole",
+        "ER and Peroxisome"
       ],
       "oh": [
-        "4-सिलेंडर ट्रैक्टर इंजन का मानक फायरिंग क्रम 1–3–4–2 (या 1–2–4–3) होता है जिससे क्रैंकशाफ्ट पर संतुलित बल लगता है।",
-        "QPM किस्मों में ओपेक-2 जीन के कारण लाइसिन और ट्रिप्टोफैन अमीनो अम्लों की मात्रा लगभग दोगुनी हो जाती है।",
-        "गोल्डन एकर व प्राइड ऑफ इंडिया अगेती गोल किस्में हैं, जबकि पूसा ड्रमहेड पछेती चपटे शीर्ष वाली किस्म है।",
-        "कृषि लागत और मूल्य आयोग (CACP, पूर्व नाम APC 1965) MSP की सिफारिश करता है और आर्थिक मामलों की मंत्रिमंडलीय समिति अंतिम मंजूरी देती है।"
+        "माइटोकॉन्ड्रिया व लवक",
+        "राइबोसोम व गॉल्जीकाय",
+        "लाइसोसोम व रिक्तिका",
+        "ER व परऑक्सीसोम"
       ],
-      "a": 1,
-      "ee": "Lysine and Tryptophan: QPM carries the opaque-2 (o2) gene with endosperm modifiers, nearly doubling Lysine and Tryptophan content in maize endosperm.",
-      "eh": "लाइसिन एवं ट्रिप्टोफैन: QPM किस्मों में ओपेक-2 जीन के कारण लाइसिन और ट्रिप्टोफैन अमीनो अम्लों की मात्रा लगभग दोगुनी हो जाती है।"
+      "a": 0,
+      "ee": "Mitochondria and plastids (chloroplasts) contain circular prokaryotic-like DNA and 70S ribosomes (Endosymbiotic theory).",
+      "eh": "माइटोकॉन्ड्रिया और क्लोरोप्लास्ट (लवक) में अपना वृत्ताकार DNA और 70S राइबोसोम होने से वे अर्ध-स्वायत्त कहलाते हैं।"
     },
     {
       "s": "A",
@@ -2004,24 +2004,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N39_N40",
-      "qe": "Which of the following statements accurately describes 'Cry1Ac + Cry2Ab' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'Cry1Ac + Cry2Ab' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Colchicine, an alkaloid extracted from Colchicum autumnale, arrests cell division at Metaphase and induces polyploidy specifically by:",
+      "qh": "कोल्चिकम ऑटमनेल से प्राप्त 'कोल्चिसिन' एल्केलॉइड कोशिका विभाजन को मेटाफेज़ पर रोककर बहुगुणिता किस क्रिया द्वारा प्रेरित करता है?",
       "oe": [
-        "Multiline varieties blend Near-Isogenic Lines (NILs) identical in agronomic traits (height, maturity, grain quality) but carrying different ",
-        "Commission for Agricultural Costs and Prices (CACP, originally Agricultural Prices Commission 1965, renamed 1985) recommends MSPs; CCEA take",
-        "Indian mustard (Brassica juncea) planted as 2 rows for every 25 rows of cabbage acts as a preferred oviposition trap crop for diamondback mo",
-        "Bollgard-I contained only Cry1Ac; Bollgard-II pyramids Cry1Ac + Cry2Ab targeting distinct midgut binding sites in Helicoverpa and Earias."
+        "Breaking DNA strands",
+        "Inhibiting spindle formation",
+        "Dissolving cell wall",
+        "Blocking RNA splicing"
       ],
       "oh": [
-        "मल्टीलाइन किस्म में सस्य गुणों में समान लेकिन भिन्न प्रतिरोध जीन (R-genes) वाली आइसोजेनिक लाइनों के बीज मिलाए जाते हैं।",
-        "कृषि लागत और मूल्य आयोग (CACP, पूर्व नाम APC 1965) MSP की सिफारिश करता है और आर्थिक मामलों की मंत्रिमंडलीय समिति अंतिम मंजूरी देती है।",
-        "पत्तागोभी की प्रत्येक 25 कतारों के बाद 2 कतारें भारतीय सरसों की लगाने से डायमंडबैक मॉथ के लिए प्रभावी ट्रैप फसल बनती है।",
-        "बोलगार्ड-I में केवल Cry1Ac था, जबकि बोलगार्ड-II में Cry1Ac + Cry2Ab जीन पिरामिडिंग से दोहरी सुरक्षा मिलती है।"
+        "DNA तंतु तोड़कर",
+        "तर्कु तंतु निर्माण रोककर",
+        "कोशिका भित्ति गलाकर",
+        "RNA स्प्लाइसिंग रोककर"
       ],
-      "a": 3,
-      "ee": "Cry1Ac + Cry2Ab: Bollgard-I contained only Cry1Ac; Bollgard-II pyramids Cry1Ac + Cry2Ab targeting distinct midgut binding sites in Helicoverpa and Earias.",
-      "eh": "Cry1Ac + Cry2Ab: बोलगार्ड-I में केवल Cry1Ac था, जबकि बोलगार्ड-II में Cry1Ac + Cry2Ab जीन पिरामिडिंग से दोहरी सुरक्षा मिलती है।"
+      "a": 1,
+      "ee": "Colchicine binds to tubulin dimers and prevents microtubule polymerization, inhibiting mitotic spindle formation so sister chromatids fail to separate.",
+      "eh": "कोल्चिसिन ट्यूबुलिन से जुड़कर तर्कु तंतु (Spindle) निर्माण रोक देता है, जिससे गुणसूत्र अलग नहीं होते और बहुगुणिता (Polyploidy) बनती है।"
     },
     {
       "s": "A",
@@ -2088,24 +2088,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N39_N40",
-      "qe": "Which of the following statements accurately describes 'Cost C2' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'लागत C2' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "The 'Fluid Mosaic Model' of plasma membrane structure (phospholipid bilayer with integral and peripheral proteins) was proposed in 1972 by:",
+      "qh": "प्लाज्मा झिल्ली की संरचना का 'तरल मोज़ेक मॉडल' (Fluid Mosaic Model) 1972 में किन वैज्ञानिकों द्वारा प्रस्तावित किया गया था?",
       "oe": [
-        "Cost C2 is the comprehensive cost (A2 + FL + imputed rent of owned land + interest on owned fixed capital); MSP is benchmarked at >=1.5x of ",
-        "Subsurface drainage lowers a perched/high water table below the crop root zone and facilitates leaching of soluble salts in saline-waterlogg",
-        "All plant-parasitic nematodes possess a hollow protrusible spear/stylet (stomatostylet in Tylenchida; odontostylet in Dorylaimida); free-liv",
-        "Phosphorus is mobile in phloem; its deficiency impairs sugar transport and ATP metabolism, causing excess sugar to convert into purplish-red"
+        "Danielli and Davson",
+        "Robertson and Porter",
+        "Singer and Nicolson",
+        "Schleiden and Schwann"
       ],
       "oh": [
-        "लागत C2 व्यापक लागत है जिसमें A2, पारिवारिक श्रम, स्वयं की भूमि का अनुमानित किराया और स्थायी पूँजी का ब्याज सम्मिलित होता है।",
-        "भूमिगत जल निकास जड़-क्षेत्र से ऊंचे भूजल स्तर को नीचे लाता है और लवणीय जलभराव वाली भूमि में लवण निक्षालन में सहायक है।",
-        "सभी पादप-परजीवी सूत्रकृमियों में खोखला सुईनुमा स्टाइलट (भाला) होता है जो पादप कोशिका भित्ति भेदने के काम आता है।",
-        "फॉस्फोरस की कमी से शर्करा परिवहन बाधित होकर पुरानी निचली पत्तियों पर बैंगनी-लाल (एंथोसायनिन) रंग उभर आता है।"
+        "डेनिएली व डेवसन",
+        "रॉबर्टसन व पोर्टर",
+        "सिंगर व निकोलसन",
+        "श्लाइडेन व श्वान"
       ],
-      "a": 0,
-      "ee": "Cost C2: Cost C2 is the comprehensive cost (A2 + FL + imputed rent of owned land + interest on owned fixed capital); MSP is benchmarked at >=1.5x of A2+FL.",
-      "eh": "लागत C2: लागत C2 व्यापक लागत है जिसमें A2, पारिवारिक श्रम, स्वयं की भूमि का अनुमानित किराया और स्थायी पूँजी का ब्याज सम्मिलित होता है।"
+      "a": 2,
+      "ee": "S.J. Singer and G.L. Nicolson (1972) proposed the Fluid Mosaic Model; Danielli–Davson proposed the Sandwich model; Robertson proposed the Unit Membrane model.",
+      "eh": "सिंगर व निकोलसन (1972) ने तरल मोज़ेक मॉडल दिया; डेनिएली-डेवसन ने सैंडविच मॉडल और रॉबर्टसन ने यूनिट मेम्ब्रेन मॉडल दिया।"
     }
   ]
 }

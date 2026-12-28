@@ -283,23 +283,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Mrig bahar' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'मृग बहार' के बारे में कौन-सा कथन सही है?",
+      "qe": "In Maharashtra and Karnataka, sugarcane planted during July–August with a long duration of 15–18 months is specifically known as:",
+      "qh": "महाराष्ट्र और कर्नाटक में जुलाई–अगस्त में बोए जाने वाले 15–18 माह अवधि के गन्ने को विशेष रूप से क्या कहा जाता है?",
       "oe": [
-        "F_cal > F_tab(0.01) rejects H0 at the 1% level (**), proving highly significant differences among treatment means; post-hoc CD/Tukey then id",
-        "Mrig bahar (flowering June–July, harvest Nov–Jan) avoids summer drought and fruit-fly peaks; Ambe bahar flowers Jan–Feb; Hasta bahar flowers",
-        "Anton de Bary is the Father of Modern Plant Pathology & Mycology; E.J. Butler is the Father of Indian Plant Pathology; T.J. Burrill discover",
-        "Dominance hypothesis (Davenport, Bruce, Jones — linked dominant genes) attributes heterosis to dominant alleles masking deleterious recessiv"
+        "Adsali",
+        "Eksali",
+        "Pre-seasonal",
+        "Ratoon"
       ],
       "oh": [
-        "F_cal > F_tab(0.01) होने पर H0 अस्वीकृत होती है और उपचारों के बीच अत्यधिक सार्थक अंतर (**) सिद्ध होता है।",
-        "मृग बहार (पुष्पन जून–जुलाई, तुड़ाई नवंबर–जनवरी) में सर्वोत्तम गुणवत्ता व न्यूनतम फल मक्खी प्रकोप होता है।",
-        "एंटोन डी बैरी आधुनिक पादप रोग विज्ञान के जनक हैं; ई.जे. बटलर भारतीय पादप रोग विज्ञान के जनक और बुरिल ने प्रथम जीवाणु पादप रोग खोजा।",
-        "प्रभाविता परिकल्पना के अनुसार प्रभावी जीन हानिकारक अप्रभावी जीनों को ढँककर संकर ओज पैदा करते हैं; शल व ईस्ट ने अति-प्रभाविता दी।"
+        "अड़साली",
+        "एकसाली",
+        "प्री-सीज़नल",
+        "पेड़ी (Ratoon)"
       ],
-      "a": 1,
-      "ee": "Mrig bahar: Mrig bahar (flowering June–July, harvest Nov–Jan) avoids summer drought and fruit-fly peaks; Ambe bahar flowers Jan–Feb; Hasta bahar flowers Sept–Oct.",
-      "eh": "मृग बहार: मृग बहार (पुष्पन जून–जुलाई, तुड़ाई नवंबर–जनवरी) में सर्वोत्तम गुणवत्ता व न्यूनतम फल मक्खी प्रकोप होता है।"
+      "a": 0,
+      "ee": "Adsali (July–Aug, 15–18 months) gives the highest yield; Pre-seasonal is Oct–Nov (14–15 months); Eksali/Suru is Jan–Feb (12 months).",
+      "eh": "अड़साली (जुलाई–अगस्त, 15–18 माह) सर्वाधिक उपज देता है; प्री-सीज़नल अक्टूबर–नवंबर और एकसाली/सुरु जनवरी–फरवरी में बोया जाता है।"
     },
     {
       "s": "A",
@@ -387,24 +387,24 @@
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Duncan's / Tukey's HSD test' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'डंकन / टकी HSD परीक्षण' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "A hand refractometer Brix reading of what minimum percentage in sugarcane juice indicates physiological maturity ready for harvesting?",
+      "qh": "गन्ने के रस में हैंड रिफ्रैक्टोमीटर द्वारा कम से कम कितनी ब्रिक्स (Brix) रीडिंग फसल के कटाई हेतु परिपक्व होने का संकेत देती है?",
       "oe": [
-        "DNA mnemonic: Dashehari × Neelum = Amrapali; Neelum × Dashehari = Mallika; Neelum × Alphonso = Ratna; Ratna × Alphonso = Sindhu (seedless).",
-        "Tukey's HSD (Honestly Significant Difference) and Duncan's Multiple Range Test (DMRT) control experiment-wise error across multiple pairwise",
-        "ISSS limits: Coarse sand 2.0–0.2 mm, Fine sand 0.2–0.02 mm, Silt 0.02–0.002 mm, Clay <0.002 mm. (USDA defines silt as 0.05–0.002 mm).",
-        "Since SE = σ / √n, quadrupling n (×4) increases √n by ×2, thereby cutting the Standard Error exactly in half."
+        "12–14%",
+        "16–18%",
+        "24–26%",
+        "28–30%"
       ],
       "oh": [
-        "DNA सूत्र: दशहरी × नीलम = आम्रपाली; नीलम × दशहरी = मल्लिका; नीलम × अल्फांसो = रत्ना; रत्ना × अल्फांसो = सिंधु।",
-        "टकी HSD और डंकन मल्टीपल रेंज टेस्ट (DMRT) अनेक उपचार जोड़ों की तुलना में समग्र टाइप-I त्रुटि को नियंत्रित करते हैं।",
-        "ISSS सीमाएँ: मोटी रेत 2.0–0.2 मिमी, महीन रेत 0.2–0.02 मिमी, गाद 0.02–0.002 मिमी, मृत्तिका <0.002 मिमी (USDA में गाद 0.05–0.002 मिमी है)।",
-        "चूंकि SE = σ / √n है, अतः n को 4 गुना करने पर √n दोगुना हो जाता है और मानक त्रुटि ठीक आधी रह जाती है।"
+        "12–14%",
+        "16–18%",
+        "24–26%",
+        "28–30%"
       ],
       "a": 1,
-      "ee": "Duncan's / Tukey's HSD test: Tukey's HSD (Honestly Significant Difference) and Duncan's Multiple Range Test (DMRT) control experiment-wise error across multiple pairwise comparisons better than repeated t-tests/LSD.",
-      "eh": "डंकन / टकी HSD परीक्षण: टकी HSD और डंकन मल्टीपल रेंज टेस्ट (DMRT) अनेक उपचार जोड़ों की तुलना में समग्र टाइप-I त्रुटि को नियंत्रित करते हैं।"
+      "ee": "A Brix reading of 16–18% (with top-to-bottom Brix ratio near 1.0) and Fehling's test glucose <0.5% confirms cane maturity.",
+      "eh": "16–18% ब्रिक्स रीडिंग (तथा ऊपर-नीचे के हिस्से का ब्रिक्स अनुपात ~1.0) गन्ने की परिपक्वता दर्शाती है।"
     },
     {
       "s": "A",
@@ -492,24 +492,24 @@
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Race-specific and monogenic (oligogenic)' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'प्रभेद-विशिष्ट और एकल-जीनी (अल्पजीनी)' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Which part of the sugarcane stalk is preferred for planting setts because it contains high reducing sugars (glucose) and active buds for rapid germination?",
+      "qh": "उच्च अपचायक शर्करा (ग्लूकोज़) और सक्रिय कलिकाओं के कारण गन्ने के तने का कौन सा भाग बुवाई हेतु सर्वोत्तम माना जाता है?",
       "oe": [
-        "Vertical resistance (major R-genes) confers complete race-specific immunity (delays epidemic onset, x0) but breaks down via new pathogen rac",
-        "Little leaf of brinjal is caused by a phloem-limited, cell-wall-less Phytoplasma transmitted by the leafhopper Hishimonus phycitis; tetracyc",
-        "Overflooding wild populations with radiation-sterilized competitive males results in sterile matings, causing progressive population collaps",
-        "Ralstonia solanacearum clogs xylem vessels with bacterial slime; suspending a cut stem section in clear water yields visible milky bacterial"
+        "Bottom one-third",
+        "Middle one-third",
+        "Top one-third",
+        "Rooted underground stump"
       ],
       "oh": [
-        "ऊर्ध्वाधर प्रतिरोध एकल/अल्पजीनी व प्रभेद-विशिष्ट होता है (जल्दी टूट सकता है), जबकि क्षैतिज प्रतिरोध बहुजीनी, टिकाऊ और सभी प्रभेदों के विरुद्",
-        "बैंगन का लघु पर्ण रोग फाइटोप्लाज्मा (कोशिका भित्ति रहित) से होता है और इसका वाहक फुदका (Hishimonus phycitis) है।",
-        "बड़ी संख्या में बंध्य नर छोड़ने पर जंगली मादाओं से उनका संभोग होता है जिससे अंडे नहीं फूटते और कीट आबादी समाप्त हो जाती है।",
-        "रैल्स्टोनिया सोलेनेसिएरम जाइलम को अवरुद्ध करता है; कटे तने को साफ पानी में डुबोने पर दूधिया जीवाणु स्राव (Ooze test) इसकी पुष्टि करता है।"
+        "निचला एक-तिहाई भाग",
+        "मध्य एक-तिहाई भाग",
+        "ऊपरी एक-तिहाई भाग",
+        "भूमिगत जड़ ठूंठ"
       ],
-      "a": 0,
-      "ee": "Race-specific and monogenic (oligogenic): Vertical resistance (major R-genes) confers complete race-specific immunity (delays epidemic onset, x0) but breaks down via new pathogen races; horizontal resistance is polygenic and durable (reduces infection rate r).",
-      "eh": "प्रभेद-विशिष्ट और एकल-जीनी (अल्पजीनी): ऊर्ध्वाधर प्रतिरोध एकल/अल्पजीनी व प्रभेद-विशिष्ट होता है (जल्दी टूट सकता है), जबकि क्षैतिज प्रतिरोध बहुजीनी, टिकाऊ और सभी प्रभेदों के विरुद्ध प्रभावी होता है।"
+      "a": 2,
+      "ee": "The top one-third (35–40%) portion has younger buds, higher moisture, and high glucose (reducing sugars), ensuring fast sprouting.",
+      "eh": "गन्ने के ऊपरी एक-तिहाई भाग में नमी और ग्लूकोज़ अधिक होने से अंकुरण सबसे तेज व एकसमान होता है।"
     },
     {
       "s": "A",
@@ -598,23 +598,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Dominance hypothesis' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'प्रभाविता परिकल्पना' के बारे में कौन-सा कथन सही है?",
+      "qe": "The classic 'Nobelization of Sugarcane' (crossing noble Saccharum officinarum with wild S. spontaneum for disease resistance and adaptability) was pioneered by:",
+      "qh": "नोबल गन्ने (S. officinarum) का जंगली गन्ने (S. spontaneum) से संकरण कर 'गन्ने का नोबिलाइजेशन' किस वैज्ञानिक ने किया था?",
       "oe": [
-        "Sorghum stubbles have a very wide C:N ratio (>70:1) and phenolic root exudates ('sorghum injury'), immobilizing soil N and requiring 25% ext",
-        "Diallel mating design (Griffing, 1956) and Line × Tester (Kempthorne, 1957) estimate GCA (additive) and SCA (dominance/non-additive).",
-        "Dominance hypothesis (Davenport, Bruce, Jones — linked dominant genes) attributes heterosis to dominant alleles masking deleterious recessiv",
-        "Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes that rapidly metabolize Atrazine into non-toxic hydroxy-atra"
+        "B.P. Pal",
+        "M.S. Swaminathan",
+        "C.T. Patel",
+        "T.S. Venkatraman"
       ],
       "oh": [
-        "ज्वार के अवशेषों का उच्च C:N अनुपात मृदा नाइट्रोजन का स्थिरीकरण कर अगली फसल की उपज घटाता है ('ज्वार क्षति'), अतः अतिरिक्त N देना पड़ता है।",
-        "डायएलील क्रॉस (ग्रिफिंग, 1956) और लाइन × टेस्टर डिज़ाइन GCA और SCA दोनों का आकलन करते हैं।",
-        "प्रभाविता परिकल्पना के अनुसार प्रभावी जीन हानिकारक अप्रभावी जीनों को ढँककर संकर ओज पैदा करते हैं; शल व ईस्ट ने अति-प्रभाविता दी।",
-        "मक्का में उपस्थित एंजाइम एट्राज़ीन को अविषैले रूप में बदल देते हैं, जिससे यह मक्का के लिए पूर्णतः सुरक्षित चयनात्मक शाकनाशी बनता है।"
+        "बी.पी. पाल",
+        "एम.एस. स्वामीनाथन",
+        "सी.टी. पटेल",
+        "टी.एस. वेंकटरमण"
       ],
-      "a": 2,
-      "ee": "Dominance hypothesis: Dominance hypothesis (Davenport, Bruce, Jones — linked dominant genes) attributes heterosis to dominant alleles masking deleterious recessives; Shull & East proposed Over-dominance.",
-      "eh": "प्रभाविता परिकल्पना: प्रभाविता परिकल्पना के अनुसार प्रभावी जीन हानिकारक अप्रभावी जीनों को ढँककर संकर ओज पैदा करते हैं; शल व ईस्ट ने अति-प्रभाविता दी।"
+      "a": 3,
+      "ee": "Sir T.S. Venkatraman (Sugarcane Wizard) & C.A. Barber at SBI Coimbatore bred Co-205, pioneering nobelization; C.T. Patel bred Hybrid-4 cotton.",
+      "eh": "टी.एस. वेंकटरमण (SBI कोयंबटूर) ने गन्ने का नोबिलाइजेशन किया, जबकि सी.टी. पटेल ने कपास का पहला संकर H-4 विकसित किया।"
     },
     {
       "s": "A",
@@ -807,24 +807,24 @@
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Phytoplasma transmitted by leafhopper' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'फुदके द्वारा प्रसारित फाइटोप्लाज्मा' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "In Cotton (Gossypium spp.), which cultivated species is an allotetraploid (2n = 52) covering over 90% of India's current cotton area (especially Bt hybrids)?",
+      "qh": "कपास (Gossypium spp.) की कौन सी कृषि प्रजाति चतुर्गुणित (2n = 52) है जो वर्तमान में भारत के 90% से अधिक कपास क्षेत्र पर उगाई जाती है?",
       "oe": [
-        "Little leaf of brinjal is caused by a phloem-limited, cell-wall-less Phytoplasma transmitted by the leafhopper Hishimonus phycitis; tetracyc",
-        "Finger millet (Eleusine coracana, WUE ~13.4 kg/ha-mm) has the highest WUE among cereals, whereas lowland rice (~3.7 kg/ha-mm) has the lowest",
-        "Late blight (Phytophthora infestans, causal agent of the 1845 Irish Potato Famine) sporulates profusely as white downy rings on the lower le",
-        "In Split-Plot designs, bulky/hard-to-apply factors (tillage, irrigation) go to main plots, while factors needing higher precision and intera"
+        "Gossypium hirsutum",
+        "Gossypium arboreum",
+        "Gossypium herbaceum",
+        "Gossypium anomalum"
       ],
       "oh": [
-        "बैंगन का लघु पर्ण रोग फाइटोप्लाज्मा (कोशिका भित्ति रहित) से होता है और इसका वाहक फुदका (Hishimonus phycitis) है।",
-        "अनाज फसलों में रागी की जल उपयोग दक्षता सर्वाधिक (~13.4 किग्रा/हेक्टेयर-मिमी) तथा धान की सबसे कम (~3.7) होती है।",
-        "पछेती झुलसा (Phytophthora infestans, 1845 आयरिश अकाल कारक) उच्च आर्द्रता में पत्ती के नीचे सफेद फफूँदी का घेरा बनाता है।",
-        "विभाजित भूखंड अभिकल्पना में सिंचाई/जुताई जैसे कारक मुख्य भूखंड में और अधिक शुद्धता वाले कारक (नाइट्रोजन/किस्में) उप-भूखंड में रखे जाते हैं।"
+        "गॉसिपियम हिर्सुटम",
+        "गॉसिपियम आर्बोरियम",
+        "गॉसिपियम हर्बेसियम",
+        "गॉसिपियम एनोमलम"
       ],
       "a": 0,
-      "ee": "Phytoplasma transmitted by leafhopper: Little leaf of brinjal is caused by a phloem-limited, cell-wall-less Phytoplasma transmitted by the leafhopper Hishimonus phycitis; tetracycline suppresses symptoms.",
-      "eh": "फुदके द्वारा प्रसारित फाइटोप्लाज्मा: बैंगन का लघु पर्ण रोग फाइटोप्लाज्मा (कोशिका भित्ति रहित) से होता है और इसका वाहक फुदका (Hishimonus phycitis) है।"
+      "ee": "G. hirsutum (American/Upland cotton, 2n=52) and G. barbadense (Egyptian, 2n=52) are New World tetraploids; G. arboreum and G. herbaceum (2n=26) are Old World diploids.",
+      "eh": "G. हिर्सुटम (अमेरिकन कपास, 2n=52) भारत के 90%+ क्षेत्र पर उगाई जाती है; आर्बोरियम व हर्बेसियम द्विगुणित (2n=26) हैं।"
     },
     {
       "s": "A",
@@ -912,24 +912,24 @@
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Diallel cross' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'डायएलील क्रॉस' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "The world's first commercial intraspecific cotton hybrid 'Hybrid-4 (H-4)' was developed in 1970 at GAU Surat by:",
+      "qh": "विश्व का पहला व्यावसायिक कपास संकर 'हाइब्रिड-4 (H-4)' 1970 में सूरत में किस वैज्ञानिक द्वारा विकसित किया गया था?",
       "oe": [
-        "Single Seed Descent (Goulden, 1939; Brim, 1966) preserves maximum F2 genetic diversity while rapidly achieving homozygosity in off-season nu",
-        "Imbibition is adsorption of water by hydrophilic colloidal macromolecules (proteins > pectin > starch > cellulose) without forming a solutio",
-        "Diallel mating design (Griffing, 1956) and Line × Tester (Kempthorne, 1957) estimate GCA (additive) and SCA (dominance/non-additive).",
-        "Determinate (self-topping) types terminate in a flower cluster, ripen synchronously (ideal for processing/open field); indeterminate types g"
+        "T.S. Venkatraman",
+        "C.T. Patel",
+        "D.S. Athwal",
+        "V. Santhanam"
       ],
       "oh": [
-        "एकल बीज वंशक्रम (SSD) विधि प्रत्येक पौधे से एक बीज लेकर तेजी से समयुग्मजता और अधिकतम आनुवंशिक विविधता सुरक्षित रखती है।",
-        "अंतःशोषण (Imbibition) बीज के जलस्नेही कोलाइड्स (प्रोटीन > पेक्टिन > स्टार्च) द्वारा जल का अधिशोषण है, जो अत्यधिक दाब उत्पन्न करता है।",
-        "डायएलील क्रॉस (ग्रिफिंग, 1956) और लाइन × टेस्टर डिज़ाइन GCA और SCA दोनों का आकलन करते हैं।",
-        "निश्चित वृद्धि किस्में झाड़ीदार होकर एकसाथ पकती हैं (प्रसंस्करण हेतु), जबकि अनिश्चित किस्में लगातार बढ़ती हैं व उन्हें सहारे (Staking) की जर"
+        "टी.एस. वेंकटरमण",
+        "सी.टी. पटेल",
+        "डी.एस. अथवाल",
+        "वी. संथानम"
       ],
-      "a": 2,
-      "ee": "Diallel cross: Diallel mating design (Griffing, 1956) and Line × Tester (Kempthorne, 1957) estimate GCA (additive) and SCA (dominance/non-additive).",
-      "eh": "डायएलील क्रॉस: डायएलील क्रॉस (ग्रिफिंग, 1956) और लाइन × टेस्टर डिज़ाइन GCA और SCA दोनों का आकलन करते हैं।"
+      "a": 1,
+      "ee": "Dr. C.T. Patel (Father of Hybrid Cotton) developed H-4 (G-67 × American Nectariless) in 1970; Varalaxmi (1972) was the first interspecific hybrid (G. hirsutum × G. barbadense).",
+      "eh": "डॉ. सी.टी. पटेल ने 1970 में H-4 (प्रथम अंतरा-प्रजातीय संकर) और बी.एच. कटारकी ने 1972 में वरालक्ष्मी विकसित किया।"
     },
     {
       "s": "A",
@@ -1017,24 +1017,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N35_N36",
-      "qe": "Which of the following statements accurately describes 'April and May' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'अप्रैल और मई में' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "The ginning percentage (ratio of lint weight to seed-cotton weight × 100) in standard Indian Upland cotton cultivars typically ranges between:",
+      "qh": "मानक भारतीय अमेरिकन कपास किस्मों में ओटाई प्रतिशत (Ginning Percentage) सामान्यतः किस सीमा के बीच होता है?",
       "oe": [
-        "Sand-silt-clay percentage is soil texture—an inherent, permanent property unaffected by tillage. All other statements accurately describe so",
-        "Harmonic Mean (HM) is required for averaging rates/speeds with fixed numerator (distance); Geometric Mean (GM) is required for compound grow",
-        "To induce Mrig bahar (flowering June-July, harvest Nov-Jan), water stress (bahar treatment) is imposed in April-May followed by pruning, man",
-        "Histosols = organic soils; Oxisols = highly weathered tropical soils; Spodosols = acidic forest podzols; Mollisols = fertile dark prairie gr"
+        "15–20%",
+        "50–55%",
+        "30–35%",
+        "65–70%"
       ],
       "oh": [
-        "बालू-सिल्ट-क्ले का प्रतिशत मृदा बनावट (Texture) है जो जुताई से कभी नहीं बदलती; अन्य सभी कथन टिल्ट के लिए सत्य हैं।",
-        "निश्चित दूरी के लिए गति/दरों के औसत हेतु हरात्मक माध्य (HM) और चक्रवृद्धि वृद्धि दर हेतु गुणोत्तर माध्य (GM) प्रयुक्त होता है।",
-        "मृग बहार (जून-जुलाई पुष्पन) के लिए अप्रैल-मई में सिंचाई रोककर विश्राम (बहार उपचार) दिया जाता है, जिससे शीतकाल में उच्च गुणवत्ता के फल मिलते ",
-        "हिस्टोसोल जैविक मृदाएँ (पीट/मक), ऑक्सिसोल अत्यधिक अपक्षयित उष्णकटिबंधीय मृदाएँ और मोलिसोल उपजाऊ घासभूमि मृदाएँ हैं।"
+        "15–20%",
+        "50–55%",
+        "30–35%",
+        "65–70%"
       ],
       "a": 2,
-      "ee": "April and May: To induce Mrig bahar (flowering June-July, harvest Nov-Jan), water stress (bahar treatment) is imposed in April-May followed by pruning, manuring, and irrigation.",
-      "eh": "अप्रैल और मई में: मृग बहार (जून-जुलाई पुष्पन) के लिए अप्रैल-मई में सिंचाई रोककर विश्राम (बहार उपचार) दिया जाता है, जिससे शीतकाल में उच्च गुणवत्ता के फल मिलते हैं।"
+      "ee": "Ginning % = (Weight of lint / Weight of seed cotton) × 100, typically 30–35% in G. hirsutum (up to 38–42% in some desi types).",
+      "eh": "ओटाई प्रतिशत = (रुई का भार / बिनौला कपास का भार) × 100, जो सामान्यतः 30–35% होता है।"
     },
     {
       "s": "A",
@@ -1122,24 +1122,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N35_N36",
-      "qe": "Which of the following statements accurately describes 'Atrazine' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'एट्राज़ीन' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "In Jute (Corchorus spp.), the microbial process of submerging harvested stalks in slow-moving water (at ~34 °C) to loosen bast fibres from the woody core is called:",
+      "qh": "जूट के कटे तनों को धीमे बहते पानी (~34 °C) में डुबोकर सूक्ष्मजीवों द्वारा रेशा अलग करने की प्रक्रिया क्या कहलाती है?",
       "oe": [
-        "Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes that rapidly metabolize Atrazine into non-toxic hydroxy-atra",
-        "Incomplete/Hemimetabolous (Egg -> Nymph -> Adult): Orthoptera, Hemiptera; Complete/Holometabolous (Egg -> Larva -> Pupa -> Adult): Lepidopte",
-        "Ethylene's triple response (Neljubow, 1901) — inhibited stem elongation, radial stem swelling, and exaggerated apical hook — helps seedlings",
-        "Central Silk Board (CSB, est. 1948) is headquartered in Bengaluru, Karnataka; CSR&TI (Mulberry) is in Mysuru, CTR&TI (Tasar) in Ranchi, and "
+        "Ginning",
+        "Stripping",
+        "Curing",
+        "Retting"
       ],
       "oh": [
-        "मक्का में उपस्थित एंजाइम एट्राज़ीन को अविषैले रूप में बदल देते हैं, जिससे यह मक्का के लिए पूर्णतः सुरक्षित चयनात्मक शाकनाशी बनता है।",
-        "अपूर्ण कायांतरण (अंडा → निम्फ → वयस्क) में प्यूपा नहीं होता (टिड्डा, माहू, बग); पूर्ण कायांतरण में लार्वा व प्यूपा होते हैं।",
-        "एथिलीन की त्रि-प्रतिक्रिया (लंबाई में कमी, तना मोटा होना और शीर्ष हुक झुकना) नवोद्भिद को कठोर मृदा पपड़ी से सुरक्षित बाहर निकलने में मदद करत",
-        "केंद्रीय रेशम बोर्ड (CSB, 1948) का मुख्यालय बेंगलुरु में है; CSR&TI मैसूरु में, टसर संस्थान राँची में और मूगा/एरी संस्थान जोरहाट (असम) में ह"
+        "ओटाई (Ginning)",
+        "स्ट्रिपिंग (Stripping)",
+        "क्योरिंग (Curing)",
+        "सड़ाना (Retting)"
       ],
-      "a": 0,
-      "ee": "Atrazine: Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes that rapidly metabolize Atrazine into non-toxic hydroxy-atrazine.",
-      "eh": "एट्राज़ीन: मक्का में उपस्थित एंजाइम एट्राज़ीन को अविषैले रूप में बदल देते हैं, जिससे यह मक्का के लिए पूर्णतः सुरक्षित चयनात्मक शाकनाशी बनता है।"
+      "a": 3,
+      "ee": "Retting (microbial decomposition of pectin by Clostridium/Bacillus spp. at 34 °C for 8–20 days) separates bast fibres cleanly from jute stems.",
+      "eh": "रेटिंग (सड़ाना) में 34 °C पानी में सूक्ष्मजीव पेक्टिन को गलाकर जूट के रेशे को तने से अलग करते हैं।"
     },
     {
       "s": "A",
@@ -1164,24 +1164,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N57_N58",
-      "qe": "Which of the following statements accurately describes 'Soil bacteria' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'मृदा जीवाणु' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Which forage crop is universally known as the 'King of Fodder Crops' in North India during Rabi season?",
+      "qh": "उत्तर भारत में रबी मौसम की किस चारा फसल को सार्वभौमिक रूप से 'चारा फसलों का राजा' (King of Fodder Crops) कहा जाता है?",
       "oe": [
-        "The rhizosphere effect (R:S ratio, Hiltner 1904) is highest for Gram-negative non-spore-forming bacteria (often 10:1 to 50:1) responding rap",
-        "Adventive embryony (nucellar polyembryony) produces genetically uniform maternal seedlings directly from nucellus/integument cells in Citrus",
-        "Adsali sugarcane is planted in July–August and takes ~18 months to mature, yielding 150–200 t/ha; Eksali (Jan–Feb) takes ~12 months.",
-        "Pendimethalin (Stomp 30 EC / 38.7 CS) has low volatility compared to fluchloralin, allowing surface pre-emergence spray (0-2 DAS) across doz"
+        "Berseem (Egyptian clover)",
+        "Lucerne (Alfalfa)",
+        "Oat (Javi)",
+        "Cowpea (Lobia)"
       ],
       "oh": [
-        "राइजोस्फीयर प्रभाव (R:S अनुपात, हिल्टनर 1904) जीवाणुओं (विशेषतः ग्राम-निगेटिव) के लिए सर्वाधिक (10:1 से 50:1) होता है।",
-        "अपस्थानिक भ्रूणता (न्यूसेलर पॉलीएम्ब्रियोनी) में बीजांडकाय कोशिकाओं से सीधे मातृ-समान भ्रूण बनते हैं (नींबू, आम)।",
-        "अडसाली गन्ना जुलाई–अगस्त में बोया जाता है और 18 माह में परिपक्व होकर सर्वाधिक उपज देता है।",
-        "पेंडीमेथालिन (स्टॉम्प) कम वाष्पशील होने के कारण बुवाई के 0-2 दिन बाद सतह पर छिड़का जाने वाला सर्वाधिक व्यापक अंकुरण-पूर्व शाकनाशी है।"
+        "बरसीम (Berseem)",
+        "रिजका (Lucerne)",
+        "जई (Oat)",
+        "लोबिया (Cowpea)"
       ],
       "a": 0,
-      "ee": "Soil bacteria: The rhizosphere effect (R:S ratio, Hiltner 1904) is highest for Gram-negative non-spore-forming bacteria (often 10:1 to 50:1) responding rapidly to root sugars and amino acids.",
-      "eh": "मृदा जीवाणु: राइजोस्फीयर प्रभाव (R:S अनुपात, हिल्टनर 1904) जीवाणुओं (विशेषतः ग्राम-निगेटिव) के लिए सर्वाधिक (10:1 से 50:1) होता है।"
+      "ee": "Berseem (Trifolium alexandrinum) is the King of Fodder Crops; Lucerne (Medicago sativa) is the Queen of Fodder Crops.",
+      "eh": "बरसीम को 'चारा फसलों का राजा' और रिजका (Lucerne) को 'चारा फसलों की रानी' कहा जाता है।"
     },
     {
       "s": "A",
@@ -1227,24 +1227,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N35_N36",
-      "qe": "Which of the following statements accurately describes '0.02 to 0.002 mm' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '0.02 से 0.002 मिमी' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "What is the standard weight of one commercial bale of Cotton versus one commercial bale of Jute in Indian agricultural trade?",
+      "qh": "भारतीय कृषि व्यापार में कपास की एक मानक गांठ (Bale) बनाम जूट की एक मानक गांठ का भार कितना होता है?",
       "oe": [
-        "Synthetic varieties are constituted from inbreds/lines tested for high General Combining Ability (GCA) via polycross/topcross; composites ar",
-        "Papilionidae (swallowtail) larvae possess an eversible Y-shaped osmeterium emitting terpene odour when threatened; cornicles (siphunculi) oc",
-        "Harmonic Mean (HM) is required for averaging rates/speeds with fixed numerator (distance); Geometric Mean (GM) is required for compound grow",
-        "ISSS limits: Coarse sand 2.0–0.2 mm, Fine sand 0.2–0.02 mm, Silt 0.02–0.002 mm, Clay <0.002 mm. (USDA defines silt as 0.05–0.002 mm)."
+        "150 kg vs 170 kg",
+        "170 kg vs 180 kg",
+        "180 kg vs 170 kg",
+        "200 kg vs 180 kg"
       ],
       "oh": [
-        "संश्लेषित किस्म के घटक उच्च सामान्य संयोजन क्षमता (GCA) हेतु परीक्षित होते हैं, जबकि कम्पोजिट में GCA परीक्षण अनिवार्य नहीं होता।",
-        "पैपिलियोनिडी इल्लियां खतरे पर सिर के पीछे Y-आकार का दुर्गंधयुक्त ऑस्मेटेरियम निकालती हैं; कॉर्निकल माहू के उदर पर होते हैं।",
-        "निश्चित दूरी के लिए गति/दरों के औसत हेतु हरात्मक माध्य (HM) और चक्रवृद्धि वृद्धि दर हेतु गुणोत्तर माध्य (GM) प्रयुक्त होता है।",
-        "ISSS सीमाएँ: मोटी रेत 2.0–0.2 मिमी, महीन रेत 0.2–0.02 मिमी, गाद 0.02–0.002 मिमी, मृत्तिका <0.002 मिमी (USDA में गाद 0.05–0.002 मिमी है)।"
+        "150 किग्रा बनाम 170 किग्रा",
+        "170 किग्रा बनाम 180 किग्रा",
+        "180 किग्रा बनाम 170 किग्रा",
+        "200 किग्रा बनाम 180 किग्रा"
       ],
-      "a": 3,
-      "ee": "0.02 to 0.002 mm: ISSS limits: Coarse sand 2.0–0.2 mm, Fine sand 0.2–0.02 mm, Silt 0.02–0.002 mm, Clay <0.002 mm. (USDA defines silt as 0.05–0.002 mm).",
-      "eh": "0.02 से 0.002 मिमी: ISSS सीमाएँ: मोटी रेत 2.0–0.2 मिमी, महीन रेत 0.2–0.02 मिमी, गाद 0.02–0.002 मिमी, मृत्तिका <0.002 मिमी (USDA में गाद 0.05–0.002 मिमी है)।"
+      "a": 1,
+      "ee": "In India, 1 bale of Cotton = 170 kg lint, while 1 bale of Jute/Mesta = 180 kg fibre.",
+      "eh": "भारत में कपास की 1 गांठ = 170 किग्रा और जूट/मेस्टा की 1 गांठ = 180 किग्रा होती है।"
     },
     {
       "s": "A",
@@ -1962,24 +1962,24 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'ISTA (Int. Seed Testing Assoc.)' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'ISTA (अंतर्राष्ट्रीय बीज परीक्षण संघ)' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "In Sugarcane, the agronomic operation of tying together adjacent cane clumps using dried lower leaves to prevent lodging during strong monsoon winds is called:",
+      "qh": "तेज मानसूनी हवाओं में गन्ने को गिरने से बचाने हेतु सूखी निचली पत्तियों से साथ वाले थानों को बाँधने की क्रिया क्या कहलाती है?",
       "oe": [
-        "ISTA (International Seed Testing Association, founded 1924, HQ Zurich) publishes the International Rules for Seed Testing and issues Orange/",
-        "Diamides (IRAC Group 28) selectively bind insect ryanodine receptors, causing uncontrolled Ca²⁺ release from sarcoplasmic reticulum, feeding",
-        "Venturia inaequalis (Ascomycete; anamorph Spilocaea pomi) overwinters as pseudothecia in fallen apple leaves; urea (5%) spray on fallen leav",
-        "FSSAI permits controlled ethylene gas (up to 100 ppm) or ethylene-releasing sachets/ethephon generators at 16–20°C and 85–90% RH for safe un"
+        "Earthing up",
+        "Trash mulching",
+        "Propping (Wrapping)",
+        "Blind hoeing"
       ],
       "oh": [
-        "ISTA (अंतर्राष्ट्रीय बीज परीक्षण संघ, स्थापना 1924, ज्यूरिख) बीज परीक्षण के अंतर्राष्ट्रीय नियम और ऑरेंज/ब्लू प्रमाणपत्र जारी करता है।",
-        "डायमाइड कीटनाशी कीट के रायनोडीन रिसेप्टर को सक्रिय कर अनियंत्रित कैल्शियम स्राव व मांसपेशी पक्षाघात द्वारा इल्लियों को मारते हैं।",
-        "वेंटुरिया इनइक्वैलिस सेब का स्कैब रोग करता है; गिरी हुई पत्तियों पर 5% यूरिया छिड़कने से वे तेजी से सड़ती हैं और प्राथमिक संक्रमण घटता है।",
-        "FSSAI ने सुरक्षित व एकसमान फल पकाने हेतु नियंत्रित एथिलीन गैस (100 ppm तक) को कानूनी रूप से स्वीकृति दी है।"
+        "मिट्टी चढ़ाना",
+        "ट्रैश मल्चिंग",
+        "बंधाई (Propping)",
+        "अंधी जुताई"
       ],
-      "a": 0,
-      "ee": "ISTA (Int. Seed Testing Assoc.): ISTA (International Seed Testing Association, founded 1924, HQ Zurich) publishes the International Rules for Seed Testing and issues Orange/Blue International Certificates.",
-      "eh": "ISTA (अंतर्राष्ट्रीय बीज परीक्षण संघ): ISTA (अंतर्राष्ट्रीय बीज परीक्षण संघ, स्थापना 1924, ज्यूरिख) बीज परीक्षण के अंतर्राष्ट्रीय नियम और ऑरेंज/ब्लू प्रमाणपत्र जारी करता है।"
+      "a": 2,
+      "ee": "Propping/wrapping ties adjacent sugarcane clumps together at 6–7 months age to prevent lodging and preserve sucrose content.",
+      "eh": "प्रॉपिंग/बंधाई में गन्ने के थानों को आपस में बाँध दिया जाता है जिससे फसल गिरती नहीं और सुक्रोज़ की हानि रुकती है।"
     },
     {
       "s": "A",
@@ -2067,24 +2067,24 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'General combining ability' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'सामान्य संयोजन क्षमता (GCA)' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "The seed rate of 3-budded sugarcane setts required per hectare for standard furrow planting is approximately:",
+      "qh": "सामान्य कूंड बुवाई में प्रति हेक्टेयर तीन-आँख वाले (3-budded) गन्ने के टुकड़ों की अनुशंसित संख्या लगभग कितनी होती है?",
       "oe": [
-        "Kaolin (white clay) acts as a reflectant antitranspirant increasing leaf albedo and lowering leaf temperature; PMA/ABA are stomatal closing;",
-        "Theoretical Field Capacity TFC = (W × S) / 10 = (2.0 × 5.0) / 10 = 1.00 ha/h; Effective Field Capacity EFC = TFC × 0.80 = 0.80 ha/h.",
-        "Diamides (chlorantraniliprole, flubendiamide) bind ryanodine receptors in muscle sarcoplasmic reticulum, causing lethal Ca2+ depletion and p",
-        "Synthetic varieties are constituted from inbreds/lines tested for high General Combining Ability (GCA) via polycross/topcross; composites ar"
+        "15,000–20,000 setts",
+        "85,000–95,000 setts",
+        "60,000–70,000 setts",
+        "35,000–40,000 setts"
       ],
       "oh": [
-        "केओलिन (सफेद मिट्टी) परावर्तक वाष्पोत्सर्जन-रोधी है जो पत्ती का तापमान घटाता है; PMA/ABA रंध्र बंद करते हैं और साइकोसेल वृद्धि मंदक है।",
-        "सैद्धांतिक क्षमता TFC = (2.0 × 5.0) / 10 = 1.00 हे./घं.; प्रभावी क्षमता EFC = 1.00 × 0.80 = 0.80 हेक्टेयर/घंटा।",
-        "डाइएमाइड्स (क्लोरैंट्रानिलिप्रोल, फ्लूबेंडामाइड) मांसपेशियों के रायनोडीन ग्राही पर कार्य कर Ca2+ असंतुलन से कीट को पंगु बना देते हैं।",
-        "संश्लेषित किस्म के घटक उच्च सामान्य संयोजन क्षमता (GCA) हेतु परीक्षित होते हैं, जबकि कम्पोजिट में GCA परीक्षण अनिवार्य नहीं होता।"
+        "15,000–20,000 टुकड़े",
+        "85,000–95,000 टुकड़े",
+        "60,000–70,000 टुकड़े",
+        "35,000–40,000 टुकड़े"
       ],
       "a": 3,
-      "ee": "General combining ability: Synthetic varieties are constituted from inbreds/lines tested for high General Combining Ability (GCA) via polycross/topcross; composites are not GCA-tested.",
-      "eh": "सामान्य संयोजन क्षमता (GCA): संश्लेषित किस्म के घटक उच्च सामान्य संयोजन क्षमता (GCA) हेतु परीक्षित होते हैं, जबकि कम्पोजिट में GCA परीक्षण अनिवार्य नहीं होता।"
+      "ee": "Standard furrow planting uses 35,000–40,000 three-budded setts/ha (~7–8 tonnes cane); 2-budded setts require ~50,000–60,000/ha.",
+      "eh": "तीन-आँख वाले 35,000–40,000 टुकड़े/हे (लगभग 7–8 टन) और दो-आँख वाले 50,000–60,000 टुकड़े/हे लगते हैं।"
     },
     {
       "s": "A",

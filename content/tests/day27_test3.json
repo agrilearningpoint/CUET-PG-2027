@@ -9,24 +9,24 @@
   "questions": [
     {
       "s": "A",
-      "source_type": "Combined_N53_N54",
-      "qe": "Which of the following statements accurately describes 'Below demand curve and above market price' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'मांग वक्र के नीचे और बाजार मूल्य के ऊपर' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Which herbicide is uniquely termed a 'Zero-persistence / Non-residual' foliar herbicide because it gets strongly adsorbed and inactivated upon contact with soil clay?",
+      "qh": "मृदा क्ले के संपर्क में आते ही तुरंत अधिशोषित व निष्क्रिय हो जाने के कारण किस शाकनाशी को 'शून्य-अवशेष' (Non-residual) पर्ण शाकनाशी कहा जाता है?",
       "oe": [
-        "1 cusec = 28.3 litres/second. In 1 hour (3,600 seconds), total water delivered = 28.3 × 3,600 = 1,01,880 litres (~102 m³).",
-        "A Venturi injector operates on Bernoulli's principle—velocity increases and pressure drops below atmospheric at the throat, drawing fertiliz",
-        "MSP is set at >= 1.5 × (Cost A2 + FL), where A2 covers all paid-out cash/kind costs + leased-in land rent and FL is imputed value of unpaid ",
-        "Consumer Surplus = Total willingness to pay minus actual amount paid = area under the demand curve above the horizontal market price line; P"
+        "Atrazine",
+        "Diuron",
+        "Paraquat",
+        "Simazine"
       ],
       "oh": [
-        "1 क्यूसेक = 28.3 लीटर/सेकंड; 1 घंटे (3600 सेकंड) में 28.3 × 3600 = 1,01,880 लीटर जल मिलता है।",
-        "वेंचुरी इंजेक्टर बर्नौली सिद्धांत पर कार्य करता है और बिना बिजली के संकरे गले में दाब घटाकर तरल उर्वरक को लाइन में मिलाता है।",
-        "MSP को कम से कम 1.5 × (लागत A2 + FL) अर्थात सभी भुगतान लागतों व पारिवारिक श्रम के आरोपित मूल्य के डेढ़ गुना पर तय किया जाता है।",
-        "उपभोक्ता अधिशेष = देने की तत्परता − वास्तविक भुगतान = मांग वक्र के नीचे और बाजार मूल्य रेखा के ऊपर का क्षेत्रफल।"
+        "एट्राज़ीन",
+        "डाइयूरॉन",
+        "पैराक्वाट",
+        "सिमाज़ीन"
       ],
-      "a": 3,
-      "ee": "Below demand curve and above market price: Consumer Surplus = Total willingness to pay minus actual amount paid = area under the demand curve above the horizontal market price line; Producer Surplus is above supply curve below price.",
-      "eh": "मांग वक्र के नीचे और बाजार मूल्य के ऊपर: उपभोक्ता अधिशेष = देने की तत्परता − वास्तविक भुगतान = मांग वक्र के नीचे और बाजार मूल्य रेखा के ऊपर का क्षेत्रफल।"
+      "a": 2,
+      "ee": "Paraquat (bipyridylium cation) binds tightly to negatively charged soil clay colloids, leaving zero biological residual activity in soil.",
+      "eh": "पैराक्वाट धनावेशित होने के कारण मिट्टी के ऋणावेशित क्ले कणों से तुरंत चिपककर निष्क्रिय हो जाता है।"
     },
     {
       "s": "A",
@@ -52,23 +52,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Appressorium' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'एप्रेसोरियम' के बारे में कौन-सा कथन सही है?",
+      "qe": "The Weed Control Efficiency (WCE %) of a treatment where weed dry matter in unweeded control is 200 g/m² and in treated plot is 40 g/m² equals:",
+      "qh": "यदि अनियंत्रित प्लॉट में खरपतवार का शुष्क भार 200 ग्रा/वर्ग मी और उपचारित प्लॉट में 40 ग्रा/वर्ग मी हो, तो खरपतवार नियंत्रण दक्षता (WCE %) कितनी होगी?",
       "oe": [
-        "SSP is manufactured by treating rock phosphate with H2SO4, yielding monocalcium phosphate (16% P2O5) + gypsum (~12% S, ~19-21% Ca) — ideal f",
-        "Kurosawa noticed sterile filtrates of Gibberella fujikuroi (Fusarium moniliforme) caused hyper-elongation in rice; Yabuta & Sumiki (1938) cr",
-        "Oomycetes have cellulose + β-glucan cell walls (no chitin), diploid vegetative hyphae, and biflagellate zoospores (one tinsel, one whiplash)",
-        "Appressorium adheres tightly and develops high turgor (glycerol accumulation) to drive a penetration peg through host cuticle; Haustorium is"
+        "60%",
+        "75%",
+        "85%",
+        "80%"
       ],
       "oh": [
-        "रॉक फॉस्फेट पर H2SO4 की क्रिया से बना सिंगल सुपर फॉस्फेट (SSP) 16% P2O5 के साथ 12% सल्फर व 19% कैल्शियम देता है, जो तिलहन हेतु श्रेष्ठ है।",
-        "कुरोसावा (1926) ने धान के बकाने रोग से जिबरेलिन की खोज की और याबुता व सुमिकी (1938) ने इसे क्रिस्टलीय रूप में अलग किया।",
-        "ऊमाइसीट्स की कोशिका भित्ति सेल्युलोज़ व ग्लूकैन से बनी होती है (काइटिन अनुपस्थित), कवकजाल द्विगुणित होता है और जूस्पोर द्विकशाभिक होते हैं।",
-        "एप्रेसोरियम उच्च स्फीति दाब से उपत्वचा भेदता है, जबकि हॉस्टोरियम पोषी कोशिका के भीतर पोषक तत्व अवशोषण हेतु बनने वाला अंग है।"
+        "60%",
+        "75%",
+        "85%",
+        "80%"
       ],
       "a": 3,
-      "ee": "Appressorium: Appressorium adheres tightly and develops high turgor (glycerol accumulation) to drive a penetration peg through host cuticle; Haustorium is the intracellular nutrient-absorbing organ formed inside host cells.",
-      "eh": "एप्रेसोरियम: एप्रेसोरियम उच्च स्फीति दाब से उपत्वचा भेदता है, जबकि हॉस्टोरियम पोषी कोशिका के भीतर पोषक तत्व अवशोषण हेतु बनने वाला अंग है।"
+      "ee": "WCE (%) = [(DMC - DMT) / DMC] × 100 = [(200 - 40) / 200] × 100 = 80%.",
+      "eh": "WCE (%) = [(200 - 40) / 200] × 100 = 80%।"
     },
     {
       "s": "A",
@@ -114,24 +114,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N53_N54",
-      "qe": "Which of the following statements accurately describes 'American bollworm' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'अमेरिकन बॉलवर्म' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Which spray nozzle produces a uniform flat fan-shaped spray pattern and is universally recommended for pre-emergence herbicide application?",
+      "qh": "कौन सा स्प्रे नोज़ल एकसमान चपटा पंखाकार छिड़काव बनाता है और अंकुरण-पूर्व शाकनाशी छिड़काव के लिए सर्वोत्तम माना जाता है?",
       "oe": [
-        "Sorghum shoot fly attacks seedlings 1–4 weeks after emergence (1–6 leaf stage); early sowing with monsoon onset and high seed rate help esca",
-        "Helicoverpa armigera (American bollworm) makes clean circular holes in squares and bolls with its anterior body inside and posterior outside",
-        "Pomology = fruits (Latin 'pomum' + Greek 'logos'); Olericulture = vegetables; Floriculture = flowers/ornamentals; Viticulture = grapes.",
-        "Kaolin (5%) is a reflectant; PMA and Atrazine are stomatal closing; Mobil leaf/hexadecanol are film-forming; Cycocel (CCC) is a growth retar"
+        "Flat fan nozzle",
+        "Hollow cone nozzle",
+        "Solid cone nozzle",
+        "Ultra-low volume disc"
       ],
       "oh": [
-        "ज्वार तना मक्खी अंकुरण के 1 से 4 सप्ताह के भीतर पौधों पर आक्रमण कर डेड हार्ट बनाती है; अगेती बुवाई इससे बचाव करती है।",
-        "अमेरिकन बॉलवर्म (Helicoverpa armigera) टिंडे में गोल छेद कर केवल सिर अंदर डालता है और शेष शरीर बाहर रहता है।",
-        "पोमोलॉजी = फल विज्ञान, ओलेरीकल्चर = सब्जी विज्ञान, फ्लोरीकल्चर = पुष्प विज्ञान, विटीकल्चर = अंगूर की खेती।",
-        "काओलिन परावर्तक (Reflectant) है; PMA/एट्राज़ीन रंध्र बंद करने वाले, हेक्साडेकेनॉल फिल्म बनाने वाले और CCC वृद्धि अवरोधक हैं।"
+        "फ्लैट फैन नोज़ल",
+        "हॉलो कोन नोज़ल",
+        "सॉलिड कोन नोज़ल",
+        "अल्ट्रा-लो वॉल्यूम डिस्क"
       ],
-      "a": 1,
-      "ee": "American bollworm: Helicoverpa armigera (American bollworm) makes clean circular holes in squares and bolls with its anterior body inside and posterior outside, causing flared squares.",
-      "eh": "अमेरिकन बॉलवर्म: अमेरिकन बॉलवर्म (Helicoverpa armigera) टिंडे में गोल छेद कर केवल सिर अंदर डालता है और शेष शरीर बाहर रहता है।"
+      "a": 0,
+      "ee": "Flat fan and flood jet nozzles deliver large uniform droplets with minimal drift, ideal for soil-applied herbicides; hollow cone nozzles are for insecticides/fungicides.",
+      "eh": "फ्लैट फैन व फ्लड जेट नोज़ल शाकनाशी हेतु सर्वोत्तम हैं, जबकि हॉलो कोन नोज़ल कीटनाशी व कवकनाशी छिड़काव के लिए उपयुक्त हैं।"
     },
     {
       "s": "A",
@@ -219,24 +219,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N53_N54",
-      "qe": "Which of the following statements accurately describes 'Phosphofructokinase' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'फॉस्फोफ्रक्टोकाइनेज़ (PFK)' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Soil solarization controls annual weed seeds and soil-borne pathogens most effectively when moist soil is mulched during peak summer with:",
+      "qh": "ग्रीष्म ऋतु के चरम पर नम मिट्टी को किस शीट से ढकने पर मृदा सौरीकरण (Soil Solarization) द्वारा वार्षिक खरपतवार बीज सर्वाधिक प्रभावी ढंग से नष्ट होते हैं?",
       "oe": [
-        "Kaolin (5%) is a reflectant; PMA and Atrazine are stomatal closing; Mobil leaf/hexadecanol are film-forming; Cycocel (CCC) is a growth retar",
-        "Phosphofructokinase (PFK-1) is the primary allosteric pacemaker enzyme of glycolysis, inhibited by high ATP/citrate and activated by AMP/ADP",
-        "Gibberellin (GA) signals the aleurone layer to produce α-amylase and proteases that hydrolyze endosperm starch into glucose for embryo growt",
-        "Rice leaf folder (Cnaphalocrocis medinalis) folds single leaves longitudinally and scrapes mesophyll; Dicladispa armigera (rice hispa) grubs"
+        "Black polyethylene (100 µm)",
+        "Transparent polyethylene (25–50 µm)",
+        "White opaque PVC (150 µm)",
+        "Biodegradable jute mat (200 µm)"
       ],
       "oh": [
-        "काओलिन परावर्तक (Reflectant) है; PMA/एट्राज़ीन रंध्र बंद करने वाले, हेक्साडेकेनॉल फिल्म बनाने वाले और CCC वृद्धि अवरोधक हैं।",
-        "फॉस्फोफ्रक्टोकाइनेज़ (PFK-1) ग्लाइकोलिसिस का मुख्य दर-निर्धारक नियामक एंजाइम है।",
-        "जिबरेलिन (GA) एल्यूरोन परत में α-एमाइलेज़ संश्लेषण प्रेरित कर स्टार्च को शर्करा में तोड़ता है, जबकि ABA इसका विरोध करता है।",
-        "धान का पत्ती लपेटक (Cnaphalocrocis medinalis) पत्ती को नलीनुमा मोड़कर क्लोरोफिल खुरचता है, जिससे सफेद कागज़ी धारियाँ बन जाती हैं।"
+        "काली पॉलीथीन (100 माइक्रोन)",
+        "पारदर्शी पॉलीथीन (25–50 माइक्रोन)",
+        "सफेद अपारदर्शी PVC (150 माइक्रोन)",
+        "जूट मैट (200 माइक्रोन)"
       ],
       "a": 1,
-      "ee": "Phosphofructokinase: Phosphofructokinase (PFK-1) is the primary allosteric pacemaker enzyme of glycolysis, inhibited by high ATP/citrate and activated by AMP/ADP.",
-      "eh": "फॉस्फोफ्रक्टोकाइनेज़ (PFK): फॉस्फोफ्रक्टोकाइनेज़ (PFK-1) ग्लाइकोलिसिस का मुख्य दर-निर्धारक नियामक एंजाइम है।"
+      "ee": "Thin transparent (clear) LDPE film (25–50 µm) transmits maximum short-wave solar radiation and traps long-wave heat via the greenhouse effect, raising topsoil temperature by 8–12 °C.",
+      "eh": "पतली पारदर्शी पॉलीथीन (25–50 माइक्रोन) अधिकतम सौर विकिरण अंदर जाने देती है और ऊष्मा रोककर मिट्टी का तापमान 8–12 °C बढ़ा देती है।"
     },
     {
       "s": "A",
@@ -324,24 +324,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N53_N54",
-      "qe": "Which of the following statements accurately describes 'Point of inflection' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'नति-परिवर्तन बिंदु' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Cyperus rotundus (purple nutsedge), ranked among the world's worst weeds, belongs to which botanical family?",
+      "qh": "विश्व के सबसे हानिकारक खरपतवारों में शामिल मोथा (Cyperus rotundus) किस वानस्पतिक कुल (Family) से संबंधित है?",
       "oe": [
-        "CCC (Cycocel) is an anti-gibberellin retardant that shortens and thickens lower culm internodes, enhancing mechanical straw strength against",
-        "At the Point of Inflection (inside Stage I), TPP changes curvature from concave upward to concave downward and MPP attains its maximum.",
-        "Breeder seed is monitored by a joint inspection team (breeder, NSC, SSCA) rather than certified by SSCA, carrying a golden yellow tag signed",
-        "Dehydrogenase enzymes in respiring viable cells reduce colorless 2,3,5-triphenyl tetrazolium chloride (TTC) into red, water-insoluble triphe"
+        "Poaceae",
+        "Asteraceae",
+        "Cyperaceae",
+        "Amaranthaceae"
       ],
       "oh": [
-        "साइकोसेल (CCC) एंटी-जिबरेलिन के रूप में तने की निचली पोरियों को छोटा व मजबूत बनाता है जिससे फसल गिरने से बचती है।",
-        "नति-परिवर्तन बिंदु (अवस्था I के भीतर) पर MPP अधिकतम होता है और TPP की ढाल बढ़ती दर से घटती दर में बदलती है।",
-        "प्रजनक बीज (Breeder seed) का प्रमाणीकरण SSCA नहीं करता, बल्कि प्रजनक की सीधी निगरानी में उत्पादित कर सुनहरा पीला टैग लगाया जाता है।",
-        "जीवित कोशिकाओं के डिहाइड्रोजनेज़ एंजाइम रंगहीन TTC को अघुलनशील लाल ट्राइफेनिल फॉर्माज़ैन में अपचयित करते हैं।"
+        "पोएसी",
+        "एस्टेरेसी",
+        "साइपेरेसी",
+        "अमरैंथेसी"
       ],
-      "a": 1,
-      "ee": "Point of inflection: At the Point of Inflection (inside Stage I), TPP changes curvature from concave upward to concave downward and MPP attains its maximum.",
-      "eh": "नति-परिवर्तन बिंदु: नति-परिवर्तन बिंदु (अवस्था I के भीतर) पर MPP अधिकतम होता है और TPP की ढाल बढ़ती दर से घटती दर में बदलती है।"
+      "a": 2,
+      "ee": "Cyperus rotundus is a perennial sedge (solid triangular stem) of family Cyperaceae; grasses belong to Poaceae (hollow cylindrical stem).",
+      "eh": "मोथा (Cyperus rotundus) साइपेरेसी कुल का बहुवर्षीय सेज है जिसका तना ठोस व त्रिभुजाकार होता है।"
     },
     {
       "s": "A",
@@ -366,24 +366,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N11_N12",
-      "qe": "Which of the following statements accurately describes 'Black heart of potato' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'आलू का ब्लैक हार्ट' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Which herbicide is widely used in maize as a pre-emergence spray (0.5–1.0 kg a.i./ha) because maize rapidly detoxifies it via glutathione conjugation and benzoxazinones?",
+      "qh": "मक्का में किस अंकुरण-पूर्व शाकनाशी का व्यापक उपयोग होता है क्योंकि मक्का के पौधे इसे ग्लूटाथियोन संयुग्मन द्वारा तेजी से निष्क्रिय (Detoxify) कर देते हैं?",
       "oe": [
-        "Fluted roller metering adjusts seed rate by changing exposed flute length; inclined plate planters are preferred for precision single-seed p",
-        "Terrestrial insects are uricotelic: they precipitate insoluble uric acid in the rectum after reabsorbing water and potassium ions.",
-        "PEP carboxylase fixes HCO3- onto PEP to form oxaloacetate (4C) in mesophyll cells without binding O2, virtually eliminating photorespiration",
-        "Black heart occurs due to poor ventilation/sub-oxidation at high storage temperatures (>30°C); Hollow heart results from rapid irregular gro"
+        "Butachlor",
+        "Quizalofop",
+        "Oxyfluorfen",
+        "Atrazine"
       ],
       "oh": [
-        "फ्लूटेड रोलर तंत्र गेहूँ व सोयाबीन की ड्रिलिंग हेतु सर्वाधिक प्रयुक्त है, जबकि इंक्लाइंड प्लेट प्लांटर मक्का/मूंगफली की सटीक बुवाई हेतु है।",
-        "स्थलीय कीट यूरिकोटेलिक होते हैं जो मलाशय में जल पुनः अवशोषित कर अघुलनशील यूरिक अम्ल का उत्सर्जन करते हैं।",
-        "PEP कार्बोक्सिलेज़ पर्णमध्योतक कोशिकाओं में CO2 को ऑक्सैलोएसीटेट में स्थिर करता है और O2 से नहीं जुड़ता, जिससे प्रकाश-श्वसन रुकता है।",
-        "खराब वायुसंचार व >30°C तापमान पर ऑक्सीजन की कमी से आलू में ब्लैक हार्ट होता है; प्रकाश में रखने से हरापन (सोलेनिन) आता है।"
+        "ब्यूटाक्लोर",
+        "क्विज़ालोफॉप",
+        "ऑक्सीफ्लुओरफेन",
+        "एट्राज़ीन"
       ],
       "a": 3,
-      "ee": "Black heart of potato: Black heart occurs due to poor ventilation/sub-oxidation at high storage temperatures (>30°C); Hollow heart results from rapid irregular growth/excess N; Greening produces toxic solanine in light.",
-      "eh": "आलू का ब्लैक हार्ट: खराब वायुसंचार व >30°C तापमान पर ऑक्सीजन की कमी से आलू में ब्लैक हार्ट होता है; प्रकाश में रखने से हरापन (सोलेनिन) आता है।"
+      "ee": "Maize and sorghum possess high levels of benzoxazinone (DIMBOA) and GST enzymes that rapidly metabolize Atrazine into non-toxic hydroxy-atrazine.",
+      "eh": "मक्का में उपस्थित एंजाइम एट्राज़ीन को अविषैले रूप में बदल देते हैं, जिससे यह मक्का के लिए पूर्णतः सुरक्षित चयनात्मक शाकनाशी बनता है।"
     },
     {
       "s": "A",

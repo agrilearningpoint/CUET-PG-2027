@@ -114,24 +114,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N57_N58",
-      "qe": "Which of the following statements accurately describes 'Manganese' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'मैंगनीज' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Which type of anti-transpirant reduces transpirational water loss by reflecting incident solar radiation and lowering leaf temperature (e.g., Kaolin 5%)?",
+      "qh": "कौन सा वाष्पोत्सर्जन-रोधी (Anti-transpirant) आपतित सौर विकिरण को परावर्तित कर पत्ती का तापमान घटाकर जल हानि कम करता है (जैसे काओलिन 5%)?",
       "oe": [
-        "Mn deficiency causes Grey speck of oats, Marsh spot of pea, Speckled yellows of sugarbeet, and Pahala blight of sugarcane.",
-        "Marketable surplus = Total production − On-farm requirements (theoretical residual); Marketed surplus = actual quantity sold. Under distress",
-        "Recurrent parent genome recovery after n backcrosses = [1 − (1/2)^(n+1)] × 100. For BC5 (n=5): 1 − (1/2)^6 = 63/64 = 98.44%.",
-        "CACP recommends MSP for 22 crops (14 Kharif + 6 Rabi + 2 commercial: copra & raw jute) and statutory FRP for Sugarcane (22 + 1 = 23 crops). "
+        "Stomatal closing type",
+        "Reflectant type",
+        "Film-forming type",
+        "Growth retardant type"
       ],
       "oh": [
-        "मैंगनीज (Mn) की कमी से मटर में मार्श स्पॉट, जई में ग्रे स्पेक और गन्ने में पहाला ब्लाइट रोग होता है।",
-        "विपणन योग्य अधिशेष = कुल उत्पादन − खेत की आवश्यकता; विपणित अधिशेष = वास्तव में बेची गई मात्रा। मजबूरी में बिक्री (Distress sale) पर विपणित >",
-        "n प्रतीप संकरण के बाद आवर्ती जनक जीनोम = [1 − (1/2)^(n+1)] × 100; BC5 पर यह 63/64 = 98.44% हो जाता है।",
-        "CACP 22 फसलों (14 खरीफ + 6 रबी + खोपरा व जूट) के लिए MSP तथा गन्ने के लिए वैधानिक FRP (कुल 22+1 = 23 फसलें) की सिफारिश करता है।"
+        "रंध्र बंद करने वाला",
+        "परावर्तक प्रकार (Reflectant)",
+        "फिल्म बनाने वाला",
+        "वृद्धि अवरोधक प्रकार"
       ],
-      "a": 0,
-      "ee": "Manganese: Mn deficiency causes Grey speck of oats, Marsh spot of pea, Speckled yellows of sugarbeet, and Pahala blight of sugarcane.",
-      "eh": "मैंगनीज: मैंगनीज (Mn) की कमी से मटर में मार्श स्पॉट, जई में ग्रे स्पेक और गन्ने में पहाला ब्लाइट रोग होता है।"
+      "a": 1,
+      "ee": "Kaolin (5%) is a reflectant; PMA and Atrazine are stomatal closing; Mobil leaf/hexadecanol are film-forming; Cycocel (CCC) is a growth retardant.",
+      "eh": "काओलिन परावर्तक (Reflectant) है; PMA/एट्राज़ीन रंध्र बंद करने वाले, हेक्साडेकेनॉल फिल्म बनाने वाले और CCC वृद्धि अवरोधक हैं।"
     },
     {
       "s": "A",
@@ -429,24 +429,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N57_N58",
-      "qe": "Which of the following statements accurately describes 'Hypersensitive response' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'अतिसंवेदनशील प्रतिक्रिया' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Under the IW/CPE ratio method, which crop generally requires the HIGHEST IW/CPE ratio (1.20) due to its shallow root system and high moisture sensitivity?",
+      "qh": "IW/CPE अनुपात विधि में उथली जड़ प्रणाली और उच्च नमी संवेदनशीलता के कारण किस फसल को सर्वाधिक IW/CPE अनुपात (1.20) की आवश्यकता होती है?",
       "oe": [
-        "Vertical suction (downward bend of share point, 3-5 mm) controls ploughing depth/penetration, while horizontal suction controls width of cut",
-        "Hypersensitive Response (HR) is rapid localized programmed cell death triggered by R–Avr recognition (Effector-Triggered Immunity), starving",
-        "Symplast connects continuous living protoplasts via plasmodesmata; Apoplast moves through non-living cell walls and intercellular spaces.",
-        "Espalier and Tatura/V-trellis create narrow 2D fruiting walls that maximize light exposure, fruit color, and ease of mechanical harvesting i"
+        "Safflower",
+        "Chickpea",
+        "Rice",
+        "Sorghum"
       ],
       "oh": [
-        "ऊर्ध्वाधर चूषण (3-5 मिमी) हल की गहराई में धँसाव नियंत्रित करता है, जबकि क्षैतिज चूषण कटाई की चौड़ाई नियंत्रित करता है।",
-        "अतिसंवेदनशील प्रतिक्रिया (HR) R–Avr पहचान से प्रेरित स्थानीयकृत कोशिका मृत्यु है, जो बायोट्रोफ रोगजनकों को पोषण से वंचित कर संक्रमण रोकती है",
-        "सिम्प्लास्ट पथ में जीवित कोशिकाद्रव्य प्लाज्मोडेस्मेटा (जीवद्रव्य तंतुओं) के माध्यम से आपस में जुड़े रहते हैं।",
-        "एस्पालियर प्रणाली संकरी द्विमीय फलदायी दीवार बनाती है, जिससे सघन बागों में सूर्यप्रकाश, फल का रंग व तुड़ाई सुगम होती है।"
+        "कुसुम",
+        "चना",
+        "धान",
+        "ज्वार"
       ],
-      "a": 1,
-      "ee": "Hypersensitive response: Hypersensitive Response (HR) is rapid localized programmed cell death triggered by R–Avr recognition (Effector-Triggered Immunity), starving biotrophic pathogens at the infection site.",
-      "eh": "अतिसंवेदनशील प्रतिक्रिया: अतिसंवेदनशील प्रतिक्रिया (HR) R–Avr पहचान से प्रेरित स्थानीयकृत कोशिका मृत्यु है, जो बायोट्रोफ रोगजनकों को पोषण से वंचित कर संक्रमण रोकती है।"
+      "a": 2,
+      "ee": "Rice requires the highest IW/CPE ratio (1.20), wheat/maize ~0.8–0.9, chickpea ~0.4–0.6, and safflower the lowest (~0.4).",
+      "eh": "धान को सर्वाधिक IW/CPE अनुपात (1.20) चाहिए, गेहूँ को ~0.9 और कुसुम को सबसे कम (~0.4) की आवश्यकता होती है।"
     },
     {
       "s": "A",

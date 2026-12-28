@@ -30,24 +30,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N37_N38",
-      "qe": "Which of the following statements accurately describes 'Present in the relatively lowest supply' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'सापेक्ष रूप से न्यूनतम मात्रा में उपलब्ध हो' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "In honeybee (Apis spp.) worker hindlegs, the specialized pollen basket (corbicula) is formed by a smooth concavity fringed with stiff hairs on the outer surface of the:",
+      "qh": "श्रमिक मधुमक्खी के पश्च-पाद में विशिष्ट पराग टोकरी (कॉर्बिकुला) किस खंड की बाहरी सतह पर कड़े रोमों से घिरे गड्ढे के रूप में बनती है?",
       "oe": [
-        "Victorin (HV-toxin) is a classic host-specific toxin affecting only oat cultivars with the Vb/Pc-2 gene; T-toxin (Bipolaris maydis) affected",
-        "Young stressed sorghum accumulates dhurrin (a cyanogenic glycoside), which hydrolyzes to toxic HCN (prussic acid) in the rumen; safe harvest",
-        "Justus von Liebig's barrel analogy shows that even if all other nutrients are abundant, yield cannot rise above the level permitted by the s",
-        "Campbell–Stokes sunshine recorder measures bright sunshine hours; Assmann psychrometer measures RH; Class-A pan measures open-water evaporat"
+        "Femur",
+        "Basitarsus",
+        "Tibia",
+        "Trochanter"
       ],
       "oh": [
-        "विक्टोरिन एक पोषी-विशिष्ट विष है जो केवल Vb/Pc-2 जीन वाली जई को प्रभावित करता है; टी-टॉक्सिन ने टी-साइटोप्लाज्म मक्का को प्रभावित किया था।",
-        "कच्ची व सूखाग्रस्त ज्वार में धुरिन नामक सायनोजेनिक ग्लाइकोसाइड होता है जो पशुओं में HCN विषाक्तता उत्पन्न करता है।",
-        "लिबिग के नियम के अनुसार अन्य सभी पोषक तत्व प्रचुर होने पर भी उपज उसी तत्व द्वारा सीमित होती है जो आवश्यकता के सापेक्ष न्यूनतम हो।",
-        "कैंपबेल–स्टोक्स रिकॉर्डर तेज धूप के घंटे, साइक्रोमीटर आर्द्रता, क्लास-A पैन वाष्पीकरण और कप एनीमोमीटर पवन गति मापता है।"
+        "फीमर",
+        "बेसीटार्सस",
+        "टिबिया",
+        "ट्रोकैंटर"
       ],
       "a": 2,
-      "ee": "Present in the relatively lowest supply: Justus von Liebig's barrel analogy shows that even if all other nutrients are abundant, yield cannot rise above the level permitted by the single most limiting nutrient.",
-      "eh": "सापेक्ष रूप से न्यूनतम मात्रा में उपलब्ध हो: लिबिग के नियम के अनुसार अन्य सभी पोषक तत्व प्रचुर होने पर भी उपज उसी तत्व द्वारा सीमित होती है जो आवश्यकता के सापेक्ष न्यूनतम हो।"
+      "ee": "The corbicula (pollen basket) is located on the outer hind tibia of worker honeybees, while the pollen comb is on the inner basitarsus.",
+      "eh": "मधुमक्खी में पराग टोकरी (कॉर्बिकुला) पश्च टिबिया पर और पराग कंघी (पोलेन कॉम्ब) बेसीटार्सस पर स्थित होती है।"
     },
     {
       "s": "A",
@@ -135,24 +135,24 @@
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Imidacloprid' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'इमिडाक्लोप्रिड' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Subject_Test",
+      "qe": "In a dataset of 5 wheat plot yields (40, 44, 46, 50, 70 q/ha), what are the exact values of the Arithmetic Mean and the Median respectively?",
+      "qh": "गेहूँ के 5 भूखंडों की उपज (40, 44, 46, 50, 70 क्विंटल/हे) के डेटासेट में समांतर माध्य और माध्यिका के सटीक मान क्रमशः क्या हैं?",
       "oe": [
-        "Antheraea assamensis (feeding on Som and Soalu trees) yields golden Muga silk; Bombyx mori yields mulberry silk, Samia ricini yields Eri sil",
-        "Clear polyethylene creates a greenhouse effect by transmitting shortwave solar radiation directly to the soil surface while trapping outgoin",
-        "Imidacloprid and Thiamethoxam are neonicotinoids (nAChR agonists); Chlorpyrifos/Malathion are organophosphates (AChE inhibitors); Cypermethr",
-        "Hydro-cooling leaves free surface moisture that encourages fungal decay (Botrytis in grapes, neck rot in onions) and berry splitting; forced"
+        "Mean 50, Median 46",
+        "Mean 46, Median 50",
+        "Mean 48, Median 46",
+        "Mean 50, Median 48"
       ],
       "oh": [
-        "एंथेरिया असामेंसिस असम का सुनहरा मूगा रेशम देती है; बॉम्बिक्स मोरी शहतूत, सामिया रिसिनी एरी और ए. माइलिटा टसर रेशम देती है।",
-        "पारदर्शी पॉलीथीन लघुतरंग सौर विकिरण को सीधे मृदा तक पहुँचने देती है और बाहर निकलने वाली दीर्घतरंग ऊष्मा को रोककर तापमान 50–55°C तक बढ़ाती है",
-        "इमिडाक्लोप्रिड (व थियामेथोक्सम) नियोनिकोटिनॉइड हैं; क्लोरपाइरीफॉस ऑर्गेनोफॉस्फेट और साइपरमेथ्रिन पाइरेथ्रॉइड है।",
-        "हाइड्रो-कूलिंग से सतह पर नमी रह जाती है जो अंगूर में फफूँद/फटना व प्याज में सड़न बढ़ाती है; अंगूर हेतु फोर्स्ड-एयर कूलिंग प्रयुक्त होती है।"
+        "माध्य 50, माध्यिका 46",
+        "माध्य 46, माध्यिका 50",
+        "माध्य 48, माध्यिका 46",
+        "माध्य 50, माध्यिका 48"
       ],
-      "a": 2,
-      "ee": "Imidacloprid: Imidacloprid and Thiamethoxam are neonicotinoids (nAChR agonists); Chlorpyrifos/Malathion are organophosphates (AChE inhibitors); Cypermethrin is a synthetic pyrethroid (Na+ channel).",
-      "eh": "इमिडाक्लोप्रिड: इमिडाक्लोप्रिड (व थियामेथोक्सम) नियोनिकोटिनॉइड हैं; क्लोरपाइरीफॉस ऑर्गेनोफॉस्फेट और साइपरमेथ्रिन पाइरेथ्रॉइड है।"
+      "a": 0,
+      "ee": "Sum = 40 + 44 + 46 + 50 + 70 = 250; Mean = 250 / 5 = 50. Sorted middle (3rd) observation = Median = 46 (Mean > Median indicates positive/right skewness).",
+      "eh": "योग = 250, माध्य = 250/5 = 50; आरोही क्रम में मध्य (तीसरा) मान माध्यिका = 46।"
     },
     {
       "s": "A",
@@ -240,45 +240,45 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N37_N38",
-      "qe": "Which of the following statements accurately describes 'Boron' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'बोरॉन' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Combined_N05_N06",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Sub-surface tile drainage, Sub-surface tile/pipe drainage lowers the perched water table below the root zone without wasting cultivable surface area or .\nStatement II: Regarding Exposes resting pupae to sun and birds, Deep ploughing turns up soil-hibernating pupae (Helicoverpa, Spodoptera, red hairy caterpillar) and white grub stages, exposi.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: भूमिगत टाइल जल निकास के संदर्भ में, भूमिगत टाइल जल निकास कृषि योग्य सतह बर्बाद किए बिना और मशीनों में बाधा डाले बिना जल स्तर को नीचे लाता है।।\nकथन II: सुषुप्त प्यूपा को धूप व पक्षियों के सामने लाती है के संदर्भ में, गहरी जुताई से मिट्टी में छिपे प्यूपा व लट ऊपर आ जाते हैं और तेज धूप तथा कीटभक्षी पक्षियों द्वारा नष्ट हो जाते हैं।।",
       "oe": [
-        "The wax-pellet thermostat valve blocks coolant circulation to the radiator until engine block coolant reaches ~80°C, preventing cold-wear an",
-        "Mechanical shelling cracks groundnut testae allowing Aspergillus niger entry; careful shelling plus seed dressing with Thiram/Carbendazim or",
-        "Boron (absorbed as uncharged boric acid H3BO3) governs pollen fertility, sugar transport, and cell wall rhamnogalacturonan-II cross-linking;",
-        "Safflower (Carthamus tinctorius) oil has ~78% linoleic acid (highest PUFA among edible oils), followed by sunflower (~68%)."
+        "Statement I is correct, Statement II is incorrect",
+        "Statement I is incorrect, Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Both Statement I and Statement II are correct"
       ],
       "oh": [
-        "थर्मोस्टेट वाल्व इंजन के ~80°C तापमान तक पहुँचने तक कूलेंट को रेडिएटर में जाने से रोकता है ताकि इंजन शीघ्र इष्टतम ताप पर आए।",
-        "यांत्रिक छिलाई से टूटे बीजावरण से एस्परजिलस नाइजर प्रवेश करता है; सावधानीपूर्वक छिलाई और थायरम/कार्बेंडाजिम या ट्राइकोडर्मा बीजोपचार इसका प्",
-        "बोरॉन (H3BO3 रूप में अवशोषित) पराग नलिका विकास, शर्करा स्थानांतरण व कोशिका भित्ति मजबूती हेतु अनिवार्य है।",
-        "कुसुम (Safflower) के तेल में सर्वाधिक ~78% लिनोलिक अम्ल (PUFA) होता है, जो हृदय रोगियों के लिए लाभकारी है।"
+        "कथन I सही है, कथन II गलत है",
+        "कथन I गलत है, कथन II सही है",
+        "कथन I और कथन II दोनों गलत हैं",
+        "कथन I और कथन II दोनों सही हैं"
       ],
-      "a": 2,
-      "ee": "Boron: Boron (absorbed as uncharged boric acid H3BO3) governs pollen fertility, sugar transport, and cell wall rhamnogalacturonan-II cross-linking; deficiency causes hollow stem, browning, and fruit cracking.",
-      "eh": "बोरॉन: बोरॉन (H3BO3 रूप में अवशोषित) पराग नलिका विकास, शर्करा स्थानांतरण व कोशिका भित्ति मजबूती हेतु अनिवार्य है।"
+      "a": 3,
+      "ee": "Both statements are verified: Sub-surface tile drainage & Exposes resting pupae to sun and birds.",
+      "eh": "दोनों कथन सत्य हैं: भूमिगत टाइल जल निकास और सुषुप्त प्यूपा को धूप व पक्षियों के सामने लाती है।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N41_N42",
-      "qe": "Which of the following statements accurately describes 'Insoluble calcium precipitates clog drip emitters' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'अघुलनशील कैल्शियम अवक्षेप ड्रिप एमिटर जाम करते हैं' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Combined_N01_N02",
+      "qe": "What is the primary physical effect of parboiling (soaking, steaming, and drying) on rice grains before milling?",
+      "qh": "धान की कुटाई से पहले पारबॉयलिंग (भिगोने, भाप देने व सुखाने) का दानों पर प्रमुख भौतिक प्रभाव क्या होता है?",
       "oe": [
-        "Ca²⁺ reacts with SO₄²⁻ (forming gypsum, CaSO₄) and PO₄³⁻ (forming calcium phosphate), precipitating out and clogging drippers; hence separat",
-        "Echinochloa crus-galli (barnyard grass) mimics rice seedlings; Phalaris minor and Avena fatua are mimicry weeds of wheat.",
-        "In flooded soil, NO3− placed in the anaerobic reduced zone is rapidly lost as N2/N2O gas via denitrification and leaches easily; NH4+ stays",
-        "Sulphur Coated Urea (SCU, developed by TVA; India launched 'Urea Gold' 37% N + 17% S) slows urea dissolution while correcting widespread sul"
+        "Dissolves outer bran layer completely",
+        "Gelatinizes starch and seals fissures",
+        "Increases chalkiness of the endosperm",
+        "Removes vitamin B1 from the kernel"
       ],
       "oh": [
-        "Ca²⁺ सल्फेट व फॉस्फेट से अभिक्रिया कर अघुलनशील जिप्सम/कैल्शियम फॉस्फेट अवक्षेप बनाता है जो ड्रिपर जाम कर देता है, अतः अलग टैंक A व B रखे जात",
-        "सावां घास (Echinochloa crus-galli) धान का नकलची खरपतवार है, जबकि गेहूँसा और जंगली जई गेहूँ के नकलची खरपतवार हैं।",
-        "जलमग्न अपचयित परत में नाइट्रेट विनाइट्रीकरण (N2/N2O गैस) व निक्षालन से नष्ट हो जाता है, जबकि NH4+ मृदा कणों पर स्थिर रहता है।",
-        "सल्फर लेपित यूरिया (भारत में 'यूरिया गोल्ड' 37% N + 17% S) नाइट्रोजन धीरे मुक्त करता है और सल्फर की कमी भी दूर करता है।"
+        "बाहरी चोकर परत का पूर्णतः घुल जाना",
+        "स्टार्च का जिलेटिनीकरण व दरारें सील होना",
+        "भ्रूणपोष में खड़ियापन बढ़ जाना",
+        "दाने से विटामिन B1 का निकल जाना"
       ],
-      "a": 0,
-      "ee": "Insoluble calcium precipitates clog drip emitters: Ca²⁺ reacts with SO₄²⁻ (forming gypsum, CaSO₄) and PO₄³⁻ (forming calcium phosphate), precipitating out and clogging drippers; hence separate Tank A (Ca) and Tank B (P/S) are mandatory.",
-      "eh": "अघुलनशील कैल्शियम अवक्षेप ड्रिप एमिटर जाम करते हैं: Ca²⁺ सल्फेट व फॉस्फेट से अभिक्रिया कर अघुलनशील जिप्सम/कैल्शियम फॉस्फेट अवक्षेप बनाता है जो ड्रिपर जाम कर देता है, अतः अलग टैंक A व B रखे जाते हैं।"
+      "a": 1,
+      "ee": "Parboiling gelatinizes starch granules, seals internal grain fissures to boost head rice recovery, and drives water-soluble B-vitamins inward into the endosperm.",
+      "eh": "पारबॉयलिंग से स्टार्च का जिलेटिनीकरण होकर आंतरिक दरारें सील हो जाती हैं (हेड राइस रिकवरी बढ़ती है) और जल-विलेय B-विटामिन भ्रूणपोष में चले जाते हैं।"
     },
     {
       "s": "A",

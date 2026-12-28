@@ -9,24 +9,24 @@
   "questions": [
     {
       "s": "A",
-      "source_type": "Combined_N59_N60",
-      "qe": "Which of the following statements accurately describes 'Azolla pinnata' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'एज़ोला पिन्नेटा' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Water Use Efficiency (WUE) of a crop expressed as Crop Water Use Efficiency (CWUE) is mathematically defined as:",
+      "qh": "किसी फसल की 'फसल जल उपयोग दक्षता' (Crop Water Use Efficiency, CWUE) को गणितीय रूप से कैसे परिभाषित किया जाता है?",
       "oe": [
-        "Rangpur lime (Citrus limonia) is vigorous, drought-hardy, and tolerant to tristeza virus and Phytophthora, making it the premier rootstock f",
-        "Azolla pinnata is a free-floating aquatic fern symbiotically housing Anabaena azollae, fixing 30-50 kg N/ha per rice crop while suppressing ",
-        "Genetic Advance as % of Mean (GAM) combined with high heritability (Johnson et al., 1955) is the most reliable indicator of additive gene ac",
-        "PEG (Polyethylene glycol, MW 1500–6000) combined with high Ca2+ and high pH (9–10) induces agglutination and fusion of enzymatically isolate"
+        "Total Biomass / Rainfall Received (B / R)",
+        "Economic Yield / Total Water Applied (Y / WR)",
+        "Evapotranspiration / Economic Yield (ET / Y)",
+        "Economic Yield / Evapotranspiration (Y / ET)"
       ],
       "oh": [
-        "रंगपुर लाइम ट्रिस्टेज़ा विषाणु, फाइटोफ्थोरा और सूखे के प्रति सहिष्णु होने के कारण संतरा व माल्टा का सर्वश्रेष्ठ मूलवृंत है।",
-        "एज़ोला पिन्नेटा एक जलीय फर्न है जो एनाबीना एज़ोली के सहजीवन से धान के खेत में 30-50 किग्रा N/हेक्टेयर स्थिर करता है।",
-        "उच्च वंशागतित्व के साथ उच्च आनुवंशिक उन्नति (% माध्य) योगात्मक जीन क्रिया और प्रभावी चयन का सर्वोत्तम सूचक है।",
-        "पॉलीइथाइलीन ग्लाइकॉल (PEG) उच्च Ca2+ के साथ प्रोटोप्लास्ट संलयन (कायिक संकरण) हेतु सर्वाधिक प्रयुक्त रसायन है।"
+        "कुल जैवभार / प्राप्त वर्षा (B / R)",
+        "आर्थिक उपज / कुल प्रयुक्त जल (Y / WR)",
+        "वाष्पोत्सर्जन / आर्थिक उपज (ET / Y)",
+        "आर्थिक उपज / वाष्पोत्सर्जन (Y / ET)"
       ],
-      "a": 1,
-      "ee": "Azolla pinnata: Azolla pinnata is a free-floating aquatic fern symbiotically housing Anabaena azollae, fixing 30-50 kg N/ha per rice crop while suppressing aquatic weeds.",
-      "eh": "एज़ोला पिन्नेटा: एज़ोला पिन्नेटा एक जलीय फर्न है जो एनाबीना एज़ोली के सहजीवन से धान के खेत में 30-50 किग्रा N/हेक्टेयर स्थिर करता है।"
+      "a": 3,
+      "ee": "Crop WUE = Y / ET (kg/ha-mm), whereas Field WUE = Y / WR (where WR = ET + deep percolation + seepage losses).",
+      "eh": "फसल WUE = Y / ET होती है, जबकि क्षेत्र (Field) WUE = Y / WR (कुल प्रयुक्त जल) होती है।"
     },
     {
       "s": "A",
@@ -51,24 +51,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N23_N24",
-      "qe": "Which of the following statements accurately describes 'Fusarium fujikuroi' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'फ्यूजेरियम फुजीकुरोई' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Which crop exhibits the HIGHEST total water requirement (mm) among major Indian field crops, while which has the highest Water Use Efficiency (kg/ha-mm)?",
+      "qh": "भारत की प्रमुख फसलों में किसकी कुल जल माँग (mm) सर्वाधिक है और किसकी जल उपयोग दक्षता (WUE) सर्वाधिक होती है?",
       "oe": [
-        "Sorghum (Jowar) is universally called the 'Camel Crop' of dryland agriculture because of its motor cells (bulliform cells) that roll leaves",
-        "Fusarium fujikuroi (syn. Gibberella fujikuroi / F. moniliforme) secretes gibberellic acid causing abnormal internodal elongation, pale lanky",
-        "Chaubattia paste (developed by V.B. Singh at Chaubattia, Almora) mixes 800 g copper carbonate + 800 g red lead + 1 L raw linseed oil or lano",
-        "Sporophytic Self-Incompatibility (SSI, Hughes & Babcock 1950) occurs in Brassicaceae/Asteraceae with stigma-surface rejection; Gametophytic"
+        "Sugarcane; Finger millet",
+        "Rice; Finger millet",
+        "Sugarcane; Rice",
+        "Banana; Wheat"
       ],
       "oh": [
-        "ज्वार (Sorghum) को सूखा सहने की अद्भुत क्षमता के कारण शुष्क कृषि की 'ऊँट फसल' (Camel Crop) कहा जाता है।",
-        "फ्यूजेरियम फुजीकुरोई (जिबरेला फुजीकुरोई) जिबरेलिक अम्ल स्रावित कर पौधों को असामान्य लंबा व पीला बना देता है।",
-        "चौबटिया पेस्ट (अल्मोड़ा में विकसित) में कॉपर कार्बोनेट, लाल सिंदूर और लैनोलिन या कच्चे अलसी के तेल का मिश्रण होता है।",
-        "बीजाणुद्भिद स्व-अनिषेच्यता (SSI) सरसों/पत्तागोभी (ब्रैसीकेसी) में और युग्मकोद्भिद (GSI) सोलानेसी/पोएसी में पाई जाती है।"
+        "गन्ना; रागी (Finger millet)",
+        "धान; रागी (Finger millet)",
+        "गन्ना; धान",
+        "केला; गेहूँ"
       ],
-      "a": 1,
-      "ee": "Fusarium fujikuroi: Fusarium fujikuroi (syn. Gibberella fujikuroi / F. moniliforme) secretes gibberellic acid causing abnormal internodal elongation, pale lanky seedlings, and adventitious roots at nodes.",
-      "eh": "फ्यूजेरियम फुजीकुरोई: फ्यूजेरियम फुजीकुरोई (जिबरेला फुजीकुरोई) जिबरेलिक अम्ल स्रावित कर पौधों को असामान्य लंबा व पीला बना देता है।"
+      "a": 0,
+      "ee": "Sugarcane has the highest total water requirement (1500–2500 mm), while Finger millet (Ragi, ~13.4 kg/ha-mm) has the highest WUE and Rice (~3.7) the lowest.",
+      "eh": "गन्ने की कुल जल माँग सर्वाधिक (1500–2500 मिमी) है, जबकि रागी (Finger millet) की जल उपयोग दक्षता सर्वाधिक (~13.4) होती है।"
     },
     {
       "s": "A",

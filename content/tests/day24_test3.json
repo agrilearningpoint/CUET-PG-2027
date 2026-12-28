@@ -9,24 +9,24 @@
   "questions": [
     {
       "s": "A",
-      "source_type": "Combined_N47_N48",
-      "qe": "Which of the following statements accurately describes 'Silt loam' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'गाद दोमट (Silt loam)' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Which parasitic weed is strictly classified as a TOTAL ROOT PARASITE (holoparasite) predominantly infesting Solanaceous crops and tobacco?",
+      "qh": "कौन सा परजीवी खरपतवार सख्ती से 'पूर्ण जड़ परजीवी' (Total Root Parasite) की श्रेणी में आता है जो मुख्यतः सोलेनेसी फसलों और तंबाकू को प्रभावित करता है?",
       "oe": [
-        "Assuming SOM contains ~58% organic carbon, Van Bemmelen factor = 100 / 58 = 1.724 (SOM% = SOC% × 1.724).",
-        "Variable Rate Technology (VRT) links GPS/GIS prescription maps with smart applicators to vary input doses according to spatial soil/crop var",
-        "Although heavy clay holds the highest total water at FC, a large share remains tightly bound below PWP; silt loam / loam provides the widest",
-        "Pebrine (Nosema bombycis, protozoan/microsporidian) is transovarially transmitted and prevented by Pasteur's mother-moth examination; Grasse"
+        "Orobanche cernua",
+        "Cuscuta reflexa",
+        "Striga asiatica",
+        "Loranthus longiflorus"
       ],
       "oh": [
-        "जैविक पदार्थ में लगभग 58% कार्बन मानकर वैन बेमेलेन गुणांक 100/58 = 1.724 होता है (SOM% = SOC% × 1.724)।",
-        "वेरिएबल रेट टेक्नोलॉजी (VRT) GPS/GIS मैप के अनुसार खेत की स्थानिक विविधता के अनुरूप सटीक मात्रा में इनपुट देती है।",
-        "भारी मृत्तिका में कुल जल अधिक होता है पर उसका बड़ा भाग म्लानि बिंदु के नीचे अनुपलब्ध रहता है; गाद दोमट में FC और PWP का अंतर सर्वाधिक होता ह",
-        "पेब्रिन (नोसेमा बॉम्बिसिस) अंडे द्वारा संचरित होता है और मादा-शलभ परीक्षण से रोका जाता है; ग्रैसेरी विषाणु जनित है।"
+        "ओरोबैंकी (Orobanche cernua)",
+        "अमरबेल (Cuscuta reflexa)",
+        "स्ट्राइगा (Striga asiatica)",
+        "लोरैंथस (Loranthus longiflorus)"
       ],
-      "a": 2,
-      "ee": "Silt loam: Although heavy clay holds the highest total water at FC, a large share remains tightly bound below PWP; silt loam / loam provides the widest gap between FC and PWP.",
-      "eh": "गाद दोमट (Silt loam): भारी मृत्तिका में कुल जल अधिक होता है पर उसका बड़ा भाग म्लानि बिंदु के नीचे अनुपलब्ध रहता है; गाद दोमट में FC और PWP का अंतर सर्वाधिक होता है।"
+      "a": 0,
+      "ee": "CL-OS mnemonic: Cuscuta = Total Stem, Loranthus = Partial Stem, Orobanche = Total Root (tobacco/mustard/solanaceous), Striga = Partial Root (sorghum/maize/sugarcane).",
+      "eh": "CL-OS नियम: अमरबेल (पूर्ण तना), लोरैंथस (आंशिक तना), ओरोबैंकी (पूर्ण जड़ - तंबाकू/सरसों), स्ट्राइगा (आंशिक जड़ - ज्वार/गन्ना)।"
     },
     {
       "s": "A",
@@ -114,24 +114,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N47_N48",
-      "qe": "Which of the following statements accurately describes 'Nicotinic acetylcholine receptor' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'निकोटिनिक एसिटाइलकोलीन रिसेप्टर' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "The classic bio-control agent Zygogramma bicolorata (Mexican beetle), introduced in India in 1983, is host-specific against which invasive weed?",
+      "qh": "भारत में 1983 में लाया गया जैविक नियंत्रण कीट 'ज़ाइगोग्रामा बाइकोलोराटा' (मेक्सिकन बीटल) किस आक्रामक खरपतवार के विरुद्ध विशिष्ट रूप से प्रभावी है?",
       "oe": [
-        "Puddling destroys soil aggregates and forms a compacted plough pan, causing poor aeration, waterlogging after winter rain, and restricted wh",
-        "Clamp connections maintain the dikaryotic (n + n) phase in Basidiomycetes; Crozier (hook) formation serves an analogous role during ascus de",
-        "Crown Root Initiation (CRI, 21 DAS) is the most critical moisture-sensitive stage of wheat; drought at CRI prevents crown root establishment",
-        "Neonicotinoids act as agonists on postsynaptic nicotinic acetylcholine receptors (nAChRs), mimicking acetylcholine and causing continuous ne"
+        "Lantana camara",
+        "Parthenium hysterophorus",
+        "Eichhornia crassipes",
+        "Opuntia dillenii"
       ],
       "oh": [
-        "पड्लिंग से बनी सख्त उप-सतह परत गेहूँ की जड़ों का फैलाव रोकती है और शीतकालीन वर्षा के बाद जलभराव पैदा करती है।",
-        "बेसिडियोमाइसीट्स में क्लैम्प कनेक्शन द्विकेंद्रकी अवस्था बनाए रखता है, जबकि एस्कोमाइसीट्स में एस्कस निर्माण के दौरान क्रोज़ियर हुक बनता है।",
-        "ताज जड़ अवस्था (CRI, बुवाई के 21 दिन बाद) गेहूँ की सर्वाधिक जल-संवेदनशील क्रांतिक अवस्था है।",
-        "नियोनिकोटिनॉइड निकोटिनिक एसिटाइलकोलीन रिसेप्टर (nAChR) के एगोनिस्ट हैं और मधुमक्खियों के लिए उच्च जोखिम पैदा करते हैं।"
+        "लैंटाना कैमरा",
+        "पार्थेनियम हिस्टेरोफोरस",
+        "आइकॉर्निया क्रेसिपेस",
+        "ओपंशिया डिलेनी"
       ],
-      "a": 3,
-      "ee": "Nicotinic acetylcholine receptor: Neonicotinoids act as agonists on postsynaptic nicotinic acetylcholine receptors (nAChRs), mimicking acetylcholine and causing continuous nerve firing; they pose high risks to honeybees.",
-      "eh": "निकोटिनिक एसिटाइलकोलीन रिसेप्टर: नियोनिकोटिनॉइड निकोटिनिक एसिटाइलकोलीन रिसेप्टर (nAChR) के एगोनिस्ट हैं और मधुमक्खियों के लिए उच्च जोखिम पैदा करते हैं।"
+      "a": 1,
+      "ee": "Zygogramma bicolorata defoliates Parthenium (carrot grass); Neochetina spp. targets Eichhornia; Crocidosema/Teleonemia targets Lantana; Dactylopius targets Opuntia.",
+      "eh": "ज़ाइगोग्रामा बाइकोलोराटा गाजर घास (Parthenium) का जैविक शत्रु है; नियोचेटिना जलकुंभी और डैक्टाइलोपियस नागफनी का नियंत्रण करते हैं।"
     },
     {
       "s": "A",
@@ -156,24 +156,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N19_N20",
-      "qe": "Which of the following statements accurately describes 'Stomata open for CO2 must lose H2O' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'CO2 हेतु खुले रंध्रों से जल हानि अनिवार्य है' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Which of the following is a classic 'Mimicry Weed' of transplanted rice during early vegetative stages due to near-identical leaf morphology?",
+      "qh": "प्रारंभिक वानस्पतिक अवस्था में लगभग समान पत्ती आकारिकी के कारण रोपाई वाले धान का प्रमुख 'नकलची खरपतवार' (Mimicry Weed) कौन सा है?",
       "oe": [
-        "Leaves must keep stomata open to admit atmospheric CO2 for photosynthesis, inevitably losing >98% of absorbed water as vapour while gaining",
-        "IVLP emphasized Technology Assessment and Refinement (TAR) in farmers' own diverse agro-ecosystems with active farmer participation.",
-        "Benzimidazoles (Carbendazim, Benomyl, Thiophanate-methyl) bind to fungal β-tubulin, preventing mitotic spindle formation and cell division.",
-        "Cotton is extremely sensitive to auxin-type 2,4-D drift, developing severe epinasty, cupping, and finger-like (shoe-string/strapping) leaf m"
+        "Phalaris minor",
+        "Avena fatua",
+        "Echinochloa crus-galli",
+        "Cynodon dactylon"
       ],
       "oh": [
-        "प्रकाश-संश्लेषण हेतु CO2 ग्रहण करने के लिए रंध्र खुलना अनिवार्य है, जिससे 98% से अधिक जल वाष्प रूप में उड़ जाता है; साथ ही यह पत्ती को ठंडा",
-        "IVLP का मुख्य उद्देश्य किसानों की सक्रिय भागीदारी से उनके खेत की परिस्थितियों में तकनीक का मूल्यांकन व परिष्करण (TAR) करना था।",
-        "बेंजिमिडाजोल समूह (कार्बेंडाजिम, बेनोमिल) कवक के बीटा-ट्यूबलिन से जुड़कर सूत्री विभाजन (Mitosis) को अवरुद्ध कर देते हैं।",
-        "कपास 2,4-D के प्रति अत्यंत संवेदनशील है; इसके संपर्क से नई पत्तियाँ सिकुड़कर उँगली-नुमा (Strapping) हो जाती हैं।"
+        "फैलारिस माइनर",
+        "एवेना फैटुआ",
+        "इकाइनोक्लोआ क्रस-गैली",
+        "साइनोडॉन डैक्टाइलोन"
       ],
-      "a": 0,
-      "ee": "Stomata open for CO2 must lose H2O: Leaves must keep stomata open to admit atmospheric CO2 for photosynthesis, inevitably losing >98% of absorbed water as vapour while gaining evaporative cooling and mineral ascent.",
-      "eh": "CO2 हेतु खुले रंध्रों से जल हानि अनिवार्य है: प्रकाश-संश्लेषण हेतु CO2 ग्रहण करने के लिए रंध्र खुलना अनिवार्य है, जिससे 98% से अधिक जल वाष्प रूप में उड़ जाता है; साथ ही यह पत्ती को ठंडा रखता है।"
+      "a": 2,
+      "ee": "Echinochloa crus-galli (barnyard grass) mimics rice seedlings; Phalaris minor and Avena fatua are mimicry weeds of wheat.",
+      "eh": "सावां घास (Echinochloa crus-galli) धान का नकलची खरपतवार है, जबकि गेहूँसा और जंगली जई गेहूँ के नकलची खरपतवार हैं।"
     },
     {
       "s": "A",
@@ -198,45 +198,45 @@
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'White and Azur blue' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'सफेद और एज़्योर नीला' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "A weed growing in a cultivated crop field where another crop species was previously grown (e.g., wheat plants emerging in a succeeding chickpea field) is termed:",
+      "qh": "जब किसी बोई गई फसल के खेत में पिछली फसल के पौधे अनचाहे रूप से उग आएँ (जैसे चने के खेत में गेहूँ के पौधे), तो उन्हें क्या कहा जाता है?",
       "oe": [
-        "Veneer grafting (North India) and Softwood/Stone/Epicotyl grafting (Konkan/Maharashtra) are commercial mango methods; Inarching is tradition",
-        "ICAR–IIPR is at Kanpur (UP); IISR (Soybean) is at Indore; DRMR (Mustard) is at Bharatpur; DGR (Groundnut) is at Junagadh.",
-        "Stage I ends and Stage II begins where APP is maximum and APP = MPP (elasticity of production Ep = 1); Stage II ends where TPP is maximum an",
-        "Indian seed tag colors: Breeder seed = Golden yellow; Foundation seed = White; Certified seed = Azur blue; Truthfully labelled seed = Opal g"
+        "Rogue weed",
+        "Obligate weed",
+        "Absolute weed",
+        "Relative weed"
       ],
       "oh": [
-        "उत्तर भारत में आम का व्यावसायिक प्रवर्धन वीनियर ग्राफ्टिंग (तथा कोंकण में स्टोन/सॉफ्टवुड ग्राफ्टिंग) से किया जाता है।",
-        "IIPR कानपुर में, सोयाबीन संस्थान इंदौर में, सरसों निदेशालय भरतपुर में और मूँगफली निदेशालय जूनागढ़ में स्थित है।",
-        "चरण II वहाँ से शुरू होता है जहाँ APP अधिकतम और APP = MPP (Ep = 1) होता है, तथा वहाँ समाप्त होता है जहाँ TPP अधिकतम व MPP = 0 होता है।",
-        "भारतीय बीज टैग रंग: प्रजनक बीज = सुनहरा पीला, आधार बीज = सफेद, प्रमाणित बीज = एज़्योर नीला, और सत्यता लेबल बीज = ओपल हरा।"
+        "रोग खरपतवार",
+        "अविकल्पी खरपतवार",
+        "निरपेक्ष खरपतवार",
+        "सापेक्ष खरपतवार"
       ],
       "a": 3,
-      "ee": "White and Azur blue: Indian seed tag colors: Breeder seed = Golden yellow; Foundation seed = White; Certified seed = Azur blue; Truthfully labelled seed = Opal green.",
-      "eh": "सफेद और एज़्योर नीला: भारतीय बीज टैग रंग: प्रजनक बीज = सुनहरा पीला, आधार बीज = सफेद, प्रमाणित बीज = एज़्योर नीला, और सत्यता लेबल बीज = ओपल हरा।"
+      "ee": "Relative weeds are other crop species growing out of place (e.g., wheat in chickpea); rogues are off-type plants of the SAME crop species.",
+      "eh": "दूसरे फसल के पौधे सापेक्ष खरपतवार (Relative weed) कहलाते हैं, जबकि उसी फसल की अन्य किस्म के पौधे रोग (Rogue) कहलाते हैं।"
     },
     {
       "s": "A",
-      "source_type": "Combined_N47_N48",
-      "qe": "Which of the following statements accurately describes '1904' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '1904' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Which herbicide must strictly be applied as Pre-Plant Incorporation (PPI) due to its high volatility and rapid photodecomposition on the soil surface?",
+      "qh": "उच्च वाष्पशीलता और सूर्य के प्रकाश में तीव्र अपघटन (Photodecomposition) के कारण किस शाकनाशी को सख्ती से बुवाई-पूर्व मृदा मिलावट (PPI) के रूप में देना आवश्यक है?",
       "oe": [
-        "ZECC (S.K. Roy & R.K. Khurdiya, IARI) works on evaporative cooling, lowering inside temperature by 10–15°C below ambient while maintaining 9",
-        "Crown Root Initiation (CRI, 21 DAS) is the most critical moisture-sensitive stage of wheat; drought at CRI prevents crown root establishment",
-        "The Cooperative Credit Societies Act, 1904 (based on Edward Law Committee) launched India's formal cooperative movement; the 1912 Act later ",
-        "ABA (initially isolated as Dormin and Abscisin II) enforces seed/bud dormancy and works alongside ethylene during stress-induced organ absci"
+        "Fluchloralin",
+        "Pendimethalin",
+        "Atrazine",
+        "Sulfosulfuron"
       ],
       "oh": [
-        "ZECC (एस.के. रॉय एवं खुर्दिया, IARI) वाष्पीकरण शीतलन पर आधारित है, जो बिजली के बिना ताप 10–15°C कम और आर्द्रता 90–95% रखता है।",
-        "ताज जड़ अवस्था (CRI, बुवाई के 21 दिन बाद) गेहूँ की सर्वाधिक जल-संवेदनशील क्रांतिक अवस्था है।",
-        "सहकारी ऋण समिति अधिनियम, 1904 (एडवर्ड लॉ समिति) से भारत में औपचारिक सहकारिता आंदोलन शुरू हुआ; 1912 के अधिनियम में गैर-ऋण समितियाँ भी शामिल ह",
-        "एब्सिसिक अम्ल (डॉर्मिन/एब्सिसिन-II) कलिका व बीज सुषुप्तावस्था बनाए रखता है तथा तनाव में पर्ण विलगन प्रेरित करता है।"
+        "फ्लूक्लोरालिन",
+        "पेंडीमेथालिन",
+        "एट्राज़ीन",
+        "सल्फोसल्फ्यूरॉन"
       ],
-      "a": 2,
-      "ee": "1904: The Cooperative Credit Societies Act, 1904 (based on Edward Law Committee) launched India's formal cooperative movement; the 1912 Act later allowed non-credit and federal societies.",
-      "eh": "1904: सहकारी ऋण समिति अधिनियम, 1904 (एडवर्ड लॉ समिति) से भारत में औपचारिक सहकारिता आंदोलन शुरू हुआ; 1912 के अधिनियम में गैर-ऋण समितियाँ भी शामिल हुईं।"
+      "a": 0,
+      "ee": "Fluchloralin (Basalin) and Trifluralin are dinitroaniline herbicides highly prone to volatilization and photodegradation, requiring immediate soil incorporation (PPI).",
+      "eh": "फ्लूक्लोरालिन अत्यधिक वाष्पशील व प्रकाश-संवेदनशील है, इसलिए इसे बुवाई से पहले मिट्टी में मिलाना (PPI) आवश्यक होता है।"
     },
     {
       "s": "A",
@@ -324,24 +324,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N47_N48",
-      "qe": "Which of the following statements accurately describes 'Variable Rate Technology (VRT)' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'वेरिएबल रेट टेक्नोलॉजी (VRT)' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "The critical period of crop–weed competition for most short-duration Kharif field crops (such as maize, soybean, and pulses) generally spans:",
+      "qh": "अधिकांश कम अवधि की खरीफ फसलों (जैसे मक्का, सोयाबीन और दलहन) के लिए फसल–खरपतवार प्रतिस्पर्धा की क्रांतिक अवधि (Critical Period) सामान्यतः कितनी होती है?",
       "oe": [
-        "Lepidoptera adults = Siphoning (coiled proboscis formed by maxillary galeae); Hemiptera = Piercing-sucking; Housefly = Sponging; Grasshopper",
-        "Water moves passively via the apoplast (cell walls) until the suberized Casparian strip of the endodermis forces it across the plasma membra",
-        "Aestivation is summer dormancy triggered by high temperature and desiccation; hibernation is winter dormancy triggered by low temperature.",
-        "Variable Rate Technology (VRT) links GPS/GIS prescription maps with smart applicators to vary input doses according to spatial soil/crop var"
+        "0–15 DAS",
+        "15–45 DAS",
+        "45–75 DAS",
+        "60–90 DAS"
       ],
       "oh": [
-        "तितली/पतंगे में साइफनिंग (मुड़ी शुंडिका), माहू/मच्छर में वेधन-चूषण, मक्खी में स्पंजी तथा टिड्डे/इल्ली में काटने-चबाने वाले मुखांग होते हैं।",
-        "एपोप्लास्टिक पथ में जल कोशिका भित्तियों से बहता है, किंतु अंतस्त्वचा की सुबेरिन-युक्त कैस्पेरियन पट्टी पर उसे सिम्प्लास्ट (जीवद्रव्य) में प्",
-        "अत्यधिक गर्मी व सूखे से बचने की निष्क्रियता ग्रीष्म निष्क्रियता (एस्टिवेशन) और सर्दी से बचने की अवस्था शीत निष्क्रियता (हाइबरनेशन) है।",
-        "वेरिएबल रेट टेक्नोलॉजी (VRT) GPS/GIS मैप के अनुसार खेत की स्थानिक विविधता के अनुरूप सटीक मात्रा में इनपुट देती है।"
+        "0–15 बुवाई के दिन",
+        "15–45 बुवाई के दिन",
+        "45–75 बुवाई के दिन",
+        "60–90 बुवाई के दिन"
       ],
-      "a": 3,
-      "ee": "Variable Rate Technology (VRT): Variable Rate Technology (VRT) links GPS/GIS prescription maps with smart applicators to vary input doses according to spatial soil/crop variability.",
-      "eh": "वेरिएबल रेट टेक्नोलॉजी (VRT): वेरिएबल रेट टेक्नोलॉजी (VRT) GPS/GIS मैप के अनुसार खेत की स्थानिक विविधता के अनुरूप सटीक मात्रा में इनपुट देती है।"
+      "a": 1,
+      "ee": "Keeping the field weed-free during the first 1/4th to 1/3rd of crop duration (typically 15–45 DAS) prevents the bulk of economic yield loss.",
+      "eh": "फसल अवधि के शुरुआती एक-तिहाई हिस्से (15–45 दिन) में खेत को खरपतवार-मुक्त रखने से मुख्य उपज हानि रोकी जा सकती है।"
     },
     {
       "s": "A",

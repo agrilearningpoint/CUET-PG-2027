@@ -30,24 +30,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N15_N16",
-      "qe": "Which of the following statements accurately describes 'Protectant seed dressing (Thiram/Sulphur)' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'संरक्षी बीजोपचार (थायरम/गंधक) द्वारा' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "In Precision Agriculture, the technology that adjusts seed, fertilizer, or pesticide application rates automatically across sub-field zones using GPS prescription maps is:",
+      "qh": "परिशुद्ध कृषि (Precision Agriculture) में GPS मैप के आधार पर खेत के विभिन्न हिस्सों में बीज, उर्वरक या कीटनाशी की मात्रा स्वचालित रूप से बदलने वाली तकनीक कौन सी है?",
       "oe": [
-        "Sporisorium scitamineum (formerly Ustilago scitaminea) causes sugarcane whip smut; hot water treatment of setts at 50°C for 2 hours or aerat",
-        "Excess Cl- from MOP degrades leaf burning quality in tobacco and starch content in potato; SOP (K2SO4, 50% K2O + 18% S) avoids chloride toxi",
-        "DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA, pH 7.3) extracts Zn, Fe, Cu, Mn; hot water extracts B; 0.15% CaCl2 extracts S; acid ammonium ",
-        "Externally seed-borne smuts survive as teliospores on the seed surface (unlike internally seed-borne loose smut of wheat), so cheap surface "
+        "Remote Sensing Index (RSI)",
+        "Global Navigation Telemetry (GNT)",
+        "Variable Rate Technology (VRT)",
+        "Automated Drip Fertigation (ADF)"
       ],
       "oh": [
-        "स्पोरीसोरियम (अस्टिलागो) सिटैमीनियम गन्ने में चाबुक कंडुआ करता है; बीज टुकड़ों का 50°C पर 2 घंटे गर्म जल उपचार इसे नष्ट करता है।",
-        "MOP का क्लोराइड तंबाकू की जलन गुणवत्ता और आलू के स्टार्च को घटाता है, अतः इनके लिए सल्फेट ऑफ पोटाश (SOP, 50% K2O) श्रेष्ठ है।",
-        "DTPA (pH 7.3) से Zn, Fe, Cu, Mn; गर्म जल से बोरॉन; 0.15% CaCl2 से सल्फर तथा अम्लीय अमोनियम ऑक्सालेट से मोलिब्डेनम निकाला जाता है।",
-        "बाह्य बीज-जनित कंडुआ के बीजाणु बीज की बाहरी सतह पर रहते हैं, अतः सस्ते सतही बीजोपचार (थायरम, कैप्टान, गंधक) से पूर्ण नियंत्रण मिल जाता है।"
+        "रिमोट सेंसिंग इंडेक्स (RSI)",
+        "ग्लोबल नेविगेशन टेलीमेट्री (GNT)",
+        "वेरिएबल रेट टेक्नोलॉजी (VRT)",
+        "ऑटोमेटेड ड्रिप फर्टिगेशन (ADF)"
       ],
-      "a": 3,
-      "ee": "Protectant seed dressing (Thiram/Sulphur): Externally seed-borne smuts survive as teliospores on the seed surface (unlike internally seed-borne loose smut of wheat), so cheap surface seed dressers (thiram, captan, sulphur, carboxin) give complete control.",
-      "eh": "संरक्षी बीजोपचार (थायरम/गंधक) द्वारा: बाह्य बीज-जनित कंडुआ के बीजाणु बीज की बाहरी सतह पर रहते हैं, अतः सस्ते सतही बीजोपचार (थायरम, कैप्टान, गंधक) से पूर्ण नियंत्रण मिल जाता है।"
+      "a": 2,
+      "ee": "Variable Rate Technology (VRT) links GPS/GIS prescription maps with smart applicators to vary input doses according to spatial soil/crop variability.",
+      "eh": "वेरिएबल रेट टेक्नोलॉजी (VRT) GPS/GIS मैप के अनुसार खेत की स्थानिक विविधता के अनुरूप सटीक मात्रा में इनपुट देती है।"
     },
     {
       "s": "A",
@@ -240,24 +240,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N15_N16",
-      "qe": "Which of the following statements accurately describes '70 to 75 percent' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '70 से 75 प्रतिशत' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "At which soil moisture consistency stage is tillage of heavy clay (Vertisol) soils considered optimal with minimum draft and maximum friability?",
+      "qh": "भारी चिकनी (वर्टिसोल) मृदाओं में न्यूनतम खिंचाव (Draft) और अधिकतम भुरभुरेपन के लिए किस मृदा नमी अवस्था पर जुताई सर्वोत्तम मानी जाती है?",
       "oe": [
-        "Standard groundnut shelling percentage is ~70–75% (oil content ~45–50%, protein ~26%).",
-        "DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA, pH 7.3) extracts Zn, Fe, Cu, Mn; hot water extracts B; 0.15% CaCl2 extracts S; acid ammonium ",
-        "Air layering (Gootee / Marcottage) treated with IBA (2,500–5,000 ppm) is standard for litchi (and stooling/air layering for guava); veneer/s",
-        "Hormone precursors: Auxin (IAA) <- Tryptophan; Ethylene <- Methionine (via SAM & ACC); Gibberellin & ABA <- Mevalonic acid/IPP (terpenoids);"
+        "Plastic limit",
+        "Sticky point",
+        "Liquid limit",
+        "Friable consistency"
       ],
       "oh": [
-        "मूंगफली का मानक शेलिंग प्रतिशत 70–75%, तेल 45–50% तथा प्रोटीन लगभग 26% होता है।",
-        "DTPA (pH 7.3) से Zn, Fe, Cu, Mn; गर्म जल से बोरॉन; 0.15% CaCl2 से सल्फर तथा अम्लीय अमोनियम ऑक्सालेट से मोलिब्डेनम निकाला जाता है।",
-        "लीची के व्यावसायिक प्रवर्धन हेतु वायु दाब (गूटी/एयर लेयरिंग) और आम हेतु विनियर/सॉफ्टवुड ग्राफ्टिंग मानक विधियां हैं।",
-        "ऑक्सिन का पूर्ववर्ती ट्रिप्टोफैन, एथिलीन का मेथियोनीन, जिबरेलिन/ABA का मेवैलॉनिक अम्ल और साइटोकाइनिन का एडेनीन होता है।"
+        "सुघट्य सीमा (Plastic Limit)",
+        "चिपचिपा बिंदु (Sticky Point)",
+        "द्रव सीमा (Liquid Limit)",
+        "भुरभुरी अवस्था (Friable Consistency)"
       ],
-      "a": 0,
-      "ee": "70 to 75 percent: Standard groundnut shelling percentage is ~70–75% (oil content ~45–50%, protein ~26%).",
-      "eh": "70 से 75 प्रतिशत: मूंगफली का मानक शेलिंग प्रतिशत 70–75%, तेल 45–50% तथा प्रोटीन लगभग 26% होता है।"
+      "a": 3,
+      "ee": "Tilling clay soils in the friable consistency range (below the lower plastic limit) yields crumbly aggregates without clod formation or smearing.",
+      "eh": "चिकनी मिट्टी की जुताई भुरभुरी अवस्था (प्लास्टिक सीमा से नीचे) में करने पर बड़े ढेले नहीं बनते और सर्वोत्तम टिल्ट प्राप्त होती है।"
     },
     {
       "s": "A",

@@ -30,24 +30,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N27_N28",
-      "qe": "Which of the following statements accurately describes 'Copper carbonate, red lead, lanolin' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'कॉपर कार्बोनेट, सिंदूर, लैनोलिन' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Which cropping system occupies the single largest cultivated area (~10.5 million hectares) across India?",
+      "qh": "भारत में सर्वाधिक कृषि क्षेत्रफल (~10.5 मिलियन हेक्टेयर) में फैली सबसे प्रमुख फसल प्रणाली कौन सी है?",
       "oe": [
-        "IMD declares Moderate Meteorological Drought when seasonal rainfall deficit is 26-50% below normal, and Severe Drought when deficit exceeds ",
-        "Chaubattia paste (developed by V.B. Singh at Chaubattia, Almora) mixes 800 g copper carbonate + 800 g red lead + 1 L raw linseed oil or lano",
-        "Furrow Irrigated Raised Bed (FIRB) planting saves 25–30% irrigation water, cuts seed/N rate by 20–25%, and reduces Phalaris minor and lodgin",
-        "Ber (like phalsa and grape) bears fruits on current season's new growth; pruning back 25-50% of previous season's shoots in April-May stimul"
+        "Rice–Rice",
+        "Rice–Wheat",
+        "Soybean–Wheat",
+        "Cotton–Wheat"
       ],
       "oh": [
-        "IMD के अनुसार सामान्य से 26-50% वर्षा कमी होने पर मध्यम सूखा तथा 50% से अधिक कमी होने पर गंभीर मौसम संबंधी सूखा घोषित होता है।",
-        "चौबटिया पेस्ट (अल्मोड़ा में विकसित) में कॉपर कार्बोनेट, लाल सिंदूर और लैनोलिन या कच्चे अलसी के तेल का मिश्रण होता है।",
-        "FIRB (उठी हुई क्यारी एवं कूड़) प्रणाली से 25–30% सिंचाई जल बचता है तथा फसल गिरने व मंडूसी की समस्या घटती है।",
-        "बेर, फालसा और अंगूर में फल वर्तमान मौसम की नई शाखाओं पर आते हैं, अतः अप्रैल-मई में भारी छँटाई से नई फलन शाखाएँ निकलती हैं।"
+        "धान–धान",
+        "धान–गेहूँ",
+        "सोयाबीन–गेहूँ",
+        "कपास–गेहूँ"
       ],
       "a": 1,
-      "ee": "Copper carbonate, red lead, lanolin: Chaubattia paste (developed by V.B. Singh at Chaubattia, Almora) mixes 800 g copper carbonate + 800 g red lead + 1 L raw linseed oil or lanolin.",
-      "eh": "कॉपर कार्बोनेट, सिंदूर, लैनोलिन: चौबटिया पेस्ट (अल्मोड़ा में विकसित) में कॉपर कार्बोनेट, लाल सिंदूर और लैनोलिन या कच्चे अलसी के तेल का मिश्रण होता है।"
+      "ee": "Rice–Wheat is India's dominant cropping system (~10.5 Mha), concentrated in Punjab, Haryana, Uttar Pradesh, Bihar, and West Bengal.",
+      "eh": "धान–गेहूँ भारत की सबसे बड़ी फसल प्रणाली (~10.5 मिलियन हेक्टेयर) है जो मुख्यतः सिंधु-गंगा के मैदानों में प्रचलित है।"
     },
     {
       "s": "A",
@@ -135,24 +135,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N27_N28",
-      "qe": "Which of the following statements accurately describes 'Price spread' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'मूल्य प्रसार' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "In Dry Farming zones receiving less than 750 mm annual rainfall, the typical Length of Growing Period (LGP) is:",
+      "qh": "750 मिमी से कम वार्षिक वर्षा वाले शुष्क खेती (Dry Farming) क्षेत्रों में सामान्य फसल वृद्धि अवधि (LGP) कितनी होती है?",
       "oe": [
-        "Xanthomonas citri subsp. citri causes Citrus Canker (spread by rain splash and citrus leaf miner Phyllocnistis citrella); managed by pruning",
-        "Price Spread (Gross Marketing Margin) = Consumer's Price − Producer's Net Price = Total Marketing Costs + Net Margins of all intermediaries.",
-        "Regular clipping and destruction of wilted shoots and infested fruits along with pheromone traps (Lucin-lure) markedly reduces Leucinodes or",
-        "A-line is cytoplasmic male sterile (CMS), B-line is the maintainer (isogenic fertile counterpart), and R-line is the fertility restorer."
+        "120 to 150 days",
+        "75 to 120 days",
+        "Less than 75 days",
+        "More than 150 days"
       ],
       "oh": [
-        "साइट्रस कैंकर जैंथोमोनास सिट्री जीवाणु से होता है और नींबू पर्ण सुरंगक कीट इसके फैलाव को बढ़ाता है।",
-        "मूल्य प्रसार (Price Spread) = उपभोक्ता मूल्य − किसान का शुद्ध मूल्य = कुल विपणन लागत + सभी मध्यस्थों का शुद्ध मार्जिन।",
-        "मुरझाए प्ररोहों व संक्रमित फलों को नियमित काटकर नष्ट करना और ल्यूसिन-ल्योर फेरोमोन ट्रैप लगाना प्रमुख प्रबंधन उपाय है।",
-        "A-लाइन नर-बंध्य होती है, B-लाइन मेंटेनर होती है और R-लाइन उर्वरता पुनर्संस्थापक (Restorer) होती है।"
+        "120 से 150 दिन",
+        "75 से 120 दिन",
+        "75 दिन से कम",
+        "150 दिन से अधिक"
       ],
-      "a": 1,
-      "ee": "Price spread: Price Spread (Gross Marketing Margin) = Consumer's Price − Producer's Net Price = Total Marketing Costs + Net Margins of all intermediaries.",
-      "eh": "मूल्य प्रसार: मूल्य प्रसार (Price Spread) = उपभोक्ता मूल्य − किसान का शुद्ध मूल्य = कुल विपणन लागत + सभी मध्यस्थों का शुद्ध मार्जिन।"
+      "a": 2,
+      "ee": "Dry farming (<750 mm) has LGP <75 days; Dryland farming (750–1150 mm) has LGP 75–120 days; Rainfed farming (>1150 mm) has LGP >120 days.",
+      "eh": "शुष्क खेती में LGP 75 दिन से कम, शुष्क भूमि खेती में 75–120 दिन और वर्षा आधारित खेती में 120 दिन से अधिक होती है।"
     },
     {
       "s": "A",
@@ -177,24 +177,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N37_N38",
-      "qe": "Which of the following statements accurately describes 'Present in the relatively lowest supply' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'सापेक्ष रूप से न्यूनतम मात्रा में उपलब्ध हो' के बारे में कौन-सा कथन सही है?",
+      "source_type": "New",
+      "qe": "Sowing a fast-growing short-duration crop like Toria or Moongbean immediately after the failure of the main Kharif crop to salvage farm income is called:",
+      "qh": "मुख्य खरीफ फसल के विफल होने पर तुरंत तोरिया या मूँग जैसी कम अवधि की फसल बोकर आय बचाने को क्या कहते हैं?",
       "oe": [
-        "Victorin (HV-toxin) is a classic host-specific toxin affecting only oat cultivars with the Vb/Pc-2 gene; T-toxin (Bipolaris maydis) affected",
-        "Young stressed sorghum accumulates dhurrin (a cyanogenic glycoside), which hydrolyzes to toxic HCN (prussic acid) in the rumen; safe harvest",
-        "Justus von Liebig's barrel analogy shows that even if all other nutrients are abundant, yield cannot rise above the level permitted by the s",
-        "Campbell–Stokes sunshine recorder measures bright sunshine hours; Assmann psychrometer measures RH; Class-A pan measures open-water evaporat"
+        "Relay cropping",
+        "Alley cropping",
+        "Ratoon cropping",
+        "Catch cropping"
       ],
       "oh": [
-        "विक्टोरिन एक पोषी-विशिष्ट विष है जो केवल Vb/Pc-2 जीन वाली जई को प्रभावित करता है; टी-टॉक्सिन ने टी-साइटोप्लाज्म मक्का को प्रभावित किया था।",
-        "कच्ची व सूखाग्रस्त ज्वार में धुरिन नामक सायनोजेनिक ग्लाइकोसाइड होता है जो पशुओं में HCN विषाक्तता उत्पन्न करता है।",
-        "लिबिग के नियम के अनुसार अन्य सभी पोषक तत्व प्रचुर होने पर भी उपज उसी तत्व द्वारा सीमित होती है जो आवश्यकता के सापेक्ष न्यूनतम हो।",
-        "कैंपबेल–स्टोक्स रिकॉर्डर तेज धूप के घंटे, साइक्रोमीटर आर्द्रता, क्लास-A पैन वाष्पीकरण और कप एनीमोमीटर पवन गति मापता है।"
+        "रिले क्रॉपिंग",
+        "एले क्रॉपिंग",
+        "पेड़ी फसल",
+        "कैच क्रॉपिंग"
       ],
-      "a": 2,
-      "ee": "Present in the relatively lowest supply: Justus von Liebig's barrel analogy shows that even if all other nutrients are abundant, yield cannot rise above the level permitted by the single most limiting nutrient.",
-      "eh": "सापेक्ष रूप से न्यूनतम मात्रा में उपलब्ध हो: लिबिग के नियम के अनुसार अन्य सभी पोषक तत्व प्रचुर होने पर भी उपज उसी तत्व द्वारा सीमित होती है जो आवश्यकता के सापेक्ष न्यूनतम हो।"
+      "a": 3,
+      "ee": "Catch (emergency/contingent) crops are quick-maturing crops sown to catch the remaining season after a main crop fails or between two main seasons.",
+      "eh": "कैच क्रॉप (आकस्मिक फसल) मुख्य फसल खराब होने पर या दो मौसमों के बीच बचे समय का लाभ उठाने के लिए बोई जाती है।"
     },
     {
       "s": "A",
@@ -240,24 +240,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N27_N28",
-      "qe": "Which of the following statements accurately describes 'Mango' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'आम' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Combined_N01_N02",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Pericentric inversion includes the centromere (can change chromosome arm ratio/shape); Paracentric inversion lies entirely within one arm without the centr\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पेरिसेंट्रिक प्रतिलोमन में सेंट्रोमियर शामिल होता है, जबकि पैरासेंट्रिक प्रतिलोमन एक ही भुजा के भीतर (बिना सेंट्रोमियर) होता है।\"?",
       "oe": [
-        "Veneer grafting is the commercial standard for mango in North India; softwood grafting (Wedge) is preferred in Western/South India and cashe",
-        "Nonsense mutation creates a stop codon (truncating the polypeptide); Missense substitutes a different amino acid; Silent codes for the same ",
-        "Bending non-productive shoots creates a horizontal 'photosynthetic lung' that feeds the root system and stimulates thick, long-stemmed expor",
-        "Marigold (Tagetes erecta / T. patula) leads India's loose flower area and is commercially extracted for xanthophyll (lutein) pigments; it al"
+        "Pericentric inversion",
+        "30 cm alleyways every 2 m",
+        "Mixture of several pure lines",
+        "Balance fibre yield and fineness"
       ],
       "oh": [
-        "उत्तर भारत में आम के लिए वीनियर ग्राफ्टिंग प्रमुख है, जबकि पश्चिम/दक्षिण भारत में सॉफ्टवुड और कोंकण में एपिकोटाइल (स्टोन) ग्राफ्टिंग प्रचलित",
-        "नॉनसेंस उत्परिवर्तन स्टॉप कोडॉन बनाता है, मिससेंस अलग अमीनो अम्ल बनाता है और साइलेंट वही अमीनो अम्ल बनाता है।",
-        "कमजोर शाखाओं को नीचे झुकाने से वे 'प्रकाश-संश्लेषण फेफड़े' का काम कर जड़ों को पोषण देती हैं और निर्यात-योग्य लंबी मुख्य शाखाएँ निकलती हैं।",
-        "गेंदा भारत की सर्वाधिक क्षेत्रफल वाली लूज-फ्लावर फसल है; इससे ल्यूटिन वर्णक निकाला जाता है और यह सूत्रकृमि भी घटाता है।"
+        "पेरिसेंट्रिक प्रतिलोमन",
+        "प्रत्येक 2 मी पर 30 सेमी गलियारा",
+        "अनेक शुद्ध वंशक्रमों का मिश्रण",
+        "रेशा उपज व बारीकी में संतुलन"
       ],
       "a": 0,
-      "ee": "Mango: Veneer grafting is the commercial standard for mango in North India; softwood grafting (Wedge) is preferred in Western/South India and cashew; epicotyl (stone) grafting is popular in Konkan.",
-      "eh": "आम: उत्तर भारत में आम के लिए वीनियर ग्राफ्टिंग प्रमुख है, जबकि पश्चिम/दक्षिण भारत में सॉफ्टवुड और कोंकण में एपिकोटाइल (स्टोन) ग्राफ्टिंग प्रचलित है।"
+      "ee": "Verified concept: Pericentric inversion — Pericentric inversion includes the centromere (can change chromosome arm ratio/shape); Paracentric inversion lies entirely within one arm without the centromere.",
+      "eh": "सत्यापित तथ्य: पेरिसेंट्रिक प्रतिलोमन — पेरिसेंट्रिक प्रतिलोमन में सेंट्रोमियर शामिल होता है, जबकि पैरासेंट्रिक प्रतिलोमन एक ही भुजा के भीतर (बिना सेंट्रोमियर) होता है।"
     },
     {
       "s": "A",
@@ -513,24 +513,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Which of the following statements accurately describes 'Direct assimilates to uniform large fruits' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'पोषक तत्वों को एकसमान बड़े फलों की ओर मोड़ने' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Which extractant developed by Lindsay and Norvell (1978) is the universal standard for simultaneously extracting available Zn, Fe, Cu, and Mn from near-neutral and calcareous soils?",
+      "qh": "लिंडसे और नॉरवेल (1978) द्वारा विकसित कौन सा निष्कर्षक उदासीन व चूनायुक्त मृदाओं से एक साथ उपलब्ध Zn, Fe, Cu व Mn निकालने का मानक है?",
       "oe": [
-        "Single-stem (tomato) or 2-to-4-stem (capsicum) pruning with vertical trellising optimizes light, air circulation, fruit size, and vertical s",
-        "U's triangle: B. juncea (AABB, 36) = B. rapa (AA, 20) x B. nigra (BB, 16); B. napus (AACC, 38) = AA x CC; B. carinata (BBCC, 34) = BB x CC.",
-        "SAR depends on Salicylic Acid (SA) accumulation and Pathogenesis-Related (PR) proteins; Induced Systemic Resistance (ISR) triggered by PGPR",
-        "Xanthomonas oryzae pv. oryzae causes bacterial leaf blight; vascular clogging in young seedlings produces systemic wilting called kresek and"
+        "Hot water extraction",
+        "Acid ammonium oxalate",
+        "0.15% CaCl2 solution",
+        "0.005 M DTPA (pH 7.3)"
       ],
       "oh": [
-        "एकल-तना (टमाटर) या 2–4 तना (शिमला मिर्च) सधाई से प्रकाश, वायु संचार और एकसमान बड़े उच्च-गुणवत्ता फलों का उत्पादन होता है।",
-        "यू के त्रिभुज के अनुसार भारतीय सरसों (B. juncea, AABB, 2n=36) ब्रैसिका रापा (AA) और ब्रैसिका नाइग्रा (BB) से बनी है।",
-        "SAR सैलिसिलिक अम्ल (SA) व PR प्रोटीन पर निर्भर है, जबकि PGPR द्वारा प्रेरित ISR जैस्मोनिक अम्ल व एथिलीन पथ से चलता है।",
-        "ज़ैंथोमोनास ओराइज़ी द्वारा जनित जीवाणु पत्ती झुलसा की प्रारंभिक और सर्वाधिक घातक म्लानि अवस्था को क्रेसेक कहते हैं।"
+        "गर्म जल निष्कर्षण विधि",
+        "अम्लीय अमोनियम ऑक्सालेट",
+        "0.15% CaCl2 विलयन",
+        "0.005 M DTPA (pH 7.3)"
       ],
-      "a": 0,
-      "ee": "Direct assimilates to uniform large fruits: Single-stem (tomato) or 2-to-4-stem (capsicum) pruning with vertical trellising optimizes light, air circulation, fruit size, and vertical space utilization inside polyhouses.",
-      "eh": "पोषक तत्वों को एकसमान बड़े फलों की ओर मोड़ने: एकल-तना (टमाटर) या 2–4 तना (शिमला मिर्च) सधाई से प्रकाश, वायु संचार और एकसमान बड़े उच्च-गुणवत्ता फलों का उत्पादन होता है।"
+      "a": 3,
+      "ee": "DTPA (0.005 M DTPA + 0.01 M CaCl2 + 0.1 M TEA, pH 7.3) extracts Zn, Fe, Cu, Mn; hot water extracts B; 0.15% CaCl2 extracts S; acid ammonium oxalate extracts Mo.",
+      "eh": "DTPA (pH 7.3) से Zn, Fe, Cu, Mn; गर्म जल से बोरॉन; 0.15% CaCl2 से सल्फर तथा अम्लीय अमोनियम ऑक्सालेट से मोलिब्डेनम निकाला जाता है।"
     }
   ]
 }

@@ -30,24 +30,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N35_N36",
-      "qe": "Which of the following statements accurately describes '3 NADH, 1 FADH2, 1 GTP' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '3 NADH, 1 FADH2, 1 GTP' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Combined_N01_N02",
+      "qe": "Match List-I with List-II:\nList-I: A. Uses all genome-wide markers to predict  | B. Reciprocal translocation | C. 0.80 ha/h | D. Negative value\nList-II: I. Heterozygous reciprocal translocations form a pachytene cr | II. Adsorption and capillarity lower the free energy of soil w | III. Genomic Selection fits all genome-wide SNPs simultaneously | IV. Theoretical Field Capacity = (W x S) / 10 = (2.0 x 5.0) / ",
+      "qh": "सूची-I को सूची-II से सुमेलित करें:\nसूची-I: A. GEBV अनुमान हेतु समस्त जीनोम मार्कर प्रय | B. पारस्परिक स्थानांतरण | C. 0.80 हेक्टेयर/घंटा | D. ऋणात्मक मान\nसूची-II: I. विषमयुग्मजी पारस्परिक स्थानांतरण में गैर-समजात गुणसूत्र खं | II. अधिशोषण व केशिकत्व के कारण असंतृप्त मृदा जल की मुक्त ऊर्जा | III. जीनोमिक चयन में किसी एक QTL के बजाय संपूर्ण जीनोम के सभी S | IV. सैद्धांतिक क्षमता = (2.0 × 5.0)/10 = 1.0 हे./घंटा; प्रभावी",
       "oe": [
-        "Boron (absorbed as uncharged boric acid H3BO3) governs pollen fertility, sugar transport, and cell wall rhamnogalacturonan-II cross-linking;",
-        "r-strategists have small body size, short generation time, high intrinsic rate of increase (rm), high dispersal, and boom-and-bust dynamics ",
-        "One cumec flowing for B days supplies 86,400 × B m³; dividing by D × 10,000 m² yields Δ = 8.64 × B / D (in metres).",
-        "Per Acetyl-CoA entering TCA: 3 NADH + 1 FADH2 + 1 GTP (substrate-level phosphorylation) + 2 CO2; per Glucose (2 Acetyl-CoA): double these nu"
+        "A-I, B-II, C-III, D-IV",
+        "A-III, B-I, C-IV, D-II",
+        "A-IV, B-III, C-II, D-I",
+        "A-II, B-IV, C-I, D-III"
       ],
       "oh": [
-        "बोरॉन (H3BO3 रूप में अवशोषित) पराग नलिका विकास, शर्करा स्थानांतरण व कोशिका भित्ति मजबूती हेतु अनिवार्य है।",
-        "r-रणनीतिकार कीटों में छोटा आकार, अल्प जीवनचक्र, अत्यधिक प्रजनन दर (rm) और अस्थायी फसल आवासों में तीव्र प्रसार होता है।",
-        "एक क्यूमेक जल B दिनों में 86,400 × B घन मीटर पानी देता है; क्षेत्रफल (D हे.) से भाग देने पर Δ = 8.64 × B / D मिलता है।",
-        "प्रति एसिटाइल-CoA क्रेब्स चक्र से 3 NADH, 1 FADH2, 1 GTP और 2 CO2 बनते हैं (प्रति ग्लूकोज इसका दोगुना)।"
+        "A-I, B-II, C-III, D-IV",
+        "A-III, B-I, C-IV, D-II",
+        "A-IV, B-III, C-II, D-I",
+        "A-II, B-IV, C-I, D-III"
       ],
-      "a": 3,
-      "ee": "3 NADH, 1 FADH2, 1 GTP: Per Acetyl-CoA entering TCA: 3 NADH + 1 FADH2 + 1 GTP (substrate-level phosphorylation) + 2 CO2; per Glucose (2 Acetyl-CoA): double these numbers.",
-      "eh": "3 NADH, 1 FADH2, 1 GTP: प्रति एसिटाइल-CoA क्रेब्स चक्र से 3 NADH, 1 FADH2, 1 GTP और 2 CO2 बनते हैं (प्रति ग्लूकोज इसका दोगुना)।"
+      "a": 1,
+      "ee": "Correct match: A-III (Uses all genome-wide markers to predict GEBV), B-I (Reciprocal translocation), C-IV (0.80 ha/h), D-II (Negative value).",
+      "eh": "सही मिलान: A-III (GEBV अनुमान हेतु समस्त जीनोम मार्कर प्रयुक्त), B-I (पारस्परिक स्थानांतरण), C-IV (0.80 हेक्टेयर/घंटा), D-II (ऋणात्मक मान)।"
     },
     {
       "s": "A",
@@ -240,24 +240,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N35_N36",
-      "qe": "Which of the following statements accurately describes '15.0 cM' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '15.0 cM' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Combined_N01_N02",
+      "qe": "In plant water relations, cavitation caused by excessive xylem tension leads to the formation of vapour-filled blockages known as:",
+      "qh": "पादप जल संबंधों में, अत्यधिक जाइलम तनाव के कारण उत्पन्न कैविटेशन से वाष्प-भरे अवरोध बनते हैं जिन्हें क्या कहते हैं?",
       "oe": [
-        "Recombinants = 75 + 75 = 150 out of 1,000 -> RF = (150 / 1000) × 100 = 15.0% = 15.0 centiMorgans (cM).",
-        "As temperature rises, the dissolved CO2/O2 ratio declines and RuBisCO's relative affinity for O2 rises, dramatically increasing photorespira",
-        "The nucleosome octamer has two copies each of H2A, H2B, H3, and H4; H1 acts externally as the linker histone.",
-        "Stokes' Law: v = [2 g (ρp − ρw) r²] / (9 η). Settling velocity (v) is proportional to r² (square of particle radius) and inversely proportio"
+        "Embolism",
+        "Guttation",
+        "Plasmolysis",
+        "Imbibition"
       ],
       "oh": [
-        "पुनर्संयोजक = 75 + 75 = 150; मानचित्र दूरी = (150 / 1000) × 100 = 15.0 सेंटीमॉर्गन (cM)।",
-        "तापमान बढ़ने पर जल में O2 की अपेक्षा CO2 की घुलनशीलता अधिक घटती है और RuBisCO की O2 बंधुता बढ़ती है, जिससे प्रकाश-श्वसन तेजी से बढ़ता है।",
-        "न्यूक्लियोसोम अष्टक में H2A, H2B, H3 और H4 की दो-दो प्रतियाँ होती हैं, जबकि H1 लिंकर हिस्टोन का कार्य करता है।",
-        "स्टोक्स नियम के अनुसार कण का अवसादन वेग उसकी त्रिज्या के वर्ग (r²) के सीधे समानुपाती होता है।"
+        "एम्बोलिज़्म",
+        "बिंदुस्राव",
+        "जीवद्रव्यकुंचन",
+        "अंतःशोषण"
       ],
       "a": 0,
-      "ee": "15.0 cM: Recombinants = 75 + 75 = 150 out of 1,000 -> RF = (150 / 1000) × 100 = 15.0% = 15.0 centiMorgans (cM).",
-      "eh": "15.0 cM: पुनर्संयोजक = 75 + 75 = 150; मानचित्र दूरी = (150 / 1000) × 100 = 15.0 सेंटीमॉर्गन (cM)।"
+      "ee": "Excessive negative pressure in xylem vessels pulls air through pit membranes (cavitation), creating vapour/air-filled embolisms that break the continuous water column.",
+      "eh": "जाइलम वाहिकाओं में अत्यधिक ऋणात्मक दाब पिट झिल्लियों से वायु खींच लेता है (कैविटेशन), जिससे वाष्प-भरे एम्बोलिज़्म बनकर निरंतर जल स्तंभ टूट जाता है।"
     },
     {
       "s": "A",
@@ -450,24 +450,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N35_N36",
-      "qe": "Which of the following statements accurately describes 'Modified leader system' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'संशोधित मुख्य तना प्रणाली' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Combined_N25_N26",
+      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sorghum (Jowar) is universally called the 'Camel Crop' of dryland agriculture because of its motor cells (bulliform cells) that roll leaves during drought.\"?",
+      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ज्वार (Sorghum) को सूखा सहने की अद्भुत क्षमता के कारण शुष्क कृषि की 'ऊँट फसल' (Camel Crop) कहा जाता है।\"?",
       "oe": [
-        "In the Modified Leader system, the central leader is allowed to grow for 4–5 years to build strong scaffold limbs, then headed back to open ",
-        "Doubling the chromosome complement of haploid microspores yields 100% homozygous true-breeding lines in a single step, saving 5-6 generation",
-        "Plasticity Index (PI) = Liquid Limit (LL) − Plastic Limit (PL). It measures the moisture range over which a soil behaves plastically.",
-        "Both regression lines pass through the centroid (X̄, Ȳ); when |r| = 1 they coincide completely, and when r = 0 they intersect at right angle"
+        "Nonsense mutation",
+        "Timely deep earthing up of ridges",
+        "Sorghum",
+        "Malic acid"
       ],
       "oh": [
-        "संशोधित मुख्य तना (Modified leader) प्रणाली में 4–5 वर्ष बाद शीर्ष काट दिया जाता है, जिससे मजबूत ढाँचा व भरपूर सूर्यप्रकाश दोनों मिलते हैं।",
-        "अगुणित परागकोष से गुणसूत्र द्विगुणन द्वारा एक ही पीढ़ी में 100% समयुग्मजी शुद्ध वंशक्रम मिल जाते हैं, जिससे 5-6 पीढ़ियाँ बचती हैं।",
-        "सुघट्यता सूचकांक (PI) = द्रव सीमा (LL) − सुघट्यता सीमा (PL)। यह उस नमी सीमा को दर्शाता है जिसमें मृदा सुघट्य रहती है।",
-        "दोनों प्रतिगमन रेखाएं सदैव माध्य बिंदु (X̄, Ȳ) पर काटती हैं; |r| = 1 पर वे संपाती होती हैं और r = 0 पर समकोण पर काटती हैं।"
+        "नॉनसेंस उत्परिवर्तन",
+        "मेड़ों पर समय पर गहरी मिट्टी चढ़ाना",
+        "ज्वार",
+        "मैलिक अम्ल"
       ],
-      "a": 0,
-      "ee": "Modified leader system: In the Modified Leader system, the central leader is allowed to grow for 4–5 years to build strong scaffold limbs, then headed back to open the top for sunlight and easy harvesting.",
-      "eh": "संशोधित मुख्य तना प्रणाली: संशोधित मुख्य तना (Modified leader) प्रणाली में 4–5 वर्ष बाद शीर्ष काट दिया जाता है, जिससे मजबूत ढाँचा व भरपूर सूर्यप्रकाश दोनों मिलते हैं।"
+      "a": 2,
+      "ee": "Verified concept: Sorghum — Sorghum (Jowar) is universally called the 'Camel Crop' of dryland agriculture because of its motor cells (bulliform cells) that roll leaves during drought.",
+      "eh": "सत्यापित तथ्य: ज्वार — ज्वार (Sorghum) को सूखा सहने की अद्भुत क्षमता के कारण शुष्क कृषि की 'ऊँट फसल' (Camel Crop) कहा जाता है।"
     },
     {
       "s": "A",

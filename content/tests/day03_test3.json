@@ -52,23 +52,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Hydrostatic turgor pressure' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'हाइड्रोस्टैटिक स्फीति दाब' के बारे में कौन-सा कथन सही है?",
+      "qe": "Under the FAO framework of Conservation Agriculture (CA), what is the minimum permanent organic soil cover required on the soil surface after planting?",
+      "qh": "FAO के संरक्षण कृषि (Conservation Agriculture) ढांचे के अंतर्गत बुवाई के बाद मृदा सतह पर न्यूनतम स्थायी जैविक आवरण कितना होना आवश्यक है?",
       "oe": [
-        "Standard PTO speed is 540 ± 10 rpm for 6-spline (35 mm dia) shafts and 1000 ± 25 rpm for 21-spline high-horsepower shafts.",
-        "Higher valence (Ca2+ vs Na+) and higher electrolyte concentration compress the diffuse double layer, allowing van der Waals attraction to fl",
-        "Active phloem loading of sucrose at source draws water from xylem, creating high turgor pressure; unloading at sink drops pressure, driving",
-        "Secondary protein structures (α-helix, β-pleated sheet) are stabilized by regular intramolecular hydrogen bonds between backbone C=O and N–H"
+        "At least 30%",
+        "At least 20%",
+        "At least 15%",
+        "At least 50%"
       ],
       "oh": [
-        "मानक 6-स्प्लाइन PTO शाफ्ट की गति 540 ± 10 आरपीएम और 21-स्प्लाइन भारी ट्रैक्टरों की 1000 ± 25 आरपीएम होती है।",
-        "द्विसंयोजी Ca2+ मिलाने से डिफ्यूज डबल लेयर सिकुड़ जाती है और क्ले कण आपस में जुड़कर स्थिर समुच्चय (ऊर्णन/Flocculation) बना लेते हैं।",
-        "स्रोत पर सुक्रोज़ लोडिंग से जल प्रवेश कर उच्च स्फीति दाब बनाता है और सिंक पर अनलोडिंग से दाब घटता है, जिससे थोक प्रवाह चलता है।",
-        "प्रोटीन की द्वितीयक संरचना (अल्फा-हेलिक्स व बीटा-शीट) पेप्टाइड रीढ़ के C=O व N–H समूहों के बीच हाइड्रोजन बंधों से स्थिर रहती है।"
+        "कम से कम 30%",
+        "कम से कम 20%",
+        "कम से कम 15%",
+        "कम से कम 50%"
       ],
-      "a": 2,
-      "ee": "Hydrostatic turgor pressure: Active phloem loading of sucrose at source draws water from xylem, creating high turgor pressure; unloading at sink drops pressure, driving bulk mass flow through sieve tubes.",
-      "eh": "हाइड्रोस्टैटिक स्फीति दाब: स्रोत पर सुक्रोज़ लोडिंग से जल प्रवेश कर उच्च स्फीति दाब बनाता है और सिंक पर अनलोडिंग से दाब घटता है, जिससे थोक प्रवाह चलता है।"
+      "a": 0,
+      "ee": "FAO defines Conservation Agriculture by three linked principles: minimal soil disturbance, >=30% permanent organic surface cover, and diversified crop rotations.",
+      "eh": "FAO के अनुसार संरक्षण कृषि के 3 स्तंभ हैं: न्यूनतम जुताई, कम से कम 30% स्थायी फसल अवशेष आवरण और फसल विविधीकरण।"
     },
     {
       "s": "A",
@@ -240,24 +240,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N05_N06",
-      "qe": "Which of the following statements accurately describes '0.48' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '0.48' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Which tillage system completely eliminates primary tillage while restricting secondary tillage exclusively to the narrow seed-placement zone?",
+      "qh": "किस जुताई प्रणाली में प्राथमिक जुताई पूरी तरह समाप्त कर दी जाती है और द्वितीयक जुताई केवल संकीर्ण बीज-स्थापना क्षेत्र तक सीमित रहती है?",
       "oe": [
-        "Mustard sawfly belongs to Hymenoptera (Tenthredinidae); its greenish-black larva has 8 pairs of abdominal prolegs (no crochets) and curls up",
-        "q² = 0.16 -> q = 0.4 -> p = 1 − 0.4 = 0.6 -> Heterozygotes (2pq) = 2 × 0.6 × 0.4 = 0.48.",
-        "Paddy consists of ~20–22% husk, ~8–10% bran/germ, and ~65–70% milled white rice (hull removal alone yields ~78% brown rice).",
-        "Round dance signals food within ~50-100 m (no direction); Waggle dance signals food beyond ~100 m, encoding direction via angle to gravity/s"
+        "Minimum tillage",
+        "Zero tillage",
+        "Stubble mulch tillage",
+        "Strip tillage"
       ],
       "oh": [
-        "सरसों की आरा मक्खी हाइमेनोप्टेरा गण की है; इसके लार्वा में 8 जोड़ी प्रोलेग होते हैं और छूने पर यह मृत होने का नाटक कर गिर जाता है।",
-        "q² = 0.16 => q = 0.4, p = 0.6; अतः विषमयुग्मजी (2pq) = 2 × 0.6 × 0.4 = 0.48 (48%) होंगे।",
-        "धान से लगभग 20–22% भूसी व 8–10% चोकर निकलने के बाद 65–70% सफेद चावल प्राप्त होता है।",
-        "राउंड डांस ~50-100 मी के भीतर भोजन बताता है, जबकि वैगल नृत्य >100 मी दूर भोजन की दूरी और सूर्य के सापेक्ष सटीक दिशा बताता है।"
+        "न्यूनतम जुताई",
+        "शून्य जुताई",
+        "स्टबल मल्च जुताई",
+        "पट्टीदार जुताई"
       ],
       "a": 1,
-      "ee": "0.48: q² = 0.16 -> q = 0.4 -> p = 1 − 0.4 = 0.6 -> Heterozygotes (2pq) = 2 × 0.6 × 0.4 = 0.48.",
-      "eh": "0.48: q² = 0.16 => q = 0.4, p = 0.6; अतः विषमयुग्मजी (2pq) = 2 × 0.6 × 0.4 = 0.48 (48%) होंगे।"
+      "ee": "Zero tillage (No-till) avoids all primary tillage and opens only a narrow slit for seed placement; minimum tillage reduces passes but does not eliminate primary tillage completely.",
+      "eh": "शून्य जुताई में प्राथमिक जुताई पूरी तरह बंद रहती है और केवल बीज डालने हेतु संकीर्ण खाँचा बनाया जाता है।"
     },
     {
       "s": "A",
@@ -429,24 +429,24 @@
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Sustainable Sugarcane Initiative' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'सस्टेनेबल शुगरकेन इनिशिएटिव' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "In the rice–wheat belt of the Indo-Gangetic Plains, zero-tillage sowing of wheat immediately after rice harvest is most effective in suppressing which obnoxious weed?",
+      "qh": "सिंधु-गंगा के मैदानी क्षेत्रों की धान–गेहूँ प्रणाली में धान कटाई के तुरंत बाद शून्य जुताई से गेहूँ बोने पर किस प्रमुख खरपतवार का प्रकोप सर्वाधिक घटता है?",
       "oe": [
-        "E.J. Butler published 'Fungi and Disease in Plants' (1918), earning the title Father of Indian Plant Pathology; B.B. Mundkur founded the Ind",
-        "SSI (Sustainable Sugarcane Initiative) uses chip-budded seedlings raised in trays, cutting seed cane requirement by 75–80% and enabling inte",
-        "A moderately permeable shelterbelt reduces wind velocity up to 2–5H on the windward side and 15–20H (up to 25–30H under optimal porosity) on",
-        "Social mobility is the shift in social status (vertical: upward/downward; horizontal: same status level); cultural lag (Ogburn) is the delay"
+        "Chenopodium album",
+        "Cyperus rotundus",
+        "Phalaris minor",
+        "Convolvulus arvensis"
       ],
       "oh": [
-        "ई.जे. बटलर की प्रसिद्ध पुस्तक 'फंजाई एंड डिज़ीज़ इन प्लांट्स' (1918) ने भारतीय पादप रोग विज्ञान की नींव रखी।",
-        "SSI (सस्टेनेबल शुगरकेन इनिशिएटिव) में एक-आँख बड-चिप पौध से 75–80% बीज गन्ना बचता है और टपक सिंचाई व अंतःफसल संभव होती है।",
-        "एक प्रभावी शेल्टरबेल्ट पवन-अभिमुख दिशा में 2–5H तथा पवन-विमुख (लीward) दिशा में 15–20H दूरी तक वायु वेग को कम करता है।",
-        "सामाजिक गतिशीलता (Social mobility) सामाजिक स्तर में परिवर्तन है, जबकि सांस्कृतिक विलंबन तकनीक के मुकाबले संस्कृति का पिछड़ना है।"
+        "बथुआ (Chenopodium album)",
+        "मोथा (Cyperus rotundus)",
+        "गेहूँसा (Phalaris minor)",
+        "हिरनखुरी (Convolvulus arvensis)"
       ],
-      "a": 1,
-      "ee": "Sustainable Sugarcane Initiative: SSI (Sustainable Sugarcane Initiative) uses chip-budded seedlings raised in trays, cutting seed cane requirement by 75–80% and enabling intercropping + drip fertigation.",
-      "eh": "सस्टेनेबल शुगरकेन इनिशिएटिव: SSI (सस्टेनेबल शुगरकेन इनिशिएटिव) में एक-आँख बड-चिप पौध से 75–80% बीज गन्ना बचता है और टपक सिंचाई व अंतःफसल संभव होती है।"
+      "a": 2,
+      "ee": "Leaving the soil undisturbed in zero-till wheat prevents buried Phalaris minor seeds from being brought to the top germination zone and advances sowing by 10–15 days.",
+      "eh": "शून्य जुताई में मिट्टी न पलटने से गेहूँसा (Phalaris minor) के बीज ऊपरी अंकुरण परत में नहीं आ पाते और बुवाई 10–15 दिन पहले हो जाती है।"
     },
     {
       "s": "A",

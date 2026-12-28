@@ -9,24 +9,24 @@
   "questions": [
     {
       "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Which of the following statements accurately describes 'Dr. S.K. Roy and R.K. Khurdiya' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'डॉ. एस.के. रॉय एवं आर.के. खुर्दिया' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "In the HRAC mode-of-action classification, 2,4-D selectively controls broad-leaved weeds in cereal crops primarily by acting as a:",
+      "qh": "HRAC क्रिया-विधि वर्गीकरण में, 2,4-D अनाज की फसलों में चौड़ी पत्ती वाले खरपतवारों को मुख्यतः किस रूप में कार्य करके नियंत्रित करता है?",
       "oe": [
-        "Stay-green genotypes retain functional green leaf area and photosynthetic capacity longer during grain filling under heat/drought stress, in",
-        "ZECC (S.K. Roy & R.K. Khurdiya, IARI) works on evaporative cooling, lowering inside temperature by 10–15°C below ambient while maintaining 9",
-        "Holometabolous (complete metamorphosis) includes a pupal stage and occurs in Endopterygota (Lepidoptera, Coleoptera, Diptera, Hymenoptera).",
-        "Azadirachtin (a limonoid tetranortriterpenoid from neem kernels) disrupts ecdysteroid/JH balance, causing antifeedancy and failed molting in"
+        "Photosystem II inhibitor",
+        "ALS enzyme inhibitor",
+        "Synthetic auxin mimic",
+        "EPSPS pathway blocker"
       ],
       "oh": [
-        "स्टे-ग्रीन किस्में दाना भराव के दौरान क्लोरोफिल व प्रकाश-संश्लेषण को लंबे समय तक बनाए रखती हैं जिससे दाने का भार बढ़ता है।",
-        "ZECC (एस.के. रॉय एवं खुर्दिया, IARI) वाष्पीकरण शीतलन पर आधारित है, जो बिजली के बिना ताप 10–15°C कम और आर्द्रता 90–95% रखता है।",
-        "होलोमेटाबोलस (पूर्ण कायांतरण) में प्यूपा अवस्था होती है, जो लेपिडोप्टेरा, कोलिऑप्टेरा, डिप्टेरा व हाइमेनोप्टेरा में पाया जाता है।",
-        "नीम की निंबोली से प्राप्त एज़ाडिरेक्टिन कीटों में भोजन-निरोधन और निर्मोचन (मोल्टिंग) अवरोध उत्पन्न करता है।"
+        "फोटोसिस्टम II अवरोधक",
+        "ALS एंजाइम अवरोधक",
+        "कृत्रिम ऑक्सिन अनुकारी",
+        "EPSPS मार्ग अवरोधक"
       ],
-      "a": 1,
-      "ee": "Dr. S.K. Roy and R.K. Khurdiya: ZECC (S.K. Roy & R.K. Khurdiya, IARI) works on evaporative cooling, lowering inside temperature by 10–15°C below ambient while maintaining 90–95% RH without electricity.",
-      "eh": "डॉ. एस.के. रॉय एवं आर.के. खुर्दिया: ZECC (एस.के. रॉय एवं खुर्दिया, IARI) वाष्पीकरण शीतलन पर आधारित है, जो बिजली के बिना ताप 10–15°C कम और आर्द्रता 90–95% रखता है।"
+      "a": 2,
+      "ee": "2,4-D is a phenoxy synthetic auxin causing uncontrolled meristematic growth in dicots; Atrazine inhibits PS-II, Sulfosulfuron inhibits ALS, and Glyphosate blocks EPSPS.",
+      "eh": "2,4-D कृत्रिम ऑक्सिन है जो द्विबीजपत्री में अनियंत्रित वृद्धि से मृत्यु करता है; एट्राज़ीन PS-II और ग्लाइफोसेट EPSPS को रोकता है।"
     },
     {
       "s": "A",
@@ -114,24 +114,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Which of the following statements accurately describes 'Straight-line method' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'सरल रेखा विधि' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Which bio-herbicide (mycoherbicide) consisting of spores of Colletotrichum gloeosporioides f. sp. aeschynomene is commercially used to control northern jointvetch in rice?",
+      "qh": "धान में नॉर्दर्न जॉइंटवेच के नियंत्रण हेतु प्रयुक्त 'कोलेटोट्राइकम ग्लोइओस्पोरियोइड्स' बीजाणुओं पर आधारित व्यावसायिक बायो-हर्बिसाइड कौन सा है?",
       "oe": [
-        "Backcross breeding repeatedly crosses F1 and subsequent resistant progenies to the Recurrent Parent, recovering >98% of its genome by BC6 wh",
-        "Vacuum cooling lowers atmospheric pressure to ~4.6 mm Hg so water boils/evaporates at 0°C, cooling leafy produce uniformly in 20–30 minutes.",
-        "Tilling clay soils in the friable consistency range (below the lower plastic limit) yields crumbly aggregates without clod formation or smea",
-        "Straight-line depreciation = (Cost − Junk value) / Life, deducting a uniform annual amount; diminishing balance writes off a fixed % of rema"
+        "DeVine",
+        "Casst",
+        "Biomal",
+        "Collego"
       ],
       "oh": [
-        "प्रतीप संकरण (Backcross) विधि में आवर्ती जनक से बार-बार संकरण कर BC6 तक >98% मूल जीनोम के साथ वांछित प्रतिरोधी जीन स्थानांतरित हो जाता है।",
-        "वैक्यूम कूलिंग कम दाब पर जल वाष्पीकरण से पत्तेदार सब्जियों व मशरूम को मात्र 20–30 मिनट में एकसमान ठंडा कर देती है।",
-        "चिकनी मिट्टी की जुताई भुरभुरी अवस्था (प्लास्टिक सीमा से नीचे) में करने पर बड़े ढेले नहीं बनते और सर्वोत्तम टिल्ट प्राप्त होती है।",
-        "सरल रेखा विधि में प्रतिवर्ष समान राशि घटाई जाती है, जबकि घटती शेष विधि में शेष पुस्तक मूल्य का निश्चित प्रतिशत घटाया जाता है।"
+        "डीवाइन (DeVine)",
+        "कास्ट (Casst)",
+        "बायोमाल (Biomal)",
+        "कॉलेगो (Collego)"
       ],
       "a": 3,
-      "ee": "Straight-line method: Straight-line depreciation = (Cost − Junk value) / Life, deducting a uniform annual amount; diminishing balance writes off a fixed % of remaining book value.",
-      "eh": "सरल रेखा विधि: सरल रेखा विधि में प्रतिवर्ष समान राशि घटाई जाती है, जबकि घटती शेष विधि में शेष पुस्तक मूल्य का निश्चित प्रतिशत घटाया जाता है।"
+      "ee": "Collego (Colletotrichum gloeosporioides) controls Aeschynomene in rice/soybean; DeVine (Phytophthora palmivora) controls strangler vine in citrus.",
+      "eh": "कॉलेगो (Collego) धान में जॉइंटवेच नियंत्रित करता है, जबकि डीवाइन (DeVine) नींबू वर्गीय बागों में स्ट्रैंगलर वाइन के लिए प्रयुक्त होता है।"
     },
     {
       "s": "A",
@@ -324,24 +324,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Which of the following statements accurately describes '1.724' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '1.724' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Which herbicide is recommended as a selective post-emergence spray against isoproturon-resistant Phalaris minor in wheat?",
+      "qh": "गेहूँ में आइसोप्रोट्यूरॉन-प्रतिरोधी गेहूँसा (Phalaris minor) के प्रभावी नियंत्रण के लिए कौन सा चयनात्मक अंकुरणोत्तर (Post-emergence) शाकनाशी अनुशंसित है?",
       "oe": [
-        "Tilling clay soils in the friable consistency range (below the lower plastic limit) yields crumbly aggregates without clod formation or smea",
-        "Assuming SOM contains ~58% organic carbon, Van Bemmelen factor = 100 / 58 = 1.724 (SOM% = SOC% × 1.724).",
-        "Azadirachtin (a limonoid triterpenoid from neem) disrupts ecdysteroid/JH balance, inhibits moulting, and deters feeding; pyrethrins come fro",
-        "Low glucose raises cAMP, which binds Catabolite Activator Protein (CAP/CRP); the cAMP-CAP complex binds upstream of the lac promoter to posi"
+        "Sulfosulfuron",
+        "2,4-D sodium salt",
+        "Alachlor",
+        "Butachlor"
       ],
       "oh": [
-        "चिकनी मिट्टी की जुताई भुरभुरी अवस्था (प्लास्टिक सीमा से नीचे) में करने पर बड़े ढेले नहीं बनते और सर्वोत्तम टिल्ट प्राप्त होती है।",
-        "जैविक पदार्थ में लगभग 58% कार्बन मानकर वैन बेमेलेन गुणांक 100/58 = 1.724 होता है (SOM% = SOC% × 1.724)।",
-        "नीम से प्राप्त एज़ाडिरेक्टिन निर्मोचन हार्मोन को बाधित करता है और भक्षण-रोधी के रूप में कार्य करता है।",
-        "कम ग्लूकोज पर cAMP बढ़ता है और CAP प्रोटीन से जुड़कर लैक प्रमोटर पर RNA पॉलीमरेज़ की सक्रियता को अधिकतम कर देता है।"
+        "सल्फोसल्फ्यूरॉन",
+        "2,4-डी सोडियम लवण",
+        "एलाक्लोर",
+        "ब्यूटाक्लोर"
       ],
-      "a": 1,
-      "ee": "1.724: Assuming SOM contains ~58% organic carbon, Van Bemmelen factor = 100 / 58 = 1.724 (SOM% = SOC% × 1.724).",
-      "eh": "1.724: जैविक पदार्थ में लगभग 58% कार्बन मानकर वैन बेमेलेन गुणांक 100/58 = 1.724 होता है (SOM% = SOC% × 1.724)।"
+      "a": 0,
+      "ee": "Sulfosulfuron (25 g a.i./ha) and Clodinafop-propargyl (60 g a.i./ha) at 30–35 DAS effectively control isoproturon-resistant Phalaris minor in wheat.",
+      "eh": "सल्फोसल्फ्यूरॉन (25 ग्राम/हे) और क्लोडिनाफॉप प्रतिरोधी गेहूँसा के नियंत्रण हेतु 30–35 दिन पर छिड़के जाते हैं।"
     },
     {
       "s": "A",
@@ -429,24 +429,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N49_N50",
-      "qe": "Which of the following statements accurately describes 'Backcross breeding method' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'प्रतीप संकरण (बैक्रॉस) विधि' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "The world's first documented case of herbicide resistance in India (1992–93) was reported in Phalaris minor against which herbicide?",
+      "qh": "भारत में शाकनाशी प्रतिरोध (Herbicide Resistance) का पहला प्रलेखित मामला (1992–93) गेहूँसा (Phalaris minor) में किस शाकनाशी के विरुद्ध दर्ज हुआ था?",
       "oe": [
-        "Papaya Ringspot Virus (PRSV, Potyvirus) is non-persistently aphid-transmitted; Papaya Leaf Curl Virus (Begomovirus) is whitefly-transmitted.",
-        "Phosphofructokinase (PFK-1) is the primary allosteric pacemaker enzyme of glycolysis, inhibited by high ATP/citrate and activated by AMP/ADP",
-        "Thin (25–50 µm) transparent LDPE sheets transmit shortwave solar radiation while trapping longwave heat (greenhouse effect), raising upper s",
-        "Backcross breeding repeatedly crosses F1 and subsequent resistant progenies to the Recurrent Parent, recovering >98% of its genome by BC6 wh"
+        "Atrazine",
+        "Isoproturon",
+        "Pendimethalin",
+        "Metribuzin"
       ],
       "oh": [
-        "पपीता रिंगस्पॉट विषाणु (PRSV) माहू द्वारा अस्थायी रूप से फैलता है, जबकि पपीता पर्ण कुंचन सफेद मक्खी से फैलता है।",
-        "फॉस्फोफ्रक्टोकाइनेज़ (PFK-1) ग्लाइकोलिसिस का मुख्य दर-निर्धारक नियामक एंजाइम है।",
-        "पतली पारदर्शी पॉलिथीन (25–50 माइक्रोन) लघु-तरंग सौर विकिरण को अंदर आने देती है और ऊष्मा रोककर ऊपरी मृदा तापमान 45–55°C तक बढ़ा देती है।",
-        "प्रतीप संकरण (Backcross) विधि में आवर्ती जनक से बार-बार संकरण कर BC6 तक >98% मूल जीनोम के साथ वांछित प्रतिरोधी जीन स्थानांतरित हो जाता है।"
+        "एट्राज़ीन",
+        "आइसोप्रोट्यूरॉन",
+        "पेंडीमेथालिन",
+        "मेट्रीब्यूज़िन"
       ],
-      "a": 3,
-      "ee": "Backcross breeding method: Backcross breeding repeatedly crosses F1 and subsequent resistant progenies to the Recurrent Parent, recovering >98% of its genome by BC6 while retaining the donor gene.",
-      "eh": "प्रतीप संकरण (बैक्रॉस) विधि: प्रतीप संकरण (Backcross) विधि में आवर्ती जनक से बार-बार संकरण कर BC6 तक >98% मूल जीनोम के साथ वांछित प्रतिरोधी जीन स्थानांतरित हो जाता है।"
+      "a": 1,
+      "ee": "R.K. Malik and S. Singh (HAU, Hisar) documented isoproturon resistance in Phalaris minor in 1992–93 across Haryana and Punjab.",
+      "eh": "1992–93 में हरियाणा व पंजाब में गेहूँसा (Phalaris minor) में आइसोप्रोट्यूरॉन के विरुद्ध भारत का पहला शाकनाशी प्रतिरोध दर्ज हुआ।"
     },
     {
       "s": "A",

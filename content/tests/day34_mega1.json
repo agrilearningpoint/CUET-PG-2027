@@ -9,24 +9,24 @@
   "questions": [
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Illite (Hydrous mica)' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'इलाइट (जलयोजित अभ्रक)' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Combined_N05_N06",
+      "qe": "Evaluate Statement I and Statement II:\nStatement I: Regarding Fruits set normally without insect pollination, Insect-proof netting excludes honeybees; gynoecious parthenocarpic cucumber hybrids set uniform, seedless, high-yielding frui.\nStatement II: Regarding Pectin and hemicellulose gums, Anaerobic/aerobic bacteria (Clostridium, Bacillus spp. at ~34°C) hydrolyze pectin and gums binding bast fibres to the stick w.",
+      "qh": "कथन I और कथन II का मूल्यांकन करें:\nकथन I: कीट परागण के बिना फल सामान्य रूप से बनते हैं के संदर्भ में, पॉलीहाउस की कीट-रोधी जाली मधुमक्खियों को रोकती है, अतः बिना परागण के फल बनाने वाली अनिषेकफलनी किस्में अनिवार्य होती हैं।।\nकथन II: पेक्टिन और हेमीसेल्युलोज गोंद के संदर्भ में, रेटिंग में सूक्ष्मजीव रेशों को तने से बांधने वाले पेक्टिन व गोंद को गला देते हैं जबकि सेल्युलोज रेशा सुरक्षित रहता है।।",
       "oe": [
-        "MIDH subsumed 5 major horticulture schemes/bodies: NHM, HMNEH, National Horticulture Board (NHB), Coconut Development Board (CDB), and Centr",
-        "Master horizons: O (organic), A (topsoil mineral + humus), E (eluviation), B (illuviation), C (weathered unconsolidated parent material), R ",
-        "Illite (2:1 non-expanding) and vermiculite strongly fix K+ and NH4+ ions whose unhydrated ionic radii closely match the hexagonal silica she",
-        "Harrington's rules: (1) Every 1% drop in moisture (5–14%) doubles seed life; (2) Every 5°C drop in temperature (0–50°C) doubles seed life."
+        "Statement I is incorrect, Statement II is correct",
+        "Both Statement I and Statement II are incorrect",
+        "Statement I is correct, Statement II is incorrect",
+        "Both Statement I and Statement II are correct"
       ],
       "oh": [
-        "MIDH में 5 प्रमुख उप-योजनाएँ/संस्थान शामिल हैं: NHM, HMNEH, राष्ट्रीय बागवानी बोर्ड (NHB), नारियल विकास बोर्ड (CDB) और केंद्रीय बागवानी संस्",
-        "R परत कठोर आधार चट्टान को, C संस्तर अपक्षयित पैतृक पदार्थ को तथा A+B मिलकर सोलम (Solum) को दर्शाते हैं।",
-        "इलाइट (2:1 अप्रसारशील) और वर्मिक्यूलाइट में K+ व NH4+ आयन षट्कोणीय छिद्रों में फँसकर प्रबल पोटैशियम स्थिरीकरण करते हैं।",
-        "हैरिंगटन नियम के अनुसार नमी में 1% कमी या तापमान में 5°C कमी होने पर बीज की भंडारण आयु लगभग दोगुनी हो जाती है।"
+        "कथन I गलत है, कथन II सही है",
+        "कथन I और कथन II दोनों गलत हैं",
+        "कथन I सही है, कथन II गलत है",
+        "कथन I और कथन II दोनों सही हैं"
       ],
-      "a": 2,
-      "ee": "Illite (Hydrous mica): Illite (2:1 non-expanding) and vermiculite strongly fix K+ and NH4+ ions whose unhydrated ionic radii closely match the hexagonal silica sheet cavities.",
-      "eh": "इलाइट (जलयोजित अभ्रक): इलाइट (2:1 अप्रसारशील) और वर्मिक्यूलाइट में K+ व NH4+ आयन षट्कोणीय छिद्रों में फँसकर प्रबल पोटैशियम स्थिरीकरण करते हैं।"
+      "a": 3,
+      "ee": "Both statements are verified: Fruits set normally without insect pollination & Pectin and hemicellulose gums.",
+      "eh": "दोनों कथन सत्य हैं: कीट परागण के बिना फल सामान्य रूप से बनते हैं और पेक्टिन और हेमीसेल्युलोज गोंद।"
     },
     {
       "s": "A",
@@ -114,24 +114,24 @@
     },
     {
       "s": "A",
-      "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes '10.0' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '10.0' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Subject_Test",
+      "qe": "What is the negative logarithm of soil water matric tension expressed in centimetres of water column height (pF = log10 h) at Field Capacity (0.33 bar ≈ 346 cm)?",
+      "qh": "क्षेत्र धारिता (0.33 बार ≈ 346 सेमी जल स्तंभ) पर मृदा जल तनाव का लघुगणक मान (pF = log10 h) लगभग कितना होता है?",
       "oe": [
-        "Notching above a bud blocks basipetal auxin (apical dominance) from upper shoots while allowing xylem water/cytokinins from below to reach t",
-        "Genetic crossing over occurs exclusively between non-sister chromatids of homologous chromosomes; sister-chromatid exchange produces no new ",
-        "IW / CPE = 0.75 => CPE = IW / 0.75 = 60 / 0.75 = 80 mm.",
-        "SAR = Na⁺ / sqrt[(Ca²⁺ + Mg²⁺) / 2] = 20 / sqrt[(6 + 2) / 2] = 20 / sqrt(4) = 20 / 2 = 10.0 (falls on the S1/S2 boundary)."
+        "2.53",
+        "0.0",
+        "4.18",
+        "7.0"
       ],
       "oh": [
-        "कली के ऊपर नॉचिंग करने से शीर्ष से आने वाला अवरोधक ऑक्सिन रुक जाता है और नीचे से जल व साइटोकाइनिन मिलने से कली फूट पड़ती है।",
-        "क्रॉसिंग ओवर केवल समजात गुणसूत्रों के नॉन-सिस्टर क्रोमैटिड्स के बीच होता है।",
-        "IW / CPE = 0.75 => CPE = 60 / 0.75 = 80 मिमी संचयी वाष्पीकरण होने पर सिंचाई दी जाएगी।",
-        "SAR = Na⁺ / √[(Ca²⁺ + Mg²⁺) / 2] = 20 / √[(6 + 2) / 2] = 20 / √4 = 20 / 2 = 10.0।"
+        "2.53",
+        "0.0",
+        "4.18",
+        "7.0"
       ],
-      "a": 3,
-      "ee": "10.0: SAR = Na⁺ / sqrt[(Ca²⁺ + Mg²⁺) / 2] = 20 / sqrt[(6 + 2) / 2] = 20 / sqrt(4) = 20 / 2 = 10.0 (falls on the S1/S2 boundary).",
-      "eh": "10.0: SAR = Na⁺ / √[(Ca²⁺ + Mg²⁺) / 2] = 20 / √[(6 + 2) / 2] = 20 / √4 = 20 / 2 = 10.0।"
+      "a": 0,
+      "ee": "Schofield's pF values: Saturation = 0; Field capacity (1/3 bar) = 2.53; Permanent wilting point (15 bar) = 4.18; Hygroscopic (31 bar) = 4.50; Oven-dry = 7.0.",
+      "eh": "स्कोफील्ड pF मान: संतृप्ति 0, क्षेत्र धारिता 2.53, स्थायी म्लानि बिंदु 4.18 और ओवन-शुष्क मृदा 7.0 होती है।"
     },
     {
       "s": "A",
@@ -177,24 +177,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N23_N24",
-      "qe": "Which of the following statements accurately describes 'Paraquat' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'पैराक्वाट' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Combined_N05_N06",
+      "qe": "In honeybee communication, the waggle dance is performed by foragers to indicate food sources located:",
+      "qh": "मधुमक्खियों के संचार में, श्रमिक मक्खियाँ वैगल नृत्य (Waggle dance) किस दूरी पर स्थित भोजन स्रोत को दर्शाने के लिए करती हैं?",
       "oe": [
-        "Paraquat (bipyridylium cation) binds tightly to negatively charged soil clay colloids, leaving zero biological residual activity in soil.",
-        "Berseem (Egyptian clover) is called the King of Fodder Crops (5-6 cuts, ~20% crude protein), whereas Lucerne (alfalfa) is called the Queen o",
-        "Amrapali (IARI) is planted at 2.5 m × 2.5 m = 6.25 m²/tree -> 10,000 / 6.25 = 1,600 trees/ha (vs 100 trees/ha at conventional 10 m × 10 m).",
-        "Richmond and Lang (1957) showed that kinetin (cytokinin) delays chlorophyll breakdown and protein loss in detached Xanthium leaves by mobili"
+        "Within 25 meters without direction",
+        "Beyond 100 meters with sun direction",
+        "Below 50 meters at night only",
+        "Inside the brood comb only"
       ],
       "oh": [
-        "पैराक्वाट धनावेशित होने के कारण मिट्टी के ऋणावेशित क्ले कणों से तुरंत चिपककर निष्क्रिय हो जाता है।",
-        "बरसीम को चारे की फसलों का राजा और रिजका (ल्यूसर्न) को चारे की फसलों की रानी कहा जाता है।",
-        "आम्रपाली को 2.5 मी × 2.5 मी पर लगाने से 10,000 / 6.25 = 1,600 वृक्ष प्रति हेक्टेयर लगते हैं।",
-        "रिचमंड और लैंग (1957) ने दर्शाया कि साइटोकाइनिन (काइनेटिन) पत्तियों में क्लोरोफिल और प्रोटीन के क्षरण को रोककर जीर्णता टालता है।"
+        "25 मीटर के भीतर बिना दिशा के",
+        "100 मीटर से अधिक दूर सूर्य की दिशा सहित",
+        "केवल रात्रि में 50 मीटर से कम दूरी पर",
+        "केवल ब्रूड कोष्ठ के अंदर"
       ],
-      "a": 0,
-      "ee": "Paraquat: Paraquat (bipyridylium cation) binds tightly to negatively charged soil clay colloids, leaving zero biological residual activity in soil.",
-      "eh": "पैराक्वाट: पैराक्वाट धनावेशित होने के कारण मिट्टी के ऋणावेशित क्ले कणों से तुरंत चिपककर निष्क्रिय हो जाता है।"
+      "a": 1,
+      "ee": "The round dance communicates food within ~50–100 m without direction; the waggle dance communicates both distance and direction relative to the sun for sources beyond 100 m.",
+      "eh": "राउंड नृत्य ~50–100 मीटर के भीतर भोजन दर्शाता है (बिना दिशा); वैगल नृत्य 100 मीटर से दूर स्थित भोजन की दूरी और सूर्य के सापेक्ष दिशा दोनों बताता है।"
     },
     {
       "s": "A",
@@ -345,24 +345,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N53_N54",
-      "qe": "Which of the following statements accurately describes 'Low fertility' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'निम्न उर्वरता' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Horticulture",
+      "qe": "In Canning technology, 'Exhausting' (heating filled open cans in a steam box to 80–85°C right before hermetic seaming) is a mandatory unit operation designed to:",
+      "qh": "डिब्बाबंदी (Canning) में वायुरुद्ध सील करने से ठीक पहले भरे खुले डिब्बों को 80–85°C भाप में गर्म करना ('एग्जॉस्टिंग') किसलिए अनिवार्य है?",
       "oe": [
-        "Olsen P (elemental P): Low <10 kg/ha, Medium 10–25 kg/ha, High >25 kg/ha (in P2O5: Low <22.5, Medium 22.5–56, High >56 kg/ha).",
-        "Training is practiced mainly in young trees to establish a strong, well-spaced scaffold architecture; pruning is a regular practice on beari",
-        "IBA (Indole-3-Butyric Acid, e.g., Seradix) is the premier rooting hormone due to high stability and localized action without causing excessi",
-        "TNAU Coimbatore bred CO-2, CO-5, and CO-6 specifically for high papain yield (1,500–1,600 kg dry papain/ha), tapped from 70–90 day old green"
+        "Add brine salt concentration",
+        "Expel air and create vacuum",
+        "Peel tough outer fruit skins",
+        "Cool cans down to 4 degrees C"
       ],
       "oh": [
-        "ओल्सन प्राप्य P (<10 किग्रा P/हेक्टेयर या <22.5 किग्रा P2O5/हेक्टेयर) 'निम्न' उर्वरता श्रेणी में आता है।",
-        "सधाई युवा वृक्षों को मजबूत ढाँचा व आकार देने हेतु की जाती है, जबकि छँटाई फलदार वृक्षों में वानस्पतिक वृद्धि व फलन संतुलन हेतु होती है।",
-        "इंडोल-3-ब्यूटिरिक अम्ल (IBA) नर्सरियों में कलमों से जड़ें निकालने हेतु सर्वाधिक प्रभावी कृत्रिम ऑक्सिन है।",
-        "TNAU कोयंबटूर की CO-2 और CO-5 किस्में सर्वाधिक पपेन (प्रोटियोलिटिक एंजाइम) उत्पादन हेतु विख्यात हैं।"
+        "नमक घोल सांद्रता बढ़ाने हेतु",
+        "वायु निकालकर निर्वात बनाने हेतु",
+        "कठोर फल छिलका उतारने हेतु",
+        "डिब्बों को 4°C तक ठंडा करने हेतु"
       ],
-      "a": 0,
-      "ee": "Low fertility: Olsen P (elemental P): Low <10 kg/ha, Medium 10–25 kg/ha, High >25 kg/ha (in P2O5: Low <22.5, Medium 22.5–56, High >56 kg/ha).",
-      "eh": "निम्न उर्वरता: ओल्सन प्राप्य P (<10 किग्रा P/हेक्टेयर या <22.5 किग्रा P2O5/हेक्टेयर) 'निम्न' उर्वरता श्रेणी में आता है।"
+      "a": 1,
+      "ee": "Exhausting expels dissolved oxygen/air from headspace, creating a partial vacuum after sealing and cooling that prevents internal tin corrosion, bulging, and aerobic spoilage.",
+      "eh": "एग्जॉस्टिंग से डिब्बे की हवा निकलकर सील होने के बाद आंशिक निर्वात बनता है, जिससे जंग, फूलना और खराब होना रुकता है।"
     },
     {
       "s": "A",
@@ -618,24 +618,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N19_N20",
-      "qe": "Which of the following statements accurately describes 'Stomata open for CO2 must lose H2O' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'CO2 हेतु खुले रंध्रों से जल हानि अनिवार्य है' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Subject_Test",
+      "qe": "In summer squash (Cucurbita pepo), fruit colour segregates in a 12 White : 3 Yellow : 1 Green ratio in F2, demonstrating which type of gene interaction?",
+      "qh": "समर स्क्वैश (Cucurbita pepo) में F2 पीढ़ी में फल का रंग 12 सफेद : 3 पीला : 1 हरा अनुपात में पृथक होता है, जो किस जीन अन्योन्यक्रिया को दर्शाता है?",
       "oe": [
-        "Leaves must keep stomata open to admit atmospheric CO2 for photosynthesis, inevitably losing >98% of absorbed water as vapour while gaining ",
-        "IVLP emphasized Technology Assessment and Refinement (TAR) in farmers' own diverse agro-ecosystems with active farmer participation.",
-        "Benzimidazoles (Carbendazim, Benomyl, Thiophanate-methyl) bind to fungal β-tubulin, preventing mitotic spindle formation and cell division.",
-        "Cotton is extremely sensitive to auxin-type 2,4-D drift, developing severe epinasty, cupping, and finger-like (shoe-string/strapping) leaf m"
+        "Polymeric gene action",
+        "Recessive epistasis",
+        "Duplicate epistasis",
+        "Dominant epistasis"
       ],
       "oh": [
-        "प्रकाश-संश्लेषण हेतु CO2 ग्रहण करने के लिए रंध्र खुलना अनिवार्य है, जिससे 98% से अधिक जल वाष्प रूप में उड़ जाता है; साथ ही यह पत्ती को ठंडा ",
-        "IVLP का मुख्य उद्देश्य किसानों की सक्रिय भागीदारी से उनके खेत की परिस्थितियों में तकनीक का मूल्यांकन व परिष्करण (TAR) करना था।",
-        "बेंजिमिडाजोल समूह (कार्बेंडाजिम, बेनोमिल) कवक के बीटा-ट्यूबलिन से जुड़कर सूत्री विभाजन (Mitosis) को अवरुद्ध कर देते हैं।",
-        "कपास 2,4-D के प्रति अत्यंत संवेदनशील है; इसके संपर्क से नई पत्तियाँ सिकुड़कर उँगली-नुमा (Strapping) हो जाती हैं।"
+        "पॉलीमेरिक जीन क्रिया",
+        "अप्रभावी एपिस्टैसिस",
+        "डुप्लीकेट एपिस्टैसिस",
+        "प्रभावी एपिस्टैसिस"
       ],
-      "a": 0,
-      "ee": "Stomata open for CO2 must lose H2O: Leaves must keep stomata open to admit atmospheric CO2 for photosynthesis, inevitably losing >98% of absorbed water as vapour while gaining evaporative cooling and mineral ascent.",
-      "eh": "CO2 हेतु खुले रंध्रों से जल हानि अनिवार्य है: प्रकाश-संश्लेषण हेतु CO2 ग्रहण करने के लिए रंध्र खुलना अनिवार्य है, जिससे 98% से अधिक जल वाष्प रूप में उड़ जाता है; साथ ही यह पत्ती को ठंडा रखता है।"
+      "a": 3,
+      "ee": "Dominant epistasis (12:3:1) occurs when a dominant allele (W) at one locus masks expression of both dominant and recessive alleles at the second locus (Y/y).",
+      "eh": "प्रभावी एपिस्टैसिस (12:3:1) में एक लोकस का प्रभावी अलील दूसरे लोकस के सभी अलीलों की अभिव्यक्ति को ढँक देता है।"
     },
     {
       "s": "A",
@@ -660,24 +660,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N19_N20",
-      "qe": "Which of the following statements accurately describes 'Pleiotropy' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'बहुप्रभाविता (Pleiotropy)' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Combined_N13_N14",
+      "qe": "Acid sulphate (Kari) coastal soils become extremely acidic upon drainage and aeration primarily due to the oxidation of:",
+      "qh": "तटीय अम्ल सल्फेट (कारी) मृदाएँ जल निकास व वातन के बाद अत्यधिक अम्लीय मुख्यतः किसके ऑक्सीकरण से होती हैं?",
       "oe": [
-        "Manning's equation governs uniform open-channel gravity flow (grassed waterways, lined/unlined canals) from roughness coefficient (n), hydra",
-        "For substitutes (tea & coffee), a price rise in one raises demand for the other (Ec > 0); for complements (tractor & diesel), a price rise i",
-        "Pleiotropy = one gene affecting multiple traits (contrasted with polygenic inheritance = many genes affecting one trait).",
-        "European/temperate orange carrots (Nantes, Chantney) are rich in Beta-carotene (pro-vitamin A), whereas Asiatic/tropical red-purple carrots"
+        "Dolomite (CaMg(CO3)2)",
+        "Gypsum (CaSO4)",
+        "Iron pyrite (FeS2)",
+        "Calcium carbonate (CaCO3)"
       ],
       "oh": [
-        "मैनिंग सूत्र खुली नालियों, घासयुक्त जलमार्गों व नहरों में गुरुत्वीय जल प्रवाह वेग की गणना करता है।",
-        "प्रतिस्थापन वस्तुओं के लिए आड़ी लोच धनात्मक (Ec > 0) तथा पूरक वस्तुओं के लिए ऋणात्मक (Ec < 0) होती है।",
-        "एक जीन द्वारा अनेक लक्षणों का नियंत्रण बहुप्रभाविता (Pleiotropy) कहलाता है, जबकि अनेक जीनों द्वारा एक लक्षण का नियंत्रण बहुजीनी वंशागति है।",
-        "यूरोपीय नारंगी गाजर में बीटा-कैरोटीन और एशियाई लाल-बैंगनी गाजर में लाइकोपीन व एंथोसायनिन वर्णक प्रमुख होते हैं।"
+        "डोलोमाइट (CaMg(CO3)2)",
+        "जिप्सम (CaSO4)",
+        "आयरन पाइराइट (FeS2)",
+        "कैल्शियम कार्बोनेट (CaCO3)"
       ],
       "a": 2,
-      "ee": "Pleiotropy: Pleiotropy = one gene affecting multiple traits (contrasted with polygenic inheritance = many genes affecting one trait).",
-      "eh": "बहुप्रभाविता (Pleiotropy): एक जीन द्वारा अनेक लक्षणों का नियंत्रण बहुप्रभाविता (Pleiotropy) कहलाता है, जबकि अनेक जीनों द्वारा एक लक्षण का नियंत्रण बहुजीनी वंशागति है।"
+      "ee": "When waterlogged Kari soils are drained and aerated, reduced iron pyrite (FeS2) oxidizes to sulphuric acid (H2SO4) and yellow jarosite, dropping pH below 4.0.",
+      "eh": "जलभराव वाली कारी मृदाओं से जल निकास होने पर आयरन पाइराइट (FeS2) का ऑक्सीकरण सल्फ्यूरिक अम्ल (H2SO4) व पीले जैरोसाइट में हो जाता है, जिससे pH 4.0 से नीचे गिर जाता है।"
     },
     {
       "s": "A",
@@ -723,24 +723,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N51_N52",
-      "qe": "Which of the following statements accurately describes 'Flat fan nozzle' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'फ्लैट फैन नोज़ल' के बारे में कौन-सा कथन सही है?",
+      "source_type": "Combined_N05_N06",
+      "qe": "For proper gel formation (gelation) in fruit jelly preparation, which pH range is considered optimum?",
+      "qh": "फल जेली निर्माण में उत्तम जेल (Gelation) बनने के लिए कौन-सा pH परास सर्वोत्तम माना जाता है?",
       "oe": [
-        "Flat fan and flood jet nozzles deliver large uniform droplets with minimal drift, ideal for soil-applied herbicides; hollow cone nozzles are",
-        "Federer's Augmented Block Design (1956) replicates only the standard check varieties across blocks to estimate block effects and error, whil",
-        "Crop loans up to Rs 3 lakh are offered at 7% p.a. (with interest subvention to banks), plus a 3% Prompt Repayment Incentive (PRI) for timely",
-        "Type I error (α, level of significance, producer's risk) = Rejecting true H0; Type II error (β, consumer's risk) = Failing to reject false H"
+        "pH 5.5–6.0",
+        "pH 2.0–2.4",
+        "pH 3.1–3.3",
+        "pH 4.5–5.0"
       ],
       "oh": [
-        "फ्लैट फैन व फ्लड जेट नोज़ल शाकनाशी हेतु सर्वोत्तम हैं, जबकि हॉलो कोन नोज़ल कीटनाशी व कवकनाशी छिड़काव के लिए उपयुक्त हैं।",
-        "फेडरर का ऑगमेंटेड ब्लॉक अभिकल्प (1956) केवल मानक चेक किस्मों की पुनरावृत्ति कर सैकड़ों अपुनरावृत्त नई लाइनों का सटीक मूल्यांकन करता है।",
-        "₹3 लाख तक के फसल ऋण पर 7% ब्याज दर है, और समय पर भुगतान करने पर 3% अतिरिक्त प्रोत्साहन (PRI) मिलने से प्रभावी ब्याज दर केवल 4% प्रति वर्ष रह",
-        "सत्य H0 को अस्वीकार करना प्रकार I त्रुटि (α) तथा असत्य H0 को स्वीकार करना प्रकार II त्रुटि (β) कहलाता है।"
+        "pH 5.5–6.0",
+        "pH 2.0–2.4",
+        "pH 3.1–3.3",
+        "pH 4.5–5.0"
       ],
-      "a": 0,
-      "ee": "Flat fan nozzle: Flat fan and flood jet nozzles deliver large uniform droplets with minimal drift, ideal for soil-applied herbicides; hollow cone nozzles are for insecticides/fungicides.",
-      "eh": "फ्लैट फैन नोज़ल: फ्लैट फैन व फ्लड जेट नोज़ल शाकनाशी हेतु सर्वोत्तम हैं, जबकि हॉलो कोन नोज़ल कीटनाशी व कवकनाशी छिड़काव के लिए उपयुक्त हैं।"
+      "a": 2,
+      "ee": "Optimum jelly gelation requires pectin (0.5–1.0%), sugar (65–68% TSS), and organic acid maintaining pH 3.1–3.3.",
+      "eh": "उत्तम जेली बनने के लिए पेक्टिन (0.5–1.0%), शर्करा (65–68% TSS) और कार्बनिक अम्ल द्वारा नियंत्रित pH 3.1–3.3 आवश्यक है।"
     },
     {
       "s": "A",
@@ -828,24 +828,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N19_N20",
-      "qe": "Which of the following statements accurately describes '1.0 mmhos/cm' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '1.0 mmhos/cm' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Which specialized type of maize (Zea mays) is predominantly cultivated in India for commercial grain production and has hard starch surrounding a soft starchy core?",
+      "qh": "भारत में व्यावसायिक अनाज उत्पादन हेतु प्रमुख रूप से उगाई जाने वाली मक्का (Zea mays) की किस श्रेणी में नरम स्टार्च के चारों ओर कठोर स्टार्च की परत होती है?",
       "oe": [
-        "Podzolization removes sesquioxides and humus leaving a bleached silica-rich E horizon; laterization removes silica leaving sesquioxides behi",
-        "1 dS/m (deciSiemens per metre, SI unit) = 1 mmhos/cm (older CGS unit) ≈ 640 ppm total dissolved salts (TDS).",
-        "Benzimidazoles (Carbendazim, Benomyl, Thiophanate-methyl) bind to fungal β-tubulin, preventing mitotic spindle formation and cell division.",
-        "Low Ca²⁺ (or high K/Ca and Mg/Ca ratio) weakens cell membranes in apple cortex, causing bitter pit; pre-harvest CaCl2 sprays (0.5%) control "
+        "Zea mays indurata",
+        "Zea mays indentata",
+        "Zea mays everta",
+        "Zea mays saccharata"
       ],
       "oh": [
-        "पॉडज़ोलीकरण में सेस्क्वीऑक्साइड व ह्यूमस नीचे निक्षालित होते हैं और सिलिका शेष रहती है; लैटेराइज़ेशन में इसके विपरीत सिलिका निक्षालित होती ह",
-        "1 dS/m = 1 mmhos/cm (≈ 640 ppm कुल घुलित लवण) होता है।",
-        "बेंजिमिडाजोल समूह (कार्बेंडाजिम, बेनोमिल) कवक के बीटा-ट्यूबलिन से जुड़कर सूत्री विभाजन (Mitosis) को अवरुद्ध कर देते हैं।",
-        "निम्न कैल्शियम या उच्च K/Ca अनुपात से सेब में बिटर पिट होता है; तुड़ाई पूर्व 0.5% कैल्शियम क्लोराइड छिड़काव से यह नियंत्रित होता है।"
+        "ज़िया मेज़ इंडुराटा",
+        "ज़िया मेज़ इंडेंटाटा",
+        "ज़िया मेज़ एवर्टा",
+        "ज़िया मेज़ सैकेराटा"
       ],
-      "a": 1,
-      "ee": "1.0 mmhos/cm: 1 dS/m (deciSiemens per metre, SI unit) = 1 mmhos/cm (older CGS unit) ≈ 640 ppm total dissolved salts (TDS).",
-      "eh": "1.0 mmhos/cm: 1 dS/m = 1 mmhos/cm (≈ 640 ppm कुल घुलित लवण) होता है।"
+      "a": 0,
+      "ee": "Zea mays indurata (Flint corn) dominates India; indentata is Dent corn (USA); everta is Popcorn; saccharata is Sweet corn.",
+      "eh": "ज़िया मेज़ इंडुराटा (फ्लिंट कॉर्न) भारत में प्रमुख है; इंडेंटाटा (डेंट कॉर्न, USA), एवर्टा (पॉपकॉर्न) और सैकेराटा (स्वीट कॉर्न) हैं।"
     },
     {
       "s": "A",
@@ -1038,24 +1038,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N29_N30",
-      "qe": "Which of the following statements accurately describes 'Guava and apple clonal stocks' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'अमरूद एवं सेब क्लोनल मूलवृंत' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Quality Protein Maize (QPM) cultivars such as HQPM-1 and Shaktiman-1 carry which mutant gene that nearly doubles lysine and tryptophan content?",
+      "qh": "HQPM-1 और शक्तिमान-1 जैसी क्वालिटी प्रोटीन मक्का (QPM) किस्मों में कौन सा उत्परिवर्ती जीन लाइसिन व ट्रिप्टोफैन की मात्रा लगभग दोगुनी करता है?",
       "oe": [
-        "ETL is the operational density at which control measures must be initiated so that the rising pest population is checked before it reaches E",
-        "SOS3 (Ca²⁺ sensor) activates SOS2 (kinase), which phosphorylates SOS1 (plasma membrane Na⁺/H⁺ antiporter) to efflux Na⁺; NHX1 sequesters Na⁺",
-        "Bispyribac-sodium (Nominee Gold, 25 g a.i./ha at 15–25 DAS/DAT) is an ALS inhibitor giving broad-spectrum post-emergence weed control in ric",
-        "Stooling (mound layering) is the cheapest, fastest commercial method for guava (standardized by Majumdar & Mukherjee) and clonal apple roots"
+        "Norin-10 gene",
+        "Opaque-2 gene",
+        "Dee-Geo-Woo-Gen",
+        "Tift-23A gene"
       ],
       "oh": [
-        "ETL पर नियंत्रण शुरू करने से इतना समय मिल जाता है कि बढ़ती कीट संख्या EIL (आर्थिक क्षति) तक पहुँचने से पहले ही रुक जाए।",
-        "SOS1 प्लाज़्मा झिल्ली पर Na⁺/H⁺ एंटीपोर्टर है जो Na⁺ को बाहर निकालता है, जबकि NHX1, Na⁺ को रसधानी (Vacuole) में बंद करता है।",
-        "बिस्पाइरीबैक-सोडियम (25 ग्राम सक्रिय तत्व/हे.) धान में घास, मोथा व चौड़ी पत्ती खरपतवारों का व्यापक अंकुरण-पश्चात नियंत्रण करता है।",
-        "स्टूलिंग (माउंड लेयरिंग) अमरूद तथा सेब के क्लोनल मूलवृंत (M व MM श्रेणी) तैयार करने की सबसे सरल व व्यावसायिक विधि है।"
+        "नोरिन-10 जीन",
+        "ओपेक-2 जीन",
+        "डी-जियो-वू-जेन",
+        "टिफ्ट-23A जीन"
       ],
-      "a": 3,
-      "ee": "Guava and apple clonal stocks: Stooling (mound layering) is the cheapest, fastest commercial method for guava (standardized by Majumdar & Mukherjee) and clonal apple rootstocks (M-series, MM-series).",
-      "eh": "अमरूद एवं सेब क्लोनल मूलवृंत: स्टूलिंग (माउंड लेयरिंग) अमरूद तथा सेब के क्लोनल मूलवृंत (M व MM श्रेणी) तैयार करने की सबसे सरल व व्यावसायिक विधि है।"
+      "a": 1,
+      "ee": "The recessive Opaque-2 (o2) gene (with endosperm modifiers developed by S.K. Vasal & E. Villegas) boosts lysine and tryptophan in QPM.",
+      "eh": "ओपेक-2 (o2) जीन मक्का के प्रोटीन में लाइसिन और ट्रिप्टोफैन अमीनो अम्लों की मात्रा को लगभग दोगुना कर देता है।"
     },
     {
       "s": "A",
@@ -1143,24 +1143,24 @@
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Which of the following statements accurately describes '68% TSS and 45% fruit' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '68% TSS और 45% फल' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "In Maize, which two growth stages are the most critical for irrigation where moisture stress causes severe pollen desiccation and poor cob filling?",
+      "qh": "मक्का में सिंचाई की कौन सी दो अवस्थाएँ सर्वाधिक क्रांतिक हैं, जहाँ नमी की कमी से पराग सूखने और भुट्टे में दाने न भरने की समस्या होती है?",
       "oe": [
-        "Chisel ploughing (subsoiling to 45–50 cm at 50 cm intervals every 2–3 years) shatters subsoil hardpans; a 400 kg stone roller is used specif",
-        "Podzolization removes sesquioxides and humus leaving a bleached silica-rich E horizon; laterization removes silica leaving sesquioxides behi",
-        "Thrips tabaci rasps leaf epidermis causing silvery streaks and distorted bulbs, transmits Iris Yellow Spot Virus (IYSV), and predisposes lea",
-        "FPO standards: Jam = >=68% TSS, >=45% fruit; Jelly/Marmalade = >=65% TSS, >=45% fruit extract; Squash = >=40% TSS, >=25% juice; RTS = >=10% "
+        "Emergence and knee-high",
+        "Knee-high and milk stage",
+        "Tasseling and silking",
+        "Dough and maturity"
       ],
       "oh": [
-        "45–50 सेमी गहराई तक चिज़ल हल (सबसॉइलर) चलाकर कठोर परत तोड़ी जाती है; 400 किग्रा पत्थर रोलर फूली हुई धान मृदा (Fluffy paddy soil) हेतु प्रयुक",
-        "पॉडज़ोलीकरण में सेस्क्वीऑक्साइड व ह्यूमस नीचे निक्षालित होते हैं और सिलिका शेष रहती है; लैटेराइज़ेशन में इसके विपरीत सिलिका निक्षालित होती ह",
-        "प्याज थ्रिप्स पत्तियों पर चाँदी जैसी धारियाँ बनाता है और आइरिस येलो स्पॉट विषाणु (IYSV) फैलाता है।",
-        "FPO मानक: जैम = 68% TSS, 45% फल; जेली = 65% TSS, 45% रस; स्क्वैश = 40% TSS, 25% रस; RTS = 10% TSS, 10% रस।"
+        "अंकुरण व घुटना अवस्था",
+        "घुटना व दूधिया अवस्था",
+        "टैसलिंग व सिल्किंग",
+        "आटा व पकाव अवस्था"
       ],
-      "a": 3,
-      "ee": "68% TSS and 45% fruit: FPO standards: Jam = >=68% TSS, >=45% fruit; Jelly/Marmalade = >=65% TSS, >=45% fruit extract; Squash = >=40% TSS, >=25% juice; RTS = >=10% TSS, >=10% juice.",
-      "eh": "68% TSS और 45% फल: FPO मानक: जैम = 68% TSS, 45% फल; जेली = 65% TSS, 45% रस; स्क्वैश = 40% TSS, 25% रस; RTS = 10% TSS, 10% रस।"
+      "a": 2,
+      "ee": "Tasseling (male flowering) and silking (female emergence) are the most moisture-sensitive stages in maize.",
+      "eh": "टैसलिंग (नर पुष्प) और सिल्किंग (मादा रेशे निकलना) मक्का में सिंचाई की सबसे संवेदनशील अवस्थाएँ हैं।"
     },
     {
       "s": "A",
@@ -1354,23 +1354,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'A-2, B-3, C-1, D-4' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'A-2, B-3, C-1, D-4' के बारे में कौन-सा कथन सही है?",
+      "qe": "Young drought-stressed sorghum (Sorghum bicolor) plants become toxic to grazing livestock due to accumulation of which cyanogenic glucoside?",
+      "qh": "सूखे से प्रभावित छोटी ज्वार (Sorghum bicolor) की फसल चरने वाले पशुओं के लिए किस सायनोजेनिक ग्लूकोसाइड के संचय के कारण विषाक्त हो जाती है?",
       "oe": [
-        "Normal distribution empirical rule: ±1σ covers 68.26%, ±2σ covers 95.44%, and ±3σ covers 99.73% of observations; skewness = 0 and kurtosis β",
-        "Methionine -> SAM -> ACC (via ACC synthase, rate-limiting) -> Ethylene (via ACC oxidase, requiring O2). AVG and AOA inhibit ACC synthase.",
-        "Planning Commission = 15 ACZs; NBSS&LUP = 20 AERs and 60 AESRs; NARP (ICAR) = 127 Agro-Climatic Zones.",
-        "Complementary genes = 9:7; Supplementary/Recessive epistasis = 9:3:4; Dominant epistasis = 12:3:1; Duplicate dominant genes = 15:1."
+        "Gossypol",
+        "Oxalic acid",
+        "Erucic acid",
+        "Dhurrin"
       ],
       "oh": [
-        "सामान्य बंटन में ±1σ के भीतर 68.26%, ±2σ में 95.44% और ±3σ के भीतर 99.73% प्रेक्षण आते हैं।",
-        "मेथियोनीन -> SAM -> ACC (ACC सिंथेज, दर-निर्धारक) -> एथिलीन (ACC ऑक्सीडेज, ऑक्सीजन आवश्यक)।",
-        "योजना आयोग = 15, NBSS&LUP = 20 AER व 60 AESR, तथा NARP (ICAR) = 127 कृषि-जलवायु क्षेत्र।",
-        "पूरक जीन अनुपात 9:7, अप्रभावी एपिस्टैसिस 9:3:4, प्रभावी एपिस्टैसिस 12:3:1 और डुप्लीकेट जीन 15:1 होता है।"
+        "गॉसिपॉल",
+        "ऑक्सैलिक अम्ल",
+        "इरूसिक अम्ल",
+        "धुर्रिन (Dhurrin)"
       ],
-      "a": 2,
-      "ee": "A-2, B-3, C-1, D-4: Planning Commission = 15 ACZs; NBSS&LUP = 20 AERs and 60 AESRs; NARP (ICAR) = 127 Agro-Climatic Zones.",
-      "eh": "A-2, B-3, C-1, D-4: योजना आयोग = 15, NBSS&LUP = 20 AER व 60 AESR, तथा NARP (ICAR) = 127 कृषि-जलवायु क्षेत्र।"
+      "a": 3,
+      "ee": "Young sorghum leaves (<45 DAS) accumulate Dhurrin, which hydrolyzes to toxic HCN (prussic acid) in the rumen; danger declines after flowering.",
+      "eh": "छोटी ज्वार (<45 दिन) में धुर्रिन संचित होता है जो पशु के पेट में विषाक्त HCN (प्रूसिक अम्ल) बनाता है।"
     },
     {
       "s": "A",
@@ -1458,24 +1458,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N35_N36",
-      "qe": "Which of the following statements accurately describes '3 NADH, 1 FADH2, 1 GTP' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '3 NADH, 1 FADH2, 1 GTP' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Sorghum is known to cause 'Sorghum Sickness' (temporary nitrogen immobilization) in the succeeding crop primarily because of its:",
+      "qh": "ज्वार की कटाई के बाद अगली फसल में 'ज्वार प्रभाव' (अस्थायी नाइट्रोजन स्थिरीकरण) मुख्यतः किस कारण से होता है?",
       "oe": [
-        "Boron (absorbed as uncharged boric acid H3BO3) governs pollen fertility, sugar transport, and cell wall rhamnogalacturonan-II cross-linking;",
-        "r-strategists have small body size, short generation time, high intrinsic rate of increase (rm), high dispersal, and boom-and-bust dynamics",
-        "One cumec flowing for B days supplies 86,400 × B m³; dividing by D × 10,000 m² yields Δ = 8.64 × B / D (in metres).",
-        "Per Acetyl-CoA entering TCA: 3 NADH + 1 FADH2 + 1 GTP (substrate-level phosphorylation) + 2 CO2; per Glucose (2 Acetyl-CoA): double these nu"
+        "High C:N ratio stubbles",
+        "Low C:N ratio stubbles",
+        "High root exudate acidity",
+        "Deep taproot compaction"
       ],
       "oh": [
-        "बोरॉन (H3BO3 रूप में अवशोषित) पराग नलिका विकास, शर्करा स्थानांतरण व कोशिका भित्ति मजबूती हेतु अनिवार्य है।",
-        "r-रणनीतिकार कीटों में छोटा आकार, अल्प जीवनचक्र, अत्यधिक प्रजनन दर (rm) और अस्थायी फसल आवासों में तीव्र प्रसार होता है।",
-        "एक क्यूमेक जल B दिनों में 86,400 × B घन मीटर पानी देता है; क्षेत्रफल (D हे.) से भाग देने पर Δ = 8.64 × B / D मिलता है।",
-        "प्रति एसिटाइल-CoA क्रेब्स चक्र से 3 NADH, 1 FADH2, 1 GTP और 2 CO2 बनते हैं (प्रति ग्लूकोज इसका दोगुना)।"
+        "उच्च C:N अनुपात ठूंठ",
+        "कम C:N अनुपात ठूंठ",
+        "अम्लीय जड़ स्राव",
+        "गहरी मूसला जड़ जमाव"
       ],
-      "a": 3,
-      "ee": "3 NADH, 1 FADH2, 1 GTP: Per Acetyl-CoA entering TCA: 3 NADH + 1 FADH2 + 1 GTP (substrate-level phosphorylation) + 2 CO2; per Glucose (2 Acetyl-CoA): double these numbers.",
-      "eh": "3 NADH, 1 FADH2, 1 GTP: प्रति एसिटाइल-CoA क्रेब्स चक्र से 3 NADH, 1 FADH2, 1 GTP और 2 CO2 बनते हैं (प्रति ग्लूकोज इसका दोगुना)।"
+      "a": 0,
+      "ee": "Sorghum stubbles have a wide C:N ratio (~60–80:1), causing soil microbes to immobilize available N during decomposition (needs +25% extra N for next crop).",
+      "eh": "ज्वार के ठूंठों का C:N अनुपात उच्च होता है, जिससे अपघटन के समय सूक्ष्मजीव मिट्टी का उपलब्ध N बाँध लेते हैं।"
     },
     {
       "s": "A",
@@ -1564,23 +1564,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Delayed harvesting and high humidity' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'देर से तुड़ाई और उच्च आर्द्रता से' के बारे में कौन-सा कथन सही है?",
+      "qe": "The world's first commercial hybrid of Pearl Millet (Bajra), 'HB-1' (1965), was developed at PAU Ludhiana by Dr. D.S. Athwal using which CMS source?",
+      "qh": "विश्व का पहला व्यावसायिक बाजरा संकर 'HB-1' (1965) पीएयू लुधियाना में डॉ. डी.एस. अथवाल द्वारा किस CMS स्रोत से विकसित किया गया था?",
       "oe": [
-        "RSC classification (Eaton): <1.25 meq/L = Safe; 1.25–2.5 meq/L = Marginal; >2.5 meq/L = Unsuitable due to high sodicity hazard.",
-        "Self-pollinated wheat, rice, barley, oats, and soybean require 3 m isolation for both Foundation and Certified seed; cross-pollinated maize ",
-        "Active K+ influx lowers guard-cell osmotic potential, drawing water in to increase turgor and open stomata; ABA triggers K+ efflux to close ",
-        "Granulation (crystallization) worsens with late harvest, high RH, excessive N/irrigation, and vigorous Rough Lemon rootstock; spraying 2,4-D"
+        "Combine Kafir-60",
+        "Tift-23A",
+        "Wild Abortive (WA)",
+        "Texas (T) cytoplasm"
       ],
       "oh": [
-        "ईटन वर्गीकरण के अनुसार RSC <1.25 सुरक्षित, 1.25–2.5 सीमांत तथा >2.5 meq/L सिंचाई हेतु अनुपयुक्त माना जाता है।",
-        "स्व-परागित गेहूँ, धान और सोयाबीन में आधार व प्रमाणित बीज दोनों हेतु न्यूनतम पृथक्करण दूरी 3 मीटर निर्धारित है।",
-        "पोटैशियम (K+) का द्वार कोशिकाओं में प्रवेश स्फीति बढ़ाकर रंध्र खोलता है और निकास रंध्र बंद करता है।",
-        "देर से तुड़ाई, अधिक आर्द्रता और अत्यधिक नाइट्रोजन से ग्रेन्यूलेशन बढ़ता है; समय पर तुड़ाई व जिंक/चूना छिड़काव से इसे कम करते हैं।"
+        "कंबाइन काफिर-60",
+        "टिफ्ट-23A",
+        "वाइल्ड एबॉर्टिव (WA)",
+        "टेक्सास (T) साइटोप्लाज्म"
       ],
-      "a": 3,
-      "ee": "Delayed harvesting and high humidity: Granulation (crystallization) worsens with late harvest, high RH, excessive N/irrigation, and vigorous Rough Lemon rootstock; spraying 2,4-D (15 ppm) or lime + ZnSO4 reduces it.",
-      "eh": "देर से तुड़ाई और उच्च आर्द्रता से: देर से तुड़ाई, अधिक आर्द्रता और अत्यधिक नाइट्रोजन से ग्रेन्यूलेशन बढ़ता है; समय पर तुड़ाई व जिंक/चूना छिड़काव से इसे कम करते हैं।"
+      "a": 1,
+      "ee": "HB-1 = Tift-23A × BIL-3B; Combine Kafir-60 is the CMS source in Sorghum (CSH-1); WA is used in Rice; T-cytoplasm in Maize.",
+      "eh": "बाजरा HB-1 में टिफ्ट-23A, ज्वार CSH-1 में कंबाइन काफिर-60 और धान में WA साइटोप्लाज्म का उपयोग हुआ।"
     },
     {
       "s": "A",
@@ -1669,23 +1669,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "Which of the following statements accurately describes 'Podzolization' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'पॉडज़ोलीकरण' के बारे में कौन-सा कथन सही है?",
+      "qe": "White bud disease in maize seedlings, marked by pale yellow-to-white interveinal striping on newly emerging leaves, is caused by deficiency of:",
+      "qh": "मक्का के पौधों में 'सफेद कली रोग' (White Bud), जिसमें नई पत्तियों पर हल्की पीली-सफेद धारियाँ बनती हैं, किसकी कमी से होता है?",
       "oe": [
-        "Podzolization removes sesquioxides and humus leaving a bleached silica-rich E horizon; laterization removes silica leaving sesquioxides behi",
-        "Aphelenchoides besseyi survives beneath rice hulls as dormant nematodes and is managed by hot water seed treatment at 52–55°C for 10–15 minu",
-        "Bt protoxins dissolve in the alkaline lepidopteran midgut (pH > 9), activate via proteases, bind epithelial receptors, and create lytic pore",
-        "Methyl eugenol is a parapheromone lure used in Male Annihilation Technique (MAT) against Oriental fruit fly (Bactrocera dorsalis); cue-lure "
+        "Iron",
+        "Boron",
+        "Zinc",
+        "Copper"
       ],
       "oh": [
-        "पॉडज़ोलीकरण में सेस्क्वीऑक्साइड व ह्यूमस नीचे निक्षालित होते हैं और सिलिका शेष रहती है; लैटेराइज़ेशन में इसके विपरीत सिलिका निक्षालित होती ह",
-        "एफेलेंकोइड्स बेसेई धान के छिलके के नीचे सुप्त रहता है; इसका नियंत्रण 52–55°C गर्म पानी बीजोपचार (10–15 मिनट) से होता है।",
-        "बीटी प्रोटॉक्सिन कीट की क्षारीय मध्यांत्र में सक्रिय होकर उपकला कोशिकाओं में छिद्र बना देते हैं, जिससे लार्वा की मृत्यु हो जाती है।",
-        "मिथाइल यूजीनॉल ओरिएंटल फल मक्खी (Bactrocera dorsalis) के नरों को आकर्षित करता है, जबकि क्यू-ल्योर तरबूज मक्खी हेतु प्रयुक्त होता है।"
+        "लौह (Fe)",
+        "बोरॉन (B)",
+        "जस्ता (Zn)",
+        "ताँबा (Cu)"
       ],
-      "a": 0,
-      "ee": "Podzolization: Podzolization removes sesquioxides and humus leaving a bleached silica-rich E horizon; laterization removes silica leaving sesquioxides behind in warm tropics.",
-      "eh": "पॉडज़ोलीकरण: पॉडज़ोलीकरण में सेस्क्वीऑक्साइड व ह्यूमस नीचे निक्षालित होते हैं और सिलिका शेष रहती है; लैटेराइज़ेशन में इसके विपरीत सिलिका निक्षालित होती है।"
+      "a": 2,
+      "ee": "Zinc deficiency causes White Bud in maize and Khaira in rice; controlled by 25 kg/ha ZnSO4 soil application or 0.5% foliar spray.",
+      "eh": "जस्ता (Zn) की कमी से मक्का में सफेद कली (White Bud) और धान में खैरा रोग होता है।"
     },
     {
       "s": "A",
@@ -1815,24 +1815,24 @@
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Puducherry (Pondicherry)' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'पुदुचेरी (पांडिचेरी)' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "Which minor millet is uniquely renowned for the highest calcium content (~344 mg/100 g grain) among all cereals and millets?",
+      "qh": "सभी अनाजों और मोटे अनाजों (Millets) में सर्वाधिक कैल्शियम (~344 मिग्रा/100 ग्रा) की मात्रा के लिए कौन सा लघु धान्य प्रसिद्ध है?",
       "oe": [
-        "Paraquat (bipyridylium cation) binds tightly to negatively charged soil clay colloids, leaving zero biological residual activity in soil.",
-        "Rapid localized deposition of callose (β-1,3-glucan), lignin, and silicon forms a fortified dome called a papilla directly beneath fungal ap",
-        "The first KVK was established in 1974 at Pondicherry under the administrative control of TNAU Coimbatore; KVKs are 100% funded by ICAR for v",
-        "Zygogramma bicolorata controls Parthenium; Neochetina spp. control water hyacinth; Cyrtobagous controls Salvinia; Dactylopius controls prick"
+        "Foxtail millet",
+        "Barnyard millet",
+        "Kodo millet",
+        "Finger millet"
       ],
       "oh": [
-        "पैराक्वाट धनावेशित होने के कारण मिट्टी के ऋणावेशित क्ले कणों से तुरंत चिपककर निष्क्रिय हो जाता है।",
-        "कवक एप्रेसोरियम के ठीक नीचे कैलोज़ (β-1,3-ग्लूकेन), लिग्निन व सिलिका का त्वरित जमाव पैपिला बनाकर कवक प्रवेश रोक देता है।",
-        "भारत का पहला कृषि विज्ञान केंद्र (KVK) 1974 में पुदुचेरी में (TNAU के अधीन) मोहन सिंह मेहता समिति की अनुशंसा पर खुला था।",
-        "जाइगोग्रामा बाइकोलोराटा गाजर घास को नियंत्रित करता है; नियोचेटिना जलकुंभी और सिरटोबैगस साल्विनिया के लिए प्रयुक्त होता है।"
+        "कंगनी (Foxtail)",
+        "सावां (Barnyard)",
+        "कोदो (Kodo)",
+        "रागी (Finger millet)"
       ],
-      "a": 2,
-      "ee": "Puducherry (Pondicherry): The first KVK was established in 1974 at Pondicherry under the administrative control of TNAU Coimbatore; KVKs are 100% funded by ICAR for vocational training, OFTs, and FLDs.",
-      "eh": "पुदुचेरी (पांडिचेरी): भारत का पहला कृषि विज्ञान केंद्र (KVK) 1974 में पुदुचेरी में (TNAU के अधीन) मोहन सिंह मेहता समिति की अनुशंसा पर खुला था।"
+      "a": 3,
+      "ee": "Finger millet (Eleusine coracana / Ragi) contains ~344 mg Ca per 100 g grain—nearly 10 times higher than wheat or rice.",
+      "eh": "रागी (Finger millet / Eleusine coracana) में लगभग 344 मिग्रा/100 ग्रा कैल्शियम पाया जाता है जो सभी अनाजों में सर्वाधिक है।"
     },
     {
       "s": "A",
@@ -1878,24 +1878,24 @@
     },
     {
       "s": "A",
-      "source_type": "New",
-      "qe": "Which of the following statements accurately describes 'Potassium (K+)' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में 'पोटैशियम (K+)' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "What is the recommended seed rate and spacing for hybrid/composite Kharif grain maize under normal irrigated conditions?",
+      "qh": "सामान्य सिंचित खरीफ दाने वाली संकर/संकुल मक्का के लिए अनुशंसित बीज दर और पंक्ति-पौध दूरी क्या है?",
       "oe": [
-        "Rapid removal of field heat (via forced-air cooling, hydro-cooling, or vacuum cooling for leafy greens) cuts respiration rate, water loss, a",
-        "Active K+ influx lowers guard-cell osmotic potential, drawing water in to increase turgor and open stomata; ABA triggers K+ efflux to close ",
-        "Hemiptera (suborders Heteroptera, Auchenorrhyncha, Sternorrhyncha) includes bugs, hoppers, aphids, whiteflies, scales, and mealybugs with op",
-        "Methyl eugenol is a parapheromone lure used in Male Annihilation Technique (MAT) against Oriental fruit fly (Bactrocera dorsalis); cue-lure "
+        "18–20 kg/ha; 60×20 cm",
+        "10–12 kg/ha; 45×15 cm",
+        "30–35 kg/ha; 30×10 cm",
+        "45–50 kg/ha; 22×10 cm"
       ],
       "oh": [
-        "प्री-कूलिंग तुड़ाई के तुरंत बाद खेत की ऊष्मा (Field heat) निकालकर श्वसन दर और भार हानि को तेजी से घटाती है।",
-        "पोटैशियम (K+) का द्वार कोशिकाओं में प्रवेश स्फीति बढ़ाकर रंध्र खोलता है और निकास रंध्र बंद करता है।",
-        "हेमिप्टेरा गण में बग, हॉपर, माहू, सफेद मक्खी, स्केल और मिलीबग शामिल हैं जिनमें चुभने-चूसने वाले मुखांग होते हैं।",
-        "मिथाइल यूजीनॉल ओरिएंटल फल मक्खी (Bactrocera dorsalis) के नरों को आकर्षित करता है, जबकि क्यू-ल्योर तरबूज मक्खी हेतु प्रयुक्त होता है।"
+        "18–20 किग्रा/हे; 60×20 सेमी",
+        "10–12 किग्रा/हे; 45×15 सेमी",
+        "30–35 किग्रा/हे; 30×10 सेमी",
+        "45–50 किग्रा/हे; 22×10 सेमी"
       ],
-      "a": 1,
-      "ee": "Potassium (K+): Active K+ influx lowers guard-cell osmotic potential, drawing water in to increase turgor and open stomata; ABA triggers K+ efflux to close stomata under drought.",
-      "eh": "पोटैशियम (K+): पोटैशियम (K+) का द्वार कोशिकाओं में प्रवेश स्फीति बढ़ाकर रंध्र खोलता है और निकास रंध्र बंद करता है।"
+      "a": 0,
+      "ee": "Grain maize requires 18–20 kg/ha seed at 60×20 cm (~83,333 plants/ha); fodder maize requires 40–50 kg/ha.",
+      "eh": "दाने वाली मक्का हेतु 18–20 किग्रा/हे बीज व 60×20 सेमी दूरी (लगभग 83,333 पौधे/हे) और चारे हेतु 40–50 किग्रा/हे बीज लगता है।"
     },
     {
       "s": "A",
@@ -2088,24 +2088,24 @@
     },
     {
       "s": "A",
-      "source_type": "Combined_N21_N22",
-      "qe": "Which of the following statements accurately describes '60%' in CUET PG Agriculture?",
-      "qh": "CUET PG कृषि विज्ञान के संदर्भ में '60%' के बारे में कौन-सा कथन सही है?",
+      "source_type": "PDF",
+      "qe": "India's first commercial grain sorghum hybrid 'CSH-1' was released in 1964 using which male-sterile female parent?",
+      "qh": "भारत का पहला व्यावसायिक ज्वार संकर 'CSH-1' (1964) किस नर-बंध्य मादा जनक (CMS line) का उपयोग करके जारी किया गया था?",
       "oe": [
-        "Dapog nursery uses pre-germinated seeds on polythene/banana leaves without soil (25–30 m² for 1 ha); seedlings are ready in 11–14 days.",
-        "Fresh snow reflects 75–90% of solar radiation (highest albedo), green crops reflect 20–25%, desert sand 30–40%, and moist dark clay soil abs",
-        "Producer's Share in Consumer's Rupee Ps = (PF / PR) × 100 = (12 / 20) × 100 = 60%. The remaining 40% (Rs 8/kg) is the Price Spread.",
-        "In Anaphase I, homologous chromosomes segregate without centromere splitting (halving chromosome number 2n -> n); Anaphase II splits centrom"
+        "Tift-23A",
+        "CK-60A",
+        "MS-5141A",
+        "IR-58025A"
       ],
       "oh": [
-        "डैपोग नर्सरी बिना मृदा के पॉलिथीन/केले के पत्तों पर तैयार की जाती है और 11–14 दिनों में रोपाई योग्य हो जाती है।",
-        "ताजी बर्फ का एल्बिडो सर्वाधिक (75–90%) और नम काली मिट्टी का न्यूनतम (5–10%) होता है।",
-        "उत्पादक का हिस्सा Ps = (किसान मूल्य / उपभोक्ता मूल्य) × 100 = (12 / 20) × 100 = 60%; शेष 40% (₹8/किग्रा) मूल्य प्रसार (Price spread) है।",
-        "एनाफेज़-I में सेंट्रोमियर टूटे बिना समजात गुणसूत्र अलग होकर संख्या आधी (2n से n) कर देते हैं।"
+        "टिफ्ट-23A",
+        "CK-60A",
+        "MS-5141A",
+        "IR-58025A"
       ],
-      "a": 2,
-      "ee": "60%: Producer's Share in Consumer's Rupee Ps = (PF / PR) × 100 = (12 / 20) × 100 = 60%. The remaining 40% (Rs 8/kg) is the Price Spread.",
-      "eh": "60%: उत्पादक का हिस्सा Ps = (किसान मूल्य / उपभोक्ता मूल्य) × 100 = (12 / 20) × 100 = 60%; शेष 40% (₹8/किग्रा) मूल्य प्रसार (Price spread) है।"
+      "a": 1,
+      "ee": "CSH-1 = CK-60A (Combine Kafir-60A) × IS-84; released in 1964 as India's first sorghum hybrid.",
+      "eh": "CSH-1 का संकरण CK-60A × IS-84 से 1964 में विकसित किया गया था।"
     }
   ]
 }
