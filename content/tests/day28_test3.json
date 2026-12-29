@@ -94,23 +94,23 @@
     {
       "s": "A",
       "source_type": "Combined_N55_N56",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Anabaena azollae inhabits dorsal leaf lobes of Azolla pinnata, fixing atmospheric N2 in specialized thick-walled heterocysts protected from O2 inactivation\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एनाबीना एज़ोली फर्न एज़ोला की पत्तियों में सहजीवी रूप से रहकर हेटेरोसिस्ट कोशिकाओं में वायुमंडलीय नाइट्रोजन स्थिर करता है।\"?",
+      "qe": "Which nitrogen-fixing cyanobacterium lives symbiotically inside the dorsal leaf lobes of the aquatic fern Azolla pinnata?",
+      "qh": "जलीय फर्न एज़ोला पिन्नाटा की पत्तियों के भीतर सहजीवी रूप से रहने वाला नाइट्रोजन-स्थिरीकरण सायनोबैक्टीरिया कौन-सा है?",
       "oe": [
+        "Rhizobium leguminosarum",
+        "Azospirillum brasilense",
         "Anabaena azollae",
-        "Foreground and background DNA selection",
-        "Sesbania rostrata",
-        "Simple Sequence Repeats"
+        "Frankia alni"
       ],
       "oh": [
+        "राइज़ोबियम लेगुमिनोसेरम",
+        "एज़ोस्पिरिलम ब्राज़िलेंस",
         "एनाबीना एज़ोली",
-        "फोरग्राउंड और बैकग्राउंड DNA चयन द्वारा",
-        "सेस्बेनिया रोस्ट्रेटा",
-        "सरल अनुक्रम पुनरावृत्ति (SSR)"
+        "फ्रैंकिया एलनी"
       ],
-      "a": 0,
-      "ee": "Verified concept: Anabaena azollae — Anabaena azollae inhabits dorsal leaf lobes of Azolla pinnata, fixing atmospheric N2 in specialized thick-walled heterocysts protected from O2 inactivation of nitrogenase.",
-      "eh": "सत्यापित तथ्य: एनाबीना एज़ोली — एनाबीना एज़ोली फर्न एज़ोला की पत्तियों में सहजीवी रूप से रहकर हेटेरोसिस्ट कोशिकाओं में वायुमंडलीय नाइट्रोजन स्थिर करता है।"
+      "a": 2,
+      "ee": "Anabaena azollae inhabits dorsal leaf cavities of Azolla pinnata and fixes atmospheric N2 inside thick-walled heterocysts that shield nitrogenase from oxygen.",
+      "eh": "एनाबीना एज़ोली फर्न एज़ोला की पत्तियों में सहजीवी रूप से रहकर मोटी भित्ति वाली हेटेरोसिस्ट कोशिकाओं में वायुमंडलीय नाइट्रोजन स्थिर करता है।"
     },
     {
       "s": "A",
@@ -199,23 +199,23 @@
     {
       "s": "A",
       "source_type": "Combined_N55_N56",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Laterite soils (term from Latin 'later' = brick, coined by Buchanan 1807) are acidic, kaolinitic, rich in Fe/Al oxides, poor in N, P, K, Ca, and widespread\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"लैटेराइट मृदा (बुखानन 1807) अम्लीय व लौह-एल्युमिनियम ऑक्साइड युक्त होती है जो सूखने पर ईंट सी सख्त हो जाती है।\"?",
+      "qe": "Which acidic, Fe/Al oxide-rich soil derives its name from the Latin word for 'brick' and is widespread in Kerala and Karnataka?",
+      "qh": "केरल और कर्नाटक में पाई जाने वाली कौन-सी अम्लीय, लौह व एल्युमिनियम ऑक्साइड युक्त मृदा का नाम लैटिन शब्द 'ईंट' से पड़ा है?",
       "oe": [
-        "Fe-EDDHA",
-        "Bitter gourd (Momordica charantia)",
-        "Laterite soil",
-        "Marketed surplus"
+        "Black cotton soil",
+        "Alluvial soil",
+        "Arid desert soil",
+        "Laterite soil"
       ],
       "oh": [
-        "Fe-EDDHA",
-        "करेला (Momordica charantia)",
-        "लैटेराइट मृदा",
-        "विपणित अधिशेष"
+        "काली कपास मृदा",
+        "जलोढ़ मृदा",
+        "शुष्क मरुस्थलीय मृदा",
+        "लैटेराइट मृदा"
       ],
-      "a": 2,
-      "ee": "Verified concept: Laterite soil — Laterite soils (term from Latin 'later' = brick, coined by Buchanan 1807) are acidic, kaolinitic, rich in Fe/Al oxides, poor in N, P, K, Ca, and widespread in Kerala, Karnataka, and Odisha.",
-      "eh": "सत्यापित तथ्य: लैटेराइट मृदा — लैटेराइट मृदा (बुखानन 1807) अम्लीय व लौह-एल्युमिनियम ऑक्साइड युक्त होती है जो सूखने पर ईंट सी सख्त हो जाती है।"
+      "a": 3,
+      "ee": "Laterite soil (term from Latin 'later' = brick, coined by Buchanan in 1807) is acidic, kaolinitic, rich in Fe/Al oxides, and poor in N, P, K, and Ca.",
+      "eh": "लैटेराइट मृदा (लैटिन 'later' = ईंट, बुखानन 1807) अम्लीय, काओलिनाइटिक तथा लौह-एल्युमिनियम ऑक्साइड युक्त होती है जो सूखने पर ईंट जैसी सख्त हो जाती है।"
     },
     {
       "s": "A",
@@ -304,23 +304,23 @@
     {
       "s": "A",
       "source_type": "Combined_N55_N56",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Kaolin (5%) is a reflectant; PMA and Atrazine are stomatal closing; Mobil leaf/hexadecanol are film-forming; Cycocel (CCC) is a growth retardant.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"काओलिन परावर्तक (Reflectant) है; PMA/एट्राज़ीन रंध्र बंद करने वाले, हेक्साडेकेनॉल फिल्म बनाने वाले और CCC वृद्धि अवरोधक हैं।\"?",
+      "qe": "Kaolin (5% spray) used to reduce transpirational water loss in crops belongs to which category of antitranspirants?",
+      "qh": "फसलों में वाष्पोत्सर्जन जल हानि कम करने हेतु प्रयुक्त काओलिन (5% छिड़काव) किस श्रेणी का प्रति-वाष्पोत्सर्जक (Antitranspirant) है?",
       "oe": [
-        "Matching dose to real-time canopy vigor",
         "Reflectant type",
-        "Manganese",
-        "Rolling resistance, friction & wheel slip"
+        "Stomatal closing type",
+        "Film-forming type",
+        "Growth retardant type"
       ],
       "oh": [
-        "वास्तविक फसल हरियाली अनुसार खुराक देकर",
         "परावर्तक प्रकार (Reflectant)",
-        "मैंगनीज",
-        "घर्षण, रोलिंग प्रतिरोध व पहिया फिसलन"
+        "रंध्र बंद करने वाला प्रकार",
+        "फिल्म बनाने वाला प्रकार",
+        "वृद्धि अवरोधक प्रकार"
       ],
-      "a": 1,
-      "ee": "Verified concept: Reflectant type — Kaolin (5%) is a reflectant; PMA and Atrazine are stomatal closing; Mobil leaf/hexadecanol are film-forming; Cycocel (CCC) is a growth retardant.",
-      "eh": "सत्यापित तथ्य: परावर्तक प्रकार (Reflectant) — काओलिन परावर्तक (Reflectant) है; PMA/एट्राज़ीन रंध्र बंद करने वाले, हेक्साडेकेनॉल फिल्म बनाने वाले और CCC वृद्धि अवरोधक हैं।"
+      "a": 0,
+      "ee": "Kaolin (5%) is a reflectant antitranspirant that increases leaf albedo; PMA/atrazine are stomatal-closing, hexadecanol is film-forming, and CCC is a growth retardant.",
+      "eh": "काओलिन (5%) परावर्तक (Reflectant) प्रति-वाष्पोत्सर्जक है; PMA व एट्राज़ीन रंध्र बंद करने वाले, हेक्साडेकेनॉल फिल्म बनाने वाले और CCC वृद्धि अवरोधक हैं।"
     },
     {
       "s": "A",
@@ -367,23 +367,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"For 2 additive gene pairs (4 alleles), binomial expansion (1+1)^4 gives 5 phenotypic classes in the ratio 1:4:6:4:1 (for 3 pairs: 1:6:15:20:15:6:1).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"दो योज्य जीन जोड़ों के लिए द्विपद विस्तार से 5 रंग श्रेणियाँ 1 : 4 : 6 : 4 : 1 अनुपात में प्राप्त होती हैं।\"?",
+      "qe": "In polygenic inheritance governed by 2 additive gene pairs (4 alleles), what F2 phenotypic ratio is obtained?",
+      "qh": "दो योज्य जीन जोड़ों (4 एलील) द्वारा नियंत्रित बहुजीनी वंशागति में कौन-सा F2 दृश्यप्ररूप (Phenotypic) अनुपात प्राप्त होता है?",
       "oe": [
-        "Sharp drop in glucose consumption",
+        "9 : 3 : 3 : 1",
+        "1 : 2 : 1",
         "1 : 4 : 6 : 4 : 1",
-        "Inhibiting acetylcholinesterase",
-        "4–5 kg/ha"
+        "1 : 6 : 15 : 20 : 15 : 6 : 1"
       ],
       "oh": [
-        "ग्लूकोज उपभोग में तीव्र गिरावट आती है",
+        "9 : 3 : 3 : 1",
+        "1 : 2 : 1",
         "1 : 4 : 6 : 4 : 1",
-        "एसिटाइलकोलीनएस्टरेज़ अवरोधन",
-        "4–5 किग्रा/हे"
+        "1 : 6 : 15 : 20 : 15 : 6 : 1"
       ],
-      "a": 1,
-      "ee": "Verified concept: 1 : 4 : 6 : 4 : 1 — For 2 additive gene pairs (4 alleles), binomial expansion (1+1)^4 gives 5 phenotypic classes in the ratio 1:4:6:4:1 (for 3 pairs: 1:6:15:20:15:6:1).",
-      "eh": "सत्यापित तथ्य: 1 : 4 : 6 : 4 : 1 — दो योज्य जीन जोड़ों के लिए द्विपद विस्तार से 5 रंग श्रेणियाँ 1 : 4 : 6 : 4 : 1 अनुपात में प्राप्त होती हैं।"
+      "a": 2,
+      "ee": "For 2 additive gene pairs, the binomial expansion (1+1)^4 yields 5 phenotypic classes in a 1 : 4 : 6 : 4 : 1 ratio (whereas 3 pairs give 1 : 6 : 15 : 20 : 15 : 6 : 1).",
+      "eh": "दो योज्य जीन जोड़ों के लिए द्विपद विस्तार (1+1)^4 से 5 दृश्यप्ररूप श्रेणियाँ 1 : 4 : 6 : 4 : 1 के अनुपात में प्राप्त होती हैं।"
     },
     {
       "s": "A",
@@ -409,23 +409,23 @@
     {
       "s": "A",
       "source_type": "Combined_N55_N56",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"परंपरागत कृषि विकास योजना (PKVY) क्लस्टर आधारित जैविक खेती और PGS-India प्रमाणीकरण को बढ़ावा देती है।\"?",
+      "qe": "Which Government of India scheme specifically promotes cluster-based organic farming supported by PGS-India certification?",
+      "qh": "भारत सरकार की कौन-सी योजना विशेष रूप से PGS-इंडिया प्रमाणीकरण के साथ क्लस्टर-आधारित जैविक खेती को बढ़ावा देती है?",
       "oe": [
+        "PM-KISAN",
+        "PMFBY",
         "PKVY",
-        "Fleshy aril",
-        "Second-stage juvenile (J2)",
-        "e-NAM (Electronic National Agriculture Market)"
+        "RKVY"
       ],
       "oh": [
+        "पीएम-किसान (PM-KISAN)",
+        "पीएमएफबीवाई (PMFBY)",
         "पीकेवीवाई (PKVY)",
-        "मांसल एरिल (Aril)",
-        "द्वितीय-अवस्था किशोर (J2)",
-        "ई-नाम (e-NAM राष्ट्रीय कृषि बाजार)"
+        "आरकेवीवाई (RKVY)"
       ],
-      "a": 0,
-      "ee": "Verified concept: PKVY — Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.",
-      "eh": "सत्यापित तथ्य: पीकेवीवाई (PKVY) — परंपरागत कृषि विकास योजना (PKVY) क्लस्टर आधारित जैविक खेती और PGS-India प्रमाणीकरण को बढ़ावा देती है।"
+      "a": 2,
+      "ee": "Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming across India using Participatory Guarantee System (PGS-India) certification.",
+      "eh": "परंपरागत कृषि विकास योजना (PKVY) PGS-इंडिया प्रमाणीकरण के माध्यम से क्लस्टर-आधारित जैविक खेती को प्रोत्साहित करती है।"
     },
     {
       "s": "A",
@@ -514,23 +514,23 @@
     {
       "s": "A",
       "source_type": "Combined_N55_N56",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Breeder seed is monitored by a joint inspection team (breeder, NSC, SSCA) rather than certified by SSCA, carrying a golden yellow tag signed by the breeder\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"प्रजनक बीज (Breeder seed) का प्रमाणीकरण SSCA नहीं करता, बल्कि प्रजनक की सीधी निगरानी में उत्पादित कर सुनहरा पीला टैग लगाया जाता है।\"?",
+      "qe": "Which class of seed carries a golden yellow tag and is monitored by a joint inspection team rather than certified by SSCA?",
+      "qh": "बीज की कौन-सी श्रेणी सुनहरे पीले टैग के साथ होती है और इसका प्रमाणीकरण SSCA के बजाय संयुक्त निरीक्षण दल की निगरानी में होता है?",
       "oe": [
-        "Breeder seed",
-        "Curcumin",
-        "40% protein and 20% oil",
-        "Bitter gourd (Momordica charantia)"
+        "Foundation seed",
+        "Certified seed",
+        "Registered seed",
+        "Breeder seed"
       ],
       "oh": [
-        "प्रजनक बीज",
-        "करक्यूमिन",
-        "40% प्रोटीन और 20% तेल",
-        "करेला (Momordica charantia)"
+        "आधारी बीज (Foundation seed)",
+        "प्रमाणित बीज (Certified seed)",
+        "पंजीकृत बीज (Registered seed)",
+        "प्रजनक बीज (Breeder seed)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Breeder seed — Breeder seed is monitored by a joint inspection team (breeder, NSC, SSCA) rather than certified by SSCA, carrying a golden yellow tag signed by the breeder.",
-      "eh": "सत्यापित तथ्य: प्रजनक बीज — प्रजनक बीज (Breeder seed) का प्रमाणीकरण SSCA नहीं करता, बल्कि प्रजनक की सीधी निगरानी में उत्पादित कर सुनहरा पीला टैग लगाया जाता है।"
+      "a": 3,
+      "ee": "Breeder seed is monitored by a joint inspection team (breeder, NSC, SSCA) rather than formally certified by SSCA, and carries a golden yellow tag signed by the breeder.",
+      "eh": "प्रजनक बीज (Breeder seed) का प्रमाणीकरण SSCA नहीं करता, बल्कि प्रजनक की सीधी निगरानी में उत्पादित कर सुनहरा पीला टैग लगाया जाता है।"
     }
   ]
 }

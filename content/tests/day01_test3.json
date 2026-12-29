@@ -7,23 +7,23 @@
     {
       "s": "A",
       "source_type": "Combined_N01_N02",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Pericentric inversion includes the centromere (can change chromosome arm ratio/shape); Paracentric inversion lies entirely within one arm without the centr\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पेरिसेंट्रिक प्रतिलोमन में सेंट्रोमियर शामिल होता है, जबकि पैरासेंट्रिक प्रतिलोमन एक ही भुजा के भीतर (बिना सेंट्रोमियर) होता है।\"?",
+      "qe": "Which chromosomal aberration includes the centromere within the inverted segment and can alter the chromosome arm ratio?",
+      "qh": "किस गुणसूत्रीय विपथन के उलटे खंड में सेंट्रोमियर शामिल होता है और यह गुणसूत्र भुजा अनुपात को बदल सकता है?",
       "oe": [
         "Pericentric inversion",
-        "30 cm alleyways every 2 m",
-        "Mixture of several pure lines",
-        "Balance fibre yield and fineness"
+        "Paracentric inversion",
+        "Reciprocal translocation",
+        "Interstitial deletion"
       ],
       "oh": [
         "पेरिसेंट्रिक प्रतिलोमन",
-        "प्रत्येक 2 मी पर 30 सेमी गलियारा",
-        "अनेक शुद्ध वंशक्रमों का मिश्रण",
-        "रेशा उपज व बारीकी में संतुलन"
+        "पैरासेंट्रिक प्रतिलोमन",
+        "पारस्परिक स्थानांतरण",
+        "अंतरालीय विलोपन"
       ],
       "a": 0,
-      "ee": "Verified concept: Pericentric inversion — Pericentric inversion includes the centromere (can change chromosome arm ratio/shape); Paracentric inversion lies entirely within one arm without the centromere.",
-      "eh": "सत्यापित तथ्य: पेरिसेंट्रिक प्रतिलोमन — पेरिसेंट्रिक प्रतिलोमन में सेंट्रोमियर शामिल होता है, जबकि पैरासेंट्रिक प्रतिलोमन एक ही भुजा के भीतर (बिना सेंट्रोमियर) होता है।"
+      "ee": "A pericentric inversion includes the centromere within the inverted segment and can change chromosome arm ratio or shape. A paracentric inversion lies entirely within one arm without the centromere.",
+      "eh": "पेरिसेंट्रिक प्रतिलोमन में सेंट्रोमियर शामिल होता है, जिससे गुणसूत्र का भुजा अनुपात बदल सकता है। पैरासेंट्रिक प्रतिलोमन एक ही भुजा के भीतर (बिना सेंट्रोमियर) होता है।"
     },
     {
       "s": "A",
@@ -112,23 +112,23 @@
     {
       "s": "A",
       "source_type": "Combined_N01_N02",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sawtooth polyhouses feature vertical roof openings along each span ridge, allowing rising hot air to escape rapidly by natural buoyancy (stack effect).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सॉटूथ पॉलीहाउस की छत पर प्रत्येक स्पैन में ऊर्ध्वाधर रिज वेंट होते हैं, जिनसे गर्म हवा प्राकृतिक रूप से ऊपर से तेजी से बाहर निकलती है।\"?",
+      "qe": "What structural feature enables a sawtooth polyhouse to exhaust hot air rapidly through natural buoyancy (stack effect)?",
+      "qh": "सॉटूथ पॉलीहाउस में कौन-सी संरचनात्मक विशेषता प्राकृतिक उछाल (स्टैक इफेक्ट) द्वारा गर्म हवा को तेजी से बाहर निकालने में सहायक है?",
       "oe": [
-        "Soil fungi (Basidiomycetes)",
-        "Ab / aB",
+        "Roll-up plastic side curtains only",
         "Vertical continuous ridge vents along roof spans",
-        "Reciprocal translocation"
+        "Closed double-door airlock entrance",
+        "Horizontal shading net beneath the gutter"
       ],
       "oh": [
-        "मृदा कवक (बेसीडियोमाइसीट्स)",
-        "Ab / aB",
+        "केवल ऊपर-नीचे होने वाले साइड पर्दे",
         "छत स्पैन के साथ ऊर्ध्वाधर सतत रिज वेंट",
-        "पारस्परिक स्थानांतरण"
+        "बंद डबल-डोर एयरलॉक प्रवेश द्वार",
+        "गटर के नीचे क्षैतिज छाया जाली"
       ],
-      "a": 2,
-      "ee": "Verified concept: Vertical continuous ridge vents along roof spans — Sawtooth polyhouses feature vertical roof openings along each span ridge, allowing rising hot air to escape rapidly by natural buoyancy (stack effect).",
-      "eh": "सत्यापित तथ्य: छत स्पैन के साथ ऊर्ध्वाधर सतत रिज वेंट — सॉटूथ पॉलीहाउस की छत पर प्रत्येक स्पैन में ऊर्ध्वाधर रिज वेंट होते हैं, जिनसे गर्म हवा प्राकृतिक रूप से ऊपर से तेजी से बाहर निकलती है।"
+      "a": 1,
+      "ee": "Sawtooth polyhouses feature vertical continuous ridge vents along each roof span, allowing rising hot air to escape rapidly by natural buoyancy (stack effect).",
+      "eh": "सॉटूथ पॉलीहाउस की छत पर प्रत्येक स्पैन में ऊर्ध्वाधर सतत रिज वेंट होते हैं, जिनसे गर्म हवा प्राकृतिक रूप से ऊपर से तेजी से बाहर निकलती है।"
     },
     {
       "s": "A",
@@ -217,23 +217,23 @@
     {
       "s": "A",
       "source_type": "Combined_N25_N26",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sorghum (Jowar) is universally called the 'Camel Crop' of dryland agriculture because of its motor cells (bulliform cells) that roll leaves during drought.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ज्वार (Sorghum) को सूखा सहने की अद्भुत क्षमता के कारण शुष्क कृषि की 'ऊँट फसल' (Camel Crop) कहा जाता है।\"?",
+      "qe": "Which cereal crop is popularly known as the 'Camel Crop' of dryland agriculture due to its drought tolerance and leaf-rolling bulliform cells?",
+      "qh": "सूखा सहने की क्षमता तथा पत्तियों को मोड़ने वाली बुलीफॉर्म कोशिकाओं के कारण किस अनाज फसल को शुष्क कृषि की 'ऊँट फसल' कहा जाता है?",
       "oe": [
-        "Nonsense mutation",
-        "Timely deep earthing up of ridges",
+        "Pearl millet",
+        "Finger millet",
         "Sorghum",
-        "Malic acid"
+        "Maize"
       ],
       "oh": [
-        "नॉनसेंस उत्परिवर्तन",
-        "मेड़ों पर समय पर गहरी मिट्टी चढ़ाना",
+        "बाजरा",
+        "रागी",
         "ज्वार",
-        "मैलिक अम्ल"
+        "मक्का"
       ],
       "a": 2,
-      "ee": "Verified concept: Sorghum — Sorghum (Jowar) is universally called the 'Camel Crop' of dryland agriculture because of its motor cells (bulliform cells) that roll leaves during drought.",
-      "eh": "सत्यापित तथ्य: ज्वार — ज्वार (Sorghum) को सूखा सहने की अद्भुत क्षमता के कारण शुष्क कृषि की 'ऊँट फसल' (Camel Crop) कहा जाता है।"
+      "ee": "Sorghum (jowar) is called the 'Camel Crop' of dryland agriculture because its bulliform (motor) cells roll the leaves under water stress to cut transpiration.",
+      "eh": "ज्वार (सोरघम) को शुष्क कृषि की 'ऊँट फसल' कहा जाता है क्योंकि इसकी बुलीफॉर्म कोशिकाएँ सूखे में पत्तियों को मोड़कर वाष्पोत्सर्जन घटाती हैं।"
     },
     {
       "s": "A",
@@ -322,23 +322,23 @@
     {
       "s": "A",
       "source_type": "Combined_N01_N02",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Conveyance efficiency Ec = (Wf / Wd) × 100 evaluates canal/channel seepage losses, whereas Application efficiency Ea = (Ws / Wf) × 100 evaluates rootzone s\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"संवहन दक्षता (Ec) नहर/नाली के रिसाव को दर्शाती है (खेत पहुँचा जल / छोड़ा जल), जबकि अनुप्रयोग दक्षता (Ea) जड़ क्षेत्र में संचित जल मापती है।\"?",
+      "qe": "In irrigation engineering, water conveyance efficiency (Ec) is defined as the ratio (expressed in %) of which two quantities?",
+      "qh": "सिंचाई अभियांत्रिकी में जल संवहन दक्षता (Ec) को किन दो राशियों के अनुपात (प्रतिशत में) के रूप में परिभाषित किया जाता है?",
       "oe": [
-        "Naiad",
-        "Tuberose (Polianthes tuberosa)",
-        "Water delivered to field / Water diverted",
-        "Seals internal grain fissures"
+        "Water stored in root zone / Water delivered to field",
+        "Water consumed by crop / Water diverted from source",
+        "Water lost by deep percolation / Water stored in root zone",
+        "Water delivered to field / Water diverted from source"
       ],
       "oh": [
-        "नैयैड",
-        "रजनीगंधा (Polianthes tuberosa)",
-        "खेत पहुँचा जल / स्रोत से छोड़ा जल",
-        "दाने की आंतरिक दरारें बंद करके"
+        "जड़ क्षेत्र में संचित जल / खेत पहुँचा जल",
+        "फसल द्वारा उपभुक्त जल / स्रोत से छोड़ा जल",
+        "गहरे रिसाव से नष्ट जल / जड़ क्षेत्र में संचित जल",
+        "खेत पहुँचा जल / स्रोत से छोड़ा जल"
       ],
-      "a": 2,
-      "ee": "Verified concept: Water delivered to field / Water diverted — Conveyance efficiency Ec = (Wf / Wd) × 100 evaluates canal/channel seepage losses, whereas Application efficiency Ea = (Ws / Wf) × 100 evaluates rootzone storage.",
-      "eh": "सत्यापित तथ्य: खेत पहुँचा जल / स्रोत से छोड़ा जल — संवहन दक्षता (Ec) नहर/नाली के रिसाव को दर्शाती है (खेत पहुँचा जल / छोड़ा जल), जबकि अनुप्रयोग दक्षता (Ea) जड़ क्षेत्र में संचित जल मापती है।"
+      "a": 3,
+      "ee": "Conveyance efficiency Ec = (Wf / Wd) × 100 measures channel seepage losses by comparing water delivered to the field (Wf) with water diverted from the source (Wd).",
+      "eh": "संवहन दक्षता Ec = (Wf / Wd) × 100 नहर/नाली के रिसाव को मापती है, जहाँ Wf खेत पहुँचा जल और Wd स्रोत से छोड़ा गया जल है।"
     },
     {
       "s": "A",
@@ -385,23 +385,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Transferring 4 electrons from 2 H2O through both PS-II and PS-I requires at least 8 photons (experimentally 8–10 quanta per O2); Quantum Yield = 1/8 = 0.12\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"2 H2O से 4 इलेक्ट्रॉन को PS-II व PS-I दोनों से गुजारने में न्यूनतम 8–10 फोटॉन (क्वांटा) लगते हैं; क्वांटम लब्धि = 1/8 = 0.125 होती है।\"?",
+      "qe": "During oxygenic photosynthesis, what is the experimentally observed quantum requirement (number of photons) to evolve one molecule of O₂?",
+      "qh": "ऑक्सीजनिक प्रकाश संश्लेषण में O₂ का एक अणु उत्पन्न करने के लिए प्रयोगात्मक रूप से कितनी क्वांटा (फोटॉन) आवश्यकता होती है?",
       "oe": [
-        "Mollisols",
-        "Shellac",
-        "Germinating and killing weeds before crop sowing",
-        "8 to 10 quanta"
+        "8 to 10 quanta",
+        "2 to 4 quanta",
+        "16 to 20 quanta",
+        "24 to 28 quanta"
       ],
       "oh": [
-        "मॉलीसोल्स",
-        "शैलैक लाख",
-        "बुवाई पूर्व खरपतवार उगाकर नष्ट करने से",
-        "8 से 10 क्वांटा"
+        "8 से 10 क्वांटा",
+        "2 से 4 क्वांटा",
+        "16 से 20 क्वांटा",
+        "24 से 28 क्वांटा"
       ],
-      "a": 3,
-      "ee": "Verified concept: 8 to 10 quanta — Transferring 4 electrons from 2 H2O through both PS-II and PS-I requires at least 8 photons (experimentally 8–10 quanta per O2); Quantum Yield = 1/8 = 0.125 (12.5%).",
-      "eh": "सत्यापित तथ्य: 8 से 10 क्वांटा — 2 H2O से 4 इलेक्ट्रॉन को PS-II व PS-I दोनों से गुजारने में न्यूनतम 8–10 फोटॉन (क्वांटा) लगते हैं; क्वांटम लब्धि = 1/8 = 0.125 होती है।"
+      "a": 0,
+      "ee": "Transferring 4 electrons from 2 H₂O through both PS-II and PS-I requires at least 8 photons (experimentally 8–10 quanta per O₂), giving a quantum yield of about 0.125.",
+      "eh": "2 H₂O से 4 इलेक्ट्रॉन को PS-II व PS-I दोनों से गुजारने में न्यूनतम 8–10 क्वांटा लगते हैं, जिससे क्वांटम लब्धि लगभग 1/8 = 0.125 होती है।"
     },
     {
       "s": "A",
@@ -427,23 +427,23 @@
     {
       "s": "A",
       "source_type": "Combined_N01_N02",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Heterozygous reciprocal translocations form a pachytene cross and Metaphase-I ring/chain of 4 chromosomes; adjacent disjunction yields ~50% inviable gamete\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"विषमयुग्मजी पारस्परिक स्थानांतरण में गैर-समजात गुणसूत्र खंड बदलते हैं, जिससे मेटाफेज़-I में वलय/शृंखला चतुःसंयोजक और ~50% बंध्यता उत्पन्न होती है।\"?",
+      "qe": "Which structural chromosomal change produces a cross-shaped figure at pachytene and a ring or chain of four chromosomes at metaphase-I?",
+      "qh": "कौन-सा गुणसूत्रीय संरचनात्मक परिवर्तन पैकीटीन में क्रॉस-आकार की संरचना तथा मेटाफेज-I में चार गुणसूत्रों का वलय या श्रृंखला बनाता है?",
       "oe": [
-        "Agriculture Insurance Company of India",
+        "Paracentric inversion",
         "Reciprocal translocation",
-        "Glyoxylate cycle",
-        "Abamectin / Emamectin"
+        "Interstitial deletion",
+        "Tandem duplication"
       ],
       "oh": [
-        "एग्रीकल्चर इंश्योरेंस कंपनी ऑफ इंडिया",
+        "पैरासेंट्रिक प्रतिलोमन",
         "पारस्परिक स्थानांतरण",
-        "ग्लाइऑक्सिलेट चक्र",
-        "एबामेक्टिन / इमामेक्टिन"
+        "अंतरालीय विलोपन",
+        "टैंडम द्विगुणन"
       ],
       "a": 1,
-      "ee": "Verified concept: Reciprocal translocation — Heterozygous reciprocal translocations form a pachytene cross and Metaphase-I ring/chain of 4 chromosomes; adjacent disjunction yields ~50% inviable gametes (semi-sterility).",
-      "eh": "सत्यापित तथ्य: पारस्परिक स्थानांतरण — विषमयुग्मजी पारस्परिक स्थानांतरण में गैर-समजात गुणसूत्र खंड बदलते हैं, जिससे मेटाफेज़-I में वलय/शृंखला चतुःसंयोजक और ~50% बंध्यता उत्पन्न होती है।"
+      "ee": "Heterozygous reciprocal translocations form a pachytene cross and a metaphase-I ring or chain of four chromosomes, with adjacent disjunction causing ~50% semi-sterility.",
+      "eh": "विषमयुग्मजी पारस्परिक स्थानांतरण पैकीटीन में क्रॉस और मेटाफेज-I में 4 गुणसूत्रों का वलय/श्रृंखला बनाता है; आसन्न वियोजन से ~50% अर्ध-बंध्यता होती है।"
     },
     {
       "s": "A",

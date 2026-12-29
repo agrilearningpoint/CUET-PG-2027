@@ -73,23 +73,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Cooperative Collective Farming: collective ownership + collective operation; Cooperative Joint Farming: individual ownership + collective operation; Cooper\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सहकारी सामूहिक खेती: सामूहिक स्वामित्व + संयुक्त संचालन; सहकारी संयुक्त खेती: व्यक्तिगत स्वामित्व + संयुक्त संचालन; सहकारी काश्तकारी: सामूहिक स्वामित्व + व\"?",
+      "qe": "What are the land-ownership and operational features of cooperative collective farming?",
+      "qh": "सहकारी सामूहिक खेती (Cooperative Collective Farming) में भूमि स्वामित्व और संचालन की क्या विशेषता होती है?",
       "oe": [
-        "Barley and sugar beet",
-        "Fulvic acid fraction",
-        "Lyases (Class 4)",
-        "Collective ownership, joint operation"
+        "Individual ownership, individual operation",
+        "Individual ownership, joint operation",
+        "Collective ownership, joint operation",
+        "Collective ownership, individual operation"
       ],
       "oh": [
-        "जौ और चुकंदर",
-        "फल्विक अम्ल अंश",
-        "लाएज़ेज़ (वर्ग 4)",
-        "सामूहिक स्वामित्व, संयुक्त संचालन"
+        "व्यक्तिगत स्वामित्व, व्यक्तिगत संचालन",
+        "व्यक्तिगत स्वामित्व, संयुक्त संचालन",
+        "सामूहिक स्वामित्व, संयुक्त संचालन",
+        "सामूहिक स्वामित्व, व्यक्तिगत संचालन"
       ],
-      "a": 3,
-      "ee": "Verified concept: Collective ownership, joint operation — Cooperative Collective Farming: collective ownership + collective operation; Cooperative Joint Farming: individual ownership + collective operation; Cooperative Tenant Farming: collective ownership + individual operation.",
-      "eh": "सत्यापित तथ्य: सामूहिक स्वामित्व, संयुक्त संचालन — सहकारी सामूहिक खेती: सामूहिक स्वामित्व + संयुक्त संचालन; सहकारी संयुक्त खेती: व्यक्तिगत स्वामित्व + संयुक्त संचालन; सहकारी काश्तकारी: सामूहिक स्वामित्व + व्यक्तिगत संचालन।"
+      "a": 2,
+      "ee": "Cooperative collective farming combines collective ownership with joint operation. Cooperative joint farming has individual ownership, while tenant farming has individual operation.",
+      "eh": "सहकारी सामूहिक खेती में स्वामित्व व संचालन दोनों सामूहिक/संयुक्त होते हैं; संयुक्त खेती में स्वामित्व व्यक्तिगत और काश्तकारी खेती में संचालन व्यक्तिगत होता है।"
     },
     {
       "s": "A",
@@ -178,23 +178,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Quizalofop-ethyl and Fenoxaprop-p-ethyl inhibit ACCase, selectively killing grassy weeds in broadleaf crops; 2,4-D and Metsulfuron target broadleaves.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"क्विज़ालोफॉप-एथिल एक ACCase अवरोधक है जो चौड़ी पत्ती वाली फसलों में घासीय खरपतवारों को चयनात्मक रूप से नष्ट करता है।\"?",
+      "qe": "Which herbicide inhibits ACCase to selectively control grassy weeds in broadleaf crops?",
+      "qh": "चौड़ी पत्ती वाली फसलों में घास वाले खरपतवारों को नियंत्रित करने वाला ACCase-अवरोधक शाकनाशी कौन है?",
       "oe": [
-        "Quizalofop-ethyl",
-        "12.0 cm",
-        "Higher compression ratio",
-        "Rodolia cardinalis (Vedalia beetle)"
+        "2,4-D ethyl ester",
+        "Metsulfuron-methyl",
+        "Carfentrazone-ethyl",
+        "Quizalofop-ethyl"
       ],
       "oh": [
-        "क्विज़ालोफॉप-एथिल",
-        "12.0 सेमी",
-        "उच्च संपीड़न अनुपात",
-        "रोडोलिया कार्डिनैलिस (वेडालिया भृंग)"
+        "2,4-D एथिल एस्टर",
+        "मेटसल्फ्यूरोन-मेथिल",
+        "कार्फेंट्राजोन-एथिल",
+        "क्विजालोफॉप-एथिल"
       ],
-      "a": 0,
-      "ee": "Verified concept: Quizalofop-ethyl — Quizalofop-ethyl and Fenoxaprop-p-ethyl inhibit ACCase, selectively killing grassy weeds in broadleaf crops; 2,4-D and Metsulfuron target broadleaves.",
-      "eh": "सत्यापित तथ्य: क्विज़ालोफॉप-एथिल — क्विज़ालोफॉप-एथिल एक ACCase अवरोधक है जो चौड़ी पत्ती वाली फसलों में घासीय खरपतवारों को चयनात्मक रूप से नष्ट करता है।"
+      "a": 3,
+      "ee": "Quizalofop-ethyl and fenoxaprop-p-ethyl inhibit ACCase to selectively kill grassy weeds in broadleaf crops, whereas 2,4-D and metsulfuron target broadleaves.",
+      "eh": "क्विजालोफॉप-एथिल व फेनोक्साप्रॉप-पी-एथिल ACCase को अवरुद्ध कर चौड़ी पत्ती फसलों में घास मारते हैं, जबकि 2,4-D व मेटसल्फ्यूरोन चौड़ी पत्ती खरपतवार मारते हैं।"
     },
     {
       "s": "A",
@@ -283,23 +283,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Diversification stabilizes total farm income when enterprise returns are less than perfectly positively correlated (ideally low or negative covariance).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"विविधीकरण से कुल आय स्थिर रहती है क्योंकि विभिन्न उद्यमों के प्रतिफल अपूर्ण या ऋणात्मक रूप से सहसंबंधित होते हैं।\"?",
+      "qe": "Farm diversification stabilizes total income best when enterprise returns are:",
+      "qh": "कृषि विविधीकरण कुल आय को सबसे अच्छी तरह कब स्थिर रखता है जब उद्यमों के प्रतिफल हों:",
       "oe": [
-        "Rodolia cardinalis (Vedalia beetle)",
-        "Lowermost 1–2 florets showing colour",
         "Imperfectly or negatively correlated",
-        "Boron"
+        "Perfectly positively correlated",
+        "Identical in seasonal price peaks",
+        "Completely dependent on one market"
       ],
       "oh": [
-        "रोडोलिया कार्डिनैलिस (वेडालिया भृंग)",
-        "निचली 1–2 कलियों पर रंग दिखते ही",
-        "अपूर्ण या ऋणात्मक सहसंबंधित",
-        "बोरॉन"
+        "अपूर्ण या ऋणात्मक रूप से सहसंबंधित",
+        "पूर्णतः धनात्मक रूप से सहसंबंधित",
+        "मौसमी मूल्य शिखर में एक समान",
+        "पूरी तरह एक ही बाजार पर निर्भर"
       ],
-      "a": 2,
-      "ee": "Verified concept: Imperfectly or negatively correlated — Diversification stabilizes total farm income when enterprise returns are less than perfectly positively correlated (ideally low or negative covariance).",
-      "eh": "सत्यापित तथ्य: अपूर्ण या ऋणात्मक सहसंबंधित — विविधीकरण से कुल आय स्थिर रहती है क्योंकि विभिन्न उद्यमों के प्रतिफल अपूर्ण या ऋणात्मक रूप से सहसंबंधित होते हैं।"
+      "a": 0,
+      "ee": "Diversification reduces total income variance only when enterprise returns are less than perfectly positively correlated; low or negative covariance provides maximum stability.",
+      "eh": "विविधीकरण कुल आय के जोखिम को तभी कम करता है जब उद्यमों के प्रतिफल पूर्णतः धनात्मक सहसंबंधित न हों। कम या ऋणात्मक सहप्रसरण से अधिकतम स्थिरता मिलती है।"
     },
     {
       "s": "A",
@@ -367,23 +367,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"CO-2 and CO-5 (TNAU) are top dioecious papain-yielding varieties (CO-5 yields ~1500 kg/ha papain); Coorg Honey Dew, Pusa Delicious, Pusa Majesty, Sunrise S\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"CO-2 व CO-5 (TNAU) प्रमुख पपेन उत्पादक एकलिंगाश्रयी किस्में हैं; कूर्ग हनी ड्यू व पूसा डिलीशियस गाइनोडायोसियस किस्में हैं।\"?",
+      "qe": "Which of the following is a top dioecious papain-yielding papaya variety from TNAU?",
+      "qh": "निम्नलिखित में से कौन सी टीएनएयू (TNAU) द्वारा विकसित एक प्रमुख एकलिंगाश्रयी पपेन-उत्पादक पपीता किस्म है?",
       "oe": [
-        "Key pest",
-        "Cyperus rotundus",
-        "Apis mellifera",
-        "CO-2"
+        "Coorg Honey Dew",
+        "CO-2",
+        "Pusa Delicious",
+        "Sunrise Solo"
       ],
       "oh": [
-        "प्रमुख (की) कीट",
-        "साइपेरस रोटंडस",
-        "एपिस मेलिफेरा",
-        "CO-2"
+        "कूर्ग हनी ड्यू",
+        "CO-2",
+        "पूसा डिलीशियस",
+        "सनराइज सोलो"
       ],
-      "a": 3,
-      "ee": "Verified concept: CO-2 — CO-2 and CO-5 (TNAU) are top dioecious papain-yielding varieties (CO-5 yields ~1500 kg/ha papain); Coorg Honey Dew, Pusa Delicious, Pusa Majesty, Sunrise Solo are gynodioecious.",
-      "eh": "सत्यापित तथ्य: CO-2 — CO-2 व CO-5 (TNAU) प्रमुख पपेन उत्पादक एकलिंगाश्रयी किस्में हैं; कूर्ग हनी ड्यू व पूसा डिलीशियस गाइनोडायोसियस किस्में हैं।"
+      "a": 1,
+      "ee": "CO-2 and CO-5 (from TNAU) are leading dioecious papain-yielding papaya varieties (CO-5 yields ~1500 kg/ha papain), whereas Coorg Honey Dew, Pusa Delicious, and Sunrise Solo are gynodioecious.",
+      "eh": "CO-2 और CO-5 (TNAU) प्रमुख एकलिंगाश्रयी पपेन-उत्पादक किस्में हैं (CO-5 से लगभग 1500 किग्रा/हेक्टेयर पपेन मिलता है), जबकि कूर्ग हनी ड्यू, पूसा डिलीशियस और सनराइज सोलो गाइनोडायोसियस हैं।"
     },
     {
       "s": "A",
@@ -472,23 +472,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"NERICA (New Rice for Africa) combines high yield of Asian O. sativa with stress/weed resilience of African O. glaberrima.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"नेरिका (NERICA) एशियाई ओराइजा सैटाइवा और अफ्रीकी ओराइजा ग्लैबेरिमा के संकरण से विकसित की गई है।\"?",
+      "qe": "NERICA (New Rice for Africa) was bred by crossing Oryza sativa with which rice species?",
+      "qh": "नेरिका (NERICA) धान का विकास ओराइजा सैटाइवा का किस धान प्रजाति के साथ संकरण करके किया गया था?",
       "oe": [
-        "Apis mellifera",
+        "Oryza rufipogon",
+        "Oryza nivara",
         "Oryza glaberrima",
-        "Castor (Ricinus communis)",
-        "Aluminium phosphide"
+        "Oryza barthii"
       ],
       "oh": [
-        "एपिस मेलिफेरा",
+        "ओराइजा रुफिपोगोन",
+        "ओराइजा निवारा",
         "ओराइजा ग्लैबेरिमा",
-        "अरंडी (Ricinus communis)",
-        "एल्युमिनियम फॉस्फाइड"
+        "ओराइजा बार्थि"
       ],
-      "a": 1,
-      "ee": "Verified concept: Oryza glaberrima — NERICA (New Rice for Africa) combines high yield of Asian O. sativa with stress/weed resilience of African O. glaberrima.",
-      "eh": "सत्यापित तथ्य: ओराइजा ग्लैबेरिमा — नेरिका (NERICA) एशियाई ओराइजा सैटाइवा और अफ्रीकी ओराइजा ग्लैबेरिमा के संकरण से विकसित की गई है।"
+      "a": 2,
+      "ee": "NERICA combines the high grain yield potential of Asian rice (Oryza sativa) with the drought, stress, and weed-tolerance traits of African rice (Oryza glaberrima).",
+      "eh": "नेरिका (New Rice for Africa) एशियाई धान (Oryza sativa) की उच्च उपज क्षमता और अफ्रीकी धान (Oryza glaberrima) की तनाव व खरपतवार सहनशीलता का संयोजन है।"
     },
     {
       "s": "A",
@@ -577,23 +577,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Epiricania melanoleuca (Lepidoptera: Epipyropidae) is a highly successful nymphal-adult ectoparasitoid of sugarcane Pyrilla in India.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एपिरिकैनिया मेलैनोल्यूका भारत में गन्ना पाइरिला के शिशुओं व वयस्कों का अत्यंत सफल बाह्य-परजीवी है।\"?",
+      "qe": "Which nymphal-adult ectoparasitoid effectively controls sugarcane Pyrilla in India?",
+      "qh": "भारत में गन्ने के पाइरिला (Pyrilla) को कौन सा निम्फ-वयस्क बाह्य-परजीवी प्रभावी ढंग से नियंत्रित करता है?",
       "oe": [
-        "Hydrostatic turgor pressure",
-        "Slowest (minimal) factor",
-        "Epiricania melanoleuca",
-        "Rodolia cardinalis (Vedalia beetle)"
+        "Rodolia cardinalis",
+        "Cotesia flavipes",
+        "Trichogramma chilonis",
+        "Epiricania melanoleuca"
       ],
       "oh": [
-        "हाइड्रोस्टैटिक स्फीति दाब",
-        "सबसे धीमे (न्यूनतम) कारक द्वारा",
-        "एपिरिकैनिया मेलैनोल्यूका",
-        "रोडोलिया कार्डिनैलिस (वेडालिया भृंग)"
+        "रोडोलिया कार्डिनैलिस",
+        "कोटेसिया फ्लेविपेस",
+        "ट्राइकोग्रामा काइलोनिस",
+        "एपिरीकैनिया मेलानोल्यूका"
       ],
-      "a": 2,
-      "ee": "Verified concept: Epiricania melanoleuca — Epiricania melanoleuca (Lepidoptera: Epipyropidae) is a highly successful nymphal-adult ectoparasitoid of sugarcane Pyrilla in India.",
-      "eh": "सत्यापित तथ्य: एपिरिकैनिया मेलैनोल्यूका — एपिरिकैनिया मेलैनोल्यूका भारत में गन्ना पाइरिला के शिशुओं व वयस्कों का अत्यंत सफल बाह्य-परजीवी है।"
+      "a": 3,
+      "ee": "Epiricania melanoleuca (Lepidoptera: Epipyropidae) is a highly successful nymphal-adult ectoparasitoid widely used in India to suppress sugarcane Pyrilla perpusilla.",
+      "eh": "एपिरीकैनिया मेलानोल्यूका (लेपिडोप्टेरा: एपिपाइरोपिडी) गन्ने के पाइरिला कीट के नियंत्रण हेतु भारत में प्रयुक्त एक अत्यंत सफल निम्फ-वयस्क बाह्य-परजीवी है।"
     },
     {
       "s": "A",
@@ -640,23 +640,23 @@
     {
       "s": "A",
       "source_type": "Combined_N27_N28",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sipra Guha and Satish Chandra Maheshwari (1964, University of Delhi) first produced haploid embryos from anther culture of Datura innoxia.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"शिप्रा गुहा और सतीश चंद्र माहेश्वरी (1964, दिल्ली विश्वविद्यालय) ने धतूरा में परागकोष संवर्धन से प्रथम अगुणित पौधे विकसित किए थे।\"?",
+      "qe": "Who first produced haploid embryos via anther culture in Datura innoxia in 1964?",
+      "qh": "1964 में धतूरा इनॉक्सिया (Datura innoxia) के परागकोश संवर्धन से सर्वप्रथम अगुणित भ्रूण किसने बनाए थे?",
       "oe": [
-        "Ergot (Claviceps fusiformis)",
-        "Thysanoptera",
         "Guha and Maheshwari",
-        "WDG is dust-free and easier to measure"
+        "Murashige and Skoog",
+        "White and Gautheret",
+        "Steward and Haberlandt"
       ],
       "oh": [
-        "अर्गट (क्लैविसेप्स फ्यूसीफॉर्मिस)",
-        "थाइसैनोप्टेरा",
-        "गुहा एवं माहेश्वरी",
-        "WDG धूल-रहित व मापने में सुरक्षित है"
+        "गुहा और माहेश्वरी",
+        "मुराशिगे और स्कूग",
+        "व्हाइट और गौथेरेट",
+        "स्टीवर्ट और हैबरलैंड्ट"
       ],
-      "a": 2,
-      "ee": "Verified concept: Guha and Maheshwari — Sipra Guha and Satish Chandra Maheshwari (1964, University of Delhi) first produced haploid embryos from anther culture of Datura innoxia.",
-      "eh": "सत्यापित तथ्य: गुहा एवं माहेश्वरी — शिप्रा गुहा और सतीश चंद्र माहेश्वरी (1964, दिल्ली विश्वविद्यालय) ने धतूरा में परागकोष संवर्धन से प्रथम अगुणित पौधे विकसित किए थे।"
+      "a": 0,
+      "ee": "Sipra Guha and Satish Chandra Maheshwari (1964, University of Delhi) first reported the production of haploid embryos from anther culture of Datura innoxia.",
+      "eh": "शिप्रा गुहा और सतीश चंद्र माहेश्वरी (1964, दिल्ली विश्वविद्यालय) ने सर्वप्रथम धतूरा इनॉक्सिया के परागकोश संवर्धन द्वारा अगुणित भ्रूण उत्पन्न करने की खोज की थी।"
     },
     {
       "s": "A",
@@ -682,23 +682,23 @@
     {
       "s": "A",
       "source_type": "Combined_N13_N14",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Standard fungal rank suffixes: Division = -mycota; Subdivision = -mycotina; Class = -mycetes; Order = -ales; Family = -aceae.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मानक कवक प्रत्यय: संघ (Division) = -mycota; उपसंघ = -mycotina; वर्ग (Class) = -mycetes; गण (Order) = -ales; कुल (Family) = -aceae।\"?",
+      "qe": "In standard fungal taxonomy, which suffixes denote 'Division' and 'Family' respectively?",
+      "qh": "मानक कवक वर्गीकरण में क्रमशः 'प्रभाग (Division)' और 'कुल (Family)' के लिए कौन से प्रत्यय प्रयुक्त होते हैं?",
       "oe": [
-        "Gravitational water",
-        "Hydrogen bonds between base pairs",
-        "Aluminium phosphide",
-        "-mycota and -aceae"
+        "-mycotina and -ales",
+        "-mycota and -aceae",
+        "-mycetes and -aceae",
+        "-ales and -mycotina"
       ],
       "oh": [
-        "गुरुत्वीय जल",
-        "क्षार युग्मों के बीच हाइड्रोजन बंध",
-        "एल्युमिनियम फॉस्फाइड",
-        "-mycota और -aceae"
+        "-माइकोटिना और -एल्स",
+        "-माइकोटा और -एसी",
+        "-माइसिटीज और -एसी",
+        "-एल्स और -माइकोटिना"
       ],
-      "a": 3,
-      "ee": "Verified concept: -mycota and -aceae — Standard fungal rank suffixes: Division = -mycota; Subdivision = -mycotina; Class = -mycetes; Order = -ales; Family = -aceae.",
-      "eh": "सत्यापित तथ्य: -mycota और -aceae — मानक कवक प्रत्यय: संघ (Division) = -mycota; उपसंघ = -mycotina; वर्ग (Class) = -mycetes; गण (Order) = -ales; कुल (Family) = -aceae।"
+      "a": 1,
+      "ee": "Standard fungal rank suffixes are: Division = -mycota, Subdivision = -mycotina, Class = -mycetes, Order = -ales, and Family = -aceae.",
+      "eh": "कवक वर्गीकरण के मानक प्रत्यय हैं: प्रभाग = -mycota, उपप्रभाग = -mycotina, वर्ग = -mycetes, गण = -ales और कुल = -aceae।"
     },
     {
       "s": "A",
@@ -787,23 +787,23 @@
     {
       "s": "A",
       "source_type": "Combined_N13_N14",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"A 4-stroke engine completes intake, compression, power, and exhaust in 4 piston strokes = 2 crankshaft revolutions (720°); a 2-stroke engine does it in 1 r\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"4-स्ट्रोक इंजन में चारों स्ट्रोक क्रैंकशाफ्ट के 2 पूर्ण चक्करों (720°) में पूरे होते हैं; 2-स्ट्रोक इंजन में 1 चक्कर लगता है।\"?",
+      "qe": "How many crankshaft revolutions complete one power cycle in a 4-stroke engine?",
+      "qh": "4-स्ट्रोक इंजन में एक पूर्ण कार्य-चक्र (पॉवर साइकिल) कितने क्रैंकशाफ्ट चक्करों में पूरा होता है?",
       "oe": [
-        "Exanthema",
-        "Lowermost 1–2 florets showing colour",
-        "Hydrogen bonds along backbone",
-        "Two revolutions"
+        "One revolution (360°)",
+        "Three revolutions (1080°)",
+        "Two revolutions (720°)",
+        "Four revolutions (1440°)"
       ],
       "oh": [
-        "एक्सेंथेमा",
-        "निचली 1–2 कलियों पर रंग दिखते ही",
-        "पेप्टाइड रीढ़ पर हाइड्रोजन बंध",
-        "दो चक्कर"
+        "एक चक्कर (360°)",
+        "तीन चक्कर (1080°)",
+        "दो चक्कर (720°)",
+        "चार चक्कर (1440°)"
       ],
-      "a": 3,
-      "ee": "Verified concept: Two revolutions — A 4-stroke engine completes intake, compression, power, and exhaust in 4 piston strokes = 2 crankshaft revolutions (720°); a 2-stroke engine does it in 1 revolution (360°).",
-      "eh": "सत्यापित तथ्य: दो चक्कर — 4-स्ट्रोक इंजन में चारों स्ट्रोक क्रैंकशाफ्ट के 2 पूर्ण चक्करों (720°) में पूरे होते हैं; 2-स्ट्रोक इंजन में 1 चक्कर लगता है।"
+      "a": 2,
+      "ee": "A 4-stroke engine completes intake, compression, power, and exhaust in four piston strokes equal to two crankshaft revolutions (720°), compared to one revolution (360°) in a 2-stroke engine.",
+      "eh": "4-स्ट्रोक इंजन में सक्शन, कंप्रेशन, पावर और एग्जॉस्ट चारों क्रियाएं पिस्टन के 4 स्ट्रोक अर्थात् क्रैंकशाफ्ट के 2 चक्करों (720°) में पूरी होती हैं।"
     },
     {
       "s": "A",
@@ -892,23 +892,23 @@
     {
       "s": "A",
       "source_type": "Combined_N13_N14",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Velvet roll separator separates by seed coat texture (e.g., rough Dodder from smooth clover); air-screen uses size/weight, gravity table uses density, inde\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"वेलवेट रोल सेपरेटर बीजावरण की खुरदुरी/चिकनी सतह के आधार पर, विशिष्ट गुरुत्व टेबल घनत्व पर तथा इंडेंटेड सिलेंडर लंबाई पर बीज अलग करता है।\"?",
+      "qe": "Which seed-processing machine separates rough dodder seeds from smooth clover seeds?",
+      "qh": "कौन सी बीज प्रसंस्करण मशीन खुरदरे अमरबेल (डॉडर) के बीजों को चिकने बरसीम/क्लोवर बीजों से अलग करती है?",
       "oe": [
-        "Velvet roll separator",
-        "Aluminium phosphide",
-        "Cotesia flavipes",
-        "Imazethapyr"
+        "Air-screen cleaner",
+        "Specific gravity separator",
+        "Indented cylinder",
+        "Velvet roll separator"
       ],
       "oh": [
-        "वेलवेट रोल सेपरेटर",
-        "एल्युमिनियम फॉस्फाइड",
-        "कोटेसिया फ्लैविपेस",
-        "इमाज़ेथापायर"
+        "एयर-स्क्रीन क्लीनर",
+        "विशिष्ट गुरुत्व पृथक्कारी",
+        "इंडेंटेड सिलेंडर",
+        "वेलवेट रोल सेपरेटर"
       ],
-      "a": 0,
-      "ee": "Verified concept: Velvet roll separator — Velvet roll separator separates by seed coat texture (e.g., rough Dodder from smooth clover); air-screen uses size/weight, gravity table uses density, indented cylinder uses length.",
-      "eh": "सत्यापित तथ्य: वेलवेट रोल सेपरेटर — वेलवेट रोल सेपरेटर बीजावरण की खुरदुरी/चिकनी सतह के आधार पर, विशिष्ट गुरुत्व टेबल घनत्व पर तथा इंडेंटेड सिलेंडर लंबाई पर बीज अलग करता है।"
+      "a": 3,
+      "ee": "The velvet roll separator differentiates seeds by seed-coat texture (e.g., rough dodder from smooth clover). Air-screen uses size/weight, gravity table uses density, and indented cylinder uses length.",
+      "eh": "वेलवेट रोल सेपरेटर बीज आवरण की खुरदरी/चिकनी बनावट के आधार पर बीजों को अलग करता है। एयर-स्क्रीन आकार/भार, ग्रेविटी टेबल घनत्व और इंडेंटेड सिलेंडर लंबाई का उपयोग करते हैं।"
     },
     {
       "s": "A",
@@ -997,23 +997,23 @@
     {
       "s": "A",
       "source_type": "Combined_N51_N52",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces malformation.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"अक्टूबर में पुष्प कलिका विभेदन पर 200 ppm NAA छिड़काव और कलिका फूटते समय एक बार पुष्प हटाना (डिब्लॉसमिंग) प्रभावी है।\"?",
+      "qe": "Which chemical schedule during flower bud differentiation best reduces mango malformation?",
+      "qh": "पुष्प कलिका विभेदन के दौरान कौन सा रसायन उपचार आम के मालफॉर्मेशन को सर्वाधिक कम करता है?",
       "oe": [
-        "Ethylene",
         "NAA 200 ppm in October",
-        "25–30:1 and pH 6.8–7.2",
-        "2.24 × 10^6 kg"
+        "GA3 50 ppm in February",
+        "Ethephon 100 ppm in June",
+        "KNO3 2% in April"
       ],
       "oh": [
-        "एथिलीन",
-        "अक्टूबर में NAA 200 ppm",
-        "25–30:1 और pH 6.8–7.2",
-        "2.24 × 10^6 किग्रा"
+        "अक्टूबर में 200 ppm NAA",
+        "फरवरी में 50 ppm GA3",
+        "जून में 100 ppm एथेफोन",
+        "अप्रैल में 2% KNO3"
       ],
-      "a": 1,
-      "ee": "Verified concept: NAA 200 ppm in October — Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces malformation.",
-      "eh": "सत्यापित तथ्य: अक्टूबर में NAA 200 ppm — अक्टूबर में पुष्प कलिका विभेदन पर 200 ppm NAA छिड़काव और कलिका फूटते समय एक बार पुष्प हटाना (डिब्लॉसमिंग) प्रभावी है।"
+      "a": 0,
+      "ee": "Spraying NAA at 200 ppm during October (flower bud differentiation stage) followed by single deblossoming at bud burst significantly suppresses mango malformation.",
+      "eh": "अक्टूबर (पुष्प कलिका विभेदन अवस्था) में 200 ppm NAA का छिड़काव और कली फूटने पर एकल डीब्लॉसमिंग करने से आम के मालफॉर्मेशन में उल्लेखनीय कमी आती है।"
     },
     {
       "s": "A",
@@ -1102,23 +1102,23 @@
     {
       "s": "A",
       "source_type": "Combined_N13_N14",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Convective heat radiating from bare soil inactivates ripening amylase enzymes in Alphonso; 'Ratna' and 'Arka Puneet' are spongy-tissue-resistant Alphonso h\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"खुली मृदा से निकलने वाली संवहनी ऊष्मा अल्फांसो में एमाइलेज़ एंजाइम निष्क्रिय कर स्पंजी ऊतक बनाती है; रत्ना व अर्का पुनीत इसके प्रतिरोधी हैं।\"?",
+      "qe": "What is the primary physical cause of spongy tissue disorder in Alphonso mango?",
+      "qh": "अल्फांसो आम में स्पंजी ऊतक (Spongy tissue) विकार का मुख्य भौतिक कारण क्या है?",
       "oe": [
-        "Paclobutrazol",
-        "Ethanol and CO2",
-        "Additive gene action",
-        "Soil convective heat"
+        "Extreme winter frost injury",
+        "Convective heat radiating from bare soil",
+        "Waterlogging around feeder roots",
+        "Mechanical bruising during grading"
       ],
       "oh": [
-        "पैक्लोब्यूट्राज़ोल",
-        "एथेनॉल एवं CO2",
-        "योगात्मक जीन क्रिया",
-        "मृदा संवहनी ऊष्मा"
+        "अत्यधिक शीतकालीन पाला क्षति",
+        "नंगी मृदा से निकलने वाली संवहनी ऊष्मा",
+        "पोषक जड़ों के आसपास जलभराव",
+        "ग्रेडिंग के दौरान यांत्रिक चोट"
       ],
-      "a": 3,
-      "ee": "Verified concept: Soil convective heat — Convective heat radiating from bare soil inactivates ripening amylase enzymes in Alphonso; 'Ratna' and 'Arka Puneet' are spongy-tissue-resistant Alphonso hybrids.",
-      "eh": "सत्यापित तथ्य: मृदा संवहनी ऊष्मा — खुली मृदा से निकलने वाली संवहनी ऊष्मा अल्फांसो में एमाइलेज़ एंजाइम निष्क्रिय कर स्पंजी ऊतक बनाती है; रत्ना व अर्का पुनीत इसके प्रतिरोधी हैं।"
+      "a": 1,
+      "ee": "Convective heat radiating from bare orchard soil inactivates ripening amylase enzymes in Alphonso mango fruits. Hybrids 'Ratna' and 'Arka Puneet' are resistant to spongy tissue.",
+      "eh": "बाग की नंगी मिट्टी से निकलने वाली संवहनी ऊष्मा अल्फांसो आम में पकाने वाले एमाइलेज एंजाइम को निष्क्रिय कर देती है। 'रत्ना' और 'अर्का पुनीत' इसके प्रति प्रतिरोधी संकर हैं।"
     },
     {
       "s": "A",
@@ -1186,23 +1186,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Key (persistent) pests have GEP > EIL (e.g., Helicoverpa armigera, diamondback moth); occasional pests have GEP < EIL and cross EIL only rarely.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"प्रमुख (Key) कीटों में GEP हमेशा EIL से ऊपर रहता है, जबकि आकस्मिक कीटों में GEP सामान्यतः EIL से नीचे होता है।\"?",
+      "qe": "Pests whose General Equilibrium Position (GEP) remains above the EIL are classified as:",
+      "qh": "वे कीट जिनकी सामान्य संतुलन स्थिति (GEP) आर्थिक क्षति स्तर (EIL) से ऊपर रहती है, क्या कहलाते हैं?",
       "oe": [
-        "Key pest",
-        "Calcium pectate",
-        "Nitrosomonas and Nitrobacter",
-        "Five or fewer proleg pairs with crochets"
+        "Occasional pests",
+        "Potential pests",
+        "Key (persistent) pests",
+        "Migrant pests"
       ],
       "oh": [
-        "प्रमुख (की) कीट",
-        "कैल्शियम पेक्टेट",
-        "नाइट्रोसोमोनास और नाइट्रोबैक्टर",
-        "क्रॉशेट सहित 5 या कम प्रोलेग जोड़े"
+        "आकस्मिक कीट",
+        "संभावित कीट",
+        "प्रमुख (स्थायी) कीट",
+        "प्रवासी कीट"
       ],
-      "a": 0,
-      "ee": "Verified concept: Key pest — Key (persistent) pests have GEP > EIL (e.g., Helicoverpa armigera, diamondback moth); occasional pests have GEP < EIL and cross EIL only rarely.",
-      "eh": "सत्यापित तथ्य: प्रमुख (की) कीट — प्रमुख (Key) कीटों में GEP हमेशा EIL से ऊपर रहता है, जबकि आकस्मिक कीटों में GEP सामान्यतः EIL से नीचे होता है।"
+      "a": 2,
+      "ee": "Key (persistent) pests such as Helicoverpa armigera and diamondback moth maintain a GEP above the EIL, requiring regular management. Occasional pests have GEP below EIL.",
+      "eh": "प्रमुख (स्थायी) कीट जैसे हेलिकोवर्पा आर्मिजेरा और डायमंडबैक मॉथ की GEP हमेशा EIL से ऊपर रहती है। आकस्मिक कीटों की GEP सामान्यतः EIL से नीचे होती है।"
     },
     {
       "s": "A",
@@ -1228,23 +1228,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Before effective Rhizobium nodules develop and begin active N2 fixation (~15-21 DAS), a starter dose of 15-20 kg N/ha supports initial seedling establishme\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"बुवाई के 15-20 दिन बाद ही राइजोबियम गाँठें सक्रिय होती हैं; तब तक पौध के प्रारंभिक विकास हेतु 15-20 किग्रा N/हे. स्टार्टर खुराक दी जाती है।\"?",
+      "qe": "Why is a starter dose of 15–20 kg N/ha recommended for pulse crops at sowing?",
+      "qh": "दलहनी फसलों में बुवाई के समय 15–20 किग्रा N/हेक्टेयर की स्टार्टर खुराक क्यों अनुशंसित की जाती है?",
       "oe": [
-        "Early blight (Alternaria solani)",
-        "Cost-push inflation",
-        "360 individuals",
-        "Root nodules start fixing N only after 15-20 days"
+        "Pulses completely lack symbiotic nitrogen fixation",
+        "It suppresses all native soil Rhizobium populations",
+        "It substitutes fully for phosphorus and sulphur nutrition",
+        "Root nodules start fixing N only after 15–20 days"
       ],
       "oh": [
-        "अगेती झुलसा (Alternaria solani)",
-        "लागत-जनित मुद्रास्फीति",
-        "360 जीव",
-        "जड़ गाँठें 15-20 दिन बाद ही N स्थिरीकरण करती हैं"
+        "दलहनी फसलों में सहजीवी नाइट्रोजन स्थिरीकरण बिल्कुल नहीं होता",
+        "यह सभी देशी मृदा राइजोबियम जीवाणुओं को नष्ट कर देती है",
+        "यह फॉस्फोरस और गंधक पोषण का पूर्ण विकल्प है",
+        "जड़ ग्रंथियां 15–20 दिन बाद ही N स्थिरीकरण शुरू करती हैं"
       ],
       "a": 3,
-      "ee": "Verified concept: Root nodules start fixing N only after 15-20 days — Before effective Rhizobium nodules develop and begin active N2 fixation (~15-21 DAS), a starter dose of 15-20 kg N/ha supports initial seedling establishment without inhibiting nodulation.",
-      "eh": "सत्यापित तथ्य: जड़ गाँठें 15-20 दिन बाद ही N स्थिरीकरण करती हैं — बुवाई के 15-20 दिन बाद ही राइजोबियम गाँठें सक्रिय होती हैं; तब तक पौध के प्रारंभिक विकास हेतु 15-20 किग्रा N/हे. स्टार्टर खुराक दी जाती है।"
+      "ee": "Effective Rhizobium root nodules develop and start fixing atmospheric N2 around 15–21 days after sowing. A small starter dose (15–20 kg N/ha) supports early seedling growth without inhibiting nodulation.",
+      "eh": "प्रभावी राइजोबियम जड़ ग्रंथियां बुवाई के लगभग 15–21 दिन बाद ही वायुमंडलीय N2 स्थिरीकरण शुरू करती हैं। इसलिए 15–20 किग्रा N/हेक्टेयर की स्टार्टर खुराक प्रारंभिक विकास में सहायता करती है।"
     },
     {
       "s": "A",
@@ -1270,23 +1270,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Anguina tritici causes ear cockle of wheat (managed by floating out galls in 20% brine solution); Heterodera avenae causes Molya disease of wheat/barley.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एंग्विना ट्रिटिसाई गेहूँ का सेहूं रोग करता है (20% नमक के घोल से गांठें अलग करते हैं); हेटेरोडेरा एविनी मोल्या रोग करता है।\"?",
+      "qe": "Which plant-parasitic nematode causes the ear cockle disease of wheat?",
+      "qh": "कौन सा पादप-परजीवी सूत्रकृमि गेहूं में ईयर कॉकल (सेहूं/गेगला) रोग उत्पन्न करता है?",
       "oe": [
-        "Cronbach's alpha",
-        "Maize followed by Chickpea",
-        "Lignin polymers",
-        "Anguina tritici"
+        "Anguina tritici",
+        "Heterodera avenae",
+        "Meloidogyne incognita",
+        "Tylenchulus semipenetrans"
       ],
       "oh": [
-        "क्रॉनबैक का अल्फा",
-        "मक्का के बाद चना",
-        "लिग्निन बहुलक",
-        "एंग्विना ट्रिटिसाई"
+        "एंगुइना ट्रिटिसी (Anguina tritici)",
+        "हेटेरोडेरा एविनी (Heterodera avenae)",
+        "मेलोइडोगाइन इनकॉग्निटा",
+        "टाइलेंकुलस सेमीपेनेट्रेंस"
       ],
-      "a": 3,
-      "ee": "Verified concept: Anguina tritici — Anguina tritici causes ear cockle of wheat (managed by floating out galls in 20% brine solution); Heterodera avenae causes Molya disease of wheat/barley.",
-      "eh": "सत्यापित तथ्य: एंग्विना ट्रिटिसाई — एंग्विना ट्रिटिसाई गेहूँ का सेहूं रोग करता है (20% नमक के घोल से गांठें अलग करते हैं); हेटेरोडेरा एविनी मोल्या रोग करता है।"
+      "a": 0,
+      "ee": "Anguina tritici causes ear cockle of wheat, controlled by floating out seed galls in 20% brine solution. Heterodera avenae causes Molya disease of wheat and barley.",
+      "eh": "एंगुइना ट्रिटिसी गेहूं में ईयर कॉकल रोग करता है, जिसे 20% नमक के घोल में गाल्स तैरकर हटाने से नियंत्रित किया जाता है। हेटेरोडेरा एविनी से मोल्या रोग होता है।"
     },
     {
       "s": "A",
@@ -1375,23 +1375,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Critical ODR for most upland crop roots is 20 × 10⁻⁸ g cm⁻² min⁻¹ (0.20 µg cm⁻² min⁻¹); optimal aeration occurs above 40 × 10⁻⁸ g cm⁻² min⁻¹.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"अधिकांश फसलों की जड़ों हेतु क्रांतिक ODR 20 × 10⁻⁸ ग्रा सेमी⁻² मिनट⁻¹ है, जिसके नीचे जड़ वृद्धि लगभग रुक जाती है।\"?",
+      "qe": "What is the critical Oxygen Diffusion Rate (ODR) for most upland crop roots?",
+      "qh": "अधिकांश उपरिभूमि (अपलैंड) फसल जड़ों के लिए क्रांतिक ऑक्सीजन विसरण दर (ODR) क्या है?",
       "oe": [
-        "High specific heat of water",
-        "Phase polyphenism",
+        "5 × 10⁻⁸ g cm⁻² min⁻¹",
         "20 × 10⁻⁸ g cm⁻² min⁻¹",
-        "Price spread"
+        "60 × 10⁻⁸ g cm⁻² min⁻¹",
+        "85 × 10⁻⁸ g cm⁻² min⁻¹"
       ],
       "oh": [
-        "जल की उच्च विशिष्ट ऊष्मा",
-        "फेज़ पॉलीफेनिज़्म",
-        "20 × 10⁻⁸ ग्रा सेमी⁻² मिनट⁻¹",
-        "मूल्य विस्तार (प्राइस स्प्रेड)"
+        "5 × 10⁻⁸ g cm⁻² min⁻¹",
+        "20 × 10⁻⁸ g cm⁻² min⁻¹",
+        "60 × 10⁻⁸ g cm⁻² min⁻¹",
+        "85 × 10⁻⁸ g cm⁻² min⁻¹"
       ],
-      "a": 2,
-      "ee": "Verified concept: 20 × 10⁻⁸ g cm⁻² min⁻¹ — Critical ODR for most upland crop roots is 20 × 10⁻⁸ g cm⁻² min⁻¹ (0.20 µg cm⁻² min⁻¹); optimal aeration occurs above 40 × 10⁻⁸ g cm⁻² min⁻¹.",
-      "eh": "सत्यापित तथ्य: 20 × 10⁻⁸ ग्रा सेमी⁻² मिनट⁻¹ — अधिकांश फसलों की जड़ों हेतु क्रांतिक ODR 20 × 10⁻⁸ ग्रा सेमी⁻² मिनट⁻¹ है, जिसके नीचे जड़ वृद्धि लगभग रुक जाती है।"
+      "a": 1,
+      "ee": "Root growth of most upland crops becomes restricted below a critical ODR of 20 × 10⁻⁸ g cm⁻² min⁻¹ (0.20 µg cm⁻² min⁻¹), while optimal aeration occurs above 40 × 10⁻⁸ g cm⁻² min⁻¹.",
+      "eh": "अधिकांश उपरिभूमि फसलों की जड़ वृद्धि 20 × 10⁻⁸ g cm⁻² min⁻¹ की क्रांतिक ODR से नीचे बाधित होती है, जबकि सर्वोत्तम वायु संचार 40 × 10⁻⁸ से ऊपर मिलता है।"
     },
     {
       "s": "A",
@@ -1480,44 +1480,44 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Complementary bases pair via 2 hydrogen bonds (A=T) and 3 hydrogen bonds (G≡C); phosphodiester bonds link nucleotides within the same backbone strand.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"दोनों DNA रज्जुक पूरक क्षारों के बीच हाइड्रोजन बंधों (A=T में 2, G≡C में 3) से जुड़ते हैं; फॉस्फोडाइएस्टर बंध एक ही रज्जुक की रीढ़ बनाते हैं।\"?",
+      "qe": "Which chemical bonds hold complementary bases together across the two DNA strands?",
+      "qh": "DNA के दोनों रज्जुकों में पूरक क्षारकों (बेस पेयर) को कौन से रासायनिक बंध आपस में जोड़े रखते हैं?",
       "oe": [
-        "Evaporate mid-air without wetting leaf foliage",
-        "Hydrogen bonds between base pairs",
-        "Compress and induce flocculation",
-        "2 October 1969"
+        "Phosphodiester bonds",
+        "Peptide bonds",
+        "Hydrogen bonds",
+        "Glycosidic bonds"
       ],
       "oh": [
-        "पत्तियों को गीला किए बिना हवा में वाष्पित हो जाती हैं",
-        "क्षार युग्मों के बीच हाइड्रोजन बंध",
-        "सिकुड़कर ऊर्णन प्रेरित करती है",
-        "2 अक्टूबर 1969"
+        "फॉस्फोडायस्टर बंध",
+        "पेप्टाइड बंध",
+        "हाइड्रोजन बंध",
+        "ग्लाइकोसिडिक बंध"
       ],
-      "a": 1,
-      "ee": "Verified concept: Hydrogen bonds between base pairs — Complementary bases pair via 2 hydrogen bonds (A=T) and 3 hydrogen bonds (G≡C); phosphodiester bonds link nucleotides within the same backbone strand.",
-      "eh": "सत्यापित तथ्य: क्षार युग्मों के बीच हाइड्रोजन बंध — दोनों DNA रज्जुक पूरक क्षारों के बीच हाइड्रोजन बंधों (A=T में 2, G≡C में 3) से जुड़ते हैं; फॉस्फोडाइएस्टर बंध एक ही रज्जुक की रीढ़ बनाते हैं।"
+      "a": 2,
+      "ee": "Complementary bases pair through hydrogen bonds (2 between A=T and 3 between G≡C). Phosphodiester bonds link nucleotides linearly along the same sugar-phosphate backbone.",
+      "eh": "पूरक क्षारक हाइड्रोजन बंधों (A=T के बीच 2 और G≡C के बीच 3) द्वारा जुड़ते हैं। फॉस्फोडायस्टर बंध एक ही श्रृंखला में न्यूक्लियोटाइड्स को आपस में जोड़ते हैं।"
     },
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Angle of repose is the steepest slope angle at which heaped grain rests without sliding; hopper walls and gravity chutes must be steeper than the angle of \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"विश्राम कोण अनाज के ढेर का अधिकतम स्थिर ढाल है; साइलो हॉपर व शूट का ढाल इससे अधिक रखा जाता है ताकि अनाज सुगमता से फिसल सके।\"?",
+      "qe": "In grain-handling engineering, the angle of repose of bulk grain is primarily used to design which structures?",
+      "qh": "अनाज प्रबंधन अभियांत्रिकी में, अनाज के विश्राम कोण (angle of repose) का उपयोग मुख्य रूप से किन संरचनाओं के डिज़ाइन में किया जाता है?",
       "oe": [
-        "Quartz mineral",
-        "Niacin (Vitamin B3)",
-        "Beyond 100 meters with sun direction",
-        "Storage hoppers and conveyors"
+        "Diesel tractor crankshafts and pistons",
+        "Sprinkler nozzles and pressure gauges",
+        "Greenhouse ridge vents and gutters",
+        "Storage hoppers and gravity conveyors"
       ],
       "oh": [
-        "क्वार्ट्ज खनिज",
-        "नियासिन (विटामिन B3)",
-        "100 मीटर से दूर सूर्य की दिशा सहित",
-        "भंडारण हॉपर और कन्वेयर"
+        "डीजल ट्रैक्टर क्रैंकशाफ्ट और पिस्टन",
+        "स्प्रिंकलर नोजल और दाब मापी",
+        "ग्रीनहाउस रिज वेंट और गटर",
+        "भंडारण हॉपर और गुरुत्व कन्वेयर"
       ],
       "a": 3,
-      "ee": "Verified concept: Storage hoppers and conveyors — Angle of repose is the steepest slope angle at which heaped grain rests without sliding; hopper walls and gravity chutes must be steeper than the angle of repose for smooth discharge.",
-      "eh": "सत्यापित तथ्य: भंडारण हॉपर और कन्वेयर — विश्राम कोण अनाज के ढेर का अधिकतम स्थिर ढाल है; साइलो हॉपर व शूट का ढाल इससे अधिक रखा जाता है ताकि अनाज सुगमता से फिसल सके।"
+      "ee": "Angle of repose is the steepest angle at which heaped grain rests without sliding; storage hopper walls and gravity chutes must be steeper than this angle for smooth flow.",
+      "eh": "विश्राम कोण वह अधिकतम ढाल है जिस पर ढेर लगा अनाज फिसलता नहीं है; सुचारु निकासी हेतु भंडारण हॉपर और कन्वेयर की दीवारें इससे अधिक ढाल वाली बनाई जाती हैं।"
     },
     {
       "s": "A",
@@ -1585,44 +1585,44 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Secondary protein structures (α-helix, β-pleated sheet) are stabilized by regular intramolecular hydrogen bonds between backbone C=O and N–H groups; disulp\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"प्रोटीन की द्वितीयक संरचना (अल्फा-हेलिक्स व बीटा-शीट) पेप्टाइड रीढ़ के C=O व N–H समूहों के बीच हाइड्रोजन बंधों से स्थिर रहती है।\"?",
+      "qe": "Which bonds primarily stabilize secondary protein structures such as α-helix and β-sheet?",
+      "qh": "प्रोटीन की द्वितीयक संरचनाओं (α-हेलिक्स और β-शीट) को मुख्य रूप से कौन से बंध स्थिर करते हैं?",
       "oe": [
-        "Lignin polymers",
-        "Campodeiform larva",
-        "Law of Diminishing Returns",
-        "Hydrogen bonds along backbone"
+        "Disulphide covalent bridges",
+        "Phosphodiester linkages",
+        "Ester linkages between side chains",
+        "Backbone hydrogen bonds"
       ],
       "oh": [
-        "लिग्निन बहुलक",
-        "कैंपोडीफॉर्म लार्वा",
-        "ह्रासमान प्रतिफल का नियम",
-        "पेप्टाइड रीढ़ पर हाइड्रोजन बंध"
+        "डाइसल्फाइड सहसंयोजक सेतु",
+        "फॉस्फोडायस्टर बंध",
+        "पार्श्व श्रृंखलाओं के बीच एस्टर बंध",
+        "बैकबोन हाइड्रोजन बंध"
       ],
       "a": 3,
-      "ee": "Verified concept: Hydrogen bonds along backbone — Secondary protein structures (α-helix, β-pleated sheet) are stabilized by regular intramolecular hydrogen bonds between backbone C=O and N–H groups; disulphide bonds stabilize tertiary structure.",
-      "eh": "सत्यापित तथ्य: पेप्टाइड रीढ़ पर हाइड्रोजन बंध — प्रोटीन की द्वितीयक संरचना (अल्फा-हेलिक्स व बीटा-शीट) पेप्टाइड रीढ़ के C=O व N–H समूहों के बीच हाइड्रोजन बंधों से स्थिर रहती है।"
+      "ee": "Secondary protein structures (α-helix and β-pleated sheet) are stabilized by regular intramolecular hydrogen bonds between backbone C=O and N–H groups. Disulphide bonds stabilize tertiary structure.",
+      "eh": "द्वितीयक प्रोटीन संरचनाएं (α-हेलिक्स और β-शीट) मुख्य श्रृंखला के C=O और N–H समूहों के बीच हाइड्रोजन बंधों से स्थिर होती हैं। डाइसल्फाइड बंध तृतीयक संरचना को स्थिर करते हैं।"
     },
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer, keeping free O2 ultra-low wh\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"नाइट्रोजिनेस (Mo–Fe एंजाइम) मुक्त ऑक्सीजन से निष्क्रिय हो जाता है; लेगहीमोग्लोबिन ऑक्सीजन स्कैवेंजर बनकर इसकी रक्षा करता है।\"?",
+      "qe": "What is the primary physiological role of leghaemoglobin in legume root nodules?",
+      "qh": "दलहनी फसलों की जड़ ग्रंथियों में लेगहीमोग्लोबिन का मुख्य कार्यिकीय कार्य क्या है?",
       "oe": [
-        "Low-aphid period (Oct–Dec)",
-        "Building soil organic carbon",
-        "Linoleic acid",
-        "Protects nitrogenase from free O2"
+        "It scavenges free O2 to protect nitrogenase",
+        "It hydrolyzes cellulose during bacterial entry",
+        "It converts atmospheric N2 directly into nitrate",
+        "It synthesizes IAA to stimulate root branching"
       ],
       "oh": [
-        "कम-माहू अवधि (अक्टू–दिसं)",
-        "मृदा जैविक कार्बन बढ़ाकर",
-        "लिनोलिक अम्ल",
-        "नाइट्रोजिनेस को मुक्त O2 से बचाता है"
+        "यह नाइट्रोजिनेज की सुरक्षा हेतु मुक्त O2 को बांधता है",
+        "यह जीवाणु प्रवेश के समय सेल्युलोज का जल-अपघटन करता है",
+        "यह वायुमंडलीय N2 को सीधे नाइट्रेट में बदलता है",
+        "यह जड़ शाखन हेतु IAA का संश्लेषण करता है"
       ],
-      "a": 3,
-      "ee": "Verified concept: Protects nitrogenase from free O2 — Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer, keeping free O2 ultra-low while delivering O2 for respiration.",
-      "eh": "सत्यापित तथ्य: नाइट्रोजिनेस को मुक्त O2 से बचाता है — नाइट्रोजिनेस (Mo–Fe एंजाइम) मुक्त ऑक्सीजन से निष्क्रिय हो जाता है; लेगहीमोग्लोबिन ऑक्सीजन स्कैवेंजर बनकर इसकी रक्षा करता है।"
+      "a": 0,
+      "ee": "Nitrogenase (Mo–Fe complex) is irreversibly inactivated by free oxygen. Leghaemoglobin buffers free O2 at ultra-low levels to protect nitrogenase while supplying O2 for bacteroid respiration.",
+      "eh": "नाइट्रोजिनेज (Mo–Fe संकुल) मुक्त ऑक्सीजन से अपरिवर्तनीय रूप से निष्क्रिय हो जाता है। लेगहीमोग्लोबिन मुक्त O2 को अत्यंत कम रखकर एंजाइम की रक्षा करता है और श्वसन हेतु O2 देता है।"
     },
     {
       "s": "A",
@@ -1690,23 +1690,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Lepidopteran caterpillars have 2–5 pairs of abdominal prolegs bearing tiny hooks (crochets); sawfly larvae have 6–8 pairs of prolegs WITHOUT crochets.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"लेपिडोप्टेरा कैटरपिलर में हुक (क्रॉशेट) सहित अधिकतम 5 जोड़ी प्रोलेग होते हैं, जबकि सॉफ्लाई लार्वा में 6–8 जोड़ी क्रॉशेट-रहित प्रोलेग होते हैं।\"?",
+      "qe": "How are lepidopteran caterpillars distinguished from sawfly larvae using prolegs?",
+      "qh": "उदर पैरों (प्रोलेग्स) के आधार पर लेपिडोप्टेरान इल्लियों को सॉफ्लाई लार्वा से कैसे पहचाना जाता है?",
       "oe": [
-        "Evaporate mid-air without wetting leaf foliage",
-        "M-9 (Malling 9)",
-        "Five or fewer proleg pairs with crochets",
-        "Dumping"
+        "6–8 proleg pairs without crochets",
+        "2–5 proleg pairs bearing crochets",
+        "Complete absence of abdominal prolegs",
+        "10 proleg pairs with terminal claws"
       ],
       "oh": [
-        "पत्तियों को गीला किए बिना हवा में वाष्पित हो जाती हैं",
-        "M-9 (मॉलिंग 9)",
-        "क्रॉशेट सहित 5 या कम प्रोलेग जोड़े",
-        "डंपिंग"
+        "क्रोशेट रहित 6–8 जोड़ी प्रोलेग्स",
+        "क्रोशेट युक्त 2–5 जोड़ी प्रोलेग्स",
+        "उदर प्रोलेग्स का पूर्ण अभाव",
+        "सिरे पर पंजों युक्त 10 जोड़ी प्रोलेग्स"
       ],
-      "a": 2,
-      "ee": "Verified concept: Five or fewer proleg pairs with crochets — Lepidopteran caterpillars have 2–5 pairs of abdominal prolegs bearing tiny hooks (crochets); sawfly larvae have 6–8 pairs of prolegs WITHOUT crochets.",
-      "eh": "सत्यापित तथ्य: क्रॉशेट सहित 5 या कम प्रोलेग जोड़े — लेपिडोप्टेरा कैटरपिलर में हुक (क्रॉशेट) सहित अधिकतम 5 जोड़ी प्रोलेग होते हैं, जबकि सॉफ्लाई लार्वा में 6–8 जोड़ी क्रॉशेट-रहित प्रोलेग होते हैं।"
+      "a": 1,
+      "ee": "Lepidopteran caterpillars have 2–5 pairs of abdominal prolegs equipped with tiny hooks (crochets), whereas sawfly larvae possess 6–8 pairs of prolegs without crochets.",
+      "eh": "लेपिडोप्टेरान इल्लियों में 2–5 जोड़ी प्रोलेग्स होते हैं जिन पर सूक्ष्म हुक (क्रोशेट) लगे होते हैं, जबकि सॉफ्लाई लार्वा में बिना क्रोशेट वाले 6–8 जोड़ी प्रोलेग्स होते हैं।"
     },
     {
       "s": "A",
@@ -1795,23 +1795,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Trichogramma spp. (Hymenoptera: Trichogrammatidae) are tiny wasp egg parasitoids mass-reared on Corcyra cephalonica eggs and distributed as Tricho-cards.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ट्राइकोग्रामा सूक्ष्म अंड परजीवी ततैया हैं जिन्हें कॉर्सायरा अंडों पर पालकर ट्राइको-कार्ड के रूप में खेत में छोड़ा जाता है।\"?",
+      "qe": "Trichogramma spp., mass-reared on Corcyra cephalonica and released as cards, are:",
+      "qh": "कोरसाइरा सेफालोनिका पर बहुगुणित कर ट्राइको-कार्ड के रूप में छोड़े जाने वाले Trichogramma spp. हैं:",
       "oe": [
-        "Hydrothermal heating to 45-55°C in topsoil",
+        "Larval ectoparasitoids",
+        "Pupal predators",
         "Egg endoparasitoids",
-        "Karnal and Nagpur",
-        "Law of Diminishing Returns"
+        "Adult hyperparasitoids"
       ],
       "oh": [
-        "ऊपरी मृदा का 45-55°C तक जलतापीय तापन",
+        "लार्वा बाह्य-परजीवी",
+        "प्यूपा परभक्षी",
         "अंड अंतः-परजीवी",
-        "करनाल और नागपुर",
-        "ह्रासमान प्रतिफल का नियम"
+        "वयस्क अति-परजीवी"
       ],
-      "a": 1,
-      "ee": "Verified concept: Egg endoparasitoids — Trichogramma spp. (Hymenoptera: Trichogrammatidae) are tiny wasp egg parasitoids mass-reared on Corcyra cephalonica eggs and distributed as Tricho-cards.",
-      "eh": "सत्यापित तथ्य: अंड अंतः-परजीवी — ट्राइकोग्रामा सूक्ष्म अंड परजीवी ततैया हैं जिन्हें कॉर्सायरा अंडों पर पालकर ट्राइको-कार्ड के रूप में खेत में छोड़ा जाता है।"
+      "a": 2,
+      "ee": "Trichogramma spp. (Hymenoptera: Trichogrammatidae) are tiny wasp egg endoparasitoids mass-reared on Corcyra cephalonica eggs and distributed in fields as Tricho-cards.",
+      "eh": "ट्राइकोग्रामा प्रजाति (हाइमेनोप्टेरा) सूक्ष्म अंड अंतः-परजीवी हैं जिन्हें कोरसाइरा सेफालोनिका के अंडों पर बहुगुणित कर ट्राइको-कार्ड के रूप में खेतों में उपयोग किया जाता है।"
     },
     {
       "s": "A",
@@ -1900,23 +1900,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Standard PTO speed is 540 ± 10 rpm for 6-spline (35 mm dia) shafts and 1000 ± 25 rpm for 21-spline high-horsepower shafts.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मानक 6-स्प्लाइन PTO शाफ्ट की गति 540 ± 10 आरपीएम और 21-स्प्लाइन भारी ट्रैक्टरों की 1000 ± 25 आरपीएम होती है।\"?",
+      "qe": "What is the standard PTO speed for a 6-spline (35 mm diameter) agricultural tractor shaft?",
+      "qh": "कृषि ट्रैक्टर के 6-स्प्लाइन (35 मिमी व्यास) शाफ्ट की मानक पीटीओ (PTO) गति कितनी होती है?",
       "oe": [
-        "DNA polymerase synthesizes only 5' to 3'",
-        "540 ± 10 rpm",
-        "R.V. Gupta Committee",
-        "10 percent"
+        "360 ± 10 rpm",
+        "720 ± 15 rpm",
+        "1000 ± 25 rpm",
+        "540 ± 10 rpm"
       ],
       "oh": [
-        "DNA पॉलीमरेज़ केवल 5' से 3' संश्लेषण करता है",
-        "540 ± 10 आरपीएम",
-        "आर.वी. गुप्ता समिति",
-        "10 प्रतिशत"
+        "360 ± 10 rpm",
+        "720 ± 15 rpm",
+        "1000 ± 25 rpm",
+        "540 ± 10 rpm"
       ],
-      "a": 1,
-      "ee": "Verified concept: 540 ± 10 rpm — Standard PTO speed is 540 ± 10 rpm for 6-spline (35 mm dia) shafts and 1000 ± 25 rpm for 21-spline high-horsepower shafts.",
-      "eh": "सत्यापित तथ्य: 540 ± 10 आरपीएम — मानक 6-स्प्लाइन PTO शाफ्ट की गति 540 ± 10 आरपीएम और 21-स्प्लाइन भारी ट्रैक्टरों की 1000 ± 25 आरपीएम होती है।"
+      "a": 3,
+      "ee": "The standard PTO speed is 540 ± 10 rpm for 6-spline (35 mm dia) shafts and 1000 ± 25 rpm for 21-spline high-horsepower shafts.",
+      "eh": "6-स्प्लाइन (35 मिमी व्यास) शाफ्ट के लिए मानक PTO गति 540 ± 10 rpm होती है, जबकि 21-स्प्लाइन उच्च अश्वशक्ति शाफ्ट के लिए 1000 ± 25 rpm होती है।"
     },
     {
       "s": "A",
@@ -1984,23 +1984,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Cronbach's alpha (0 to 1; >=0.70 acceptable) measures internal consistency reliability of psychometric scales; Durbin–Watson tests autocorrelation; Shapiro\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"क्रॉनबैक का अल्फा (Cronbach's alpha >= 0.70) प्रश्नावली की आंतरिक विश्वसनीयता मापता है; डर्बिन-वॉटसन स्वतःसहसंबंध और शैपिरो-विल्क प्रसामान्यता जांचता है।\"?",
+      "qe": "Which statistic measures the internal consistency reliability of psychometric scales?",
+      "qh": "मनोमितीय पैमानों की आंतरिक संगतता विश्वसनीयता किस सांख्यिकी द्वारा मापी जाती है?",
       "oe": [
-        "Milky grain filling stage",
-        "Malate²- anion",
-        "Convective heat from orchard soil",
-        "Cronbach's alpha"
+        "Cronbach's alpha",
+        "Durbin–Watson statistic",
+        "Shapiro–Wilk statistic",
+        "Chi-square goodness of fit"
       ],
       "oh": [
-        "दुग्धावस्था दाना भराव",
-        "मैलेट²⁻ ऋणायन",
-        "बाग की मृदा से संवहनी ऊष्मा",
-        "क्रॉनबैक का अल्फा"
+        "क्रॉनबैक अल्फा (Cronbach's alpha)",
+        "डर्बिन–वाटसन सांख्यिकी",
+        "शापिरो–विल्क सांख्यिकी",
+        "काई-स्क्वायर उपयुक्तता परीक्षण"
       ],
-      "a": 3,
-      "ee": "Verified concept: Cronbach's alpha — Cronbach's alpha (0 to 1; >=0.70 acceptable) measures internal consistency reliability of psychometric scales; Durbin–Watson tests autocorrelation; Shapiro–Wilk tests normality.",
-      "eh": "सत्यापित तथ्य: क्रॉनबैक का अल्फा — क्रॉनबैक का अल्फा (Cronbach's alpha >= 0.70) प्रश्नावली की आंतरिक विश्वसनीयता मापता है; डर्बिन-वॉटसन स्वतःसहसंबंध और शैपिरो-विल्क प्रसामान्यता जांचता है।"
+      "a": 0,
+      "ee": "Cronbach's alpha (range 0 to 1; ≥0.70 acceptable) assesses internal consistency reliability of psychometric scales. Durbin–Watson tests autocorrelation, and Shapiro–Wilk tests normality.",
+      "eh": "क्रॉनबैक अल्फा (0 से 1; ≥0.70 स्वीकार्य) मनोमितीय पैमानों की आंतरिक संगतता विश्वसनीयता मापता है। डर्बिन–वाटसन स्वसहसंबंध और शापिरो–विल्क प्रसामान्यता की जांच करते हैं।"
     },
     {
       "s": "A",
@@ -2089,23 +2089,23 @@
     {
       "s": "A",
       "source_type": "Combined_N15_N16",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Mitscherlich's Law of Diminishing Returns: dy/dx = (A − y)c, introducing Baule units (1 Baule = 50% of maximum yield; 2 = 75%; 3 = 87.5%). Liebig gave the \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मिट्शेरलिच का ह्रासमान प्रतिफल नियम: dy/dx = (A − y)c; इसमें बॉल इकाई (1 Baule = 50% अधिकतम उपज) प्रयुक्त होती है। लीबिग ने न्यूनतम का नियम दिया।\"?",
+      "qe": "Mitscherlich's equation dy/dx = (A − y)c represents which soil fertility law?",
+      "qh": "मिटशर्लिक का समीकरण dy/dx = (A − y)c मृदा उर्वरता के किस नियम को दर्शाता है?",
       "oe": [
-        "Moisture stress and Boron deficiency",
+        "Law of the Minimum",
         "Law of Diminishing Returns",
-        "Inhibits flowering completely",
-        "Succinate dehydrogenase"
+        "Law of Optimal Spacing",
+        "Law of Independent Assortment"
       ],
       "oh": [
-        "नमी तनाव एवं बोरॉन की कमी",
+        "न्यूनतम का नियम",
         "ह्रासमान प्रतिफल का नियम",
-        "पुष्पन को पूर्णतः रोक देती है",
-        "सक्सीनेट डिहाइड्रोजनेज"
+        "इष्टतम अंतराल का नियम",
+        "स्वतंत्र अपव्यूहन का नियम"
       ],
       "a": 1,
-      "ee": "Verified concept: Law of Diminishing Returns — Mitscherlich's Law of Diminishing Returns: dy/dx = (A − y)c, introducing Baule units (1 Baule = 50% of maximum yield; 2 = 75%; 3 = 87.5%). Liebig gave the Law of the Minimum.",
-      "eh": "सत्यापित तथ्य: ह्रासमान प्रतिफल का नियम — मिट्शेरलिच का ह्रासमान प्रतिफल नियम: dy/dx = (A − y)c; इसमें बॉल इकाई (1 Baule = 50% अधिकतम उपज) प्रयुक्त होती है। लीबिग ने न्यूनतम का नियम दिया।"
+      "ee": "Mitscherlich's Law of Diminishing Returns [dy/dx = (A − y)c] introduced Baule units (1 Baule = 50% of max yield, 2 = 75%, 3 = 87.5%). Liebig formulated the Law of the Minimum.",
+      "eh": "मिटशर्लिक का ह्रासमान प्रतिफल नियम [dy/dx = (A − y)c] बाउले इकाइयों से जुड़ा है (1 बाउले = 50%, 2 = 75%, 3 = 87.5% उपज)। लीबिग ने न्यूनतम का नियम दिया था।"
     }
   ]
 }

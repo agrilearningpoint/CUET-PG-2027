@@ -10,23 +10,23 @@
     {
       "s": "A",
       "source_type": "Combined_N19_N20",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Hormone precursors: Auxin (IAA) <- Tryptophan; Ethylene <- Methionine (via SAM & ACC); Gibberellin & ABA <- Mevalonic acid/IPP (terpenoids); Cytokinin <- A\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ऑक्सिन का पूर्ववर्ती ट्रिप्टोफैन, एथिलीन का मेथियोनीन, जिबरेलिन/ABA का मेवैलॉनिक अम्ल और साइटोकाइनिन का एडेनीन होता है।\"?",
+      "qe": "Which amino acid serves as the primary biochemical precursor for the synthesis of auxin (indole-3-acetic acid, IAA) in plants?",
+      "qh": "पौधों में ऑक्सिन (इंडोल-3-एसिटिक अम्ल, IAA) के संश्लेषण के लिए कौन-सा अमीनो अम्ल मुख्य जैव-रासायनिक पूर्वगामी है?",
       "oe": [
-        "Host R-gene meets pathogen Avr-gene",
+        "Methionine",
+        "Glutamic acid",
         "Tryptophan",
-        "Check dam",
-        "Multivalent pairing reduces seed fertility"
+        "Proline"
       ],
       "oh": [
-        "परपोषी R-जीन और रोगजनक Avr-जीन मिलें",
+        "मेथियोनीन",
+        "ग्लूटामिक अम्ल",
         "ट्रिप्टोफैन",
-        "चेक डैम",
-        "बहुसंयोजक युग्मन से बीज उर्वरता घटती है"
+        "प्रोलीन"
       ],
-      "a": 1,
-      "ee": "Verified concept: Tryptophan — Hormone precursors: Auxin (IAA) <- Tryptophan; Ethylene <- Methionine (via SAM & ACC); Gibberellin & ABA <- Mevalonic acid/IPP (terpenoids); Cytokinin <- Adenine (tRNA/AMP).",
-      "eh": "सत्यापित तथ्य: ट्रिप्टोफैन — ऑक्सिन का पूर्ववर्ती ट्रिप्टोफैन, एथिलीन का मेथियोनीन, जिबरेलिन/ABA का मेवैलॉनिक अम्ल और साइटोकाइनिन का एडेनीन होता है।"
+      "a": 2,
+      "ee": "Tryptophan is the primary precursor of auxin (IAA). Methionine is the precursor of ethylene, while gibberellins and ABA derive from mevalonic acid/IPP.",
+      "eh": "ट्रिप्टोफैन ऑक्सिन (IAA) का मुख्य पूर्वगामी है, जबकि मेथियोनीन एथिलीन का और मेवलोनिक अम्ल जिबरेलिन व ABA के पूर्वगामी हैं।"
     },
     {
       "s": "A",
@@ -94,44 +94,44 @@
     {
       "s": "A",
       "source_type": "Combined_N07_N08",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Small cardamom (Elettaria cardamomum) is the 'Queen of Spices' (family Zingiberaceae), whereas Black pepper (Piper nigrum) is the 'King of Spices'.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"छोटी इलायची (Elettaria cardamomum) को मसालों की रानी तथा काली मिर्च (Piper nigrum) को मसालों का राजा कहा जाता है।\"?",
+      "qe": "Which spice crop belonging to the family Zingiberaceae is universally known as the 'Queen of Spices'?",
+      "qh": "ज़िंगिबेरेसी कुल से संबंधित किस मसाला फसल को 'मसालों की रानी' (Queen of Spices) कहा जाता है?",
       "oe": [
+        "Black pepper (Piper nigrum)",
+        "Cinnamon (Cinnamomum verum)",
         "Small cardamom (Elettaria cardamomum)",
-        "Novelty, Distinctness, Uniformity, Stability",
-        "Targeted grain yield",
-        "Variance ×4, SD ×2"
+        "Clove (Syzygium aromaticum)"
       ],
       "oh": [
+        "काली मिर्च (Piper nigrum)",
+        "दालचीनी (Cinnamomum verum)",
         "छोटी इलायची (Elettaria cardamomum)",
-        "नवीनता, विशिष्टता, एकरूपता, स्थिरता (NDUS)",
-        "लक्षित दाना उपज",
-        "प्रसरण 4 गुना, SD 2 गुना"
+        "लौंग (Syzygium aromaticum)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Small cardamom (Elettaria cardamomum) — Small cardamom (Elettaria cardamomum) is the 'Queen of Spices' (family Zingiberaceae), whereas Black pepper (Piper nigrum) is the 'King of Spices'.",
-      "eh": "सत्यापित तथ्य: छोटी इलायची (Elettaria cardamomum) — छोटी इलायची (Elettaria cardamomum) को मसालों की रानी तथा काली मिर्च (Piper nigrum) को मसालों का राजा कहा जाता है।"
+      "a": 2,
+      "ee": "Small cardamom (Elettaria cardamomum, family Zingiberaceae) is the 'Queen of Spices', whereas black pepper (Piper nigrum) is the 'King of Spices'.",
+      "eh": "छोटी इलायची (Elettaria cardamomum, कुल ज़िंगिबेरेसी) 'मसालों की रानी' है, जबकि काली मिर्च (Piper nigrum) 'मसालों का राजा' कहलाती है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N19_N20",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Quantity of fertilizer = (Desired nutrient / % nutrient in fertilizer) × 100 = (92 / 46) × 100 = 200 kg urea/ha.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"उर्वरक मात्रा = (वांछित पोषक तत्व / उर्वरक में %) × 100 = (92 / 46) × 100 = 200 किग्रा यूरिया/हेक्टेयर।\"?",
+      "qe": "How much urea (46% N) is required per hectare to supply a recommended dose of 92 kg nitrogen/ha?",
+      "qh": "92 किग्रा नाइट्रोजन/हेक्टेयर की अनुशंसित मात्रा देने के लिए प्रति हेक्टेयर कितने किग्रा यूरिया (46% N) की आवश्यकता होगी?",
       "oe": [
-        "Oxygen deficit above 32°C",
-        "Promote lateral branching and more pods",
-        "200 kg urea",
-        "Bursicon"
+        "100 kg urea",
+        "150 kg urea",
+        "250 kg urea",
+        "200 kg urea"
       ],
       "oh": [
-        "32°C से अधिक पर O2 कमी",
-        "पार्श्व शाखाएं और अधिक फलियां बढ़ाने हेतु",
-        "200 किग्रा यूरिया",
-        "बर्सिकॉन"
+        "100 किग्रा यूरिया",
+        "150 किग्रा यूरिया",
+        "250 किग्रा यूरिया",
+        "200 किग्रा यूरिया"
       ],
-      "a": 2,
-      "ee": "Verified concept: 200 kg urea — Quantity of fertilizer = (Desired nutrient / % nutrient in fertilizer) × 100 = (92 / 46) × 100 = 200 kg urea/ha.",
-      "eh": "सत्यापित तथ्य: 200 किग्रा यूरिया — उर्वरक मात्रा = (वांछित पोषक तत्व / उर्वरक में %) × 100 = (92 / 46) × 100 = 200 किग्रा यूरिया/हेक्टेयर।"
+      "a": 3,
+      "ee": "Fertilizer quantity = (Desired nutrient / % nutrient) × 100 = (92 / 46) × 100 = 200 kg urea/ha.",
+      "eh": "उर्वरक मात्रा = (वांछित पोषक तत्व / % पोषक तत्व) × 100 = (92 / 46) × 100 = 200 किग्रा यूरिया/हेक्टेयर।"
     },
     {
       "s": "A",
@@ -220,23 +220,23 @@
     {
       "s": "A",
       "source_type": "Combined_N19_N20",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Halteres are modified hindwings in Diptera (balancing organs); elytra are horny forewings in Coleoptera; hemelytra occur in Heteroptera; tegmina in Orthopt\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"डिप्टेरा में पश्च-पंख हॉल्टियर्स कहलाते हैं; कोलिऑप्टेरा में एलिट्रा, हेटेरोप्टेरा में हेमीएलिट्रा और ऑर्थोप्टेरा में टेगमिना होते हैं।\"?",
+      "qe": "In Dipteran insects (flies and mosquitoes), what are the modified hindwings that function as balancing organs during flight called?",
+      "qh": "डिप्टेरा कीटों (मक्खी व मच्छर) में उड़ान के दौरान संतुलन बनाए रखने वाले रूपांतरित पश्चपंखों को क्या कहा जाता है?",
       "oe": [
-        "Open irrigation channels and waterways",
         "Halteres",
-        "Leaf area per unit time",
-        "1 / 64"
+        "Elytra",
+        "Hemelytra",
+        "Tegmina"
       ],
       "oh": [
-        "खुली सिंचाई नालियों व जलमार्गों में",
-        "हॉल्टियर्स",
-        "पत्ती क्षेत्रफल प्रति इकाई समय",
-        "1 / 64"
+        "हाल्टीयर्स",
+        "इलिट्रा",
+        "हेमीइलिट्रा",
+        "टेग्मिना"
       ],
-      "a": 1,
-      "ee": "Verified concept: Halteres — Halteres are modified hindwings in Diptera (balancing organs); elytra are horny forewings in Coleoptera; hemelytra occur in Heteroptera; tegmina in Orthoptera.",
-      "eh": "सत्यापित तथ्य: हॉल्टियर्स — डिप्टेरा में पश्च-पंख हॉल्टियर्स कहलाते हैं; कोलिऑप्टेरा में एलिट्रा, हेटेरोप्टेरा में हेमीएलिट्रा और ऑर्थोप्टेरा में टेगमिना होते हैं।"
+      "a": 0,
+      "ee": "Halteres are modified hindwings acting as gyroscopic balancing organs in Diptera. Elytra occur in Coleoptera, hemelytra in Heteroptera, and tegmina in Orthoptera.",
+      "eh": "डिप्टेरा में रूपांतरित पश्चपंख हाल्टीयर्स संतुलन अंग का काम करते हैं; इलिट्रा कोलियोप्टेरा, हेमीइलिट्रा हेटेरोप्टेरा और टेग्मिना ऑर्थोप्टेरा में होते हैं।"
     },
     {
       "s": "A",
@@ -325,23 +325,23 @@
     {
       "s": "A",
       "source_type": "Combined_N19_N20",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Carboxin (Vitavax @ 2–2.5 g/kg seed) or Tebuconazole penetrates the embryo to eradicate internal mycelium of Ustilago tritici; Luthra & Sattar's solar heat\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"कार्बॉक्सिन (विटावैक्स) एक दैहिक फफूंदनाशी है जो बीज भ्रूण के भीतर स्थित अनावृत कंडुआ कवक को नष्ट करता है।\"?",
+      "qe": "Which systemic fungicide is recommended for seed treatment (@ 2–2.5 g/kg seed) to eradicate internal mycelium of loose smut of wheat?",
+      "qh": "गेहूँ के अनावृत कंडवा के आंतरिक कवकजाल को नष्ट करने के लिए बीजोपचार (@ 2–2.5 ग्राम/किग्रा बीज) हेतु कौन-सा सर्वांगी कवकनाशी अनुशंसित है?",
       "oe": [
+        "Sulphur dust",
         "Carboxin (Vitavax)",
-        "Calcium deficiency",
-        "Beta-carotene and Lycopene",
-        "Spreading habit and seed dormancy"
+        "Bordeaux mixture",
+        "Copper oxychloride"
       ],
       "oh": [
+        "गंधक चूर्ण",
         "कार्बॉक्सिन (विटावैक्स)",
-        "कैल्शियम की कमी",
-        "बीटा-कैरोटीन और लाइकोपीन",
-        "फैलने वाला स्वभाव और बीज सुसुप्ति"
+        "बोर्डो मिश्रण",
+        "कॉपर ऑक्सीक्लोराइड"
       ],
-      "a": 0,
-      "ee": "Verified concept: Carboxin (Vitavax) — Carboxin (Vitavax @ 2–2.5 g/kg seed) or Tebuconazole penetrates the embryo to eradicate internal mycelium of Ustilago tritici; Luthra & Sattar's solar heat treatment also works.",
-      "eh": "सत्यापित तथ्य: कार्बॉक्सिन (विटावैक्स) — कार्बॉक्सिन (विटावैक्स) एक दैहिक फफूंदनाशी है जो बीज भ्रूण के भीतर स्थित अनावृत कंडुआ कवक को नष्ट करता है।"
+      "a": 1,
+      "ee": "Carboxin (Vitavax @ 2–2.5 g/kg seed) or tebuconazole penetrates the wheat embryo to eradicate internal mycelium of Ustilago segetum var. tritici.",
+      "eh": "कार्बॉक्सिन (विटावैक्स @ 2–2.5 ग्राम/किग्रा बीज) या टेबुकोनाजोल भ्रूण में प्रवेश करके गेहूँ के अनावृत कंडवा के आंतरिक कवकजाल को समाप्त करता है।"
     },
     {
       "s": "A",
@@ -430,23 +430,23 @@
     {
       "s": "A",
       "source_type": "Combined_N19_N20",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Dehydrated iron oxide Hematite (Fe2O3) gives soils their red color, whereas hydrated iron oxyhydroxide Goethite (FeOOH) imparts yellow-brown hues.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"निर्जल लौह ऑक्साइड हेमेटाइट (Fe2O3) मृदा को लाल रंग और जलयोजित गोएथाइट (FeOOH) पीला-भूरा रंग प्रदान करता है।\"?",
+      "qe": "Which dehydrated iron oxide mineral is primarily responsible for imparting red color to well-drained tropical soils?",
+      "qh": "निम्नलिखित में से कौन-सा निर्जल लौह ऑक्साइड खनिज अच्छी जल-निकासी वाली उष्णकटिबंधीय मृदाओं को लाल रंग प्रदान करने के लिए मुख्य रूप से उत्तरदायी है?",
       "oe": [
-        "Oxygen deficit above 32°C",
-        "Spreading habit and seed dormancy",
-        "-18°C to -20°C (5-7% moisture)",
-        "Hematite (Fe2O3)"
+        "Goethite (FeOOH)",
+        "Hematite (Fe2O3)",
+        "Magnetite (Fe3O4)",
+        "Limonite (FeO(OH)·nH2O)"
       ],
       "oh": [
-        "32°C से अधिक पर O2 कमी",
-        "फैलने वाला स्वभाव और बीज सुसुप्ति",
-        "-18°C से -20°C (5-7% नमी)",
-        "हेमेटाइट (Fe2O3)"
+        "गोएथाइट (FeOOH)",
+        "हेमेटाइट (Fe2O3)",
+        "मैग्नेटाइट (Fe3O4)",
+        "लिमोनाइट (FeO(OH)·nH2O)"
       ],
-      "a": 3,
-      "ee": "Verified concept: Hematite (Fe2O3) — Dehydrated iron oxide Hematite (Fe2O3) gives soils their red color, whereas hydrated iron oxyhydroxide Goethite (FeOOH) imparts yellow-brown hues.",
-      "eh": "सत्यापित तथ्य: हेमेटाइट (Fe2O3) — निर्जल लौह ऑक्साइड हेमेटाइट (Fe2O3) मृदा को लाल रंग और जलयोजित गोएथाइट (FeOOH) पीला-भूरा रंग प्रदान करता है।"
+      "a": 1,
+      "ee": "Dehydrated iron oxide Hematite (Fe2O3) gives soils their red color, whereas hydrated iron oxyhydroxide Goethite (FeOOH) imparts yellow-brown hues.",
+      "eh": "निर्जल लौह ऑक्साइड हेमेटाइट (Fe2O3) मृदा को लाल रंग प्रदान करता है, जबकि जलयोजित लौह ऑक्सीहाइड्रॉक्साइड गोएथाइट (FeOOH) पीला-भूरा रंग देता है।"
     },
     {
       "s": "A",

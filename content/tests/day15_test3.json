@@ -10,23 +10,23 @@
     {
       "s": "A",
       "source_type": "Combined_N29_N30",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"A rotavator (rotary tiller) receives PTO power, pushes the tractor forward (negative draft), pulverizes soil in 1–2 passes, and reduces turnaround time bet\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"रोटावेटर PTO शक्ति से चलता है, ट्रैक्टर को आगे धकेलता है (ऋणात्मक ड्राफ्ट) और एक-दो पास में ही बारीक क्यारी तैयार कर देता है।\"?",
+      "qe": "Which PTO-driven tillage implement generates negative draft by pushing the tractor forward and prepares a seedbed in 1–2 passes?",
+      "qh": "कौन-सा PTO-चालित भूपरिष्करण यंत्र ट्रैक्टर को आगे धकेलते हुए ऋणात्मक ड्राफ्ट उत्पन्न करता है और 1–2 बार में बीजशय्या तैयार कर देता है?",
       "oe": [
-        "Rotary tiller (Rotavator)",
-        "Temperate carrot (Daucus carota)",
-        "Triple Super Phosphate",
-        "Maintain photosynthetic canopy (lung) for basal breaks"
+        "Mouldboard plough",
+        "Disc harrow",
+        "Subsoiler",
+        "Rotary tiller (Rotavator)"
       ],
       "oh": [
-        "रोटरी टिलर (रोटावेटर)",
-        "शीतोष्ण गाजर (Daucus carota)",
-        "ट्रिपल सुपर फॉस्फेट",
-        "आधारीय नई शाखाओं हेतु प्रकाश-संश्लेषण छत्र बनाए रखने"
+        "मोल्डबोर्ड हल",
+        "डिस्क हैरो",
+        "सबसॉइलर",
+        "रोटरी टिलर (रोटावेटर)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Rotary tiller (Rotavator) — A rotavator (rotary tiller) receives PTO power, pushes the tractor forward (negative draft), pulverizes soil in 1–2 passes, and reduces turnaround time between paddy and wheat.",
-      "eh": "सत्यापित तथ्य: रोटरी टिलर (रोटावेटर) — रोटावेटर PTO शक्ति से चलता है, ट्रैक्टर को आगे धकेलता है (ऋणात्मक ड्राफ्ट) और एक-दो पास में ही बारीक क्यारी तैयार कर देता है।"
+      "a": 3,
+      "ee": "A rotavator receives tractor PTO power, rotates blades to produce negative draft (forward push), pulverizes soil in 1–2 passes, and reduces paddy-wheat turnaround time.",
+      "eh": "रोटावेटर PTO शक्ति से चलकर ऋणात्मक ड्राफ्ट उत्पन्न करता है, 1–2 बार में मिट्टी भुरभुरी कर देता है और धान-गेहूं के बीच जुताई समय को कम करता है।"
     },
     {
       "s": "A",
@@ -115,23 +115,23 @@
     {
       "s": "A",
       "source_type": "Combined_N29_N30",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"IMD declares Moderate Meteorological Drought when seasonal rainfall deficit is 26-50% below normal, and Severe Drought when deficit exceeds 50%.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"IMD के अनुसार सामान्य से 26-50% वर्षा कमी होने पर मध्यम सूखा तथा 50% से अधिक कमी होने पर गंभीर मौसम संबंधी सूखा घोषित होता है।\"?",
+      "qe": "Which criterion is used by the India Meteorological Department (IMD) to declare Moderate (26–50%) and Severe (>50%) Meteorological Drought?",
+      "qh": "भारत मौसम विज्ञान विभाग (IMD) मध्यम (26–50%) और गंभीर (>50%) मौसम संबंधी सूखा घोषित करने के लिए किस मापदंड का उपयोग करता है?",
       "oe": [
-        "Agronomic Efficiency",
-        "Percentage rainfall departure from normal",
-        "0.06",
-        "Xanthomonas citri"
+        "Rainfall deficit below normal",
+        "Soil moisture tension below -15 bar",
+        "Pan evaporation exceeding 10 mm/day",
+        "Groundwater drop exceeding 5 m/year"
       ],
       "oh": [
-        "सस्य-वैज्ञानिक दक्षता",
-        "सामान्य से वर्षा विचलन का प्रतिशत",
-        "0.06",
-        "जैंथोमोनास सिट्री"
+        "सामान्य से वर्षा की प्रतिशत कमी",
+        "मृदा नमी तनाव -15 बार से कम",
+        "पैन वाष्पीकरण 10 मिमी/दिन से अधिक",
+        "भूजल स्तर में 5 मी/वर्ष की गिरावट"
       ],
-      "a": 1,
-      "ee": "Verified concept: Percentage rainfall departure from normal — IMD declares Moderate Meteorological Drought when seasonal rainfall deficit is 26-50% below normal, and Severe Drought when deficit exceeds 50%.",
-      "eh": "सत्यापित तथ्य: सामान्य से वर्षा विचलन का प्रतिशत — IMD के अनुसार सामान्य से 26-50% वर्षा कमी होने पर मध्यम सूखा तथा 50% से अधिक कमी होने पर गंभीर मौसम संबंधी सूखा घोषित होता है।"
+      "a": 0,
+      "ee": "IMD defines Moderate Meteorological Drought as a seasonal rainfall deficit of 26–50% below normal and Severe Drought when the deficit exceeds 50%.",
+      "eh": "IMD के अनुसार सामान्य से 26–50% वर्षा की कमी होने पर मध्यम सूखा और 50% से अधिक कमी होने पर गंभीर मौसम संबंधी सूखा घोषित किया जाता है।"
     },
     {
       "s": "A",
@@ -178,23 +178,23 @@
     {
       "s": "A",
       "source_type": "Combined_N45_N46",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"High O2 (21% vs 2%) competitively stimulates the oxygenase activity of RuBisCO over carboxylation, accelerating photorespiration and suppressing net C3 pho\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"उच्च ऑक्सीजन सांद्रता RuBisCO की ऑक्सीजिनेस क्रिया को बढ़ावा देकर प्रकाश-श्वसन बढ़ाती है और C3 प्रकाश-संश्लेषण को घटाती है (वारबर्ग प्रभाव)।\"?",
+      "qe": "Which factor directly causes the Warburg effect by competitively stimulating RuBisCO oxygenase activity and suppressing net C3 photosynthesis?",
+      "qh": "कौन-सा कारक RuBisCO की ऑक्सीजिनेज क्रिया को प्रतिस्पर्धात्मक रूप से बढ़ाकर शुद्ध C3 प्रकाश-संश्लेषण को घटाता है (वारबर्ग प्रभाव)?",
       "oe": [
-        "9 : 7",
-        "High atmospheric O2 concentration",
-        "Red leaf (Lal Patti)",
-        "70 to 75%"
+        "Elevated atmospheric CO2",
+        "Elevated atmospheric O2",
+        "High relative humidity",
+        "Deficiency of blue light"
       ],
       "oh": [
-        "9 : 7",
+        "उच्च वायुमंडलीय CO2 सांद्रता",
         "उच्च वायुमंडलीय O2 सांद्रता",
-        "लाल पत्ती (Red Leaf)",
-        "70 से 75%"
+        "उच्च सापेक्ष आर्द्रता",
+        "नीले प्रकाश की कमी"
       ],
       "a": 1,
-      "ee": "Verified concept: High atmospheric O2 concentration — High O2 (21% vs 2%) competitively stimulates the oxygenase activity of RuBisCO over carboxylation, accelerating photorespiration and suppressing net C3 photosynthesis (Warburg effect).",
-      "eh": "सत्यापित तथ्य: उच्च वायुमंडलीय O2 सांद्रता — उच्च ऑक्सीजन सांद्रता RuBisCO की ऑक्सीजिनेस क्रिया को बढ़ावा देकर प्रकाश-श्वसन बढ़ाती है और C3 प्रकाश-संश्लेषण को घटाती है (वारबर्ग प्रभाव)।"
+      "ee": "High atmospheric O2 (~21% vs 2%) competitively favors RuBisCO oxygenation over carboxylation, accelerating photorespiration and suppressing net C3 photosynthesis (Warburg effect).",
+      "eh": "उच्च वायुमंडलीय O2 (21%) प्रतिस्पर्धात्मक रूप से RuBisCO की ऑक्सीजिनेज गतिविधि को बढ़ाती है, जिससे प्रकाश-श्वसन बढ़ता है और शुद्ध C3 प्रकाश-संश्लेषण घटता है।"
     },
     {
       "s": "A",
@@ -220,23 +220,23 @@
     {
       "s": "A",
       "source_type": "Combined_N29_N30",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"In-situ conservation captures rain directly where it falls in the crop profile (BBF, tied ridging, compartmental bunding, contour farming); Ex-situ stores \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्व-स्थाने (In-situ) जल संचयन वर्षा जल को सीधे खेत की मिट्टी में रोकता है (BBF, कंटूर खेती), जबकि बाह्य-स्थाने तालाब/चेकडैम में जमा करता है।\"?",
+      "qe": "What type of rainwater management is exemplified by broad-bed and furrow (BBF), tied ridging, compartmental bunding, and contour farming?",
+      "qh": "चौड़ी क्यारी-कूँड़ (BBF), टाइड रिजिंग, कम्पाटमेंटल बंडिंग और समोच्च खेती किस प्रकार के वर्षा जल प्रबंधन के उदाहरण हैं?",
       "oe": [
+        "Ex-situ reservoir storage",
+        "Deep groundwater recharge pumping",
         "In-situ rainwater harvesting",
-        "Propiconazole / Mancozeb with mineral oil",
-        "Malpighian tubules",
-        "Temperate carrot (Daucus carota)"
+        "Sub-surface tile drainage"
       ],
       "oh": [
-        "स्व-स्थाने (In-situ) वर्षा जल संचयन",
-        "खनिज तेल के साथ प्रोपिकोनाजोल / मैनकोजेब",
-        "माल्पीघी नलिकाएँ",
-        "शीतोष्ण गाजर (Daucus carota)"
+        "बाह्य-स्थानीय जलाशय भंडारण",
+        "गहरे भूजल पुनर्भरण पंपिंग",
+        "स्व-स्थानीय (इन-सीटू) वर्षा जल संचयन",
+        "उप-सतही टाइल जल निकास"
       ],
-      "a": 0,
-      "ee": "Verified concept: In-situ rainwater harvesting — In-situ conservation captures rain directly where it falls in the crop profile (BBF, tied ridging, compartmental bunding, contour farming); Ex-situ stores runoff in farm ponds/check dams for lifesaving irrigation.",
-      "eh": "सत्यापित तथ्य: स्व-स्थाने (In-situ) वर्षा जल संचयन — स्व-स्थाने (In-situ) जल संचयन वर्षा जल को सीधे खेत की मिट्टी में रोकता है (BBF, कंटूर खेती), जबकि बाह्य-स्थाने तालाब/चेकडैम में जमा करता है।"
+      "a": 2,
+      "ee": "In-situ rainwater harvesting captures rain directly where it falls in the crop root profile (BBF, tied ridging, contour farming), unlike ex-situ farm ponds.",
+      "eh": "स्व-स्थानीय (इन-सीटू) जल संचयन वर्षा जल को सीधे खेत की मृदा में संचित करता है (BBF, टाइड रिजिंग, समोच्च खेती), जबकि फार्म पॉन्ड बाह्य-स्थानीय हैं।"
     },
     {
       "s": "A",
@@ -325,23 +325,23 @@
     {
       "s": "A",
       "source_type": "Combined_N29_N30",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"In an m × m LSD, Error df = (m − 1)(m − 2) = (5 − 1)(5 − 2) = 4 × 3 = 12 (optimum treatments for LSD are 5 to 12).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"m × m लैटिन वर्ग अभिकल्प में त्रुटि स्वातंत्र्य कोटि = (m − 1)(m − 2) = (5 − 1)(5 − 2) = 12।\"?",
+      "qe": "In a 5 × 5 Latin Square Design (LSD), how many error degrees of freedom (df) are available?",
+      "qh": "एक 5 × 5 लैटिन स्क्वायर डिज़ाइन (LSD) में त्रुटि स्वातंत्र्य कोटि (Error df) कितनी होती है?",
       "oe": [
-        "ISTA",
-        "Propiconazole / Mancozeb with mineral oil",
-        "Maintainer line",
-        "12 degrees of freedom"
+        "16",
+        "20",
+        "12",
+        "8"
       ],
       "oh": [
-        "ISTA",
-        "खनिज तेल के साथ प्रोपिकोनाजोल / मैनकोजेब",
-        "अनुरक्षक पंक्ति",
-        "12 स्वातंत्र्य कोटि"
+        "16",
+        "20",
+        "12",
+        "8"
       ],
-      "a": 3,
-      "ee": "Verified concept: 12 degrees of freedom — In an m × m LSD, Error df = (m − 1)(m − 2) = (5 − 1)(5 − 2) = 4 × 3 = 12 (optimum treatments for LSD are 5 to 12).",
-      "eh": "सत्यापित तथ्य: 12 स्वातंत्र्य कोटि — m × m लैटिन वर्ग अभिकल्प में त्रुटि स्वातंत्र्य कोटि = (m − 1)(m − 2) = (5 − 1)(5 − 2) = 12।"
+      "a": 2,
+      "ee": "In an m × m LSD, Error df = (m − 1)(m − 2). For m = 5, Error df = (5 − 1)(5 − 2) = 4 × 3 = 12.",
+      "eh": "m × m LSD में त्रुटि df = (m − 1)(m − 2) होता है; अतः m = 5 के लिए (5 − 1)(5 − 2) = 4 × 3 = 12 होगा।"
     },
     {
       "s": "A",
@@ -430,23 +430,23 @@
     {
       "s": "A",
       "source_type": "Combined_N29_N30",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"T.J. Burrill (1878-1884) demonstrated that Fire Blight of pear and apple is caused by the bacterium Erwinia amylovora, founding phytobacteriology.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"टी.जे. बुरिल ने 1878 में सेब व नाशपाती के फायर ब्लाइट (Erwinia amylovora) को इतिहास का प्रथम जीवाणु-जनित पादप रोग सिद्ध किया।\"?",
+      "qe": "T.J. Burrill (1878–1884) founded phytobacteriology by proving that which plant disease is caused by a bacterium?",
+      "qh": "टी.जे. बरिल (1878–1884) ने किस पादप रोग का कारण जीवाणु (बैक्टीरिया) सिद्ध करके पादप जीवाणु विज्ञान की नींव रखी?",
       "oe": [
-        "Fire blight (Erwinia amylovora)",
-        "Consumptive use",
-        "Sand > Loam > Clay > Peat",
-        "Tryptophan"
+        "Late blight of potato",
+        "Crown gall of apple",
+        "Citrus canker",
+        "Fire blight of pear and apple"
       ],
       "oh": [
-        "फायर ब्लाइट (इरविनिया एमाइलोवोरा)",
-        "उपभोग्य जल उपयोग",
-        "बलुई > दोमट > मृत्तिका > पीट",
-        "ट्रिप्टोफैन"
+        "आलू का पछेती झुलसा",
+        "सेब का क्राउन गॉल",
+        "नींबू का कैंकर",
+        "नाशपाती व सेब का फायर ब्लाइट"
       ],
-      "a": 0,
-      "ee": "Verified concept: Fire blight (Erwinia amylovora) — T.J. Burrill (1878-1884) demonstrated that Fire Blight of pear and apple is caused by the bacterium Erwinia amylovora, founding phytobacteriology.",
-      "eh": "सत्यापित तथ्य: फायर ब्लाइट (इरविनिया एमाइलोवोरा) — टी.जे. बुरिल ने 1878 में सेब व नाशपाती के फायर ब्लाइट (Erwinia amylovora) को इतिहास का प्रथम जीवाणु-जनित पादप रोग सिद्ध किया।"
+      "a": 3,
+      "ee": "T.J. Burrill proved that fire blight of pear and apple is caused by the bacterium Erwinia amylovora, establishing the discipline of phytobacteriology.",
+      "eh": "टी.जे. बरिल ने सिद्ध किया कि नाशपाती और सेब का फायर ब्लाइट रोग एर्विनिया एमिलोवोरा नामक जीवाणु से होता है, जिससे पादप जीवाणु विज्ञान का आरंभ हुआ।"
     },
     {
       "s": "A",

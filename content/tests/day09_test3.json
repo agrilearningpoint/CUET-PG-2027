@@ -10,23 +10,23 @@
     {
       "s": "A",
       "source_type": "Combined_N17_N18",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Air layering (Gootee / Marcottage) treated with IBA (2,500–5,000 ppm) is standard for litchi (and stooling/air layering for guava); veneer/softwood graftin\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"लीची के व्यावसायिक प्रवर्धन हेतु वायु दाब (गूटी/एयर लेयरिंग) और आम हेतु विनियर/सॉफ्टवुड ग्राफ्टिंग मानक विधियां हैं।\"?",
+      "qe": "Which vegetative propagation method treated with IBA (2,500–5,000 ppm) is commercially standard for litchi?",
+      "qh": "लीची के व्यावसायिक प्रवर्धन के लिए IBA (2,500–5,000 ppm) उपचार के साथ कौन-सी कायिक विधि मानक मानी जाती है?",
       "oe": [
+        "T-budding",
         "Air layering (Gootee)",
-        "Boron",
-        "81.6 percent",
-        "Apply inputs site-specifically by zone"
+        "Veneer grafting",
+        "Hardwood stem cutting"
       ],
       "oh": [
-        "वायु दाब (गूटी बांधना)",
-        "बोरॉन",
-        "81.6 प्रतिशत",
-        "क्षेत्र-विशिष्ट मात्रा में आदान प्रयोग"
+        "टी-बडिंग (कलिकायन)",
+        "एयर लेयरिंग (गूटी)",
+        "वीनियर ग्राफ्टिंग",
+        "कठोर काष्ठ कलम"
       ],
-      "a": 0,
-      "ee": "Verified concept: Air layering (Gootee) — Air layering (Gootee / Marcottage) treated with IBA (2,500–5,000 ppm) is standard for litchi (and stooling/air layering for guava); veneer/softwood grafting for mango; T-budding for citrus/rose.",
-      "eh": "सत्यापित तथ्य: वायु दाब (गूटी बांधना) — लीची के व्यावसायिक प्रवर्धन हेतु वायु दाब (गूटी/एयर लेयरिंग) और आम हेतु विनियर/सॉफ्टवुड ग्राफ्टिंग मानक विधियां हैं।"
+      "a": 1,
+      "ee": "Air layering (gootee or marcottage) with IBA treatment is the commercial standard for litchi, whereas veneer grafting suits mango and T-budding suits citrus.",
+      "eh": "लीची में IBA उपचार के साथ एयर लेयरिंग (गूटी) मानक व्यावसायिक विधि है, जबकि आम में वीनियर ग्राफ्टिंग और नींबूवर्गीय में टी-बडिंग प्रचलित है।"
     },
     {
       "s": "A",
@@ -73,23 +73,23 @@
     {
       "s": "A",
       "source_type": "Combined_N29_N30",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"In-situ conservation captures rain directly where it falls in the crop profile (BBF, tied ridging, compartmental bunding, contour farming); Ex-situ stores \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्व-स्थाने (In-situ) जल संचयन वर्षा जल को सीधे खेत की मिट्टी में रोकता है (BBF, कंटूर खेती), जबकि बाह्य-स्थाने तालाब/चेकडैम में जमा करता है।\"?",
+      "qe": "What type of rainwater management is exemplified by broad-bed and furrow (BBF), tied ridging, compartmental bunding, and contour farming?",
+      "qh": "चौड़ी क्यारी-कूँड़ (BBF), टाइड रिजिंग, कम्पाटमेंटल बंडिंग और समोच्च खेती किस प्रकार के वर्षा जल प्रबंधन के उदाहरण हैं?",
       "oe": [
+        "Ex-situ reservoir storage",
+        "Deep groundwater recharge pumping",
         "In-situ rainwater harvesting",
-        "Propiconazole / Mancozeb with mineral oil",
-        "Malpighian tubules",
-        "Temperate carrot (Daucus carota)"
+        "Sub-surface tile drainage"
       ],
       "oh": [
-        "स्व-स्थाने (In-situ) वर्षा जल संचयन",
-        "खनिज तेल के साथ प्रोपिकोनाजोल / मैनकोजेब",
-        "माल्पीघी नलिकाएँ",
-        "शीतोष्ण गाजर (Daucus carota)"
+        "बाह्य-स्थानीय जलाशय भंडारण",
+        "गहरे भूजल पुनर्भरण पंपिंग",
+        "स्व-स्थानीय (इन-सीटू) वर्षा जल संचयन",
+        "उप-सतही टाइल जल निकास"
       ],
-      "a": 0,
-      "ee": "Verified concept: In-situ rainwater harvesting — In-situ conservation captures rain directly where it falls in the crop profile (BBF, tied ridging, compartmental bunding, contour farming); Ex-situ stores runoff in farm ponds/check dams for lifesaving irrigation.",
-      "eh": "सत्यापित तथ्य: स्व-स्थाने (In-situ) वर्षा जल संचयन — स्व-स्थाने (In-situ) जल संचयन वर्षा जल को सीधे खेत की मिट्टी में रोकता है (BBF, कंटूर खेती), जबकि बाह्य-स्थाने तालाब/चेकडैम में जमा करता है।"
+      "a": 2,
+      "ee": "In-situ rainwater harvesting captures rain directly where it falls in the crop root profile (BBF, tied ridging, contour farming), unlike ex-situ farm ponds.",
+      "eh": "स्व-स्थानीय (इन-सीटू) जल संचयन वर्षा जल को सीधे खेत की मृदा में संचित करता है (BBF, टाइड रिजिंग, समोच्च खेती), जबकि फार्म पॉन्ड बाह्य-स्थानीय हैं।"
     },
     {
       "s": "A",
@@ -178,23 +178,23 @@
     {
       "s": "A",
       "source_type": "Combined_N57_N58",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Corchorus capsularis = White jute (bitter leaves, tolerates waterlogging); Corchorus olitorius = Tossa jute (sweet leaves, finer stronger fibre, upland).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"Corchorus capsularis सफेद जूट है (जलभराव सहिष्णु) और C. olitorius टोसा जूट है (उच्च गुणवत्ता वाला रेशा)।\"?",
+      "qe": "Which pair of Corchorus species represents cultivated White jute and Tossa jute, respectively?",
+      "qh": "निम्नलिखित में से कॉर्कोरस (Corchorus) प्रजातियों का कौन-सा युग्म क्रमशः सफेद जूट और टोसा जूट का प्रतिनिधित्व करता है?",
       "oe": [
-        "C. capsularis and C. olitorius",
-        "Osmotic adjustment and vacuolar sequestration",
-        "R.A. Fisher",
-        "Madhya Pradesh"
+        "C. aestuans and C. tridens",
+        "C. fascicularis and C. olitorius",
+        "C. olitorius and C. capsularis",
+        "C. capsularis and C. olitorius"
       ],
       "oh": [
-        "C. कैप्सुलरिस व C. ओलिटोरियस",
-        "परासरणी समायोजन व रिक्तिका पृथक्करण",
-        "आर.ए. फिशर",
-        "मध्य प्रदेश"
+        "C. aestuans और C. tridens",
+        "C. fascicularis और C. olitorius",
+        "C. olitorius और C. capsularis",
+        "C. capsularis और C. olitorius"
       ],
-      "a": 0,
-      "ee": "Verified concept: C. capsularis and C. olitorius — Corchorus capsularis = White jute (bitter leaves, tolerates waterlogging); Corchorus olitorius = Tossa jute (sweet leaves, finer stronger fibre, upland).",
-      "eh": "सत्यापित तथ्य: C. कैप्सुलरिस व C. ओलिटोरियस — Corchorus capsularis सफेद जूट है (जलभराव सहिष्णु) और C. olitorius टोसा जूट है (उच्च गुणवत्ता वाला रेशा)।"
+      "a": 3,
+      "ee": "Corchorus capsularis is White jute (bitter leaves, waterlogging tolerant), whereas C. olitorius is Tossa jute (sweet leaves, finer and stronger fibre).",
+      "eh": "Corchorus capsularis सफेद जूट (कड़वी पत्तियाँ, जलभराव सहिष्णु) है और C. olitorius टोसा जूट (मीठी पत्तियाँ, बारीक व मजबूत रेशा) है।"
     },
     {
       "s": "A",
@@ -325,23 +325,23 @@
     {
       "s": "A",
       "source_type": "Combined_N17_N18",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"VRT dynamically adjusts seed, fertilizer, lime, or pesticide application rates across micro-zones based on yield maps, soil sampling grids, and NDVI drone \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"VRT तकनीक मृदा परीक्षण व सेंसर मानचित्र के अनुसार खेत के विभिन्न खंडों में सटीक आवश्यकतानुसार उर्वरक/बीज डालती है।\"?",
+      "qe": "What is the primary operational function of Variable Rate Technology (VRT) in precision agriculture?",
+      "qh": "परिशुद्ध कृषि (Precision Agriculture) में वेरिएबल रेट टेक्नोलॉजी (VRT) का मुख्य परिचालन कार्य क्या है?",
       "oe": [
-        "Moisture Availability Index",
         "Apply inputs site-specifically by zone",
-        "Oxisols",
-        "Pooling DNA of two extreme contrasting groups"
+        "Apply uniform inputs across whole fields",
+        "Replace all soil testing with visual checks",
+        "Maintain fixed irrigation times all season"
       ],
       "oh": [
-        "नमी उपलब्धता सूचकांक (MAI)",
-        "क्षेत्र-विशिष्ट मात्रा में आदान प्रयोग",
-        "ऑक्सीसोल्स",
-        "दो चरम विपरीत समूहों के DNA को मिलाकर"
+        "क्षेत्र-विशेष के अनुसार आगतों का प्रयोग",
+        "पूरे खेत में एक समान आगतों का प्रयोग",
+        "मृदा परीक्षण के बिना दृश्य जाँच करना",
+        "पूरे मौसम स्थिर समय पर सिंचाई करना"
       ],
-      "a": 1,
-      "ee": "Verified concept: Apply inputs site-specifically by zone — VRT dynamically adjusts seed, fertilizer, lime, or pesticide application rates across micro-zones based on yield maps, soil sampling grids, and NDVI drone sensors.",
-      "eh": "सत्यापित तथ्य: क्षेत्र-विशिष्ट मात्रा में आदान प्रयोग — VRT तकनीक मृदा परीक्षण व सेंसर मानचित्र के अनुसार खेत के विभिन्न खंडों में सटीक आवश्यकतानुसार उर्वरक/बीज डालती है।"
+      "a": 0,
+      "ee": "VRT dynamically adjusts seed, fertilizer, lime, or pesticide rates across field micro-zones using yield maps, grid soil sampling, and NDVI sensor data.",
+      "eh": "VRT उपज मानचित्र, मृदा नमूना ग्रिड और NDVI सेंसर के आधार पर खेत के प्रत्येक क्षेत्र-विशेष में बीज, उर्वरक या कीटनाशक की मात्रा समायोजित करती है।"
     },
     {
       "s": "A",
@@ -430,23 +430,23 @@
     {
       "s": "A",
       "source_type": "Combined_N17_N18",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Hot water treatment (42–48°C for 1–10 minutes) kills pollen grains without injuring the more heat-tolerant gynoecium in rice and sorghum.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"गर्म जल उपचार (42–48°C, 1–10 मिनट) धान और ज्वार में अंडाशय को क्षति पहुँचाए बिना परागकणों को निष्क्रिय कर देता है।\"?",
+      "qe": "Which emasculation method kills pollen grains in rice and sorghum at 42–48°C without injuring the more heat-tolerant gynoecium?",
+      "qh": "धान और ज्वार में 42–48°C पर अधिक ताप-सहिष्णु जायांग को क्षति पहुँचाए बिना परागकणों को नष्ट करने वाली विपुंसन विधि कौन-सी है?",
       "oe": [
-        "Open irrigation channels and waterways",
+        "Hand forceps emasculation",
         "Hot water treatment method",
-        "Moisture Availability Index",
-        "Nucellar embryos yield uniform true-to-type stocks"
+        "Alcohol immersion method",
+        "Suction pump method"
       ],
       "oh": [
-        "खुली सिंचाई नालियों व जलमार्गों में",
+        "चिमटी द्वारा हस्त विपुंसन",
         "गर्म जल उपचार विधि",
-        "नमी उपलब्धता सूचकांक (MAI)",
-        "बीजांडकाय भ्रूण एकसमान मातृ-सदृश मूलवृंत देते हैं"
+        "एल्कोहल विसर्जन विधि",
+        "सक्शन पंप विधि"
       ],
       "a": 1,
-      "ee": "Verified concept: Hot water treatment method — Hot water treatment (42–48°C for 1–10 minutes) kills pollen grains without injuring the more heat-tolerant gynoecium in rice and sorghum.",
-      "eh": "सत्यापित तथ्य: गर्म जल उपचार विधि — गर्म जल उपचार (42–48°C, 1–10 मिनट) धान और ज्वार में अंडाशय को क्षति पहुँचाए बिना परागकणों को निष्क्रिय कर देता है।"
+      "ee": "Hot water treatment (42–48°C for 1–10 minutes) selectively kills heat-sensitive pollen while sparing the gynoecium in cereals like rice and sorghum.",
+      "eh": "गर्म जल उपचार (42–48°C, 1–10 मिनट) धान और ज्वार में जायांग को सुरक्षित रखते हुए ताप-संवेदनशील परागकणों को नष्ट करता है।"
     },
     {
       "s": "A",

@@ -73,23 +73,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Vertical resistance lowers effective initial inoculum (x0) delaying epidemic start, whereas horizontal resistance lowers the apparent infection rate (r) sl\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ऊर्ध्वाधर प्रतिरोध प्रारंभिक संरोप (x0) घटाता है, जबकि क्षैतिज प्रतिरोध आभासी संक्रमण दर (r) घटाकर महामारी को धीमा करता है।\"?",
+      "qe": "Unlike vertical resistance, which epidemic parameter does horizontal resistance primarily reduce to slow disease progress?",
+      "qh": "ऊर्ध्वाधर प्रतिरोध के विपरीत, क्षैतिज प्रतिरोध (Horizontal resistance) महामारी को धीमा करने हेतु मुख्यतः किस पैरामीटर को घटाता है?",
       "oe": [
-        "Six stylets",
-        "Apparent infection rate (r)",
-        "Dhaincha (Sesbania aculeata)",
-        "Leaf Colour Chart"
+        "Initial inoculum level (x0)",
+        "Latent period duration",
+        "Sporulation index only",
+        "Apparent infection rate (r)"
       ],
       "oh": [
-        "छह स्टाइलट",
-        "आभासी संक्रमण दर (r) को",
-        "ढैंचा (सेस्बेनिया एक्यूलियाटा)",
-        "लीफ कलर चार्ट"
+        "प्रारंभिक संरोप स्तर (x0)",
+        "प्रसुप्ति अवधि की लंबाई",
+        "केवल बीजाणुजनन सूचकांक",
+        "आभासी संक्रमण दर (r)"
       ],
-      "a": 1,
-      "ee": "Verified concept: Apparent infection rate (r) — Vertical resistance lowers effective initial inoculum (x0) delaying epidemic start, whereas horizontal resistance lowers the apparent infection rate (r) slowing disease progress.",
-      "eh": "सत्यापित तथ्य: आभासी संक्रमण दर (r) को — ऊर्ध्वाधर प्रतिरोध प्रारंभिक संरोप (x0) घटाता है, जबकि क्षैतिज प्रतिरोध आभासी संक्रमण दर (r) घटाकर महामारी को धीमा करता है।"
+      "a": 3,
+      "ee": "Vertical resistance lowers effective initial inoculum (x0) to delay epidemic onset, whereas horizontal resistance lowers the apparent infection rate (r) to slow epidemic progress.",
+      "eh": "ऊर्ध्वाधर प्रतिरोध प्रारंभिक संरोप (x0) घटाकर महामारी में देरी करता है, जबकि क्षैतिज प्रतिरोध आभासी संक्रमण दर (r) घटाकर रोग की प्रगति धीमी करता है।"
     },
     {
       "s": "A",
@@ -199,23 +199,23 @@
     {
       "s": "A",
       "source_type": "Combined_N59_N60",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Blanching inactivates peroxidase and catalase enzymes that cause off-flavors and color loss during frozen storage, fixes bright green color, and expels tis\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ब्लांचिंग परॉक्सीडेज़ व कैटालेज़ एंजाइमों को निष्क्रिय कर रंग व स्वाद सुरक्षित रखती है तथा ऊतकों से वायु बाहर निकालती है।\"?",
+      "qe": "What is the primary purpose of blanching vegetables before freezing?",
+      "qh": "हिमीकरण (Freezing) से पूर्व सब्जियों की ब्लांचिंग (Blanching) करने का मुख्य उद्देश्य क्या है?",
       "oe": [
-        "Rangpur lime",
+        "Sterilize all bacterial endospores completely",
         "Inactivate oxidative enzymes like peroxidase",
-        "Nitrification inhibitors",
-        "Metsulfuron-methyl"
+        "Increase total soluble solids content",
+        "Convert starches into organic acids"
       ],
       "oh": [
-        "रंगपुर लाइम",
+        "सभी जीवाणु एंडोस्पोर को पूर्णतः नष्ट करना",
         "परॉक्सीडेज़ जैसे ऑक्सीकारी एंजाइम निष्क्रिय करना",
-        "नाइट्रीकरण अवरोधक",
-        "मेटसल्फ्यूरॉन-मेथिल"
+        "कुल घुलनशील ठोस (TSS) की मात्रा बढ़ाना",
+        "स्टार्च को कार्बनिक अम्लों में बदलना"
       ],
       "a": 1,
-      "ee": "Verified concept: Inactivate oxidative enzymes like peroxidase — Blanching inactivates peroxidase and catalase enzymes that cause off-flavors and color loss during frozen storage, fixes bright green color, and expels tissue air.",
-      "eh": "सत्यापित तथ्य: परॉक्सीडेज़ जैसे ऑक्सीकारी एंजाइम निष्क्रिय करना — ब्लांचिंग परॉक्सीडेज़ व कैटालेज़ एंजाइमों को निष्क्रिय कर रंग व स्वाद सुरक्षित रखती है तथा ऊतकों से वायु बाहर निकालती है।"
+      "ee": "Blanching inactivates oxidative enzymes such as peroxidase and catalase that cause off-flavors and discoloration during frozen storage, fixes bright color, and expels tissue air.",
+      "eh": "ब्लांचिंग परॉक्सीडेज़ व कैटालेज़ जैसे ऑक्सीकारी एंजाइमों को निष्क्रिय कर भंडारण के दौरान रंग व स्वाद को सुरक्षित रखती है और ऊतकों से वायु निकालती है।"
     },
     {
       "s": "A",
@@ -304,23 +304,23 @@
     {
       "s": "A",
       "source_type": "Combined_N59_N60",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Curcumin gives turmeric its yellow colour (3–6% in elite varieties like IISR Pratibha and Lakadong); Piperine is in black pepper; Eugenol is in clove.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"करक्यूमिन हल्दी का पीला वर्णक है; पाइपेरिन काली मिर्च में और यूजेनॉल लौंग में पाया जाता है।\"?",
+      "qe": "Which bioactive pigment is responsible for the characteristic yellow colour of turmeric (Curcuma longa)?",
+      "qh": "हल्दी (Curcuma longa) के विशिष्ट पीले रंग के लिए कौन-सा जैव-सक्रिय वर्णक उत्तरदायी है?",
       "oe": [
-        "0.40",
-        "Adults scrape chlorophyll and grubs mine",
-        "40–45 kg/ha",
+        "Piperine",
+        "Eugenol",
+        "Capsaicin",
         "Curcumin"
       ],
       "oh": [
-        "0.40",
-        "वयस्क पर्णहरित खुरचते व ग्रब सुरंग बनाते हैं",
-        "40–45 किग्रा/हे",
+        "पाइपेरिन",
+        "यूजेनॉल",
+        "कैप्सेसिन",
         "करक्यूमिन"
       ],
       "a": 3,
-      "ee": "Verified concept: Curcumin — Curcumin gives turmeric its yellow colour (3–6% in elite varieties like IISR Pratibha and Lakadong); Piperine is in black pepper; Eugenol is in clove.",
-      "eh": "सत्यापित तथ्य: करक्यूमिन — करक्यूमिन हल्दी का पीला वर्णक है; पाइपेरिन काली मिर्च में और यूजेनॉल लौंग में पाया जाता है।"
+      "ee": "Curcumin (3–6% in elite varieties like IISR Pratibha and Lakadong) gives turmeric its yellow colour; piperine is in black pepper, eugenol in clove, and capsaicin in chilli.",
+      "eh": "करक्यूमिन हल्दी का मुख्य पीला वर्णक है (लकाडोंग जैसी किस्मों में 3–6%)। पाइपेरिन काली मिर्च में, यूजेनॉल लौंग में और कैप्सेसिन मिर्च में पाया जाता है।"
     },
     {
       "s": "A",
@@ -409,23 +409,23 @@
     {
       "s": "A",
       "source_type": "Combined_N59_N60",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Seasonal calendars map monthly patterns of rainfall, cropping, pests, and labor; Venn (chapati) diagrams show institutional relationships; transect walks m\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मौसमी कैलेंडर मासिक वर्षा, फसल, श्रम व कीट पैटर्न दर्शाता है; वेन आरेख संस्थागत संबंध और ट्रांसेक्ट वॉक पारिस्थितिक क्षेत्र दर्शाता है।\"?",
+      "qe": "Which Participatory Rural Appraisal (PRA) tool maps monthly patterns of rainfall, cropping operations, pests, and labour demand?",
+      "qh": "वर्षा, कृषि कार्यों, कीट प्रकोप और श्रम माँग के मासिक पैटर्न को दर्शाने के लिए किस PRA उपकरण का उपयोग किया जाता है?",
       "oe": [
-        "Trichogramma chilonis",
-        "75–80 kg vs 100–120 kg",
+        "Venn (chapati) diagram",
+        "Transect walk",
         "Seasonal calendar",
-        "High C:N ratio stubbles"
+        "Resource flow map"
       ],
       "oh": [
-        "ट्राइकोग्रामा काइलोनिस",
-        "75–80 किग्रा बनाम 100–120 किग्रा",
+        "वेन (चपाती) आरेख",
+        "ट्रांसेक्ट वॉक",
         "मौसमी कैलेंडर चार्ट",
-        "उच्च C:N अनुपात ठूंठ"
+        "संसाधन प्रवाह मानचित्र"
       ],
       "a": 2,
-      "ee": "Verified concept: Seasonal calendar — Seasonal calendars map monthly patterns of rainfall, cropping, pests, and labor; Venn (chapati) diagrams show institutional relationships; transect walks map agro-ecological zones.",
-      "eh": "सत्यापित तथ्य: मौसमी कैलेंडर चार्ट — मौसमी कैलेंडर मासिक वर्षा, फसल, श्रम व कीट पैटर्न दर्शाता है; वेन आरेख संस्थागत संबंध और ट्रांसेक्ट वॉक पारिस्थितिक क्षेत्र दर्शाता है।"
+      "ee": "A seasonal calendar charts monthly variations in rainfall, cropping, pests, and labour; Venn (chapati) diagrams show institutional links and transect walks map agro-ecological zones.",
+      "eh": "मौसमी कैलेंडर मासिक वर्षा, फसल, कीट व श्रम पैटर्न दर्शाता है। वेन आरेख संस्थागत संबंध और ट्रांसेक्ट वॉक कृषि-पारिस्थितिक क्षेत्र दर्शाते हैं।"
     },
     {
       "s": "A",
@@ -514,23 +514,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Glyoxysomes (specialized peroxisomes in germinating oilseeds) run beta-oxidation and the Glyoxylate cycle (isocitrate lyase & malate synthase) converting f\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"तिलहन बीजों के ग्लाइऑक्सीसोम में ग्लाइऑक्सिलेट चक्र वसा अम्लों को सुक्रोज़ (कार्बोहाइड्रेट) में परिवर्तित करता है।\"?",
+      "qe": "In germinating oilseeds, which organelle and metabolic pathway convert stored fatty acids into carbohydrates (sucrose)?",
+      "qh": "अंकुरित होते तिलहन बीजों में कौन-सा कोशिकांग और उपापचयी चक्र संचित वसा अम्लों को कार्बोहाइड्रेट (सुक्रोज़) में बदलते हैं?",
       "oe": [
+        "Mitochondrion via Krebs cycle",
         "Glyoxysome via Glyoxylate cycle",
-        "Marker-Assisted Backcrossing",
-        "Inhibiting mitotic spindle microtubule formation",
-        "Napier grass (Pennisetum purpureum)"
+        "Chloroplast via Calvin cycle",
+        "Lysosome via Glycolytic pathway"
       ],
       "oh": [
+        "माइटोकॉन्ड्रिया व क्रेब्स चक्र",
         "ग्लाइऑक्सीसोम व ग्लाइऑक्सिलेट चक्र",
-        "मार्कर-सहायक प्रतीप संकरण",
-        "समसूत्री तर्कु सूक्ष्मनलिकाओं के निर्माण को रोककर",
-        "नेपियर घास मेड़ पट्टी"
+        "क्लोरोप्लास्ट व केल्विन चक्र",
+        "लाइसोसोम व ग्लाइकोलाइसिस पथ"
       ],
-      "a": 0,
-      "ee": "Verified concept: Glyoxysome via Glyoxylate cycle — Glyoxysomes (specialized peroxisomes in germinating oilseeds) run beta-oxidation and the Glyoxylate cycle (isocitrate lyase & malate synthase) converting fatty acids into carbohydrates.",
-      "eh": "सत्यापित तथ्य: ग्लाइऑक्सीसोम व ग्लाइऑक्सिलेट चक्र — तिलहन बीजों के ग्लाइऑक्सीसोम में ग्लाइऑक्सिलेट चक्र वसा अम्लों को सुक्रोज़ (कार्बोहाइड्रेट) में परिवर्तित करता है।"
+      "a": 1,
+      "ee": "Glyoxysomes (specialized peroxisomes in germinating oilseeds) carry out beta-oxidation and the glyoxylate cycle (via isocitrate lyase and malate synthase) to convert lipids into carbohydrates.",
+      "eh": "तिलहन बीजों के ग्लाइऑक्सीसोम में ग्लाइऑक्सिलेट चक्र (आइसोसिट्रेट लायेज़ व मैलेट सिंथेज़ द्वारा) वसा अम्लों को सुक्रोज़ (कार्बोहाइड्रेट) में परिवर्तित करता है।"
     }
   ]
 }

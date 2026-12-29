@@ -199,23 +199,23 @@
     {
       "s": "A",
       "source_type": "Combined_N55_N56",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"The Grow-Out Test (GOT) raises a representative sample of the seed lot alongside an authentic control sample in the field to detect off-types and verify ge\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ग्रो-आउट टेस्ट (GOT) में बीज लॉट के नमूने को मानक नियंत्रित किस्म के साथ खेत में उगाकर विजातीय पौधों की पहचान व आनुवंशिक शुद्धता की जाँच होती है।\"?",
+      "qe": "What is the primary purpose of conducting a field Grow-Out Test (GOT) during seed certification?",
+      "qh": "बीज प्रमाणीकरण के दौरान क्षेत्र ग्रो-आउट टेस्ट (GOT) करने का मुख्य उद्देश्य क्या है?",
       "oe": [
-        "Field grow-out test",
-        "Fusarium oxysporum f. sp. cubense",
-        "Ammonia volatilization (NH3)",
-        "Proportion of Y variance explained"
+        "Determine seed moisture percentage",
+        "Verify genetic purity of the seed lot",
+        "Measure germination speed in petri plates",
+        "Estimate thousand-grain test weight"
       ],
       "oh": [
-        "क्षेत्र ग्रो-आउट परीक्षण",
-        "फ्यूजेरियम ऑक्सीस्पोरम क्यूबेंस",
-        "अमोनिया वाष्पीकरण (NH3)",
-        "X द्वारा व्याख्यायित Y प्रसरण का अनुपात"
+        "बीज नमी प्रतिशत का निर्धारण करना",
+        "बीज लॉट की आनुवंशिक शुद्धता सत्यापित करना",
+        "पेट्री प्लेट में अंकुरण गति मापना",
+        "हजार दाना परीक्षण भार का आकलन करना"
       ],
-      "a": 0,
-      "ee": "Verified concept: Field grow-out test — The Grow-Out Test (GOT) raises a representative sample of the seed lot alongside an authentic control sample in the field to detect off-types and verify genetic purity.",
-      "eh": "सत्यापित तथ्य: क्षेत्र ग्रो-आउट परीक्षण — ग्रो-आउट टेस्ट (GOT) में बीज लॉट के नमूने को मानक नियंत्रित किस्म के साथ खेत में उगाकर विजातीय पौधों की पहचान व आनुवंशिक शुद्धता की जाँच होती है।"
+      "a": 1,
+      "ee": "The Grow-Out Test raises a representative sample of a seed lot alongside an authentic control sample in the field to detect off-types and verify genetic purity.",
+      "eh": "ग्रो-आउट टेस्ट में बीज लॉट के प्रतिनिधि नमूने को प्रामाणिक नियंत्रण नमूने के साथ खेत में उगाकर ऑफ-टाइप की पहचान व आनुवंशिक शुद्धता सत्यापित की जाती है।"
     },
     {
       "s": "A",
@@ -304,44 +304,44 @@
     {
       "s": "A",
       "source_type": "Combined_N55_N56",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Cereals are deficient in Lysine (and tryptophan in maize) while rich in methionine; conversely, legumes/pulses are rich in lysine but limiting in sulfur am\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"अनाज लाइसिन में कमी वाले (मेथियोनीन में समृद्ध) होते हैं, जबकि दलहन लाइसिन में समृद्ध और मेथियोनीन में सीमित होते हैं।\"?",
+      "qe": "Which essential amino acid is characteristically deficient in cereal grains?",
+      "qh": "अनाज के दानों में मुख्य रूप से कौन सा आवश्यक अमीनो अम्ल सीमित (कम) मात्रा में पाया जाता है?",
       "oe": [
-        "Transmits shortwave sunlight and traps longwave heat",
-        "Bhagwa",
-        "LD50 dose",
-        "Lysine"
+        "Lysine",
+        "Methionine",
+        "Cysteine",
+        "Leucine"
       ],
       "oh": [
-        "लघुतरंग धूप अंदर भेजकर दीर्घतरंग ऊष्मा रोकती है",
-        "भगवा",
-        "LD50 खुराक",
-        "लाइसिन"
+        "लाइसिन",
+        "मेथियोनिन",
+        "सिस्टीन",
+        "ल्यूसिन"
       ],
-      "a": 3,
-      "ee": "Verified concept: Lysine — Cereals are deficient in Lysine (and tryptophan in maize) while rich in methionine; conversely, legumes/pulses are rich in lysine but limiting in sulfur amino acids (methionine/cysteine).",
-      "eh": "सत्यापित तथ्य: लाइसिन — अनाज लाइसिन में कमी वाले (मेथियोनीन में समृद्ध) होते हैं, जबकि दलहन लाइसिन में समृद्ध और मेथियोनीन में सीमित होते हैं।"
+      "a": 0,
+      "ee": "Cereals are limiting in lysine (and tryptophan in maize) but rich in methionine, whereas pulses are rich in lysine and deficient in sulfur amino acids.",
+      "eh": "अनाजों में लाइसिन (तथा मक्का में ट्रिप्टोफैन) की कमी और मेथियोनिन की अधिकता होती है, जबकि दालों में लाइसिन अधिक और सल्फर अमीनो अम्ल कम होते हैं।"
     },
     {
       "s": "A",
       "source_type": "Combined_N11_N12",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Blanching shields snow-white cauliflower curds from direct sunlight, preventing chlorophyll synthesis and yellowish-brown discolouration that lowers market\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ब्लांचिंग फूलगोभी के सफेद कर्ड को सीधी धूप से बचाकर पीला पड़ने से रोकती है जिससे बाजार गुणवत्ता बनी रहती है।\"?",
+      "qe": "Why is blanching (tying outer leaves over the curd) practiced during cauliflower cultivation?",
+      "qh": "फूलगोभी की खेती में ब्लैंचिंग (बाहरी पत्तियों को फूल के ऊपर बाँधना) क्यों की जाती है?",
       "oe": [
-        "To prevent sun yellowing",
-        "Tied ridging",
-        "Full-slip stage",
-        "Evapotranspiration (ET)"
+        "To accelerate early flowering",
+        "To control aphid infestation",
+        "To increase soil moisture retention",
+        "To prevent sun yellowing of curds"
       ],
       "oh": [
-        "धूप से पीलापन रोकने हेतु",
-        "टाइड रिजिंग",
-        "फुल-स्लिप अवस्था",
-        "वाष्पोत्सर्जन (ET)"
+        "अगेती पुष्पन को तेज करने के लिए",
+        "माहूँ (एफिड) संक्रमण रोकने के लिए",
+        "मृदा नमी धारण बढ़ाने के लिए",
+        "फूल को धूप से पीला होने से बचाने के लिए"
       ],
-      "a": 0,
-      "ee": "Verified concept: To prevent sun yellowing — Blanching shields snow-white cauliflower curds from direct sunlight, preventing chlorophyll synthesis and yellowish-brown discolouration that lowers market grade.",
-      "eh": "सत्यापित तथ्य: धूप से पीलापन रोकने हेतु — ब्लांचिंग फूलगोभी के सफेद कर्ड को सीधी धूप से बचाकर पीला पड़ने से रोकती है जिससे बाजार गुणवत्ता बनी रहती है।"
+      "a": 3,
+      "ee": "Blanching shields cauliflower curds from direct sunlight, preventing chlorophyll synthesis and yellowish-brown discolouration that reduces market quality.",
+      "eh": "ब्लैंचिंग फूलगोभी के सफेद फूल को सीधी धूप से ढककर क्लोरोफिल बनने और पीलेपन से बचाती है, जिससे बाजार गुणवत्ता बनी रहती है।"
     },
     {
       "s": "A",
@@ -409,23 +409,23 @@
     {
       "s": "A",
       "source_type": "Combined_N55_N56",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Criss-cross inheritance: Daughters inherit X+ from father (X+Xw = red-eyed), while sons inherit Xw from mother and Y from father (XwY = white-eyed).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"क्रिस-क्रॉस वंशागति: पुत्रियों को पिता से X+ (लाल-आंख) और पुत्रों को माता से Xw (सफेद-आंख) प्राप्त होता है।\"?",
+      "qe": "In Drosophila criss-cross inheritance, crossing a white-eyed female (XwXw) with a red-eyed male (X+Y) produces which F1 phenotype?",
+      "qh": "ड्रोसोफिला में क्रिस-क्रॉस वंशागति के अंतर्गत सफेद आँखों वाली मादा (XwXw) और लाल आँखों वाले नर (X+Y) के संकरण से F1 में क्या परिणाम मिलता है?",
       "oe": [
-        "Ammonia volatilization (NH3)",
-        "Nitrogen deficit and old seedlings",
-        "Sodic or alkali soil",
-        "All females red-eyed, all males white-eyed"
+        "All offspring have red eyes",
+        "All offspring have white eyes",
+        "All females red-eyed, all males white-eyed",
+        "All males red-eyed, all females white-eyed"
       ],
       "oh": [
-        "अमोनिया वाष्पीकरण (NH3)",
-        "नाइट्रोजन कमी व पुरानी पौध",
-        "सोडिक या क्षारीय मृदा",
-        "सभी मादा लाल-आंख, सभी नर सफेद-आंख"
+        "सभी संतानें लाल आँखों वाली होती हैं",
+        "सभी संतानें सफेद आँखों वाली होती हैं",
+        "सभी मादा लाल-आँख, सभी नर सफेद-आँख",
+        "सभी नर लाल-आँख, सभी मादा सफेद-आँख"
       ],
-      "a": 3,
-      "ee": "Verified concept: All females red-eyed, all males white-eyed — Criss-cross inheritance: Daughters inherit X+ from father (X+Xw = red-eyed), while sons inherit Xw from mother and Y from father (XwY = white-eyed).",
-      "eh": "सत्यापित तथ्य: सभी मादा लाल-आंख, सभी नर सफेद-आंख — क्रिस-क्रॉस वंशागति: पुत्रियों को पिता से X+ (लाल-आंख) और पुत्रों को माता से Xw (सफेद-आंख) प्राप्त होता है।"
+      "a": 2,
+      "ee": "Daughters inherit X+ from the father (X+Xw, red-eyed), whereas sons inherit Xw from the mother and Y from the father (XwY, white-eyed).",
+      "eh": "पुत्रियाँ पिता से X+ ग्रहण करती हैं (X+Xw, लाल आँख), जबकि पुत्र माता से Xw और पिता से Y ग्रहण करते हैं (XwY, सफेद आँख)।"
     },
     {
       "s": "A",
@@ -493,23 +493,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Cost C2 = Cost B2 + imputed value of family labour (i.e., A2 + FL + rental value of owned land + interest on owned fixed capital); Cost C3 = Cost C2 + 10% \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"लागत C2 = लागत B2 + पारिवारिक श्रम का आरोपित मूल्य; लागत C3 = लागत C2 + 10% प्रबंधकीय लागत होती है।\"?",
+      "qe": "In CACP farm cost concepts, which cost equals Cost B2 plus the imputed value of family labour?",
+      "qh": "CACP की कृषि लागत अवधारणाओं में कौन-सी लागत Cost B2 और पारिवारिक श्रम के आरोपित मूल्य के योग के बराबर होती है?",
       "oe": [
-        "Cost C2",
-        "Stubble mulch tillage",
-        "LD50 dose",
-        "Soil texture"
+        "Cost A1",
+        "Cost A2",
+        "Cost C3",
+        "Cost C2"
       ],
       "oh": [
-        "लागत C2",
-        "स्टबल मल्च टिलेज",
-        "LD50 खुराक",
-        "मृदा कणाकार (टेक्सचर)"
+        "Cost A1",
+        "Cost A2",
+        "Cost C3",
+        "Cost C2"
       ],
-      "a": 0,
-      "ee": "Verified concept: Cost C2 — Cost C2 = Cost B2 + imputed value of family labour (i.e., A2 + FL + rental value of owned land + interest on owned fixed capital); Cost C3 = Cost C2 + 10% managerial cost.",
-      "eh": "सत्यापित तथ्य: लागत C2 — लागत C2 = लागत B2 + पारिवारिक श्रम का आरोपित मूल्य; लागत C3 = लागत C2 + 10% प्रबंधकीय लागत होती है।"
+      "a": 3,
+      "ee": "Cost C2 equals Cost B2 plus the imputed value of family labour (covering A2 + FL, rental value of owned land, and interest on owned fixed capital); Cost C3 adds 10% managerial cost.",
+      "eh": "Cost C2 = Cost B2 + पारिवारिक श्रम का आरोपित मूल्य होता है (जिसमें A2 + FL, स्वयं की भूमि का किराया व स्थिर पूँजी ब्याज शामिल हैं); Cost C3 में 10% प्रबंधन लागत जोड़ते हैं।"
     },
     {
       "s": "A",
@@ -598,23 +598,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"SWI / Dibbling uses only 25–30 kg/ha seed (saving 70–75% seed) while boosting effective tillering and grain weight per spike.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"SWI व डिबलिंग में केवल 25–30 किग्रा/हे. गेहूँ बीज लगता है, जिससे 70–75% बीज बचता है और कल्लों की संख्या बढ़ती है।\"?",
+      "qe": "What is the typical seed rate required for wheat cultivation under the System of Wheat Intensification (SWI) or dibbling method?",
+      "qh": "गेहूँ सघनीकरण प्रणाली (SWI) या डिबलिंग विधि में गेहूँ की सामान्य बीज दर कितनी होती है?",
       "oe": [
-        "Method demonstration",
-        "Net Assimilation Rate",
-        "Burned lime (CaO)",
-        "25 to 30 kg/ha"
+        "25–30 kg/ha",
+        "50–60 kg/ha",
+        "100–125 kg/ha",
+        "150–175 kg/ha"
       ],
       "oh": [
-        "विधि प्रदर्शन तकनीक",
-        "शुद्ध स्वांगीकरण दर (NAR)",
-        "बुझा बिना चूना (CaO)",
-        "25 से 30 किग्रा/हे."
+        "25–30 kg/ha",
+        "50–60 kg/ha",
+        "100–125 kg/ha",
+        "150–175 kg/ha"
       ],
-      "a": 3,
-      "ee": "Verified concept: 25 to 30 kg/ha — SWI / Dibbling uses only 25–30 kg/ha seed (saving 70–75% seed) while boosting effective tillering and grain weight per spike.",
-      "eh": "सत्यापित तथ्य: 25 से 30 किग्रा/हे. — SWI व डिबलिंग में केवल 25–30 किग्रा/हे. गेहूँ बीज लगता है, जिससे 70–75% बीज बचता है और कल्लों की संख्या बढ़ती है।"
+      "a": 0,
+      "ee": "SWI/dibbling requires only 25–30 kg/ha seed, saving about 70–75% seed compared with conventional sowing while promoting stronger tillering and grain weight.",
+      "eh": "SWI/डिबलिंग विधि में केवल 25–30 kg/ha बीज लगता है, जिससे पारंपरिक बुवाई की तुलना में लगभग 70–75% बीज की बचत होती है और कल्लों व दाने का भार बढ़ता है।"
     },
     {
       "s": "A",
@@ -661,65 +661,65 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Tensiometers work best in sandy/loamy irrigated soils from 0 to −0.85 bar (air entry breaks water column beyond 0.85 bar); Gypsum blocks work in drier rang\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"टेन्सियोमीटर 0 से −0.85 बार (सिंचित बलुई/दोमट मृदा) में सटीक कार्य करता है, जबकि जिप्सम ब्लॉक शुष्क परास (−1 से −15 बार) में।\"?",
+      "qe": "Which instrument reliably measures soil moisture tension in irrigated sandy soils between 0 and −0.85 bar?",
+      "qh": "सिंचित बलुई मृदा में 0 से −0.85 बार के बीच मृदा नमी तनाव मापने के लिए कौन-सा यंत्र सबसे उपयुक्त है?",
       "oe": [
-        "Transfer RNA (tRNA)",
-        "Tensiometer (Irrometer)",
-        "B. rapa × B. nigra",
-        "Rhizobium trifolii"
+        "Tensiometer",
+        "Gypsum block",
+        "Pressure plate",
+        "Neutron probe"
       ],
       "oh": [
-        "ट्रांसफर RNA (tRNA)",
-        "टेन्सियोमीटर (इरोमीटर)",
-        "B. रापा × B. नाइग्रा",
-        "राइजोबियम ट्राइफोली"
+        "टेन्शियोमीटर",
+        "जिप्सम ब्लॉक",
+        "प्रेशर प्लेट",
+        "न्यूट्रॉन प्रोब"
       ],
-      "a": 1,
-      "ee": "Verified concept: Tensiometer (Irrometer) — Tensiometers work best in sandy/loamy irrigated soils from 0 to −0.85 bar (air entry breaks water column beyond 0.85 bar); Gypsum blocks work in drier ranges (−1 to −15 bar); Pressure plate works in lab.",
-      "eh": "सत्यापित तथ्य: टेन्सियोमीटर (इरोमीटर) — टेन्सियोमीटर 0 से −0.85 बार (सिंचित बलुई/दोमट मृदा) में सटीक कार्य करता है, जबकि जिप्सम ब्लॉक शुष्क परास (−1 से −15 बार) में।"
+      "a": 0,
+      "ee": "Tensiometers (irrometers) work best in moist sandy or loamy soils from 0 to −0.85 bar; beyond −0.85 bar air enters the porous cup and breaks the water column.",
+      "eh": "टेन्शियोमीटर नम बलुई या दोमट मृदा में 0 से −0.85 बार तक सर्वोत्तम कार्य करते हैं; −0.85 बार से अधिक तनाव पर हवा प्रवेश कर जल स्तंभ तोड़ देती है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N11_N12",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Malpighian tubules arise at the midgut–hindgut junction (pylorus), float in haemolymph, and discharge uric acid into the hindgut where water is reabsorbed \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"माल्पीघियन नलिकाएँ मध्यांत्र और पश्चांत्र के जोड़ पर खुलती हैं और जल संरक्षण हेतु यूरिक अम्ल उत्सर्जित करती हैं।\"?",
+      "qe": "At which anatomical junction of the insect alimentary canal do Malpighian tubules originate?",
+      "qh": "कीटों के आहार नाल में मालपीघियन नलिकाएँ किस शारीरिक संगम स्थल से निकलती हैं?",
       "oe": [
-        "3 turns (3 CO2)",
         "Midgut and hindgut",
-        "Large population, random mating, no evolutionary forces",
-        "Excess free copper causing phytotoxicity"
+        "Foregut and midgut",
+        "Crop and gizzard",
+        "Pharynx and oesophagus"
       ],
       "oh": [
-        "3 चक्कर (3 CO2)",
-        "मध्यांत्र व पश्चांत्र",
-        "विशाल समष्टि, यादृच्छिक संगम, शून्य विकास बल",
-        "अतिरिक्त मुक्त ताँबा व पादप-विषाक्तता"
+        "मध्यांत्र और पश्चांत्र",
+        "अग्रांत्र और मध्यांत्र",
+        "क्रॉप और गिज़र्ड",
+        "ग्रसनी और ग्रासनली"
       ],
-      "a": 1,
-      "ee": "Verified concept: Midgut and hindgut — Malpighian tubules arise at the midgut–hindgut junction (pylorus), float in haemolymph, and discharge uric acid into the hindgut where water is reabsorbed by the rectum.",
-      "eh": "सत्यापित तथ्य: मध्यांत्र व पश्चांत्र — माल्पीघियन नलिकाएँ मध्यांत्र और पश्चांत्र के जोड़ पर खुलती हैं और जल संरक्षण हेतु यूरिक अम्ल उत्सर्जित करती हैं।"
+      "a": 0,
+      "ee": "Malpighian tubules arise at the midgut–hindgut junction (pylorus), float in haemolymph, and excrete uric acid into the hindgut for water reabsorption.",
+      "eh": "मालपीघियन नलिकाएँ मध्यांत्र-पश्चांत्र संगम (पाइलोरस) से निकलकर हीमोलिम्फ में तैरती हैं और यूरिक अम्ल को पश्चांत्र में छोड़ती हैं।"
     },
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"The sd-1 gene from Dee-Geo-Woo-Gen gave semi-dwarf stature to rice; Norin-10 (Rht-B1/Rht-D1) gave semi-dwarfing in wheat.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"धान में बौनापन जीन sd-1 (डी-जियो-वू-जेन) से और गेहूँ में नोरिन-10 (Rht-B1/Rht-D1) से आया था।\"?",
+      "qe": "Which semi-dwarfing gene derived from Dee-Geo-Woo-Gen (DGWG) revolutionized rice breeding during the Green Revolution?",
+      "qh": "हरित क्रांति के दौरान डी-जियो-वू-जेन (DGWG) से प्राप्त किस अर्ध-बौने जीन ने धान प्रजनन में क्रांति ला दी?",
       "oe": [
-        "Little leaf of brinjal",
-        "sd-1 (DGWG)",
-        "Superoxide dismutase (SOD)",
-        "Msms × msms yields half fertile plants"
+        "Rht-B1",
+        "sd-1",
+        "Rht-D1",
+        "Opaque-2"
       ],
       "oh": [
-        "बैंगन की लघुपर्ण रोग",
-        "sd-1 (DGWG)",
-        "सुपरऑक्साइड डिसम्यूटेज़ (SOD)",
-        "Msms × msms से आधे पौधे उर्वर बनते हैं"
+        "Rht-B1",
+        "sd-1",
+        "Rht-D1",
+        "ओपेक-2"
       ],
       "a": 1,
-      "ee": "Verified concept: sd-1 (DGWG) — The sd-1 gene from Dee-Geo-Woo-Gen gave semi-dwarf stature to rice; Norin-10 (Rht-B1/Rht-D1) gave semi-dwarfing in wheat.",
-      "eh": "सत्यापित तथ्य: sd-1 (DGWG) — धान में बौनापन जीन sd-1 (डी-जियो-वू-जेन) से और गेहूँ में नोरिन-10 (Rht-B1/Rht-D1) से आया था।"
+      "ee": "The recessive sd-1 gene from Dee-Geo-Woo-Gen conferred semi-dwarf stature in rice; Norin-10 genes (Rht-B1 and Rht-D1) provided semi-dwarfing in wheat.",
+      "eh": "डी-जियो-वू-जेन से प्राप्त अप्रभावी sd-1 जीन ने धान को अर्ध-बौनापन दिया, जबकि नोरिन-10 (Rht-B1, Rht-D1) जीन ने गेहूँ में अर्ध-बौनापन दिया।"
     },
     {
       "s": "A",
@@ -787,44 +787,44 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Streptocycline (90% streptomycin sulphate + 10% tetracycline) inhibits bacterial protein synthesis; validamycin targets Rhizoctonia sheath blight and kasug\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्ट्रेप्टोसाइक्लिन (स्ट्रेप्टोमाइसिन + टेट्रासाइक्लिन) जीवाणु रोगों हेतु प्रयुक्त होता है; वैलिडामाइसिन शीथ ब्लाइट व कासुगामाइसिन ब्लास्ट हेतु है।\"?",
+      "qe": "Which antibiotic formulation consisting of 90% streptomycin sulphate and 10% tetracycline is widely used as a bactericide in crop disease management?",
+      "qh": "फसल रोग प्रबंधन में 90% स्ट्रेप्टोमाइसिन सल्फेट और 10% टेट्रासाइक्लिन युक्त कौन-सा जीवाणुनाशक प्रतिजैविक प्रयुक्त होता है?",
       "oe": [
-        "Low fertility",
-        "Epiricania melanoleuca",
-        "Streptocycline bactericide",
-        "dS per metre"
+        "Validamycin",
+        "Streptocycline",
+        "Kasugamycin",
+        "Carbendazim"
       ],
       "oh": [
-        "निम्न उर्वरता",
-        "एपिरिकैनिया मेलैनोल्यूका",
-        "स्ट्रेप्टोसाइक्लिन जीवाणुनाशी",
-        "dS प्रति मीटर"
+        "वैलिडामाइसिन",
+        "स्ट्रेप्टोसाइक्लिन",
+        "कासुगामाइसिन",
+        "कार्बेन्डाजिम"
       ],
-      "a": 2,
-      "ee": "Verified concept: Streptocycline bactericide — Streptocycline (90% streptomycin sulphate + 10% tetracycline) inhibits bacterial protein synthesis; validamycin targets Rhizoctonia sheath blight and kasugamycin targets rice blast.",
-      "eh": "सत्यापित तथ्य: स्ट्रेप्टोसाइक्लिन जीवाणुनाशी — स्ट्रेप्टोसाइक्लिन (स्ट्रेप्टोमाइसिन + टेट्रासाइक्लिन) जीवाणु रोगों हेतु प्रयुक्त होता है; वैलिडामाइसिन शीथ ब्लाइट व कासुगामाइसिन ब्लास्ट हेतु है।"
+      "a": 1,
+      "ee": "Streptocycline (90% streptomycin sulphate + 10% tetracycline) inhibits bacterial protein synthesis; validamycin controls sheath blight and kasugamycin controls rice blast.",
+      "eh": "स्ट्रेप्टोसाइक्लिन (90% स्ट्रेप्टोमाइसिन सल्फेट + 10% टेट्रासाइक्लिन) जीवाणु प्रोटीन संश्लेषण को रोकता है; वैलिडामाइसिन शीथ ब्लाइट और कासुगामाइसिन धान ब्लास्ट हेतु प्रयुक्त होते हैं।"
     },
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Mallika (Neelum × Dashehari) is a semi-vigorous, late-maturing hybrid with large firm fruits, high TSS (~24°B), and very high Vitamin A.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मल्लिका (नीलम × दशहरी) पछेती पकने वाली संकर किस्म है जिसमें उच्च टीएसएस (~24°B) और सर्वाधिक विटामिन A पाया जाता है।\"?",
+      "qe": "Which late-maturing mango hybrid developed from the cross Neelum × Dashehari produces large firm fruits with ~24°B TSS and high vitamin A?",
+      "qh": "नीलम × दशहरी के संकरण से विकसित कौन-सी पछेती आम संकर किस्म बड़े ठोस फल, ~24°B TSS और उच्च विटामिन A देती है?",
       "oe": [
+        "Amrapali",
+        "Ratna",
         "Mallika",
-        "Alkathene slippery band",
-        "Noise",
-        "Secondary centre of diversity"
+        "Sindhu"
       ],
       "oh": [
+        "आम्रपाली",
+        "रत्ना",
         "मल्लिका",
-        "अल्काथीन फिसलन पट्टी",
-        "शोर (नॉइज़)",
-        "द्वितीयक विविधता केंद्र"
+        "सिंधु"
       ],
-      "a": 0,
-      "ee": "Verified concept: Mallika — Mallika (Neelum × Dashehari) is a semi-vigorous, late-maturing hybrid with large firm fruits, high TSS (~24°B), and very high Vitamin A.",
-      "eh": "सत्यापित तथ्य: मल्लिका — मल्लिका (नीलम × दशहरी) पछेती पकने वाली संकर किस्म है जिसमें उच्च टीएसएस (~24°B) और सर्वाधिक विटामिन A पाया जाता है।"
+      "a": 2,
+      "ee": "Mallika (Neelum × Dashehari) is a semi-vigorous, late-maturing hybrid notable for large firm fruits, high TSS (~24°B), and very high vitamin A content.",
+      "eh": "मल्लिका (नीलम × दशहरी) एक पछेती, अर्ध-ओजस्वी संकर किस्म है जो बड़े ठोस फलों, उच्च TSS (~24°B) और अत्यधिक विटामिन A के लिए प्रसिद्ध है।"
     },
     {
       "s": "A",
@@ -913,23 +913,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"PMA (10^-4 M), ABA, and low-dose Atrazine induce partial stomatal closure; Kaolin is a reflectant, Hexadecanol is film-forming, and CCC is a growth retarda\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"PMA और ABA रंध्र बंद करने वाले वाष्पोत्सर्जन-रोधी हैं; काओलिन परावर्तक, हेक्साडेकेनॉल फिल्म-निर्माता और CCC वृद्धि अवरोधक है।\"?",
+      "qe": "Which of the following acts as a stomata-closing antitranspirant?",
+      "qh": "निम्नलिखित में से कौन-सा रंध्र-बंद करने वाले (स्टोमेटल क्लोजिंग) प्रतिवाष्पोत्सर्जन के रूप में कार्य करता है?",
       "oe": [
+        "Kaolin",
+        "Hexadecanol",
         "PMA (10⁻⁴ M)",
-        "Protandry",
-        "Msms × msms yields half fertile plants",
-        "Pusa Early Synthetic"
+        "Chlormequat"
       ],
       "oh": [
+        "काओलिन",
+        "हेक्साडेकेनॉल",
         "PMA (10⁻⁴ M)",
-        "पूर्वपुंपक्वता (प्रोटैंड्री)",
-        "Msms × msms से आधे पौधे उर्वर बनते हैं",
-        "पूसा अर्ली सिंथेटिक"
+        "क्लोरमेक्वाट"
       ],
-      "a": 0,
-      "ee": "Verified concept: PMA (10⁻⁴ M) — PMA (10^-4 M), ABA, and low-dose Atrazine induce partial stomatal closure; Kaolin is a reflectant, Hexadecanol is film-forming, and CCC is a growth retardant.",
-      "eh": "सत्यापित तथ्य: PMA (10⁻⁴ M) — PMA और ABA रंध्र बंद करने वाले वाष्पोत्सर्जन-रोधी हैं; काओलिन परावर्तक, हेक्साडेकेनॉल फिल्म-निर्माता और CCC वृद्धि अवरोधक है।"
+      "a": 2,
+      "ee": "PMA (10⁻⁴ M), ABA, and low-dose atrazine induce partial stomatal closure; kaolin is a reflectant, hexadecanol is film-forming, and CCC is a growth retardant.",
+      "eh": "PMA (10⁻⁴ M), ABA और कम खुराक एट्राजिन आंशिक रंध्र बंद करते हैं; काओलिन परावर्तक, हेक्साडेकेनॉल फिल्म-निर्माता और CCC वृद्धि मंदक है।"
     },
     {
       "s": "A",
@@ -1018,23 +1018,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Maize is protandrous (male tassel sheds pollen 2–3 days before female silk emerges); Pearl millet is protogynous (stigma emerges first).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मक्का प्रोटैंड्रस है (नर पुष्प पहले परिपक्व होते हैं), जबकि बाजरा प्रोटोगैनस है (मादा वर्तिकाग्र पहले निकलता है)।\"?",
+      "qe": "Which floral dichogamy mechanism operates in maize when the male tassel sheds pollen 2–3 days before female silk emergence?",
+      "qh": "मक्का में जब नर मंजरी (टैसेल) मादा सिल्क निकलने से 2–3 दिन पहले पराग छोड़ती है, तो यह कौन-सी डाइकोगैमी कहलाती है?",
       "oe": [
-        "Secondary centre of diversity",
-        "Cellulose microfibrils",
         "Protandry",
-        "Anthracnose (Colletotrichum)"
+        "Protogyny",
+        "Heterostyly",
+        "Cleistogamy"
       ],
       "oh": [
-        "द्वितीयक विविधता केंद्र",
-        "सेल्यूलोज़ सूक्ष्मतंतु",
         "प्रोटैंड्री",
-        "एंथ्रेक्नोज (कोलेटोट्राइकम)"
+        "प्रोटोगाइनी",
+        "विषमवर्तिकात्व (हेटेरोस्टाइली)",
+        "क्लिस्टोगैमी"
       ],
-      "a": 2,
-      "ee": "Verified concept: Protandry — Maize is protandrous (male tassel sheds pollen 2–3 days before female silk emerges); Pearl millet is protogynous (stigma emerges first).",
-      "eh": "सत्यापित तथ्य: प्रोटैंड्री — मक्का प्रोटैंड्रस है (नर पुष्प पहले परिपक्व होते हैं), जबकि बाजरा प्रोटोगैनस है (मादा वर्तिकाग्र पहले निकलता है)।"
+      "a": 0,
+      "ee": "Maize exhibits protandry because anthers dehisce before stigmas (silks) emerge; pearl millet exhibits protogyny where the stigma emerges first.",
+      "eh": "मक्का प्रोटैंड्री दर्शाता है क्योंकि परागकोश वर्तिकाग्र (सिल्क) निकलने से पहले परिपक्व हो जाते हैं; बाजरा में प्रोटोगाइनी होती है जहाँ वर्तिकाग्र पहले निकलता है।"
     },
     {
       "s": "A",
@@ -1123,23 +1123,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Noise (physical, semantic/jargon, or psychological) reduces communication fidelity; feedback allows the communicator to verify comprehension and correct di\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"शोर (Noise—भौतिक, भाषायी या मनोवैज्ञानिक) संचार की स्पष्टता को घटाता है, जबकि फीडबैक से संदेश की समझ सत्यापित होती है।\"?",
+      "qe": "In extension communication models, what term refers to any physical, semantic, or psychological barrier that reduces message fidelity?",
+      "qh": "प्रसार संचार मॉडलों में किसी भौतिक, भाषाई या मनोवैज्ञानिक बाधा को क्या कहा जाता है जो संदेश की स्पष्टता को कम करती है?",
       "oe": [
-        "Xiphinema index",
+        "Feedback",
         "Noise",
-        "Centrifugal suction lift caps near 6.5 m",
-        "C3 (High salinity)"
+        "Channel",
+        "Decoding"
       ],
       "oh": [
-        "जिफीनेमा इंडेक्स",
+        "प्रतिपुष्टि (फीडबैक)",
         "शोर (नॉइज़)",
-        "अपकेंद्री चूषण सीमा लगभग 6.5 मी. है",
-        "C3 (उच्च लवणता)"
+        "माध्यम (चैनल)",
+        "विकूटन (डिकोडिंग)"
       ],
       "a": 1,
-      "ee": "Verified concept: Noise — Noise (physical, semantic/jargon, or psychological) reduces communication fidelity; feedback allows the communicator to verify comprehension and correct distortion.",
-      "eh": "सत्यापित तथ्य: शोर (नॉइज़) — शोर (Noise—भौतिक, भाषायी या मनोवैज्ञानिक) संचार की स्पष्टता को घटाता है, जबकि फीडबैक से संदेश की समझ सत्यापित होती है।"
+      "ee": "Noise (physical, semantic/jargon, or psychological) distorts communication and lowers fidelity, whereas feedback helps the communicator verify understanding.",
+      "eh": "शोर (भौतिक, भाषाई या मनोवैज्ञानिक) संचार में विकृति उत्पन्न कर उसकी सटीकता घटाता है, जबकि प्रतिपुष्टि से समझ की पुष्टि होती है।"
     },
     {
       "s": "A",
@@ -1228,23 +1228,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Apposition eyes (diurnal insects) isolate light per ommatidium for high acuity; superposition eyes (nocturnal moths) pool light across adjacent ommatidia f\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एपोज़िशन नेत्र (दिनचर कीट) उच्च स्पष्टता वाली छवि बनाते हैं, जबकि सुपरपोज़िशन नेत्र (रात्रिचर शलभ) कम प्रकाश में संवेदनशीलता बढ़ाते हैं।\"?",
+      "qe": "Which type of insect compound eye isolates light within each individual ommatidium to give high visual acuity in diurnal insects?",
+      "qh": "दिवाचर कीटों में उच्च दृष्टि तीक्ष्णता देने के लिए प्रत्येक ओमैटीडियम में प्रकाश को पृथक रखने वाली संयुक्त नेत्र कौन-सी होती है?",
       "oe": [
-        "Tricyclazole",
-        "Potassium (K)",
-        "Tympanal organs",
-        "Apposition eye"
+        "Superposition eye",
+        "Simple ocellus",
+        "Apposition eye",
+        "Stemmata eye"
       ],
       "oh": [
-        "ट्राइसाइक्लाज़ोल",
-        "पोटैशियम (K)",
-        "टिम्पैनल अंग (Tympanal)",
-        "एपोज़िशन नेत्र"
+        "सुपरपोज़िशन नेत्र",
+        "सरल ओसेलस",
+        "एपोज़िशन नेत्र",
+        "स्टेमैटा नेत्र"
       ],
-      "a": 3,
-      "ee": "Verified concept: Apposition eye — Apposition eyes (diurnal insects) isolate light per ommatidium for high acuity; superposition eyes (nocturnal moths) pool light across adjacent ommatidia for sensitivity.",
-      "eh": "सत्यापित तथ्य: एपोज़िशन नेत्र — एपोज़िशन नेत्र (दिनचर कीट) उच्च स्पष्टता वाली छवि बनाते हैं, जबकि सुपरपोज़िशन नेत्र (रात्रिचर शलभ) कम प्रकाश में संवेदनशीलता बढ़ाते हैं।"
+      "a": 2,
+      "ee": "Apposition eyes found in diurnal insects isolate incoming light per ommatidium for sharp acuity; superposition eyes in nocturnal moths pool light across ommatidia for sensitivity.",
+      "eh": "दिवाचर कीटों की एपोज़िशन नेत्र प्रत्येक ओमैटीडियम में प्रकाश को अलग रखती है जिससे तीक्ष्ण दृष्टि मिलती है, जबकि रात्रिचर पतंगों में सुपरपोज़िशन नेत्र होती है।"
     },
     {
       "s": "A",
@@ -1333,44 +1333,44 @@
     {
       "s": "A",
       "source_type": "Combined_N57_N58",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Stubble mulch tillage undercuts weed roots with sweep/blade implements while keeping crop residues upright on the surface to reduce wind velocity and evapo\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्टबल मल्च टिलेज में स्वीप ब्लेड से खरपतवार काटकर फसल अवशेष सतह पर छोड़े जाते हैं जिससे वायु अपरदन व वाष्पीकरण घटता है।\"?",
+      "qe": "Which tillage system undercuts weed roots using sweeps or blades while leaving crop residues upright on the surface to curb wind erosion?",
+      "qh": "कौन-सी जुताई प्रणाली स्वीप या ब्लेड से खरपतवार की जड़ें काटती है और वायु अपरदन रोकने हेतु फसल अवशेषों को सतह पर खड़ा छोड़ती है?",
       "oe": [
-        "Metsulfuron-methyl",
-        "Tylenchulus semipenetrans",
-        "Adsali crop",
+        "Clean tillage",
+        "Deep ploughing",
+        "Puddling tillage",
         "Stubble mulch tillage"
       ],
       "oh": [
-        "मेटसल्फ्यूरॉन-मिथाइल",
-        "टाइलेंकुलस सेमिपेनेट्रेंस",
-        "अडसाली फसल",
-        "स्टबल मल्च टिलेज"
+        "स्वच्छ जुताई",
+        "गहरी जुताई",
+        "पडलिंग जुताई",
+        "ठूँठ मल्च जुताई"
       ],
       "a": 3,
-      "ee": "Verified concept: Stubble mulch tillage — Stubble mulch tillage undercuts weed roots with sweep/blade implements while keeping crop residues upright on the surface to reduce wind velocity and evaporation.",
-      "eh": "सत्यापित तथ्य: स्टबल मल्च टिलेज — स्टबल मल्च टिलेज में स्वीप ब्लेड से खरपतवार काटकर फसल अवशेष सतह पर छोड़े जाते हैं जिससे वायु अपरदन व वाष्पीकरण घटता है।"
+      "ee": "Stubble mulch tillage undercuts weeds beneath the surface with sweep/blade implements while retaining upright residues to lower wind velocity and evaporation.",
+      "eh": "ठूँठ मल्च जुताई में स्वीप/ब्लेड यंत्रों से खरपतवार की जड़ें काटी जाती हैं तथा फसल अवशेष सतह पर खड़े रखे जाते हैं जिससे हवा की गति और वाष्पीकरण घटते हैं।"
     },
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Myrosinase hydrolyzes sinigrin (a glucosinolate) into allyl isothiocyanate giving pungency; erucic acid is a long-chain fatty acid affecting oil quality.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"माइरोसिनेज़ एंजाइम सिनिग्रिन को एलाइल आइसोथियोसाइनेट में बदलता है जिससे सरसों तेल में तीखापन आता है; इरूसिक अम्ल एक वसा अम्ल है।\"?",
+      "qe": "Which pungent compound is formed in Brassica seeds when the enzyme myrosinase hydrolyzes the glucosinolate sinigrin?",
+      "qh": "ब्रासिका (सरसों) के बीजों में मायरोसिनेज एंजाइम द्वारा ग्लूकोसिनोलेट सिनिग्रिन के जल-अपघटन से कौन-सा तीखा यौगिक बनता है?",
       "oe": [
+        "Erucic acid",
         "Allyl isothiocyanate",
-        "To destroy heat-resistant Clostridium botulinum spores",
-        "No downward translocation to underground tubers",
-        "Transfer RNA (tRNA)"
+        "Gossypol",
+        "Ricin"
       ],
       "oh": [
-        "एलाइल आइसोथियोसाइनेट",
-        "ऊष्मा-रोधी क्लॉस्ट्रीडियम बोटुलिनम बीजाणु नष्ट करने",
-        "भूमिगत कंदों तक नीचे संचरण नहीं होता",
-        "ट्रांसफर RNA (tRNA)"
+        "इरुसिक अम्ल",
+        "एलाइल आइसोथायोसाइनेट",
+        "गॉसिपॉल",
+        "राइसिन"
       ],
-      "a": 0,
-      "ee": "Verified concept: Allyl isothiocyanate — Myrosinase hydrolyzes sinigrin (a glucosinolate) into allyl isothiocyanate giving pungency; erucic acid is a long-chain fatty acid affecting oil quality.",
-      "eh": "सत्यापित तथ्य: एलाइल आइसोथियोसाइनेट — माइरोसिनेज़ एंजाइम सिनिग्रिन को एलाइल आइसोथियोसाइनेट में बदलता है जिससे सरसों तेल में तीखापन आता है; इरूसिक अम्ल एक वसा अम्ल है।"
+      "a": 1,
+      "ee": "Myrosinase hydrolyzes sinigrin into allyl isothiocyanate, imparting characteristic pungency to mustard; erucic acid is a long-chain fatty acid affecting oil quality.",
+      "eh": "मायरोसिनेज सिनिग्रिन को एलाइल आइसोथायोसाइनेट में तोड़ता है, जो सरसों को तीखापन देता है; इरुसिक अम्ल एक लंबी-श्रृंखला वसा अम्ल है।"
     },
     {
       "s": "A",
@@ -1396,23 +1396,23 @@
     {
       "s": "A",
       "source_type": "Combined_N43_N44",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"The SMP (Shoemaker-McLean-Pratt) single-buffer method measures both active and reserve acidity to determine exact Lime Requirement of acid soils.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"शूमेकर-मैकलीन-प्रैट (SMP) बफर विधि अम्लीय मृदा की सक्रिय व संचित अम्लता मापकर सटीक चूना आवश्यकता बताती है।\"?",
+      "qe": "Which single-buffer laboratory method is widely used to estimate the lime requirement of acid soils?",
+      "qh": "अम्लीय मृदाओं की चूना आवश्यकता (Lime Requirement) के निर्धारण हेतु किस एकल-बफर प्रयोगशाला विधि का उपयोग किया जाता है?",
       "oe": [
+        "Walkley-Black method",
+        "Olsen's extraction method",
         "Shoemaker-McLean-Pratt method",
-        "SCB – DCCB – PACS",
-        "Breaking soil capillary continuity to surface",
-        "Triphenyl formazan"
+        "Kjeldahl digestion method"
       ],
       "oh": [
+        "वॉक्ली-ब्लैक विधि",
+        "ओल्सन निष्कर्षण विधि",
         "शूमेकर-मैकलीन-प्रैट विधि",
-        "SCB – DCCB – PACS",
-        "सतह तक केशिका निरंतरता तोड़कर",
-        "ट्राइफेनिल फॉर्मेज़ैन"
+        "जेल्डाल पाचन विधि"
       ],
-      "a": 0,
-      "ee": "Verified concept: Shoemaker-McLean-Pratt method — The SMP (Shoemaker-McLean-Pratt) single-buffer method measures both active and reserve acidity to determine exact Lime Requirement of acid soils.",
-      "eh": "सत्यापित तथ्य: शूमेकर-मैकलीन-प्रैट विधि — शूमेकर-मैकलीन-प्रैट (SMP) बफर विधि अम्लीय मृदा की सक्रिय व संचित अम्लता मापकर सटीक चूना आवश्यकता बताती है।"
+      "a": 2,
+      "ee": "The Shoemaker-McLean-Pratt (SMP) single-buffer method measures both active and reserve acidity to determine the accurate lime requirement of acid soils.",
+      "eh": "शूमेकर-मैकलीन-प्रैट (SMP) एकल-बफर विधि अम्लीय मृदा की सक्रिय और संचित दोनों अम्लताओं को मापकर सटीक चूना आवश्यकता बताती है।"
     },
     {
       "s": "A",
@@ -1438,23 +1438,23 @@
     {
       "s": "A",
       "source_type": "Combined_N57_N58",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"USSL salinity classes: C1 (<0.25), C2 (0.25–0.75), C3 (0.75–2.25 dS/m — High salinity), and C4 (>2.25 dS/m — Very high salinity).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"USSL वर्गीकरण: C1 (<0.25), C2 (0.25–0.75), C3 (0.75–2.25 dS/m — उच्च लवणता) और C4 (>2.25 dS/m)।\"?",
+      "qe": "According to the USSL classification of irrigation water, which salinity class corresponds to an electrical conductivity of 0.75–2.25 dS/m?",
+      "qh": "सिंचाई जल के USSL वर्गीकरण के अनुसार 0.75–2.25 dS/m विद्युत चालकता किस लवणता वर्ग से संबंधित है?",
       "oe": [
-        "Zygotene substage",
-        "Induce bushy lateral branches and more flowers",
-        "Green tea skips fermentation",
-        "C3 (High salinity)"
+        "C3 (High salinity)",
+        "C2 (Medium salinity)",
+        "C1 (Low salinity)",
+        "C4 (Very high salinity)"
       ],
       "oh": [
-        "ज़ाइगोटीन उप-अवस्था",
-        "अधिक पार्श्व शाखाएँ और अधिक फूल पाने हेतु",
-        "ग्रीन टी में किण्वन नहीं होता",
-        "C3 (उच्च लवणता)"
+        "C3 (उच्च लवणता)",
+        "C2 (मध्यम लवणता)",
+        "C1 (निम्न लवणता)",
+        "C4 (अति उच्च लवणता)"
       ],
-      "a": 3,
-      "ee": "Verified concept: C3 (High salinity) — USSL salinity classes: C1 (<0.25), C2 (0.25–0.75), C3 (0.75–2.25 dS/m — High salinity), and C4 (>2.25 dS/m — Very high salinity).",
-      "eh": "सत्यापित तथ्य: C3 (उच्च लवणता) — USSL वर्गीकरण: C1 (<0.25), C2 (0.25–0.75), C3 (0.75–2.25 dS/m — उच्च लवणता) और C4 (>2.25 dS/m)।"
+      "a": 0,
+      "ee": "USSL salinity classes are C1 (<0.25 dS/m), C2 (0.25–0.75 dS/m), C3 (0.75–2.25 dS/m, High salinity), and C4 (>2.25 dS/m, Very high salinity).",
+      "eh": "USSL लवणता वर्ग: C1 (<0.25 dS/m), C2 (0.25–0.75 dS/m), C3 (0.75–2.25 dS/m, उच्च लवणता) और C4 (>2.25 dS/m, अति उच्च लवणता) हैं।"
     },
     {
       "s": "A",
@@ -1522,23 +1522,23 @@
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Subbiah & Asija (1956) uses alkaline 0.32% KMnO4 + 2.5% NaOH to oxidize easily mineralizable organic N to NH3; Kjeldahl measures total N.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सुब्बैया और असीजा विधि में क्षारीय 0.32% KMnO4 और 2.5% NaOH द्वारा आसानी से खनिजीकृत होने वाली उपलब्ध नाइट्रोजन मापी जाती है।\"?",
+      "qe": "Which oxidizing reagent is used in the Subbiah & Asija (1956) method for available soil nitrogen?",
+      "qh": "मृदा में उपलब्ध नाइट्रोजन के लिए सुब्बैया और असीजा (1956) विधि में किस ऑक्सीकारक अभिकर्मक का प्रयोग होता है?",
       "oe": [
-        "Sulphur (S)",
-        "Molybdenum",
-        "Lowering pH below 4.0 to inhibit spoilage microbes",
-        "Alkaline 0.32% KMnO4"
+        "Neutral 1 N ammonium acetate",
+        "Acidic 1 N potassium dichromate",
+        "Aqueous 0.5 M sodium bicarbonate",
+        "Alkaline 0.32% potassium permanganate"
       ],
       "oh": [
-        "गंधक (S)",
-        "मॉलिब्डेनम",
-        "pH 4.0 से नीचे घटाकर खराब करने वाले रोगाणु रोकना",
-        "क्षारीय 0.32% KMnO4"
+        "उदासीन 1 N अमोनियम एसीटेट",
+        "अम्लीय 1 N पोटेशियम डाइक्रोमेट",
+        "जलीय 0.5 M सोडियम बाइकार्बोनेट",
+        "क्षारीय 0.32% पोटेशियम परमैंगनेट"
       ],
       "a": 3,
-      "ee": "Verified concept: Alkaline 0.32% KMnO4 — Subbiah & Asija (1956) uses alkaline 0.32% KMnO4 + 2.5% NaOH to oxidize easily mineralizable organic N to NH3; Kjeldahl measures total N.",
-      "eh": "सत्यापित तथ्य: क्षारीय 0.32% KMnO4 — सुब्बैया और असीजा विधि में क्षारीय 0.32% KMnO4 और 2.5% NaOH द्वारा आसानी से खनिजीकृत होने वाली उपलब्ध नाइट्रोजन मापी जाती है।"
+      "ee": "The Subbiah & Asija (1956) method uses alkaline 0.32% KMnO4 with 2.5% NaOH to oxidize easily mineralizable organic nitrogen to ammonia for estimation.",
+      "eh": "सुब्बैया और असीजा (1956) विधि में सुगमता से खनिजीकृत होने वाले कार्बनिक नाइट्रोजन को अमोनिया में ऑक्सीकृत करने के लिए क्षारीय 0.32% KMnO4 व 2.5% NaOH प्रयुक्त होता है।"
     },
     {
       "s": "A",
@@ -1564,23 +1564,23 @@
     {
       "s": "A",
       "source_type": "Combined_N11_N12",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Cytokinins mobilize nutrients to treated tissues and suppress protease/RNase activity, delaying leaf yellowing and senescence (Richmond-Lang effect).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"साइटोकाइनिन पत्तियों में क्लोरोफिल और प्रोटीन के क्षरण को रोककर जीर्णता (Senescence) में देरी करता है, जिसे रिचमंड-लैंग प्रभाव कहते हैं।\"?",
+      "qe": "Which physiological process is famously referred to as the 'Richmond-Lang effect' induced by cytokinins?",
+      "qh": "साइटोकाइनिन द्वारा प्रेरित किस कार्यिकीय प्रक्रिया को 'रिचमंड-लैंग प्रभाव' (Richmond-Lang effect) कहा जाता है?",
       "oe": [
-        "Stored lipids into sucrose/sugars",
-        "Midgut (Mesenteron)",
-        "Organic acids",
-        "Delay of chlorophyll degradation and senescence"
+        "Induction of seed dormancy",
+        "Promotion of stomatal closure",
+        "Delay of chlorophyll degradation and senescence",
+        "Stimulation of rapid stem bolting"
       ],
       "oh": [
-        "संचित वसा का सुक्रोज/शर्करा में",
-        "मध्यांत्र (मेसेंटेरॉन)",
-        "कार्बनिक अम्ल",
-        "क्लोरोफिल क्षरण और जीर्णता में देरी"
+        "बीज सुषुप्तावस्था का प्रेरण",
+        "रंध्रों के बंद होने को बढ़ावा देना",
+        "क्लोरोफिल क्षरण और जीर्णता में देरी",
+        "तने की तीव्र बोल्टिंग का उत्तेजन"
       ],
-      "a": 3,
-      "ee": "Verified concept: Delay of chlorophyll degradation and senescence — Cytokinins mobilize nutrients to treated tissues and suppress protease/RNase activity, delaying leaf yellowing and senescence (Richmond-Lang effect).",
-      "eh": "सत्यापित तथ्य: क्लोरोफिल क्षरण और जीर्णता में देरी — साइटोकाइनिन पत्तियों में क्लोरोफिल और प्रोटीन के क्षरण को रोककर जीर्णता (Senescence) में देरी करता है, जिसे रिचमंड-लैंग प्रभाव कहते हैं।"
+      "a": 2,
+      "ee": "Cytokinins mobilize nutrients to treated leaves and suppress protease/RNase activity, delaying chlorophyll breakdown and senescence (Richmond-Lang effect).",
+      "eh": "साइटोकाइनिन पोषक तत्वों को पत्ती की ओर आकर्षित कर प्रोटीएज/आरएनएज सक्रियता घटाते हैं, जिससे क्लोरोफिल क्षरण और जीर्णता में देरी होती है।"
     },
     {
       "s": "A",
@@ -1648,23 +1648,23 @@
     {
       "s": "A",
       "source_type": "Combined_N57_N58",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Corchorus capsularis = White jute (bitter leaves, tolerates waterlogging); Corchorus olitorius = Tossa jute (sweet leaves, finer stronger fibre, upland).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"Corchorus capsularis सफेद जूट है (जलभराव सहिष्णु) और C. olitorius टोसा जूट है (उच्च गुणवत्ता वाला रेशा)।\"?",
+      "qe": "Which pair of Corchorus species represents cultivated White jute and Tossa jute, respectively?",
+      "qh": "निम्नलिखित में से कॉर्कोरस (Corchorus) प्रजातियों का कौन-सा युग्म क्रमशः सफेद जूट और टोसा जूट का प्रतिनिधित्व करता है?",
       "oe": [
-        "C. capsularis and C. olitorius",
-        "Osmotic adjustment and vacuolar sequestration",
-        "R.A. Fisher",
-        "Madhya Pradesh"
+        "C. aestuans and C. tridens",
+        "C. fascicularis and C. olitorius",
+        "C. olitorius and C. capsularis",
+        "C. capsularis and C. olitorius"
       ],
       "oh": [
-        "C. कैप्सुलरिस व C. ओलिटोरियस",
-        "परासरणी समायोजन व रिक्तिका पृथक्करण",
-        "आर.ए. फिशर",
-        "मध्य प्रदेश"
+        "C. aestuans और C. tridens",
+        "C. fascicularis और C. olitorius",
+        "C. olitorius और C. capsularis",
+        "C. capsularis और C. olitorius"
       ],
-      "a": 0,
-      "ee": "Verified concept: C. capsularis and C. olitorius — Corchorus capsularis = White jute (bitter leaves, tolerates waterlogging); Corchorus olitorius = Tossa jute (sweet leaves, finer stronger fibre, upland).",
-      "eh": "सत्यापित तथ्य: C. कैप्सुलरिस व C. ओलिटोरियस — Corchorus capsularis सफेद जूट है (जलभराव सहिष्णु) और C. olitorius टोसा जूट है (उच्च गुणवत्ता वाला रेशा)।"
+      "a": 3,
+      "ee": "Corchorus capsularis is White jute (bitter leaves, waterlogging tolerant), whereas C. olitorius is Tossa jute (sweet leaves, finer and stronger fibre).",
+      "eh": "Corchorus capsularis सफेद जूट (कड़वी पत्तियाँ, जलभराव सहिष्णु) है और C. olitorius टोसा जूट (मीठी पत्तियाँ, बारीक व मजबूत रेशा) है।"
     },
     {
       "s": "A",
@@ -1711,23 +1711,23 @@
     {
       "s": "A",
       "source_type": "Combined_N51_N52",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Dust mulching disrupts continuous capillary pores connecting moist subsoil to the dry evaporating surface and closes shrinkage cracks in Vertisols.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"डस्ट मल्चिंग अधोमृदा से सतह तक आने वाली केशिका नलियों को तोड़कर वाष्पीकरण रोकती है और काली मिट्टी की दरारें भरती है।\"?",
+      "qe": "By what primary physical mechanism does dust mulching conserve soil moisture in Vertisols?",
+      "qh": "काली मृदा (वर्टिसोल्स) में डस्ट मल्चिंग किस मुख्य भौतिक क्रिया द्वारा मृदा नमी का संरक्षण करती है?",
       "oe": [
-        "Laterite soil",
-        "Apple, peach, and cherry",
-        "Only ATP (no NADPH or O2)",
-        "Breaking soil capillary continuity to surface"
+        "Raising surface soil water potential",
+        "Breaking soil capillary continuity to surface",
+        "Forming a waterproof waxy crust",
+        "Increasing soil bulk density deeply"
       ],
       "oh": [
-        "लैटेराइट मृदा",
-        "सेब, आड़ू और चेरी",
-        "केवल ATP (कोई NADPH/O2 नहीं)",
-        "सतह तक जाने वाली मृदा केशिका निरंतरता तोड़कर"
+        "सतही मृदा जल विभव को बढ़ाकर",
+        "सतह तक जाने वाली केशिका निरंतरता तोड़कर",
+        "जलरोधी मोमी परत का निर्माण करके",
+        "गहराई में मृदा स्थूल घनत्व बढ़ाकर"
       ],
-      "a": 3,
-      "ee": "Verified concept: Breaking soil capillary continuity to surface — Dust mulching disrupts continuous capillary pores connecting moist subsoil to the dry evaporating surface and closes shrinkage cracks in Vertisols.",
-      "eh": "सत्यापित तथ्य: सतह तक जाने वाली मृदा केशिका निरंतरता तोड़कर — डस्ट मल्चिंग अधोमृदा से सतह तक आने वाली केशिका नलियों को तोड़कर वाष्पीकरण रोकती है और काली मिट्टी की दरारें भरती है।"
+      "a": 1,
+      "ee": "Dust mulching disrupts continuous capillary pores linking moist subsoil to the dry evaporating surface and helps fill shrinkage cracks in Vertisols.",
+      "eh": "डस्ट मल्चिंग अधोमृदा से वाष्पीकरण सतह तक जाने वाली केशिका नलियों को तोड़ती है और काली मिट्टी की संकुचन दरारों को भरने में मदद करती है।"
     },
     {
       "s": "A",
@@ -1753,23 +1753,23 @@
     {
       "s": "A",
       "source_type": "Combined_N57_N58",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Tympanal organs occur on fore-tibiae in crickets/katydids and on the 1st abdominal segment in short-horned locusts; Johnston's organ sits in the antennal p\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"झींगुरों की अग्र-टिबिया व टिड्डियों के प्रथम उदर खंड पर टिम्पैनल श्रवण अंग होते हैं; जॉनस्टन अंग श्रृंगिका के पेडिसेल में होता है।\"?",
+      "qe": "Which auditory structures are located on the fore-tibiae of crickets and the first abdominal segment of short-horned locusts?",
+      "qh": "झींगुरों की अग्र-टिबिया और टिड्डियों के प्रथम उदर खंड पर स्थित श्रवण अंग क्या कहलाते हैं?",
       "oe": [
-        "Apis dorsata",
-        "Madhya Pradesh",
+        "Johnston's organs",
         "Tympanal organs",
-        "Synaptonemal complex"
+        "Campaniform sensilla",
+        "Chordotonal pegs"
       ],
       "oh": [
-        "एपिस डोरसाटा",
-        "मध्य प्रदेश",
-        "टिम्पैनल अंग (Tympanal)",
-        "सिनैप्टोनीमल कॉम्प्लेक्स"
+        "जॉनस्टन अंग",
+        "टिम्पैनल अंग",
+        "कैम्पैनीफॉर्म सेंसिला",
+        "कॉर्डोटोनल पेग"
       ],
-      "a": 2,
-      "ee": "Verified concept: Tympanal organs — Tympanal organs occur on fore-tibiae in crickets/katydids and on the 1st abdominal segment in short-horned locusts; Johnston's organ sits in the antennal pedicel.",
-      "eh": "सत्यापित तथ्य: टिम्पैनल अंग (Tympanal) — झींगुरों की अग्र-टिबिया व टिड्डियों के प्रथम उदर खंड पर टिम्पैनल श्रवण अंग होते हैं; जॉनस्टन अंग श्रृंगिका के पेडिसेल में होता है।"
+      "a": 1,
+      "ee": "Tympanal organs function as insect ears on the fore-tibiae in crickets/katydids and on the first abdominal segment in locusts; Johnston's organ sits in the antennal pedicel.",
+      "eh": "टिम्पैनल अंग कीटों के श्रवण अंग हैं जो झींगुरों में अग्र-टिबिया और टिड्डियों में प्रथम उदर खंड पर पाए जाते हैं; जॉनस्टन अंग श्रृंगिका के पेडिसल में होता है।"
     },
     {
       "s": "A",
@@ -1858,23 +1858,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Disease Triangle = Susceptible Host + Virulent Pathogen + Favourable Environment (adding Time makes the Disease Pyramid / Tetrahedron).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"रोग त्रिभुज के तीन अनिवार्य घटक हैं: संवेदनशील परपोषी + उग्र रोगजनक + अनुकूल वातावरण (समय जोड़ने पर रोग पिरामिड बनता है)।\"?",
+      "qe": "Which three interacting components make up the classical plant disease triangle?",
+      "qh": "पारंपरिक पादप रोग त्रिभुज (Disease Triangle) किन तीन परस्पर क्रियाशील घटकों से बनता है?",
       "oe": [
-        "Low phloem mobility inside plant",
-        "Susceptible host, Virulent pathogen, Environment",
-        "Osmotic adjustment and vacuolar sequestration",
-        "Metsulfuron-methyl"
+        "Pathogen, fungicide, cropping intensity",
+        "Resistant host, vector, soil fertility",
+        "Susceptible host, virulent pathogen, environment",
+        "Soil pH, irrigation water, seed rate"
       ],
       "oh": [
-        "पौधे के फ्लोएम में अत्यंत कम गतिशीलता",
-        "संवेदनशील परपोषी, उग्र रोगजनक, अनुकूल वातावरण",
-        "परासरणी समायोजन व रिक्तिका पृथक्करण",
-        "मेटसल्फ्यूरॉन-मिथाइल"
+        "रोगजनक, कवकनाशी, फसल सघनता",
+        "प्रतिरोधी परपोषी, वाहक, मृदा उर्वरता",
+        "सुग्राही परपोषी, उग्र रोगजनक, अनुकूल पर्यावरण",
+        "मृदा pH, सिंचाई जल, बीज दर"
       ],
-      "a": 1,
-      "ee": "Verified concept: Susceptible host, Virulent pathogen, Environment — Disease Triangle = Susceptible Host + Virulent Pathogen + Favourable Environment (adding Time makes the Disease Pyramid / Tetrahedron).",
-      "eh": "सत्यापित तथ्य: संवेदनशील परपोषी, उग्र रोगजनक, अनुकूल वातावरण — रोग त्रिभुज के तीन अनिवार्य घटक हैं: संवेदनशील परपोषी + उग्र रोगजनक + अनुकूल वातावरण (समय जोड़ने पर रोग पिरामिड बनता है)।"
+      "a": 2,
+      "ee": "The classical disease triangle requires a susceptible host, a virulent pathogen, and a favorable environment; adding time creates the disease tetrahedron.",
+      "eh": "पारंपरिक रोग त्रिभुज के लिए सुग्राही परपोषी, उग्र रोगजनक और अनुकूल पर्यावरण आवश्यक हैं; समय जोड़ने से रोग चतुष्फलक बनता है।"
     },
     {
       "s": "A",
@@ -1963,44 +1963,44 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Pinching breaks apical dominance in marigold, carnation, and chrysanthemum, producing compact bushy plants with significantly higher total flower yield per\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पिंचिंग शीर्ष प्रभाविता तोड़कर गेंदा, गुलदाउदी व कार्नेशन में अधिक पार्श्व शाखाएँ और प्रति पौधा अधिकतम फूल संख्या प्रदान करती है।\"?",
+      "qe": "Why is pinching routinely practiced in marigold, carnation, and chrysanthemum cultivation?",
+      "qh": "गेंदा, कार्नेशन और गुलदाउदी की खेती में पिंचिंग (शीर्ष कर्तन) नियमित रूप से क्यों की जाती है?",
       "oe": [
-        "Temporary microbial immobilization",
-        "Reference evapotranspiration",
-        "Induce bushy lateral branches and more flowers",
-        "Hydrolases"
+        "To suppress all lateral bud growth",
+        "To delay chlorophyll breakdown in petals",
+        "To prevent root lodging after rainfall",
+        "To promote bushy branches and more flowers"
       ],
       "oh": [
-        "अस्थायी सूक्ष्मजीवी स्थिरीकरण",
-        "संदर्भ वाष्पन-वाष्पोत्सर्जन",
-        "अधिक पार्श्व शाखाएँ और अधिक फूल पाने हेतु",
-        "हाइड्रोलेज़ेज़"
+        "सभी पार्श्व कलियों की वृद्धि रोकने हेतु",
+        "पंखुड़ियों में क्लोरोफिल क्षरण रोकने हेतु",
+        "वर्षा के बाद जड़ गिरने से बचाने हेतु",
+        "झाड़ीदार शाखाएँ व अधिक फूल प्राप्त करने हेतु"
       ],
-      "a": 2,
-      "ee": "Verified concept: Induce bushy lateral branches and more flowers — Pinching breaks apical dominance in marigold, carnation, and chrysanthemum, producing compact bushy plants with significantly higher total flower yield per plant.",
-      "eh": "सत्यापित तथ्य: अधिक पार्श्व शाखाएँ और अधिक फूल पाने हेतु — पिंचिंग शीर्ष प्रभाविता तोड़कर गेंदा, गुलदाउदी व कार्नेशन में अधिक पार्श्व शाखाएँ और प्रति पौधा अधिकतम फूल संख्या प्रदान करती है।"
+      "a": 3,
+      "ee": "Pinching breaks apical dominance, encouraging compact bushy lateral branches and significantly increasing total flower yield per plant.",
+      "eh": "पिंचिंग शीर्ष प्रमुखता (एपिकल डॉमिनेंस) तोड़ती है, जिससे सघन झाड़ीदार पार्श्व शाखाएँ निकलती हैं और प्रति पौधा कुल फूलों की उपज काफी बढ़ जाती है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N11_N12",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Ridge lines join points on isoquants where MPP of one input is zero (MRTS = 0 or ∞), enclosing the rational economic region of input substitution; Expansio\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"रिज लाइन्स उन बिंदुओं को जोड़ती हैं जहाँ एक आदान का MPP शून्य (MRTS = 0 या ∞) होता है और आर्थिक क्षेत्र की सीमा बनाती हैं।\"?",
+      "qe": "In production economics, which loci connect points on isoquants where the marginal physical product of an input becomes zero, bounding the rational region of production?",
+      "qh": "उत्पादन अर्थशास्त्र में सम-उत्पाद वक्रों पर उन बिंदुओं को जोड़ने वाली रेखाएँ क्या कहलाती हैं जहाँ किसी आगत का सीमांत उत्पादन शून्य होता है?",
       "oe": [
-        "Gamma-sterilized male insects",
-        "Rhizobium trifolii",
-        "Ridge lines",
-        "72°C for 15 seconds"
+        "Isocost lines",
+        "Expansion paths",
+        "Indifference curves",
+        "Ridge lines"
       ],
       "oh": [
-        "गामा-किरण बंध्य नर कीट",
-        "राइज़ोबियम ट्राइफोली",
-        "रिज लाइन्स",
-        "72°C पर 15 सेकंड"
+        "सम-लागत रेखाएँ",
+        "विस्तार पथ",
+        "तटस्थता वक्र",
+        "रिज रेखाएँ"
       ],
-      "a": 2,
-      "ee": "Verified concept: Ridge lines — Ridge lines join points on isoquants where MPP of one input is zero (MRTS = 0 or ∞), enclosing the rational economic region of input substitution; Expansion path connects least-cost points.",
-      "eh": "सत्यापित तथ्य: रिज लाइन्स — रिज लाइन्स उन बिंदुओं को जोड़ती हैं जहाँ एक आदान का MPP शून्य (MRTS = 0 या ∞) होता है और आर्थिक क्षेत्र की सीमा बनाती हैं।"
+      "a": 3,
+      "ee": "Ridge lines connect points on isoquants where MPP of one input is zero (MRTS = 0 or ∞), enclosing the rational economic region of input substitution.",
+      "eh": "रिज रेखाएँ सम-उत्पाद वक्रों पर शून्य सीमांत उत्पादन (MRTS = 0 या ∞) वाले बिंदुओं को जोड़कर उत्पादन के विवेकपूर्ण आर्थिक क्षेत्र को सीमांकित करती हैं।"
     },
     {
       "s": "A",
@@ -2026,23 +2026,23 @@
     {
       "s": "A",
       "source_type": "Combined_N17_N18",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Epicotyl (stone) grafting allows rapid, inexpensive mass multiplication of mango (Alphonso, Kesar) during the humid monsoon season in Konkan, Maharashtra.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एपिकोटाइल (स्टोन) ग्राफ्टिंग कोंकण (महाराष्ट्र) में वर्षा ऋतु के दौरान आम (अल्फांसो, केसर) के तीव्र व सस्ते प्रवर्धन हेतु प्रयुक्त होती है।\"?",
+      "qe": "In Konkan (Maharashtra), epicotyl (stone) grafting is commercially used to multiply:",
+      "qh": "कोंकण (महाराष्ट्र) में एपिकोटाइल (स्टोन) ग्राफ्टिंग का व्यावसायिक उपयोग किसके प्रवर्धन हेतु होता है?",
       "oe": [
-        "Certification is voluntary; labelling is compulsory",
+        "Guava",
+        "Sapota",
         "Mango",
-        "FR13A landrace",
-        "Chemiosmotic hypothesis"
+        "Cashewnut"
       ],
       "oh": [
-        "प्रमाणीकरण स्वैच्छिक है; लेबलिंग अनिवार्य है",
+        "अमरूद",
+        "चीकू (सपोटा)",
         "आम",
-        "FR13A किस्म",
-        "रसायन-परासरणी परिकल्पना"
+        "काजू"
       ],
-      "a": 1,
-      "ee": "Verified concept: Mango — Epicotyl (stone) grafting allows rapid, inexpensive mass multiplication of mango (Alphonso, Kesar) during the humid monsoon season in Konkan, Maharashtra.",
-      "eh": "सत्यापित तथ्य: आम — एपिकोटाइल (स्टोन) ग्राफ्टिंग कोंकण (महाराष्ट्र) में वर्षा ऋतु के दौरान आम (अल्फांसो, केसर) के तीव्र व सस्ते प्रवर्धन हेतु प्रयुक्त होती है।"
+      "a": 2,
+      "ee": "Epicotyl (stone) grafting enables rapid, low-cost mass multiplication of mango (Alphonso, Kesar) during the humid monsoon season in the Konkan region of Maharashtra.",
+      "eh": "एपिकोटाइल (स्टोन) ग्राफ्टिंग से महाराष्ट्र के कोंकण क्षेत्र में आर्द्र मानसून के दौरान आम (अल्फांसो, केसर) का तीव्र और सस्ता व्यावसायिक प्रवर्धन किया जाता है।"
     },
     {
       "s": "A",
@@ -2068,23 +2068,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"CICR is at Nagpur; SBI (Sugarcane Breeding) is at Coimbatore; IISR (Sugarcane Research) is at Lucknow; CRIJAF (Jute) is at Barrackpore.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"CICR नागपुर में, SBI कोयंबटूर में, IISR लखनऊ में और CRIJAF (जूट) बैरकपुर में स्थित है।\"?",
+      "qe": "Where is the headquarters of the ICAR-Central Institute for Cotton Research (CICR) located?",
+      "qh": "ICAR-केंद्रीय कपास अनुसंधान संस्थान (CICR) का मुख्यालय कहाँ स्थित है?",
       "oe": [
+        "Coimbatore, Tamil Nadu",
         "Nagpur, Maharashtra",
-        "Reference evapotranspiration",
-        "Hydrolases",
-        "Pachytene stage"
+        "Lucknow, Uttar Pradesh",
+        "Barrackpore, West Bengal"
       ],
       "oh": [
+        "कोयंबटूर, तमिलनाडु",
         "नागपुर, महाराष्ट्र",
-        "संदर्भ वाष्पन-वाष्पोत्सर्जन",
-        "हाइड्रोलेज़ेज़",
-        "पैकीटीन अवस्था"
+        "लखनऊ, उत्तर प्रदेश",
+        "बैरकपुर, पश्चिम बंगाल"
       ],
-      "a": 0,
-      "ee": "Verified concept: Nagpur, Maharashtra — CICR is at Nagpur; SBI (Sugarcane Breeding) is at Coimbatore; IISR (Sugarcane Research) is at Lucknow; CRIJAF (Jute) is at Barrackpore.",
-      "eh": "सत्यापित तथ्य: नागपुर, महाराष्ट्र — CICR नागपुर में, SBI कोयंबटूर में, IISR लखनऊ में और CRIJAF (जूट) बैरकपुर में स्थित है।"
+      "a": 1,
+      "ee": "ICAR-CICR is located at Nagpur, Maharashtra. SBI (Sugarcane Breeding) is at Coimbatore, IISR (Sugarcane Research) at Lucknow, and CRIJAF (Jute) at Barrackpore.",
+      "eh": "ICAR-CICR नागपुर (महाराष्ट्र) में स्थित है। SBI कोयंबटूर में, IISR लखनऊ में और CRIJAF (जूट) बैरकपुर में स्थित है।"
     },
     {
       "s": "A",

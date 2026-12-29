@@ -10,23 +10,23 @@
     {
       "s": "A",
       "source_type": "Combined_N35_N36",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Market-period supply of perishable farm goods is fixed for the day regardless of price changes, yielding a vertical supply curve with Elasticity of Supply \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"शीघ्र नष्ट होने वाली कृषि वस्तुओं की अल्पकालिक दैनिक पूर्ति स्थिर होती है, जिससे पूर्ति वक्र ऊर्ध्वाधर (Es = 0, पूर्णतः बेलोचदार) होता है।\"?",
+      "qe": "What is the price elasticity of supply (Es) for perishable farm produce in the very short market period?",
+      "qh": "अति-अल्पकालीन बाजार अवधि (market period) में शीघ्र खराब होने वाली कृषि उपज की पूर्ति की कीमत लोच (Es) क्या होती है?",
       "oe": [
-        "Perfectly inelastic supply",
-        "Campbell–Stokes recorder",
-        "Striga asiatica",
-        "Pretilachlor"
+        "Infinite (Es = ∞)",
+        "Unitary elastic (Es = 1)",
+        "Perfectly inelastic (Es = 0)",
+        "Relatively elastic (Es > 1)"
       ],
       "oh": [
-        "पूर्णतः बेलोचदार पूर्ति",
-        "कैंपबेल–स्टोक्स रिकॉर्डर",
-        "स्ट्राइगा एशियाटिका",
-        "प्रीटिलाक्लोर"
+        "अनंत लोचदार (Es = ∞)",
+        "इकाई लोचदार (Es = 1)",
+        "पूर्णतः बेलोचदार (Es = 0)",
+        "सापेक्षतः लोचदार (Es > 1)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Perfectly inelastic supply — Market-period supply of perishable farm goods is fixed for the day regardless of price changes, yielding a vertical supply curve with Elasticity of Supply Es = 0 (perfectly inelastic).",
-      "eh": "सत्यापित तथ्य: पूर्णतः बेलोचदार पूर्ति — शीघ्र नष्ट होने वाली कृषि वस्तुओं की अल्पकालिक दैनिक पूर्ति स्थिर होती है, जिससे पूर्ति वक्र ऊर्ध्वाधर (Es = 0, पूर्णतः बेलोचदार) होता है।"
+      "a": 2,
+      "ee": "In the market period, the supply of perishable goods is fixed for the day regardless of price changes, producing a vertical supply curve with Es = 0.",
+      "eh": "बाजार अवधि में शीघ्र नष्ट होने वाले कृषि उत्पादों की आपूर्ति कीमत बदलने पर भी स्थिर रहती है, जिससे पूर्ति वक्र ऊर्ध्वाधर और लोच Es = 0 (पूर्णतः बेलोचदार) होती है।"
     },
     {
       "s": "A",
@@ -115,23 +115,23 @@
     {
       "s": "A",
       "source_type": "Combined_N35_N36",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Onion pungency is due to allyl propyl disulphide (and syn-propanethial-S-oxide tear factor); garlic pungency is due to diallyl disulphide / allicin.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"प्याज का तीखापन एलाइल प्रोपाइल डाइसल्फाइड के कारण और लहसुन का तीखापन डाइएलाइल डाइसल्फाइड (एलिसिन) के कारण होता है।\"?",
+      "qe": "Which sulphur compound is primarily responsible for the characteristic pungency of onion (Allium cepa)?",
+      "qh": "प्याज (Allium cepa) के विशिष्ट तीखेपन (pungency) के लिए मुख्य रूप से कौन-सा गंधक यौगिक उत्तरदायी होता है?",
       "oe": [
-        "Allyl propyl disulphide",
-        "ICAR-NBPGR, New Delhi",
-        "Stale seedbed technique",
-        "High fecundity and rapid dispersal"
+        "Diallyl disulphide",
+        "Allyl isothiocyanate",
+        "Capsaicin",
+        "Allyl propyl disulphide"
       ],
       "oh": [
-        "एलाइल प्रोपाइल डाइसल्फाइड",
-        "आईसीएआर-एनबीपीजीआर, नई दिल्ली",
-        "स्टेल सीडबेड तकनीक",
-        "उच्च प्रजनन व तीव्र प्रसार"
+        "डायएलिल डाइसल्फाइड",
+        "एलिल आइसोथायोसाइनेट",
+        "कैप्सेसिन",
+        "एलिल प्रोपिल डाइसल्फाइड"
       ],
-      "a": 0,
-      "ee": "Verified concept: Allyl propyl disulphide — Onion pungency is due to allyl propyl disulphide (and syn-propanethial-S-oxide tear factor); garlic pungency is due to diallyl disulphide / allicin.",
-      "eh": "सत्यापित तथ्य: एलाइल प्रोपाइल डाइसल्फाइड — प्याज का तीखापन एलाइल प्रोपाइल डाइसल्फाइड के कारण और लहसुन का तीखापन डाइएलाइल डाइसल्फाइड (एलिसिन) के कारण होता है।"
+      "a": 3,
+      "ee": "Onion pungency is caused by allyl propyl disulphide (with syn-propanethial-S-oxide as the tear factor), whereas garlic pungency comes from diallyl disulphide/allicin.",
+      "eh": "प्याज का तीखापन एलिल प्रोपिल डाइसल्फाइड के कारण होता है, जबकि लहसुन का तीखापन डायएलिल डाइसल्फाइड/एलिसिन के कारण होता है।"
     },
     {
       "s": "A",
@@ -220,23 +220,23 @@
     {
       "s": "A",
       "source_type": "Combined_N35_N36",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Magnesium (Mg2+) is the central atom of chlorophyll and activates RuBisCO & ATPases; Iron is required for chlorophyll synthesis (not part of the ring); Man\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मैग्नीशियम (Mg2+) क्लोरोफिल वलय का केंद्रीय परमाणु है; लौह संश्लेषण हेतु आवश्यक है और मैंगनीज PS-II में जल का प्रकाश-अपघटन करता है।\"?",
+      "qe": "Which mineral element forms the central atom of the chlorophyll porphyrin ring and activates RuBisCO and ATPases?",
+      "qh": "कौन-सा खनिज तत्व क्लोरोफिल के पोरफाइरिन वलय का केंद्रीय परमाणु होता है तथा RuBisCO व ATPase एंजाइमों को सक्रिय करता है?",
       "oe": [
-        "Sporophytic SI",
         "Magnesium (Mg)",
-        "Liquid limit minus Plastic limit",
-        "Striga asiatica"
+        "Iron (Fe)",
+        "Manganese (Mn)",
+        "Copper (Cu)"
       ],
       "oh": [
-        "बीजाणुद्भिदी SI",
         "मैग्नीशियम (Mg)",
-        "द्रव सीमा घटाव सुघट्यता सीमा",
-        "स्ट्राइगा एशियाटिका"
+        "लोहा (Fe)",
+        "मैंगनीज (Mn)",
+        "ताँबा (Cu)"
       ],
-      "a": 1,
-      "ee": "Verified concept: Magnesium (Mg) — Magnesium (Mg2+) is the central atom of chlorophyll and activates RuBisCO & ATPases; Iron is required for chlorophyll synthesis (not part of the ring); Manganese splits water in PS-II.",
-      "eh": "सत्यापित तथ्य: मैग्नीशियम (Mg) — मैग्नीशियम (Mg2+) क्लोरोफिल वलय का केंद्रीय परमाणु है; लौह संश्लेषण हेतु आवश्यक है और मैंगनीज PS-II में जल का प्रकाश-अपघटन करता है।"
+      "a": 0,
+      "ee": "Magnesium (Mg2+) is the central structural atom of chlorophyll and activates RuBisCO and ATPases; iron aids synthesis without entering the ring, while manganese splits water in PS-II.",
+      "eh": "मैग्नीशियम (Mg2+) क्लोरोफिल का केंद्रीय परमाणु है और RuBisCO व ATPases को सक्रिय करता है; लोहा केवल संश्लेषण में सहायक है और मैंगनीज जल-विखंडन करता है।"
     },
     {
       "s": "A",
@@ -325,44 +325,44 @@
     {
       "s": "A",
       "source_type": "Combined_N35_N36",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"NAR = [(W2 - W1)/(t2 - t1)] x [(ln L2 - ln L1)/(L2 - L1)] measures dry matter gain per unit leaf area; CGR = NAR x LAI measures gain per unit ground area.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"शुद्ध स्वांगीकरण दर (NAR) प्रति इकाई पर्ण क्षेत्र शुष्क पदार्थ संचयन मापती है, जबकि फसल वृद्धि दर (CGR = NAR × LAI) प्रति इकाई भूमि क्षेत्र मापती है।\"?",
+      "qe": "Which growth-analysis index uses [(W2 − W1)/(t2 − t1)] × [(ln L2 − ln L1)/(L2 − L1)] to quantify dry matter gain per unit leaf area?",
+      "qh": "प्रति इकाई पत्ती क्षेत्र शुष्क पदार्थ वृद्धि को मापने हेतु सूत्र [(W2 − W1)/(t2 − t1)] × [(ln L2 − ln L1)/(L2 − L1)] किस वृद्धि सूचकांक का है?",
       "oe": [
+        "Crop Growth Rate (CGR)",
         "Net Assimilation Rate (NAR)",
-        "Intact seed coat and Thiram treatment",
-        "Thermal buoyancy stack effect",
-        "Campbell–Stokes recorder"
+        "Relative Growth Rate (RGR)",
+        "Leaf Area Ratio (LAR)"
       ],
       "oh": [
+        "फसल वृद्धि दर (CGR)",
         "शुद्ध स्वांगीकरण दर (NAR)",
-        "सुरक्षित बीज आवरण व थायरम उपचार",
-        "ऊष्मीय उत्प्लावन स्टैक प्रभाव",
-        "कैंपबेल–स्टोक्स रिकॉर्डर"
+        "सापेक्ष वृद्धि दर (RGR)",
+        "पत्ती क्षेत्र अनुपात (LAR)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Net Assimilation Rate (NAR) — NAR = [(W2 - W1)/(t2 - t1)] x [(ln L2 - ln L1)/(L2 - L1)] measures dry matter gain per unit leaf area; CGR = NAR x LAI measures gain per unit ground area.",
-      "eh": "सत्यापित तथ्य: शुद्ध स्वांगीकरण दर (NAR) — शुद्ध स्वांगीकरण दर (NAR) प्रति इकाई पर्ण क्षेत्र शुष्क पदार्थ संचयन मापती है, जबकि फसल वृद्धि दर (CGR = NAR × LAI) प्रति इकाई भूमि क्षेत्र मापती है।"
+      "a": 1,
+      "ee": "Net Assimilation Rate (NAR) measures dry matter accumulation per unit leaf area per unit time, whereas CGR (= NAR × LAI) measures gain per unit ground area.",
+      "eh": "शुद्ध स्वांगीकरण दर (NAR) प्रति इकाई पत्ती क्षेत्र व समय में शुष्क पदार्थ वृद्धि को मापती है, जबकि CGR (= NAR × LAI) प्रति इकाई भूमि क्षेत्र वृद्धि दर्शाती है।"
     },
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Strobilurins (from Strobilurus tenacellus) block mitochondrial electron transport at the Qo site of Complex III, arresting fungal ATP generation.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्ट्रोबिल्यूरिन (Strobilurus tenacellus से व्युत्पन्न) माइटोकॉन्ड्रियल कॉम्प्लेक्स-III में इलेक्ट्रॉन परिवहन रोककर ATP निर्माण बंद कर देते हैं।\"?",
+      "qe": "Strobilurin (QoI) fungicides, which inhibit mitochondrial Complex III respiration, were originally isolated from which fungus?",
+      "qh": "माइटोकॉन्ड्रियल कॉम्प्लेक्स-III श्वसन को अवरुद्ध करने वाले स्ट्रोबिल्यूरिन (QoI) कवकनाशी मूलतः किस कवक से पृथक किए गए थे?",
       "oe": [
+        "Trichoderma viride",
+        "Aspergillus niger",
         "Strobilurus tenacellus",
-        "General Equilibrium Position",
-        "Dhurrin",
-        "Phytochrome"
+        "Penicillium chrysogenum"
       ],
       "oh": [
+        "ट्राइकोडर्मा विरिडी",
+        "एस्परजिलस नाइजर",
         "स्ट्रोबिल्यूरस टेनासेलस",
-        "सामान्य संतुलन स्थिति (GEP)",
-        "धुर्रिन (Dhurrin)",
-        "फाइटोक्रोम"
+        "पेनिसिलियम क्राइसोजेनम"
       ],
-      "a": 0,
-      "ee": "Verified concept: Strobilurus tenacellus — Strobilurins (from Strobilurus tenacellus) block mitochondrial electron transport at the Qo site of Complex III, arresting fungal ATP generation.",
-      "eh": "सत्यापित तथ्य: स्ट्रोबिल्यूरस टेनासेलस — स्ट्रोबिल्यूरिन (Strobilurus tenacellus से व्युत्पन्न) माइटोकॉन्ड्रियल कॉम्प्लेक्स-III में इलेक्ट्रॉन परिवहन रोककर ATP निर्माण बंद कर देते हैं।"
+      "a": 2,
+      "ee": "Strobilurins were originally isolated from the pine-cone fungus Strobilurus tenacellus and block fungal electron transport at the Qo site of mitochondrial Complex III.",
+      "eh": "स्ट्रोबिल्यूरिन मूल रूप से स्ट्रोबिल्यूरस टेनासेलस कवक से प्राप्त किए गए थे और ये कवक में माइटोकॉन्ड्रियल कॉम्प्लेक्स-III के Qo स्थल पर श्वसन रोकते हैं।"
     },
     {
       "s": "A",
@@ -388,23 +388,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"CMS A-lines suffer incomplete panicle exsertion (choked in flag-leaf sheath); GA3 elongates the upper internode, exserts panicles fully, and widens glume o\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"CMS A-लाइन में बाली ध्वज-पत्ती में फंसी रह जाती है; GA3 ऊपरी पर्व बढ़ाकर बाली बाहर निकालता है जिससे पर-परागण बढ़ता है।\"?",
+      "qe": "Why is gibberellic acid (GA3) routinely sprayed on CMS A-lines in hybrid rice seed production?",
+      "qh": "संकर धान बीज उत्पादन में CMS A-लाइनों पर जिबरेलिक अम्ल (GA3) का छिड़काव मुख्य रूप से किस उद्देश्य से किया जाता है?",
       "oe": [
-        "280 to 560 kg N/ha",
-        "Improve panicle exsertion from flag-leaf sheath",
-        "Absence of standing water triggers complex weeds",
-        "Reduced elongation, thick stem, apical hook"
+        "Induce early grain shattering",
+        "Convert A-lines into restorer lines",
+        "Suppress pollen shedding in R-lines",
+        "Improve panicle exsertion from sheath"
       ],
       "oh": [
-        "280 से 560 किग्रा N/हे.",
-        "ध्वज-पत्ती आच्छद से बाली बाहर निकालने हेतु",
-        "खड़े जल के अभाव में जटिल खरपतवार उगते हैं",
-        "कम लंबाई, मोटा तना और शीर्ष हुक"
+        "अनाज झड़ना शीघ्र प्रेरित करना",
+        "A-लाइन को रिस्टोरर लाइन में बदलना",
+        "R-लाइन में पराग निकासी रोकना",
+        "ध्वज-पत्ती आवरण से बाली निकासी सुधारना"
       ],
-      "a": 1,
-      "ee": "Verified concept: Improve panicle exsertion from flag-leaf sheath — CMS A-lines suffer incomplete panicle exsertion (choked in flag-leaf sheath); GA3 elongates the upper internode, exserts panicles fully, and widens glume opening for cross-pollination.",
-      "eh": "सत्यापित तथ्य: ध्वज-पत्ती आच्छद से बाली बाहर निकालने हेतु — CMS A-लाइन में बाली ध्वज-पत्ती में फंसी रह जाती है; GA3 ऊपरी पर्व बढ़ाकर बाली बाहर निकालता है जिससे पर-परागण बढ़ता है।"
+      "a": 3,
+      "ee": "CMS A-lines suffer incomplete panicle exsertion inside the flag-leaf sheath; GA3 elongates the upper internode, exserts panicles fully, and widens glume opening for cross-pollination.",
+      "eh": "CMS A-लाइनों की बाली ध्वज-पत्ती आवरण में फँसी रहती है; GA3 ऊपरी पोर को लंबा कर बाली पूर्णतः बाहर निकालता है और पर-परागण बढ़ाता है।"
     },
     {
       "s": "A",
@@ -430,44 +430,44 @@
     {
       "s": "A",
       "source_type": "Combined_N35_N36",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Pleiotropy = 1 gene controlling multiple traits; Polygeny = multiple genes controlling 1 quantitative trait; Epistasis = non-allelic gene masking.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"प्लियोट्रॉपी में 1 जीन अनेक लक्षण नियंत्रित करता है, जबकि पॉलीजेनी में अनेक जीन 1 मात्रात्मक लक्षण नियंत्रित करते हैं।\"?",
+      "qe": "What genetic phenomenon occurs when a single gene influences multiple seemingly unrelated phenotypic traits?",
+      "qh": "जब एक ही जीन अनेक प्रतीत होने वाले असंबद्ध फीनोटाइपिक लक्षणों को नियंत्रित करता है, तो उस आनुवंशिक घटना को क्या कहते हैं?",
       "oe": [
         "Pleiotropy",
-        "50% shade net",
-        "Complete homozygosity in one generation",
-        "More than 100 metres away"
+        "Polygenic inheritance",
+        "Epistasis",
+        "Codominance"
       ],
       "oh": [
-        "प्लियोट्रॉपी",
-        "50% शेड नेट",
-        "एक ही पीढ़ी में पूर्ण समयुग्मजता प्राप्ति",
-        "100 मीटर से अधिक दूर"
+        "बहुप्रभाविता (Pleiotropy)",
+        "बहुजीनी वंशागति",
+        "एपिस्टैसिस",
+        "सहप्रभाविता"
       ],
       "a": 0,
-      "ee": "Verified concept: Pleiotropy — Pleiotropy = 1 gene controlling multiple traits; Polygeny = multiple genes controlling 1 quantitative trait; Epistasis = non-allelic gene masking.",
-      "eh": "सत्यापित तथ्य: प्लियोट्रॉपी — प्लियोट्रॉपी में 1 जीन अनेक लक्षण नियंत्रित करता है, जबकि पॉलीजेनी में अनेक जीन 1 मात्रात्मक लक्षण नियंत्रित करते हैं।"
+      "ee": "Pleiotropy refers to a single gene affecting multiple traits, whereas polygeny involves multiple genes controlling one quantitative trait and epistasis involves non-allelic masking.",
+      "eh": "बहुप्रभाविता में एक जीन कई लक्षणों को प्रभावित करता है, जबकि बहुजीनी वंशागति में अनेक जीन एक मात्रात्मक लक्षण को नियंत्रित करते हैं।"
     },
     {
       "s": "A",
       "source_type": "Combined_N25_N26",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sorghum (Jowar) is universally called the 'Camel Crop' of dryland agriculture because of its motor cells (bulliform cells) that roll leaves during drought.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ज्वार (Sorghum) को सूखा सहने की अद्भुत क्षमता के कारण शुष्क कृषि की 'ऊँट फसल' (Camel Crop) कहा जाता है।\"?",
+      "qe": "Which cereal crop is popularly known as the 'Camel Crop' of dryland agriculture due to its drought tolerance and leaf-rolling bulliform cells?",
+      "qh": "सूखा सहने की क्षमता तथा पत्तियों को मोड़ने वाली बुलीफॉर्म कोशिकाओं के कारण किस अनाज फसल को शुष्क कृषि की 'ऊँट फसल' कहा जाता है?",
       "oe": [
-        "Nonsense mutation",
-        "Timely deep earthing up of ridges",
+        "Pearl millet",
+        "Finger millet",
         "Sorghum",
-        "Malic acid"
+        "Maize"
       ],
       "oh": [
-        "नॉनसेंस उत्परिवर्तन",
-        "मेड़ों पर समय पर गहरी मिट्टी चढ़ाना",
+        "बाजरा",
+        "रागी",
         "ज्वार",
-        "मैलिक अम्ल"
+        "मक्का"
       ],
       "a": 2,
-      "ee": "Verified concept: Sorghum — Sorghum (Jowar) is universally called the 'Camel Crop' of dryland agriculture because of its motor cells (bulliform cells) that roll leaves during drought.",
-      "eh": "सत्यापित तथ्य: ज्वार — ज्वार (Sorghum) को सूखा सहने की अद्भुत क्षमता के कारण शुष्क कृषि की 'ऊँट फसल' (Camel Crop) कहा जाता है।"
+      "ee": "Sorghum (jowar) is called the 'Camel Crop' of dryland agriculture because its bulliform (motor) cells roll the leaves under water stress to cut transpiration.",
+      "eh": "ज्वार (सोरघम) को शुष्क कृषि की 'ऊँट फसल' कहा जाता है क्योंकि इसकी बुलीफॉर्म कोशिकाएँ सूखे में पत्तियों को मोड़कर वाष्पोत्सर्जन घटाती हैं।"
     },
     {
       "s": "A",

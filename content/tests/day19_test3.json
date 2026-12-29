@@ -10,23 +10,23 @@
     {
       "s": "A",
       "source_type": "Combined_N37_N38",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"As temperature rises, the dissolved CO2/O2 ratio declines and RuBisCO's relative affinity for O2 rises, dramatically increasing photorespiratory carbon los\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"तापमान बढ़ने पर जल में O2 की अपेक्षा CO2 की घुलनशीलता अधिक घटती है और RuBisCO की O2 बंधुता बढ़ती है, जिससे प्रकाश-श्वसन तेजी से बढ़ता है।\"?",
+      "qe": "Why does photorespiratory carbon loss rise sharply in C3 crops as leaf temperature increases?",
+      "qh": "पत्ती का तापमान बढ़ने पर C3 फसलों में प्रकाश-श्वसन से कार्बन हानि तीव्रता से क्यों बढ़ती है?",
       "oe": [
-        "Dhurrin glycoside",
-        "Priming",
-        "More than 100 metres away",
-        "CO2 solubility drops more than O2"
+        "O2 solubility rises rapidly with heat",
+        "CO2 solubility drops more than O2",
+        "Stomata widen uncontrollably when hot",
+        "Chlorophyll converts CO2 directly to O2"
       ],
       "oh": [
-        "धुरिन ग्लाइकोसाइड",
-        "प्राइमिंग",
-        "100 मीटर से अधिक दूर",
-        "O2 की तुलना में CO2 घुलनशीलता अधिक घटती है"
+        "ताप बढ़ने पर O2 की घुलनशीलता बढ़ती है",
+        "CO2 की घुलनशीलता O2 से अधिक घटती है",
+        "गर्मी में रंध्र अत्यधिक चौड़े हो जाते हैं",
+        "क्लोरोफिल CO2 को O2 में बदलता है"
       ],
-      "a": 3,
-      "ee": "Verified concept: CO2 solubility drops more than O2 — As temperature rises, the dissolved CO2/O2 ratio declines and RuBisCO's relative affinity for O2 rises, dramatically increasing photorespiratory carbon loss in C3 species.",
-      "eh": "सत्यापित तथ्य: O2 की तुलना में CO2 घुलनशीलता अधिक घटती है — तापमान बढ़ने पर जल में O2 की अपेक्षा CO2 की घुलनशीलता अधिक घटती है और RuBisCO की O2 बंधुता बढ़ती है, जिससे प्रकाश-श्वसन तेजी से बढ़ता है।"
+      "a": 1,
+      "ee": "As temperature rises, dissolved CO2 declines faster than O2 and RuBisCO's relative affinity for O2 rises, dramatically increasing photorespiratory carbon loss in C3 plants.",
+      "eh": "तापमान बढ़ने पर जल में CO2 की घुलनशीलता O2 की अपेक्षा अधिक घटती है और RuBisCO की O2 के प्रति बंधुता बढ़ती है, जिससे प्रकाश-श्वसन बढ़ जाता है।"
     },
     {
       "s": "A",
@@ -115,23 +115,23 @@
     {
       "s": "A",
       "source_type": "Combined_N37_N38",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Naturally ventilated polyhouses rely on the stack (chimney) effect—hot air rises and exits ridge vents while cooler air enters side vents—supplemented by s\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"प्राकृतिक हवादार पॉलीहाउस में गर्म हवा ऊपर उठकर शीर्ष वेंट से बाहर निकलती है (स्टैक प्रभाव) और पार्श्व वेंट से ठंडी हवा प्रवेश करती है।\"?",
+      "qe": "Which physical ventilation principle drives air exchange in naturally ventilated polyhouses through side and ridge vents?",
+      "qh": "प्राकृतिक रूप से हवादार पॉलीहाउस में पार्श्व (side) एवं शीर्ष (ridge) वेंट के माध्यम से वायु विनिमय किस भौतिक सिद्धांत पर कार्य करता है?",
       "oe": [
-        "Single guide RNA",
-        "Sporophytic SI",
+        "Bernoulli suction across wet pads",
+        "Mechanical positive-pressure fans",
         "Thermal buoyancy stack effect",
-        "Selective broadleaf herbicide"
+        "Evaporative downdraft chilling"
       ],
       "oh": [
-        "सिंगल गाइड RNA",
-        "बीजाणुद्भिदी SI",
-        "ऊष्मीय उत्प्लावन स्टैक प्रभाव",
-        "चयनात्मक चौड़ी-पत्ती शाकनाशी"
+        "गीले पैड पर बर्नौली चूषण",
+        "यांत्रिक धनात्मक दाब पंखे",
+        "तापीय उत्प्लावन स्टैक प्रभाव",
+        "वाष्पीकरण अधोगामी शीतलन"
       ],
       "a": 2,
-      "ee": "Verified concept: Thermal buoyancy stack effect — Naturally ventilated polyhouses rely on the stack (chimney) effect—hot air rises and exits ridge vents while cooler air enters side vents—supplemented by shade nets and foggers.",
-      "eh": "सत्यापित तथ्य: ऊष्मीय उत्प्लावन स्टैक प्रभाव — प्राकृतिक हवादार पॉलीहाउस में गर्म हवा ऊपर उठकर शीर्ष वेंट से बाहर निकलती है (स्टैक प्रभाव) और पार्श्व वेंट से ठंडी हवा प्रवेश करती है।"
+      "ee": "Naturally ventilated polyhouses rely on the thermal buoyancy stack (chimney) effect, where warm air rises out of ridge vents while cooler air enters through side vents.",
+      "eh": "प्राकृतिक हवादार पॉलीहाउस तापीय उत्प्लावन स्टैक (चिमनी) प्रभाव पर आधारित होते हैं—गर्म हवा शीर्ष वेंट से निकलती है और ठंडी हवा पार्श्व वेंट से प्रवेश करती है।"
     },
     {
       "s": "A",
@@ -220,23 +220,23 @@
     {
       "s": "A",
       "source_type": "Combined_N37_N38",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"The nucleosome octamer has two copies each of H2A, H2B, H3, and H4; H1 acts externally as the linker histone.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"न्यूक्लियोसोम अष्टक में H2A, H2B, H3 और H4 की दो-दो प्रतियाँ होती हैं, जबकि H1 लिंकर हिस्टोन का कार्य करता है।\"?",
+      "qe": "Which four histone proteins form the core octamer (two copies each) of a eukaryotic nucleosome?",
+      "qh": "यूकैरियोटिक न्यूक्लियोसोम का केंद्रीय ऑक्टामर किन चार हिस्टोन प्रोटीनों की दो-दो प्रतियों से बनता है?",
       "oe": [
-        "H2A, H2B, H3, H4",
-        "Complete homozygosity in one generation",
-        "Rye seedlings",
-        "Thermostat valve"
+        "H1, H2A, H2B, H3",
+        "H1, H2B, H3, H4",
+        "H1, H2A, H3, H4",
+        "H2A, H2B, H3, H4"
       ],
       "oh": [
-        "H2A, H2B, H3, H4",
-        "एक ही पीढ़ी में पूर्ण समयुग्मजता प्राप्ति",
-        "राई (Rye) के पौधे",
-        "थर्मोस्टेट वाल्व"
+        "H1, H2A, H2B, H3",
+        "H1, H2B, H3, H4",
+        "H1, H2A, H3, H4",
+        "H2A, H2B, H3, H4"
       ],
-      "a": 0,
-      "ee": "Verified concept: H2A, H2B, H3, H4 — The nucleosome octamer has two copies each of H2A, H2B, H3, and H4; H1 acts externally as the linker histone.",
-      "eh": "सत्यापित तथ्य: H2A, H2B, H3, H4 — न्यूक्लियोसोम अष्टक में H2A, H2B, H3 और H4 की दो-दो प्रतियाँ होती हैं, जबकि H1 लिंकर हिस्टोन का कार्य करता है।"
+      "a": 3,
+      "ee": "The nucleosome core octamer contains two copies each of H2A, H2B, H3, and H4; histone H1 binds externally as the linker histone.",
+      "eh": "न्यूक्लियोसोम ऑक्टामर में H2A, H2B, H3 और H4 प्रत्येक की दो प्रतियाँ होती हैं, जबकि H1 बाहरी लिंकर हिस्टोन के रूप में कार्य करता है।"
     },
     {
       "s": "A",
@@ -325,44 +325,44 @@
     {
       "s": "A",
       "source_type": "Combined_N37_N38",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Bt Cry protoxins dissolve in the alkaline midgut (pH 9–11) of susceptible larvae, bind to brush-border receptors, form pores causing osmotic lysis, and are\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"Bt के Cry प्रोटॉक्सिन लार्वा की क्षारीय मध्यांत्र (pH > 9) में घुलकर सक्रिय होते हैं और कोशिका झिल्ली में छिद्र कर देते हैं; स्तनधारियों में यह सुरक्षित है\"?",
+      "qe": "Which physiological condition in susceptible insect larvae solubilizes and activates Bt Cry protoxins while keeping them safe to mammals?",
+      "qh": "संवेदनशील कीट लार्वा की कौन-सी दैहिक अवस्था Bt क्राय प्रोटॉक्सिन को घोलकर सक्रिय करती है, जबकि यह स्तनधारियों हेतु सुरक्षित रहता है?",
       "oe": [
-        "Alkaline midgut (pH > 9)",
-        "Increases nearby crossovers",
-        "Student's t-test",
-        "Concentric target-board brown rings"
+        "Alkaline midgut (pH 9–11)",
+        "Strongly acidic stomach (pH 1–2)",
+        "Neutral haemolymph (pH 7.0)",
+        "Hypoxic Malpighian tubules"
       ],
       "oh": [
-        "क्षारीय मध्यांत्र (pH > 9)",
-        "निकटवर्ती क्रॉसओवर बढ़ता है",
-        "स्टूडेंट t-टेस्ट",
-        "संकेंद्रित लक्ष्य-पट्ट (Target-board) छल्ले"
+        "क्षारीय मध्यांत्र (pH 9–11)",
+        "अत्यधिक अम्लीय आमाशय (pH 1–2)",
+        "उदासीन हीमोलिम्फ (pH 7.0)",
+        "ऑक्सीजन-रहित मैल्पिघियन नलिकाएँ"
       ],
       "a": 0,
-      "ee": "Verified concept: Alkaline midgut (pH > 9) — Bt Cry protoxins dissolve in the alkaline midgut (pH 9–11) of susceptible larvae, bind to brush-border receptors, form pores causing osmotic lysis, and are safe to mammals (acidic stomach).",
-      "eh": "सत्यापित तथ्य: क्षारीय मध्यांत्र (pH > 9) — Bt के Cry प्रोटॉक्सिन लार्वा की क्षारीय मध्यांत्र (pH > 9) में घुलकर सक्रिय होते हैं और कोशिका झिल्ली में छिद्र कर देते हैं; स्तनधारियों में यह सुरक्षित है।"
+      "ee": "Bt Cry protoxins dissolve in the alkaline midgut (pH 9–11) of susceptible larvae to form pores and cause osmotic lysis, remaining harmless in acidic mammalian stomachs.",
+      "eh": "Bt क्राय प्रोटॉक्सिन लार्वा की क्षारीय मध्यांत्र (pH 9–11) में घुलकर छिद्र बनाते हैं, जबकि स्तनधारियों के अम्लीय आमाशय में यह निष्क्रिय व सुरक्षित रहते हैं।"
     },
     {
       "s": "A",
       "source_type": "Combined_N03_N04",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Km equals the substrate concentration at Vmax/2; a lower Km indicates higher affinity of the enzyme for its substrate.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"Km वह क्रियाधार सांद्रता है जिस पर अभिक्रिया वेग Vmax/2 होता है; कम Km एंजाइम की क्रियाधार के प्रति अधिक बंधुता दर्शाता है।\"?",
+      "qe": "In Michaelis-Menten enzyme kinetics, the constant Km represents the substrate concentration at which reaction velocity reaches what level?",
+      "qh": "माइकेलिस-मेंटेन एंजाइम गतिकी में, स्थिरांक Km उस क्रियाधार सांद्रता को दर्शाता है जिस पर अभिक्रिया वेग किस स्तर तक पहुँचता है?",
       "oe": [
+        "One-fourth of maximum velocity (Vmax/4)",
+        "Maximum velocity (Vmax)",
         "Half of maximum velocity (Vmax/2)",
-        "0.48",
-        "Chickpea (Cicer arietinum)",
-        "Soil fungi (Basidiomycetes)"
+        "Twice the maximum velocity (2Vmax)"
       ],
       "oh": [
+        "अधिकतम वेग का एक-चौथाई (Vmax/4)",
+        "अधिकतम वेग (Vmax)",
         "अधिकतम वेग का आधा (Vmax/2)",
-        "0.48",
-        "चना (Cicer arietinum)",
-        "मृदा कवक (बेसीडियोमाइसीट्स)"
+        "अधिकतम वेग का दोगुना (2Vmax)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Half of maximum velocity (Vmax/2) — Km equals the substrate concentration at Vmax/2; a lower Km indicates higher affinity of the enzyme for its substrate.",
-      "eh": "सत्यापित तथ्य: अधिकतम वेग का आधा (Vmax/2) — Km वह क्रियाधार सांद्रता है जिस पर अभिक्रिया वेग Vmax/2 होता है; कम Km एंजाइम की क्रियाधार के प्रति अधिक बंधुता दर्शाता है।"
+      "a": 2,
+      "ee": "Km equals the substrate concentration at Vmax/2; a lower Km value reflects a higher binding affinity of the enzyme for its substrate.",
+      "eh": "Km वह क्रियाधार सांद्रता है जहाँ अभिक्रिया वेग Vmax/2 होता है; कम Km मान एंजाइम की क्रियाधार के प्रति अधिक बंधन आकर्षण को दर्शाता है।"
     },
     {
       "s": "A",
@@ -430,23 +430,23 @@
     {
       "s": "A",
       "source_type": "Combined_N37_N38",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Stokes' Law: v = [2 g (ρp − ρw) r²] / (9 η). Settling velocity (v) is proportional to r² (square of particle radius) and inversely proportional to viscosit\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्टोक्स नियम के अनुसार कण का अवसादन वेग उसकी त्रिज्या के वर्ग (r²) के सीधे समानुपाती होता है।\"?",
+      "qe": "According to Stokes' Law, the settling velocity (v) of a soil particle in water is directly proportional to which factor?",
+      "qh": "स्टोक्स के नियम के अनुसार जल में मृदा कण का अवसादन वेग (v) किस कारक के सीधे समानुपाती होता है?",
       "oe": [
-        "2 revolutions and 4 strokes",
-        "Daniel Benor",
-        "Stage II (EP between 0 and 1)",
-        "Square of particle radius"
+        "Inverse of particle radius",
+        "Square of particle radius",
+        "Square of fluid viscosity",
+        "Cube of water temperature"
       ],
       "oh": [
-        "2 चक्कर और 4 स्ट्रोक",
-        "डेनियल बेनोर",
-        "चरण II (EP मान 0 से 1 के बीच)",
-        "कण त्रिज्या के वर्ग"
+        "कण त्रिज्या का व्युत्क्रम",
+        "कण त्रिज्या का वर्ग (r²)",
+        "द्रव श्यानता का वर्ग (η²)",
+        "जल तापमान का घन"
       ],
-      "a": 3,
-      "ee": "Verified concept: Square of particle radius — Stokes' Law: v = [2 g (ρp − ρw) r²] / (9 η). Settling velocity (v) is proportional to r² (square of particle radius) and inversely proportional to viscosity (η).",
-      "eh": "सत्यापित तथ्य: कण त्रिज्या के वर्ग — स्टोक्स नियम के अनुसार कण का अवसादन वेग उसकी त्रिज्या के वर्ग (r²) के सीधे समानुपाती होता है।"
+      "a": 1,
+      "ee": "Stokes' Law states v = [2g(ρp − ρw)r²] / (9η), so settling velocity is directly proportional to the square of particle radius (r²) and inversely proportional to viscosity (η).",
+      "eh": "स्टोक्स के नियम v = [2g(ρp − ρw)r²] / (9η) के अनुसार अवसादन वेग कण की त्रिज्या के वर्ग (r²) के समानुपाती और श्यानता (η) के व्युत्क्रमानुपाती होता है।"
     },
     {
       "s": "A",

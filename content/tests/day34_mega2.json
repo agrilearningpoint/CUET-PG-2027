@@ -73,23 +73,23 @@
     {
       "s": "A",
       "source_type": "Combined_N21_N22",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Excess Cl- in KCl degrades burning quality of tobacco leaves, lowers starch/dry matter in potato tubers, and reduces sugar/keeping quality in grapes.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"KCl में उपस्थित क्लोराइड तंबाकू की ज्वलनशीलता, आलू में स्टार्च और अंगूर की गुणवत्ता को नुकसान पहुँचाता है।\"?",
+      "qe": "Why is muriate of potash (KCl) generally avoided as the sole potassium fertilizer in tobacco, potato, and grapes?",
+      "qh": "तंबाकू, आलू और अंगूर में एकमात्र पोटैशियम उर्वरक के रूप में म्यूरेट ऑफ पोटाश (KCl) से सामान्यतः क्यों बचा जाता है?",
       "oe": [
-        "Sexual recombination on alternate host",
-        "Chloride impairs quality",
-        "90-degree V-notch weir",
-        "1.5% maximum biuret"
+        "Excess chloride ion impairs crop quality",
+        "Potassium chloride causes acute boron toxicity",
+        "Potassium in KCl is unavailable to roots",
+        "Chloride rapidly raises soil pH above 9.0"
       ],
       "oh": [
-        "वैकल्पिक परपोषी पर लैंगिक पुनर्संयोजन",
-        "क्लोराइड गुणवत्ता घटाता है",
-        "90-डिग्री V-नॉच वियर",
-        "अधिकतम 1.5% बाइयूरेट"
+        "अधिक क्लोराइड आयन फसल गुणवत्ता खराब करता है",
+        "पोटैशियम क्लोराइड से तीव्र बोरॉन विषाक्तता होती है",
+        "KCl में पोटैशियम जड़ों को उपलब्ध नहीं होता",
+        "क्लोराइड तेजी से मृदा pH 9.0 से ऊपर बढ़ाता है"
       ],
-      "a": 1,
-      "ee": "Verified concept: Chloride impairs quality — Excess Cl- in KCl degrades burning quality of tobacco leaves, lowers starch/dry matter in potato tubers, and reduces sugar/keeping quality in grapes.",
-      "eh": "सत्यापित तथ्य: क्लोराइड गुणवत्ता घटाता है — KCl में उपस्थित क्लोराइड तंबाकू की ज्वलनशीलता, आलू में स्टार्च और अंगूर की गुणवत्ता को नुकसान पहुँचाता है।"
+      "a": 0,
+      "ee": "Excess chloride (Cl−) from KCl degrades leaf-burning quality in tobacco, reduces starch and dry matter in potato tubers, and lowers sugar content and keeping quality in grapes.",
+      "eh": "KCl में मौजूद अतिरिक्त क्लोराइड (Cl−) तंबाकू की पत्तियों की दहन गुणवत्ता घटाता है, आलू के कंदों में स्टार्च व शुष्क पदार्थ कम करता है तथा अंगूर में शर्करा व भंडारण क्षमता घटाता है।"
     },
     {
       "s": "A",
@@ -178,23 +178,23 @@
     {
       "s": "A",
       "source_type": "Combined_N21_N22",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Agrobacterium radiobacter strain K84 (first commercial bacterial bio-control agent, Kerr 1972) produces bacteriocin agrocin-84 inhibiting virulent A. tumef\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एग्रोबैक्टीरियम रेडियोबैक्टर प्रभेद K84 एग्रोसिन-84 बैक्टीरियोसिन बनाकर रोगजनक क्राउन गॉल जीवाणु को रोकता है।\"?",
+      "qe": "Which bacterial strain was commercialized as the first biocontrol agent against crown gall by producing agrocin-84?",
+      "qh": "एग्रोसिन-84 उत्पन्न करके क्राउन गॉल रोग के विरुद्ध पहले व्यावसायिक जैव-नियंत्रण कारक के रूप में किस जीवाणु स्ट्रेन का उपयोग हुआ?",
       "oe": [
+        "Pseudomonas fluorescens Pf1",
         "Agrobacterium radiobacter K84",
-        "Phenyl mercuric acetate",
-        "Hemiptera",
-        "11 to 14 days"
+        "Bacillus thuringiensis kurstaki",
+        "Azospirillum brasilense Sp7"
       ],
       "oh": [
+        "स्यूडोमोनास फ्लोरेसेंस Pf1",
         "एग्रोबैक्टीरियम रेडियोबैक्टर K84",
-        "फेनिल मर्क्यूरिक एसीटेट",
-        "हेमिप्टेरा",
-        "11 से 14 दिन"
+        "बैसिलस थुरिंजिएंसिस कुर्स्टाकी",
+        "एज़ोस्पिरिलम ब्रैसिलेंस Sp7"
       ],
-      "a": 0,
-      "ee": "Verified concept: Agrobacterium radiobacter K84 — Agrobacterium radiobacter strain K84 (first commercial bacterial bio-control agent, Kerr 1972) produces bacteriocin agrocin-84 inhibiting virulent A. tumefaciens.",
-      "eh": "सत्यापित तथ्य: एग्रोबैक्टीरियम रेडियोबैक्टर K84 — एग्रोबैक्टीरियम रेडियोबैक्टर प्रभेद K84 एग्रोसिन-84 बैक्टीरियोसिन बनाकर रोगजनक क्राउन गॉल जीवाणु को रोकता है।"
+      "a": 1,
+      "ee": "Agrobacterium radiobacter strain K84 (developed by Kerr in 1972) was the first commercial bacterial biocontrol agent. It secretes the bacteriocin agrocin-84, which inhibits virulent Agrobacterium tumefaciens.",
+      "eh": "एग्रोबैक्टीरियम रेडियोबैक्टर स्ट्रेन K84 (केर, 1972) पहला व्यावसायिक जीवाणु जैव-नियंत्रण कारक था। यह एग्रोसिन-84 बैक्टीरियोसिन बनाता है जो रोगजनक एग्रोबैक्टीरियम ट्यूमेफेशियंस को रोकता है।"
     },
     {
       "s": "A",
@@ -283,23 +283,23 @@
     {
       "s": "A",
       "source_type": "Combined_N21_N22",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Aphelenchoides besseyi survives beneath rice hulls as dormant nematodes and is managed by hot water seed treatment at 52–55°C for 10–15 minutes.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एफेलेंकोइड्स बेसेई धान के छिलके के नीचे सुप्त रहता है; इसका नियंत्रण 52–55°C गर्म पानी बीजोपचार (10–15 मिनट) से होता है।\"?",
+      "qe": "Which rice nematode survives beneath seed hulls and is managed by hot-water seed treatment at 52–55°C for 10–15 minutes?",
+      "qh": "धान का कौन-सा सूत्रकृमि बीज के छिलके के नीचे सुप्त अवस्था में जीवित रहता है और 52–55°C पर 10–15 मिनट गर्म जल उपचार से नियंत्रित होता है?",
       "oe": [
-        "Consumption",
-        "Urea supergranules",
-        "1.5% maximum biuret",
-        "Aphelenchoides besseyi"
+        "Meloidogyne graminicola",
+        "Hirschmanniella oryzae",
+        "Aphelenchoides besseyi",
+        "Ditylenchus angustus"
       ],
       "oh": [
-        "उपभोग (Consumption)",
-        "यूरिया सुपरग्रेन्यूल्स",
-        "अधिकतम 1.5% बाइयूरेट",
-        "एफेलेंकोइड्स बेसेई"
+        "मेलोइडोगाइनी ग्रैमिनिकोला",
+        "हिर्शमानिएला ओराइज़ी",
+        "एफेलेंकोइड्स बेसीआई",
+        "डाइटिलेंकस एंगस्टस"
       ],
-      "a": 3,
-      "ee": "Verified concept: Aphelenchoides besseyi — Aphelenchoides besseyi survives beneath rice hulls as dormant nematodes and is managed by hot water seed treatment at 52–55°C for 10–15 minutes.",
-      "eh": "सत्यापित तथ्य: एफेलेंकोइड्स बेसेई — एफेलेंकोइड्स बेसेई धान के छिलके के नीचे सुप्त रहता है; इसका नियंत्रण 52–55°C गर्म पानी बीजोपचार (10–15 मिनट) से होता है।"
+      "a": 2,
+      "ee": "Aphelenchoides besseyi (white tip nematode of rice) survives in a dormant state beneath rice hulls. Hot-water seed treatment at 52–55°C for 10–15 minutes effectively eradicates seed-borne inoculum.",
+      "eh": "एफेलेंकोइड्स बेसीआई (धान का व्हाइट टिप सूत्रकृमि) बीज के छिलके के नीचे सुप्त अवस्था में रहता है। 52–55°C पर 10–15 मिनट तक गर्म जल से बीजोपचार इसे प्रभावी रूप से समाप्त करता है।"
     },
     {
       "s": "A",
@@ -388,23 +388,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"ICAR-IINRG (now ICAR-National Institute of Secondary Agriculture, NISA) is located at Namkum, Ranchi (Jharkhand); Central Bee Research & Training Institute\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ICAR-IINRG (अब NISA) नामकुम, राँची (झारखंड) में स्थित है, जबकि केंद्रीय मधुमक्खी अनुसंधान एवं प्रशिक्षण संस्थान (CBRTI) पुणे में है।\"?",
+      "qe": "Where is ICAR–NISA (formerly ICAR–Indian Institute of Natural Resins and Gums, IINRG) located?",
+      "qh": "भा.कृ.अनु.प.–राष्ट्रीय द्वितीयक कृषि संस्थान (ICAR–NISA, पूर्व में IINRG) कहाँ स्थित है?",
       "oe": [
-        "Ranchi, Jharkhand",
-        "Clipping seedling leaf tips",
-        "11 to 14 days",
-        "Durum wheat × Rye"
+        "Pune, Maharashtra",
+        "Dehradun, Uttarakhand",
+        "Shillong, Meghalaya",
+        "Ranchi, Jharkhand"
       ],
       "oh": [
-        "राँची, झारखंड",
-        "पौध की पत्तियों के सिरे काटना",
-        "11 से 14 दिन",
-        "ड्यूरम गेहूँ × राई"
+        "पुणे, महाराष्ट्र",
+        "देहरादून, उत्तराखंड",
+        "शिलांग, मेघालय",
+        "रांची, झारखंड"
       ],
-      "a": 0,
-      "ee": "Verified concept: Ranchi, Jharkhand — ICAR-IINRG (now ICAR-National Institute of Secondary Agriculture, NISA) is located at Namkum, Ranchi (Jharkhand); Central Bee Research & Training Institute (CBRTI) is at Pune.",
-      "eh": "सत्यापित तथ्य: राँची, झारखंड — ICAR-IINRG (अब NISA) नामकुम, राँची (झारखंड) में स्थित है, जबकि केंद्रीय मधुमक्खी अनुसंधान एवं प्रशिक्षण संस्थान (CBRTI) पुणे में है।"
+      "a": 3,
+      "ee": "ICAR–NISA (formerly IINRG) is located at Namkum, Ranchi (Jharkhand). In contrast, the Central Bee Research and Training Institute (CBRTI) is located at Pune.",
+      "eh": "ICAR–NISA (पूर्व में IINRG) नामकुम, रांची (झारखंड) में स्थित है। इसके विपरीत केंद्रीय मधुमक्खी अनुसंधान एवं प्रशिक्षण संस्थान (CBRTI) पुणे में स्थित है।"
     },
     {
       "s": "A",
@@ -493,44 +493,44 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sesbania rostrata forms stem nodules with Azorhizobium caulinodans in addition to root nodules, allowing high N fixation even under flooded/waterlogged con\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सेसबेनिया रोस्ट्रेटा में एजोरहाइजोबियम कॉलीनोडैन्स के साथ तने व जड़ दोनों पर ग्रंथियाँ बनती हैं, जिससे यह जलभराव में भी उच्च N स्थिरीकरण करती है।\"?",
+      "qe": "Which green manure legume forms stem nodules with Azorhizobium caulinodans in addition to root nodules?",
+      "qh": "कौन-सी हरी खाद दलहनी फसल जड़ ग्रंथियों के अतिरिक्त एज़ोराइज़ोबियम कॉलीनोडेंस के साथ तना ग्रंथियाँ भी बनाती है?",
       "oe": [
         "Sesbania rostrata",
-        "Alpha-linolenic acid",
-        "Exchangeable reserve acidity",
-        "Soil erodibility factor (K)"
+        "Crotalaria juncea",
+        "Sesbania aculeata",
+        "Vigna unguiculata"
       ],
       "oh": [
-        "सेसबेनिया रोस्ट्रेटा",
-        "अल्फा-लिनोलेनिक अम्ल",
-        "विनिमयशील आरक्षित अम्लता",
-        "मृदा अपरदनीयता कारक (K)"
+        "सेस्बानिया रोस्ट्रेटा",
+        "क्रोटालारिया जुंसिया",
+        "सेस्बानिया एक्यूलिएटा",
+        "विग्ना अंगुइकुलाटा"
       ],
       "a": 0,
-      "ee": "Verified concept: Sesbania rostrata — Sesbania rostrata forms stem nodules with Azorhizobium caulinodans in addition to root nodules, allowing high N fixation even under flooded/waterlogged conditions.",
-      "eh": "सत्यापित तथ्य: सेसबेनिया रोस्ट्रेटा — सेसबेनिया रोस्ट्रेटा में एजोरहाइजोबियम कॉलीनोडैन्स के साथ तने व जड़ दोनों पर ग्रंथियाँ बनती हैं, जिससे यह जलभराव में भी उच्च N स्थिरीकरण करती है।"
+      "ee": "Sesbania rostrata uniquely forms both stem and root nodules in symbiosis with Azorhizobium caulinodans. This enables high nitrogen fixation even under flooded or waterlogged paddy conditions.",
+      "eh": "सेस्बानिया रोस्ट्रेटा एज़ोराइज़ोबियम कॉलीनोडेंस के साथ जड़ और तना दोनों पर ग्रंथियाँ बनाती है। इससे जलभराव या धान की गीली परिस्थितियों में भी उच्च नाइट्रोजन स्थिरीकरण संभव होता है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N27_N28",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Heat Shock Proteins (HSP70, HSP90, small HSPs) refold denatured proteins under thermal stress; LEA proteins mainly protect cells during seed desiccation/dr\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"हीट शॉक प्रोटीन (HSPs) आणविक चैपरोन के रूप में उच्च तापमान पर प्रोटीन की संरचना को विकृत होने से बचाते हैं।\"?",
+      "qe": "Which group of molecular chaperones specifically refolds denatured proteins under acute high-temperature stress in plants?",
+      "qh": "पौधों में तीव्र उच्च-तापमान तनाव के दौरान विकृत प्रोटीनों को पुनः मोड़ने (refold) वाले आण्विक चैपरोन कौन-से हैं?",
       "oe": [
-        "Heat Shock Proteins",
-        "Current season's new vegetative shoots",
-        "Fire blight (Erwinia amylovora)",
-        "Clipping withered shoots"
+        "LEA proteins",
+        "Expansins",
+        "Aquaporins",
+        "Heat Shock Proteins"
       ],
       "oh": [
-        "हीट शॉक प्रोटीन",
-        "वर्तमान मौसम की नई वानस्पतिक शाखाओं पर",
-        "फायर ब्लाइट (इरविनिया एमाइलोवोरा)",
-        "मुरझाए प्ररोह काटना"
+        "LEA प्रोटीन",
+        "एक्सपेंसिन",
+        "एक्वापोरिन",
+        "हीट शॉक प्रोटीन (HSPs)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Heat Shock Proteins — Heat Shock Proteins (HSP70, HSP90, small HSPs) refold denatured proteins under thermal stress; LEA proteins mainly protect cells during seed desiccation/drought.",
-      "eh": "सत्यापित तथ्य: हीट शॉक प्रोटीन — हीट शॉक प्रोटीन (HSPs) आणविक चैपरोन के रूप में उच्च तापमान पर प्रोटीन की संरचना को विकृत होने से बचाते हैं।"
+      "a": 3,
+      "ee": "Heat Shock Proteins (HSP70, HSP90, and small HSPs) prevent aggregation and refold denatured proteins during thermal stress, whereas LEA proteins mainly protect during desiccation.",
+      "eh": "हीट शॉक प्रोटीन (HSP70, HSP90 आदि) ताप तनाव में विकृत प्रोटीनों को पुनः सही रूप देते हैं, जबकि LEA प्रोटीन मुख्यतः शुष्कता/निर्जलीकरण से रक्षा करते हैं।"
     },
     {
       "s": "A",
@@ -598,44 +598,44 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Progressive tax rate increases with income (income tax); regressive tax takes a higher share of low incomes (flat indirect/sales taxes on necessities).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"प्रगतिशील कर की दर आय बढ़ने के साथ बढ़ती है, जबकि प्रतिगामी कर का बोझ निम्न आय वर्ग पर अनुपातिक रूप से अधिक पड़ता है।\"?",
+      "qe": "Which type of tax imposes a higher percentage rate as the taxpayer's income increases?",
+      "qh": "किस प्रकार के कर में करदाता की आय बढ़ने के साथ कर की प्रतिशत दर बढ़ती जाती है?",
       "oe": [
+        "Regressive tax",
         "Progressive tax",
-        "Durum wheat × Rye",
-        "Passive transpirational pull",
-        "Upstream water head"
+        "Lump-sum tax",
+        "Specific excise tax"
       ],
       "oh": [
+        "प्रतिगामी कर",
         "प्रगतिशील कर",
-        "ड्यूरम गेहूँ × राई",
-        "निष्क्रिय वाष्पोत्सर्जन खिंचाव",
-        "ऊपरी जल शीर्ष"
+        "एकमुश्त कर",
+        "विशिष्ट उत्पाद शुल्क"
       ],
-      "a": 0,
-      "ee": "Verified concept: Progressive tax — Progressive tax rate increases with income (income tax); regressive tax takes a higher share of low incomes (flat indirect/sales taxes on necessities).",
-      "eh": "सत्यापित तथ्य: प्रगतिशील कर — प्रगतिशील कर की दर आय बढ़ने के साथ बढ़ती है, जबकि प्रतिगामी कर का बोझ निम्न आय वर्ग पर अनुपातिक रूप से अधिक पड़ता है।"
+      "a": 1,
+      "ee": "A progressive tax increases its tax rate as income rises, as seen in personal income tax. A regressive tax takes a larger share of income from lower-income earners, such as flat indirect taxes on necessities.",
+      "eh": "प्रगतिशील कर में आय बढ़ने के साथ कर की दर बढ़ती है, जैसे व्यक्तिगत आयकर। इसके विपरीत प्रतिगामी कर (जैसे आवश्यक वस्तुओं पर समान अप्रत्यक्ष कर) कम आय वालों पर अपेक्षाकृत अधिक भार डालता है।"
     },
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"At sea level, 1 atm supports 10.33 m water column; subtracting vapour pressure, friction losses, and NPSH leaves a practical suction limit of ~6.5 m before\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"समुद्र तल पर वायुमंडलीय दाब 10.33 मी जल स्तंभ के बराबर है; वाष्प दाब व घर्षण हानि घटाने पर ~6.5 मी से अधिक ऊंचाई पर कैविटेशन होने लगता है।\"?",
+      "qe": "Why is the practical suction lift of a centrifugal pump at sea level limited to about 6.5 m instead of 10.33 m?",
+      "qh": "समुद्र तल पर अपकेंद्रीय पंप की व्यावहारिक सक्शन लिफ्ट 10.33 मीटर के बजाय लगभग 6.5 मीटर तक क्यों सीमित होती है?",
       "oe": [
-        "Atmospheric pressure and cavitation",
-        "Rht1 and Rht2",
-        "Norin 10",
-        "Mehlich biological method"
+        "Impeller diameter restricts water entry speed",
+        "Gravity doubles inside narrow suction pipes",
+        "Vapour pressure, friction, and cavitation losses",
+        "Air density increases exponentially with suction"
       ],
       "oh": [
-        "वायुमंडलीय दाब और कैविटेशन",
-        "Rht1 एवं Rht2",
-        "नोरिन 10",
-        "मेहलिच जैविक विधि"
+        "इम्पेलर व्यास पानी की प्रवेश गति को रोकता है",
+        "संकरी सक्शन पाइप में गुरुत्वाकर्षण दोगुना हो जाता है",
+        "वाष्प दाब, घर्षण और कैविटेशन हानियाँ",
+        "सक्शन के साथ वायु घनत्व तेजी से बढ़ता है"
       ],
-      "a": 0,
-      "ee": "Verified concept: Atmospheric pressure and cavitation — At sea level, 1 atm supports 10.33 m water column; subtracting vapour pressure, friction losses, and NPSH leaves a practical suction limit of ~6.5 m before cavitation occurs.",
-      "eh": "सत्यापित तथ्य: वायुमंडलीय दाब और कैविटेशन — समुद्र तल पर वायुमंडलीय दाब 10.33 मी जल स्तंभ के बराबर है; वाष्प दाब व घर्षण हानि घटाने पर ~6.5 मी से अधिक ऊंचाई पर कैविटेशन होने लगता है।"
+      "a": 2,
+      "ee": "At sea level, 1 atm theoretically supports a 10.33 m water column. Subtracting vapour pressure, pipe friction losses, and required NPSH leaves a practical suction limit of about 6.5 m to prevent cavitation.",
+      "eh": "समुद्र तल पर 1 वायुमंडलीय दाब सैद्धांतिक रूप से 10.33 मीटर पानी के स्तंभ को सहारा देता है। वाष्प दाब, घर्षण हानि और आवश्यक NPSH घटाने पर कैविटेशन रोकने हेतु व्यावहारिक सीमा लगभग 6.5 मीटर रह जाती है।"
     },
     {
       "s": "A",
@@ -703,23 +703,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Dapog nursery uses pre-germinated seeds on polythene/banana leaves without soil (25–30 m² for 1 ha); seedlings are ready in 11–14 days.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"डैपोग नर्सरी बिना मृदा के पॉलिथीन/केले के पत्तों पर तैयार की जाती है और 11–14 दिनों में रोपाई योग्य हो जाती है।\"?",
+      "qe": "In the Dapog method of rice nursery raising, after how many days are seedlings ready for transplanting?",
+      "qh": "धान की नर्सरी उगाने की डैपोग विधि में पौध कितने दिनों में रोपाई के लिए तैयार हो जाती है?",
       "oe": [
-        "Phenyl mercuric acetate",
-        "18% of ANBC",
-        "Downward leaf curling",
+        "28 to 35 days",
+        "21 to 25 days",
+        "40 to 45 days",
         "11 to 14 days"
       ],
       "oh": [
-        "फेनिल मर्क्यूरिक एसीटेट",
-        "ANBC का 18%",
-        "नीचे की ओर पत्ती मुड़ना",
+        "28 से 35 दिन",
+        "21 से 25 दिन",
+        "40 से 45 दिन",
         "11 से 14 दिन"
       ],
       "a": 3,
-      "ee": "Verified concept: 11 to 14 days — Dapog nursery uses pre-germinated seeds on polythene/banana leaves without soil (25–30 m² for 1 ha); seedlings are ready in 11–14 days.",
-      "eh": "सत्यापित तथ्य: 11 से 14 दिन — डैपोग नर्सरी बिना मृदा के पॉलिथीन/केले के पत्तों पर तैयार की जाती है और 11–14 दिनों में रोपाई योग्य हो जाती है।"
+      "ee": "In the Dapog nursery method, pre-germinated seeds are grown without soil on polythene sheets or banana leaves (25–30 m² for 1 ha). Seedlings become ready for transplanting in just 11–14 days.",
+      "eh": "डैपोग नर्सरी विधि में अंकुरित बीजों को बिना मिट्टी के पॉलीथीन शीट या केले के पत्तों पर (1 हे. हेतु 25–30 वर्ग मी.) उगाया जाता है। पौध केवल 11–14 दिनों में रोपाई के लिए तैयार हो जाती है।"
     },
     {
       "s": "A",
@@ -808,23 +808,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"ICPH-8 (ICRISAT, 1991) was the world's first GMS-based pigeonpea hybrid (Prabhat × ICPL-161); ICPH-2671 was the first CGMS-based pigeonpea hybrid.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ICPH-8 (1991) विश्व का पहला GMS-आधारित अरहर संकर था, जबकि ICPH-2671 पहला CGMS-आधारित अरहर संकर था।\"?",
+      "qe": "ICPH-8, released by ICRISAT in 1991, was the world's first GMS-based hybrid of which crop?",
+      "qh": "ICRISAT द्वारा 1991 में जारी ICPH-8 किस फसल का विश्व का पहला GMS-आधारित संकर था?",
       "oe": [
-        "1991; Pigeonpea",
-        "Short strong stem and erect leaves",
-        "Long-term investment credit",
-        "Crown Root Initiation (CRI)"
+        "Pigeonpea",
+        "Chickpea",
+        "Mungbean",
+        "Lentil"
       ],
       "oh": [
-        "1991; अरहर",
-        "छोटा मजबूत तना व खड़ी पत्तियाँ",
-        "दीर्घकालीन निवेश ऋण",
-        "शीर्ष जड़ बनना (CRI)"
+        "अरहर (तूर)",
+        "चना",
+        "मूंग",
+        "मसूर"
       ],
       "a": 0,
-      "ee": "Verified concept: 1991; Pigeonpea — ICPH-8 (ICRISAT, 1991) was the world's first GMS-based pigeonpea hybrid (Prabhat × ICPL-161); ICPH-2671 was the first CGMS-based pigeonpea hybrid.",
-      "eh": "सत्यापित तथ्य: 1991; अरहर — ICPH-8 (1991) विश्व का पहला GMS-आधारित अरहर संकर था, जबकि ICPH-2671 पहला CGMS-आधारित अरहर संकर था।"
+      "ee": "ICPH-8 (Prabhat × ICPL-161), developed by ICRISAT in 1991, was the world's first genetic male sterility (GMS)-based pigeonpea hybrid. Later, ICPH-2671 became the first CGMS-based pigeonpea hybrid.",
+      "eh": "ICRISAT द्वारा 1991 में विकसित ICPH-8 (प्रभात × ICPL-161) अरहर का विश्व का पहला आनुवंशिक नर बंध्यता (GMS) आधारित संकर था। बाद में ICPH-2671 पहला CGMS-आधारित संकर बना।"
     },
     {
       "s": "A",
@@ -913,23 +913,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Gynoecious lines in cucumber (maintained by spraying silver nitrate or GA3 to induce staminate flowers) enable open-pollinated hybrid seed production.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"खीरे में गायनोसियस लाइनों (जिन्हें AgNO3 या GA3 से नर फूल बनाकर अनुरक्षित किया जाता है) से सस्ता F1 संकर बीज तैयार होता है।\"?",
+      "qe": "In which cucurbit crop are gynoecious lines commonly maintained with silver nitrate or GA3 sprays for hybrid seed production?",
+      "qh": "संकर बीज उत्पादन हेतु किस कद्दूवर्गीय फसल में गाइनोशियस लाइनों को सिल्वर नाइट्रेट या GA3 के छिड़काव से बनाए रखा जाता है?",
       "oe": [
-        "Spotted pod borer",
-        "Cucumber (Cucumis sativus)",
-        "Black tip of mango",
-        "Downward leaf curling"
+        "Bottle gourd",
+        "Cucumber",
+        "Watermelon",
+        "Pumpkin"
       ],
       "oh": [
-        "चित्तीदार फली छेदक",
-        "खीरा (Cucumis sativus)",
-        "आम का ब्लैक टिप",
-        "नीचे की ओर पत्ती मुड़ना"
+        "लौकी",
+        "खीरा",
+        "तरबूज",
+        "कद्दू"
       ],
       "a": 1,
-      "ee": "Verified concept: Cucumber (Cucumis sativus) — Gynoecious lines in cucumber (maintained by spraying silver nitrate or GA3 to induce staminate flowers) enable open-pollinated hybrid seed production.",
-      "eh": "सत्यापित तथ्य: खीरा (Cucumis sativus) — खीरे में गायनोसियस लाइनों (जिन्हें AgNO3 या GA3 से नर फूल बनाकर अनुरक्षित किया जाता है) से सस्ता F1 संकर बीज तैयार होता है।"
+      "ee": "Gynoecious lines in cucumber (Cucumis sativus) produce predominantly female flowers for hybrid seed production. Spraying silver nitrate or GA3 induces staminate flowers to maintain these lines.",
+      "eh": "खीरा (कुकुमिस सैटाइवस) की गाइनोशियस लाइनों में संकर बीज उत्पादन के लिए मुख्यतः मादा फूल आते हैं। इन लाइनों को बनाए रखने हेतु सिल्वर नाइट्रेट या GA3 का छिड़काव कर नर फूल प्रेरित किए जाते हैं।"
     },
     {
       "s": "A",
@@ -1018,23 +1018,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"1 N KCl displaces adsorbed H+ and Al3+ ions from the clay-humus exchange complex into solution, measuring active plus exchangeable (reserve) acidity.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"1 N KCl मृदा कोलाइड पर अधिशोषित H+ और Al3+ आयनों को विलयन में विस्थापित करता है, जिससे विनिमयशील आरक्षित अम्लता मापी जाती है।\"?",
+      "qe": "Extracting an acidic soil with neutral 1 N KCl primarily measures which form of soil acidity?",
+      "qh": "उदासीन 1 N KCl विलयन से अम्लीय मृदा के निष्कर्षण द्वारा मुख्यतः किस अम्लता को मापा जाता है?",
       "oe": [
-        "Upstream water head",
-        "10 years (renewable)",
-        "Hydrolysis",
-        "Exchangeable reserve acidity"
+        "Exchangeable (reserve) acidity",
+        "Active solution acidity only",
+        "Carbonate buffer alkalinity",
+        "Residual organic-bound acidity"
       ],
       "oh": [
-        "ऊपरी जल शीर्ष",
-        "10 वर्ष (नवीकरणीय)",
-        "जल-अपघटन (Hydrolysis)",
-        "विनिमयशील आरक्षित अम्लता"
+        "विनिमयशील (आरक्षित) अम्लता",
+        "केवल सक्रिय विलयन अम्लता",
+        "कार्बोनेट बफर क्षारीयता",
+        "अवशिष्ट कार्बनिक-बद्ध अम्लता"
       ],
-      "a": 3,
-      "ee": "Verified concept: Exchangeable reserve acidity — 1 N KCl displaces adsorbed H+ and Al3+ ions from the clay-humus exchange complex into solution, measuring active plus exchangeable (reserve) acidity.",
-      "eh": "सत्यापित तथ्य: विनिमयशील आरक्षित अम्लता — 1 N KCl मृदा कोलाइड पर अधिशोषित H+ और Al3+ आयनों को विलयन में विस्थापित करता है, जिससे विनिमयशील आरक्षित अम्लता मापी जाती है।"
+      "a": 0,
+      "ee": "1 N KCl displaces adsorbed H⁺ and Al³⁺ ions from the clay-humus exchange complex into solution, measuring active plus exchangeable (reserve) acidity.",
+      "eh": "1 N KCl मृत्तिका-ह्यूमस विनिमय संकुल से अधिशोषित H⁺ व Al³⁺ आयनों को विस्थापित कर सक्रिय तथा विनिमयशील (आरक्षित) अम्लता मापता है।"
     },
     {
       "s": "A",
@@ -1123,23 +1123,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"The 5 Cs of Credit are Character, Capacity, Capital, Condition, and Collateral (sometimes expanded to 7 Cs adding Commonsense and Coverage/Confidence).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ऋण के 5 C हैं: चरित्र (Character), क्षमता (Capacity), पूंजी (Capital), परिस्थिति (Condition) और संपार्श्विक/जमानत (Collateral)।\"?",
+      "qe": "Which of the following is NOT included among the standard 5 Cs of agricultural credit?",
+      "qh": "निम्नलिखित में से कौन-सा कृषि ऋण के मानक 5 C (Five Cs of Credit) में शामिल नहीं है?",
       "oe": [
-        "Pseudomonas fluorescens",
-        "Immobilization",
-        "Propping",
-        "Consumption"
+        "Character",
+        "Capacity",
+        "Consumption",
+        "Collateral"
       ],
       "oh": [
-        "स्यूडोमोनास फ्लोरोसेंस",
-        "स्थिरीकरण (इमोबिलाइजेशन)",
-        "प्रॉपिंग (सहारा बाँधना)",
-        "उपभोग (Consumption)"
+        "चरित्र (Character)",
+        "क्षमता (Capacity)",
+        "उपभोग (Consumption)",
+        "जमानत (Collateral)"
       ],
-      "a": 3,
-      "ee": "Verified concept: Consumption — The 5 Cs of Credit are Character, Capacity, Capital, Condition, and Collateral (sometimes expanded to 7 Cs adding Commonsense and Coverage/Confidence).",
-      "eh": "सत्यापित तथ्य: उपभोग (Consumption) — ऋण के 5 C हैं: चरित्र (Character), क्षमता (Capacity), पूंजी (Capital), परिस्थिति (Condition) और संपार्श्विक/जमानत (Collateral)।"
+      "a": 2,
+      "ee": "The standard 5 Cs of credit are Character, Capacity, Capital, Condition, and Collateral. Consumption is not one of them (expanded 7 Cs add Commonsense and Coverage/Confidence).",
+      "eh": "ऋण के मानक 5 C हैं— चरित्र (Character), क्षमता (Capacity), पूंजी (Capital), स्थिति (Condition) और जमानत (Collateral)। उपभोग (Consumption) इनमें शामिल नहीं है।"
     },
     {
       "s": "A",
@@ -1228,23 +1228,23 @@
     {
       "s": "A",
       "source_type": "Combined_N23_N24",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Rapid localized deposition of callose (β-1,3-glucan), lignin, and silicon forms a fortified dome called a papilla directly beneath fungal appressoria to ar\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"कवक एप्रेसोरियम के ठीक नीचे कैलोज़ (β-1,3-ग्लूकेन), लिग्निन व सिलिका का त्वरित जमाव पैपिला बनाकर कवक प्रवेश रोक देता है।\"?",
+      "qe": "What localized structural defence barrier of callose, lignin, and silicon forms directly beneath fungal appressoria?",
+      "qh": "कवक के एप्रेस्सोरिया के ठीक नीचे कैलोज, लिग्निन और सिलिकॉन से बनने वाला स्थानीयकृत संरचनात्मक रक्षा अवरोध क्या कहलाता है?",
       "oe": [
-        "Convergent improvement",
-        "Callose papilla deposition",
-        "20.00 percent",
-        "Electronic Negotiable Receipt"
+        "Tylose",
+        "Gum plug",
+        "Abscission layer",
+        "Papilla"
       ],
       "oh": [
-        "अभिसारी सुधार विधि",
-        "कैलोज़ पैपिला जमाव परत",
-        "20.00 प्रतिशत",
-        "परक्राम्य गोदाम रसीद"
+        "टाइलोस",
+        "गोंद प्लग",
+        "विलगन परत",
+        "पैपिला"
       ],
-      "a": 1,
-      "ee": "Verified concept: Callose papilla deposition — Rapid localized deposition of callose (β-1,3-glucan), lignin, and silicon forms a fortified dome called a papilla directly beneath fungal appressoria to arrest penetration.",
-      "eh": "सत्यापित तथ्य: कैलोज़ पैपिला जमाव परत — कवक एप्रेसोरियम के ठीक नीचे कैलोज़ (β-1,3-ग्लूकेन), लिग्निन व सिलिका का त्वरित जमाव पैपिला बनाकर कवक प्रवेश रोक देता है।"
+      "a": 3,
+      "ee": "A papilla is a fortified dome formed by rapid localized deposition of callose (β-1,3-glucan), lignin, and silicon right beneath fungal appressoria. It physically arrests pathogen penetration into the host cell.",
+      "eh": "पैपिला कवक के एप्रेस्सोरिया के ठीक नीचे कैलोज (β-1,3-ग्लूकैन), लिग्निन और सिलिकॉन के त्वरित जमाव से बनने वाला एक मजबूत गुंबद है। यह रोगजनक के कोशिका प्रवेश को भौतिक रूप से रोकता है।"
     },
     {
       "s": "A",
@@ -1291,23 +1291,23 @@
     {
       "s": "A",
       "source_type": "Combined_N31_N32",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Flexible base pairing (wobble, e.g., inosine pairing with U, C, or A) at the 3rd codon position (5' end of tRNA anticodon) allows a single tRNA to recogniz\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"mRNA कोडॉन के तीसरे क्षार (और tRNA एंटीकोडॉन के 5' सिरे) पर लचीले क्षार-युग्मन से एक ही tRNA कई समानार्थी कोडॉन पढ़ सकता है।\"?",
+      "qe": "According to Crick's Wobble Hypothesis, flexible base pairing occurs between which two positions?",
+      "qh": "क्रिक की वॉबल (Wobble) परिकल्पना के अनुसार लचीला क्षार युग्मन किन दो स्थितियों के बीच होता है?",
       "oe": [
-        "Spread of an innovation through social system",
-        "M1 mutations occur in heterozygous chimeric state",
-        "3rd base of mRNA codon (5' anticodon)",
-        "Transition"
+        "3rd codon base & 5' anticodon base",
+        "1st codon base & 3' anticodon base",
+        "2nd codon base & 2nd anticodon base",
+        "3rd codon base & 3' anticodon base"
       ],
       "oh": [
-        "सामाजिक तंत्र में नवाचार का समय के साथ फैलाव",
-        "M1 में उत्परिवर्तन विषमयुग्मजी काइमेरिक होते हैं",
-        "mRNA कोडॉन का तीसरा क्षार (5' एंटीकोडॉन)",
-        "ट्रांज़िशन"
+        "कोडॉन का 3रा व एंटीकोडॉन का 5' क्षार",
+        "कोडॉन का 1ला व एंटीकोडॉन का 3' क्षार",
+        "कोडॉन का 2रा व एंटीकोडॉन का 2रा क्षार",
+        "कोडॉन का 3रा व एंटीकोडॉन का 3' क्षार"
       ],
-      "a": 2,
-      "ee": "Verified concept: 3rd base of mRNA codon (5' anticodon) — Flexible base pairing (wobble, e.g., inosine pairing with U, C, or A) at the 3rd codon position (5' end of tRNA anticodon) allows a single tRNA to recognize multiple synonymous codons.",
-      "eh": "सत्यापित तथ्य: mRNA कोडॉन का तीसरा क्षार (5' एंटीकोडॉन) — mRNA कोडॉन के तीसरे क्षार (और tRNA एंटीकोडॉन के 5' सिरे) पर लचीले क्षार-युग्मन से एक ही tRNA कई समानार्थी कोडॉन पढ़ सकता है।"
+      "a": 0,
+      "ee": "Wobble pairing (e.g., inosine with U, C, or A) occurs at the 3rd base of the mRNA codon and the 5' base of the tRNA anticodon, allowing one tRNA to read synonymous codons.",
+      "eh": "वॉबल युग्मन mRNA कोडॉन के तीसरे क्षार और tRNA एंटीकोडॉन के 5' क्षार के बीच होता है, जिससे एक ही tRNA कई समानार्थी कोडॉन को पहचान सकता है।"
     },
     {
       "s": "A",
@@ -1333,23 +1333,23 @@
     {
       "s": "A",
       "source_type": "Combined_N23_N24",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Strobilurins bind the Qo site of cytochrome bc1 complex (Complex III) in mitochondrial respiration, halting ATP synthesis.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्ट्रोबिलुरिन माइटोकॉन्ड्रियल श्वसन के साइटोक्रोम bc1 कॉम्प्लेक्स के Qo स्थल से जुड़कर ATP निर्माण रोक देते हैं।\"?",
+      "qe": "Which cellular process is directly inhibited when strobilurin fungicides bind to the Qo site of cytochrome bc1 complex?",
+      "qh": "जब स्ट्रोबिलुरिन कवकनाशी साइटोक्रोम bc1 कॉम्प्लेक्स के Qo स्थल से जुड़ते हैं, तो कौन-सी कोशिकीय प्रक्रिया सीधे बाधित होती है?",
       "oe": [
-        "Sugarcane; Finger millet",
         "Mitochondrial electron transport",
-        "Pusa Srijan (Aneuploid-82)",
-        "Black tip of mango"
+        "Ergosterol biosynthesis pathway",
+        "Microtubule spindle polymerization",
+        "Chitin cell wall cross-linking"
       ],
       "oh": [
-        "गन्ना; रागी (Finger millet)",
         "माइटोकॉन्ड्रियल इलेक्ट्रॉन परिवहन",
-        "पूसा सृजन (एन्यूप्लॉइड-82)",
-        "आम का ब्लैक टिप"
+        "एर्गोस्टेरॉल जैवसंश्लेषण पथ",
+        "माइक्रोट्यूब्यूल स्पिंडल बहुलकीकरण",
+        "काइटिन कोशिका भित्ति क्रॉस-लिंकिंग"
       ],
-      "a": 1,
-      "ee": "Verified concept: Mitochondrial electron transport — Strobilurins bind the Qo site of cytochrome bc1 complex (Complex III) in mitochondrial respiration, halting ATP synthesis.",
-      "eh": "सत्यापित तथ्य: माइटोकॉन्ड्रियल इलेक्ट्रॉन परिवहन — स्ट्रोबिलुरिन माइटोकॉन्ड्रियल श्वसन के साइटोक्रोम bc1 कॉम्प्लेक्स के Qo स्थल से जुड़कर ATP निर्माण रोक देते हैं।"
+      "a": 0,
+      "ee": "Strobilurin (QoI) fungicides bind to the Qo site of Complex III (cytochrome bc1) in the mitochondrial respiratory chain. This blocks electron transport and halts ATP synthesis in fungi.",
+      "eh": "स्ट्रोबिलुरिन (QoI) कवकनाशी माइटोकॉन्ड्रिया के कॉम्प्लेक्स III (साइटोक्रोम bc1) के Qo स्थल से जुड़ते हैं। इससे इलेक्ट्रॉन परिवहन अवरुद्ध हो जाता है और कवक में ATP संश्लेषण रुक जाता है।"
     },
     {
       "s": "A",
@@ -1438,23 +1438,23 @@
     {
       "s": "A",
       "source_type": "Combined_N23_N24",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Spotted pod borer (Maruca vitrata, Crambidae) feeds concealed inside webbed floral clusters and pods, making contact insecticides less effective unless spr\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"चित्तीदार फली छेदक (Maruca vitrata) फूलों व फलियों का जाला बनाकर भीतर छिपकर खाता है, जिससे सामान्य छिड़काव कम प्रभावी होता है।\"?",
+      "qe": "Which pulse pest (Maruca vitrata) feeds concealed inside webbed floral clusters and pods, reducing contact insecticide efficacy?",
+      "qh": "दलहन का कौन-सा कीट (मारूका विट्राटा) जाले से बंधे फूलों के गुच्छों व फलियों के अंदर छिपकर खाता है?",
       "oe": [
-        "Sclerotium",
-        "20.00 percent",
+        "Gram pod borer",
         "Spotted pod borer",
-        "10% and 5%"
+        "Plume moth",
+        "Pod fly"
       ],
       "oh": [
-        "स्क्लेरोशियम",
-        "20.00 प्रतिशत",
+        "चना फली छेदक",
         "चित्तीदार फली छेदक",
-        "10% और 5%"
+        "प्लूम मॉथ",
+        "फली मक्खी"
       ],
-      "a": 2,
-      "ee": "Verified concept: Spotted pod borer — Spotted pod borer (Maruca vitrata, Crambidae) feeds concealed inside webbed floral clusters and pods, making contact insecticides less effective unless sprayed at bud initiation.",
-      "eh": "सत्यापित तथ्य: चित्तीदार फली छेदक — चित्तीदार फली छेदक (Maruca vitrata) फूलों व फलियों का जाला बनाकर भीतर छिपकर खाता है, जिससे सामान्य छिड़काव कम प्रभावी होता है।"
+      "a": 1,
+      "ee": "The spotted pod borer (Maruca vitrata, Crambidae) webs together buds, flowers, and pods and feeds inside the webbing. This concealment lowers contact insecticide effectiveness unless applied at bud initiation.",
+      "eh": "चित्तीदार फली छेदक (मारूका विट्राटा, क्रैम्बिडी) कलियों, फूलों और फलियों को जाले में बांधकर भीतर ही भीतर खाता है। इसलिए कली बनने की अवस्था पर छिड़काव न करने पर संपर्क कीटनाशी कम प्रभावी होते हैं।"
     },
     {
       "s": "A",
@@ -1543,23 +1543,23 @@
     {
       "s": "A",
       "source_type": "Combined_N23_N24",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Crown Root Initiation (CRI, 20–25 DAS) is the single most critical irrigation stage in wheat; missing it causes the steepest grain yield drop.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"शीर्ष जड़ अवस्था (CRI, बुवाई के 20–25 दिन बाद) गेहूँ की सबसे महत्वपूर्ण सिंचाई अवस्था है।\"?",
+      "qe": "Which growth stage in wheat is the single most critical for irrigation, occurring around 20–25 days after sowing?",
+      "qh": "गेहूँ में बुवाई के लगभग 20–25 दिन बाद आने वाली कौन-सी अवस्था सिंचाई के लिए सर्वाधिक क्रांतिक है?",
       "oe": [
-        "Hydrolysis",
-        "Crown Root Initiation (CRI)",
-        "10% and 5%",
-        "Right mandible"
+        "Late jointing stage",
+        "Flowering stage",
+        "Crown Root Initiation stage",
+        "Dough stage"
       ],
       "oh": [
-        "जल-अपघटन (Hydrolysis)",
-        "शीर्ष जड़ बनना (CRI)",
-        "10% और 5%",
-        "दायां मैंडिबल"
+        "देर से गाँठ बनना (जॉइंटिंग)",
+        "पुष्पन अवस्था",
+        "मुकुट जड़ प्रस्फुटन (CRI) अवस्था",
+        "दाना कठोर (डौ) अवस्था"
       ],
-      "a": 1,
-      "ee": "Verified concept: Crown Root Initiation (CRI) — Crown Root Initiation (CRI, 20–25 DAS) is the single most critical irrigation stage in wheat; missing it causes the steepest grain yield drop.",
-      "eh": "सत्यापित तथ्य: शीर्ष जड़ बनना (CRI) — शीर्ष जड़ अवस्था (CRI, बुवाई के 20–25 दिन बाद) गेहूँ की सबसे महत्वपूर्ण सिंचाई अवस्था है।"
+      "a": 2,
+      "ee": "Crown Root Initiation (CRI), occurring at 20–25 DAS, is the single most critical irrigation stage in wheat. Missing irrigation at CRI causes the steepest drop in grain yield.",
+      "eh": "बुवाई के 20–25 दिन बाद आने वाली मुकुट जड़ प्रस्फुटन (CRI) अवस्था गेहूँ में सिंचाई हेतु सर्वाधिक संवेदनशील है। इस समय सिंचाई चूकने पर उपज में सबसे अधिक गिरावट आती है।"
     },
     {
       "s": "A",
@@ -1648,23 +1648,23 @@
     {
       "s": "A",
       "source_type": "Combined_N23_N24",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Aluminium phosphide (AlP + 3H2O -> Al(OH)3 + PH3) is applied at 3 tablets (3 g each)/tonne under airtight covers for 7 days to eliminate all life stages of\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एल्युमीनियम फॉस्फाइड नमी से क्रिया कर फॉस्फीन (PH3) गैस छोड़ता है जो वायुरोधी गोदामों में भंडारित अनाज के सभी कीट अवस्थाओं को नष्ट करती है।\"?",
+      "qe": "Which fumigant is applied at three 3 g tablets per tonne of stored grain for 7 days to release phosphine gas?",
+      "qh": "भंडारित अनाज के सभी कीटों के नियंत्रण हेतु फॉस्फीन गैस छोड़ने के लिए किस धूम्रक की 3 ग्राम की 3 गोलियां प्रति टन 7 दिन के लिए प्रयोग की जाती हैं?",
       "oe": [
-        "Pseudomonas fluorescens",
-        "Nonsense mutation",
-        "Oospore",
-        "Aluminium phosphide (Celphos)"
+        "Methyl bromide",
+        "EDB (ethylene dibromide)",
+        "Sulfuryl fluoride",
+        "Aluminium phosphide"
       ],
       "oh": [
-        "स्यूडोमोनास फ्लोरोसेंस",
-        "नॉनसेंस उत्परिवर्तन",
-        "ऊस्पोर",
-        "एल्युमीनियम फॉस्फाइड (सेल्फॉस)"
+        "मिथाइल ब्रोमाइड",
+        "ईडीबी (एथिलीन डाइब्रोमाइड)",
+        "सल्फ्यूरिल फ्लोराइड",
+        "एल्युमीनियम फॉस्फाइड"
       ],
       "a": 3,
-      "ee": "Verified concept: Aluminium phosphide (Celphos) — Aluminium phosphide (AlP + 3H2O -> Al(OH)3 + PH3) is applied at 3 tablets (3 g each)/tonne under airtight covers for 7 days to eliminate all life stages of stored grain pests.",
-      "eh": "सत्यापित तथ्य: एल्युमीनियम फॉस्फाइड (सेल्फॉस) — एल्युमीनियम फॉस्फाइड नमी से क्रिया कर फॉस्फीन (PH3) गैस छोड़ता है जो वायुरोधी गोदामों में भंडारित अनाज के सभी कीट अवस्थाओं को नष्ट करती है।"
+      "ee": "Aluminium phosphide (AlP) reacts with moisture to release phosphine (PH3) gas (AlP + 3H2O → Al(OH)3 + PH3). Applied at 3 tablets (3 g each)/tonne under airtight covers for 7 days, it eliminates all pest life stages.",
+      "eh": "एल्युमीनियम फॉस्फाइड (AlP) नमी से क्रिया कर फॉस्फीन (PH3) गैस मुक्त करता है। वायुरोधी ढक्कन में 7 दिनों तक 3 गोलियां (3 ग्राम प्रत्येक)/टन की दर से प्रयोग करने पर भंडारित अनाज के सभी कीट नष्ट हो जाते हैं।"
     },
     {
       "s": "A",
@@ -1753,23 +1753,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Electronic Negotiable Warehouse Receipt (e-NWR) issued by WDRA-accredited warehouses prevents distress sales by enabling pledge finance against stored prod\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"इलेक्ट्रॉनिक परक्राम्य गोदाम रसीद (e-NWR) किसानों को अनाज सस्ते में बेचे बिना उस पर बैंक से गिरवी ऋण लेने की सुविधा देती है।\"?",
+      "qe": "What instrument issued by WDRA-accredited warehouses helps prevent distress sales by enabling pledge finance?",
+      "qh": "WDRA से मान्यता प्राप्त गोदामों द्वारा जारी कौन-सा दस्तावेज़ अनाज को गिरवी रखकर ऋण दिलाकर मजबूरन बिक्री को रोकता है?",
       "oe": [
-        "−1.5 MPa (−15 bar)",
-        "15 zones",
-        "Electronic Negotiable Receipt",
-        "Chemoreceptors"
+        "Electronic Negotiable Warehouse Receipt",
+        "Kisan Credit Card passbook",
+        "Minimum Support Price voucher",
+        "Agricultural export permit"
       ],
       "oh": [
-        "−1.5 MPa (−15 बार)",
-        "15 क्षेत्र",
-        "परक्राम्य गोदाम रसीद",
-        "रसायन-ग्राही अंग"
+        "इलेक्ट्रॉनिक नेगोशिएबल वेयरहाउस रसीद",
+        "किसान क्रेडिट कार्ड पासबुक",
+        "न्यूनतम समर्थन मूल्य वाउचर",
+        "कृषि निर्यात परमिट"
       ],
-      "a": 2,
-      "ee": "Verified concept: Electronic Negotiable Receipt — Electronic Negotiable Warehouse Receipt (e-NWR) issued by WDRA-accredited warehouses prevents distress sales by enabling pledge finance against stored produce.",
-      "eh": "सत्यापित तथ्य: परक्राम्य गोदाम रसीद — इलेक्ट्रॉनिक परक्राम्य गोदाम रसीद (e-NWR) किसानों को अनाज सस्ते में बेचे बिना उस पर बैंक से गिरवी ऋण लेने की सुविधा देती है।"
+      "a": 0,
+      "ee": "An electronic Negotiable Warehouse Receipt (e-NWR) issued by WDRA-accredited warehouses serves as legal title to stored produce. Farmers can pledge it for bank loans, avoiding distress sales right after harvest.",
+      "eh": "WDRA मान्यता प्राप्त गोदामों द्वारा जारी इलेक्ट्रॉनिक नेगोशिएबल वेयरहाउस रसीद (e-NWR) भंडारित उपज का वैध प्रमाणपत्र है। किसान इसे गिरवी रखकर बैंक ऋण ले सकते हैं और सस्ते में उपज बेचने से बचते हैं।"
     },
     {
       "s": "A",
@@ -1858,23 +1858,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Hydrolysis splits water into H+ and OH-, replacing structural cations (K+, Na+, Ca2+) in feldspars and micas to form secondary clay minerals like kaolinite\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"जल-अपघटन (Hydrolysis) में जल के H+ और OH- आयन फेल्डस्पार जैसे खनिजों की संरचना तोड़कर द्वितीयक मृत्तिका खनिज बनाते हैं।\"?",
+      "qe": "Which chemical weathering process splits water into H+ and OH− ions to replace cations in feldspars and micas?",
+      "qh": "कौन-सी रासायनिक अपक्षय प्रक्रिया जल को H+ और OH− में तोड़कर फेल्डस्पार व अभ्रक के धनायनों को प्रतिस्थापित करती है?",
       "oe": [
-        "Soil erodibility factor",
+        "Oxidation",
         "Hydrolysis",
-        "15 zones",
-        "Crumb (spheroidal) structure"
+        "Carbonation",
+        "Hydration"
       ],
       "oh": [
-        "मृदा अपरदनीयता कारक",
-        "जल-अपघटन (Hydrolysis)",
-        "15 क्षेत्र",
-        "क्रम (गोलाकार) संरचना"
+        "ऑक्सीकरण",
+        "जल-अपघटन (हाइड्रोलिसिस)",
+        "कार्बोनीकरण",
+        "जलयोजन (हाइड्रेशन)"
       ],
       "a": 1,
-      "ee": "Verified concept: Hydrolysis — Hydrolysis splits water into H+ and OH-, replacing structural cations (K+, Na+, Ca2+) in feldspars and micas to form secondary clay minerals like kaolinite.",
-      "eh": "सत्यापित तथ्य: जल-अपघटन (Hydrolysis) — जल-अपघटन (Hydrolysis) में जल के H+ और OH- आयन फेल्डस्पार जैसे खनिजों की संरचना तोड़कर द्वितीयक मृत्तिका खनिज बनाते हैं।"
+      "ee": "Hydrolysis involves the dissociation of water into H+ and OH− ions, which replace structural cations (K+, Na+, Ca2+) in primary silicates like feldspars and micas to form secondary clays such as kaolinite.",
+      "eh": "जल-अपघटन (हाइड्रोलिसिस) में जल H+ और OH− आयनों में टूटकर फेल्डस्पार व अभ्रक जैसे खनिजों से K+, Na+, Ca2+ को प्रतिस्थापित करता है और केओलिनाइट जैसे द्वितीयक मृत्तिका खनिज बनाता है।"
     },
     {
       "s": "A",
@@ -1963,23 +1963,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Berseem (Egyptian clover) is called the King of Fodder Crops (5-6 cuts, ~20% crude protein), whereas Lucerne (alfalfa) is called the Queen of Fodder Crops.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"बरसीम को चारे की फसलों का राजा और रिजका (ल्यूसर्न) को चारे की फसलों की रानी कहा जाता है।\"?",
+      "qe": "Which legume forage is widely known as the 'King of Fodder Crops' in northern India?",
+      "qh": "उत्तरी भारत में किस दलहनी चारा फसल को 'चारा फसलों का राजा' कहा जाता है?",
       "oe": [
-        "T-DNA region",
-        "Saturated laminar water flow",
-        "Berseem (Trifolium alexandrinum)",
-        "Soil erodibility factor"
+        "Lucerne (alfalfa)",
+        "Oat (fodder)",
+        "Berseem (Egyptian clover)",
+        "Cowpea (fodder)"
       ],
       "oh": [
-        "T-DNA क्षेत्र",
-        "संतृप्त स्तरीय जल प्रवाह",
-        "बरसीम (Trifolium alexandrinum)",
-        "मृदा अपरदनीयता कारक"
+        "रिजका (अल्फाल्फा)",
+        "चारा जई",
+        "बरसीम (इजिप्शियन क्लोवर)",
+        "चारा लोबिया"
       ],
       "a": 2,
-      "ee": "Verified concept: Berseem (Trifolium alexandrinum) — Berseem (Egyptian clover) is called the King of Fodder Crops (5-6 cuts, ~20% crude protein), whereas Lucerne (alfalfa) is called the Queen of Fodder Crops.",
-      "eh": "सत्यापित तथ्य: बरसीम (Trifolium alexandrinum) — बरसीम को चारे की फसलों का राजा और रिजका (ल्यूसर्न) को चारे की फसलों की रानी कहा जाता है।"
+      "ee": "Berseem (Trifolium alexandrinum, Egyptian clover) is called the King of Fodder Crops because it gives 5–6 cuts and contains about 20% crude protein. Lucerne is known as the Queen of Fodder Crops.",
+      "eh": "बरसीम (ट्राइफोलियम एलेक्जेंड्रिनम) को चारा फसलों का राजा कहा जाता है क्योंकि यह 5–6 कटाई देती है और इसमें लगभग 20% क्रूड प्रोटीन होता है। रिजका को चारा फसलों की रानी कहते हैं।"
     },
     {
       "s": "A",
@@ -2068,23 +2068,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"All plants in a pure line share the exact same homozygous genotype; any phenotypic difference among them is purely environmental (non-heritable), so select\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"शुद्ध वंशक्रम के सभी पौधे आनुवंशिक रूप से एकसमान समयुग्मजी होते हैं; उनमें दिखने वाला अंतर केवल पर्यावरणीय (अ-वंशागत) होता है।\"?",
+      "qe": "Why does selection within an established pure line fail to produce further genetic gain?",
+      "qh": "एक स्थापित शुद्ध वंशक्रम (प्योर लाइन) के भीतर चयन करने से आगे आनुवंशिक लाभ क्यों नहीं मिलता?",
       "oe": [
-        "Lysine",
-        "All variation within pure line is environmental",
-        "Bostrichidae",
-        "Uredospore"
+        "Mutation rate stops completely in homozygotes",
+        "Hybrid vigour increases in every generation",
+        "Epistatic genes suppress all dominant alleles",
+        "Variation within a pure line is purely environmental"
       ],
       "oh": [
-        "लाइसिन",
-        "शुद्ध वंशक्रम के भीतर सारी विविधता पर्यावरणीय है",
-        "बॉस्ट्राइकिडी",
-        "यूरीडोस्पोर"
+        "समयुग्मजों में उत्परिवर्तन दर पूरी तरह रुक जाती है",
+        "हर पीढ़ी में संकर ओज लगातार बढ़ता है",
+        "एपिस्टैटिक जीन सभी प्रभावी एलील को दबा देते हैं",
+        "शुद्ध वंशक्रम की भिन्नता केवल पर्यावरणीय होती है"
       ],
-      "a": 1,
-      "ee": "Verified concept: All variation within pure line is environmental — All plants in a pure line share the exact same homozygous genotype; any phenotypic difference among them is purely environmental (non-heritable), so selection within it yields zero genetic gain.",
-      "eh": "सत्यापित तथ्य: शुद्ध वंशक्रम के भीतर सारी विविधता पर्यावरणीय है — शुद्ध वंशक्रम के सभी पौधे आनुवंशिक रूप से एकसमान समयुग्मजी होते हैं; उनमें दिखने वाला अंतर केवल पर्यावरणीय (अ-वंशागत) होता है।"
+      "a": 3,
+      "ee": "All plants in a pure line share the same homozygous genotype. Any phenotypic variation observed among them is purely environmental and non-heritable, so selection yields zero genetic gain.",
+      "eh": "शुद्ध वंशक्रम (प्योर लाइन) के सभी पौधों का समयुग्मजी जीनोटाइप समान होता है। उनके बीच दिखने वाली कोई भी भिन्नता केवल पर्यावरणीय और अवंसानुगत होती है, इसलिए चयन से कोई आनुवंशिक लाभ नहीं मिलता।"
     },
     {
       "s": "A",

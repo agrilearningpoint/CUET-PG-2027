@@ -94,44 +94,44 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"For an r × c contingency table, df = (r − 1)(c − 1) = (2 − 1)(2 − 1) = 1 (Yates' continuity correction is applied when expected cell frequency < 5).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"r × c आसंग तालिका में df = (r − 1)(c − 1) = (2 − 1)(2 − 1) = 1।\"?",
+      "qe": "How many degrees of freedom are used for a chi-square test of independence on a 2 × 2 contingency table?",
+      "qh": "2 × 2 आसंग सारणी (contingency table) पर स्वतंत्रता के काई-स्क्वायर परीक्षण के लिए कितनी स्वातंत्र्य कोटियाँ (degrees of freedom) उपयोग होती हैं?",
       "oe": [
-        "Gibberellin (GA3)",
-        "Wettable sulphur (0.2%)",
-        "Trichogramma chilonis",
-        "1 degree of freedom"
+        "1 degree of freedom",
+        "2 degrees of freedom",
+        "3 degrees of freedom",
+        "4 degrees of freedom"
       ],
       "oh": [
-        "जिबरेलिन (GA3)",
-        "घुलनशील गंधक (0.2%)",
-        "ट्राइकोग्रामा काइलोनिस",
-        "1 स्वातंत्र्य कोटि"
+        "1 स्वातंत्र्य कोटि",
+        "2 स्वातंत्र्य कोटियाँ",
+        "3 स्वातंत्र्य कोटियाँ",
+        "4 स्वातंत्र्य कोटियाँ"
       ],
-      "a": 3,
-      "ee": "Verified concept: 1 degree of freedom — For an r × c contingency table, df = (r − 1)(c − 1) = (2 − 1)(2 − 1) = 1 (Yates' continuity correction is applied when expected cell frequency < 5).",
-      "eh": "सत्यापित तथ्य: 1 स्वातंत्र्य कोटि — r × c आसंग तालिका में df = (r − 1)(c − 1) = (2 − 1)(2 − 1) = 1।"
+      "a": 0,
+      "ee": "For an r × c contingency table, df = (r − 1)(c − 1). For a 2 × 2 table, df = (2 − 1)(2 − 1) = 1.",
+      "eh": "r × c आसंग सारणी के लिए स्वातंत्र्य कोटि (df) = (r − 1)(c − 1) होती है; अतः 2 × 2 सारणी के लिए df = 1 होगी।"
     },
     {
       "s": "A",
       "source_type": "Combined_N15_N16",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sandy soils have large macropores (draining rapidly under gravity) and very few capillary micropores; silt-loam soils offer the optimal balance of macropor\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"बलुई मृदा में बड़े वृहत रंध्र (Macropores) अधिक होते हैं जिनसे पानी गुरुत्व से बह जाता है, जबकि सिल्ट-दोमट में केशिका सूक्ष्म रंध्र अधिक होते हैं।\"?",
+      "qe": "Why do sandy soils drain rapidly under gravity and exhibit low available water-holding capacity?",
+      "qh": "बलुई मृदाएँ गुरुत्वाकर्षण के अधीन तेजी से जल निकास क्यों करती हैं और उनमें उपलब्ध जल धारण क्षमता कम क्यों होती है?",
       "oe": [
-        "Bitter pit",
-        "Apply inputs site-specifically by zone",
+        "Excessive swelling of montmorillonite clay",
         "Dominance of macropores over micropores",
-        "Sulphate of Potash (K2SO4, 50% K2O)"
+        "Very high organic humus content",
+        "Strong cementing by calcium carbonate"
       ],
       "oh": [
-        "बिटर पिट",
-        "क्षेत्र-विशिष्ट मात्रा में आदान प्रयोग",
-        "वृहत रंध्रों की अधिकता व कम सूक्ष्म रंध्र",
-        "सल्फेट ऑफ पोटाश (K2SO4, 50% K2O)"
+        "मॉन्टमोरिलोनाइट क्ले का अत्यधिक फूलना",
+        "सूक्ष्मरंध्रों की अपेक्षा स्थूलरंध्रों की प्रधानता",
+        "अत्यधिक जैविक ह्यूमस की मात्रा",
+        "कैल्शियम कार्बोनेट द्वारा मजबूत बंधन"
       ],
-      "a": 2,
-      "ee": "Verified concept: Dominance of macropores over micropores — Sandy soils have large macropores (draining rapidly under gravity) and very few capillary micropores; silt-loam soils offer the optimal balance of macropores and water-retaining micropores.",
-      "eh": "सत्यापित तथ्य: वृहत रंध्रों की अधिकता व कम सूक्ष्म रंध्र — बलुई मृदा में बड़े वृहत रंध्र (Macropores) अधिक होते हैं जिनसे पानी गुरुत्व से बह जाता है, जबकि सिल्ट-दोमट में केशिका सूक्ष्म रंध्र अधिक होते हैं।"
+      "a": 1,
+      "ee": "Sandy soils are dominated by large macropores that drain quickly under gravity and contain very few capillary micropores for retaining plant-available water.",
+      "eh": "बलुई मृदाओं में बड़े स्थूलरंध्र (macropores) अधिक होते हैं जो पानी जल्दी बहा देते हैं, जबकि जल रोकने वाले सूक्ष्मरंध्र (micropores) बहुत कम होते हैं।"
     },
     {
       "s": "A",
@@ -220,23 +220,23 @@
     {
       "s": "A",
       "source_type": "Combined_N15_N16",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Area of USDA Soil Orders in India: Inceptisols (~39.7%, #1) > Entisols (~28%, #2) > Alfisols (~13.5%) > Vertisols (~8.5%) > Aridisols (~4.3%).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"भारत में मृदा गणों का क्षेत्रफल क्रम: इनसेप्टिसोल (~39.7%) > एंटिसोल (~28%) > एल्फिसोल (~13.5%) > वर्टिसोल (~8.5%)।\"?",
+      "qe": "Which USDA soil order covers the largest geographical area in India?",
+      "qh": "भारत में सर्वाधिक भौगोलिक क्षेत्रफल किस USDA मृदा गण (soil order) के अंतर्गत आता है?",
       "oe": [
-        "Bitter pit",
-        "(Net price received by farmer / Retail price) x 100",
-        "Air layering (Gootee)",
-        "Inceptisols"
+        "Entisols",
+        "Alfisols",
+        "Inceptisols",
+        "Vertisols"
       ],
       "oh": [
-        "बिटर पिट",
-        "(किसान को शुद्ध मूल्य / खुदरा मूल्य) × 100",
-        "वायु दाब (गूटी बांधना)",
-        "इनसेप्टिसोल"
+        "एंटिसोल्स",
+        "अल्फीसोल्स",
+        "इनसेप्टीसोल्स",
+        "वर्टिसोल्स"
       ],
-      "a": 3,
-      "ee": "Verified concept: Inceptisols — Area of USDA Soil Orders in India: Inceptisols (~39.7%, #1) > Entisols (~28%, #2) > Alfisols (~13.5%) > Vertisols (~8.5%) > Aridisols (~4.3%).",
-      "eh": "सत्यापित तथ्य: इनसेप्टिसोल — भारत में मृदा गणों का क्षेत्रफल क्रम: इनसेप्टिसोल (~39.7%) > एंटिसोल (~28%) > एल्फिसोल (~13.5%) > वर्टिसोल (~8.5%)।"
+      "a": 2,
+      "ee": "Among USDA soil orders in India, Inceptisols occupy the largest area (~39.7%), followed by Entisols (~28%), Alfisols (~13.5%), and Vertisols (~8.5%).",
+      "eh": "भारत में इनसेप्टीसोल्स सर्वाधिक क्षेत्रफल (~39.7%) में फैले हैं, उसके बाद एंटिसोल्स (~28%), अल्फीसोल्स (~13.5%) और वर्टिसोल्स (~8.5%) आते हैं।"
     },
     {
       "s": "A",
@@ -325,23 +325,23 @@
     {
       "s": "A",
       "source_type": "Combined_N15_N16",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sulfosulfuron (and clodinafop-propargyl or pinoxaden) selectively controls isoproturon-resistant Phalaris minor post-emergence in wheat by inhibiting ALS/A\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सल्फोसल्फ्यूरॉन गेहूँ में आइसोप्रोट्यूरॉन-प्रतिरोधी मंडूसी के अंकुरण-पश्चात नियंत्रण के लिए सर्वाधिक प्रभावी चयनात्मक शाकनाशी है।\"?",
+      "qe": "Which post-emergence herbicide selectively controls isoproturon-resistant Phalaris minor in wheat?",
+      "qh": "गेहूँ में आइसोप्रोट्यूरॉन-प्रतिरोधी फैलेरिस माइनर (गुल्ली-डंडा) के चयनात्मक नियंत्रण के लिए किस पोस्ट-इमर्जेंस शाकनाशी का प्रयोग किया जाता है?",
       "oe": [
-        "Katte (Mosaic) disease",
-        "Sulfosulfuron",
-        "Apply inputs site-specifically by zone",
-        "Azospirillum"
+        "Atrazine",
+        "Pendimethalin",
+        "Paraquat",
+        "Sulfosulfuron"
       ],
       "oh": [
-        "कट्टे (मोज़ेक) रोग",
-        "सल्फोसल्फ्यूरॉन",
-        "क्षेत्र-विशिष्ट मात्रा में आदान प्रयोग",
-        "एजोस्पाइरिलम"
+        "एट्राजीन",
+        "पेंडीमेथालिन",
+        "पैराक्वाट",
+        "सल्फोसल्फ्यूरॉन"
       ],
-      "a": 1,
-      "ee": "Verified concept: Sulfosulfuron — Sulfosulfuron (and clodinafop-propargyl or pinoxaden) selectively controls isoproturon-resistant Phalaris minor post-emergence in wheat by inhibiting ALS/ACCase enzymes.",
-      "eh": "सत्यापित तथ्य: सल्फोसल्फ्यूरॉन — सल्फोसल्फ्यूरॉन गेहूँ में आइसोप्रोट्यूरॉन-प्रतिरोधी मंडूसी के अंकुरण-पश्चात नियंत्रण के लिए सर्वाधिक प्रभावी चयनात्मक शाकनाशी है।"
+      "a": 3,
+      "ee": "Sulfosulfuron (along with clodinafop-propargyl and pinoxaden) selectively controls isoproturon-resistant Phalaris minor post-emergence in wheat.",
+      "eh": "सल्फोसल्फ्यूरॉन (तथा क्लोडिनाफॉप व पिनोक्साडेन) गेहूँ में आइसोप्रोट्यूरॉन-प्रतिरोधी गुल्ली-डंडा (Phalaris minor) का पोस्ट-इमर्जेंस नियंत्रण करता है।"
     },
     {
       "s": "A",
@@ -430,23 +430,23 @@
     {
       "s": "A",
       "source_type": "Combined_N15_N16",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"A cybrid combines the nuclear genome of one parent with the cytoplasmic genomes (mitochondria/chloroplasts) of both or the donor parent—widely used to tran\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"साइब्रिड में एक जनक का केंद्रक और दोनों (या दाता) का कोशिकाद्रव्य होता है, जिसका प्रमुख उपयोग कोशिकाद्रव्यी नर बंध्यता (CMS) स्थानांतरण में होता है।\"?",
+      "qe": "How does a cybrid differ cytogenetically from a typical somatic hybrid produced by protoplast fusion?",
+      "qh": "प्रोटोप्लास्ट संलयन से प्राप्त साइब्रिड (cybrid) एक सामान्य कायिक संकर से कोशिका-आनुवंशिक रूप से किस प्रकार भिन्न होता है?",
       "oe": [
-        "Gene-for-gene hypothesis",
-        "T-DNA region",
         "Cybrid has one nucleus and mixed cytoplasm",
-        "Standard heterosis"
+        "Cybrid has two nuclei and no cytoplasm",
+        "Cybrid lacks both mitochondria and chloroplasts",
+        "Cybrid arises solely from sexual fertilization"
       ],
       "oh": [
-        "जीन-फॉर-जीन परिकल्पना",
-        "T-DNA क्षेत्र",
-        "साइब्रिड में एक केंद्रक व मिश्रित कोशिकाद्रव्य",
-        "मानक (आर्थिक) संकर ओज"
+        "साइब्रिड में एक केंद्रक व मिश्रित कोशिकाद्रव्य होता है",
+        "साइब्रिड में दो केंद्रक व कोशिकाद्रव्य नहीं होता",
+        "साइब्रिड में माइटोकॉन्ड्रिया व क्लोरोप्लास्ट नहीं होते",
+        "साइब्रिड केवल लैंगिक निषेचन से बनता है"
       ],
-      "a": 2,
-      "ee": "Verified concept: Cybrid has one nucleus and mixed cytoplasm — A cybrid combines the nuclear genome of one parent with the cytoplasmic genomes (mitochondria/chloroplasts) of both or the donor parent—widely used to transfer CMS.",
-      "eh": "सत्यापित तथ्य: साइब्रिड में एक केंद्रक व मिश्रित कोशिकाद्रव्य — साइब्रिड में एक जनक का केंद्रक और दोनों (या दाता) का कोशिकाद्रव्य होता है, जिसका प्रमुख उपयोग कोशिकाद्रव्यी नर बंध्यता (CMS) स्थानांतरण में होता है।"
+      "a": 0,
+      "ee": "A cybrid retains the nuclear genome of one parent while combining the cytoplasmic genomes (mitochondria/chloroplasts) of both parents, making it useful for CMS transfer.",
+      "eh": "साइब्रिड में एक जनक का केंद्रक तथा दोनों जनकों का मिश्रित कोशिकाद्रव्य होता है, जिससे इसका उपयोग CMS स्थानांतरण में किया जाता है।"
     },
     {
       "s": "A",

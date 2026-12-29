@@ -10,23 +10,23 @@
     {
       "s": "A",
       "source_type": "Combined_N07_N08",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Vitamin coenzymes: B1 (Thiamine) -> TPP; B2 (Riboflavin) -> FAD/FMN; B3 (Niacin) -> NAD+/NADP+; B5 (Pantothenic acid) -> Coenzyme A.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"नियासिन (B3) से NAD+/NADP+, राइबोफ्लेविन (B2) से FAD/FMN, थायमीन (B1) से TPP और B5 से कोएंजाइम-A बनता है।\"?",
+      "qe": "Which B-complex vitamin acts as the biochemical precursor for the coenzymes NAD⁺ and NADP⁺?",
+      "qh": "कौन-सा बी-कॉम्प्लेक्स विटामिन कोएंजाइम NAD⁺ और NADP⁺ के जैव-रासायनिक पूर्वगामी के रूप में कार्य करता है?",
       "oe": [
-        "Leaf greenness and chlorophyll density",
-        "Completely Randomized Design",
-        "Beyond 100 meters with sun direction",
+        "Thiamine (Vitamin B1)",
+        "Riboflavin (Vitamin B2)",
+        "Pantothenic acid (Vitamin B5)",
         "Niacin (Vitamin B3)"
       ],
       "oh": [
-        "पत्ती की हरियाली और क्लोरोफिल घनत्व",
-        "पूर्णतः यादृच्छिक अभिकल्प (CRD)",
-        "100 मीटर से दूर सूर्य की दिशा सहित",
+        "थायमिन (विटामिन B1)",
+        "राइबोफ्लेविन (विटामिन B2)",
+        "पैंटोथेनिक अम्ल (विटामिन B5)",
         "नियासिन (विटामिन B3)"
       ],
       "a": 3,
-      "ee": "Verified concept: Niacin (Vitamin B3) — Vitamin coenzymes: B1 (Thiamine) -> TPP; B2 (Riboflavin) -> FAD/FMN; B3 (Niacin) -> NAD+/NADP+; B5 (Pantothenic acid) -> Coenzyme A.",
-      "eh": "सत्यापित तथ्य: नियासिन (विटामिन B3) — नियासिन (B3) से NAD+/NADP+, राइबोफ्लेविन (B2) से FAD/FMN, थायमीन (B1) से TPP और B5 से कोएंजाइम-A बनता है।"
+      "ee": "Niacin (Vitamin B3) forms the nicotinamide coenzymes NAD⁺ and NADP⁺. Thiamine gives TPP, riboflavin gives FAD/FMN, and pantothenic acid gives Coenzyme A.",
+      "eh": "नियासिन (विटामिन B3) NAD⁺ और NADP⁺ बनाता है, जबकि B1 से TPP, B2 से FAD/FMN तथा B5 से कोएंजाइम A बनता है।"
     },
     {
       "s": "A",
@@ -115,23 +115,23 @@
     {
       "s": "A",
       "source_type": "Combined_N07_N08",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Trap crops attract insect pests away from the main cash crop; guard crops (e.g., safflower around chickpea) protect mechanically against stray cattle/wind.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"जाल फसलें (Trap Crops) कीटों को मुख्य फसल से दूर आकर्षित करती हैं, जबकि रक्षक फसलें पशुओं या हवा से सुरक्षा देती हैं।\"?",
+      "qe": "Which cropping strategy involves growing a preferred host crop around the main crop to lure insect pests away from it?",
+      "qh": "मुख्य फसल से कीटों को दूर आकर्षित करने के लिए उसके चारों ओर पसंदीदा परपोषी फसल उगाने की विधि को क्या कहते हैं?",
       "oe": [
-        "Lower (abaxial) leaf surface",
         "Trap cropping",
-        "Completely Randomized Design",
-        "Loose smut of wheat"
+        "Guard cropping",
+        "Relay cropping",
+        "Ratoon cropping"
       ],
       "oh": [
-        "पत्ती की निचली सतह पर",
-        "जाल फसल (Trap)",
-        "पूर्णतः यादृच्छिक अभिकल्प (CRD)",
-        "गेहूँ का अनावृत कंडुआ"
+        "ट्रैप क्रॉपिंग (फंदा फसल)",
+        "गार्ड क्रॉपिंग (रक्षक फसल)",
+        "रिले क्रॉपिंग",
+        "रैटून क्रॉपिंग (पेड़ी फसल)"
       ],
-      "a": 1,
-      "ee": "Verified concept: Trap cropping — Trap crops attract insect pests away from the main cash crop; guard crops (e.g., safflower around chickpea) protect mechanically against stray cattle/wind.",
-      "eh": "सत्यापित तथ्य: जाल फसल (Trap) — जाल फसलें (Trap Crops) कीटों को मुख्य फसल से दूर आकर्षित करती हैं, जबकि रक्षक फसलें पशुओं या हवा से सुरक्षा देती हैं।"
+      "a": 0,
+      "ee": "Trap crops lure insect pests away from the main cash crop for targeted control. Guard crops (e.g., safflower around chickpea) provide mechanical protection against stray cattle or wind.",
+      "eh": "ट्रैप फसलें कीटों को मुख्य नकदी फसल से दूर आकर्षित करती हैं, जबकि गार्ड फसलें (जैसे चने के चारों ओर कुसुम) आवारा पशुओं या हवा से यांत्रिक सुरक्षा देती हैं।"
     },
     {
       "s": "A",
@@ -178,23 +178,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Empirical Rule for Normal Distribution: μ ± 1σ = 68.27%, μ ± 2σ = 95.45% (μ ± 1.96σ = 95.0%), and μ ± 3σ = 99.73%.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"प्रसामान्य बंटन नियम: μ ± 1σ = 68.27%, μ ± 2σ = 95.45% तथा μ ± 3σ = 99.73% प्रेक्षण आते हैं।\"?",
+      "qe": "In a standard normal distribution, approximately what percentage of observations fall within two standard deviations of the mean (μ ± 2σ)?",
+      "qh": "मानक प्रसामान्य बंटन (Normal distribution) में माध्य के दो मानक विचलन (μ ± 2σ) के भीतर लगभग कितने प्रतिशत प्रेक्षण आते हैं?",
       "oe": [
-        "23–25 °C",
-        "Imidacloprid",
+        "68.27 percent",
         "95.45 percent",
-        "Polyetic"
+        "99.73 percent",
+        "50.00 percent"
       ],
       "oh": [
-        "23–25 °C",
-        "इमिडाक्लोप्रिड",
+        "68.27 प्रतिशत",
         "95.45 प्रतिशत",
-        "पॉलीएटिक (Polyetic)"
+        "99.73 प्रतिशत",
+        "50.00 प्रतिशत"
       ],
-      "a": 2,
-      "ee": "Verified concept: 95.45 percent — Empirical Rule for Normal Distribution: μ ± 1σ = 68.27%, μ ± 2σ = 95.45% (μ ± 1.96σ = 95.0%), and μ ± 3σ = 99.73%.",
-      "eh": "सत्यापित तथ्य: 95.45 प्रतिशत — प्रसामान्य बंटन नियम: μ ± 1σ = 68.27%, μ ± 2σ = 95.45% तथा μ ± 3σ = 99.73% प्रेक्षण आते हैं।"
+      "a": 1,
+      "ee": "By the Empirical Rule for normal distributions, μ ± 1σ encloses 68.27%, μ ± 2σ encloses 95.45%, and μ ± 3σ encloses 99.73% of observations.",
+      "eh": "प्रसामान्य बंटन के आनुभविक नियम के अनुसार μ ± 1σ में 68.27%, μ ± 2σ में 95.45% और μ ± 3σ में 99.73% प्रेक्षण आते हैं।"
     },
     {
       "s": "A",
@@ -220,23 +220,23 @@
     {
       "s": "A",
       "source_type": "Combined_N07_N08",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Small cardamom (Elettaria cardamomum) is the 'Queen of Spices' (family Zingiberaceae), whereas Black pepper (Piper nigrum) is the 'King of Spices'.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"छोटी इलायची (Elettaria cardamomum) को मसालों की रानी तथा काली मिर्च (Piper nigrum) को मसालों का राजा कहा जाता है।\"?",
+      "qe": "Which spice crop belonging to the family Zingiberaceae is universally known as the 'Queen of Spices'?",
+      "qh": "ज़िंगिबेरेसी कुल से संबंधित किस मसाला फसल को 'मसालों की रानी' (Queen of Spices) कहा जाता है?",
       "oe": [
+        "Black pepper (Piper nigrum)",
+        "Cinnamon (Cinnamomum verum)",
         "Small cardamom (Elettaria cardamomum)",
-        "Novelty, Distinctness, Uniformity, Stability",
-        "Targeted grain yield",
-        "Variance ×4, SD ×2"
+        "Clove (Syzygium aromaticum)"
       ],
       "oh": [
+        "काली मिर्च (Piper nigrum)",
+        "दालचीनी (Cinnamomum verum)",
         "छोटी इलायची (Elettaria cardamomum)",
-        "नवीनता, विशिष्टता, एकरूपता, स्थिरता (NDUS)",
-        "लक्षित दाना उपज",
-        "प्रसरण 4 गुना, SD 2 गुना"
+        "लौंग (Syzygium aromaticum)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Small cardamom (Elettaria cardamomum) — Small cardamom (Elettaria cardamomum) is the 'Queen of Spices' (family Zingiberaceae), whereas Black pepper (Piper nigrum) is the 'King of Spices'.",
-      "eh": "सत्यापित तथ्य: छोटी इलायची (Elettaria cardamomum) — छोटी इलायची (Elettaria cardamomum) को मसालों की रानी तथा काली मिर्च (Piper nigrum) को मसालों का राजा कहा जाता है।"
+      "a": 2,
+      "ee": "Small cardamom (Elettaria cardamomum, family Zingiberaceae) is the 'Queen of Spices', whereas black pepper (Piper nigrum) is the 'King of Spices'.",
+      "eh": "छोटी इलायची (Elettaria cardamomum, कुल ज़िंगिबेरेसी) 'मसालों की रानी' है, जबकि काली मिर्च (Piper nigrum) 'मसालों का राजा' कहलाती है।"
     },
     {
       "s": "A",
@@ -325,23 +325,23 @@
     {
       "s": "A",
       "source_type": "Combined_N07_N08",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Furrow irrigation wets only 20–50% of the soil surface between ridges, keeping the crop crown dry, reducing crusting, and saving 20–30% water over flooding\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"कूँड़ सिंचाई में पानी केवल मेड़ों के बीच बहता है, जिससे फसल का तना सूखा रहता है और 20–30% जल की बचत होती है।\"?",
+      "qe": "Which surface irrigation method wets only 20–50% of the soil surface between ridges, keeps the crop crown dry, and saves 20–30% water over flooding?",
+      "qh": "कौन-सी सतही सिंचाई विधि मेड़ों के बीच केवल 20–50% मृदा सतह को गीला करती है, पौधे के तने को सूखा रखती है और 20–30% जल बचाती है?",
       "oe": [
-        "Chickpea and Lentil",
-        "Weather extremes and rainfall",
-        "18 ATP and 12 NADPH",
+        "Wild flooding",
+        "Border strip irrigation",
+        "Check basin irrigation",
         "Furrow irrigation"
       ],
       "oh": [
-        "चना एवं मसूर",
-        "मौसम की चरम सीमाएँ व वर्षा",
-        "18 ATP और 12 NADPH",
-        "कूँड़ (Furrow) सिंचाई"
+        "खुली प्लावन सिंचाई",
+        "बॉर्डर पट्टी सिंचाई",
+        "चेक बेसिन सिंचाई",
+        "कूँड़ (फरो) सिंचाई"
       ],
       "a": 3,
-      "ee": "Verified concept: Furrow irrigation — Furrow irrigation wets only 20–50% of the soil surface between ridges, keeping the crop crown dry, reducing crusting, and saving 20–30% water over flooding.",
-      "eh": "सत्यापित तथ्य: कूँड़ (Furrow) सिंचाई — कूँड़ सिंचाई में पानी केवल मेड़ों के बीच बहता है, जिससे फसल का तना सूखा रहता है और 20–30% जल की बचत होती है।"
+      "ee": "Furrow irrigation directs water through channels between ridges, wetting only 20–50% of the soil surface, reducing crusting, and saving 20–30% water compared with flooding.",
+      "eh": "कूँड़ सिंचाई मेड़ों के बीच 20–50% सतह को गीला करती है, जिससे पपड़ी नहीं बनती और प्लावन सिंचाई की तुलना में 20–30% पानी की बचत होती है।"
     },
     {
       "s": "A",
@@ -430,23 +430,23 @@
     {
       "s": "A",
       "source_type": "Combined_N07_N08",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Nikolai Vavilov proposed 8 main centers (and 3 sub-centers) of origin of cultivated plants based on maximum diversity of wild relatives and landraces.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एन.आई. वैविलोव ने जंगली संबंधियों व स्थानीय किस्मों की अधिकतम विविधता के आधार पर 8 मुख्य उत्पत्ति केंद्र प्रस्तावित किए।\"?",
+      "qe": "Which Russian scientist proposed eight primary centers (and three sub-centers) of origin of cultivated plants based on maximum genetic diversity?",
+      "qh": "किस रूसी वैज्ञानिक ने अधिकतम आनुवंशिक विविधता के आधार पर कृषित पौधों की उत्पत्ति के आठ मुख्य केंद्र (एवं तीन उप-केंद्र) प्रस्तावित किए थे?",
       "oe": [
-        "4.00 HP",
-        "25–30 cm",
-        "Weather extremes and rainfall",
-        "N.I. Vavilov"
+        "N.I. Vavilov",
+        "G.J. Mendel",
+        "N.E. Borlaug",
+        "T.H. Morgan"
       ],
       "oh": [
-        "4.00 अश्वशक्ति",
-        "25–30 सेमी",
-        "मौसम की चरम सीमाएँ व वर्षा",
-        "एन.आई. वैविलोव"
+        "एन.आई. वाविलोव",
+        "जी.जे. मेंडल",
+        "एन.ई. बोरलॉग",
+        "टी.एच. मॉर्गन"
       ],
-      "a": 3,
-      "ee": "Verified concept: N.I. Vavilov — Nikolai Vavilov proposed 8 main centers (and 3 sub-centers) of origin of cultivated plants based on maximum diversity of wild relatives and landraces.",
-      "eh": "सत्यापित तथ्य: एन.आई. वैविलोव — एन.आई. वैविलोव ने जंगली संबंधियों व स्थानीय किस्मों की अधिकतम विविधता के आधार पर 8 मुख्य उत्पत्ति केंद्र प्रस्तावित किए।"
+      "a": 0,
+      "ee": "Nikolai I. Vavilov proposed 8 main centers (and 3 sub-centers) of origin of cultivated plants based on regions with maximum diversity of wild relatives and landraces.",
+      "eh": "निकोलाई वाविलोव ने जंगली संबंधियों और स्थानीय प्रजातियों की अधिकतम विविधता वाले क्षेत्रों के आधार पर उत्पत्ति के 8 मुख्य केंद्र प्रस्तावित किए थे।"
     },
     {
       "s": "A",

@@ -94,23 +94,23 @@
     {
       "s": "A",
       "source_type": "Combined_N15_N16",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Under delayed monsoon onset, replacing long-duration cereals/cotton with short-duration pulses (moong, urad, cowpea, horsegram) or oilseeds (sesame) ensure\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मानसून में देरी होने पर लंबी अवधि की फसलों के स्थान पर कम अवधि की दलहन (मूंग, उड़द, लोबिया) अपनाना सर्वोत्तम आकस्मिक उपाय है।\"?",
+      "qe": "Which contingency crop strategy is recommended under a delayed monsoon onset?",
+      "qh": "मानसून के देरी से आगमन की स्थिति में कौन सी आकस्मिक फसल रणनीति अनुशंसित की जाती है?",
       "oe": [
-        "CCS NIAM",
-        "Sutton and Boveri",
-        "Switch to short-duration pulses",
-        "Chloroplast -> Peroxisome -> Mitochondrion"
+        "Shift to long-duration deep-water rice",
+        "Increase seed rate of late-sown cotton",
+        "Switch to short-duration pulses or sesame",
+        "Keep fields permanently flooded till winter"
       ],
       "oh": [
-        "CCS नियाम",
-        "सटन और बोवेरी",
-        "कम अवधि की दलहन अपनाना",
-        "हरितलवक → परॉक्सीसोम → माइटोकॉन्ड्रिया"
+        "लंबी अवधि के गहरे पानी वाले धान की खेती करें",
+        "देरी से बोए जाने वाले कपास की बीज दर बढ़ाएं",
+        "कम अवधि की दलहन या तिल की ओर स्विच करें",
+        "शीतकाल तक खेतों में स्थायी जलभराव रखें"
       ],
       "a": 2,
-      "ee": "Verified concept: Switch to short-duration pulses — Under delayed monsoon onset, replacing long-duration cereals/cotton with short-duration pulses (moong, urad, cowpea, horsegram) or oilseeds (sesame) ensures assured harvest.",
-      "eh": "सत्यापित तथ्य: कम अवधि की दलहन अपनाना — मानसून में देरी होने पर लंबी अवधि की फसलों के स्थान पर कम अवधि की दलहन (मूंग, उड़द, लोबिया) अपनाना सर्वोत्तम आकस्मिक उपाय है।"
+      "ee": "When monsoon onset is delayed, replacing long-duration cereals or cotton with short-duration pulses (moong, urad, cowpea, horsegram) or oilseeds (sesame) ensures an assured harvest.",
+      "eh": "मानसून के विलंब से आने पर लंबी अवधि के अनाज या कपास के स्थान पर कम अवधि की दलहनी फसलें (मूंग, उड़द, लोबिया) या तिल बोने से सुनिश्चित उपज प्राप्त होती है।"
     },
     {
       "s": "A",
@@ -199,23 +199,23 @@
     {
       "s": "A",
       "source_type": "Combined_N15_N16",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"In the K+-malate pump mechanism (Levitt), starch breakdown in guard cells produces PEP -> OAA -> malate²- to balance K+ influx, lowering Ψs and pulling wat\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"रक्षक कोशिकाओं में स्टार्च से मैलेट²⁻ ऋणायन बनता है जो K+ का आवेश संतुलन कर परासरण विभव घटाता है और जल प्रवेश से रंध्र खोलता है।\"?",
+      "qe": "In Levitt's K⁺–malate pump theory, which anion balances K⁺ influx into guard cells?",
+      "qh": "लेविट के K⁺–मैलेट पंप सिद्धांत में, रक्षक कोशिकाओं में K⁺ अंतर्वाह को कौन सा ऋणायन संतुलित करता है?",
       "oe": [
-        "Malate²- anion",
-        "Vertical suction",
-        "Tibia",
-        "King × Willow Leaf"
+        "Sulphate (SO4²⁻)",
+        "Nitrate (NO3⁻)",
+        "Phosphate (PO4³⁻)",
+        "Malate²⁻"
       ],
       "oh": [
-        "मैलेट²⁻ ऋणायन",
-        "ऊर्ध्वाधर सक्शन",
-        "टिबिया",
-        "किंग × विलो लीफ"
+        "सल्फेट (SO4²⁻)",
+        "नाइट्रेट (NO3⁻)",
+        "फॉस्फेट (PO4³⁻)",
+        "मैलेट²⁻ (Malate²⁻)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Malate²- anion — In the K+-malate pump mechanism (Levitt), starch breakdown in guard cells produces PEP -> OAA -> malate²- to balance K+ influx, lowering Ψs and pulling water in for turgor.",
-      "eh": "सत्यापित तथ्य: मैलेट²⁻ ऋणायन — रक्षक कोशिकाओं में स्टार्च से मैलेट²⁻ ऋणायन बनता है जो K+ का आवेश संतुलन कर परासरण विभव घटाता है और जल प्रवेश से रंध्र खोलता है।"
+      "a": 3,
+      "ee": "In the K⁺–malate mechanism of stomatal opening, starch breakdown forms PEP → OAA → malate²⁻, balancing K⁺ influx, lowering solute potential (Ψs), and drawing water in for turgor.",
+      "eh": "रंध्र खुलने के K⁺–मैलेट तंत्र में स्टार्च अपघटन से PEP → OAA → मैलेट²⁻ बनता है, जो K⁺ अंतर्वाह को संतुलित करता है और परासरण द्वारा जल खींचकर स्फीति उत्पन्न करता है।"
     },
     {
       "s": "A",
@@ -262,23 +262,23 @@
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Naiads are aquatic immature stages of hemimetabolous insects (dragonflies, damselflies, mayflies, stoneflies); terrestrial immatures of paurometabolous ins\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"हेमीमेटाबोलस जलीय कीटों (ड्रैगनफ्लाई, मेफ्लाई) की अपरिपक्व अवस्था नैयैड कहलाती है, जबकि स्थलीय कीटों में निम्फ होता है।\"?",
+      "qe": "What is the aquatic immature stage of hemimetabolous insects such as dragonflies, damselflies, and mayflies called?",
+      "qh": "ड्रैगनफ्लाई, डैमसेलफ्लाई और मेफ्लाई जैसे हेमीमेटाबोलस कीटों की जलीय अपरिपक्व अवस्था को क्या कहा जाता है?",
       "oe": [
-        "Yellow Vein Mosaic Virus",
-        "Schleichera oleosa (Kusum)",
         "Naiad",
-        "RTS: 10% TSS, 10% juice; Squash: 40% TSS, 25% juice"
+        "Nymph",
+        "Grub",
+        "Maggot"
       ],
       "oh": [
-        "पीत शिरा मोज़ेक विषाणु",
-        "श्लिचेरा ओलियोसा (कुसुम)",
         "नैयैड",
-        "RTS: 10% TSS, 10% रस; स्क्वैश: 40% TSS, 25% रस"
+        "निम्फ",
+        "ग्रब",
+        "मैगट"
       ],
-      "a": 2,
-      "ee": "Verified concept: Naiad — Naiads are aquatic immature stages of hemimetabolous insects (dragonflies, damselflies, mayflies, stoneflies); terrestrial immatures of paurometabolous insects are nymphs.",
-      "eh": "सत्यापित तथ्य: नैयैड — हेमीमेटाबोलस जलीय कीटों (ड्रैगनफ्लाई, मेफ्लाई) की अपरिपक्व अवस्था नैयैड कहलाती है, जबकि स्थलीय कीटों में निम्फ होता है।"
+      "a": 0,
+      "ee": "Naiads are the aquatic immature stages of hemimetabolous insects (dragonflies, damselflies, mayflies, stoneflies). Terrestrial immatures of paurometabolous insects are nymphs.",
+      "eh": "हेमीमेटाबोलस कीटों (ड्रैगनफ्लाई, डैमसेलफ्लाई, मेफ्लाई) की जलीय अपरिपक्व अवस्था को नैयैड कहते हैं, जबकि स्थलीय अपरिपक्व अवस्था निम्फ कहलाती है।"
     },
     {
       "s": "A",
@@ -304,23 +304,23 @@
     {
       "s": "A",
       "source_type": "Combined_N15_N16",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"A night-break flash of Red light (660 nm) converts Pr -> Pfr, inhibiting flowering in Short-Day Plants (reversible by immediate Far-Red light at 730 nm) wh\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"रात के बीच लाल प्रकाश (660 nm) Pr को Pfr में बदलकर अल्प-दिवसीय पौधों में पुष्पन रोक देता है (जिसे 730 nm सुदूर-लाल प्रकाश उलट सकता है)।\"?",
+      "qe": "How does a night-break flash of red light (660 nm) affect flowering in Short-Day Plants?",
+      "qh": "रात्रि के दौरान लाल प्रकाश (660 nm) की चमक लघु-दिवस पौधों (SDP) के पुष्पन को कैसे प्रभावित करती है?",
       "oe": [
-        "Sutton and Boveri",
-        "Inhibits flowering completely",
-        "Frost injury at flowering and podding",
-        "Elytra"
+        "It inhibits flowering completely",
+        "It accelerates early flowering",
+        "It induces male sterility only",
+        "It has no physiological effect"
       ],
       "oh": [
-        "सटन और बोवेरी",
-        "पुष्पन को पूर्णतः रोक देती है",
-        "पुष्पन व फली अवस्था में पाला क्षति",
-        "एलिट्रा"
+        "यह पुष्पन को पूर्णतः रोक देती है",
+        "यह शीघ्र पुष्पन को प्रेरित करती है",
+        "यह केवल नर बंध्यता उत्पन्न करती है",
+        "इसका कोई कार्यिकीय प्रभाव नहीं होता"
       ],
-      "a": 1,
-      "ee": "Verified concept: Inhibits flowering completely — A night-break flash of Red light (660 nm) converts Pr -> Pfr, inhibiting flowering in Short-Day Plants (reversible by immediate Far-Red light at 730 nm) while promoting flowering in Long-Day Plants.",
-      "eh": "सत्यापित तथ्य: पुष्पन को पूर्णतः रोक देती है — रात के बीच लाल प्रकाश (660 nm) Pr को Pfr में बदलकर अल्प-दिवसीय पौधों में पुष्पन रोक देता है (जिसे 730 nm सुदूर-लाल प्रकाश उलट सकता है)।"
+      "a": 0,
+      "ee": "A night-break flash of red light (660 nm) converts Pr to Pfr, inhibiting flowering in Short-Day Plants (reversible by immediate far-red light at 730 nm) while promoting flowering in Long-Day Plants.",
+      "eh": "रात्रि में लाल प्रकाश (660 nm) Pr को Pfr में बदलकर लघु-दिवस पौधों में पुष्पन को रोक देता है (जिसे 730 nm सुदूर-लाल प्रकाश से उलटा जा सकता है), जबकि दीर्घ-दिवस पौधों में पुष्पन बढ़ाता है।"
     },
     {
       "s": "A",
@@ -409,23 +409,23 @@
     {
       "s": "A",
       "source_type": "Combined_N15_N16",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"ICAR-CSSRI is at Karnal (Haryana, est. 1969); ICAR-NBSS&LUP is at Nagpur (Maharashtra); ICAR-IISS is at Bhopal; ICAR-IISWC is at Dehradun.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ICAR-CSSRI करनाल (हरियाणा) में और ICAR-NBSS&LUP नागपुर (महाराष्ट्र) में स्थित है; IISS भोपाल में और IISWC देहरादून में है।\"?",
+      "qe": "Where are ICAR-CSSRI and ICAR-NBSS&LUP headquartered in India, respectively?",
+      "qh": "भारत में ICAR-CSSRI और ICAR-NBSS&LUP के मुख्यालय क्रमशः कहाँ स्थित हैं?",
       "oe": [
-        "30 hybrids",
+        "Bhopal and Dehradun",
         "Karnal and Nagpur",
-        "Frost injury at flowering and podding",
-        "Tibia"
+        "Hisar and Jodhpur",
+        "Ludhiana and Pune"
       ],
       "oh": [
-        "30 संकर",
+        "भोपाल और देहरादून",
         "करनाल और नागपुर",
-        "पुष्पन व फली अवस्था में पाला क्षति",
-        "टिबिया"
+        "हिसार और जोधपुर",
+        "लुधियाना और पुणे"
       ],
       "a": 1,
-      "ee": "Verified concept: Karnal and Nagpur — ICAR-CSSRI is at Karnal (Haryana, est. 1969); ICAR-NBSS&LUP is at Nagpur (Maharashtra); ICAR-IISS is at Bhopal; ICAR-IISWC is at Dehradun.",
-      "eh": "सत्यापित तथ्य: करनाल और नागपुर — ICAR-CSSRI करनाल (हरियाणा) में और ICAR-NBSS&LUP नागपुर (महाराष्ट्र) में स्थित है; IISS भोपाल में और IISWC देहरादून में है।"
+      "ee": "ICAR-CSSRI (Central Soil Salinity Research Institute) is located at Karnal, Haryana (est. 1969), and ICAR-NBSS&LUP is at Nagpur, Maharashtra.",
+      "eh": "ICAR-CSSRI (केंद्रीय मृदा लवणता अनुसंधान संस्थान) करनाल (हरियाणा) में और ICAR-NBSS&LUP नागपुर (महाराष्ट्र) में स्थित है।"
     },
     {
       "s": "A",
@@ -514,23 +514,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Xanthomonas citri pv. malvacearum (formerly X. axonopodis pv. malvacearum) causes angular leaf spot/black arm; seed delinting with H2SO4 and streptocycline\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ज़ैंथोमोनास माल्वेसिएरम कपास में कोणीय पर्ण धब्बा (ब्लैक आर्म) रोग करता है; बीज का अम्ल-डिलिंटिंग व स्ट्रेप्टोसाइक्लिन छिड़काव इसे रोकता है।\"?",
+      "qe": "Which pathogen causes angular leaf spot (black arm) disease in cotton?",
+      "qh": "कपास में कोणीय पत्ती धब्बा (ब्लैक आर्म) रोग किस रोगजनक द्वारा होता है?",
       "oe": [
+        "Fusarium oxysporum f. sp. vasinfectum",
+        "Alternaria macrospora",
         "Xanthomonas citri pv. malvacearum",
-        "Source, Message, Channel, Receiver",
-        "Odonata",
-        "Peace Clause (Bali)"
+        "Ramularia areola"
       ],
       "oh": [
-        "ज़ैंथोमोनास सिट्राई pv. माल्वेसिएरम",
-        "स्रोत, संदेश, माध्यम (चैनल), ग्राही",
-        "ओडोनेटा",
-        "शांति खंड (बाली पीस क्लॉज़)"
+        "फ्यूजेरियम ऑक्सीस्पोरम f. sp. वासिंफेक्टम",
+        "ऑल्टरनेरिया मैक्रोस्पोरा",
+        "जैंथोमोनास सिट्री pv. माल्वेसियरम",
+        "रैमुलेरिया एरियोला"
       ],
-      "a": 0,
-      "ee": "Verified concept: Xanthomonas citri pv. malvacearum — Xanthomonas citri pv. malvacearum (formerly X. axonopodis pv. malvacearum) causes angular leaf spot/black arm; seed delinting with H2SO4 and streptocycline spray control it.",
-      "eh": "सत्यापित तथ्य: ज़ैंथोमोनास सिट्राई pv. माल्वेसिएरम — ज़ैंथोमोनास माल्वेसिएरम कपास में कोणीय पर्ण धब्बा (ब्लैक आर्म) रोग करता है; बीज का अम्ल-डिलिंटिंग व स्ट्रेप्टोसाइक्लिन छिड़काव इसे रोकता है।"
+      "a": 2,
+      "ee": "Angular leaf spot/black arm of cotton is caused by Xanthomonas citri pv. malvacearum (formerly X. axonopodis pv. malvacearum); H2SO4 seed delinting and streptocycline spray control it.",
+      "eh": "कपास का कोणीय पत्ती धब्बा (ब्लैक आर्म) रोग जैंथोमोनास सिट्री pv. माल्वेसियरम से होता है। H2SO4 से बीज डिलिंटिंग और स्ट्रेप्टोसाइक्लिन छिड़काव से इसका नियंत्रण होता है।"
     },
     {
       "s": "A",
@@ -619,23 +619,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Walter Sutton and Theodor Boveri (1902) proposed the Chromosomal Theory; T.H. Morgan later provided experimental proof using Drosophila.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सटन और बोवेरी (1902) ने गुणसूत्रीय सिद्धांत दिया और टी.एच. मॉर्गन ने ड्रोसोफिला पर इसका प्रायोगिक प्रमाण दिया।\"?",
+      "qe": "Who proposed the Chromosomal Theory of Inheritance in 1902?",
+      "qh": "1902 में वंशागति का गुणसूत्र सिद्धांत (Chromosomal Theory of Inheritance) किसने प्रस्तुत किया था?",
       "oe": [
-        "Sutton and Boveri",
-        "Pelshenke test",
-        "Protospacer adjacent motif",
-        "Bee space"
+        "Watson and Crick",
+        "Beadle and Tatum",
+        "Jacob and Monod",
+        "Sutton and Boveri"
       ],
       "oh": [
-        "सटन और बोवेरी",
-        "पेलशेंके परीक्षण",
-        "प्रोटोस्पेसर एडजेसेंट मोटिफ",
-        "बी स्पेस अंतराल"
+        "वाटसन और क्रिक",
+        "बीडल और टैटम",
+        "जैकब और मोनॉड",
+        "सटन और बोवेरी"
       ],
-      "a": 0,
-      "ee": "Verified concept: Sutton and Boveri — Walter Sutton and Theodor Boveri (1902) proposed the Chromosomal Theory; T.H. Morgan later provided experimental proof using Drosophila.",
-      "eh": "सत्यापित तथ्य: सटन और बोवेरी — सटन और बोवेरी (1902) ने गुणसूत्रीय सिद्धांत दिया और टी.एच. मॉर्गन ने ड्रोसोफिला पर इसका प्रायोगिक प्रमाण दिया।"
+      "a": 3,
+      "ee": "Walter Sutton and Theodor Boveri proposed the Chromosomal Theory of Inheritance in 1902. T.H. Morgan later provided experimental confirmation using Drosophila.",
+      "eh": "वाल्टर सटन और थियोडोर बोवेरी ने 1902 में वंशागति का गुणसूत्र सिद्धांत दिया था। टी.एच. मॉर्गन ने ड्रोसोफिला पर प्रयोगों द्वारा इसकी पुष्टि की।"
     },
     {
       "s": "A",
@@ -724,44 +724,44 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"IR-8 (Peta x DGWG, developed by Beachell & Khush at IRRI, 1966) sparked the rice Green Revolution; Jaya (TN-1 x T-141, S.V.S. Shastry, 1968) is India's 'Mi\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"IR-8 (पेटा × DGWG, IRRI 1966) विश्व का 'मिरेकल राइस' था, जबकि जया (1968, डॉ. एस.वी.एस. शास्त्री) भारत का 'मिरेकल राइस' कहलाता है।\"?",
+      "qe": "Which high-yielding semi-dwarf variety (Peta × DGWG) sparked the rice Green Revolution?",
+      "qh": "किस उच्च उपज वाली अर्ध-बौनी किस्म (Peta × DGWG) ने धान की हरित क्रांति की शुरुआत की थी?",
       "oe": [
-        "Repeating crops of the same botanical family",
         "IR-8",
-        "Flowering and grain filling",
-        "Gladiolus (Gladiolus grandiflorus)"
+        "Jaya",
+        "Padma",
+        "Sabarmati"
       ],
       "oh": [
-        "एक ही वानस्पतिक कुल की फसलें बार-बार दोहराना",
         "IR-8",
-        "पुष्पन एवं दाना भराव अवस्था",
-        "ग्लेडियोलस (Gladiolus grandiflorus)"
+        "जया",
+        "पद्मा",
+        "साबरमती"
       ],
-      "a": 1,
-      "ee": "Verified concept: IR-8 — IR-8 (Peta x DGWG, developed by Beachell & Khush at IRRI, 1966) sparked the rice Green Revolution; Jaya (TN-1 x T-141, S.V.S. Shastry, 1968) is India's 'Miracle Rice'.",
-      "eh": "सत्यापित तथ्य: IR-8 — IR-8 (पेटा × DGWG, IRRI 1966) विश्व का 'मिरेकल राइस' था, जबकि जया (1968, डॉ. एस.वी.एस. शास्त्री) भारत का 'मिरेकल राइस' कहलाता है।"
+      "a": 0,
+      "ee": "IR-8 (Peta × DGWG), developed by Beachell and Khush at IRRI in 1966, sparked the Asian rice Green Revolution. Jaya (TN-1 × T-141, 1968) is celebrated as India's 'Miracle Rice'.",
+      "eh": "IRRI में 1966 में बीचेल और खुश द्वारा विकसित IR-8 (Peta × DGWG) ने धान की हरित क्रांति शुरू की। जया (1968) को भारत का 'चमत्कारी धान' कहा जाता है।"
     },
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Lepidopteran caterpillars have 2–5 pairs of abdominal prolegs bearing tiny hooks (crochets); sawfly larvae have 6–8 pairs of prolegs WITHOUT crochets.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"लेपिडोप्टेरा कैटरपिलर में हुक (क्रॉशेट) सहित अधिकतम 5 जोड़ी प्रोलेग होते हैं, जबकि सॉफ्लाई लार्वा में 6–8 जोड़ी क्रॉशेट-रहित प्रोलेग होते हैं।\"?",
+      "qe": "How are lepidopteran caterpillars distinguished from sawfly larvae using prolegs?",
+      "qh": "उदर पैरों (प्रोलेग्स) के आधार पर लेपिडोप्टेरान इल्लियों को सॉफ्लाई लार्वा से कैसे पहचाना जाता है?",
       "oe": [
-        "Evaporate mid-air without wetting leaf foliage",
-        "M-9 (Malling 9)",
-        "Five or fewer proleg pairs with crochets",
-        "Dumping"
+        "6–8 proleg pairs without crochets",
+        "2–5 proleg pairs bearing crochets",
+        "Complete absence of abdominal prolegs",
+        "10 proleg pairs with terminal claws"
       ],
       "oh": [
-        "पत्तियों को गीला किए बिना हवा में वाष्पित हो जाती हैं",
-        "M-9 (मॉलिंग 9)",
-        "क्रॉशेट सहित 5 या कम प्रोलेग जोड़े",
-        "डंपिंग"
+        "क्रोशेट रहित 6–8 जोड़ी प्रोलेग्स",
+        "क्रोशेट युक्त 2–5 जोड़ी प्रोलेग्स",
+        "उदर प्रोलेग्स का पूर्ण अभाव",
+        "सिरे पर पंजों युक्त 10 जोड़ी प्रोलेग्स"
       ],
-      "a": 2,
-      "ee": "Verified concept: Five or fewer proleg pairs with crochets — Lepidopteran caterpillars have 2–5 pairs of abdominal prolegs bearing tiny hooks (crochets); sawfly larvae have 6–8 pairs of prolegs WITHOUT crochets.",
-      "eh": "सत्यापित तथ्य: क्रॉशेट सहित 5 या कम प्रोलेग जोड़े — लेपिडोप्टेरा कैटरपिलर में हुक (क्रॉशेट) सहित अधिकतम 5 जोड़ी प्रोलेग होते हैं, जबकि सॉफ्लाई लार्वा में 6–8 जोड़ी क्रॉशेट-रहित प्रोलेग होते हैं।"
+      "a": 1,
+      "ee": "Lepidopteran caterpillars have 2–5 pairs of abdominal prolegs equipped with tiny hooks (crochets), whereas sawfly larvae possess 6–8 pairs of prolegs without crochets.",
+      "eh": "लेपिडोप्टेरान इल्लियों में 2–5 जोड़ी प्रोलेग्स होते हैं जिन पर सूक्ष्म हुक (क्रोशेट) लगे होते हैं, जबकि सॉफ्लाई लार्वा में बिना क्रोशेट वाले 6–8 जोड़ी प्रोलेग्स होते हैं।"
     },
     {
       "s": "A",
@@ -808,23 +808,23 @@
     {
       "s": "A",
       "source_type": "Combined_N39_N40",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"SAR = Na / sqrt((Ca + Mg) / 2) = 16 / sqrt((4 + 4) / 2) = 16 / sqrt(4) = 16 / 2 = 8.0 (safe/low sodium hazard < 10).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"SAR = Na / √[(Ca + Mg)/2] = 16 / √[(4+4)/2] = 16 / 2 = 8.0।\"?",
+      "qe": "If irrigation water contains Na+ = 16 meq/L, Ca2+ = 4 meq/L, and Mg2+ = 4 meq/L, what is its Sodium Adsorption Ratio (SAR)?",
+      "qh": "यदि सिंचाई जल में Na+ = 16 meq/L, Ca2+ = 4 meq/L तथा Mg2+ = 4 meq/L हो, तो इसका सोडियम अधिशोषण अनुपात (SAR) क्या होगा?",
       "oe": [
+        "4.0",
         "8.0",
-        "Beauveria bassiana",
-        "PPV&FR Act, 2001",
-        "Globodera rostochiensis"
+        "12.0",
+        "16.0"
       ],
       "oh": [
+        "4.0",
         "8.0",
-        "ब्यूवेरिया बैसियाना",
-        "PPV&FR अधिनियम, 2001",
-        "ग्लोबोडेरा रोस्टोकिएन्सिस"
+        "12.0",
+        "16.0"
       ],
-      "a": 0,
-      "ee": "Verified concept: 8.0 — SAR = Na / sqrt((Ca + Mg) / 2) = 16 / sqrt((4 + 4) / 2) = 16 / sqrt(4) = 16 / 2 = 8.0 (safe/low sodium hazard < 10).",
-      "eh": "सत्यापित तथ्य: 8.0 — SAR = Na / √[(Ca + Mg)/2] = 16 / √[(4+4)/2] = 16 / 2 = 8.0।"
+      "a": 1,
+      "ee": "SAR = Na / sqrt((Ca + Mg) / 2) = 16 / sqrt((4 + 4) / 2) = 16 / sqrt(4) = 8.0. Since SAR is below 10, this water poses a low sodium hazard (S1 class).",
+      "eh": "SAR = Na / √[(Ca + Mg)/2] = 16 / √[(4+4)/2] = 16 / 2 = 8.0। चूँकि SAR 10 से कम है, यह जल निम्न सोडियम खतरे (S1 वर्ग) में आता है।"
     },
     {
       "s": "A",
@@ -934,23 +934,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Chaudhary Charan Singh National Institute of Agricultural Marketing (CCS NIAM, Jaipur) is India's apex agricultural marketing institute; MANAGE (Hyderabad)\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"चौधरी चरण सिंह राष्ट्रीय कृषि विपणन संस्थान (CCS NIAM, जयपुर) कृषि विपणन का शीर्ष संस्थान है; MANAGE (हैदराबाद) कृषि प्रसार हेतु है।\"?",
+      "qe": "Which is India's apex national institute dedicated to agricultural marketing, located at Jaipur?",
+      "qh": "जयपुर में स्थित भारत का कृषि विपणन (एग्रीकल्चरल मार्केटिंग) का शीर्ष राष्ट्रीय संस्थान कौन सा है?",
       "oe": [
-        "Pelshenke test",
+        "MANAGE",
         "CCS NIAM",
-        "Near-isogenic lines with different resistance genes",
-        "Nematospora gossypii"
+        "NAARM",
+        "NIPHM"
       ],
       "oh": [
-        "पेलशेंके परीक्षण",
-        "CCS नियाम",
-        "भिन्न प्रतिरोधी जीनों वाले निकट-समजीनी वंश",
-        "निमैटोस्पोरा गॉसीपी"
+        "मैनेज (MANAGE)",
+        "CCS NIAM",
+        "नार्म (NAARM)",
+        "निफ्म (NIPHM)"
       ],
       "a": 1,
-      "ee": "Verified concept: CCS NIAM — Chaudhary Charan Singh National Institute of Agricultural Marketing (CCS NIAM, Jaipur) is India's apex agricultural marketing institute; MANAGE (Hyderabad) is for agricultural extension.",
-      "eh": "सत्यापित तथ्य: CCS नियाम — चौधरी चरण सिंह राष्ट्रीय कृषि विपणन संस्थान (CCS NIAM, जयपुर) कृषि विपणन का शीर्ष संस्थान है; MANAGE (हैदराबाद) कृषि प्रसार हेतु है।"
+      "ee": "Chaudhary Charan Singh National Institute of Agricultural Marketing (CCS NIAM) at Jaipur is India's apex agricultural marketing institute, whereas MANAGE (Hyderabad) focuses on extension.",
+      "eh": "जयपुर स्थित चौधरी चरण सिंह राष्ट्रीय कृषि विपणन संस्थान (CCS NIAM) भारत का शीर्ष कृषि विपणन संस्थान है, जबकि MANAGE (हैदराबाद) कृषि प्रसार का संस्थान है।"
     },
     {
       "s": "A",
@@ -1039,23 +1039,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Kinnow = King (Citrus nobilis) × Willow Leaf (Citrus deliciosa), developed by H.B. Frost at University of California Riverside in 1935 and introduced to In\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"किन्नू = किंग (C. nobilis) × विलो लीफ (C. deliciosa) का संकर है जिसे 1935 में एच.बी. फ्रॉस्ट ने विकसित किया था।\"?",
+      "qe": "The popular citrus hybrid 'Kinnow' was developed from which parentage?",
+      "qh": "लोकप्रिय नींबूवर्गीय संकर किस्म 'किन्नू' किस संकरण से विकसित की गई थी?",
       "oe": [
+        "Sweet orange × Pomelo",
+        "Mandarin × Trifoliate orange",
         "King × Willow Leaf",
-        "Protospacer adjacent motif",
-        "Growing shoot coleoptile",
-        "B. Sivaraman Committee"
+        "Lime × Rough lemon"
       ],
       "oh": [
+        "मीठा संतरा × चकोतरा",
+        "मंदारिन × ट्राईफोलिएट संतरा",
         "किंग × विलो लीफ",
-        "प्रोटोस्पेसर एडजेसेंट मोटिफ",
-        "बढ़ता प्ररोह प्रांकुरचोल",
-        "बी. शिवरामन समिति"
+        "कागजी नींबू × रफ लेमन"
       ],
-      "a": 0,
-      "ee": "Verified concept: King × Willow Leaf — Kinnow = King (Citrus nobilis) × Willow Leaf (Citrus deliciosa), developed by H.B. Frost at University of California Riverside in 1935 and introduced to India in 1959.",
-      "eh": "सत्यापित तथ्य: किंग × विलो लीफ — किन्नू = किंग (C. nobilis) × विलो लीफ (C. deliciosa) का संकर है जिसे 1935 में एच.बी. फ्रॉस्ट ने विकसित किया था।"
+      "a": 2,
+      "ee": "Kinnow is a cross between King (Citrus nobilis) and Willow Leaf (Citrus deliciosa), developed by H.B. Frost in 1935 at UC Riverside and introduced to India in 1959.",
+      "eh": "किन्नू, किंग (Citrus nobilis) और विलो लीफ (Citrus deliciosa) का संकर है, जिसे 1935 में एच.बी. फ्रॉस्ट ने विकसित किया और 1959 में भारत में लाया गया।"
     },
     {
       "s": "A",
@@ -1144,23 +1144,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"ICAR-IIHR is at Hessaraghatta, Bengaluru; CISH is at Lucknow; CITH is at Srinagar; CIAH is at Bikaner.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"IIHR बेंगलुरु में, CISH लखनऊ में, CITH श्रीनगर में और CIAH बीकानेर में स्थित है।\"?",
+      "qe": "Which ICAR horticultural institute is located at Hessaraghatta, Bengaluru?",
+      "qh": "हेसरघट्टा, बेंगलुरु में कौन सा ICAR बागवानी संस्थान स्थित है?",
       "oe": [
-        "Oxygen deficiency (poor ventilation) at high temp",
-        "Bending (Arching)",
-        "Near-isogenic lines with different resistance genes",
-        "ICAR-IIHR (Indian Inst. of Horticultural Research)"
+        "ICAR-CISH",
+        "ICAR-CITH",
+        "ICAR-CIAH",
+        "ICAR-IIHR"
       ],
       "oh": [
-        "उच्च तापमान पर ऑक्सीजन की कमी (कम वातन)",
-        "बेंडिंग (शाखा झुकाना)",
-        "भिन्न प्रतिरोधी जीनों वाले निकट-समजीनी वंश",
-        "ICAR-IIHR (भारतीय बागवानी अनुसंधान संस्थान)"
+        "ICAR-CISH",
+        "ICAR-CITH",
+        "ICAR-CIAH",
+        "ICAR-IIHR"
       ],
       "a": 3,
-      "ee": "Verified concept: ICAR-IIHR (Indian Inst. of Horticultural Research) — ICAR-IIHR is at Hessaraghatta, Bengaluru; CISH is at Lucknow; CITH is at Srinagar; CIAH is at Bikaner.",
-      "eh": "सत्यापित तथ्य: ICAR-IIHR (भारतीय बागवानी अनुसंधान संस्थान) — IIHR बेंगलुरु में, CISH लखनऊ में, CITH श्रीनगर में और CIAH बीकानेर में स्थित है।"
+      "ee": "ICAR-IIHR (Indian Institute of Horticultural Research) is at Hessaraghatta, Bengaluru. CISH is at Lucknow, CITH at Srinagar, and CIAH at Bikaner.",
+      "eh": "ICAR-IIHR (भारतीय बागवानी अनुसंधान संस्थान) हेसरघट्टा, बेंगलुरु में स्थित है। CISH लखनऊ, CITH श्रीनगर और CIAH बीकानेर में हैं।"
     },
     {
       "s": "A",
@@ -1249,44 +1249,44 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Berlo's SMCR model (1960) comprises Source, Message, Channel, and Receiver; Leagans' model adds Treatment of message and Audience Response (CMCTAR).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"बर्लो के SMCR मॉडल (1960) के चार तत्व स्रोत (Source), संदेश (Message), चैनल (Channel) और ग्राही (Receiver) हैं।\"?",
+      "qe": "What are the four core elements of Berlo's SMCR communication model (1960)?",
+      "qh": "बर्लो (Berlo) के SMCR संचार मॉडल (1960) के चार मुख्य तत्व कौन से हैं?",
       "oe": [
         "Source, Message, Channel, Receiver",
-        "High organic carbon",
-        "Gladiolus (Gladiolus grandiflorus)",
-        "Alkaline KMnO4"
+        "Sender, Medium, Context, Response",
+        "Signal, Meaning, Code, Reaction",
+        "Speaker, Model, Concept, Result"
       ],
       "oh": [
-        "स्रोत, संदेश, माध्यम (चैनल), ग्राही",
-        "उच्च जैविक कार्बन",
-        "ग्लेडियोलस (Gladiolus grandiflorus)",
-        "क्षारीय KMnO4"
+        "स्रोत, संदेश, माध्यम, प्राप्तकर्ता",
+        "प्रेषक, माध्यम, संदर्भ, प्रतिक्रिया",
+        "संकेत, अर्थ, कूट, प्रतिक्रिया",
+        "वक्ता, मॉडल, अवधारणा, परिणाम"
       ],
       "a": 0,
-      "ee": "Verified concept: Source, Message, Channel, Receiver — Berlo's SMCR model (1960) comprises Source, Message, Channel, and Receiver; Leagans' model adds Treatment of message and Audience Response (CMCTAR).",
-      "eh": "सत्यापित तथ्य: स्रोत, संदेश, माध्यम (चैनल), ग्राही — बर्लो के SMCR मॉडल (1960) के चार तत्व स्रोत (Source), संदेश (Message), चैनल (Channel) और ग्राही (Receiver) हैं।"
+      "ee": "Berlo's SMCR model consists of Source, Message, Channel, and Receiver. Leagans' communication model adds Treatment of message and Audience Response (CMCTAR).",
+      "eh": "बर्लो के SMCR मॉडल में स्रोत, संदेश, माध्यम और प्राप्तकर्ता शामिल हैं। लीगन्स के मॉडल में संदेश का उपचार और श्रोता प्रतिक्रिया (CMCTAR) भी जोड़े गए हैं।"
     },
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Streptocycline (90% streptomycin + 10% tetracycline) targets bacterial pathogens by inhibiting 70S bacterial ribosome protein synthesis; kasugamycin and bl\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्ट्रेप्टोसाइक्लिन (9:1 स्ट्रेप्टोमाइसिन व टेट्रासाइक्लिन) जीवाणु रोगों (BLB, कैंकर) के विरुद्ध प्रयुक्त होता है, जबकि कासुगामाइसिन झोंका कवक हेतु है।\"?",
+      "qe": "Which antibiotic formulation is widely recommended to control bacterial plant pathogens by inhibiting 70S ribosomal protein synthesis?",
+      "qh": "70S राइबोसोमल प्रोटीन संश्लेषण को रोककर जीवाणुजनित पादप रोगजनकों को नियंत्रित करने के लिए कौन-सा प्रतिजैविक सामान्यतः अनुशंसित है?",
       "oe": [
-        "Sindhu",
-        "N.I. Vavilov",
+        "Kasugamycin",
         "Streptocycline",
-        "ATMA"
+        "Carbendazim",
+        "Mancozeb"
       ],
       "oh": [
-        "सिंधु",
-        "एन.आई. वैविलोव",
+        "कासुगामाइसिन",
         "स्ट्रेप्टोसाइक्लिन",
-        "आत्मा (ATMA)"
+        "कार्बेंडाजिम",
+        "मैंकोजेब"
       ],
-      "a": 2,
-      "ee": "Verified concept: Streptocycline — Streptocycline (90% streptomycin + 10% tetracycline) targets bacterial pathogens by inhibiting 70S bacterial ribosome protein synthesis; kasugamycin and blasticidin-S target rice blast fungus.",
-      "eh": "सत्यापित तथ्य: स्ट्रेप्टोसाइक्लिन — स्ट्रेप्टोसाइक्लिन (9:1 स्ट्रेप्टोमाइसिन व टेट्रासाइक्लिन) जीवाणु रोगों (BLB, कैंकर) के विरुद्ध प्रयुक्त होता है, जबकि कासुगामाइसिन झोंका कवक हेतु है।"
+      "a": 1,
+      "ee": "Streptocycline (90% streptomycin + 10% tetracycline) suppresses bacterial pathogens by inhibiting 70S ribosomal protein synthesis; kasugamycin targets rice blast fungus.",
+      "eh": "स्ट्रेप्टोसाइक्लिन (90% स्ट्रेप्टोमाइसिन + 10% टेट्रासाइक्लिन) 70S राइबोसोम प्रोटीन संश्लेषण रोककर जीवाणु रोगों को नियंत्रित करता है।"
     },
     {
       "s": "A",
@@ -1459,44 +1459,44 @@
     {
       "s": "A",
       "source_type": "Combined_N17_N18",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Multiline varieties blend 6–10 phenotypically uniform near-isogenic lines (NILs) carrying different vertical resistance genes to buffer against new pathoge\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मल्टीलाइन किस्में 6–10 समरूप निकट-समजीनी वंशों (NILs) का मिश्रण हैं जिनमें रोगजनक की विभिन्न प्रजातियों के विरुद्ध अलग-अलग प्रतिरोधी जीन होते हैं।\"?",
+      "qe": "A multiline variety in plant breeding is specifically created by blending:",
+      "qh": "पादप प्रजनन में बहुवंश (मल्टीलाइन) किस्म विशेष रूप से किन्हें मिलाकर बनाई जाती है?",
       "oe": [
-        "Dual nutrient concentration ratios",
+        "Genetically divergent open-pollinated landraces",
         "Near-isogenic lines with different resistance genes",
-        "Additive genetic variance to phenotypic variance",
-        "B. Sivaraman Committee"
+        "Unrelated interspecific wild relative hybrids",
+        "Sterile triploid and tetraploid mutant clones"
       ],
       "oh": [
-        "द्वैत पोषक सांद्रता अनुपात",
-        "भिन्न प्रतिरोधी जीनों वाले निकट-समजीनी वंश",
-        "योगात्मक आनुवंशिक प्रसरण व दृश्यप्ररूप प्रसरण",
-        "बी. शिवरामन समिति"
+        "आनुवंशिक रूप से भिन्न मुक्त-परागित देशी किस्में",
+        "विभिन्न प्रतिरोधी जीन वाली निकट-समजीनी वंशक्रम (NILs)",
+        "असंबंधित अंतर-प्रजातीय जंगली संकर",
+        "बंध्य त्रिगुणित और चतुर्गुणित उत्परिवर्ती क्लोन"
       ],
       "a": 1,
-      "ee": "Verified concept: Near-isogenic lines with different resistance genes — Multiline varieties blend 6–10 phenotypically uniform near-isogenic lines (NILs) carrying different vertical resistance genes to buffer against new pathogen races.",
-      "eh": "सत्यापित तथ्य: भिन्न प्रतिरोधी जीनों वाले निकट-समजीनी वंश — मल्टीलाइन किस्में 6–10 समरूप निकट-समजीनी वंशों (NILs) का मिश्रण हैं जिनमें रोगजनक की विभिन्न प्रजातियों के विरुद्ध अलग-अलग प्रतिरोधी जीन होते हैं।"
+      "ee": "Multiline varieties blend 6–10 phenotypically uniform near-isogenic lines (NILs) carrying different vertical resistance genes to buffer the crop against new pathogen races.",
+      "eh": "मल्टीलाइन किस्मों में विभिन्न ऊर्ध्वाधर प्रतिरोधी जीन वाली 6–10 समरूप निकट-समजीनी पंक्तियां (NILs) मिलाई जाती हैं ताकि नए रोगजनक प्रभेदों से फसल सुरक्षित रहे।"
     },
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Primary introductions (Sonora 64, Lerma Rojo 64A, IR-8) are released directly without selection; secondary introductions (Kalyan Sona, Sonalika) undergo lo\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"प्राथमिक पुरःस्थापन (सोनोरा 64, IR-8) सीधे जारी किए जाते हैं, जबकि द्वितीयक पुरःस्थापन (कल्याण सोना, सोनालिका) स्थानीय चयन या संकरण के बाद जारी होते हैं।\"?",
+      "qe": "Kalyan Sona and Sonalika wheat varieties released after local selection represent which method?",
+      "qh": "स्थानीय चयन के बाद जारी कल्याण सोना और सोनालिका गेहूँ किस्में किस विधि का उदाहरण हैं?",
       "oe": [
-        "Exposure of large sets to low winter temperatures",
-        "Plasmogamy -> Karyogamy -> Meiosis",
-        "Crop Growth Rate (CGR)",
-        "Secondary plant introduction"
+        "Primary plant introduction",
+        "Secondary plant introduction",
+        "Induced mutation breeding",
+        "Clonal selection method"
       ],
       "oh": [
-        "बड़े पौधों/कंदों को कम शीत तापमान मिलना",
-        "जीवद्रव्यसंलयन -> केंद्रकसंलयन -> अर्धसूत्री",
-        "फसल वृद्धि दर (CGR)",
-        "द्वितीयक पादप पुरःस्थापन"
+        "प्राथमिक पादप पुरःस्थापन",
+        "द्वितीयक पादप पुरःस्थापन",
+        "प्रेरित उत्परिवर्तन प्रजनन",
+        "क्लोनल चयन विधि"
       ],
-      "a": 3,
-      "ee": "Verified concept: Secondary plant introduction — Primary introductions (Sonora 64, Lerma Rojo 64A, IR-8) are released directly without selection; secondary introductions (Kalyan Sona, Sonalika) undergo local selection or hybridization.",
-      "eh": "सत्यापित तथ्य: द्वितीयक पादप पुरःस्थापन — प्राथमिक पुरःस्थापन (सोनोरा 64, IR-8) सीधे जारी किए जाते हैं, जबकि द्वितीयक पुरःस्थापन (कल्याण सोना, सोनालिका) स्थानीय चयन या संकरण के बाद जारी होते हैं।"
+      "a": 1,
+      "ee": "Unlike primary introductions released directly (Sonora 64, IR-8), secondary introductions such as Kalyan Sona and Sonalika undergo local selection or hybridization.",
+      "eh": "सीधे जारी प्राथमिक पुरःस्थापन (सोनोरा 64, IR-8) के विपरीत, कल्याण सोना और सोनालिका जैसे द्वितीयक पुरःस्थापन में स्थानीय चयन या संकरण किया जाता है।"
     },
     {
       "s": "A",
@@ -1564,23 +1564,23 @@
     {
       "s": "A",
       "source_type": "Combined_N17_N18",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Epicotyl (stone) grafting allows rapid, inexpensive mass multiplication of mango (Alphonso, Kesar) during the humid monsoon season in Konkan, Maharashtra.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एपिकोटाइल (स्टोन) ग्राफ्टिंग कोंकण (महाराष्ट्र) में वर्षा ऋतु के दौरान आम (अल्फांसो, केसर) के तीव्र व सस्ते प्रवर्धन हेतु प्रयुक्त होती है।\"?",
+      "qe": "In Konkan (Maharashtra), epicotyl (stone) grafting is commercially used to multiply:",
+      "qh": "कोंकण (महाराष्ट्र) में एपिकोटाइल (स्टोन) ग्राफ्टिंग का व्यावसायिक उपयोग किसके प्रवर्धन हेतु होता है?",
       "oe": [
-        "Certification is voluntary; labelling is compulsory",
+        "Guava",
+        "Sapota",
         "Mango",
-        "FR13A landrace",
-        "Chemiosmotic hypothesis"
+        "Cashewnut"
       ],
       "oh": [
-        "प्रमाणीकरण स्वैच्छिक है; लेबलिंग अनिवार्य है",
+        "अमरूद",
+        "चीकू (सपोटा)",
         "आम",
-        "FR13A किस्म",
-        "रसायन-परासरणी परिकल्पना"
+        "काजू"
       ],
-      "a": 1,
-      "ee": "Verified concept: Mango — Epicotyl (stone) grafting allows rapid, inexpensive mass multiplication of mango (Alphonso, Kesar) during the humid monsoon season in Konkan, Maharashtra.",
-      "eh": "सत्यापित तथ्य: आम — एपिकोटाइल (स्टोन) ग्राफ्टिंग कोंकण (महाराष्ट्र) में वर्षा ऋतु के दौरान आम (अल्फांसो, केसर) के तीव्र व सस्ते प्रवर्धन हेतु प्रयुक्त होती है।"
+      "a": 2,
+      "ee": "Epicotyl (stone) grafting enables rapid, low-cost mass multiplication of mango (Alphonso, Kesar) during the humid monsoon season in the Konkan region of Maharashtra.",
+      "eh": "एपिकोटाइल (स्टोन) ग्राफ्टिंग से महाराष्ट्र के कोंकण क्षेत्र में आर्द्र मानसून के दौरान आम (अल्फांसो, केसर) का तीव्र और सस्ता व्यावसायिक प्रवर्धन किया जाता है।"
     },
     {
       "s": "A",
@@ -1669,23 +1669,23 @@
     {
       "s": "A",
       "source_type": "Combined_N17_N18",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sodium Benzoate (active benzoic acid, effective against yeasts/moulds at pH <4.0) preserves coloured juices; KMS (releasing SO2) is used for colourless/lig\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सोडियम बेंजोएट रंगीन रसों (जामुन, फालसा, टमाटर) के लिए प्रयुक्त होता है, जबकि KMS रंगहीन/हल्के रसों हेतु उपयोगी है।\"?",
+      "qe": "Which chemical preservative is specifically preferred for coloured fruit juices at pH < 4.0?",
+      "qh": "pH < 4.0 वाले रंगीन फलों के रस के संरक्षण हेतु कौन सा रासायनिक परिरक्षक विशेष रूप से प्रयुक्त होता है?",
       "oe": [
-        "Interaction A × B effect",
-        "Third base (3' end)",
-        "Percent Base Saturation",
+        "Potassium metabisulphite (KMS)",
+        "Calcium propionate",
+        "Sodium chloride brine",
         "Sodium benzoate"
       ],
       "oh": [
-        "अन्योन्यक्रिया A × B प्रभाव हेतु",
-        "तीसरा क्षार (3' सिरा)",
-        "क्षार संतृप्ति प्रतिशत",
+        "पोटेशियम मेटाबाइसल्फाइट (KMS)",
+        "कैल्शियम प्रोपियोनेट",
+        "सोडियम क्लोराइड घोल",
         "सोडियम बेंजोएट"
       ],
       "a": 3,
-      "ee": "Verified concept: Sodium benzoate — Sodium Benzoate (active benzoic acid, effective against yeasts/moulds at pH <4.0) preserves coloured juices; KMS (releasing SO2) is used for colourless/light juices (lime, mango, litchi).",
-      "eh": "सत्यापित तथ्य: सोडियम बेंजोएट — सोडियम बेंजोएट रंगीन रसों (जामुन, फालसा, टमाटर) के लिए प्रयुक्त होता है, जबकि KMS रंगहीन/हल्के रसों हेतु उपयोगी है।"
+      "ee": "Sodium benzoate (active benzoic acid at pH <4.0) preserves coloured juices without bleaching them. KMS (releasing SO2) is reserved for colourless or light-coloured juices.",
+      "eh": "सोडियम बेंजोएट (pH <4.0 पर प्रभावी) रंगीन रसों का रंग उड़ाए बिना संरक्षण करता है। KMS (SO2 मुक्त करने वाला) रंगहीन या हल्के रंग के रसों के लिए उपयुक्त है।"
     },
     {
       "s": "A",
@@ -1774,23 +1774,23 @@
     {
       "s": "A",
       "source_type": "Combined_N17_N18",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Subbiah & Asija (1956) alkaline potassium permanganate (0.32% KMnO4 + 2.5% NaOH) method estimates mineralizable available N; Neutral 1N NH4OAc estimates av\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सुब्बैया एवं असिजा विधि में क्षारीय पोटैशियम परमैंगनेट (KMnO4) से प्राप्य नाइट्रोजन का आकलन किया जाता है।\"?",
+      "qe": "Which extractant is used in Subbiah & Asija's (1956) method for available soil nitrogen?",
+      "qh": "सुब्बैया एवं असिजा (1956) की प्राप्य मृदा नाइट्रोजन अनुमान विधि में किस निष्कर्षक का उपयोग होता है?",
       "oe": [
-        "Third base (3' end)",
-        "Completely inhibit flowering",
         "Alkaline KMnO4",
-        "Double crossover"
+        "Neutral 1N NH4OAc",
+        "0.5M NaHCO3 (pH 8.5)",
+        "0.005M DTPA solution"
       ],
       "oh": [
-        "तीसरा क्षार (3' सिरा)",
-        "पुष्पन पूर्णतः रुक जाता है",
         "क्षारीय KMnO4",
-        "दोहरा क्रॉसओवर"
+        "उदासीन 1N NH4OAc",
+        "0.5M NaHCO3 (pH 8.5)",
+        "0.005M DTPA घोल"
       ],
-      "a": 2,
-      "ee": "Verified concept: Alkaline KMnO4 — Subbiah & Asija (1956) alkaline potassium permanganate (0.32% KMnO4 + 2.5% NaOH) method estimates mineralizable available N; Neutral 1N NH4OAc estimates available K.",
-      "eh": "सत्यापित तथ्य: क्षारीय KMnO4 — सुब्बैया एवं असिजा विधि में क्षारीय पोटैशियम परमैंगनेट (KMnO4) से प्राप्य नाइट्रोजन का आकलन किया जाता है।"
+      "a": 0,
+      "ee": "Subbiah & Asija (1956) use alkaline potassium permanganate (0.32% KMnO4 + 2.5% NaOH) to estimate mineralizable available N, while neutral 1N NH4OAc estimates available K.",
+      "eh": "सुब्बैया एवं असिजा (1956) विधि में प्राप्य नाइट्रोजन के आकलन हेतु क्षारीय KMnO4 (0.32% KMnO4 + 2.5% NaOH) का उपयोग होता है, जबकि उदासीन 1N NH4OAc से प्राप्य K मापा जाता है।"
     },
     {
       "s": "A",
@@ -1879,44 +1879,44 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sulphur is a structural constituent of cysteine, cystine, and methionine, as well as glucosinolates (pungency in mustard/onion) and coenzyme A.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सल्फर सिस्टीन, सिस्टाइन व मेथियोनीन अमीनो अम्लों तथा सरसों/प्याज में तीखेपन (ग्लूकोसाइनोलेट्स) के निर्माण का प्रमुख घटक है।\"?",
+      "qe": "Sulphur is a structural constituent of which pair of amino acids?",
+      "qh": "गंधक (सल्फर) किस अमीनो अम्ल युग्म का संरचनात्मक घटक है?",
       "oe": [
+        "Lysine and Tryptophan",
         "Cysteine and Methionine",
-        "Well-watered grass of 0.12 m height",
-        "Cyperaceae",
-        "10.0"
+        "Alanine and Glycine",
+        "Proline and Valine"
       ],
       "oh": [
+        "लाइसिन और ट्रिप्टोफैन",
         "सिस्टीन और मेथियोनीन",
-        "0.12 मी ऊँची सुसिंचित घास सतह",
-        "साइपेरेसी",
-        "10.0"
+        "एलानिन और ग्लाइसिन",
+        "प्रोलाइन और वैलीन"
       ],
-      "a": 0,
-      "ee": "Verified concept: Cysteine and Methionine — Sulphur is a structural constituent of cysteine, cystine, and methionine, as well as glucosinolates (pungency in mustard/onion) and coenzyme A.",
-      "eh": "सत्यापित तथ्य: सिस्टीन और मेथियोनीन — सल्फर सिस्टीन, सिस्टाइन व मेथियोनीन अमीनो अम्लों तथा सरसों/प्याज में तीखेपन (ग्लूकोसाइनोलेट्स) के निर्माण का प्रमुख घटक है।"
+      "a": 1,
+      "ee": "Sulphur is a structural component of cysteine, cystine, and methionine, as well as glucosinolates (responsible for pungency in mustard and onion) and coenzyme A.",
+      "eh": "गंधक सिस्टीन, सिस्टाइन और मेथियोनीन अमीनो अम्लों के साथ-साथ ग्लूकोसिनोलेट्स (सरसों/प्याज की तीक्ष्णता) और कोएंजाइम A का प्रमुख संरचनात्मक घटक है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Mature sugarcane ready for harvest registers 18-20% HR Brix with a top-to-bottom Brix ratio close to 1.0 and sucrose purity >85%.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पेराई योग्य परिपक्व गन्ने में हैंड रिफ्रैक्टोमीटर ब्रिक्स मान 18-20% तथा शीर्ष-आधार ब्रिक्स अनुपात लगभग 1.0 होता है।\"?",
+      "qe": "What is the standard Brix reading range of mature sugarcane juice at harvest when sucrose purity exceeds 85%?",
+      "qh": "जब सुक्रोज शुद्धता 85% से अधिक होती है, तो कटाई के समय परिपक्व गन्ने के रस की मानक ब्रिक्स रीडिंग क्या होती है?",
       "oe": [
-        "UAA, UAG, and UGA",
-        "ATMA",
+        "8 to 10% Brix",
+        "12 to 14% Brix",
         "18 to 20% Brix",
-        "Compound X is 100 times more toxic"
+        "28 to 32% Brix"
       ],
       "oh": [
-        "UAA, UAG और UGA",
-        "आत्मा (ATMA)",
+        "8 से 10% ब्रिक्स",
+        "12 से 14% ब्रिक्स",
         "18 से 20% ब्रिक्स",
-        "यौगिक X, 100 गुना अधिक विषैला है"
+        "28 से 32% ब्रिक्स"
       ],
       "a": 2,
-      "ee": "Verified concept: 18 to 20% Brix — Mature sugarcane ready for harvest registers 18-20% HR Brix with a top-to-bottom Brix ratio close to 1.0 and sucrose purity >85%.",
-      "eh": "सत्यापित तथ्य: 18 से 20% ब्रिक्स — पेराई योग्य परिपक्व गन्ने में हैंड रिफ्रैक्टोमीटर ब्रिक्स मान 18-20% तथा शीर्ष-आधार ब्रिक्स अनुपात लगभग 1.0 होता है।"
+      "ee": "Harvest-ready sugarcane typically records 18–20% hand-refractometer Brix with a top-to-bottom ratio close to 1.0 and sucrose purity above 85%.",
+      "eh": "कटाई के लिए तैयार परिपक्व गन्ने में 18–20% ब्रिक्स, ऊपर-नीचे अनुपात लगभग 1.0 और सुक्रोज शुद्धता 85% से अधिक पाई जाती है।"
     },
     {
       "s": "A",
@@ -1984,23 +1984,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Indian SOC rating: Low <0.50%; Medium 0.50–0.75%; High >0.75% (most intensively cultivated Indian plains fall in Low to Medium).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"भारतीय मानक: निम्न <0.50%, मध्यम 0.50–0.75% तथा उच्च >0.75% जैविक कार्बन।\"?",
+      "qe": "Under Indian soil fertility ratings, a Soil Organic Carbon (SOC) level above 0.75% indicates:",
+      "qh": "भारतीय मृदा उर्वरता मानकों के अनुसार, 0.75% से अधिक मृदा कार्बनिक कार्बन (SOC) क्या दर्शाता है?",
       "oe": [
-        "12 parameters",
-        "Non-sister chromatids of homologues",
+        "Very low organic carbon",
+        "Medium organic carbon",
         "High organic carbon",
-        "Princess French bean"
+        "Marginal organic carbon"
       ],
       "oh": [
-        "12 मापदंड",
-        "समजात के नॉन-सिस्टर क्रोमैटिड",
-        "उच्च जैविक कार्बन",
-        "प्रिंसेस फ्रेंच बीन"
+        "अति निम्न कार्बनिक कार्बन",
+        "मध्यम कार्बनिक कार्बन",
+        "उच्च कार्बनिक कार्बन",
+        "सीमांत कार्बनिक कार्बन"
       ],
       "a": 2,
-      "ee": "Verified concept: High organic carbon — Indian SOC rating: Low <0.50%; Medium 0.50–0.75%; High >0.75% (most intensively cultivated Indian plains fall in Low to Medium).",
-      "eh": "सत्यापित तथ्य: उच्च जैविक कार्बन — भारतीय मानक: निम्न <0.50%, मध्यम 0.50–0.75% तथा उच्च >0.75% जैविक कार्बन।"
+      "ee": "Indian SOC fertility ratings classify <0.50% as Low, 0.50–0.75% as Medium, and >0.75% as High. Most intensively cultivated Indian plains fall in the Low to Medium range.",
+      "eh": "भारतीय मृदा मानकों में SOC को <0.50% निम्न, 0.50–0.75% मध्यम और >0.75% उच्च श्रेणी में रखा जाता है। अधिकांश भारतीय मैदानी मृदाएं निम्न से मध्यम श्रेणी में आती हैं।"
     },
     {
       "s": "A",
@@ -2089,23 +2089,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Gladiolus spikes are harvested when the basal 1–2 florets show colour (tight bud stage) so florets open sequentially in the consumer's vase without transit\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सबसे निचली 1–2 कलियों में रंग दिखने पर ग्लैडियोलस स्पाइक काटने से परिवहन में क्षति नहीं होती और फूलदान में कलियां क्रमशः खिलती हैं।\"?",
+      "qe": "At what stage should gladiolus spikes be harvested for cut-flower transit and maximum vase life?",
+      "qh": "कट-फ्लावर परिवहन और अधिकतम फूलदान आयु के लिए ग्लेडियोलस स्पाइक्स की कटाई किस अवस्था में करनी चाहिए?",
       "oe": [
-        "Well-watered grass of 0.12 m height",
-        "Lowest 1–2 florets showing colour",
-        "0.50 percent",
-        "Sulfosulfuron / Clodinafop"
+        "Tight bud stage when basal 1–2 florets show colour",
+        "Full bloom stage when all florets are fully open",
+        "Late senescence stage when lower florets begin wilting",
+        "Green spike stage before any floret shows pigmentation"
       ],
       "oh": [
-        "0.12 मी ऊँची सुसिंचित घास सतह",
-        "सबसे नीचे की 1–2 कलियों में रंग दिखने पर",
-        "0.50 प्रतिशत",
-        "सल्फोसल्फ्यूरॉन / क्लोडिनैफॉप"
+        "टाइट बड अवस्था जब निचले 1–2 फ्लोरेट में रंग दिखे",
+        "पूर्ण खिलने की अवस्था जब सभी फ्लोरेट पूरी तरह खुले हों",
+        "देर से जीर्णता अवस्था जब निचले फ्लोरेट मुरझाने लगें",
+        "हरी स्पाइक अवस्था जब किसी फ्लोरेट में रंग न आया हो"
       ],
-      "a": 1,
-      "ee": "Verified concept: Lowest 1–2 florets showing colour — Gladiolus spikes are harvested when the basal 1–2 florets show colour (tight bud stage) so florets open sequentially in the consumer's vase without transit bruising.",
-      "eh": "सत्यापित तथ्य: सबसे नीचे की 1–2 कलियों में रंग दिखने पर — सबसे निचली 1–2 कलियों में रंग दिखने पर ग्लैडियोलस स्पाइक काटने से परिवहन में क्षति नहीं होती और फूलदान में कलियां क्रमशः खिलती हैं।"
+      "a": 0,
+      "ee": "Gladiolus spikes are harvested when the basal 1–2 florets show colour (tight bud stage). This prevents transit bruising while allowing florets to open sequentially in the vase.",
+      "eh": "ग्लेडियोलस स्पाइक्स की कटाई तब की जाती है जब निचले 1–2 फ्लोरेट में रंग दिखाई दे (टाइट बड अवस्था)। इससे परिवहन के दौरान क्षति नहीं होती और फूलदान में कलियाँ क्रमशः खिलती रहती हैं।"
     }
   ]
 }

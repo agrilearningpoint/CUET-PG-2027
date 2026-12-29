@@ -94,44 +94,44 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Puccinia striiformis causes Yellow/Stripe rust (cool foothill regions); P. triticina (recondita) causes Brown/Leaf rust (scattered orange-brown); P. gramin\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पक्सिनिया स्ट्राईफॉर्मिस पीला/धारीदार रस्ट, पी. ट्रिटिसिना भूरा/पर्ण रस्ट और पी. ग्रैमिनिस काला/तना रस्ट उत्पन्न करता है।\"?",
+      "qe": "Which pathogen causes yellow (stripe) rust of wheat prevalent in cool foothill regions?",
+      "qh": "ठंडे तराई व पर्वतीय तलहटी क्षेत्रों में गेहूँ का पीला (धारीदार) रतुआ रोग किस रोगजनक से होता है?",
       "oe": [
-        "Puccinia striiformis",
-        "Khadar: newer fertile; Bhangar: older with kankar",
-        "Foregut (Stomodeum)",
-        "Hydrogen sulphide"
+        "Puccinia graminis tritici",
+        "Puccinia triticina",
+        "Tilletia indica",
+        "Puccinia striiformis"
       ],
       "oh": [
-        "पक्सिनिया स्ट्राईफॉर्मिस",
-        "खादर: नवीन उपजाऊ; बांगर: पुरानी कंकड़ युक्त",
-        "अग्रआंत्र (स्टोमोडियम)",
-        "हाइड्रोजन सल्फाइड"
+        "पक्सिनिया ग्रैमिनिस ट्रिटिसाई",
+        "पक्सिनिया ट्रिटिसिना",
+        "टिलेशिया इंडिका",
+        "पक्सिनिया स्ट्राइफॉर्मिस"
       ],
-      "a": 0,
-      "ee": "Verified concept: Puccinia striiformis — Puccinia striiformis causes Yellow/Stripe rust (cool foothill regions); P. triticina (recondita) causes Brown/Leaf rust (scattered orange-brown); P. graminis causes Black/Stem rust (elongated torn-epidermis pustules).",
-      "eh": "सत्यापित तथ्य: पक्सिनिया स्ट्राईफॉर्मिस — पक्सिनिया स्ट्राईफॉर्मिस पीला/धारीदार रस्ट, पी. ट्रिटिसिना भूरा/पर्ण रस्ट और पी. ग्रैमिनिस काला/तना रस्ट उत्पन्न करता है।"
+      "a": 3,
+      "ee": "Puccinia striiformis causes yellow/stripe rust in cooler regions, whereas P. triticina causes brown/leaf rust and P. graminis causes black/stem rust.",
+      "eh": "पक्सिनिया स्ट्राइफॉर्मिस ठंडे क्षेत्रों में पीला/धारीदार रतुआ करता है, जबकि पी. ट्रिटिसिना भूरा/पत्ती रतुआ और पी. ग्रैमिनिस काला/तना रतुआ करता है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N03_N04",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Engel's Law (Ernst Engel, 1857): absolute food spending may rise, but the proportion (%) of income spent on food decreases as income rises because food has\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एंजेल के नियम के अनुसार आय बढ़ने पर भोजन पर कुल खर्च बढ़ सकता है, किंतु कुल आय का प्रतिशत हिस्सा घटता जाता है क्योंकि भोजन की आय लोच < 1 होती है।\"?",
+      "qe": "According to Engel's Law, as a household's income rises, how does the proportion (percentage) of income spent on food behave?",
+      "qh": "एंजेल के नियम के अनुसार, परिवार की आय बढ़ने पर भोजन पर खर्च होने वाली आय के प्रतिशत (अनुपात) में क्या परिवर्तन होता है?",
       "oe": [
-        "Decreases progressively",
-        "Glyoxylate cycle",
-        "Exude hydrocyanic acid suppressing Fusarium",
-        "18 to 20% Brix"
+        "Increases sharply",
+        "Remains strictly constant",
+        "Fluctuates cyclically",
+        "Decreases progressively"
       ],
       "oh": [
-        "क्रमशः घटता जाता है",
-        "ग्लाइऑक्सिलेट चक्र",
-        "फ्यूजेरियम दबाने वाला HCN स्रावित करती हैं",
-        "18 से 20% ब्रिक्स"
+        "तेजी से बढ़ता है",
+        "बिल्कुल स्थिर रहता है",
+        "चक्रीय रूप से घटता-बढ़ता है",
+        "क्रमशः घटता है"
       ],
-      "a": 0,
-      "ee": "Verified concept: Decreases progressively — Engel's Law (Ernst Engel, 1857): absolute food spending may rise, but the proportion (%) of income spent on food decreases as income rises because food has income elasticity < 1.",
-      "eh": "सत्यापित तथ्य: क्रमशः घटता जाता है — एंजेल के नियम के अनुसार आय बढ़ने पर भोजन पर कुल खर्च बढ़ सकता है, किंतु कुल आय का प्रतिशत हिस्सा घटता जाता है क्योंकि भोजन की आय लोच < 1 होती है।"
+      "a": 3,
+      "ee": "Under Engel's Law (1857), absolute food expenditure may rise with income, but its percentage share decreases progressively because food has income elasticity less than 1.",
+      "eh": "एंजेल के नियम (1857) के अनुसार आय बढ़ने पर भोजन पर कुल खर्च बढ़ सकता है, पर उसका प्रतिशत हिस्सा क्रमशः घटता है क्योंकि आय लोच 1 से कम होती है।"
     },
     {
       "s": "A",
@@ -199,23 +199,23 @@
     {
       "s": "A",
       "source_type": "Combined_N03_N04",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"FIRB saves 25–30% irrigation water, 25% seed rate, and reduces crop lodging under windy conditions.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"FIRB विधि से 25–30% सिंचाई जल और 25% बीज की बचत होती है तथा फसल गिरने की समस्या घटती है।\"?",
+      "qe": "Approximately how much irrigation water is saved by the Furrow Irrigated Raised Bed (FIRB) system?",
+      "qh": "फरो इरिगेटेड रेज्ड बेड (FIRB) प्रणाली से लगभग कितने प्रतिशत सिंचाई जल की बचत होती है?",
       "oe": [
-        "Single firm clot",
-        "Dominance hypothesis",
+        "5–10%",
         "25–30%",
-        "1 January 1995"
+        "55–60%",
+        "75–80%"
       ],
       "oh": [
-        "एकल ठोस थक्का",
-        "प्रभाविता परिकल्पना (Dominance)",
+        "5–10%",
         "25–30%",
-        "1 जनवरी 1995"
+        "55–60%",
+        "75–80%"
       ],
-      "a": 2,
-      "ee": "Verified concept: 25–30% — FIRB saves 25–30% irrigation water, 25% seed rate, and reduces crop lodging under windy conditions.",
-      "eh": "सत्यापित तथ्य: 25–30% — FIRB विधि से 25–30% सिंचाई जल और 25% बीज की बचत होती है तथा फसल गिरने की समस्या घटती है।"
+      "a": 1,
+      "ee": "FIRB planting typically saves 25–30% irrigation water and about 25% seed rate while reducing crop lodging under windy conditions.",
+      "eh": "FIRB विधि से सामान्यतः 25–30% सिंचाई जल और लगभग 25% बीज दर की बचत होती है तथा तेज हवा में फसल के गिरने की संभावना कम होती है।"
     },
     {
       "s": "A",
@@ -304,23 +304,23 @@
     {
       "s": "A",
       "source_type": "Combined_N03_N04",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Okra Yellow Vein Mosaic Virus (Begomovirus) is transmitted persistently by whitefly (Bemisia tabaci); resistant varieties include Arka Anamika, Parbhani Kr\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"भिंडी का पीत शिरा मोज़ेक सफेद मक्खी (Bemisia tabaci) से फैलता है; अर्का अनामिका व परभणी क्रांति इसकी प्रतिरोधी किस्में हैं।\"?",
+      "qe": "Which insect transmits Okra Yellow Vein Mosaic Virus (Begomovirus) in a persistent manner?",
+      "qh": "कौन सा कीट भिंडी के पीत शिरा मोजेक विषाणु (बेगोमोवायरस) का स्थायी संचरण करता है?",
       "oe": [
-        "Boron deficiency",
-        "Foregut (Stomodeum)",
-        "NDUS criteria",
-        "Bemisia tabaci"
+        "Aphis gossypii",
+        "Thrips tabaci",
+        "Bemisia tabaci",
+        "Amrasca biguttula"
       ],
       "oh": [
-        "बोरॉन की कमी",
-        "अग्रआंत्र (स्टोमोडियम)",
-        "NDUS मानदंड",
-        "बेमिसिया टैबैसी"
+        "एफिस गॉसिपाई",
+        "थ्रिप्स टैबेसाई",
+        "बेमिसिया टैबेसाई",
+        "अमरास्का बिगुटुला"
       ],
-      "a": 3,
-      "ee": "Verified concept: Bemisia tabaci — Okra Yellow Vein Mosaic Virus (Begomovirus) is transmitted persistently by whitefly (Bemisia tabaci); resistant varieties include Arka Anamika, Parbhani Kranti, and Pusa Sawani (tolerant).",
-      "eh": "सत्यापित तथ्य: बेमिसिया टैबैसी — भिंडी का पीत शिरा मोज़ेक सफेद मक्खी (Bemisia tabaci) से फैलता है; अर्का अनामिका व परभणी क्रांति इसकी प्रतिरोधी किस्में हैं।"
+      "a": 2,
+      "ee": "Okra Yellow Vein Mosaic Virus is persistently transmitted by whitefly (Bemisia tabaci). Arka Anamika and Parbhani Kranti are resistant varieties.",
+      "eh": "भिंडी का पीत शिरा मोजेक विषाणु सफेद मक्खी (बेमिसिया टैबेसाई) द्वारा स्थायी रूप से फैलता है। अर्का अनामिका व परभणी क्रांति इसकी प्रतिरोधी किस्में हैं।"
     },
     {
       "s": "A",
@@ -409,23 +409,23 @@
     {
       "s": "A",
       "source_type": "Combined_N03_N04",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Backcross breeding (Harlan & Pope, 1922) recovers >98% of the recurrent parent genome after 5–6 backcrosses while retaining the single target gene from the\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"प्रतीप संकरण (Backcross) विधि में 5–6 बार आवर्ती जनक से संकरण कर केवल एक वांछित जीन को उत्कृष्ट किस्म में डाला जाता है।\"?",
+      "qe": "Which method (Harlan & Pope, 1922) recovers over 98% of the recurrent parent genome in 5–6 crosses?",
+      "qh": "कौन सी विधि (हार्लन व पोप, 1922) 5–6 संकरणों में आवर्ती जनक के 98% से अधिक जीनोम को पुनः प्राप्त करती है?",
       "oe": [
-        "NDUS criteria",
-        "K+ influx into guard cells",
-        "Spliceosome complex (snRNPs)",
-        "Backcross method"
+        "Backcross method",
+        "Bulk population method",
+        "Mass selection method",
+        "Pedigree selection method"
       ],
       "oh": [
-        "NDUS मानदंड",
-        "द्वार कोशिकाओं में K+ का अंतर्वाह",
-        "स्प्लाइसियोसोम संकुल (snRNPs)",
-        "प्रतीप संकरण विधि"
+        "बैकक्रॉस विधि",
+        "बल्क जनसंख्या विधि",
+        "समूह चयन (मास सिलेक्शन) विधि",
+        "वंशावली (पेडिग्री) चयन विधि"
       ],
-      "a": 3,
-      "ee": "Verified concept: Backcross method — Backcross breeding (Harlan & Pope, 1922) recovers >98% of the recurrent parent genome after 5–6 backcrosses while retaining the single target gene from the donor.",
-      "eh": "सत्यापित तथ्य: प्रतीप संकरण विधि — प्रतीप संकरण (Backcross) विधि में 5–6 बार आवर्ती जनक से संकरण कर केवल एक वांछित जीन को उत्कृष्ट किस्म में डाला जाता है।"
+      "a": 0,
+      "ee": "Backcross breeding recovers >98% of the recurrent parent genome after 5–6 backcrosses while transferring a specific target gene from the donor parent.",
+      "eh": "बैकक्रॉस प्रजनन में दाता जनक से एक वांछित जीन स्थानांतरित करते हुए 5–6 बैकक्रॉस के बाद आवर्ती जनक का 98% से अधिक जीनोम पुनः प्राप्त होता है।"
     },
     {
       "s": "A",
@@ -514,44 +514,44 @@
     {
       "s": "A",
       "source_type": "Combined_N03_N04",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Obtect pupa (appendages glued to body) = Lepidoptera (chrysalis); Exarate (free appendages) = Coleoptera & Hymenoptera; Coarctate (inside puparium) = Dipte\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ऑब्टेक्ट प्यूपा = लेपिडोप्टेरा, एक्सरेट (मुक्त उपांग) = भृंग/मधुमक्खी, और कोआर्क्टेट (प्यूपरियम में बंद) = घरेलू मक्खी।\"?",
+      "qe": "Which pupal type has appendages firmly glued to the body wall, as in Lepidoptera?",
+      "qh": "लेपिडोप्टेरा में पाया जाने वाला वह प्यूपा प्रकार कौन सा है जिसके उपांग शरीर से चिपके होते हैं?",
       "oe": [
-        "Allolactose inactivates repressor; cAMP-CAP activates",
-        "Synthetic auxin mimic",
-        "Opinion leader",
+        "Exarate pupa",
+        "Coarctate pupa",
+        "Pupa libera",
         "Obtect pupa"
       ],
       "oh": [
-        "एलोलैक्टोज़ दमनकारी रोकता है; cAMP-CAP सक्रिय करता है",
-        "कृत्रिम ऑक्सिन अनुकारी",
-        "ओपिनियन लीडर",
+        "एक्सरेट प्यूपा",
+        "कोआर्क्टेट प्यूपा",
+        "प्यूपा लिबेरा",
         "ऑब्टेक्ट प्यूपा"
       ],
       "a": 3,
-      "ee": "Verified concept: Obtect pupa — Obtect pupa (appendages glued to body) = Lepidoptera (chrysalis); Exarate (free appendages) = Coleoptera & Hymenoptera; Coarctate (inside puparium) = Diptera (housefly).",
-      "eh": "सत्यापित तथ्य: ऑब्टेक्ट प्यूपा — ऑब्टेक्ट प्यूपा = लेपिडोप्टेरा, एक्सरेट (मुक्त उपांग) = भृंग/मधुमक्खी, और कोआर्क्टेट (प्यूपरियम में बंद) = घरेलू मक्खी।"
+      "ee": "Obtect pupae (chrysalis) have appendages glued to the body and occur in Lepidoptera; exarate occur in Coleoptera/Hymenoptera, and coarctate in Diptera.",
+      "eh": "ऑब्टेक्ट प्यूपा (क्रिसैलिस) में उपांग शरीर से चिपके होते हैं (लेपिडोप्टेरा); एक्सरेट कोलियोप्टेरा/हाइमेनोप्टेरा और कोआर्क्टेट डिप्टेरा में पाया जाता है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N03_N04",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Theoretical Field Capacity = (W x S) / 10 = (2.0 x 5.0) / 10 = 1.0 ha/h. Effective Field Capacity = 1.0 x 0.80 = 0.80 ha/h.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सैद्धांतिक क्षमता = (2.0 × 5.0)/10 = 1.0 हे./घंटा; प्रभावी क्षमता = 1.0 × 0.80 = 0.80 हेक्टेयर/घंटा।\"?",
+      "qe": "A tractor-drawn implement of 2.0 m width operates at 5.0 km/h with 80% field efficiency. What is its effective field capacity?",
+      "qh": "2.0 मी चौड़ाई वाला ट्रैक्टर-चालित यंत्र 5.0 किमी/घंटा की गति और 80% क्षेत्र दक्षता पर कार्य करता है। इसकी प्रभावी क्षेत्र क्षमता कितनी होगी?",
       "oe": [
-        "Damaged cell membranes and low vigor",
         "0.80 ha/h",
-        "Streptocycline",
-        "Storage hoppers and conveyors"
+        "1.00 ha/h",
+        "0.64 ha/h",
+        "1.25 ha/h"
       ],
       "oh": [
-        "क्षतिग्रस्त कोशिका झिल्ली व निम्न ओज",
         "0.80 हेक्टेयर/घंटा",
-        "स्ट्रेप्टोसाइक्लिन",
-        "भंडारण हॉपर और कन्वेयर"
+        "1.00 हेक्टेयर/घंटा",
+        "0.64 हेक्टेयर/घंटा",
+        "1.25 हेक्टेयर/घंटा"
       ],
-      "a": 1,
-      "ee": "Verified concept: 0.80 ha/h — Theoretical Field Capacity = (W x S) / 10 = (2.0 x 5.0) / 10 = 1.0 ha/h. Effective Field Capacity = 1.0 x 0.80 = 0.80 ha/h.",
-      "eh": "सत्यापित तथ्य: 0.80 हेक्टेयर/घंटा — सैद्धांतिक क्षमता = (2.0 × 5.0)/10 = 1.0 हे./घंटा; प्रभावी क्षमता = 1.0 × 0.80 = 0.80 हेक्टेयर/घंटा।"
+      "a": 0,
+      "ee": "Theoretical field capacity = (W × S) / 10 = (2.0 × 5.0) / 10 = 1.0 ha/h. Effective field capacity = 1.0 × 0.80 = 0.80 ha/h.",
+      "eh": "सैद्धांतिक क्षेत्र क्षमता = (W × S) / 10 = (2.0 × 5.0) / 10 = 1.0 हे./घं. और प्रभावी क्षेत्र क्षमता = 1.0 × 0.80 = 0.80 हेक्टेयर/घंटा होती है।"
     },
     {
       "s": "A",
@@ -577,23 +577,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"In India, 1 bale of Cotton = 170 kg lint, while 1 bale of Jute/Mesta = 180 kg fibre.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"भारत में कपास की 1 गांठ = 170 किग्रा और जूट/मेस्टा की 1 गांठ = 180 किग्रा होती है।\"?",
+      "qe": "In India, what are the standard bale weights for cotton lint and jute/mesta fibre respectively?",
+      "qh": "भारत में कपास की रुई और जूट/मेस्टा के रेशे के लिए एक गांठ का मानक वजन क्रमशः कितना होता है?",
       "oe": [
-        "170 kg vs 180 kg",
-        "Muga silk",
-        "Phyllochron tillering potential",
-        "Single-cross F1 with an inbred line"
+        "180 kg and 170 kg",
+        "170 kg and 180 kg",
+        "150 kg and 170 kg",
+        "200 kg and 180 kg"
       ],
       "oh": [
-        "170 किग्रा बनाम 180 किग्रा",
-        "मूगा रेशम",
-        "फाइलोक्रोन कल्ले फूटने की क्षमता",
-        "एकल-संकर F1 का एक अंतःप्रजात लाइन से"
+        "180 किग्रा और 170 किग्रा",
+        "170 किग्रा और 180 किग्रा",
+        "150 किग्रा और 170 किग्रा",
+        "200 किग्रा और 180 किग्रा"
       ],
-      "a": 0,
-      "ee": "Verified concept: 170 kg vs 180 kg — In India, 1 bale of Cotton = 170 kg lint, while 1 bale of Jute/Mesta = 180 kg fibre.",
-      "eh": "सत्यापित तथ्य: 170 किग्रा बनाम 180 किग्रा — भारत में कपास की 1 गांठ = 170 किग्रा और जूट/मेस्टा की 1 गांठ = 180 किग्रा होती है।"
+      "a": 1,
+      "ee": "In Indian agricultural trade statistics, 1 standard bale of cotton lint weighs 170 kg, whereas 1 standard bale of jute or mesta fibre weighs 180 kg.",
+      "eh": "भारतीय कृषि व्यापार मानकों में कपास की रुई की 1 मानक गांठ का वजन 170 किग्रा तथा जूट या मेस्टा रेशे की 1 गांठ का वजन 180 किग्रा होता है।"
     },
     {
       "s": "A",
@@ -724,23 +724,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Khaira disease is caused by Zinc deficiency in submerged/alkaline rice soils and is corrected by foliar spraying 0.5% ZnSO4 + 0.25% slaked lime.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"खैरा रोग जलमग्न व क्षारीय मृदा में जिंक की कमी से होता है; इसके उपचार हेतु 0.5% जिंक सल्फेट व 0.25% चूने का छिड़काव करते हैं।\"?",
+      "qe": "Deficiency of which micronutrient causes Khaira disease in submerged alkaline rice soils?",
+      "qh": "जलमग्न क्षारीय धान मृदाओं में किस सूक्ष्म पोषक तत्व की कमी से खैरा रोग होता है?",
       "oe": [
-        "Poor bee pollination",
+        "Boron",
+        "Manganese",
         "Zinc",
-        "Hard vitreous kernels with high yellow carotenoid",
-        "K+ influx into guard cells"
+        "Iron"
       ],
       "oh": [
-        "स्व-अनिषेच्यता व कम परागण",
-        "जस्ता (Zn)",
-        "कठोर कांच-सदृश दाने व उच्च पीला कैरोटीनॉयड",
-        "द्वार कोशिकाओं में K+ का अंतर्वाह"
+        "बोरॉन",
+        "मैंगनीज",
+        "जस्ता (जिंक)",
+        "लोहा (आयरन)"
       ],
-      "a": 1,
-      "ee": "Verified concept: Zinc — Khaira disease is caused by Zinc deficiency in submerged/alkaline rice soils and is corrected by foliar spraying 0.5% ZnSO4 + 0.25% slaked lime.",
-      "eh": "सत्यापित तथ्य: जस्ता (Zn) — खैरा रोग जलमग्न व क्षारीय मृदा में जिंक की कमी से होता है; इसके उपचार हेतु 0.5% जिंक सल्फेट व 0.25% चूने का छिड़काव करते हैं।"
+      "a": 2,
+      "ee": "Khaira disease of rice is caused by zinc deficiency and is corrected by foliar spraying of 0.5% ZnSO4 mixed with 0.25% slaked lime.",
+      "eh": "धान का खैरा रोग जस्ता (जिंक) की कमी से होता है और इसके नियंत्रण हेतु 0.5% ZnSO4 तथा 0.25% बुझे चूने का पर्णीय छिड़काव किया जाता है।"
     },
     {
       "s": "A",
@@ -829,23 +829,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"The foregut (ectodermal, cuticle-lined) comprises pharynx, oesophagus, crop, and proventriculus (gizzard), which grinds food and regulates entry into the m\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"अग्रआंत्र (स्टोमोडियम) में ग्रसनी, ग्रासनली, क्रॉप और प्रोवेंट्रिकुलस (गिज़र्ड) होते हैं जो भोजन पीसकर मध्यआंत्र में प्रवेश नियंत्रित करते हैं।\"?",
+      "qe": "Which division of the insect alimentary canal is cuticle-lined and includes crop and gizzard?",
+      "qh": "कीट आहार नाल का कौन सा भाग क्यूटिकल से आस्तरित होता है और इसमें क्रॉप व गिज़ार्ड आते हैं?",
       "oe": [
-        "100 times",
-        "Nitrate (NO3- to N2)",
         "Foregut (Stomodeum)",
-        "83.3 kg/ha"
+        "Midgut (Mesenteron)",
+        "Hindgut (Proctodeum)",
+        "Gastric caeca"
       ],
       "oh": [
-        "100 गुना",
-        "नाइट्रेट (NO3⁻ से N2)",
-        "अग्रआंत्र (स्टोमोडियम)",
-        "83.3 किग्रा/हेक्टेयर"
+        "अग्रांत्र (स्टोमोडियम)",
+        "मध्यांत्र (मेसेंटेरॉन)",
+        "पश्चांत्र (प्रोक्टोडियम)",
+        "गैस्ट्रिक सीका"
       ],
-      "a": 2,
-      "ee": "Verified concept: Foregut (Stomodeum) — The foregut (ectodermal, cuticle-lined) comprises pharynx, oesophagus, crop, and proventriculus (gizzard), which grinds food and regulates entry into the midgut.",
-      "eh": "सत्यापित तथ्य: अग्रआंत्र (स्टोमोडियम) — अग्रआंत्र (स्टोमोडियम) में ग्रसनी, ग्रासनली, क्रॉप और प्रोवेंट्रिकुलस (गिज़र्ड) होते हैं जो भोजन पीसकर मध्यआंत्र में प्रवेश नियंत्रित करते हैं।"
+      "a": 0,
+      "ee": "The ectodermal, cuticle-lined foregut (stomodeum) includes pharynx, oesophagus, crop, and proventriculus (gizzard), which grinds food and controls midgut entry.",
+      "eh": "एक्टोडर्मल व क्यूटिकल से ढकी अग्रांत्र (स्टोमोडियम) में ग्रसनी, ग्रासनली, क्रॉप और गिज़ार्ड होते हैं, जो भोजन पीसते हैं और मध्यांत्र में प्रवेश नियंत्रित करते हैं।"
     },
     {
       "s": "A",
@@ -997,23 +997,23 @@
     {
       "s": "A",
       "source_type": "Combined_N15_N16",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"A cybrid combines the nuclear genome of one parent with the cytoplasmic genomes (mitochondria/chloroplasts) of both or the donor parent—widely used to tran\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"साइब्रिड में एक जनक का केंद्रक और दोनों (या दाता) का कोशिकाद्रव्य होता है, जिसका प्रमुख उपयोग कोशिकाद्रव्यी नर बंध्यता (CMS) स्थानांतरण में होता है।\"?",
+      "qe": "How does a cybrid differ cytogenetically from a typical somatic hybrid produced by protoplast fusion?",
+      "qh": "प्रोटोप्लास्ट संलयन से प्राप्त साइब्रिड (cybrid) एक सामान्य कायिक संकर से कोशिका-आनुवंशिक रूप से किस प्रकार भिन्न होता है?",
       "oe": [
-        "Gene-for-gene hypothesis",
-        "T-DNA region",
         "Cybrid has one nucleus and mixed cytoplasm",
-        "Standard heterosis"
+        "Cybrid has two nuclei and no cytoplasm",
+        "Cybrid lacks both mitochondria and chloroplasts",
+        "Cybrid arises solely from sexual fertilization"
       ],
       "oh": [
-        "जीन-फॉर-जीन परिकल्पना",
-        "T-DNA क्षेत्र",
-        "साइब्रिड में एक केंद्रक व मिश्रित कोशिकाद्रव्य",
-        "मानक (आर्थिक) संकर ओज"
+        "साइब्रिड में एक केंद्रक व मिश्रित कोशिकाद्रव्य होता है",
+        "साइब्रिड में दो केंद्रक व कोशिकाद्रव्य नहीं होता",
+        "साइब्रिड में माइटोकॉन्ड्रिया व क्लोरोप्लास्ट नहीं होते",
+        "साइब्रिड केवल लैंगिक निषेचन से बनता है"
       ],
-      "a": 2,
-      "ee": "Verified concept: Cybrid has one nucleus and mixed cytoplasm — A cybrid combines the nuclear genome of one parent with the cytoplasmic genomes (mitochondria/chloroplasts) of both or the donor parent—widely used to transfer CMS.",
-      "eh": "सत्यापित तथ्य: साइब्रिड में एक केंद्रक व मिश्रित कोशिकाद्रव्य — साइब्रिड में एक जनक का केंद्रक और दोनों (या दाता) का कोशिकाद्रव्य होता है, जिसका प्रमुख उपयोग कोशिकाद्रव्यी नर बंध्यता (CMS) स्थानांतरण में होता है।"
+      "a": 0,
+      "ee": "A cybrid retains the nuclear genome of one parent while combining the cytoplasmic genomes (mitochondria/chloroplasts) of both parents, making it useful for CMS transfer.",
+      "eh": "साइब्रिड में एक जनक का केंद्रक तथा दोनों जनकों का मिश्रित कोशिकाद्रव्य होता है, जिससे इसका उपयोग CMS स्थानांतरण में किया जाता है।"
     },
     {
       "s": "A",
@@ -1039,23 +1039,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Opinion leaders (key communicators) possess high homophily, credibility, and technical competence among peers and are identified using sociometry.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ओपिनियन लीडर (मत निर्माता) साथियों में उच्च विश्वसनीयता रखते हैं और समाजमिति (Sociometry) द्वारा पहचाने जाते हैं।\"?",
+      "qe": "Which key communicators with high peer credibility are typically identified using sociometry?",
+      "qh": "समान समूह में उच्च विश्वसनीयता वाले किन प्रमुख संचारकों की पहचान सोशियोमेट्री से की जाती है?",
       "oe": [
-        "Sulphur or thiram seed dressing",
-        "Allolactose inactivates repressor; cAMP-CAP activates",
-        "Opinion leader",
-        "Right Source, Rate, Time, Place"
+        "Laggards",
+        "Extension specialists",
+        "External change agents",
+        "Opinion leaders"
       ],
       "oh": [
-        "गंधक या थायरम बीजोपचार",
-        "एलोलैक्टोज़ दमनकारी रोकता है; cAMP-CAP सक्रिय करता है",
-        "ओपिनियन लीडर",
-        "सही स्रोत, मात्रा, समय, स्थान"
+        "लैगार्ड्स (पिछड़े अंगीकारक)",
+        "प्रसार विशेषज्ञ",
+        "बाहरी परिवर्तन अभिकर्ता",
+        "मत निर्माता (ओपिनियन लीडर)"
       ],
-      "a": 2,
-      "ee": "Verified concept: Opinion leader — Opinion leaders (key communicators) possess high homophily, credibility, and technical competence among peers and are identified using sociometry.",
-      "eh": "सत्यापित तथ्य: ओपिनियन लीडर — ओपिनियन लीडर (मत निर्माता) साथियों में उच्च विश्वसनीयता रखते हैं और समाजमिति (Sociometry) द्वारा पहचाने जाते हैं।"
+      "a": 3,
+      "ee": "Opinion leaders possess high homophily, credibility, and technical competence among peers in a social system and are commonly identified through sociometry.",
+      "eh": "मत निर्माताओं (ओपिनियन लीडर) में अपने सामाजिक समूह में उच्च समरूपता, विश्वसनीयता और तकनीकी दक्षता होती है तथा इनकी पहचान सोशियोमेट्री से की जाती है।"
     },
     {
       "s": "A",
@@ -1102,23 +1102,23 @@
     {
       "s": "A",
       "source_type": "Combined_N03_N04",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Fungi (especially white-rot Basidiomycetes) tolerate acidic pH and produce ligninolytic enzymes (peroxidases, laccases) capable of degrading lignin.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मृदा कवक (विशेषकर बेसीडियोमाइसीट्स) अम्लीय pH सहन करते हैं और लिग्निन-अपघटक एंजाइम स्रावित कर काष्ठीय पदार्थ को विघटित करते हैं।\"?",
+      "qe": "Which group of soil microorganisms is primarily responsible for decomposing lignin under acidic soil conditions?",
+      "qh": "अम्लीय मृदा परिस्थितियों में लिग्निन के अपघटन के लिए मुख्य रूप से कौन-सा मृदा सूक्ष्मजीव समूह उत्तरदायी होता है?",
       "oe": [
-        "Mrig bahar (winter-maturing crop)",
-        "280 kg/ha",
+        "Nitrogen-fixing bacteria (Rhizobium)",
         "Soil fungi (Basidiomycetes)",
-        "Deep fibrous roots and rapid osmotic recovery"
+        "Blue-green algae (Cyanobacteria)",
+        "Sulfur-oxidizing bacteria (Thiobacillus)"
       ],
       "oh": [
-        "मृग बहार (शीतकालीन फसल)",
-        "280 किग्रा/हेक्टेयर",
+        "नाइट्रोजन स्थिरीकरण जीवाणु (राइजोबियम)",
         "मृदा कवक (बेसीडियोमाइसीट्स)",
-        "गहरी रेशेदार जड़ें व तीव्र परासरणी पुनर्प्राप्ति"
+        "नील-हरित शैवाल (सायनोबैक्टीरिया)",
+        "गंधक ऑक्सीकारक जीवाणु (थायोबैसिलस)"
       ],
-      "a": 2,
-      "ee": "Verified concept: Soil fungi (Basidiomycetes) — Fungi (especially white-rot Basidiomycetes) tolerate acidic pH and produce ligninolytic enzymes (peroxidases, laccases) capable of degrading lignin.",
-      "eh": "सत्यापित तथ्य: मृदा कवक (बेसीडियोमाइसीट्स) — मृदा कवक (विशेषकर बेसीडियोमाइसीट्स) अम्लीय pH सहन करते हैं और लिग्निन-अपघटक एंजाइम स्रावित कर काष्ठीय पदार्थ को विघटित करते हैं।"
+      "a": 1,
+      "ee": "Soil fungi, especially white-rot Basidiomycetes, tolerate acidic pH and secrete ligninolytic enzymes (laccases and peroxidases) that degrade lignin.",
+      "eh": "मृदा कवक (विशेषकर व्हाइट-रॉट बेसीडियोमाइसीट्स) अम्लीय pH सहन करते हैं और लिग्निन-अपघटक एंजाइम (लैकेज, पेरोक्सीडेज) स्रावित करते हैं।"
     },
     {
       "s": "A",
@@ -1144,23 +1144,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sequential thermodynamic reduction order in flooded soils: O2 -> NO3- (+220 mV) -> Mn4+ -> Fe3+ (+120 mV) -> SO4²- (-150 mV) -> CO2/CH4 (-250 mV).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"जलमग्न मृदा में क्रमिक अपचयन क्रम: O2 → NO3⁻ → Mn4+ → Fe3+ → SO4²⁻ → CO2 (मीथेन) होता है।\"?",
+      "qe": "In flooded soils, which electron acceptor is reduced immediately after dissolved oxygen (O2)?",
+      "qh": "जलमग्न मृदाओं में घुलित ऑक्सीजन (O2) समाप्त होने के तुरंत बाद किसका अपचयन होता है?",
       "oe": [
-        "Monopsony",
-        "Gel electrophoresis",
-        "Drop to negative values",
-        "Nitrate (NO3- to N2)"
+        "Sulfate (SO4²⁻)",
+        "Nitrate (NO3⁻)",
+        "Ferric iron (Fe³⁺)",
+        "Carbon dioxide (CO2)"
       ],
       "oh": [
-        "एकक्रेताधिकार (Monopsony)",
-        "जेल इलेक्ट्रोफोरेसिस",
-        "ऋणात्मक मान तक गिरता है",
-        "नाइट्रेट (NO3⁻ से N2)"
+        "सल्फेट (SO4²⁻)",
+        "नाइट्रेट (NO3⁻)",
+        "फेरिक आयरन (Fe³⁺)",
+        "कार्बन डाइऑक्साइड (CO2)"
       ],
-      "a": 3,
-      "ee": "Verified concept: Nitrate (NO3- to N2) — Sequential thermodynamic reduction order in flooded soils: O2 -> NO3- (+220 mV) -> Mn4+ -> Fe3+ (+120 mV) -> SO4²- (-150 mV) -> CO2/CH4 (-250 mV).",
-      "eh": "सत्यापित तथ्य: नाइट्रेट (NO3⁻ से N2) — जलमग्न मृदा में क्रमिक अपचयन क्रम: O2 → NO3⁻ → Mn4+ → Fe3+ → SO4²⁻ → CO2 (मीथेन) होता है।"
+      "a": 1,
+      "ee": "In flooded soils, sequential reduction proceeds thermodynamically as O2 → NO3⁻ (+220 mV) → Mn⁴⁺ → Fe³⁺ (+120 mV) → SO4²⁻ (−150 mV) → CO2/CH4 (−250 mV).",
+      "eh": "जलमग्न मृदाओं में ऊष्मागतिक अपचयन का क्रम O2 → NO3⁻ (+220 mV) → Mn⁴⁺ → Fe³⁺ (+120 mV) → SO4²⁻ (−150 mV) → CO2/CH4 (−250 mV) होता है।"
     },
     {
       "s": "A",
@@ -1249,23 +1249,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Blue light activates H+-ATPase proton pumps in guard cell membranes, driving active K+ uptake balanced by malate²⁻/Cl−, which lowers Ψs, draws water in, an\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"प्रकाश में प्रोटॉन पंप सक्रिय होने से द्वार कोशिकाओं में K+ (तथा मैलेट/Cl−) प्रवेश करते हैं, जिससे परासरण विभव घटता है और स्फीति बढ़कर रंध्र खुलते हैं।\"?",
+      "qe": "Which ion influx into guard cells lowers osmotic potential to drive blue-light stomatal opening?",
+      "qh": "नीले प्रकाश में रंध्र खुलने के लिए रक्षक कोशिकाओं में किस आयन का प्रवेश परासरणी विभव घटाता है?",
       "oe": [
-        "Alkaline 0.32% KMnO4",
-        "Cobalt-60 (60Co)",
-        "Drop to negative values",
-        "K+ influx into guard cells"
+        "Ca²⁺ influx",
+        "Mg²⁺ influx",
+        "K⁺ influx",
+        "Na⁺ influx"
       ],
       "oh": [
-        "क्षारीय 0.32% KMnO4",
-        "कोबाल्ट-60 (60Co)",
-        "ऋणात्मक मान तक गिरता है",
-        "द्वार कोशिकाओं में K+ का अंतर्वाह"
+        "Ca²⁺ आयन प्रवेश",
+        "Mg²⁺ आयन प्रवेश",
+        "K⁺ आयन प्रवेश",
+        "Na⁺ आयन प्रवेश"
       ],
-      "a": 3,
-      "ee": "Verified concept: K+ influx into guard cells — Blue light activates H+-ATPase proton pumps in guard cell membranes, driving active K+ uptake balanced by malate²⁻/Cl−, which lowers Ψs, draws water in, and increases turgor to open stomata.",
-      "eh": "सत्यापित तथ्य: द्वार कोशिकाओं में K+ का अंतर्वाह — प्रकाश में प्रोटॉन पंप सक्रिय होने से द्वार कोशिकाओं में K+ (तथा मैलेट/Cl−) प्रवेश करते हैं, जिससे परासरण विभव घटता है और स्फीति बढ़कर रंध्र खुलते हैं।"
+      "a": 2,
+      "ee": "Blue light activates plasma-membrane H⁺-ATPase in guard cells, driving active K⁺ uptake balanced by malate²⁻/Cl⁻, lowering Ψs and increasing turgor to open stomata.",
+      "eh": "नीला प्रकाश रक्षक कोशिकाओं में H⁺-ATPase पंप सक्रिय करता है, जिससे सक्रिय K⁺ अवशोषण होता है जो जल विभव घटाकर स्फीति बढ़ाता है और रंध्र खोलता है।"
     },
     {
       "s": "A",
@@ -1354,23 +1354,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sulfosulfuron has residual soil persistence that causes severe phytotoxicity to succeeding sensitive crops like sorghum and maize.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सल्फोसल्फ्यूरॉन का अवशिष्ट प्रभाव मृदा में रहता है, जो गेहूँ के बाद बोई जाने वाली ज्वार और मक्का को गंभीर क्षति पहुँचाता है।\"?",
+      "qe": "Residual persistence of sulfosulfuron in soil causes severe phytotoxicity to which succeeding crop?",
+      "qh": "मृदा में सल्फोसल्फ्यूरोन के अवशिष्ट प्रभाव से किस अगली संवेदनशील फसल को गंभीर क्षति होती है?",
       "oe": [
-        "40 to 50 mesh",
-        "SOD and Catalase",
-        "Sorghum or Maize",
-        "100 times"
+        "Sorghum or maize",
+        "Wheat or barley",
+        "Chickpea or lentil",
+        "Mustard or rapeseed"
       ],
       "oh": [
-        "40 से 50 मेश",
-        "SOD एवं कैटालेज़",
         "ज्वार या मक्का",
-        "100 गुना"
+        "गेहूँ या जौ",
+        "चना या मसूर",
+        "सरसों या तोरिया"
       ],
-      "a": 2,
-      "ee": "Verified concept: Sorghum or Maize — Sulfosulfuron has residual soil persistence that causes severe phytotoxicity to succeeding sensitive crops like sorghum and maize.",
-      "eh": "सत्यापित तथ्य: ज्वार या मक्का — सल्फोसल्फ्यूरॉन का अवशिष्ट प्रभाव मृदा में रहता है, जो गेहूँ के बाद बोई जाने वाली ज्वार और मक्का को गंभीर क्षति पहुँचाता है।"
+      "a": 0,
+      "ee": "Sulfosulfuron used in wheat has long residual soil persistence and causes severe phytotoxicity to succeeding sensitive crops such as sorghum and maize.",
+      "eh": "गेहूँ में प्रयुक्त सल्फोसल्फ्यूरोन का मृदा में लंबा अवशिष्ट प्रभाव रहता है, जो अगली फसल के रूप में बोई गई ज्वार और मक्का को गंभीर विषाक्त क्षति पहुँचाता है।"
     },
     {
       "s": "A",
@@ -1459,23 +1459,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sunflower exhibits sporophytic self-incompatibility and relies on honeybees; hand pollination or 3–5 bee hives/ha plus boron spray ensures full central see\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सूरजमुखी में स्व-अनिषेच्यता होती है; मधुमक्खी परागण की कमी से केंद्र खाली रह जाता है, जिसे हस्त-परागण व बोरॉन छिड़काव से सुधारते हैं।\"?",
+      "qe": "What primarily causes hollow or poorly filled seeds at the center of a sunflower capitulum?",
+      "qh": "सूरजमुखी के मुंडक (कैपिटुलम) के केंद्र में खोखले या अधूरे बीज बनने का मुख्य कारण क्या है?",
       "oe": [
-        "Poor bee pollination",
-        "Cobalt (Co)",
-        "Early adopters",
-        "Lowering pH below 4.0 to inhibit spoilage microbes"
+        "Excessive nitrogen fertilization",
+        "High relative humidity at maturity",
+        "Severe soil salinity stress",
+        "Poor honeybee pollination"
       ],
       "oh": [
-        "स्व-अनिषेच्यता व कम परागण",
-        "कोबाल्ट (Co)",
-        "प्रारंभिक अंगीकारक",
-        "pH 4.0 से नीचे घटाकर खराब करने वाले रोगाणु रोकना"
+        "अत्यधिक नाइट्रोजन उर्वरक प्रयोग",
+        "परिपक्वता पर उच्च सापेक्ष आर्द्रता",
+        "गंभीर मृदा लवणता तनाव",
+        "मधुमक्खियों द्वारा अपर्याप्त परागण"
       ],
-      "a": 0,
-      "ee": "Verified concept: Poor bee pollination — Sunflower exhibits sporophytic self-incompatibility and relies on honeybees; hand pollination or 3–5 bee hives/ha plus boron spray ensures full central seed set.",
-      "eh": "सत्यापित तथ्य: स्व-अनिषेच्यता व कम परागण — सूरजमुखी में स्व-अनिषेच्यता होती है; मधुमक्खी परागण की कमी से केंद्र खाली रह जाता है, जिसे हस्त-परागण व बोरॉन छिड़काव से सुधारते हैं।"
+      "a": 3,
+      "ee": "Sunflower exhibits sporophytic self-incompatibility and depends on insect pollination; keeping 3–5 bee hives/ha or hand pollination ensures central seed set.",
+      "eh": "सूरजमुखी में स्पोरोफाइटिक स्व-अनिषेच्यता होती है और यह कीट परागण पर निर्भर है; 3–5 मधुमक्खी छत्ते/हेक्टेयर या हस्त परागण से केंद्र में पूरा दाना बनता है।"
     },
     {
       "s": "A",
@@ -1564,23 +1564,23 @@
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Ginning percentage = (Weight of lint / Weight of seed cotton) × 100. For Gossypium hirsutum it averages 30–35% (roughly 1/3 lint, 2/3 seed).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"अमेरिकन कपास (G. hirsutum) का गिनिंग प्रतिशत सामान्यतः 30 से 35% होता है।\"?",
+      "qe": "What is the average ginning percentage of upland cotton (Gossypium hirsutum)?",
+      "qh": "अमेरिकन कपास (गॉसिपियम हिर्सुटम) का औसत जिनिंग प्रतिशत कितना होता है?",
       "oe": [
-        "Reduced competition and vigorous root-tiller growth",
-        "Agri-infrastructure & startups",
-        "Milky grain-filling stage",
-        "30 to 35 percent"
+        "15–20%",
+        "30–35%",
+        "48–52%",
+        "60–65%"
       ],
       "oh": [
-        "कम प्रतिस्पर्धा और प्रबल जड़-कल्ले विकास से",
-        "कृषि ढांचा और कृषि-उद्यमिता",
-        "दुग्धावस्था",
-        "30 से 35 प्रतिशत"
+        "15–20%",
+        "30–35%",
+        "48–52%",
+        "60–65%"
       ],
-      "a": 3,
-      "ee": "Verified concept: 30 to 35 percent — Ginning percentage = (Weight of lint / Weight of seed cotton) × 100. For Gossypium hirsutum it averages 30–35% (roughly 1/3 lint, 2/3 seed).",
-      "eh": "सत्यापित तथ्य: 30 से 35 प्रतिशत — अमेरिकन कपास (G. hirsutum) का गिनिंग प्रतिशत सामान्यतः 30 से 35% होता है।"
+      "a": 1,
+      "ee": "Ginning percentage = (Weight of lint / Weight of seed cotton) × 100, which averages 30–35% in Gossypium hirsutum (about one-third lint and two-thirds seed).",
+      "eh": "जिनिंग प्रतिशत = (रुई का वजन / कपास के बीज सहित वजन) × 100, जो गॉसिपियम हिर्सुटम में औसतन 30–35% (लगभग एक-तिहाई रुई, दो-तिहाई बिनौला) होता है।"
     },
     {
       "s": "A",
@@ -1774,44 +1774,44 @@
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Rogers' adopter shares: Innovators (2.5%), Early Adopters (13.5%, highest opinion leadership), Early Majority (34%), Late Majority (34%), Laggards (16%).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"रोजर्स के वर्गीकरण में प्रारंभिक अंगीकारक (13.5%) सर्वाधिक स्थानीय विचार-नेतृत्व रखते हैं; नवप्रवर्तक 2.5% होते हैं।\"?",
+      "qe": "Which adopter category in Rogers' diffusion curve exhibits the highest degree of opinion leadership?",
+      "qh": "रोजर्स के प्रसार वक्र में किस अंगीकारक श्रेणी में मत नेतृत्व (ओपिनियन लीडरशिप) सर्वाधिक होता है?",
       "oe": [
-        "Early adopters",
-        "Wheat, Rice, Tomato",
-        "Exposes resting pupae to sun and birds",
-        "Triticum aestivum (2n=42)"
+        "Innovators (2.5%)",
+        "Early majority (34%)",
+        "Early adopters (13.5%)",
+        "Late majority (34%)"
       ],
       "oh": [
-        "प्रारंभिक अंगीकारक",
-        "गेहूँ, धान, टमाटर",
-        "सुषुप्त प्यूपा को धूप व पक्षियों के सामने लाती है",
-        "ट्रिटिकम एस्टिवम (2n=42)"
+        "नवप्रवर्तक (2.5%)",
+        "शीघ्र बहुसंख्यक (34%)",
+        "शीघ्र अंगीकारक (13.5%)",
+        "विलंब बहुसंख्यक (34%)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Early adopters — Rogers' adopter shares: Innovators (2.5%), Early Adopters (13.5%, highest opinion leadership), Early Majority (34%), Late Majority (34%), Laggards (16%).",
-      "eh": "सत्यापित तथ्य: प्रारंभिक अंगीकारक — रोजर्स के वर्गीकरण में प्रारंभिक अंगीकारक (13.5%) सर्वाधिक स्थानीय विचार-नेतृत्व रखते हैं; नवप्रवर्तक 2.5% होते हैं।"
+      "a": 2,
+      "ee": "In Rogers' model, Early Adopters (13.5%) are well integrated in the local social system and hold the highest degree of opinion leadership.",
+      "eh": "रोजर्स के मॉडल में शीघ्र अंगीकारक (13.5%) स्थानीय सामाजिक व्यवस्था में भली-भांति एकीकृत होते हैं और उनमें सर्वाधिक मत नेतृत्व पाया जाता है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N03_N04",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Cane ripens from bottom upward; when upper-node Brix equals lower-node Brix (ratio 0.95–1.0) at 18–20° Brix (Fehling test <0.5% glucose), sucrose accumulat\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"गन्ना नीचे से ऊपर पकता है; 18–20° ब्रिक्स पर ऊपरी व निचले भाग का अनुपात ~1.0 होना पूर्ण परिपक्वता दर्शाता है।\"?",
+      "qe": "Which hand-refractometer Brix criterion indicates that sugarcane has attained peak harvest maturity?",
+      "qh": "हैंड-रिफ्रैक्टोमीटर ब्रिक्स का कौन-सा मानदंड दर्शाता है कि गन्ने की फसल कटाई के लिए पूर्ण परिपक्व हो चुकी है?",
       "oe": [
+        "10–12° Brix with top/bottom ratio ~0.5",
+        "14–16° Brix with top/bottom ratio ~0.7",
         "18–20° Brix with top/bottom ratio ~1.0",
-        "Symbiotic protozoa and bacteria",
-        "SO2 bleaches anthocyanin pigments",
-        "Sindhu"
+        "26–28° Brix with top/bottom ratio ~1.6"
       ],
       "oh": [
-        "18–20° ब्रिक्स व शीर्ष/आधार अनुपात ~1.0",
-        "सहजीवी प्रोटोजोआ और जीवाणु",
-        "SO2 एंथोसायनिन वर्णकों का रंग उड़ा देता है",
-        "सिंधु"
+        "10–12° ब्रिक्स व ऊपर/नीचे अनुपात ~0.5",
+        "14–16° ब्रिक्स व ऊपर/नीचे अनुपात ~0.7",
+        "18–20° ब्रिक्स व ऊपर/नीचे अनुपात ~1.0",
+        "26–28° ब्रिक्स व ऊपर/नीचे अनुपात ~1.6"
       ],
-      "a": 0,
-      "ee": "Verified concept: 18–20° Brix with top/bottom ratio ~1.0 — Cane ripens from bottom upward; when upper-node Brix equals lower-node Brix (ratio 0.95–1.0) at 18–20° Brix (Fehling test <0.5% glucose), sucrose accumulation is at peak.",
-      "eh": "सत्यापित तथ्य: 18–20° ब्रिक्स व शीर्ष/आधार अनुपात ~1.0 — गन्ना नीचे से ऊपर पकता है; 18–20° ब्रिक्स पर ऊपरी व निचले भाग का अनुपात ~1.0 होना पूर्ण परिपक्वता दर्शाता है।"
+      "a": 2,
+      "ee": "Sugarcane ripens from bottom to top; peak maturity is indicated at 18–20° Brix when the top-to-bottom Brix ratio approaches 1.0 (0.95–1.0).",
+      "eh": "गन्ना नीचे से ऊपर पकता है; जब 18–20° ब्रिक्स पर ऊपरी व निचली गाँठ का ब्रिक्स अनुपात ~1.0 (0.95–1.0) हो जाए, तो फसल कटाई योग्य मानी जाती है।"
     },
     {
       "s": "A",
@@ -1858,23 +1858,23 @@
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"SWI applies SRI principles to wheat: wider 20 x 20 cm geometry with cono-weeder aeration reduces plant-to-plant competition, driving stronger root systems,\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"SWI में वर्गाकार दूरी व कोनो-वीडर गुड़ाई से पौध प्रतिस्पर्धा घटती है, जिससे जड़ विकास, प्रभावी कल्लों की संख्या व दाना भार बढ़ता है।\"?",
+      "qe": "Why does System of Wheat Intensification (SWI) wider 20 × 20 cm spacing improve wheat yield?",
+      "qh": "गेहूँ सघनता प्रणाली (SWI) में 20 × 20 सेमी की चौड़ी दूरी से उपज क्यों बढ़ती है?",
       "oe": [
-        "Reduced competition and vigorous root-tiller growth",
-        "Ammonification",
-        "Strobilurus tenacellus",
-        "Less than zero"
+        "Reduced competition with stronger roots and tillers",
+        "Complete suppression of all grassy weeds",
+        "Prevention of rust pathogen spore germination",
+        "Direct fixation of atmospheric nitrogen by roots"
       ],
       "oh": [
-        "कम प्रतिस्पर्धा और प्रबल जड़-कल्ले विकास से",
-        "अमोनीकरण (Ammonification)",
-        "स्ट्रोबिल्यूरस टेनासेलस",
-        "शून्य से कम"
+        "कम प्रतिस्पर्धा से मजबूत जड़ें और अधिक कल्ले बनना",
+        "सभी घास वाले खरपतवारों का पूर्ण दमन",
+        "रतुआ रोगजनक के बीजाणु अंकुरण की रोकथाम",
+        "जड़ों द्वारा वायुमंडलीय नाइट्रोजन का सीधा स्थिरीकरण"
       ],
       "a": 0,
-      "ee": "Verified concept: Reduced competition and vigorous root-tiller growth — SWI applies SRI principles to wheat: wider 20 x 20 cm geometry with cono-weeder aeration reduces plant-to-plant competition, driving stronger root systems, productive tillers, and bolder grains.",
-      "eh": "सत्यापित तथ्य: कम प्रतिस्पर्धा और प्रबल जड़-कल्ले विकास से — SWI में वर्गाकार दूरी व कोनो-वीडर गुड़ाई से पौध प्रतिस्पर्धा घटती है, जिससे जड़ विकास, प्रभावी कल्लों की संख्या व दाना भार बढ़ता है।"
+      "ee": "Wider 20 × 20 cm geometry with cono-weeder aeration lowers plant-to-plant competition, promoting vigorous root systems, more productive tillers, and bolder grains.",
+      "eh": "कोनो-वीडर गुड़ाई के साथ 20 × 20 सेमी की दूरी पौधों की आपसी प्रतिस्पर्धा घटाती है, जिससे मजबूत जड़ें, अधिक प्रभावी कल्ले और मोटे दाने बनते हैं।"
     },
     {
       "s": "A",
@@ -1963,23 +1963,23 @@
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Subbiah & Asija (1956) uses alkaline 0.32% KMnO4 + 2.5% NaOH to oxidize easily mineralizable organic N to NH3; Kjeldahl measures total N.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सुब्बैया और असीजा विधि में क्षारीय 0.32% KMnO4 और 2.5% NaOH द्वारा आसानी से खनिजीकृत होने वाली उपलब्ध नाइट्रोजन मापी जाती है।\"?",
+      "qe": "Which oxidizing reagent is used in the Subbiah & Asija (1956) method for available soil nitrogen?",
+      "qh": "मृदा में उपलब्ध नाइट्रोजन के लिए सुब्बैया और असीजा (1956) विधि में किस ऑक्सीकारक अभिकर्मक का प्रयोग होता है?",
       "oe": [
-        "Sulphur (S)",
-        "Molybdenum",
-        "Lowering pH below 4.0 to inhibit spoilage microbes",
-        "Alkaline 0.32% KMnO4"
+        "Neutral 1 N ammonium acetate",
+        "Acidic 1 N potassium dichromate",
+        "Aqueous 0.5 M sodium bicarbonate",
+        "Alkaline 0.32% potassium permanganate"
       ],
       "oh": [
-        "गंधक (S)",
-        "मॉलिब्डेनम",
-        "pH 4.0 से नीचे घटाकर खराब करने वाले रोगाणु रोकना",
-        "क्षारीय 0.32% KMnO4"
+        "उदासीन 1 N अमोनियम एसीटेट",
+        "अम्लीय 1 N पोटेशियम डाइक्रोमेट",
+        "जलीय 0.5 M सोडियम बाइकार्बोनेट",
+        "क्षारीय 0.32% पोटेशियम परमैंगनेट"
       ],
       "a": 3,
-      "ee": "Verified concept: Alkaline 0.32% KMnO4 — Subbiah & Asija (1956) uses alkaline 0.32% KMnO4 + 2.5% NaOH to oxidize easily mineralizable organic N to NH3; Kjeldahl measures total N.",
-      "eh": "सत्यापित तथ्य: क्षारीय 0.32% KMnO4 — सुब्बैया और असीजा विधि में क्षारीय 0.32% KMnO4 और 2.5% NaOH द्वारा आसानी से खनिजीकृत होने वाली उपलब्ध नाइट्रोजन मापी जाती है।"
+      "ee": "The Subbiah & Asija (1956) method uses alkaline 0.32% KMnO4 with 2.5% NaOH to oxidize easily mineralizable organic nitrogen to ammonia for estimation.",
+      "eh": "सुब्बैया और असीजा (1956) विधि में सुगमता से खनिजीकृत होने वाले कार्बनिक नाइट्रोजन को अमोनिया में ऑक्सीकृत करने के लिए क्षारीय 0.32% KMnO4 व 2.5% NaOH प्रयुक्त होता है।"
     },
     {
       "s": "A",
@@ -2068,23 +2068,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"32P labels DNA (phosphodiester backbone) and entered E. coli cells, whereas 35S labels protein coat (cysteine/methionine) and stayed outside in the superna\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"32P (DNA का चिह्न) जीवाणु कोशिका के भीतर प्रवेश कर गया, जबकि 35S (प्रोटीन आवरण) बाहर रह गया, जिससे DNA का आनुवंशिक पदार्थ होना सिद्ध हुआ।\"?",
+      "qe": "In the Hershey–Chase experiment, which radiolabel entered E. coli cells, proving DNA is genetic?",
+      "qh": "हर्षे-चेस प्रयोग में कौन सा रेडियोलेबल ई. कोलाई कोशिकाओं में प्रविष्ट हुआ, जिससे DNA आनुवंशिक पदार्थ सिद्ध हुआ?",
       "oe": [
-        "Pulsing",
-        "Yields many rooted shoots cheaply",
-        "Molybdenum",
-        "32P inside bacterial cells"
+        "35S inside bacterial cells",
+        "32P inside bacterial cells",
+        "15N inside the supernatant",
+        "14C inside the phage coat"
       ],
       "oh": [
-        "पल्सिंग",
-        "सस्ते में अनेक जड़युक्त प्ररोह देती है",
-        "मॉलिब्डेनम",
-        "जीवाणु कोशिका के भीतर 32P"
+        "जीवाणु कोशिकाओं के भीतर 35S",
+        "जीवाणु कोशिकाओं के भीतर 32P",
+        "अधिप्लवी (सुपरनेटेंट) में 15N",
+        "फेज आवरण के भीतर 14C"
       ],
-      "a": 3,
-      "ee": "Verified concept: 32P inside bacterial cells — 32P labels DNA (phosphodiester backbone) and entered E. coli cells, whereas 35S labels protein coat (cysteine/methionine) and stayed outside in the supernatant.",
-      "eh": "सत्यापित तथ्य: जीवाणु कोशिका के भीतर 32P — 32P (DNA का चिह्न) जीवाणु कोशिका के भीतर प्रवेश कर गया, जबकि 35S (प्रोटीन आवरण) बाहर रह गया, जिससे DNA का आनुवंशिक पदार्थ होना सिद्ध हुआ।"
+      "a": 1,
+      "ee": "32P labels the DNA phosphodiester backbone and was recovered inside E. coli cells, whereas 35S labels the protein coat and remained in the supernatant.",
+      "eh": "32P ने DNA की फॉस्फोडाइएस्टर शृंखला को लेबल किया और यह ई. कोलाई कोशिकाओं के अंदर पाया गया, जबकि प्रोटीन आवरण का 35S बाहर अधिप्लवी में रह गया।"
     },
     {
       "s": "A",

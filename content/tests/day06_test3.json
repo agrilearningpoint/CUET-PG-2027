@@ -10,23 +10,23 @@
     {
       "s": "A",
       "source_type": "Combined_N11_N12",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Blanching shields snow-white cauliflower curds from direct sunlight, preventing chlorophyll synthesis and yellowish-brown discolouration that lowers market\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ब्लांचिंग फूलगोभी के सफेद कर्ड को सीधी धूप से बचाकर पीला पड़ने से रोकती है जिससे बाजार गुणवत्ता बनी रहती है।\"?",
+      "qe": "Why is blanching (tying outer leaves over the curd) practiced during cauliflower cultivation?",
+      "qh": "फूलगोभी की खेती में ब्लैंचिंग (बाहरी पत्तियों को फूल के ऊपर बाँधना) क्यों की जाती है?",
       "oe": [
-        "To prevent sun yellowing",
-        "Tied ridging",
-        "Full-slip stage",
-        "Evapotranspiration (ET)"
+        "To accelerate early flowering",
+        "To control aphid infestation",
+        "To increase soil moisture retention",
+        "To prevent sun yellowing of curds"
       ],
       "oh": [
-        "धूप से पीलापन रोकने हेतु",
-        "टाइड रिजिंग",
-        "फुल-स्लिप अवस्था",
-        "वाष्पोत्सर्जन (ET)"
+        "अगेती पुष्पन को तेज करने के लिए",
+        "माहूँ (एफिड) संक्रमण रोकने के लिए",
+        "मृदा नमी धारण बढ़ाने के लिए",
+        "फूल को धूप से पीला होने से बचाने के लिए"
       ],
-      "a": 0,
-      "ee": "Verified concept: To prevent sun yellowing — Blanching shields snow-white cauliflower curds from direct sunlight, preventing chlorophyll synthesis and yellowish-brown discolouration that lowers market grade.",
-      "eh": "सत्यापित तथ्य: धूप से पीलापन रोकने हेतु — ब्लांचिंग फूलगोभी के सफेद कर्ड को सीधी धूप से बचाकर पीला पड़ने से रोकती है जिससे बाजार गुणवत्ता बनी रहती है।"
+      "a": 3,
+      "ee": "Blanching shields cauliflower curds from direct sunlight, preventing chlorophyll synthesis and yellowish-brown discolouration that reduces market quality.",
+      "eh": "ब्लैंचिंग फूलगोभी के सफेद फूल को सीधी धूप से ढककर क्लोरोफिल बनने और पीलेपन से बचाती है, जिससे बाजार गुणवत्ता बनी रहती है।"
     },
     {
       "s": "A",
@@ -115,23 +115,23 @@
     {
       "s": "A",
       "source_type": "Combined_N11_N12",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Malpighian tubules arise at the midgut–hindgut junction (pylorus), float in haemolymph, and discharge uric acid into the hindgut where water is reabsorbed \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"माल्पीघियन नलिकाएँ मध्यांत्र और पश्चांत्र के जोड़ पर खुलती हैं और जल संरक्षण हेतु यूरिक अम्ल उत्सर्जित करती हैं।\"?",
+      "qe": "At which anatomical junction of the insect alimentary canal do Malpighian tubules originate?",
+      "qh": "कीटों के आहार नाल में मालपीघियन नलिकाएँ किस शारीरिक संगम स्थल से निकलती हैं?",
       "oe": [
-        "3 turns (3 CO2)",
         "Midgut and hindgut",
-        "Large population, random mating, no evolutionary forces",
-        "Excess free copper causing phytotoxicity"
+        "Foregut and midgut",
+        "Crop and gizzard",
+        "Pharynx and oesophagus"
       ],
       "oh": [
-        "3 चक्कर (3 CO2)",
-        "मध्यांत्र व पश्चांत्र",
-        "विशाल समष्टि, यादृच्छिक संगम, शून्य विकास बल",
-        "अतिरिक्त मुक्त ताँबा व पादप-विषाक्तता"
+        "मध्यांत्र और पश्चांत्र",
+        "अग्रांत्र और मध्यांत्र",
+        "क्रॉप और गिज़र्ड",
+        "ग्रसनी और ग्रासनली"
       ],
-      "a": 1,
-      "ee": "Verified concept: Midgut and hindgut — Malpighian tubules arise at the midgut–hindgut junction (pylorus), float in haemolymph, and discharge uric acid into the hindgut where water is reabsorbed by the rectum.",
-      "eh": "सत्यापित तथ्य: मध्यांत्र व पश्चांत्र — माल्पीघियन नलिकाएँ मध्यांत्र और पश्चांत्र के जोड़ पर खुलती हैं और जल संरक्षण हेतु यूरिक अम्ल उत्सर्जित करती हैं।"
+      "a": 0,
+      "ee": "Malpighian tubules arise at the midgut–hindgut junction (pylorus), float in haemolymph, and excrete uric acid into the hindgut for water reabsorption.",
+      "eh": "मालपीघियन नलिकाएँ मध्यांत्र-पश्चांत्र संगम (पाइलोरस) से निकलकर हीमोलिम्फ में तैरती हैं और यूरिक अम्ल को पश्चांत्र में छोड़ती हैं।"
     },
     {
       "s": "A",
@@ -178,23 +178,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Myrosinase hydrolyzes sinigrin (a glucosinolate) into allyl isothiocyanate giving pungency; erucic acid is a long-chain fatty acid affecting oil quality.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"माइरोसिनेज़ एंजाइम सिनिग्रिन को एलाइल आइसोथियोसाइनेट में बदलता है जिससे सरसों तेल में तीखापन आता है; इरूसिक अम्ल एक वसा अम्ल है।\"?",
+      "qe": "Which pungent compound is formed in Brassica seeds when the enzyme myrosinase hydrolyzes the glucosinolate sinigrin?",
+      "qh": "ब्रासिका (सरसों) के बीजों में मायरोसिनेज एंजाइम द्वारा ग्लूकोसिनोलेट सिनिग्रिन के जल-अपघटन से कौन-सा तीखा यौगिक बनता है?",
       "oe": [
+        "Erucic acid",
         "Allyl isothiocyanate",
-        "To destroy heat-resistant Clostridium botulinum spores",
-        "No downward translocation to underground tubers",
-        "Transfer RNA (tRNA)"
+        "Gossypol",
+        "Ricin"
       ],
       "oh": [
-        "एलाइल आइसोथियोसाइनेट",
-        "ऊष्मा-रोधी क्लॉस्ट्रीडियम बोटुलिनम बीजाणु नष्ट करने",
-        "भूमिगत कंदों तक नीचे संचरण नहीं होता",
-        "ट्रांसफर RNA (tRNA)"
+        "इरुसिक अम्ल",
+        "एलाइल आइसोथायोसाइनेट",
+        "गॉसिपॉल",
+        "राइसिन"
       ],
-      "a": 0,
-      "ee": "Verified concept: Allyl isothiocyanate — Myrosinase hydrolyzes sinigrin (a glucosinolate) into allyl isothiocyanate giving pungency; erucic acid is a long-chain fatty acid affecting oil quality.",
-      "eh": "सत्यापित तथ्य: एलाइल आइसोथियोसाइनेट — माइरोसिनेज़ एंजाइम सिनिग्रिन को एलाइल आइसोथियोसाइनेट में बदलता है जिससे सरसों तेल में तीखापन आता है; इरूसिक अम्ल एक वसा अम्ल है।"
+      "a": 1,
+      "ee": "Myrosinase hydrolyzes sinigrin into allyl isothiocyanate, imparting characteristic pungency to mustard; erucic acid is a long-chain fatty acid affecting oil quality.",
+      "eh": "मायरोसिनेज सिनिग्रिन को एलाइल आइसोथायोसाइनेट में तोड़ता है, जो सरसों को तीखापन देता है; इरुसिक अम्ल एक लंबी-श्रृंखला वसा अम्ल है।"
     },
     {
       "s": "A",
@@ -220,23 +220,23 @@
     {
       "s": "A",
       "source_type": "Combined_N11_N12",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Cytokinins mobilize nutrients to treated tissues and suppress protease/RNase activity, delaying leaf yellowing and senescence (Richmond-Lang effect).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"साइटोकाइनिन पत्तियों में क्लोरोफिल और प्रोटीन के क्षरण को रोककर जीर्णता (Senescence) में देरी करता है, जिसे रिचमंड-लैंग प्रभाव कहते हैं।\"?",
+      "qe": "Which physiological process is famously referred to as the 'Richmond-Lang effect' induced by cytokinins?",
+      "qh": "साइटोकाइनिन द्वारा प्रेरित किस कार्यिकीय प्रक्रिया को 'रिचमंड-लैंग प्रभाव' (Richmond-Lang effect) कहा जाता है?",
       "oe": [
-        "Stored lipids into sucrose/sugars",
-        "Midgut (Mesenteron)",
-        "Organic acids",
-        "Delay of chlorophyll degradation and senescence"
+        "Induction of seed dormancy",
+        "Promotion of stomatal closure",
+        "Delay of chlorophyll degradation and senescence",
+        "Stimulation of rapid stem bolting"
       ],
       "oh": [
-        "संचित वसा का सुक्रोज/शर्करा में",
-        "मध्यांत्र (मेसेंटेरॉन)",
-        "कार्बनिक अम्ल",
-        "क्लोरोफिल क्षरण और जीर्णता में देरी"
+        "बीज सुषुप्तावस्था का प्रेरण",
+        "रंध्रों के बंद होने को बढ़ावा देना",
+        "क्लोरोफिल क्षरण और जीर्णता में देरी",
+        "तने की तीव्र बोल्टिंग का उत्तेजन"
       ],
-      "a": 3,
-      "ee": "Verified concept: Delay of chlorophyll degradation and senescence — Cytokinins mobilize nutrients to treated tissues and suppress protease/RNase activity, delaying leaf yellowing and senescence (Richmond-Lang effect).",
-      "eh": "सत्यापित तथ्य: क्लोरोफिल क्षरण और जीर्णता में देरी — साइटोकाइनिन पत्तियों में क्लोरोफिल और प्रोटीन के क्षरण को रोककर जीर्णता (Senescence) में देरी करता है, जिसे रिचमंड-लैंग प्रभाव कहते हैं।"
+      "a": 2,
+      "ee": "Cytokinins mobilize nutrients to treated leaves and suppress protease/RNase activity, delaying chlorophyll breakdown and senescence (Richmond-Lang effect).",
+      "eh": "साइटोकाइनिन पोषक तत्वों को पत्ती की ओर आकर्षित कर प्रोटीएज/आरएनएज सक्रियता घटाते हैं, जिससे क्लोरोफिल क्षरण और जीर्णता में देरी होती है।"
     },
     {
       "s": "A",
@@ -325,23 +325,23 @@
     {
       "s": "A",
       "source_type": "Combined_N11_N12",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Ridge lines join points on isoquants where MPP of one input is zero (MRTS = 0 or ∞), enclosing the rational economic region of input substitution; Expansio\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"रिज लाइन्स उन बिंदुओं को जोड़ती हैं जहाँ एक आदान का MPP शून्य (MRTS = 0 या ∞) होता है और आर्थिक क्षेत्र की सीमा बनाती हैं।\"?",
+      "qe": "In production economics, which loci connect points on isoquants where the marginal physical product of an input becomes zero, bounding the rational region of production?",
+      "qh": "उत्पादन अर्थशास्त्र में सम-उत्पाद वक्रों पर उन बिंदुओं को जोड़ने वाली रेखाएँ क्या कहलाती हैं जहाँ किसी आगत का सीमांत उत्पादन शून्य होता है?",
       "oe": [
-        "Gamma-sterilized male insects",
-        "Rhizobium trifolii",
-        "Ridge lines",
-        "72°C for 15 seconds"
+        "Isocost lines",
+        "Expansion paths",
+        "Indifference curves",
+        "Ridge lines"
       ],
       "oh": [
-        "गामा-किरण बंध्य नर कीट",
-        "राइज़ोबियम ट्राइफोली",
-        "रिज लाइन्स",
-        "72°C पर 15 सेकंड"
+        "सम-लागत रेखाएँ",
+        "विस्तार पथ",
+        "तटस्थता वक्र",
+        "रिज रेखाएँ"
       ],
-      "a": 2,
-      "ee": "Verified concept: Ridge lines — Ridge lines join points on isoquants where MPP of one input is zero (MRTS = 0 or ∞), enclosing the rational economic region of input substitution; Expansion path connects least-cost points.",
-      "eh": "सत्यापित तथ्य: रिज लाइन्स — रिज लाइन्स उन बिंदुओं को जोड़ती हैं जहाँ एक आदान का MPP शून्य (MRTS = 0 या ∞) होता है और आर्थिक क्षेत्र की सीमा बनाती हैं।"
+      "a": 3,
+      "ee": "Ridge lines connect points on isoquants where MPP of one input is zero (MRTS = 0 or ∞), enclosing the rational economic region of input substitution.",
+      "eh": "रिज रेखाएँ सम-उत्पाद वक्रों पर शून्य सीमांत उत्पादन (MRTS = 0 या ∞) वाले बिंदुओं को जोड़कर उत्पादन के विवेकपूर्ण आर्थिक क्षेत्र को सीमांकित करती हैं।"
     },
     {
       "s": "A",
@@ -430,23 +430,23 @@
     {
       "s": "A",
       "source_type": "Combined_N11_N12",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Chi-square (χ² with k df) = Σ Z_i² has Mean = k, Variance = 2k, ranges from 0 to ∞, and is positively skewed (approaching normality as df increases).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"काई-वर्ग (χ²) वितरण k स्वतंत्र मानक प्रसामान्य चरों के वर्गों का योग है (माध्य = k, प्रसरण = 2k) और धनात्मक विषम होता है।\"?",
+      "qe": "Which continuous probability distribution equals the sum of squared independent standard normal variables and has mean k and variance 2k?",
+      "qh": "कौन-सा सतत प्रायिकता बंटन स्वतंत्र मानक प्रसामान्य चरों के वर्गों के योग के बराबर होता है तथा जिसका माध्य k और प्रसरण 2k होता है?",
       "oe": [
-        "TGMS / PGMS (Thermo/Photo-sensitive)",
-        "30°C (optimal 21-24°C)",
         "Chi-square (χ²) distribution",
-        "15 Agro-Climatic Regions"
+        "Student's t-distribution",
+        "Snedecor's F-distribution",
+        "Normal (Z) distribution"
       ],
       "oh": [
-        "TGMS / PGMS (ताप/प्रकाश संवेदनशील)",
-        "30°C (अनुकूलतम 21-24°C)",
-        "काई-वर्ग (χ²) वितरण",
-        "15 कृषि-जलवायु क्षेत्र"
+        "काई-स्क्वायर (χ²) बंटन",
+        "स्टूडेंट का t-बंटन",
+        "स्नेडेकर का F-बंटन",
+        "प्रसामान्य (Z) बंटन"
       ],
-      "a": 2,
-      "ee": "Verified concept: Chi-square (χ²) distribution — Chi-square (χ² with k df) = Σ Z_i² has Mean = k, Variance = 2k, ranges from 0 to ∞, and is positively skewed (approaching normality as df increases).",
-      "eh": "सत्यापित तथ्य: काई-वर्ग (χ²) वितरण — काई-वर्ग (χ²) वितरण k स्वतंत्र मानक प्रसामान्य चरों के वर्गों का योग है (माध्य = k, प्रसरण = 2k) और धनात्मक विषम होता है।"
+      "a": 0,
+      "ee": "A chi-square distribution with k degrees of freedom (ΣZᵢ²) has mean = k, variance = 2k, ranges from 0 to ∞, and is positively skewed.",
+      "eh": "k स्वातंत्र्य कोटि वाले काई-स्क्वायर बंटन (ΣZᵢ²) का माध्य = k और प्रसरण = 2k होता है; यह 0 से ∞ तक धनात्मक विषम होता है।"
     },
     {
       "s": "A",

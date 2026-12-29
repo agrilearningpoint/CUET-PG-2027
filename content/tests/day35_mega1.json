@@ -73,65 +73,65 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Bruchids (Callosobruchus spp.) glue white eggs directly onto intact pulse seeds (and green pods in the field); edible oil smearing (neem/mustard oil 1%) su\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"दाल भृंग (ब्रूकिड्स) सफेद अंडे सीधे साबुत दाल के दानों पर चिपकाते हैं; 1% खाद्य तेल/नीम तेल लेपन से अंडे नष्ट हो जाते हैं।\"?",
+      "qe": "Where do pulse beetles (Callosobruchus spp.) typically deposit their white oval eggs?",
+      "qh": "दलहन भृंग (कैलोसोब्रुचस प्रजाति) अपने सफेद अंडाकार अंडे सामान्यतः कहाँ देते हैं?",
       "oe": [
-        "12 : 3 : 1",
-        "Smooth pulse seed coats",
-        "Neonicotinoids",
-        "Too few error df (<4) or too many plots (>12)"
+        "Directly glued onto intact pulse seed coats",
+        "Inside hollow cereal stem internodes",
+        "Deep within moist soil cracks around roots",
+        "Beneath loose bark of field border trees"
       ],
       "oh": [
-        "12 : 3 : 1",
-        "दाल के चिकने बीज आवरण पर",
-        "नियोनिकोटिनॉइड्स",
-        "<4 पर कम त्रुटि df व >12 पर अत्यधिक भूखंड"
+        "सीधे साबुत दाल के बीजों के आवरण पर चिपकाकर",
+        "खोखले अनाज के तनों की पोरियों के भीतर",
+        "जड़ों के पास नम मिट्टी की दरारों में गहराई पर",
+        "खेत की मेड़ के पेड़ों की ढीली छाल के नीचे"
       ],
-      "a": 1,
-      "ee": "Verified concept: Smooth pulse seed coats — Bruchids (Callosobruchus spp.) glue white eggs directly onto intact pulse seeds (and green pods in the field); edible oil smearing (neem/mustard oil 1%) suffocates eggs.",
-      "eh": "सत्यापित तथ्य: दाल के चिकने बीज आवरण पर — दाल भृंग (ब्रूकिड्स) सफेद अंडे सीधे साबुत दाल के दानों पर चिपकाते हैं; 1% खाद्य तेल/नीम तेल लेपन से अंडे नष्ट हो जाते हैं।"
+      "a": 0,
+      "ee": "Bruchids (Callosobruchus spp.) glue white eggs directly onto smooth intact pulse seeds (and green pods in the field). Smearing pulses with 1% edible oil (such as neem or mustard oil) suffocates the eggs.",
+      "eh": "ब्रुकिड्स (कैलोसोब्रुचस) अपने सफेद अंडे सीधे साबुत दाल के चिकने बीजों (और खेत में हरी फलियों) पर चिपका देते हैं। दालों पर 1% खाद्य तेल (नीम या सरसों) लगाने से अंडे दम घुटकर नष्ट हो जाते हैं।"
     },
     {
       "s": "A",
       "source_type": "Combined_N47_N48",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"FAO-56 Penman–Monteith defines the reference crop with height = 0.12 m, fixed surface resistance = 70 s/m, and albedo = 0.23.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"FAO-56 पेनमैन-मॉन्टीथ में संदर्भ घास की ऊँचाई 0.12 मीटर, सतही प्रतिरोध 70 s/m और एल्बिडो 0.23 माना गया है।\"?",
+      "qe": "What assumed crop height is used for the reference grass crop in the FAO-56 Penman–Monteith equation?",
+      "qh": "FAO-56 पेनमैन–मोंटेथ समीकरण में संदर्भ घास फसल (रेफरेंस क्रॉप) की अनुमानित ऊंचाई कितनी मानी जाती है?",
       "oe": [
-        "Increasing leaf albedo and lowering temperature",
+        "0.25 m",
         "0.12 m",
-        "Montmorillonite",
-        "Tasselling and silking stage"
+        "0.50 m",
+        "1.00 m"
       ],
       "oh": [
-        "पत्ती का परावर्तन बढ़ाकर ताप घटाना",
+        "0.25 मीटर",
         "0.12 मीटर",
-        "मोंटमोरिलोनाइट",
-        "मंजरी व रेशा निकलना (टैसलिंग-सिल्किंग)"
+        "0.50 मीटर",
+        "1.00 मीटर"
       ],
       "a": 1,
-      "ee": "Verified concept: 0.12 m — FAO-56 Penman–Monteith defines the reference crop with height = 0.12 m, fixed surface resistance = 70 s/m, and albedo = 0.23.",
-      "eh": "सत्यापित तथ्य: 0.12 मीटर — FAO-56 पेनमैन-मॉन्टीथ में संदर्भ घास की ऊँचाई 0.12 मीटर, सतही प्रतिरोध 70 s/m और एल्बिडो 0.23 माना गया है।"
+      "ee": "The FAO-56 Penman–Monteith equation defines a hypothetical reference crop with a height of 0.12 m, a fixed surface resistance of 70 s/m, and an albedo of 0.23.",
+      "eh": "FAO-56 पेनमैन–मोंटेथ समीकरण में एक काल्पनिक संदर्भ फसल की ऊंचाई 0.12 मीटर, स्थिर सतही प्रतिरोध 70 से./मी. और एल्बिडो 0.23 निर्धारित किया गया है।"
     },
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sulfosulfuron has residual soil persistence that causes severe phytotoxicity to succeeding sensitive crops like sorghum and maize.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सल्फोसल्फ्यूरॉन का अवशिष्ट प्रभाव मृदा में रहता है, जो गेहूँ के बाद बोई जाने वाली ज्वार और मक्का को गंभीर क्षति पहुँचाता है।\"?",
+      "qe": "Residual persistence of sulfosulfuron in soil causes severe phytotoxicity to which succeeding crop?",
+      "qh": "मृदा में सल्फोसल्फ्यूरोन के अवशिष्ट प्रभाव से किस अगली संवेदनशील फसल को गंभीर क्षति होती है?",
       "oe": [
-        "40 to 50 mesh",
-        "SOD and Catalase",
-        "Sorghum or Maize",
-        "100 times"
+        "Sorghum or maize",
+        "Wheat or barley",
+        "Chickpea or lentil",
+        "Mustard or rapeseed"
       ],
       "oh": [
-        "40 से 50 मेश",
-        "SOD एवं कैटालेज़",
         "ज्वार या मक्का",
-        "100 गुना"
+        "गेहूँ या जौ",
+        "चना या मसूर",
+        "सरसों या तोरिया"
       ],
-      "a": 2,
-      "ee": "Verified concept: Sorghum or Maize — Sulfosulfuron has residual soil persistence that causes severe phytotoxicity to succeeding sensitive crops like sorghum and maize.",
-      "eh": "सत्यापित तथ्य: ज्वार या मक्का — सल्फोसल्फ्यूरॉन का अवशिष्ट प्रभाव मृदा में रहता है, जो गेहूँ के बाद बोई जाने वाली ज्वार और मक्का को गंभीर क्षति पहुँचाता है।"
+      "a": 0,
+      "ee": "Sulfosulfuron used in wheat has long residual soil persistence and causes severe phytotoxicity to succeeding sensitive crops such as sorghum and maize.",
+      "eh": "गेहूँ में प्रयुक्त सल्फोसल्फ्यूरोन का मृदा में लंबा अवशिष्ट प्रभाव रहता है, जो अगली फसल के रूप में बोई गई ज्वार और मक्का को गंभीर विषाक्त क्षति पहुँचाता है।"
     },
     {
       "s": "A",
@@ -178,23 +178,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Richmond and Lang (1957) showed that kinetin (cytokinin) delays chlorophyll breakdown and protein loss in detached Xanthium leaves by mobilizing nutrients.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"रिचमंड और लैंग (1957) ने दर्शाया कि साइटोकाइनिन (काइनेटिन) पत्तियों में क्लोरोफिल और प्रोटीन के क्षरण को रोककर जीर्णता टालता है।\"?",
+      "qe": "In the classic Richmond-Lang effect (1957), which plant hormone was shown to delay chlorophyll degradation and senescence in detached Xanthium leaves?",
+      "qh": "प्रसिद्ध रिचमंड-लैंग प्रभाव (1957) में किस पादप हार्मोन को पृथक ज़ैंथियम पत्तियों में पर्णहरिम अपघटन एवं जीर्णता रोकने वाला पाया गया?",
       "oe": [
-        "30 degrees C",
-        "Degree of unsaturation (double bonds)",
-        "Phenyl mercuric acetate (PMA)",
-        "Cytokinin"
+        "Cytokinin",
+        "Gibberellin",
+        "Abscisic acid",
+        "Ethylene"
       ],
       "oh": [
-        "30 डिग्री सेल्सियस",
-        "असंतृप्ति की मात्रा (द्वि-बंध संख्या)",
-        "फेनिल मरक्यूरिक एसिटेट (PMA)",
-        "साइटोकाइनिन"
+        "साइटोकाइनिन",
+        "जिबरेलिन",
+        "एब्सिसिक अम्ल",
+        "इथाइलीन"
       ],
-      "a": 3,
-      "ee": "Verified concept: Cytokinin — Richmond and Lang (1957) showed that kinetin (cytokinin) delays chlorophyll breakdown and protein loss in detached Xanthium leaves by mobilizing nutrients.",
-      "eh": "सत्यापित तथ्य: साइटोकाइनिन — रिचमंड और लैंग (1957) ने दर्शाया कि साइटोकाइनिन (काइनेटिन) पत्तियों में क्लोरोफिल और प्रोटीन के क्षरण को रोककर जीर्णता टालता है।"
+      "a": 0,
+      "ee": "Richmond and Lang (1957) demonstrated that kinetin (a cytokinin) delays chlorophyll breakdown and protein loss in detached Xanthium leaves by mobilizing nutrients.",
+      "eh": "रिचमंड और लैंग (1957) ने सिद्ध किया कि काइनेटिन (साइटोकाइनिन) पोषक तत्वों के संचलन द्वारा पृथक ज़ैंथियम पत्तियों में क्लोरोफिल और प्रोटीन की हानि को विलंबित करता है।"
     },
     {
       "s": "A",
@@ -283,23 +283,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Crumb/granular spheroidal structure provides an optimal balance of macropores (aeration/drainage) and micropores (water retention); platy restricts percola\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"क्रम/दानेदार संरचना वृहत्-रंध्रों और सूक्ष्मरंध्रों का सर्वोत्तम संतुलन देती है; प्लेटी संरचना जल-रिसाव रोकती है और स्तंभाकार संरचना क्षारीय अवमृदा में मिल\"?",
+      "qe": "Which soil structure provides the most favourable balance of aeration, drainage, and water retention for crops?",
+      "qh": "फसलों के लिए वायुसंचार, जल निकास और जल धारण का सबसे अनुकूल संतुलन किस मृदा संरचना से मिलता है?",
       "oe": [
-        "Beauveria bassiana",
-        "Vertical suction",
-        "Reddish-brown vascular bundle streaks",
-        "Crumb (spheroidal) structure"
+        "Platy structure",
+        "Columnar structure",
+        "Crumb (granular) structure",
+        "Massive structureless"
       ],
       "oh": [
-        "ब्यूवेरिया बैसियाना",
-        "ऊर्ध्वाधर चूषण (वर्टिकल सक्शन)",
-        "संवहनी बंडलों में लाल-भूरा विवर्णन",
-        "क्रम (गोलाकार) संरचना"
+        "प्लेटनुमा (प्लेटी) संरचना",
+        "स्तंभाकार (कॉलमन्नर) संरचना",
+        "क्रम्ब (दानेदार) संरचना",
+        "ठोस संरचनाहीन"
       ],
-      "a": 3,
-      "ee": "Verified concept: Crumb (spheroidal) structure — Crumb/granular spheroidal structure provides an optimal balance of macropores (aeration/drainage) and micropores (water retention); platy restricts percolation, and columnar typifies sodic subsoils.",
-      "eh": "सत्यापित तथ्य: क्रम (गोलाकार) संरचना — क्रम/दानेदार संरचना वृहत्-रंध्रों और सूक्ष्मरंध्रों का सर्वोत्तम संतुलन देती है; प्लेटी संरचना जल-रिसाव रोकती है और स्तंभाकार संरचना क्षारीय अवमृदा में मिलती है।"
+      "a": 2,
+      "ee": "Crumb or granular spheroidal structure creates an ideal balance of macropores (aeration and drainage) and micropores (moisture retention). Platy structure restricts percolation, while columnar structure is typical of sodic subsoils.",
+      "eh": "क्रम्ब या दानेदार गोलाकार संरचना वृहद रंध्रों (वायुसंचार व जल निकास) और सूक्ष्म रंध्रों (नमी धारण) का आदर्श संतुलन देती है। प्लेटी संरचना जल रिसाव रोकती है जबकि कॉलमन्नर संरचना सोडिक अवमृदा में मिलती है।"
     },
     {
       "s": "A",
@@ -388,23 +388,23 @@
     {
       "s": "A",
       "source_type": "Combined_N33_N34",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Wilhelm Johannsen (1903) demonstrated in 'Princess' variety of Phaseolus vulgaris that variation within a pure line is non-heritable environmental variatio\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"विल्हेम जोहान्सन (1903) ने फ्रेंच बीन की 'प्रिंसेस' किस्म पर प्रयोग कर शुद्ध वंशक्रम सिद्धांत दिया था।\"?",
+      "qe": "Who proposed the pure line theory in 1903 using the 'Princess' variety of common bean (Phaseolus vulgaris)?",
+      "qh": "1903 में फ्रेंच बीन (फेजियोलस वल्गेरिस) की 'प्रिंसेस' किस्म पर शुद्ध वंशक्रम सिद्धांत किसने प्रतिपादित किया?",
       "oe": [
-        "Happy Seeder zero tillage",
-        "Excess free copper present",
-        "W. Johannsen",
-        "F2 displays maximum genetic segregation"
+        "Hugo de Vries",
+        "G. H. Shull",
+        "E. M. East",
+        "Wilhelm Johannsen"
       ],
       "oh": [
-        "हैप्पी सीडर शून्य जुताई",
-        "अतिरिक्त मुक्त कॉपर उपस्थित है",
-        "डब्ल्यू. जोहान्सन",
-        "F2 में अधिकतम आनुवंशिक पृथक्करण दिखता है"
+        "ह्यूगो डी व्रीज़",
+        "जी. एच. शुल",
+        "ई. एम. ईस्ट",
+        "विल्हेम जोहान्सन"
       ],
-      "a": 2,
-      "ee": "Verified concept: W. Johannsen — Wilhelm Johannsen (1903) demonstrated in 'Princess' variety of Phaseolus vulgaris that variation within a pure line is non-heritable environmental variation.",
-      "eh": "सत्यापित तथ्य: डब्ल्यू. जोहान्सन — विल्हेम जोहान्सन (1903) ने फ्रेंच बीन की 'प्रिंसेस' किस्म पर प्रयोग कर शुद्ध वंशक्रम सिद्धांत दिया था।"
+      "a": 3,
+      "ee": "Wilhelm Johannsen (1903) demonstrated in the 'Princess' variety of Phaseolus vulgaris that variation within a pure line is strictly environmental and non-heritable.",
+      "eh": "विल्हेम जोहान्सन (1903) ने फेजियोलस वल्गेरिस की 'प्रिंसेस' किस्म में यह सिद्ध किया कि एक शुद्ध वंशक्रम के भीतर पाई जाने वाली भिन्नता केवल पर्यावरणीय और अवंसानुगत होती है।"
     },
     {
       "s": "A",
@@ -493,44 +493,44 @@
     {
       "s": "A",
       "source_type": "Combined_N25_N26",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Banana is propagated using sword suckers (narrow leaves, vigorous corm) or virus-free tissue culture plantlets; pineapple uses slips/suckers/crowns and dat\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"केले का व्यावसायिक प्रवर्धन स्वॉर्ड सकर्स (तलवारनुमा पत्ती वाले) या विषाणु-मुक्त टिश्यू कल्चर पौधों से किया जाता है।\"?",
+      "qe": "Which fruit crop is commercially propagated using sword suckers or virus-free tissue culture plantlets?",
+      "qh": "कौन-सी फल फसल व्यावसायिक रूप से स्वॉर्ड सकर (तलवारनुमा प्ररोह) या विषाणु-मुक्त टिश्यू कल्चर पौधों से प्रवर्धित की जाती है?",
       "oe": [
-        "Cucurbitacins",
-        "Banana (Musa spp.)",
-        "Phalaris minor",
-        "Exanthema disorder"
+        "Banana",
+        "Pineapple",
+        "Date palm",
+        "Mango"
       ],
       "oh": [
-        "कुकुरबिटासिन्स",
-        "केला (Musa spp.)",
-        "गेहूँसा (Phalaris minor)",
-        "एक्सैंथेमा विकार"
+        "केला",
+        "अनानास",
+        "खजूर",
+        "आम"
       ],
-      "a": 1,
-      "ee": "Verified concept: Banana (Musa spp.) — Banana is propagated using sword suckers (narrow leaves, vigorous corm) or virus-free tissue culture plantlets; pineapple uses slips/suckers/crowns and date palm uses offshoots.",
-      "eh": "सत्यापित तथ्य: केला (Musa spp.) — केले का व्यावसायिक प्रवर्धन स्वॉर्ड सकर्स (तलवारनुमा पत्ती वाले) या विषाणु-मुक्त टिश्यू कल्चर पौधों से किया जाता है।"
+      "a": 0,
+      "ee": "Banana (Musa spp.) is propagated commercially using sword suckers (narrow leaves, vigorous corm) or virus-free tissue culture plantlets. Pineapple uses slips/suckers/crowns, and date palm uses offshoots.",
+      "eh": "केला (मूसा प्रजाति) का व्यावसायिक प्रवर्धन स्वॉर्ड सकर या विषाणु-मुक्त टिश्यू कल्चर पौधों द्वारा किया जाता है। अनानास में स्लिप/सकर/क्राउन और खजूर में ऑफशूट का प्रयोग होता है।"
     },
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Foregut and hindgut are ectodermal and lined with shed cuticle (intima); the midgut is endodermal, lined by peritrophic membrane, and performs main digesti\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"अग्रआंत्र व पश्चआंत्र बाह्यजनस्तर (क्यूटिकल युक्त) होते हैं, जबकि मध्यआंत्र अंतर्जनस्तर होकर मुख्य पाचन व अवशोषण करता है।\"?",
+      "qe": "Which region of the insect alimentary canal is endodermal, lined by a peritrophic membrane, and performs primary digestion?",
+      "qh": "कीट आहार नाल का कौन-सा भाग अंतश्चर्मी (एंडोडर्मल) होता है, पेरिट्रोफिक झिल्ली से आस्तरित रहता है और मुख्य पाचन करता है?",
       "oe": [
-        "District level",
-        "Uracil",
-        "Kisan Call Centre",
-        "Midgut (Mesenteron)"
+        "Foregut (stomodeum)",
+        "Midgut (mesenteron)",
+        "Hindgut (proctodeum)",
+        "Rectal pad complex"
       ],
       "oh": [
-        "जिला स्तर पर",
-        "यूरेसिल",
-        "किसान कॉल सेंटर (KCC)",
-        "मध्यआंत्र (मेसेंटेरॉन)"
+        "अग्रांत्र (स्टोमोडियम)",
+        "मध्यांत्र (मीजेंटेरॉन)",
+        "पश्चांत्र (प्रोक्टोडियम)",
+        "मलाशय पैड संकुल"
       ],
-      "a": 3,
-      "ee": "Verified concept: Midgut (Mesenteron) — Foregut and hindgut are ectodermal and lined with shed cuticle (intima); the midgut is endodermal, lined by peritrophic membrane, and performs main digestion and absorption.",
-      "eh": "सत्यापित तथ्य: मध्यआंत्र (मेसेंटेरॉन) — अग्रआंत्र व पश्चआंत्र बाह्यजनस्तर (क्यूटिकल युक्त) होते हैं, जबकि मध्यआंत्र अंतर्जनस्तर होकर मुख्य पाचन व अवशोषण करता है।"
+      "a": 1,
+      "ee": "The midgut (mesenteron) is endodermal in origin, lacks a cuticular intima, is lined by a peritrophic membrane, and carries out main digestion and absorption. Both foregut and hindgut are ectodermal and lined with cuticle.",
+      "eh": "मध्यांत्र (मीजेंटेरॉन) उत्पत्ति में अंतश्चर्मी होता है, पेरिट्रोफिक झिल्ली से आस्तरित रहता है और मुख्य पाचन व अवशोषण करता है। अग्रांत्र और पश्चांत्र बाह्यचर्मी होते हैं तथा क्यूटिकल (इंटिमा) से ढके रहते हैं।"
     },
     {
       "s": "A",
@@ -577,23 +577,23 @@
     {
       "s": "A",
       "source_type": "Combined_N25_N26",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Pulse beetle (Callosobruchus chinensis / C. maculatus) lays white oval eggs glued to pulse seeds; grubs hollow out cotyledons and adults emerge through nea\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"दलहन भृंग (Callosobruchus chinensis) दलहन बीजों पर सफेद अंडे चिपकाता है और वयस्क गोल छिद्र बनाकर बाहर निकलते हैं।\"?",
+      "qe": "Which stored-pulse pest glues white eggs to seeds, hollows out cotyledons as grubs, and emerges through neat circular holes?",
+      "qh": "भंडारित दलहन का कौन-सा कीट बीजों पर सफेद अंडे चिपकाता है, सुंडी अवस्था में बीजपत्र खोखले करता है और गोल छेद से बाहर निकलता है?",
       "oe": [
-        "Oenothera lamarckiana",
-        "18 percent",
+        "Sitophilus oryzae",
+        "Tribolium castaneum",
         "Callosobruchus chinensis",
-        "Marigold (Tagetes erecta)"
+        "Rhyzopertha dominica"
       ],
       "oh": [
-        "ओइनोथेरा लैमार्कियाना",
-        "18 प्रतिशत",
-        "कैलोसोब्रूकस चाइनेंसिस",
-        "गेंदा (टैजेट्स इरेक्टा)"
+        "सिटोफिलस ओराइज़ी",
+        "ट्राइबोलियम कैस्टेनियम",
+        "कैलोसोब्रुचस चाइनेंसिस",
+        "राइज़ोपर्था डोमिनिका"
       ],
       "a": 2,
-      "ee": "Verified concept: Callosobruchus chinensis — Pulse beetle (Callosobruchus chinensis / C. maculatus) lays white oval eggs glued to pulse seeds; grubs hollow out cotyledons and adults emerge through neat circular holes.",
-      "eh": "सत्यापित तथ्य: कैलोसोब्रूकस चाइनेंसिस — दलहन भृंग (Callosobruchus chinensis) दलहन बीजों पर सफेद अंडे चिपकाता है और वयस्क गोल छिद्र बनाकर बाहर निकलते हैं।"
+      "ee": "The pulse beetle (Callosobruchus chinensis and C. maculatus) lays white oval eggs glued to pulse seeds. Developing grubs hollow out the cotyledons, and adults exit through characteristic neat circular holes.",
+      "eh": "दलहन भृंग (कैलोसोब्रुचस चाइनेंसिस एवं सी. मैक्यूलेटस) बीजों पर सफेद अंडाकार अंडे चिपकाते हैं। ग्रब बीजपत्र को अंदर से खाकर खोखला कर देते हैं और वयस्क साफ गोल छेद बनाकर बाहर निकलते हैं।"
     },
     {
       "s": "A",
@@ -682,23 +682,23 @@
     {
       "s": "A",
       "source_type": "Combined_N25_N26",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Rhyzopertha dominica belongs to Bostrichidae (both adults and grubs bore grains producing copious floury frass); Sitophilus = Curculionidae; Tribolium = Te\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"राइज़ोपर्था डोमिनिका बॉस्ट्राइकिडी कुल का है; सिटोफिलस कर्कुलियोनिडी, ट्राइबोलियम टेनेब्रियोनिडी और कैलोसोब्रूकस ब्रूकिडी कुल से है।\"?",
+      "qe": "To which insect family does the lesser grain borer (Rhyzopertha dominica) belong?",
+      "qh": "लघु अनाज छेदक (राइज़ोपर्था डोमिनिका) किस कीट कुल (फैमिली) से संबंधित है?",
       "oe": [
-        "Probability of data assuming H0 true",
-        "4–5 cm",
-        "Bostrichidae",
-        "Multiple convergent crossing"
+        "Curculionidae",
+        "Tenebrionidae",
+        "Bruchidae",
+        "Bostrichidae"
       ],
       "oh": [
-        "H0 सत्य मानकर ऐसे डेटा की प्रायिकता",
-        "4–5 सेमी",
-        "बॉस्ट्राइकिडी",
-        "बहु-संकरण या अभिसारी प्रजनन"
+        "करकुलियोनिडी",
+        "टेनेब्रियोनिडी",
+        "ब्रुकिडी",
+        "बॉस्ट्रिकिडी"
       ],
-      "a": 2,
-      "ee": "Verified concept: Bostrichidae — Rhyzopertha dominica belongs to Bostrichidae (both adults and grubs bore grains producing copious floury frass); Sitophilus = Curculionidae; Tribolium = Tenebrionidae; Callosobruchus = Bruchidae.",
-      "eh": "सत्यापित तथ्य: बॉस्ट्राइकिडी — राइज़ोपर्था डोमिनिका बॉस्ट्राइकिडी कुल का है; सिटोफिलस कर्कुलियोनिडी, ट्राइबोलियम टेनेब्रियोनिडी और कैलोसोब्रूकस ब्रूकिडी कुल से है।"
+      "a": 3,
+      "ee": "Rhyzopertha dominica belongs to family Bostrichidae, where both adults and grubs bore into grains and leave copious floury frass. Sitophilus is in Curculionidae, Tribolium in Tenebrionidae, and Callosobruchus in Bruchidae.",
+      "eh": "राइज़ोपर्था डोमिनिका बॉस्ट्रिकिडी कुल से संबंधित है, जिसमें वयस्क और ग्रब दोनों अनाज में छेद कर आटे जैसा बुरादा बनाते हैं। सिटोफिलस करकुलियोनिडी, ट्राइबोलियम टेनेब्रियोनिडी और कैलोसोब्रुचस ब्रुकिडी में आता है।"
     },
     {
       "s": "A",
@@ -787,44 +787,44 @@
     {
       "s": "A",
       "source_type": "Combined_N25_N26",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"An Ogive (cumulative frequency curve) directly yields Median (at N/2 or intersection of less-than & more-than ogives) and quartiles; a Histogram yields Mod\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"तोरण वक्र (Ogive) से माध्यिका, चतुर्थक व शतमक सीधे ज्ञात किए जाते हैं, जबकि आयतचित्र (Histogram) से बहुलक ज्ञात होता है।\"?",
+      "qe": "Which graphical representation of a frequency distribution directly locates the median and quartiles?",
+      "qh": "आवृत्ति वितरण का कौन-सा आलेखीय निरूपण सीधे माध्यिका (मीडियन) और चतुर्थक (क्वार्टाइल) को ज्ञात करने में सहायक है?",
       "oe": [
-        "Synthetic auxins (Phenoxy acids)",
-        "4–5 cm",
-        "Arm ratio and chromosome shape",
-        "Ogive curve"
+        "Ogive curve",
+        "Histogram",
+        "Bar diagram",
+        "Scatter plot"
       ],
       "oh": [
-        "संश्लेषित ऑक्सिन (फिनॉक्सी अम्ल)",
-        "4–5 सेमी",
-        "भुजा अनुपात व गुणसूत्र की आकृति",
-        "तोरण वक्र (ओजाइव)"
+        "ओजाइव वक्र (संचयी आवृत्ति वक्र)",
+        "आयतचित्र (हिस्टोग्राम)",
+        "दंड आरेख",
+        "प्रकीर्णन आरेख (स्कैटर प्लॉट)"
       ],
-      "a": 3,
-      "ee": "Verified concept: Ogive curve — An Ogive (cumulative frequency curve) directly yields Median (at N/2 or intersection of less-than & more-than ogives) and quartiles; a Histogram yields Mode.",
-      "eh": "सत्यापित तथ्य: तोरण वक्र (ओजाइव) — तोरण वक्र (Ogive) से माध्यिका, चतुर्थक व शतमक सीधे ज्ञात किए जाते हैं, जबकि आयतचित्र (Histogram) से बहुलक ज्ञात होता है।"
+      "a": 0,
+      "ee": "An ogive (cumulative frequency curve) directly yields the median at N/2 (or at the intersection of less-than and more-than ogives) as well as quartiles. A histogram is used graphically to locate the mode.",
+      "eh": "ओजाइव (संचयी आवृत्ति वक्र) से N/2 पर या 'से कम' और 'से अधिक' ओजाइव के प्रतिच्छेदन बिंदु पर सीधे माध्यिका और चतुर्थक प्राप्त होते हैं। बहुलक (मोड) ज्ञात करने के लिए आयतचित्र प्रयुक्त होता है।"
     },
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"C:N ratios: Soil microbes (~4:1–9:1) < Humus (~10:1) < Legume green manure (~12:1–20:1) < FYM (~20:1–30:1) < Cereal straw (~80:1) < Sawdust (~400:1).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"C:N अनुपात: मृदा सूक्ष्मजीव (4–9:1) < ह्यूमस (10:1) < दलहनी हरी खाद (12–20:1) < गेहूँ भूसा (80:1) < लकड़ी बुरादा (400:1)।\"?",
+      "qe": "Which of the following organic materials has the narrowest carbon-to-nitrogen (C:N) ratio?",
+      "qh": "निम्नलिखित में से किस कार्बनिक पदार्थ का कार्बन-नाइट्रोजन (C:N) अनुपात सबसे संकीर्ण (कम) होता है?",
       "oe": [
-        "Permanent negative charge",
-        "Energy of growth available for infection",
+        "Cereal straw",
         "Soil microbial biomass",
-        "Pseudomonas striata & Aspergillus awamori"
+        "Farmyard manure (FYM)",
+        "Legume green manure"
       ],
       "oh": [
-        "स्थायी ऋणात्मक आवेश",
-        "संक्रमण हेतु रोगजनक की उपलब्ध वृद्धि ऊर्जा",
-        "मृदा सूक्ष्मजीवी बायोमास",
-        "स्यूडोमोनास स्ट्रिएटा व एस्परजिलस अवामोरी"
+        "अनाज का भूसा",
+        "मृदा सूक्ष्मजीवी जैवभार",
+        "गोबर की खाद (FYM)",
+        "दलहनी हरी खाद"
       ],
-      "a": 2,
-      "ee": "Verified concept: Soil microbial biomass — C:N ratios: Soil microbes (~4:1–9:1) < Humus (~10:1) < Legume green manure (~12:1–20:1) < FYM (~20:1–30:1) < Cereal straw (~80:1) < Sawdust (~400:1).",
-      "eh": "सत्यापित तथ्य: मृदा सूक्ष्मजीवी बायोमास — C:N अनुपात: मृदा सूक्ष्मजीव (4–9:1) < ह्यूमस (10:1) < दलहनी हरी खाद (12–20:1) < गेहूँ भूसा (80:1) < लकड़ी बुरादा (400:1)।"
+      "a": 1,
+      "ee": "Soil microbial biomass has the narrowest C:N ratio (~4:1 to 9:1). Typical order: microbes < humus (~10:1) < legume green manure (~12:1–20:1) < FYM (~20:1–30:1) < cereal straw (~80:1) < sawdust (~400:1).",
+      "eh": "मृदा सूक्ष्मजीवी जैवभार का C:N अनुपात सबसे कम (~4:1 से 9:1) होता है। क्रम: सूक्ष्मजीव < ह्यूमस (~10:1) < दलहनी हरी खाद (~12:1–20:1) < FYM (~20:1–30:1) < भूसा (~80:1) < लकड़ी का बुरादा (~400:1)।"
     },
     {
       "s": "A",
@@ -892,23 +892,23 @@
     {
       "s": "A",
       "source_type": "Combined_N25_N26",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Lycopene biosynthesis shuts down above 30°C (turning summer tomatoes yellowish-orange due to remaining β-carotene).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"30°C से अधिक तापमान पर लाइकोपीन का संश्लेषण रुक जाता है, जिससे गर्मी के टमाटर लाल के बजाय पीले-नारंगी रह जाते हैं।\"?",
+      "qe": "Above which approximate fruit temperature does lycopene biosynthesis shut down in ripening tomatoes?",
+      "qh": "पकते टमाटरों में लगभग किस तापमान से ऊपर लाइकोपीन का जैवसंश्लेषण बंद हो जाता है?",
       "oe": [
-        "85 percent",
-        "30 degrees C",
-        "Multiple convergent crossing",
-        "Synthetic auxins (Phenoxy acids)"
+        "20°C",
+        "24°C",
+        "30°C",
+        "42°C"
       ],
       "oh": [
-        "85 प्रतिशत",
-        "30 डिग्री सेल्सियस",
-        "बहु-संकरण या अभिसारी प्रजनन",
-        "संश्लेषित ऑक्सिन (फिनॉक्सी अम्ल)"
+        "20°C",
+        "24°C",
+        "30°C",
+        "42°C"
       ],
-      "a": 1,
-      "ee": "Verified concept: 30 degrees C — Lycopene biosynthesis shuts down above 30°C (turning summer tomatoes yellowish-orange due to remaining β-carotene).",
-      "eh": "सत्यापित तथ्य: 30 डिग्री सेल्सियस — 30°C से अधिक तापमान पर लाइकोपीन का संश्लेषण रुक जाता है, जिससे गर्मी के टमाटर लाल के बजाय पीले-नारंगी रह जाते हैं।"
+      "a": 2,
+      "ee": "Lycopene synthesis stops when temperatures exceed 30°C. Consequently, summer tomatoes turn yellowish-orange instead of deep red because remaining β-carotene dominates.",
+      "eh": "तापमान 30°C से अधिक होने पर टमाटर में लाइकोपीन संश्लेषण रुक जाता है। इसलिए गर्मियों के टमाटर गहरे लाल के बजाय शेष β-कैरोटीन के कारण पीले-नारंगी रह जाते हैं।"
     },
     {
       "s": "A",
@@ -955,23 +955,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Tagetes (marigold) roots release alpha-terthienyl, a potent nematicidal thiophene compound that kills invading Meloidogyne and Pratylenchus juveniles.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"गेंदे की जड़ें अल्फा-टर्थिएनिल नामक सूत्रकृमिनाशी यौगिक स्रावित करती हैं जो मेलॉइडोगाइन किशोरों को नष्ट कर देता है।\"?",
+      "qe": "Which nematicidal thiophene compound released by marigold (Tagetes) roots suppresses Meloidogyne and Pratylenchus?",
+      "qh": "गेंदा (टैगेटिस) की जड़ों द्वारा स्रावित कौन-सा सूत्रकृमिनाशक थायोफीन यौगिक मेलोडोगाइनी और प्रैटिलेंकस को नियंत्रित करता है?",
       "oe": [
-        "Guava and apple clonal stocks",
-        "Average Variable Cost",
-        "Alpha-terthienyl",
-        "Cellulose and glucans"
+        "Azadirachtin",
+        "Juglone",
+        "Sorgoleone",
+        "Alpha-terthienyl"
       ],
       "oh": [
-        "अमरूद एवं सेब क्लोनल मूलवृंत",
-        "औसत परिवर्ती लागत",
-        "अल्फा-टर्थिएनिल",
-        "सेल्युलोज़ और ग्लूकैन"
+        "एज़ाडिरेक्टिन",
+        "जगलोन",
+        "सोर्गोलियोन",
+        "अल्फा-टर्थिएनिल"
       ],
-      "a": 2,
-      "ee": "Verified concept: Alpha-terthienyl — Tagetes (marigold) roots release alpha-terthienyl, a potent nematicidal thiophene compound that kills invading Meloidogyne and Pratylenchus juveniles.",
-      "eh": "सत्यापित तथ्य: अल्फा-टर्थिएनिल — गेंदे की जड़ें अल्फा-टर्थिएनिल नामक सूत्रकृमिनाशी यौगिक स्रावित करती हैं जो मेलॉइडोगाइन किशोरों को नष्ट कर देता है।"
+      "a": 3,
+      "ee": "Tagetes (marigold) roots exude alpha-terthienyl, a potent nematicidal thiophene compound. It kills invading juveniles of root-knot (Meloidogyne) and lesion (Pratylenchus) nematodes.",
+      "eh": "गेंदा (टैगेटिस) की जड़ें अल्फा-टर्थिएनिल नामक शक्तिशाली सूत्रकृमिनाशक थायोफीन यौगिक छोड़ती हैं। यह जड़-गांठ (मेलोडोगाइनी) और लीजन (प्रैटिलेंकस) सूत्रकृमियों के लार्वा को नष्ट करता है।"
     },
     {
       "s": "A",
@@ -997,23 +997,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Zinc is required for tryptophan synthesis (precursor of IAA); Zn deficiency therefore causes shortened internodes and 'Little Leaf' in brinjal, mango, and \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"जिंक ट्रिप्टोफैन (ऑक्सिन के पूर्वगामी) के संश्लेषण हेतु आवश्यक है; इसकी कमी से बैंगन, आम व नींबू में 'लिटिल लीफ' (छोटी पत्ती) विकार होता है।\"?",
+      "qe": "Deficiency of which micronutrient impairs tryptophan/IAA synthesis and causes 'Little Leaf' in brinjal, mango, and citrus?",
+      "qh": "किस सूक्ष्म पोषक तत्व की कमी से ट्रिप्टोफैन/IAA संश्लेषण बाधित होता है और बैंगन, आम व नींबूवर्गीय फलों में 'लिटिल लीफ' रोग होता है?",
       "oe": [
-        "High temperature and excess nitrogen",
         "Zinc",
-        "Cyanide-resistant pathway",
-        "Swell terminal buds and raise carbohydrate reserves"
+        "Boron",
+        "Molybdenum",
+        "Copper"
       ],
       "oh": [
-        "उच्च तापमान और अधिक नाइट्रोजन से",
-        "जिंक",
-        "साइनाइड-प्रतिरोधी पथ",
-        "शीर्ष कलिका फुलाना व कार्बोहाइड्रेट संचय बढ़ाना"
+        "जिंक (जस्ता)",
+        "बोरॉन",
+        "मोलिब्डेनम",
+        "तांबा (कॉपर)"
       ],
-      "a": 1,
-      "ee": "Verified concept: Zinc — Zinc is required for tryptophan synthesis (precursor of IAA); Zn deficiency therefore causes shortened internodes and 'Little Leaf' in brinjal, mango, and citrus.",
-      "eh": "सत्यापित तथ्य: जिंक — जिंक ट्रिप्टोफैन (ऑक्सिन के पूर्वगामी) के संश्लेषण हेतु आवश्यक है; इसकी कमी से बैंगन, आम व नींबू में 'लिटिल लीफ' (छोटी पत्ती) विकार होता है।"
+      "a": 0,
+      "ee": "Zinc is essential for synthesizing tryptophan, the precursor of indole-3-acetic acid (IAA). Its deficiency results in shortened internodes and 'Little Leaf' symptoms in brinjal, mango, and citrus.",
+      "eh": "जिंक ट्रिप्टोफैन के संश्लेषण के लिए आवश्यक है, जो इंडोल-3-एसिटिक एसिड (IAA) का पूर्वगामी है। इसकी कमी से पोरियां छोटी रह जाती हैं और बैंगन, आम व नींबू में 'लिटिल लीफ' लक्षण दिखते हैं।"
     },
     {
       "s": "A",
@@ -1102,23 +1102,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Halosulfuron-methyl (Sempra, 67.5 g a.i./ha) translocates down into underground Cyperus rotundus tubers, giving selective sedge control in sugarcane and ma\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"हैलोसल्फ्यूरॉन-मेथिल (सेम्प्रा) मोथा के भूमिगत कंदों तक पहुँचकर गन्ना व मक्का में चयनात्मक नियंत्रण प्रदान करता है।\"?",
+      "qe": "Which selective herbicide translocates to underground tubers to control Cyperus rotundus in sugarcane and maize?",
+      "qh": "गन्ना और मक्का में मोथा (साइपरस रोटंडस) के भूमिगत कंदों तक पहुंचकर नियंत्रण करने वाला चयनात्मक शाकनाशी कौन-सा है?",
       "oe": [
-        "Storage and warehousing",
-        "High temperature (30–40°C)",
-        "Eisenia fetida",
-        "Halosulfuron-methyl"
+        "Pendimethalin",
+        "Halosulfuron-methyl",
+        "Glyphosate",
+        "Paraquat dichloride"
       ],
       "oh": [
-        "भंडारण और गोदाम व्यवस्था",
-        "उच्च तापमान (30–40°C)",
-        "आइसेनिया फेटिडा",
-        "हैलोसल्फ्यूरॉन-मेथिल"
+        "पेंडीमेथालिन",
+        "हैलोसल्फ्यूरॉन-मिथाइल",
+        "ग्लाइफोसेट",
+        "पैराक्वाट डाइक्लोराइड"
       ],
-      "a": 3,
-      "ee": "Verified concept: Halosulfuron-methyl — Halosulfuron-methyl (Sempra, 67.5 g a.i./ha) translocates down into underground Cyperus rotundus tubers, giving selective sedge control in sugarcane and maize.",
-      "eh": "सत्यापित तथ्य: हैलोसल्फ्यूरॉन-मेथिल — हैलोसल्फ्यूरॉन-मेथिल (सेम्प्रा) मोथा के भूमिगत कंदों तक पहुँचकर गन्ना व मक्का में चयनात्मक नियंत्रण प्रदान करता है।"
+      "a": 1,
+      "ee": "Halosulfuron-methyl (67.5 g a.i./ha) is a selective systemic herbicide that translocates into underground tubers of Cyperus rotundus. It safely controls sedges in sugarcane and maize.",
+      "eh": "हैलोसल्फ्यूरॉन-मिथाइल (67.5 ग्रा. सक्रिय तत्व/हे.) एक चयनात्मक सर्वांगी शाकनाशी है जो साइपरस रोटंडस के भूमिगत कंदों तक संचरित होता है। यह गन्ने और मक्के में मोथा का सुरक्षित नियंत्रण करता है।"
     },
     {
       "s": "A",
@@ -1207,23 +1207,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Leaving the soil undisturbed in zero-till wheat prevents buried Phalaris minor seeds from being brought to the top germination zone and advances sowing by \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"शून्य जुताई में मिट्टी न पलटने से गेहूँसा (Phalaris minor) के बीज ऊपरी अंकुरण परत में नहीं आ पाते और बुवाई 10–15 दिन पहले हो जाती है।\"?",
+      "qe": "Which major wheat weed is strongly suppressed in zero-till wheat because undisturbed soil keeps its buried seeds dormant?",
+      "qh": "शून्य-जुताई (ज़ीरो-टिल) गेहूँ में मिट्टी की उथल-पुथल न होने से दबे बीज सुप्त रहने के कारण किस प्रमुख खरपतवार का दबाव काफी कम हो जाता है?",
       "oe": [
+        "Convolvulus arvensis",
+        "Cyperus esculentus",
         "Phalaris minor",
-        "Narrow genetic base like an inbred",
-        "Ethephon (2-CEPA)",
-        "Nickel"
+        "Parthenium hysterophorus"
       ],
       "oh": [
-        "गेहूँसा (Phalaris minor)",
-        "अंतःप्रजाति जैसा संकीर्ण आनुवंशिक आधार",
-        "इथेफॉन (2-CEPA)",
-        "निकेल"
+        "कॉनवॉल्वुलस आर्वेन्सिस",
+        "साइपरस एस्कुलेंटस",
+        "फैलेरिस माइनर (गेहूँसा)",
+        "पार्थेनियम हिस्टेरोफोरस"
       ],
-      "a": 0,
-      "ee": "Verified concept: Phalaris minor — Leaving the soil undisturbed in zero-till wheat prevents buried Phalaris minor seeds from being brought to the top germination zone and advances sowing by 10–15 days.",
-      "eh": "सत्यापित तथ्य: गेहूँसा (Phalaris minor) — शून्य जुताई में मिट्टी न पलटने से गेहूँसा (Phalaris minor) के बीज ऊपरी अंकुरण परत में नहीं आ पाते और बुवाई 10–15 दिन पहले हो जाती है।"
+      "a": 2,
+      "ee": "Leaving the soil undisturbed in zero-till wheat prevents buried seeds of Phalaris minor from being lifted into the top germination zone. It also advances wheat sowing by 10–15 days.",
+      "eh": "ज़ीरो-टिल गेहूँ में मिट्टी को बिना पलटे छोड़ने से फैलेरिस माइनर (गेहूँसा) के दबे हुए बीज ऊपरी अंकुरण क्षेत्र में नहीं आते। इसके साथ ही गेहूँ की बुवाई भी 10–15 दिन पहले हो जाती है।"
     },
     {
       "s": "A",
@@ -1312,23 +1312,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Normal cereal zein protein is deficient in Lysine and Tryptophan; QPM (opaque-2 + modifiers, developed by S.K. Vasal & E. Villegas, World Food Prize 2000) \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सामान्य मक्का में लाइसिन व ट्रिप्टोफैन की कमी होती है; QPM में ओपेक-2 जीन इन दोनों अनिवार्य अमीनो अम्लों को लगभग दोगुना कर देता है।\"?",
+      "qe": "Normal maize zein protein is deficient in which pair of essential amino acids doubled in QPM?",
+      "qh": "सामान्य मक्का के ज़ीन प्रोटीन में किन दो आवश्यक अमीनो अम्लों की कमी होती है जिन्हें QPM में दोगुना किया गया है?",
       "oe": [
-        "Abnormal pollination under low temp (<13°C)",
-        "Lysine and Tryptophan",
-        "Cyanide-resistant pathway",
-        "Storage and warehousing"
+        "Methionine and cysteine",
+        "Lysine and tryptophan",
+        "Leucine and isoleucine",
+        "Phenylalanine and tyrosine"
       ],
       "oh": [
-        "कम तापमान (<13°C) पर असामान्य परागण से",
+        "मेथियोनीन और सिस्टीन",
         "लाइसिन और ट्रिप्टोफैन",
-        "साइनाइड-प्रतिरोधी पथ",
-        "भंडारण और गोदाम व्यवस्था"
+        "ल्यूसीन और आइसोल्यूसीन",
+        "फेनिलएलनिन और टायरोसिन"
       ],
       "a": 1,
-      "ee": "Verified concept: Lysine and Tryptophan — Normal cereal zein protein is deficient in Lysine and Tryptophan; QPM (opaque-2 + modifiers, developed by S.K. Vasal & E. Villegas, World Food Prize 2000) doubles both.",
-      "eh": "सत्यापित तथ्य: लाइसिन और ट्रिप्टोफैन — सामान्य मक्का में लाइसिन व ट्रिप्टोफैन की कमी होती है; QPM में ओपेक-2 जीन इन दोनों अनिवार्य अमीनो अम्लों को लगभग दोगुना कर देता है।"
+      "ee": "Normal cereal zein protein is deficient in lysine and tryptophan; Quality Protein Maize (QPM, using opaque-2 with modifiers, developed by S.K. Vasal and E. Villegas) doubles both.",
+      "eh": "सामान्य मक्का के ज़ीन प्रोटीन में लाइसिन और ट्रिप्टोफैन की कमी होती है; क्वालिटी प्रोटीन मक्का (QPM, ओपेक-2 जीन और मॉडिफायर्स द्वारा एस.के. वसल व ई. विलेगास द्वारा विकसित) इन दोनों की मात्रा दोगुनी करता है।"
     },
     {
       "s": "A",
@@ -1375,23 +1375,23 @@
     {
       "s": "A",
       "source_type": "Combined_N35_N36",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Onion pungency is due to allyl propyl disulphide (and syn-propanethial-S-oxide tear factor); garlic pungency is due to diallyl disulphide / allicin.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"प्याज का तीखापन एलाइल प्रोपाइल डाइसल्फाइड के कारण और लहसुन का तीखापन डाइएलाइल डाइसल्फाइड (एलिसिन) के कारण होता है।\"?",
+      "qe": "Which sulphur compound is primarily responsible for the characteristic pungency of onion (Allium cepa)?",
+      "qh": "प्याज (Allium cepa) के विशिष्ट तीखेपन (pungency) के लिए मुख्य रूप से कौन-सा गंधक यौगिक उत्तरदायी होता है?",
       "oe": [
-        "Allyl propyl disulphide",
-        "ICAR-NBPGR, New Delhi",
-        "Stale seedbed technique",
-        "High fecundity and rapid dispersal"
+        "Diallyl disulphide",
+        "Allyl isothiocyanate",
+        "Capsaicin",
+        "Allyl propyl disulphide"
       ],
       "oh": [
-        "एलाइल प्रोपाइल डाइसल्फाइड",
-        "आईसीएआर-एनबीपीजीआर, नई दिल्ली",
-        "स्टेल सीडबेड तकनीक",
-        "उच्च प्रजनन व तीव्र प्रसार"
+        "डायएलिल डाइसल्फाइड",
+        "एलिल आइसोथायोसाइनेट",
+        "कैप्सेसिन",
+        "एलिल प्रोपिल डाइसल्फाइड"
       ],
-      "a": 0,
-      "ee": "Verified concept: Allyl propyl disulphide — Onion pungency is due to allyl propyl disulphide (and syn-propanethial-S-oxide tear factor); garlic pungency is due to diallyl disulphide / allicin.",
-      "eh": "सत्यापित तथ्य: एलाइल प्रोपाइल डाइसल्फाइड — प्याज का तीखापन एलाइल प्रोपाइल डाइसल्फाइड के कारण और लहसुन का तीखापन डाइएलाइल डाइसल्फाइड (एलिसिन) के कारण होता है।"
+      "a": 3,
+      "ee": "Onion pungency is caused by allyl propyl disulphide (with syn-propanethial-S-oxide as the tear factor), whereas garlic pungency comes from diallyl disulphide/allicin.",
+      "eh": "प्याज का तीखापन एलिल प्रोपिल डाइसल्फाइड के कारण होता है, जबकि लहसुन का तीखापन डायएलिल डाइसल्फाइड/एलिसिन के कारण होता है।"
     },
     {
       "s": "A",
@@ -1417,23 +1417,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"In C4 plants, PEP carboxylase fixes CO2 into 4-carbon oxaloacetate (OAA) in mesophyll cells (which lack RuBisCO); malate/aspartate moves to bundle sheath c\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"C4 पौधों में PEP कार्बोक्सिलेस मीजोफिल कोशिकाओं में CO2 स्थिर कर OAA बनाता है, जबकि कैल्विन चक्र (RuBisCO) बंडल शीथ कोशिकाओं में संपन्न होता है।\"?",
+      "qe": "In C4 photosynthesis, CO2 is initially fixed by PEP carboxylase and later released for RuBisCO in which cells, respectively?",
+      "qh": "C4 प्रकाश संश्लेषण में CO2 को पहले PEP कार्बोक्सिलेज द्वारा स्थिरीकृत और बाद में RuBisCO के लिए किन कोशिकाओं में मुक्त किया जाता है?",
       "oe": [
-        "Backcross breeding",
-        "Mesophyll and bundle sheath",
-        "200 metres",
-        "Okra"
+        "Bundle sheath and mesophyll cells",
+        "Guard cells and epidermal cells",
+        "Mesophyll and bundle sheath cells",
+        "Palisade and spongy parenchyma cells"
       ],
       "oh": [
-        "प्रतीप संकरण प्रजनन",
-        "मीजोफिल और बंडल शीथ",
-        "200 मीटर",
-        "भिंडी"
+        "बंडल शीथ और मीज़ोफिल कोशिकाएँ",
+        "रक्षक कोशिकाएँ और एपिडर्मल कोशिकाएँ",
+        "मीज़ोफिल और बंडल शीथ कोशिकाएँ",
+        "पैलिसैड और स्पंजी पैरेन्काइमा कोशिकाएँ"
       ],
-      "a": 1,
-      "ee": "Verified concept: Mesophyll and bundle sheath — In C4 plants, PEP carboxylase fixes CO2 into 4-carbon oxaloacetate (OAA) in mesophyll cells (which lack RuBisCO); malate/aspartate moves to bundle sheath cells where CO2 is released for RuBisCO.",
-      "eh": "सत्यापित तथ्य: मीजोफिल और बंडल शीथ — C4 पौधों में PEP कार्बोक्सिलेस मीजोफिल कोशिकाओं में CO2 स्थिर कर OAA बनाता है, जबकि कैल्विन चक्र (RuBisCO) बंडल शीथ कोशिकाओं में संपन्न होता है।"
+      "a": 2,
+      "ee": "In C4 plants, PEP carboxylase fixes CO2 into oxaloacetate in mesophyll cells (lacking RuBisCO); malate/aspartate moves to bundle sheath cells where CO2 is released for RuBisCO.",
+      "eh": "C4 पौधों में PEP कार्बोक्सिलेज मीज़ोफिल कोशिकाओं (जिनमें RuBisCO नहीं होता) में CO2 को ऑक्सैलोऐसीटेट में स्थिर करता है; मैलेट/एस्पार्टेट बंडल शीथ कोशिकाओं में जाकर RuBisCO के लिए CO2 मुक्त करता है।"
     },
     {
       "s": "A",
@@ -1522,23 +1522,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Dwarf wheat has a short coleoptile (~5 cm), so sowing deeper than 5 cm causes poor emergence; optimal depth is 4–5 cm.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"बौने गेहूँ का कोलियोप्टाइल छोटा (~5 सेमी) होता है, इसलिए 4–5 सेमी से अधिक गहराई पर बुवाई से अंकुरण गिर जाता है।\"?",
+      "qe": "What is the optimal sowing depth for semi-dwarf wheat due to its short coleoptile (~5 cm)?",
+      "qh": "छोटे प्रांकुर चोल (कोलियोप्टाइल ~5 सेमी) के कारण बौने गेहूँ की बुवाई की उपयुक्त गहराई क्या है?",
       "oe": [
+        "1–2 cm",
+        "8–10 cm",
         "4–5 cm",
-        "Exopterygota",
-        "High temperature (30–40°C)",
-        "Inhibit chitin synthesis in new cuticle"
+        "12–15 cm"
       ],
       "oh": [
+        "1–2 सेमी",
+        "8–10 सेमी",
         "4–5 सेमी",
-        "एक्सोप्टेरीगोटा",
-        "उच्च तापमान (30–40°C)",
-        "नई उपत्वचा में काइटिन संश्लेषण रोककर"
+        "12–15 सेमी"
       ],
-      "a": 0,
-      "ee": "Verified concept: 4–5 cm — Dwarf wheat has a short coleoptile (~5 cm), so sowing deeper than 5 cm causes poor emergence; optimal depth is 4–5 cm.",
-      "eh": "सत्यापित तथ्य: 4–5 सेमी — बौने गेहूँ का कोलियोप्टाइल छोटा (~5 सेमी) होता है, इसलिए 4–5 सेमी से अधिक गहराई पर बुवाई से अंकुरण गिर जाता है।"
+      "a": 2,
+      "ee": "Because semi-dwarf wheat has a short coleoptile (~5 cm), sowing deeper than 5 cm causes poor emergence; the recommended depth is 4–5 cm.",
+      "eh": "अर्ध-बौने गेहूँ का कोलियोप्टाइल छोटा (~5 सेमी) होने से 5 सेमी से अधिक गहराई पर बुवाई से अंकुरण कम होता है; उपयुक्त गहराई 4–5 सेमी है।"
     },
     {
       "s": "A",
@@ -1564,23 +1564,23 @@
     {
       "s": "A",
       "source_type": "Combined_N53_N54",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Gibberellin (GA) signals the aleurone layer to produce α-amylase and proteases that hydrolyze endosperm starch into glucose for embryo growth; ABA antagoni\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"जिबरेलिन (GA) एल्यूरोन परत में α-एमाइलेज़ संश्लेषण प्रेरित कर स्टार्च को शर्करा में तोड़ता है, जबकि ABA इसका विरोध करता है।\"?",
+      "qe": "Which phytohormone signals the cereal aleurone layer to synthesize alpha-amylase during seed germination?",
+      "qh": "बीज अंकुरण के दौरान अनाजों की एल्यूरोन परत को अल्फा-एमाइलेज़ संश्लेषण का संकेत कौन-सा पादप हार्मोन देता है?",
       "oe": [
+        "Abscisic acid",
         "Gibberellic acid",
-        "K.C. Mehta",
-        "Simple Sequence Repeats",
-        "Cellulose"
+        "Ethylene gas",
+        "Cytokinin (kinetin)"
       ],
       "oh": [
+        "एब्सिसिक अम्ल",
         "जिबरेलिक अम्ल",
-        "के.सी. मेहता",
-        "सरल अनुक्रम पुनरावृत्ति (SSR)",
-        "सेल्यूलोज"
+        "इथिलीन गैस",
+        "साइटोकाइनिन (काइनेटिन)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Gibberellic acid — Gibberellin (GA) signals the aleurone layer to produce α-amylase and proteases that hydrolyze endosperm starch into glucose for embryo growth; ABA antagonizes this.",
-      "eh": "सत्यापित तथ्य: जिबरेलिक अम्ल — जिबरेलिन (GA) एल्यूरोन परत में α-एमाइलेज़ संश्लेषण प्रेरित कर स्टार्च को शर्करा में तोड़ता है, जबकि ABA इसका विरोध करता है।"
+      "a": 1,
+      "ee": "Gibberellic acid (GA) induces alpha-amylase and protease production in the aleurone layer to hydrolyze endosperm starch into sugars; ABA antagonizes this response.",
+      "eh": "जिबरेलिक अम्ल (GA) एल्यूरोन परत में अल्फा-एमाइलेज़ संश्लेषण प्रेरित कर स्टार्च को शर्करा में बदलता है, जबकि एब्सिसिक अम्ल (ABA) इसका विरोध करता है।"
     },
     {
       "s": "A",
@@ -1606,23 +1606,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Plasmodiophora brassicae causes clubroot (managed by liming soil to pH > 7.2); Albugo candida causes white rust of crucifers; Peronospora causes downy mild\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"प्लाज्मोडियोफोरा ब्रैसिकी क्लब रूट (चूना डालकर pH > 7.2 करने से नियंत्रित) तथा एल्ब्यूगो कैंडिडा सरसों का सफेद रतुआ करता है।\"?",
+      "qe": "Clubroot disease of crucifers, managed by liming acidic soils to pH > 7.2, is caused by which pathogen?",
+      "qh": "क्रूसीफेरस फसलों का क्लबरूट (क्लबमूल) रोग, जिसका प्रबंधन अम्लीय मृदा में चूना डालकर pH > 7.2 करके किया जाता है, किस रोगजनक से होता है?",
       "oe": [
-        "Abnormal pollination under low temp (<13°C)",
-        "Poisson distribution",
-        "SFAC",
-        "Plasmodiophora brassicae"
+        "Plasmodiophora brassicae",
+        "Albugo candida",
+        "Peronospora parasitica",
+        "Alternaria brassicae"
       ],
       "oh": [
-        "कम तापमान (<13°C) पर असामान्य परागण से",
-        "पॉइसन वितरण (Poisson)",
-        "एसएफएसी (SFAC)",
-        "प्लाज्मोडियोफोरा ब्रैसिकी"
+        "प्लाज्मोडियोफोरा ब्रैसिकी",
+        "एल्ब्यूगो कैंडिडा",
+        "पेरोनोस्पोरा पैरासिटिका",
+        "अल्टरनेरिया ब्रैसिकी"
       ],
-      "a": 3,
-      "ee": "Verified concept: Plasmodiophora brassicae — Plasmodiophora brassicae causes clubroot (managed by liming soil to pH > 7.2); Albugo candida causes white rust of crucifers; Peronospora causes downy mildew.",
-      "eh": "सत्यापित तथ्य: प्लाज्मोडियोफोरा ब्रैसिकी — प्लाज्मोडियोफोरा ब्रैसिकी क्लब रूट (चूना डालकर pH > 7.2 करने से नियंत्रित) तथा एल्ब्यूगो कैंडिडा सरसों का सफेद रतुआ करता है।"
+      "a": 0,
+      "ee": "Plasmodiophora brassicae causes clubroot of crucifers and thrives in acidic soils, so liming to pH > 7.2 suppresses infection. Albugo candida causes white rust and Peronospora causes downy mildew.",
+      "eh": "प्लाज्मोडियोफोरा ब्रैसिकी क्रूसीफेरस फसलों में क्लबरूट रोग पैदा करता है और अम्लीय मृदा में पनपता है, अतः चूना डालकर pH > 7.2 करने से इसका प्रकोप कम होता है। एल्ब्यूगो कैंडिडा श्वेत रतुआ और पेरोनोस्पोरा मृदुरोमिल आसिता करता है।"
     },
     {
       "s": "A",
@@ -1690,44 +1690,44 @@
     {
       "s": "A",
       "source_type": "Combined_N03_N04",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Engel's Law (Ernst Engel, 1857): absolute food spending may rise, but the proportion (%) of income spent on food decreases as income rises because food has\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एंजेल के नियम के अनुसार आय बढ़ने पर भोजन पर कुल खर्च बढ़ सकता है, किंतु कुल आय का प्रतिशत हिस्सा घटता जाता है क्योंकि भोजन की आय लोच < 1 होती है।\"?",
+      "qe": "According to Engel's Law, as a household's income rises, how does the proportion (percentage) of income spent on food behave?",
+      "qh": "एंजेल के नियम के अनुसार, परिवार की आय बढ़ने पर भोजन पर खर्च होने वाली आय के प्रतिशत (अनुपात) में क्या परिवर्तन होता है?",
       "oe": [
-        "Decreases progressively",
-        "Glyoxylate cycle",
-        "Exude hydrocyanic acid suppressing Fusarium",
-        "18 to 20% Brix"
+        "Increases sharply",
+        "Remains strictly constant",
+        "Fluctuates cyclically",
+        "Decreases progressively"
       ],
       "oh": [
-        "क्रमशः घटता जाता है",
-        "ग्लाइऑक्सिलेट चक्र",
-        "फ्यूजेरियम दबाने वाला HCN स्रावित करती हैं",
-        "18 से 20% ब्रिक्स"
+        "तेजी से बढ़ता है",
+        "बिल्कुल स्थिर रहता है",
+        "चक्रीय रूप से घटता-बढ़ता है",
+        "क्रमशः घटता है"
       ],
-      "a": 0,
-      "ee": "Verified concept: Decreases progressively — Engel's Law (Ernst Engel, 1857): absolute food spending may rise, but the proportion (%) of income spent on food decreases as income rises because food has income elasticity < 1.",
-      "eh": "सत्यापित तथ्य: क्रमशः घटता जाता है — एंजेल के नियम के अनुसार आय बढ़ने पर भोजन पर कुल खर्च बढ़ सकता है, किंतु कुल आय का प्रतिशत हिस्सा घटता जाता है क्योंकि भोजन की आय लोच < 1 होती है।"
+      "a": 3,
+      "ee": "Under Engel's Law (1857), absolute food expenditure may rise with income, but its percentage share decreases progressively because food has income elasticity less than 1.",
+      "eh": "एंजेल के नियम (1857) के अनुसार आय बढ़ने पर भोजन पर कुल खर्च बढ़ सकता है, पर उसका प्रतिशत हिस्सा क्रमशः घटता है क्योंकि आय लोच 1 से कम होती है।"
     },
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Okra (Abelmoschus esculentus, family Malvaceae) is an amphidiploid with 2n = 130 chromosomes, the highest among common vegetable crops.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"भिंडी (मालवेसी कुल) में 2n = 130 गुणसूत्र होते हैं, जो प्रमुख भारतीय सब्जियों में सर्वाधिक हैं।\"?",
+      "qe": "Which common vegetable crop is an amphidiploid with 2n = 130 chromosomes, the highest among common vegetables?",
+      "qh": "कौन सी सामान्य सब्जी की फसल 2n = 130 गुणसूत्रों वाली उभयद्विगुणित (amphidiploid) है, जो सामान्य सब्जियों में सर्वाधिक है?",
       "oe": [
-        "Sikkim",
-        "Sitophilus oryzae",
-        "Okra",
-        "Less than 1.25 meq/L"
+        "Brinjal (Solanum melongena)",
+        "Tomato (Solanum lycopersicum)",
+        "Bottle gourd (Lagenaria siceraria)",
+        "Okra (Abelmoschus esculentus)"
       ],
       "oh": [
-        "सिक्किम",
-        "सिटोफिलस ओराइज़ी",
-        "भिंडी",
-        "1.25 meq/L से कम"
+        "बैंगन (सोलेनम मेलोंजेना)",
+        "टमाटर (सोलेनम लाइकोपर्सिकम)",
+        "लौकी (लेजेनेरिया सिसेरेरिया)",
+        "भिंडी (एबेलमॉस्कस एस्कुलेंटस)"
       ],
-      "a": 2,
-      "ee": "Verified concept: Okra — Okra (Abelmoschus esculentus, family Malvaceae) is an amphidiploid with 2n = 130 chromosomes, the highest among common vegetable crops.",
-      "eh": "सत्यापित तथ्य: भिंडी — भिंडी (मालवेसी कुल) में 2n = 130 गुणसूत्र होते हैं, जो प्रमुख भारतीय सब्जियों में सर्वाधिक हैं।"
+      "a": 3,
+      "ee": "Okra (Abelmoschus esculentus, family Malvaceae) is an amphidiploid with 2n = 130 chromosomes, the highest chromosome number among common vegetable crops.",
+      "eh": "भिंडी (एबेलमॉस्कस एस्कुलेंटस, कुल मालवेसी) 2n = 130 गुणसूत्रों वाली एक उभयद्विगुणित फसल है, जो सामान्य सब्जी फसलों में सर्वाधिक गुणसूत्र संख्या है।"
     },
     {
       "s": "A",
@@ -1816,23 +1816,23 @@
     {
       "s": "A",
       "source_type": "Combined_N27_N28",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Alternative Oxidase (AOX) transfers electrons directly from ubiquinone to O2, resisting cyanide inhibition and generating heat (thermogenesis) while reduci\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"वैकल्पिक ऑक्सीडेज (AOX) द्वारा संचालित साइनाइड-प्रतिरोधी श्वसन कॉम्प्लेक्स III-IV को छोड़कर ऊर्जा को ऊष्मा के रूप में मुक्त करता है।\"?",
+      "qe": "Which plant mitochondrial respiratory pathway involves Alternative Oxidase (AOX) transferring electrons from ubiquinone to O2?",
+      "qh": "पौधों के माइटोकॉन्ड्रियल श्वसन का कौन सा पथ अल्टरनेटिव ऑक्सीडेज़ (AOX) द्वारा यूबिक्विनोन से O2 तक इलेक्ट्रॉन स्थानांतरित करता है?",
       "oe": [
-        "Zero dominance",
-        "Cyanide-resistant pathway",
-        "Varroa destructor",
-        "Glyphosate"
+        "Glycolytic substrate-level pathway",
+        "Cyanide-resistant respiratory pathway",
+        "Photorespiratory C2 cycle pathway",
+        "Citric acid cycle amphibolic pathway"
       ],
       "oh": [
-        "शून्य प्रभाविता",
-        "साइनाइड-प्रतिरोधी पथ",
-        "वैरोआ डिस्ट्रक्टर",
-        "ग्लाइफोसेट"
+        "ग्लाइकोलाइटिक सबस्ट्रेट-स्तरीय पथ",
+        "साइनाइड-प्रतिरोधी श्वसन पथ",
+        "प्रकाश-श्वसनीय C2 चक्र पथ",
+        "सिट्रिक अम्ल चक्र उभयचर पथ"
       ],
       "a": 1,
-      "ee": "Verified concept: Cyanide-resistant pathway — Alternative Oxidase (AOX) transfers electrons directly from ubiquinone to O2, resisting cyanide inhibition and generating heat (thermogenesis) while reducing ROS under stress.",
-      "eh": "सत्यापित तथ्य: साइनाइड-प्रतिरोधी पथ — वैकल्पिक ऑक्सीडेज (AOX) द्वारा संचालित साइनाइड-प्रतिरोधी श्वसन कॉम्प्लेक्स III-IV को छोड़कर ऊर्जा को ऊष्मा के रूप में मुक्त करता है।"
+      "ee": "Alternative Oxidase (AOX) drives the cyanide-resistant pathway by transferring electrons directly from ubiquinone to O2, generating heat (thermogenesis) and lowering ROS under stress.",
+      "eh": "अल्टरनेटिव ऑक्सीडेज़ (AOX) यूबिक्विनोन से सीधे O2 को इलेक्ट्रॉन स्थानांतरित कर साइनाइड-प्रतिरोधी पथ संचालित करता है, जिससे ऊष्मा (थर्मोजेनेसिस) उत्पन्न होती है और तनाव में ROS घटता है।"
     },
     {
       "s": "A",
@@ -1921,23 +1921,23 @@
     {
       "s": "A",
       "source_type": "Combined_N27_N28",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sharbati Sonora was induced from red-grained Mexican wheat Sonora 64 using gamma rays, improving grain color and chapati-making quality.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"शरबती सोनोरा को मैक्सिकन लाल दाने वाली किस्म सोनोरा 64 पर गामा किरणों के उपचार द्वारा विकसित किया गया था।\"?",
+      "qe": "Sharbati Sonora, an amber-grained wheat variety with improved chapati quality, was developed by gamma irradiation of which parent?",
+      "qh": "उन्नत चपाती गुणवत्ता वाली सुनहरे दाने की गेहूँ किस्म 'शरबती सोनोरा' किस जनक किस्म पर गामा किरण उत्परिवर्तन से विकसित की गई थी?",
       "oe": [
-        "50%",
-        "Less than 1.25 meq/L",
-        "200 metres",
-        "Sonora 64"
+        "Lerma Rojo 64A",
+        "Kalyan Sona",
+        "Sonora 64",
+        "HD 2329"
       ],
       "oh": [
-        "50%",
-        "1.25 meq/L से कम",
-        "200 मीटर",
-        "सोनोरा 64"
+        "लर्मा रोजो 64A",
+        "कल्याण सोना",
+        "सोनोरा 64",
+        "एचडी 2329"
       ],
-      "a": 3,
-      "ee": "Verified concept: Sonora 64 — Sharbati Sonora was induced from red-grained Mexican wheat Sonora 64 using gamma rays, improving grain color and chapati-making quality.",
-      "eh": "सत्यापित तथ्य: सोनोरा 64 — शरबती सोनोरा को मैक्सिकन लाल दाने वाली किस्म सोनोरा 64 पर गामा किरणों के उपचार द्वारा विकसित किया गया था।"
+      "a": 2,
+      "ee": "Sharbati Sonora was induced from the red-grained Mexican wheat Sonora 64 using gamma rays, improving grain colour and chapati-making quality.",
+      "eh": "शरबती सोनोरा को लाल दाने वाली मैक्सिकन गेहूँ किस्म सोनोरा 64 पर गामा किरणों के प्रयोग से विकसित किया गया था, जिससे दाने का रंग और चपाती बनाने की गुणवत्ता बेहतर हुई।"
     },
     {
       "s": "A",
@@ -2026,23 +2026,23 @@
     {
       "s": "A",
       "source_type": "Combined_N27_N28",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Ethephon (2-chloroethylphosphonic acid) decomposes at cytoplasmic pH (>4.1) to release ethylene gas, promoting synchronous cotton boll opening and Hevea la\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"इथेफॉन (2-CEPA) कोशिका के भीतर एथिलीन मुक्त कर कपास के टिंडे एक साथ खोलता है और रबर से लेटेक्स स्राव बढ़ाता है।\"?",
+      "qe": "Which chemical decomposes at cytoplasmic pH (> 4.1) to release ethylene gas for synchronous cotton boll opening and rubber latex flow?",
+      "qh": "कौन सा रसायन कोशिकाद्रव्यीय pH (> 4.1) पर अपघटित होकर एथिलीन गैस मुक्त करता है और कपास के बॉल एकसाथ खोलने व रबर लेटेक्स प्रवाह हेतु प्रयुक्त होता है?",
       "oe": [
-        "Brown spot of rice",
         "Ethephon (2-CEPA)",
-        "Clonal selection",
-        "Appressorium"
+        "Cycocel (CCC)",
+        "Maleic hydrazide (MH)",
+        "Paclobutrazol (PP333)"
       ],
       "oh": [
-        "धान का भूरा धब्बा रोग",
-        "इथेफॉन (2-CEPA)",
-        "क्लोनल चयन विधि",
-        "एप्रेसोरियम"
+        "एथेफॉन (2-CEPA)",
+        "साइकोसेल (CCC)",
+        "मैलिक हाइड्राज़ाइड (MH)",
+        "पैक्लोबुट्राज़ोल (PP333)"
       ],
-      "a": 1,
-      "ee": "Verified concept: Ethephon (2-CEPA) — Ethephon (2-chloroethylphosphonic acid) decomposes at cytoplasmic pH (>4.1) to release ethylene gas, promoting synchronous cotton boll opening and Hevea latex flow.",
-      "eh": "सत्यापित तथ्य: इथेफॉन (2-CEPA) — इथेफॉन (2-CEPA) कोशिका के भीतर एथिलीन मुक्त कर कपास के टिंडे एक साथ खोलता है और रबर से लेटेक्स स्राव बढ़ाता है।"
+      "a": 0,
+      "ee": "Ethephon (2-chloroethylphosphonic acid) breaks down at pH above 4.1 inside plant tissues to release ethylene gas, promoting synchronous cotton boll opening and Hevea latex flow.",
+      "eh": "एथेफॉन (2-क्लोरोएथिलफॉस्फोनिक अम्ल) पौध ऊतकों के pH > 4.1 पर टूटकर एथिलीन गैस छोड़ता है, जिससे कपास के बॉल एकसाथ खुलते हैं और रबर (हीविया) में लेटेक्स प्रवाह बढ़ता है।"
     },
     {
       "s": "A",

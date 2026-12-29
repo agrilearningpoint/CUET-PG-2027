@@ -94,23 +94,23 @@
     {
       "s": "A",
       "source_type": "Combined_N51_N52",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Neem cake (5.2% N), castor cake, mahua cake, and karanj cake are non-edible oilcakes; neem cake suppresses nitrifiers and root-knot nematodes.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"नीम की खली (5.2% N), अरंडी व महुआ की खली अखाद्य खलियाँ हैं; नीम खली नाइट्रीकरण को धीमा करती है और सूत्रकृमि को नियंत्रित करती है।\"?",
+      "qe": "Which non-edible oilcake (5.2% N) is widely used to slow nitrification and suppress root-knot nematodes in soil?",
+      "qh": "कौन-सी अखाद्य खली (5.2% N) मृदा में नाइट्रीकरण को धीमा करने तथा जड़-गाँठ सूत्रकृमि को नियंत्रित करने में प्रयुक्त होती है?",
       "oe": [
-        "1,01,880 litres",
+        "Groundnut cake",
+        "Mustard cake",
         "Neem cake",
-        "American bollworm",
-        "Bower system"
+        "Coconut cake"
       ],
       "oh": [
-        "1,01,880 लीटर",
+        "मूँगफली की खली",
+        "सरसों की खली",
         "नीम की खली",
-        "अमेरिकन बॉलवर्म",
-        "मचान प्रणाली"
+        "नारियल की खली"
       ],
-      "a": 1,
-      "ee": "Verified concept: Neem cake — Neem cake (5.2% N), castor cake, mahua cake, and karanj cake are non-edible oilcakes; neem cake suppresses nitrifiers and root-knot nematodes.",
-      "eh": "सत्यापित तथ्य: नीम की खली — नीम की खली (5.2% N), अरंडी व महुआ की खली अखाद्य खलियाँ हैं; नीम खली नाइट्रीकरण को धीमा करती है और सूत्रकृमि को नियंत्रित करती है।"
+      "a": 2,
+      "ee": "Neem cake (5.2% N), along with castor, mahua, and karanj cakes, is a non-edible oilcake; neem cake inhibits nitrifying bacteria and suppresses plant-parasitic nematodes.",
+      "eh": "नीम की खली (5.2% N) अखाद्य खली है जो नाइट्रीकरण जीवाणुओं को धीमा करती है और जड़-गाँठ सूत्रकृमि का प्रभावी नियंत्रण करती है।"
     },
     {
       "s": "A",
@@ -199,23 +199,23 @@
     {
       "s": "A",
       "source_type": "Combined_N51_N52",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Vernalization (term by Lysenko, 1928; perceived by shoot apical meristem via vernalin/FLC repression) induces flowering competence; stratification breaks s\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"वसंतीकरण (Vernalization) शीत उपचार द्वारा पुष्पन क्षमता प्रेरित करता है, जबकि स्तरीकरण नम शीत से बीज सुप्तावस्था तोड़ता है।\"?",
+      "qe": "Which cold-temperature treatment induces flowering competence in plants via the shoot apical meristem?",
+      "qh": "प्ररोह शीर्षस्थ विभज्योतक के माध्यम से शीत उपचार द्वारा पौधों में पुष्पन क्षमता प्रेरित करने की प्रक्रिया क्या कहलाती है?",
       "oe": [
-        "Individual plant selection begins early at F2",
+        "Stratification",
+        "Scarification",
         "Vernalization",
-        "Cyclic AMP (cAMP) bound to CAP",
-        "First 1 to 4 weeks"
+        "Etiolation"
       ],
       "oh": [
-        "व्यक्तिगत पौध चयन F2 से ही प्रारंभ हो जाता है",
+        "स्तरीकरण",
+        "खुरचना (स्केरिफिकेशन)",
         "वसंतीकरण (वर्नलाइज़ेशन)",
-        "CAP से जुड़ा चक्रीय AMP (cAMP)",
-        "प्रथम 1 से 4 सप्ताह"
+        "पांडुरता (इटियोलेशन)"
       ],
-      "a": 1,
-      "ee": "Verified concept: Vernalization — Vernalization (term by Lysenko, 1928; perceived by shoot apical meristem via vernalin/FLC repression) induces flowering competence; stratification breaks seed dormancy with moist cold.",
-      "eh": "सत्यापित तथ्य: वसंतीकरण (वर्नलाइज़ेशन) — वसंतीकरण (Vernalization) शीत उपचार द्वारा पुष्पन क्षमता प्रेरित करता है, जबकि स्तरीकरण नम शीत से बीज सुप्तावस्था तोड़ता है।"
+      "a": 2,
+      "ee": "Vernalization (term coined by Lysenko, 1928) induces flowering competence through cold treatment perceived by the shoot apex; stratification breaks seed dormancy with moist cold.",
+      "eh": "वसंतीकरण (लाइसेंको, 1928) शीत उपचार द्वारा पुष्पन क्षमता प्रेरित करता है, जबकि स्तरीकरण नम शीत द्वारा बीज सुप्तावस्था तोड़ने की विधि है।"
     },
     {
       "s": "A",
@@ -304,23 +304,23 @@
     {
       "s": "A",
       "source_type": "Combined_N51_N52",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Maleic hydrazide (MH) is a mitotic inhibitor translocated to the bulb apex, preventing premature sprouting and extending storage shelf life of onions and p\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मैलिक हाइड्राजाइड (MH) कोशिका विभाजन रोककर भंडारण के दौरान प्याज और आलू के अंकुरण को नियंत्रित करता है।\"?",
+      "qe": "Why is maleic hydrazide (MH) applied as a pre-harvest spray on onion and potato crops?",
+      "qh": "प्याज और आलू की फसलों में कटाई-पूर्व मैलिक हाइड्राजाइड (MH) का छिड़काव किस उद्देश्य से किया जाता है?",
       "oe": [
-        "Autotriploidy",
-        "−0.8 MPa; water enters cell",
-        "Indole-3-butyric acid",
-        "Inhibit sprouting during bulb storage"
+        "Accelerate bulb maturity before harvest",
+        "Inhibit sprouting during bulb storage",
+        "Induce parthenocarpy in tubers",
+        "Promote rapid shoot elongation"
       ],
       "oh": [
-        "स्व-त्रिगुणिता",
-        "−0.8 MPa; जल कोशिका में घुसेगा",
-        "इंडोल-3-ब्यूटायरिक अम्ल",
-        "भंडारण के दौरान अंकुरण रोकने हेतु"
+        "कटाई से पूर्व कंद परिपक्वता बढ़ाना",
+        "भंडारण के दौरान अंकुरण रोकना",
+        "कंदों में अनिषेकफलन प्रेरित करना",
+        "तीव्र प्ररोह लंबाई को बढ़ावा देना"
       ],
-      "a": 3,
-      "ee": "Verified concept: Inhibit sprouting during bulb storage — Maleic hydrazide (MH) is a mitotic inhibitor translocated to the bulb apex, preventing premature sprouting and extending storage shelf life of onions and potatoes.",
-      "eh": "सत्यापित तथ्य: भंडारण के दौरान अंकुरण रोकने हेतु — मैलिक हाइड्राजाइड (MH) कोशिका विभाजन रोककर भंडारण के दौरान प्याज और आलू के अंकुरण को नियंत्रित करता है।"
+      "a": 1,
+      "ee": "Maleic hydrazide (MH) acts as a mitotic inhibitor translocated to the growing apex, preventing premature sprouting and extending the storage life of onions and potatoes.",
+      "eh": "मैलिक हाइड्राजाइड (MH) कोशिका विभाजन अवरोधक है जो भंडारण के दौरान प्याज और आलू में समय से पहले होने वाले अंकुरण को रोककर शेल्फ लाइफ बढ़ाता है।"
     },
     {
       "s": "A",
@@ -409,23 +409,23 @@
     {
       "s": "A",
       "source_type": "Combined_N51_N52",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"DNA synthesis and histone replication occur strictly in the S (Synthesis) phase; chromosome number (2n) remains unchanged while DNA doubles (2C -> 4C).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"DNA संश्लेषण केवल S अवस्था में होता है; इसमें DNA की मात्रा 2C से 4C हो जाती है पर गुणसूत्र संख्या (2n) समान रहती है।\"?",
+      "qe": "During which phase of the eukaryotic cell cycle do DNA synthesis and histone replication occur?",
+      "qh": "यूकैरियोटिक कोशिका चक्र की किस अवस्था में DNA संश्लेषण और हिस्टोन प्रतिकृति होती है?",
       "oe": [
-        "Insoluble red triphenyl formazan",
+        "G1 phase",
         "S phase",
-        "Amrapali",
-        "Echinochloa crus-galli"
+        "G2 phase",
+        "M phase"
       ],
       "oh": [
-        "अघुलनशील लाल ट्राइफेनिल फॉर्माज़ैन",
+        "G1 अवस्था",
         "S अवस्था",
-        "आम्रपाली",
-        "इकाइनोक्लोआ क्रस-गैली (सांवा)"
+        "G2 अवस्था",
+        "M अवस्था"
       ],
       "a": 1,
-      "ee": "Verified concept: S phase — DNA synthesis and histone replication occur strictly in the S (Synthesis) phase; chromosome number (2n) remains unchanged while DNA doubles (2C -> 4C).",
-      "eh": "सत्यापित तथ्य: S अवस्था — DNA संश्लेषण केवल S अवस्था में होता है; इसमें DNA की मात्रा 2C से 4C हो जाती है पर गुणसूत्र संख्या (2n) समान रहती है।"
+      "ee": "DNA synthesis and histone replication occur exclusively in the S (Synthesis) phase, doubling DNA content (2C to 4C) while keeping chromosome number (2n) constant.",
+      "eh": "DNA संश्लेषण और हिस्टोन प्रतिकृति केवल S अवस्था में होती है; इसमें DNA की मात्रा 2C से 4C हो जाती है पर गुणसूत्र संख्या (2n) अपरिवर्तित रहती है।"
     },
     {
       "s": "A",
@@ -514,23 +514,23 @@
     {
       "s": "A",
       "source_type": "Combined_N51_N52",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Dust mulching disrupts continuous capillary pores connecting moist subsoil to the dry evaporating surface and closes shrinkage cracks in Vertisols.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"डस्ट मल्चिंग अधोमृदा से सतह तक आने वाली केशिका नलियों को तोड़कर वाष्पीकरण रोकती है और काली मिट्टी की दरारें भरती है।\"?",
+      "qe": "By what primary physical mechanism does dust mulching conserve soil moisture in Vertisols?",
+      "qh": "काली मृदा (वर्टिसोल्स) में डस्ट मल्चिंग किस मुख्य भौतिक क्रिया द्वारा मृदा नमी का संरक्षण करती है?",
       "oe": [
-        "Laterite soil",
-        "Apple, peach, and cherry",
-        "Only ATP (no NADPH or O2)",
-        "Breaking soil capillary continuity to surface"
+        "Raising surface soil water potential",
+        "Breaking soil capillary continuity to surface",
+        "Forming a waterproof waxy crust",
+        "Increasing soil bulk density deeply"
       ],
       "oh": [
-        "लैटेराइट मृदा",
-        "सेब, आड़ू और चेरी",
-        "केवल ATP (कोई NADPH/O2 नहीं)",
-        "सतह तक जाने वाली मृदा केशिका निरंतरता तोड़कर"
+        "सतही मृदा जल विभव को बढ़ाकर",
+        "सतह तक जाने वाली केशिका निरंतरता तोड़कर",
+        "जलरोधी मोमी परत का निर्माण करके",
+        "गहराई में मृदा स्थूल घनत्व बढ़ाकर"
       ],
-      "a": 3,
-      "ee": "Verified concept: Breaking soil capillary continuity to surface — Dust mulching disrupts continuous capillary pores connecting moist subsoil to the dry evaporating surface and closes shrinkage cracks in Vertisols.",
-      "eh": "सत्यापित तथ्य: सतह तक जाने वाली मृदा केशिका निरंतरता तोड़कर — डस्ट मल्चिंग अधोमृदा से सतह तक आने वाली केशिका नलियों को तोड़कर वाष्पीकरण रोकती है और काली मिट्टी की दरारें भरती है।"
+      "a": 1,
+      "ee": "Dust mulching disrupts continuous capillary pores linking moist subsoil to the dry evaporating surface and helps fill shrinkage cracks in Vertisols.",
+      "eh": "डस्ट मल्चिंग अधोमृदा से वाष्पीकरण सतह तक जाने वाली केशिका नलियों को तोड़ती है और काली मिट्टी की संकुचन दरारों को भरने में मदद करती है।"
     }
   ]
 }

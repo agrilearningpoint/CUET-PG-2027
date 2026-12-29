@@ -94,23 +94,23 @@
     {
       "s": "A",
       "source_type": "Combined_N53_N54",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Luthra & Sattar (1934) developed Solar Heat Treatment in Punjab; J.L. Jensen (1888) developed Hot Water Treatment (52°C for 10 min).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"लूथरा और सत्तार (1934) ने पंजाब में सौर ऊष्मा उपचार विकसित किया, जबकि जे.एल. जेनसन (1888) ने गर्म जल उपचार खोजा था।\"?",
+      "qe": "Which pair of scientists developed the solar heat treatment in 1934 to control loose smut of wheat?",
+      "qh": "गेहूँ के अनावृत कंडुआ (Loose smut) के नियंत्रण हेतु 1934 में सौर ऊष्मा उपचार (Solar heat treatment) किन वैज्ञानिकों ने विकसित किया था?",
       "oe": [
+        "J.L. Jensen and E.J. Butler",
+        "B.B. Mundkur and M.J. Thirumalachar",
         "Luthra and Sattar",
-        "10 female : 1 male",
-        "Shortening basal internodes",
-        "Candidatus Liberibacter asiaticus"
+        "K.C. Mehta and R.S. Vasudeva"
       ],
       "oh": [
+        "जे.एल. जेनसन और ई.जे. बटलर",
+        "बी.बी. मुंडकुर और एम.जे. थिरुमलाचार",
         "लूथरा और सत्तार",
-        "10 मादा : 1 नर",
-        "निचली पोरियाँ छोटी करके",
-        "कैंडिडेटस लिबेरीबैक्टर एशियाटिकस"
+        "के.सी. मेहता और आर.एस. वासुदेव"
       ],
-      "a": 0,
-      "ee": "Verified concept: Luthra and Sattar — Luthra & Sattar (1934) developed Solar Heat Treatment in Punjab; J.L. Jensen (1888) developed Hot Water Treatment (52°C for 10 min).",
-      "eh": "सत्यापित तथ्य: लूथरा और सत्तार — लूथरा और सत्तार (1934) ने पंजाब में सौर ऊष्मा उपचार विकसित किया, जबकि जे.एल. जेनसन (1888) ने गर्म जल उपचार खोजा था।"
+      "a": 2,
+      "ee": "Luthra and Sattar (1934) developed the solar heat treatment in Punjab for loose smut of wheat, whereas J.L. Jensen (1888) developed the hot water treatment (52°C for 10 min).",
+      "eh": "लूथरा और सत्तार (1934) ने पंजाब में गेहूँ के अनावृत कंडुआ हेतु सौर ऊष्मा उपचार विकसित किया, जबकि जे.एल. जेनसन (1888) ने गर्म जल उपचार विकसित किया था।"
     },
     {
       "s": "A",
@@ -178,44 +178,44 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Carotenoids (beta-carotene, lutein, zeaxanthin via xanthophyll cycle) harvest blue light and dissipate excess excitation energy as heat, preventing singlet\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"कैरोटीनॉइड्स (कैरोटीन व ज़ैंथोफिल) नीला प्रकाश अवशोषित करते हैं और अतिरिक्त ऊर्जा को ऊष्मा में बदलकर क्लोरोफिल को प्रकाश-ऑक्सीकरण से बचाते हैं।\"?",
+      "qe": "Which accessory photosynthetic pigments harvest blue light and protect chlorophyll from photo-oxidation by dissipating excess energy as heat?",
+      "qh": "कौन-से सहायक प्रकाश-संश्लेषी वर्णक नीले प्रकाश को अवशोषित कर अतिरिक्त ऊर्जा को ऊष्मा के रूप में विसर्जित करते हैं और क्लोरोफिल को प्रकाश-ऑक्सीकरण से बचाते हैं?",
       "oe": [
-        "Dr. B.P. Pal",
-        "Carotenoids (Carotenes & Xanthophylls)",
-        "Two leaves and a terminal bud",
-        "Pentalonia nigronervosa (Banana aphid)"
+        "Anthocyanins and betalains",
+        "Phycobilins and phycoerythrin",
+        "Flavonoids and tannins",
+        "Carotenoids (Carotenes & Xanthophylls)"
       ],
       "oh": [
-        "डॉ. बी.पी. पाल",
-        "कैरोटीनॉइड्स (कैरोटीन व ज़ैंथोफिल)",
-        "दो कोमल पत्तियाँ और एक कली",
-        "पेंटालोनिया नाइग्रोनर्वोसा (केला माहूँ)"
+        "एंथोसायनिन और बीटालेन",
+        "फाइकोबिलिन और फाइकोएरिथ्रिन",
+        "फ्लेवोनॉइड और टैनिन",
+        "कैरोटीनॉइड्स (कैरोटीन व ज़ैंथोफिल)"
       ],
-      "a": 1,
-      "ee": "Verified concept: Carotenoids (Carotenes & Xanthophylls) — Carotenoids (beta-carotene, lutein, zeaxanthin via xanthophyll cycle) harvest blue light and dissipate excess excitation energy as heat, preventing singlet oxygen photo-damage.",
-      "eh": "सत्यापित तथ्य: कैरोटीनॉइड्स (कैरोटीन व ज़ैंथोफिल) — कैरोटीनॉइड्स (कैरोटीन व ज़ैंथोफिल) नीला प्रकाश अवशोषित करते हैं और अतिरिक्त ऊर्जा को ऊष्मा में बदलकर क्लोरोफिल को प्रकाश-ऑक्सीकरण से बचाते हैं।"
+      "a": 3,
+      "ee": "Carotenoids—including carotenes and xanthophylls (via the xanthophyll cycle)—harvest blue light and dissipate excess excitation energy as heat, preventing singlet-oxygen damage.",
+      "eh": "कैरोटीनॉइड्स (कैरोटीन व ज़ैंथोफिल) नीला प्रकाश अवशोषित करते हैं और अतिरिक्त ऊर्जा को ऊष्मा में बदलकर क्लोरोफिल को प्रकाश-ऑक्सीकरण से सुरक्षित रखते हैं।"
     },
     {
       "s": "A",
       "source_type": "Combined_N53_N54",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Polyphenol Oxidase (PPO, a copper-containing enzyme) oxidizes o-diphenols to o-quinones which polymerize into brown melanins; prevented by blanching, citri\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पॉलीफिनॉल ऑक्सीडेज़ (PPO, ताँबा-युक्त एंजाइम) हवा की उपस्थिति में फिनोल को भूरे रंग के मेलानिन में बदलता है।\"?",
+      "qe": "Which copper-containing enzyme causes enzymatic browning when cut surfaces of apples or potatoes are exposed to air?",
+      "qh": "सेब या आलू के कटे हुए भाग को हवा में रखने पर भूरा रंग (एंजाइमेटिक ब्राउनिंग) किस ताँबा-युक्त एंजाइम के कारण आता है?",
       "oe": [
-        "−0.8 MPa; water enters cell",
-        "Breeder seed",
-        "Venturi injector",
-        "Polyphenol oxidase"
+        "Polyphenol oxidase",
+        "Pectin methylesterase",
+        "Alpha-amylase",
+        "Lipoxygenase"
       ],
       "oh": [
-        "−0.8 MPa; जल कोशिका में घुसेगा",
-        "प्रजनक बीज",
-        "वेंचुरी इंजेक्टर",
-        "पॉलीफिनॉल ऑक्सीडेज़"
+        "पॉलीफिनॉल ऑक्सीडेज़",
+        "पेक्टिन मिथाइलएस्टरेज़",
+        "अल्फा-एमाइलेज़",
+        "लिपॉक्सीजिनेज़"
       ],
-      "a": 3,
-      "ee": "Verified concept: Polyphenol oxidase — Polyphenol Oxidase (PPO, a copper-containing enzyme) oxidizes o-diphenols to o-quinones which polymerize into brown melanins; prevented by blanching, citric/ascorbic acid, or SO2.",
-      "eh": "सत्यापित तथ्य: पॉलीफिनॉल ऑक्सीडेज़ — पॉलीफिनॉल ऑक्सीडेज़ (PPO, ताँबा-युक्त एंजाइम) हवा की उपस्थिति में फिनोल को भूरे रंग के मेलानिन में बदलता है।"
+      "a": 0,
+      "ee": "Polyphenol oxidase (PPO) oxidizes o-diphenols to o-quinones, which polymerize into brown melanins; it is inhibited by blanching, citric/ascorbic acid, or SO2.",
+      "eh": "पॉलीफिनॉल ऑक्सीडेज़ (PPO) वायु की उपस्थिति में फिनोल को ऑक्सीकृत कर भूरे मेलानिन में बदलता है; इसे ब्लांचिंग या सिट्रिक/एस्कॉर्बिक अम्ल से रोका जाता है।"
     },
     {
       "s": "A",
@@ -262,23 +262,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Balance Sheet (Net Worth Statement) captures stock solvency at a point in time (Assets - Liabilities = Net Worth/Equity); Income Statement measures flow pr\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"तुलन-पत्र (Balance Sheet) किसी निश्चित तिथि पर नेट वर्थ = कुल परिसंपत्तियाँ - कुल देयताएँ दर्शाता है, जबकि आय विवरण एक अवधि का लाभ दर्शाता है।\"?",
+      "qe": "Which accounting equation correctly defines Net Worth on a farm balance sheet at a given point in time?",
+      "qh": "किसी निश्चित तिथि पर फार्म तुलन-पत्र (Balance Sheet) में नेट वर्थ को कौन-सा लेखांकन समीकरण सही दर्शाता है?",
       "oe": [
-        "170 kg vs 180 kg",
+        "Net Worth = Gross Income - Total Costs",
+        "Net Worth = Total Assets + Total Liabilities",
         "Net Worth = Total Assets - Total Liabilities",
-        "Log (grand period) phase",
-        "Allyl isothiocyanate"
+        "Net Worth = Fixed Assets - Working Capital"
       ],
       "oh": [
-        "170 किग्रा बनाम 180 किग्रा",
+        "नेट वर्थ = सकल आय - कुल लागत",
+        "नेट वर्थ = कुल परिसंपत्तियाँ + कुल देयताएँ",
         "नेट वर्थ = कुल परिसंपत्तियाँ - कुल देयताएँ",
-        "लॉग (तीव्र वृद्धि) अवस्था",
-        "एलाइल आइसोथायोसायनेट"
+        "नेट वर्थ = स्थिर परिसंपत्तियाँ - कार्यशील पूँजी"
       ],
-      "a": 1,
-      "ee": "Verified concept: Net Worth = Total Assets - Total Liabilities — Balance Sheet (Net Worth Statement) captures stock solvency at a point in time (Assets - Liabilities = Net Worth/Equity); Income Statement measures flow profit over a period.",
-      "eh": "सत्यापित तथ्य: नेट वर्थ = कुल परिसंपत्तियाँ - कुल देयताएँ — तुलन-पत्र (Balance Sheet) किसी निश्चित तिथि पर नेट वर्थ = कुल परिसंपत्तियाँ - कुल देयताएँ दर्शाता है, जबकि आय विवरण एक अवधि का लाभ दर्शाता है।"
+      "a": 2,
+      "ee": "A balance sheet (net worth statement) measures solvency at a point in time using Net Worth = Total Assets - Total Liabilities, whereas an income statement measures profit over a period.",
+      "eh": "तुलन-पत्र किसी निश्चित तिथि पर वित्तीय स्थिति को नेट वर्थ = कुल परिसंपत्तियाँ - कुल देयताएँ द्वारा दर्शाता है, जबकि आय विवरण एक अवधि का लाभ मापता है।"
     },
     {
       "s": "A",
@@ -304,23 +304,23 @@
     {
       "s": "A",
       "source_type": "Combined_N53_N54",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"FSSAI standards: Jam >=68% TSS & >=45% fruit; Jelly >=65% TSS & >=45% fruit extract; Squash >=40% TSS & >=25% juice; RTS >=10% TSS & >=10% juice; Nectar >=\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"FSSAI मानक: जैम >=68% TSS (45% गूदा), जेली >=65% TSS, स्क्वैश >=40% TSS (25% रस), आरटीएस >=10% TSS होता है।\"?",
+      "qe": "Under FSSAI standards, what are the minimum TSS and fruit pulp requirements for fruit jam?",
+      "qh": "FSSAI मानकों के अनुसार फलों के जैम में न्यूनतम TSS (कुल घुलनशील ठोस) और फल के गूदे की मात्रा कितनी होनी चाहिए?",
       "oe": [
-        "68 percent TSS, 45 percent pulp",
-        "Pomology",
-        "Decreasing returns to scale",
-        "Cauliflower"
+        "40 percent TSS, 25 percent pulp",
+        "65 percent TSS, 45 percent extract",
+        "10 percent TSS, 10 percent juice",
+        "68 percent TSS, 45 percent pulp"
       ],
       "oh": [
-        "68 प्रतिशत TSS, 45 प्रतिशत गूदा",
-        "पोमोलॉजी (फल विज्ञान)",
-        "पैमाने के घटते प्रतिफल",
-        "फूलगोभी"
+        "40 प्रतिशत TSS, 25 प्रतिशत गूदा",
+        "65 प्रतिशत TSS, 45 प्रतिशत अर्क",
+        "10 प्रतिशत TSS, 10 प्रतिशत रस",
+        "68 प्रतिशत TSS, 45 प्रतिशत गूदा"
       ],
-      "a": 0,
-      "ee": "Verified concept: 68 percent TSS, 45 percent pulp — FSSAI standards: Jam >=68% TSS & >=45% fruit; Jelly >=65% TSS & >=45% fruit extract; Squash >=40% TSS & >=25% juice; RTS >=10% TSS & >=10% juice; Nectar >=15% TSS & >=20% pulp.",
-      "eh": "सत्यापित तथ्य: 68 प्रतिशत TSS, 45 प्रतिशत गूदा — FSSAI मानक: जैम >=68% TSS (45% गूदा), जेली >=65% TSS, स्क्वैश >=40% TSS (25% रस), आरटीएस >=10% TSS होता है।"
+      "a": 3,
+      "ee": "Per FSSAI standards: Jam requires ≥68% TSS and ≥45% fruit pulp; Jelly requires ≥65% TSS and ≥45% fruit extract; Squash requires ≥40% TSS and ≥25% juice; RTS requires ≥10% TSS.",
+      "eh": "FSSAI मानकों के अनुसार जैम में ≥68% TSS और ≥45% फल का गूदा, जेली में ≥65% TSS, स्क्वैश में ≥40% TSS तथा RTS में ≥10% TSS होना आवश्यक है।"
     },
     {
       "s": "A",
@@ -409,44 +409,44 @@
     {
       "s": "A",
       "source_type": "Combined_N53_N54",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"ICAR-National Bureau of Plant Genetic Resources (NBPGR), New Delhi manages India's National Gene Bank and plant germplasm quarantine.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ICAR-NBPGR (राष्ट्रीय पादप आनुवंशिक संसाधन ब्यूरो), नई दिल्ली भारत के राष्ट्रीय जीन बैंक और जननद्रव्य संगरोध का प्रमुख संस्थान है।\"?",
+      "qe": "Which ICAR institute in New Delhi manages India's National Gene Bank and plant germplasm quarantine?",
+      "qh": "नई दिल्ली स्थित कौन-सा ICAR संस्थान भारत के राष्ट्रीय जीन बैंक और पादप जननद्रव्य संगरोध का प्रबंधन करता है?",
       "oe": [
-        "Minimum points",
-        "Cnaphalocrocis medinalis",
         "ICAR-NBPGR",
-        "Thicker and more drought-adapted"
+        "ICAR-NBAGR",
+        "ICAR-NBSSLUP",
+        "ICAR-NBAIM"
       ],
       "oh": [
-        "न्यूनतम बिंदुओं पर",
-        "नेफैलोक्रेसिस मेडिनैलिस",
         "ICAR-NBPGR",
-        "अधिक मोटी एवं सूखा-अनुकूलित"
+        "ICAR-NBAGR",
+        "ICAR-NBSSLUP",
+        "ICAR-NBAIM"
       ],
-      "a": 2,
-      "ee": "Verified concept: ICAR-NBPGR — ICAR-National Bureau of Plant Genetic Resources (NBPGR), New Delhi manages India's National Gene Bank and plant germplasm quarantine.",
-      "eh": "सत्यापित तथ्य: ICAR-NBPGR — ICAR-NBPGR (राष्ट्रीय पादप आनुवंशिक संसाधन ब्यूरो), नई दिल्ली भारत के राष्ट्रीय जीन बैंक और जननद्रव्य संगरोध का प्रमुख संस्थान है।"
+      "a": 0,
+      "ee": "ICAR-National Bureau of Plant Genetic Resources (NBPGR), New Delhi maintains India's National Gene Bank and oversees plant germplasm quarantine.",
+      "eh": "ICAR-राष्ट्रीय पादप आनुवंशिक संसाधन ब्यूरो (NBPGR), नई दिल्ली भारत के राष्ट्रीय जीन बैंक और पादप जननद्रव्य संगरोध का प्रमुख संस्थान है।"
     },
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Synthetic auxins NAA (Planofix, 10–20 ppm) and 2,4-D (10–20 ppm) inhibit abscission-zone cellulase/pectinase synthesis, preventing premature fruit drop.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"कृत्रिम ऑक्सिन NAA (प्लैनोफिक्स) व 2,4-D विलगन परत बनने से रोककर आम व सेब में कटाई-पूर्व फल झड़ने से बचाते हैं।\"?",
+      "qe": "Which synthetic auxin is commercially sprayed at 10–20 ppm to prevent pre-harvest fruit drop in mango and apple?",
+      "qh": "आम और सेब में कटाई-पूर्व फल झड़ने से रोकने हेतु किस कृत्रिम ऑक्सिन का 10–20 ppm छिड़काव किया जाता है?",
       "oe": [
-        "Wet brick-sand evaporation",
-        "Violaxanthin",
-        "Ametabolous",
-        "NAA (Planofix)"
+        "Ethephon (Ethrel)",
+        "NAA (Planofix)",
+        "Maleic hydrazide",
+        "Abscisic acid"
       ],
       "oh": [
-        "गीली ईंट-बालू वाष्पीकरण",
-        "वायोलैक्सैंथिन",
-        "एमेटाबोलस",
-        "NAA (प्लैनोफिक्स)"
+        "इथेफोन (इथरेल)",
+        "NAA (प्लैनोफिक्स)",
+        "मैलिक हाइड्राजाइड",
+        "एब्सिसिक अम्ल"
       ],
-      "a": 3,
-      "ee": "Verified concept: NAA (Planofix) — Synthetic auxins NAA (Planofix, 10–20 ppm) and 2,4-D (10–20 ppm) inhibit abscission-zone cellulase/pectinase synthesis, preventing premature fruit drop.",
-      "eh": "सत्यापित तथ्य: NAA (प्लैनोफिक्स) — कृत्रिम ऑक्सिन NAA (प्लैनोफिक्स) व 2,4-D विलगन परत बनने से रोककर आम व सेब में कटाई-पूर्व फल झड़ने से बचाते हैं।"
+      "a": 1,
+      "ee": "Synthetic auxins like NAA (Planofix, 10–20 ppm) and 2,4-D inhibit abscission-zone cellulase and pectinase synthesis, preventing premature fruit drop.",
+      "eh": "कृत्रिम ऑक्सिन NAA (प्लैनोफिक्स, 10–20 ppm) व 2,4-D विलगन परत बनने से रोककर आम और सेब में कटाई-पूर्व फल झड़ने से बचाते हैं।"
     },
     {
       "s": "A",
@@ -514,23 +514,23 @@
     {
       "s": "A",
       "source_type": "Combined_N53_N54",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Gibberellin (GA) signals the aleurone layer to produce α-amylase and proteases that hydrolyze endosperm starch into glucose for embryo growth; ABA antagoni\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"जिबरेलिन (GA) एल्यूरोन परत में α-एमाइलेज़ संश्लेषण प्रेरित कर स्टार्च को शर्करा में तोड़ता है, जबकि ABA इसका विरोध करता है।\"?",
+      "qe": "Which phytohormone signals the cereal aleurone layer to synthesize alpha-amylase during seed germination?",
+      "qh": "बीज अंकुरण के दौरान अनाजों की एल्यूरोन परत को अल्फा-एमाइलेज़ संश्लेषण का संकेत कौन-सा पादप हार्मोन देता है?",
       "oe": [
+        "Abscisic acid",
         "Gibberellic acid",
-        "K.C. Mehta",
-        "Simple Sequence Repeats",
-        "Cellulose"
+        "Ethylene gas",
+        "Cytokinin (kinetin)"
       ],
       "oh": [
+        "एब्सिसिक अम्ल",
         "जिबरेलिक अम्ल",
-        "के.सी. मेहता",
-        "सरल अनुक्रम पुनरावृत्ति (SSR)",
-        "सेल्यूलोज"
+        "इथिलीन गैस",
+        "साइटोकाइनिन (काइनेटिन)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Gibberellic acid — Gibberellin (GA) signals the aleurone layer to produce α-amylase and proteases that hydrolyze endosperm starch into glucose for embryo growth; ABA antagonizes this.",
-      "eh": "सत्यापित तथ्य: जिबरेलिक अम्ल — जिबरेलिन (GA) एल्यूरोन परत में α-एमाइलेज़ संश्लेषण प्रेरित कर स्टार्च को शर्करा में तोड़ता है, जबकि ABA इसका विरोध करता है।"
+      "a": 1,
+      "ee": "Gibberellic acid (GA) induces alpha-amylase and protease production in the aleurone layer to hydrolyze endosperm starch into sugars; ABA antagonizes this response.",
+      "eh": "जिबरेलिक अम्ल (GA) एल्यूरोन परत में अल्फा-एमाइलेज़ संश्लेषण प्रेरित कर स्टार्च को शर्करा में बदलता है, जबकि एब्सिसिक अम्ल (ABA) इसका विरोध करता है।"
     }
   ]
 }

@@ -10,23 +10,23 @@
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Angle of repose is the steepest slope angle at which heaped grain rests without sliding; hopper walls and gravity chutes must be steeper than the angle of \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"विश्राम कोण अनाज के ढेर का अधिकतम स्थिर ढाल है; साइलो हॉपर व शूट का ढाल इससे अधिक रखा जाता है ताकि अनाज सुगमता से फिसल सके।\"?",
+      "qe": "In grain-handling engineering, the angle of repose of bulk grain is primarily used to design which structures?",
+      "qh": "अनाज प्रबंधन अभियांत्रिकी में, अनाज के विश्राम कोण (angle of repose) का उपयोग मुख्य रूप से किन संरचनाओं के डिज़ाइन में किया जाता है?",
       "oe": [
-        "Quartz mineral",
-        "Niacin (Vitamin B3)",
-        "Beyond 100 meters with sun direction",
-        "Storage hoppers and conveyors"
+        "Diesel tractor crankshafts and pistons",
+        "Sprinkler nozzles and pressure gauges",
+        "Greenhouse ridge vents and gutters",
+        "Storage hoppers and gravity conveyors"
       ],
       "oh": [
-        "क्वार्ट्ज खनिज",
-        "नियासिन (विटामिन B3)",
-        "100 मीटर से दूर सूर्य की दिशा सहित",
-        "भंडारण हॉपर और कन्वेयर"
+        "डीजल ट्रैक्टर क्रैंकशाफ्ट और पिस्टन",
+        "स्प्रिंकलर नोजल और दाब मापी",
+        "ग्रीनहाउस रिज वेंट और गटर",
+        "भंडारण हॉपर और गुरुत्व कन्वेयर"
       ],
       "a": 3,
-      "ee": "Verified concept: Storage hoppers and conveyors — Angle of repose is the steepest slope angle at which heaped grain rests without sliding; hopper walls and gravity chutes must be steeper than the angle of repose for smooth discharge.",
-      "eh": "सत्यापित तथ्य: भंडारण हॉपर और कन्वेयर — विश्राम कोण अनाज के ढेर का अधिकतम स्थिर ढाल है; साइलो हॉपर व शूट का ढाल इससे अधिक रखा जाता है ताकि अनाज सुगमता से फिसल सके।"
+      "ee": "Angle of repose is the steepest angle at which heaped grain rests without sliding; storage hopper walls and gravity chutes must be steeper than this angle for smooth flow.",
+      "eh": "विश्राम कोण वह अधिकतम ढाल है जिस पर ढेर लगा अनाज फिसलता नहीं है; सुचारु निकासी हेतु भंडारण हॉपर और कन्वेयर की दीवारें इससे अधिक ढाल वाली बनाई जाती हैं।"
     },
     {
       "s": "A",
@@ -115,23 +115,23 @@
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Naiads are aquatic immature stages of hemimetabolous insects (dragonflies, damselflies, mayflies, stoneflies); terrestrial immatures of paurometabolous ins\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"हेमीमेटाबोलस जलीय कीटों (ड्रैगनफ्लाई, मेफ्लाई) की अपरिपक्व अवस्था नैयैड कहलाती है, जबकि स्थलीय कीटों में निम्फ होता है।\"?",
+      "qe": "What is the aquatic immature stage of hemimetabolous insects such as dragonflies, damselflies, and mayflies called?",
+      "qh": "ड्रैगनफ्लाई, डैमसेलफ्लाई और मेफ्लाई जैसे हेमीमेटाबोलस कीटों की जलीय अपरिपक्व अवस्था को क्या कहा जाता है?",
       "oe": [
-        "Yellow Vein Mosaic Virus",
-        "Schleichera oleosa (Kusum)",
         "Naiad",
-        "RTS: 10% TSS, 10% juice; Squash: 40% TSS, 25% juice"
+        "Nymph",
+        "Grub",
+        "Maggot"
       ],
       "oh": [
-        "पीत शिरा मोज़ेक विषाणु",
-        "श्लिचेरा ओलियोसा (कुसुम)",
         "नैयैड",
-        "RTS: 10% TSS, 10% रस; स्क्वैश: 40% TSS, 25% रस"
+        "निम्फ",
+        "ग्रब",
+        "मैगट"
       ],
-      "a": 2,
-      "ee": "Verified concept: Naiad — Naiads are aquatic immature stages of hemimetabolous insects (dragonflies, damselflies, mayflies, stoneflies); terrestrial immatures of paurometabolous insects are nymphs.",
-      "eh": "सत्यापित तथ्य: नैयैड — हेमीमेटाबोलस जलीय कीटों (ड्रैगनफ्लाई, मेफ्लाई) की अपरिपक्व अवस्था नैयैड कहलाती है, जबकि स्थलीय कीटों में निम्फ होता है।"
+      "a": 0,
+      "ee": "Naiads are the aquatic immature stages of hemimetabolous insects (dragonflies, damselflies, mayflies, stoneflies). Terrestrial immatures of paurometabolous insects are nymphs.",
+      "eh": "हेमीमेटाबोलस कीटों (ड्रैगनफ्लाई, डैमसेलफ्लाई, मेफ्लाई) की जलीय अपरिपक्व अवस्था को नैयैड कहते हैं, जबकि स्थलीय अपरिपक्व अवस्था निम्फ कहलाती है।"
     },
     {
       "s": "A",
@@ -220,23 +220,23 @@
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Streptocycline (90% streptomycin + 10% tetracycline) targets bacterial pathogens by inhibiting 70S bacterial ribosome protein synthesis; kasugamycin and bl\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्ट्रेप्टोसाइक्लिन (9:1 स्ट्रेप्टोमाइसिन व टेट्रासाइक्लिन) जीवाणु रोगों (BLB, कैंकर) के विरुद्ध प्रयुक्त होता है, जबकि कासुगामाइसिन झोंका कवक हेतु है।\"?",
+      "qe": "Which antibiotic formulation is widely recommended to control bacterial plant pathogens by inhibiting 70S ribosomal protein synthesis?",
+      "qh": "70S राइबोसोमल प्रोटीन संश्लेषण को रोककर जीवाणुजनित पादप रोगजनकों को नियंत्रित करने के लिए कौन-सा प्रतिजैविक सामान्यतः अनुशंसित है?",
       "oe": [
-        "Sindhu",
-        "N.I. Vavilov",
+        "Kasugamycin",
         "Streptocycline",
-        "ATMA"
+        "Carbendazim",
+        "Mancozeb"
       ],
       "oh": [
-        "सिंधु",
-        "एन.आई. वैविलोव",
+        "कासुगामाइसिन",
         "स्ट्रेप्टोसाइक्लिन",
-        "आत्मा (ATMA)"
+        "कार्बेंडाजिम",
+        "मैंकोजेब"
       ],
-      "a": 2,
-      "ee": "Verified concept: Streptocycline — Streptocycline (90% streptomycin + 10% tetracycline) targets bacterial pathogens by inhibiting 70S bacterial ribosome protein synthesis; kasugamycin and blasticidin-S target rice blast fungus.",
-      "eh": "सत्यापित तथ्य: स्ट्रेप्टोसाइक्लिन — स्ट्रेप्टोसाइक्लिन (9:1 स्ट्रेप्टोमाइसिन व टेट्रासाइक्लिन) जीवाणु रोगों (BLB, कैंकर) के विरुद्ध प्रयुक्त होता है, जबकि कासुगामाइसिन झोंका कवक हेतु है।"
+      "a": 1,
+      "ee": "Streptocycline (90% streptomycin + 10% tetracycline) suppresses bacterial pathogens by inhibiting 70S ribosomal protein synthesis; kasugamycin targets rice blast fungus.",
+      "eh": "स्ट्रेप्टोसाइक्लिन (90% स्ट्रेप्टोमाइसिन + 10% टेट्रासाइक्लिन) 70S राइबोसोम प्रोटीन संश्लेषण रोककर जीवाणु रोगों को नियंत्रित करता है।"
     },
     {
       "s": "A",
@@ -325,23 +325,23 @@
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Mature sugarcane ready for harvest registers 18-20% HR Brix with a top-to-bottom Brix ratio close to 1.0 and sucrose purity >85%.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पेराई योग्य परिपक्व गन्ने में हैंड रिफ्रैक्टोमीटर ब्रिक्स मान 18-20% तथा शीर्ष-आधार ब्रिक्स अनुपात लगभग 1.0 होता है।\"?",
+      "qe": "What is the standard Brix reading range of mature sugarcane juice at harvest when sucrose purity exceeds 85%?",
+      "qh": "जब सुक्रोज शुद्धता 85% से अधिक होती है, तो कटाई के समय परिपक्व गन्ने के रस की मानक ब्रिक्स रीडिंग क्या होती है?",
       "oe": [
-        "UAA, UAG, and UGA",
-        "ATMA",
+        "8 to 10% Brix",
+        "12 to 14% Brix",
         "18 to 20% Brix",
-        "Compound X is 100 times more toxic"
+        "28 to 32% Brix"
       ],
       "oh": [
-        "UAA, UAG और UGA",
-        "आत्मा (ATMA)",
+        "8 से 10% ब्रिक्स",
+        "12 से 14% ब्रिक्स",
         "18 से 20% ब्रिक्स",
-        "यौगिक X, 100 गुना अधिक विषैला है"
+        "28 से 32% ब्रिक्स"
       ],
       "a": 2,
-      "ee": "Verified concept: 18 to 20% Brix — Mature sugarcane ready for harvest registers 18-20% HR Brix with a top-to-bottom Brix ratio close to 1.0 and sucrose purity >85%.",
-      "eh": "सत्यापित तथ्य: 18 से 20% ब्रिक्स — पेराई योग्य परिपक्व गन्ने में हैंड रिफ्रैक्टोमीटर ब्रिक्स मान 18-20% तथा शीर्ष-आधार ब्रिक्स अनुपात लगभग 1.0 होता है।"
+      "ee": "Harvest-ready sugarcane typically records 18–20% hand-refractometer Brix with a top-to-bottom ratio close to 1.0 and sucrose purity above 85%.",
+      "eh": "कटाई के लिए तैयार परिपक्व गन्ने में 18–20% ब्रिक्स, ऊपर-नीचे अनुपात लगभग 1.0 और सुक्रोज शुद्धता 85% से अधिक पाई जाती है।"
     },
     {
       "s": "A",

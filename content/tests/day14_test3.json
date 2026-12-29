@@ -10,23 +10,23 @@
     {
       "s": "A",
       "source_type": "Combined_N27_N28",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Fosetyl-Al (Aliette) is truly symplastic/ambimobile, moving downward via phloem to roots to control Phytophthora root rot and gummosis in citrus and pineap\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"फॉसेटिल-एल्युमीनियम (एलियेट) जाइलम व फ्लोएम दोनों में चलता है, जिससे पत्तियों पर छिड़काव से जड़ों का फाइटोफ्थोरा गलन भी रुकता है।\"?",
+      "qe": "Which fungicide is truly symplastic/ambimobile, moving downward via phloem to control Phytophthora root rot and gummosis in citrus?",
+      "qh": "कौन-सा कवकनाशी वास्तव में एम्बीमोबाइल (सिम्प्लास्टिक) है जो फ्लोएम द्वारा नीचे जड़ों तक जाकर सिट्रस के फाइटोफ्थोरा जड़ सड़न व गमोसिस को नियंत्रित करता है?",
       "oe": [
+        "Mancozeb",
+        "Captan",
         "Fosetyl-Al",
-        "12 degrees of freedom",
-        "Aonla",
-        "Transpirational pull and water H-bond cohesion"
+        "Carbendazim"
       ],
       "oh": [
-        "फॉसेटिल-Al",
-        "12 स्वातंत्र्य कोटि",
-        "आँवला",
-        "वाष्पोत्सर्जन खिंचाव व जल हाइड्रोजन-बंध संसंजन"
+        "मैंकोजेब",
+        "कैप्टान",
+        "फोसेटाइल-एल (Fosetyl-Al)",
+        "कार्बेन्डाजिम"
       ],
-      "a": 0,
-      "ee": "Verified concept: Fosetyl-Al — Fosetyl-Al (Aliette) is truly symplastic/ambimobile, moving downward via phloem to roots to control Phytophthora root rot and gummosis in citrus and pineapple.",
-      "eh": "सत्यापित तथ्य: फॉसेटिल-Al — फॉसेटिल-एल्युमीनियम (एलियेट) जाइलम व फ्लोएम दोनों में चलता है, जिससे पत्तियों पर छिड़काव से जड़ों का फाइटोफ्थोरा गलन भी रुकता है।"
+      "a": 2,
+      "ee": "Fosetyl-Al (Aliette) is uniquely ambimobile, translocating both upward and downward via phloem to roots against Phytophthora root rot and gummosis.",
+      "eh": "फोसेटाइल-एल (एलियेट) अद्वितीय रूप से एम्बीमोबाइल है और फ्लोएम द्वारा नीचे जड़ों तक जाकर फाइटोफ्थोरा जड़ सड़न व गमोसिस को नियंत्रित करता है।"
     },
     {
       "s": "A",
@@ -115,23 +115,23 @@
     {
       "s": "A",
       "source_type": "Combined_N27_N28",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Heat Shock Proteins (HSP70, HSP90, small HSPs) refold denatured proteins under thermal stress; LEA proteins mainly protect cells during seed desiccation/dr\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"हीट शॉक प्रोटीन (HSPs) आणविक चैपरोन के रूप में उच्च तापमान पर प्रोटीन की संरचना को विकृत होने से बचाते हैं।\"?",
+      "qe": "Which group of molecular chaperones specifically refolds denatured proteins under acute high-temperature stress in plants?",
+      "qh": "पौधों में तीव्र उच्च-तापमान तनाव के दौरान विकृत प्रोटीनों को पुनः मोड़ने (refold) वाले आण्विक चैपरोन कौन-से हैं?",
       "oe": [
-        "Heat Shock Proteins",
-        "Current season's new vegetative shoots",
-        "Fire blight (Erwinia amylovora)",
-        "Clipping withered shoots"
+        "LEA proteins",
+        "Expansins",
+        "Aquaporins",
+        "Heat Shock Proteins"
       ],
       "oh": [
-        "हीट शॉक प्रोटीन",
-        "वर्तमान मौसम की नई वानस्पतिक शाखाओं पर",
-        "फायर ब्लाइट (इरविनिया एमाइलोवोरा)",
-        "मुरझाए प्ररोह काटना"
+        "LEA प्रोटीन",
+        "एक्सपेंसिन",
+        "एक्वापोरिन",
+        "हीट शॉक प्रोटीन (HSPs)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Heat Shock Proteins — Heat Shock Proteins (HSP70, HSP90, small HSPs) refold denatured proteins under thermal stress; LEA proteins mainly protect cells during seed desiccation/drought.",
-      "eh": "सत्यापित तथ्य: हीट शॉक प्रोटीन — हीट शॉक प्रोटीन (HSPs) आणविक चैपरोन के रूप में उच्च तापमान पर प्रोटीन की संरचना को विकृत होने से बचाते हैं।"
+      "a": 3,
+      "ee": "Heat Shock Proteins (HSP70, HSP90, and small HSPs) prevent aggregation and refold denatured proteins during thermal stress, whereas LEA proteins mainly protect during desiccation.",
+      "eh": "हीट शॉक प्रोटीन (HSP70, HSP90 आदि) ताप तनाव में विकृत प्रोटीनों को पुनः सही रूप देते हैं, जबकि LEA प्रोटीन मुख्यतः शुष्कता/निर्जलीकरण से रक्षा करते हैं।"
     },
     {
       "s": "A",
@@ -220,44 +220,44 @@
     {
       "s": "A",
       "source_type": "Combined_N27_N28",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"An LER of 1.32 means sole crops would require 32% more land area to produce the same combined yield achieved on 1 hectare of intercropping.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"LER 1.32 का अर्थ है कि अंतराफसल से प्राप्त समान कुल उपज हेतु एकल फसलों को 32% अधिक भूमि क्षेत्र की आवश्यकता होगी।\"?",
+      "qe": "What does a Land Equivalent Ratio (LER) of 1.32 indicate for an intercropping system?",
+      "qh": "किसी अंतराफसल (intercropping) प्रणाली में 1.32 का भूमि समतुल्य अनुपात (LER) क्या दर्शाता है?",
       "oe": [
-        "FIRB bed planting",
-        "Calcium",
-        "17 essential elements",
-        "32% yield advantage over sole cropping"
+        "32% yield advantage over sole crops",
+        "32% yield reduction vs sole crops",
+        "132% extra fertilizer requirement",
+        "68% land area saving efficiency"
       ],
       "oh": [
-        "FIRB मेड़ बुवाई",
-        "कैल्शियम",
-        "17 अनिवार्य तत्व",
-        "एकल फसल की तुलना में 32% उपज लाभ"
+        "एकल फसल से 32% अधिक उपज लाभ",
+        "एकल फसल से 32% उपज हानि",
+        "132% अतिरिक्त उर्वरक आवश्यकता",
+        "68% भूमि क्षेत्र की बचत"
       ],
-      "a": 3,
-      "ee": "Verified concept: 32% yield advantage over sole cropping — An LER of 1.32 means sole crops would require 32% more land area to produce the same combined yield achieved on 1 hectare of intercropping.",
-      "eh": "सत्यापित तथ्य: एकल फसल की तुलना में 32% उपज लाभ — LER 1.32 का अर्थ है कि अंतराफसल से प्राप्त समान कुल उपज हेतु एकल फसलों को 32% अधिक भूमि क्षेत्र की आवश्यकता होगी।"
+      "a": 0,
+      "ee": "An LER of 1.32 means sole crops would need 32% more land area to produce the same combined yield achieved on 1 hectare of intercropping.",
+      "eh": "LER = 1.32 का अर्थ है कि 1 हेक्टेयर अंतराफसल के बराबर कुल उपज प्राप्त करने के लिए एकल फसलों को 32% अधिक भूमि क्षेत्र की आवश्यकता होगी।"
     },
     {
       "s": "A",
       "source_type": "Combined_N01_N02",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Pericentric inversion includes the centromere (can change chromosome arm ratio/shape); Paracentric inversion lies entirely within one arm without the centr\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पेरिसेंट्रिक प्रतिलोमन में सेंट्रोमियर शामिल होता है, जबकि पैरासेंट्रिक प्रतिलोमन एक ही भुजा के भीतर (बिना सेंट्रोमियर) होता है।\"?",
+      "qe": "Which chromosomal aberration includes the centromere within the inverted segment and can alter the chromosome arm ratio?",
+      "qh": "किस गुणसूत्रीय विपथन के उलटे खंड में सेंट्रोमियर शामिल होता है और यह गुणसूत्र भुजा अनुपात को बदल सकता है?",
       "oe": [
         "Pericentric inversion",
-        "30 cm alleyways every 2 m",
-        "Mixture of several pure lines",
-        "Balance fibre yield and fineness"
+        "Paracentric inversion",
+        "Reciprocal translocation",
+        "Interstitial deletion"
       ],
       "oh": [
         "पेरिसेंट्रिक प्रतिलोमन",
-        "प्रत्येक 2 मी पर 30 सेमी गलियारा",
-        "अनेक शुद्ध वंशक्रमों का मिश्रण",
-        "रेशा उपज व बारीकी में संतुलन"
+        "पैरासेंट्रिक प्रतिलोमन",
+        "पारस्परिक स्थानांतरण",
+        "अंतरालीय विलोपन"
       ],
       "a": 0,
-      "ee": "Verified concept: Pericentric inversion — Pericentric inversion includes the centromere (can change chromosome arm ratio/shape); Paracentric inversion lies entirely within one arm without the centromere.",
-      "eh": "सत्यापित तथ्य: पेरिसेंट्रिक प्रतिलोमन — पेरिसेंट्रिक प्रतिलोमन में सेंट्रोमियर शामिल होता है, जबकि पैरासेंट्रिक प्रतिलोमन एक ही भुजा के भीतर (बिना सेंट्रोमियर) होता है।"
+      "ee": "A pericentric inversion includes the centromere within the inverted segment and can change chromosome arm ratio or shape. A paracentric inversion lies entirely within one arm without the centromere.",
+      "eh": "पेरिसेंट्रिक प्रतिलोमन में सेंट्रोमियर शामिल होता है, जिससे गुणसूत्र का भुजा अनुपात बदल सकता है। पैरासेंट्रिक प्रतिलोमन एक ही भुजा के भीतर (बिना सेंट्रोमियर) होता है।"
     },
     {
       "s": "A",
@@ -325,23 +325,23 @@
     {
       "s": "A",
       "source_type": "Combined_N27_N28",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Complementary genes = 9:7; Supplementary/Recessive epistasis = 9:3:4; Dominant epistasis = 12:3:1; Inhibitory = 13:3; Duplicate dominant = 15:1.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पूरक जीन = 9:7; संपूरक = 9:3:4; प्रभावी प्रबलता = 12:3:1; अवरोधक = 13:3; डुप्लिकेट प्रभावी = 15:1।\"?",
+      "qe": "In classical genetics, which type of gene interaction modifies the dihybrid F2 phenotypic ratio from 9:3:3:1 to 9:7?",
+      "qh": "शास्त्रीय आनुवंशिकी में किस प्रकार की जीन अन्योन्यक्रिया द्विसंकर F2 फीनोटाइपिक अनुपात को 9:3:3:1 से बदलकर 9:7 कर देती है?",
       "oe": [
-        "3rd base of mRNA codon (5' anticodon)",
+        "Dominant epistasis",
         "Complementary gene action",
-        "13 : 3",
-        "Malic acid"
+        "Duplicate dominant action",
+        "Inhibitory gene action"
       ],
       "oh": [
-        "mRNA कोडॉन का तीसरा क्षार (5' एंटीकोडॉन)",
-        "पूरक जीन क्रिया",
-        "13 : 3",
-        "मैलिक अम्ल"
+        "प्रभावी एपिस्टैसिस",
+        "पूरक जीन क्रिया (Complementary)",
+        "द्विगुणित प्रभावी क्रिया",
+        "अवरोधक जीन क्रिया"
       ],
       "a": 1,
-      "ee": "Verified concept: Complementary gene action — Complementary genes = 9:7; Supplementary/Recessive epistasis = 9:3:4; Dominant epistasis = 12:3:1; Inhibitory = 13:3; Duplicate dominant = 15:1.",
-      "eh": "सत्यापित तथ्य: पूरक जीन क्रिया — पूरक जीन = 9:7; संपूरक = 9:3:4; प्रभावी प्रबलता = 12:3:1; अवरोधक = 13:3; डुप्लिकेट प्रभावी = 15:1।"
+      "ee": "Complementary gene action produces a 9:7 ratio (both dominant alleles needed); recessive epistasis gives 9:3:4, dominant epistasis 12:3:1, inhibitory 13:3, and duplicate 15:1.",
+      "eh": "पूरक जीन क्रिया से 9:7 अनुपात मिलता है; जबकि अप्रभावी एपिस्टैसिस 9:3:4, प्रभावी एपिस्टैसिस 12:3:1, अवरोधक 13:3 और द्विगुणित जीन 15:1 अनुपात देते हैं।"
     },
     {
       "s": "A",
@@ -430,23 +430,23 @@
     {
       "s": "A",
       "source_type": "Combined_N27_N28",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"RuBisCO (Ribulose-1,5-bisphosphate carboxylase/oxygenase) constitutes up to 50% of soluble leaf protein in C3 plants, catalyzing both carbon fixation and p\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"रुबिस्को (RuBisCO) C3 पत्तियों के घुलनशील प्रोटीन का ~50% भाग होता है और कैल्विन चक्र में CO2 स्थिरीकरण का प्रथम चरण उत्प्रेरित करता है।\"?",
+      "qe": "Which enzyme constitutes up to 50% of the total soluble leaf protein in C3 plants and catalyzes both carboxylation and oxygenation?",
+      "qh": "कौन-सा एंजाइम C3 पौधों की पत्तियों के कुल घुलनशील प्रोटीन का लगभग 50% बनाता है और कार्बोक्सिलेशन व ऑक्सीजिनेशन दोनों को उत्प्रेरित करता है?",
       "oe": [
-        "RuBisCO enzyme",
-        "Xanthomonas citri",
-        "In-situ rainwater harvesting",
-        "Sand > Loam > Clay > Peat"
+        "PEP carboxylase",
+        "Carbonic anhydrase",
+        "RuBisCO",
+        "Nitrate reductase"
       ],
       "oh": [
-        "रुबिस्को एंजाइम",
-        "जैंथोमोनास सिट्री",
-        "स्व-स्थाने (In-situ) वर्षा जल संचयन",
-        "बलुई > दोमट > मृत्तिका > पीट"
+        "PEP कार्बोक्सिलेज",
+        "कार्बोनिक एनहाइड्रेज",
+        "RuBisCO",
+        "नाइट्रेट रिडक्टेज"
       ],
-      "a": 0,
-      "ee": "Verified concept: RuBisCO enzyme — RuBisCO (Ribulose-1,5-bisphosphate carboxylase/oxygenase) constitutes up to 50% of soluble leaf protein in C3 plants, catalyzing both carbon fixation and photorespiration.",
-      "eh": "सत्यापित तथ्य: रुबिस्को एंजाइम — रुबिस्को (RuBisCO) C3 पत्तियों के घुलनशील प्रोटीन का ~50% भाग होता है और कैल्विन चक्र में CO2 स्थिरीकरण का प्रथम चरण उत्प्रेरित करता है।"
+      "a": 2,
+      "ee": "RuBisCO (Ribulose-1,5-bisphosphate carboxylase/oxygenase) accounts for up to 50% of soluble leaf protein in C3 plants and drives both CO2 fixation and photorespiration.",
+      "eh": "RuBisCO (राइबुलोज-1,5-बिसफॉस्फेट कार्बोक्सिलेज/ऑक्सीजिनेज) C3 पत्तियों के घुलनशील प्रोटीन का 50% तक होता है और कार्बन स्थिरीकरण व प्रकाश-श्वसन दोनों करता है।"
     },
     {
       "s": "A",

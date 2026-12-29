@@ -10,23 +10,23 @@
     {
       "s": "A",
       "source_type": "Combined_N31_N32",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Flexible base pairing (wobble, e.g., inosine pairing with U, C, or A) at the 3rd codon position (5' end of tRNA anticodon) allows a single tRNA to recogniz\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"mRNA कोडॉन के तीसरे क्षार (और tRNA एंटीकोडॉन के 5' सिरे) पर लचीले क्षार-युग्मन से एक ही tRNA कई समानार्थी कोडॉन पढ़ सकता है।\"?",
+      "qe": "According to Crick's Wobble Hypothesis, flexible base pairing occurs between which two positions?",
+      "qh": "क्रिक की वॉबल (Wobble) परिकल्पना के अनुसार लचीला क्षार युग्मन किन दो स्थितियों के बीच होता है?",
       "oe": [
-        "Spread of an innovation through social system",
-        "M1 mutations occur in heterozygous chimeric state",
-        "3rd base of mRNA codon (5' anticodon)",
-        "Transition"
+        "3rd codon base & 5' anticodon base",
+        "1st codon base & 3' anticodon base",
+        "2nd codon base & 2nd anticodon base",
+        "3rd codon base & 3' anticodon base"
       ],
       "oh": [
-        "सामाजिक तंत्र में नवाचार का समय के साथ फैलाव",
-        "M1 में उत्परिवर्तन विषमयुग्मजी काइमेरिक होते हैं",
-        "mRNA कोडॉन का तीसरा क्षार (5' एंटीकोडॉन)",
-        "ट्रांज़िशन"
+        "कोडॉन का 3रा व एंटीकोडॉन का 5' क्षार",
+        "कोडॉन का 1ला व एंटीकोडॉन का 3' क्षार",
+        "कोडॉन का 2रा व एंटीकोडॉन का 2रा क्षार",
+        "कोडॉन का 3रा व एंटीकोडॉन का 3' क्षार"
       ],
-      "a": 2,
-      "ee": "Verified concept: 3rd base of mRNA codon (5' anticodon) — Flexible base pairing (wobble, e.g., inosine pairing with U, C, or A) at the 3rd codon position (5' end of tRNA anticodon) allows a single tRNA to recognize multiple synonymous codons.",
-      "eh": "सत्यापित तथ्य: mRNA कोडॉन का तीसरा क्षार (5' एंटीकोडॉन) — mRNA कोडॉन के तीसरे क्षार (और tRNA एंटीकोडॉन के 5' सिरे) पर लचीले क्षार-युग्मन से एक ही tRNA कई समानार्थी कोडॉन पढ़ सकता है।"
+      "a": 0,
+      "ee": "Wobble pairing (e.g., inosine with U, C, or A) occurs at the 3rd base of the mRNA codon and the 5' base of the tRNA anticodon, allowing one tRNA to read synonymous codons.",
+      "eh": "वॉबल युग्मन mRNA कोडॉन के तीसरे क्षार और tRNA एंटीकोडॉन के 5' क्षार के बीच होता है, जिससे एक ही tRNA कई समानार्थी कोडॉन को पहचान सकता है।"
     },
     {
       "s": "A",
@@ -220,23 +220,23 @@
     {
       "s": "A",
       "source_type": "Combined_N31_N32",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Quartz (sand) has much higher thermal conductivity than clay minerals or organic matter (peat), and larger particle contacts reduce air gaps: Sand > Loam >\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"क्वार्ट्ज़ (रेत) की तापीय चालकता मृत्तिका और कार्बनिक पीट से अधिक होती है, अतः घटता क्रम: बलुई > दोमट > मृत्तिका > पीट है।\"?",
+      "qe": "Which sequence correctly represents the decreasing order of thermal conductivity among dry soil types?",
+      "qh": "निम्नलिखित में से कौन-सा क्रम शुष्क मृदा प्रकारों में ऊष्मीय चालकता (thermal conductivity) का सही घटता क्रम है?",
       "oe": [
-        "Malpighian tubules",
-        "Small farmer",
+        "Peat > Clay > Loam > Sand",
         "Sand > Loam > Clay > Peat",
-        "Strip cropping"
+        "Clay > Sand > Loam > Peat",
+        "Loam > Sand > Peat > Clay"
       ],
       "oh": [
-        "माल्पीघी नलिकाएँ",
-        "लघु किसान",
-        "बलुई > दोमट > मृत्तिका > पीट",
-        "पट्टीदार फसल प्रणाली"
+        "पीट > चिकनी > दोमट > बलुई",
+        "बलुई > दोमट > चिकनी > पीट",
+        "चिकनी > बलुई > दोमट > पीट",
+        "दोमट > बलुई > पीट > चिकनी"
       ],
-      "a": 2,
-      "ee": "Verified concept: Sand > Loam > Clay > Peat — Quartz (sand) has much higher thermal conductivity than clay minerals or organic matter (peat), and larger particle contacts reduce air gaps: Sand > Loam > Clay > Peat.",
-      "eh": "सत्यापित तथ्य: बलुई > दोमट > मृत्तिका > पीट — क्वार्ट्ज़ (रेत) की तापीय चालकता मृत्तिका और कार्बनिक पीट से अधिक होती है, अतः घटता क्रम: बलुई > दोमट > मृत्तिका > पीट है।"
+      "a": 1,
+      "ee": "Quartz in sand has higher thermal conductivity and better particle contact than clay or organic matter, giving the decreasing order Sand > Loam > Clay > Peat.",
+      "eh": "बलुई मिट्टी में क्वार्ट्ज की उच्च ऊष्मीय चालकता और कणों के बेहतर संपर्क के कारण घटता क्रम बलुई (Sand) > दोमट (Loam) > चिकनी (Clay) > पीट (Peat) होता है।"
     },
     {
       "s": "A",
@@ -325,23 +325,23 @@
     {
       "s": "A",
       "source_type": "Combined_N31_N32",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"TSP (46–48% water-soluble P2O5) = Rock phosphate + H3PO4 (zero sulphur); SSP (16% P2O5 + 12% S) = Rock phosphate + H2SO4.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"रॉक फॉस्फेट + फॉस्फोरिक अम्ल से ट्रिपल सुपर फॉस्फेट (46–48% P2O5, सल्फर-रहित) बनता है।\"?",
+      "qe": "Which phosphatic fertilizer is manufactured by treating rock phosphate with phosphoric acid (H3PO4) and contains 46–48% water-soluble P2O5 with virtually zero sulphur?",
+      "qh": "कौन-सा फॉस्फेटिक उर्वरक रॉक फॉस्फेट पर फॉस्फोरिक अम्ल (H3PO4) की अभिक्रिया से बनता है और इसमें लगभग शून्य सल्फर व 46–48% जल-घुलनशील P2O5 होता है?",
       "oe": [
-        "Consumptive use",
+        "Single Super Phosphate",
+        "Basic Slag",
         "Triple Super Phosphate",
-        "Thai sacbrood virus",
-        "3 NADH, 1 FADH2, 1 GTP"
+        "Diammonium Phosphate"
       ],
       "oh": [
-        "उपभोग्य जल उपयोग",
-        "ट्रिपल सुपर फॉस्फेट",
-        "थाई सैकब्रूड वायरस",
-        "3 NADH, 1 FADH2, 1 GTP"
+        "सिंगल सुपर फॉस्फेट (SSP)",
+        "बेसिक स्लैग",
+        "ट्रिपल सुपर फॉस्फेट (TSP)",
+        "डायअमोनियम फॉस्फेट (DAP)"
       ],
-      "a": 1,
-      "ee": "Verified concept: Triple Super Phosphate — TSP (46–48% water-soluble P2O5) = Rock phosphate + H3PO4 (zero sulphur); SSP (16% P2O5 + 12% S) = Rock phosphate + H2SO4.",
-      "eh": "सत्यापित तथ्य: ट्रिपल सुपर फॉस्फेट — रॉक फॉस्फेट + फॉस्फोरिक अम्ल से ट्रिपल सुपर फॉस्फेट (46–48% P2O5, सल्फर-रहित) बनता है।"
+      "a": 2,
+      "ee": "Triple Super Phosphate (TSP, 46–48% P2O5, ~0% S) is made from rock phosphate + H3PO4, whereas SSP (16% P2O5, 12% S) is made using H2SO4.",
+      "eh": "ट्रिपल सुपर फॉस्फेट (TSP) रॉक फॉस्फेट और H3PO4 से बनता है (46–48% P2O5, शून्य सल्फर), जबकि SSP रॉक फॉस्फेट व H2SO4 से बनता है।"
     },
     {
       "s": "A",
@@ -430,65 +430,65 @@
     {
       "s": "A",
       "source_type": "Combined_N31_N32",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Agronomic Efficiency (AE) = (Yield_fertilized − Yield_control) / Nutrient_applied (kg grain per kg nutrient). PFP = Yield_fertilized / Nutrient_applied.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सस्य-वैज्ञानिक दक्षता (AE) = (उर्वरकयुक्त उपज − नियंत्रित उपज) / प्रयुक्त पोषक तत्व की मात्रा (किग्रा दाना प्रति किग्रा पोषक तत्व)।\"?",
+      "qe": "Which nutrient-use efficiency index is calculated as (Yield_fertilized − Yield_control) / Nutrient_applied?",
+      "qh": "सूत्र (उर्वरकयुक्त उपज − नियंत्रित उपज) / प्रयुक्त पोषक तत्व मात्रा द्वारा कौन-सा पोषक तत्व उपयोग दक्षता सूचकांक ज्ञात किया जाता है?",
       "oe": [
-        "Agronomic Efficiency",
-        "Euchromatin",
-        "Cross-pollination (allogamy)",
-        "90% Streptomycin + 10% Tetracycline"
+        "Partial Factor Productivity",
+        "Physiological Efficiency",
+        "Apparent Recovery Efficiency",
+        "Agronomic Efficiency"
       ],
       "oh": [
-        "सस्य-वैज्ञानिक दक्षता",
-        "यूक्रोमैटिन",
-        "पर-परागण (Allogamy)",
-        "90% स्ट्रेप्टोमाइसिन + 10% टेट्रासाइक्लिन"
+        "आंशिक कारक उत्पादकता (PFP)",
+        "दैहिक दक्षता (PE)",
+        "प्रत्यक्ष पुनर्प्राप्ति दक्षता",
+        "शस्य वैज्ञानिक दक्षता (AE)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Agronomic Efficiency — Agronomic Efficiency (AE) = (Yield_fertilized − Yield_control) / Nutrient_applied (kg grain per kg nutrient). PFP = Yield_fertilized / Nutrient_applied.",
-      "eh": "सत्यापित तथ्य: सस्य-वैज्ञानिक दक्षता — सस्य-वैज्ञानिक दक्षता (AE) = (उर्वरकयुक्त उपज − नियंत्रित उपज) / प्रयुक्त पोषक तत्व की मात्रा (किग्रा दाना प्रति किग्रा पोषक तत्व)।"
+      "a": 3,
+      "ee": "Agronomic Efficiency (AE) = (Yield_fertilized − Yield_control) / Nutrient_applied (kg grain per kg nutrient), whereas PFP = Yield_fertilized / Nutrient_applied.",
+      "eh": "शस्य वैज्ञानिक दक्षता (AE) = (उर्वरकयुक्त उपज − नियंत्रित उपज) / प्रयुक्त पोषक तत्व (किग्रा अनाज/किग्रा पोषक तत्व) होती है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N01_N02",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sawtooth polyhouses feature vertical roof openings along each span ridge, allowing rising hot air to escape rapidly by natural buoyancy (stack effect).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सॉटूथ पॉलीहाउस की छत पर प्रत्येक स्पैन में ऊर्ध्वाधर रिज वेंट होते हैं, जिनसे गर्म हवा प्राकृतिक रूप से ऊपर से तेजी से बाहर निकलती है।\"?",
+      "qe": "What structural feature enables a sawtooth polyhouse to exhaust hot air rapidly through natural buoyancy (stack effect)?",
+      "qh": "सॉटूथ पॉलीहाउस में कौन-सी संरचनात्मक विशेषता प्राकृतिक उछाल (स्टैक इफेक्ट) द्वारा गर्म हवा को तेजी से बाहर निकालने में सहायक है?",
       "oe": [
-        "Soil fungi (Basidiomycetes)",
-        "Ab / aB",
+        "Roll-up plastic side curtains only",
         "Vertical continuous ridge vents along roof spans",
-        "Reciprocal translocation"
+        "Closed double-door airlock entrance",
+        "Horizontal shading net beneath the gutter"
       ],
       "oh": [
-        "मृदा कवक (बेसीडियोमाइसीट्स)",
-        "Ab / aB",
+        "केवल ऊपर-नीचे होने वाले साइड पर्दे",
         "छत स्पैन के साथ ऊर्ध्वाधर सतत रिज वेंट",
-        "पारस्परिक स्थानांतरण"
+        "बंद डबल-डोर एयरलॉक प्रवेश द्वार",
+        "गटर के नीचे क्षैतिज छाया जाली"
       ],
-      "a": 2,
-      "ee": "Verified concept: Vertical continuous ridge vents along roof spans — Sawtooth polyhouses feature vertical roof openings along each span ridge, allowing rising hot air to escape rapidly by natural buoyancy (stack effect).",
-      "eh": "सत्यापित तथ्य: छत स्पैन के साथ ऊर्ध्वाधर सतत रिज वेंट — सॉटूथ पॉलीहाउस की छत पर प्रत्येक स्पैन में ऊर्ध्वाधर रिज वेंट होते हैं, जिनसे गर्म हवा प्राकृतिक रूप से ऊपर से तेजी से बाहर निकलती है।"
+      "a": 1,
+      "ee": "Sawtooth polyhouses feature vertical continuous ridge vents along each roof span, allowing rising hot air to escape rapidly by natural buoyancy (stack effect).",
+      "eh": "सॉटूथ पॉलीहाउस की छत पर प्रत्येक स्पैन में ऊर्ध्वाधर सतत रिज वेंट होते हैं, जिनसे गर्म हवा प्राकृतिक रूप से ऊपर से तेजी से बाहर निकलती है।"
     },
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Spinosad (spinosyns A & D) is derived from Saccharopolyspora spinosa (allosteric nAChR activator), whereas abamectin/emamectin come from Streptomyces averm\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्पाइनोसैड सैकरोपॉलीस्पोरा स्पाइनोसा से और एबामेक्टिन/इमामेक्टिन बेंजोएट स्ट्रेप्टोमाइसीज एवरमिटिलिस से प्राप्त होता है।\"?",
+      "qe": "The bio-insecticide spinosad (spinosyns A and D) is obtained through fermentation of which soil actinomycete?",
+      "qh": "जैव-कीटनाशक स्पिनोसैड (स्पिनोसिन A और D) किस मृदा एक्टिनोमाइसीट के किण्वन से प्राप्त किया जाता है?",
       "oe": [
-        "Paira or Utera relay cropping",
-        "Aphelenchoides besseyi",
         "Saccharopolyspora spinosa",
-        "Unsuitable for irrigation"
+        "Streptomyces avermitilis",
+        "Bacillus thuringiensis",
+        "Beauveria bassiana"
       ],
       "oh": [
-        "पैरा या उतेरा रिले फसल प्रणाली",
-        "एफेलेंकोइड्स बेसेई",
-        "सैकरोपॉलीस्पोरा स्पाइनोसा",
-        "सिंचाई हेतु अनुपयुक्त"
+        "सैकरोपोलीस्पोरा स्पिनोसा",
+        "स्ट्रेप्टोमाइसीज एवरमिटिलिस",
+        "बैसिलस थुरिंजिएंसिस",
+        "ब्यूवेरिया बेसियाना"
       ],
-      "a": 2,
-      "ee": "Verified concept: Saccharopolyspora spinosa — Spinosad (spinosyns A & D) is derived from Saccharopolyspora spinosa (allosteric nAChR activator), whereas abamectin/emamectin come from Streptomyces avermitilis.",
-      "eh": "सत्यापित तथ्य: सैकरोपॉलीस्पोरा स्पाइनोसा — स्पाइनोसैड सैकरोपॉलीस्पोरा स्पाइनोसा से और एबामेक्टिन/इमामेक्टिन बेंजोएट स्ट्रेप्टोमाइसीज एवरमिटिलिस से प्राप्त होता है।"
+      "a": 0,
+      "ee": "Spinosad is derived from Saccharopolyspora spinosa (acting as an allosteric nAChR activator), whereas abamectin and emamectin come from Streptomyces avermitilis.",
+      "eh": "स्पिनोसैड सैकरोपोलीस्पोरा स्पिनोसा से प्राप्त होता है, जबकि एबामेक्टिन और इमामेक्टिन स्ट्रेप्टोमाइसीज एवरमिटिलिस से बनाए जाते हैं।"
     },
     {
       "s": "A",

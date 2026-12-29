@@ -10,23 +10,23 @@
     {
       "s": "A",
       "source_type": "Combined_N09_N10",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"A 4-stroke engine completes Suction, Compression, Power, and Exhaust in 2 crankshaft revolutions (720°), whereas a 2-stroke engine fires once per revolutio\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"चार-स्ट्रोक इंजन में चार स्ट्रोक (चूषण, संपीड़न, शक्ति, निकास) क्रैंकशाफ्ट के 2 चक्करों (720°) में पूरे होते हैं।\"?",
+      "qe": "How many crankshaft revolutions are required to complete one full working cycle (suction, compression, power, and exhaust) in a 4-stroke engine?",
+      "qh": "4-स्ट्रोक इंजन में एक पूर्ण कार्य चक्र (सक्शन, कम्प्रेशन, पावर और एग्जॉस्ट) पूरा करने के लिए क्रैंकशाफ्ट को कितने चक्कर लगाने पड़ते हैं?",
       "oe": [
-        "To prevent sun yellowing",
-        "Leaf greenness and chlorophyll density",
-        "Two revolutions",
-        "NPW > 0, BCR > 1, IRR > r"
+        "One revolution (360°)",
+        "Two revolutions (720°)",
+        "Three revolutions (1080°)",
+        "Four revolutions (1440°)"
       ],
       "oh": [
-        "धूप से पीलापन रोकने हेतु",
-        "पत्ती की हरियाली और क्लोरोफिल घनत्व",
-        "दो चक्कर",
-        "NPW > 0, BCR > 1, IRR > r"
+        "एक चक्कर (360°)",
+        "दो चक्कर (720°)",
+        "तीन चक्कर (1080°)",
+        "चार चक्कर (1440°)"
       ],
-      "a": 2,
-      "ee": "Verified concept: Two revolutions — A 4-stroke engine completes Suction, Compression, Power, and Exhaust in 2 crankshaft revolutions (720°), whereas a 2-stroke engine fires once per revolution (360°).",
-      "eh": "सत्यापित तथ्य: दो चक्कर — चार-स्ट्रोक इंजन में चार स्ट्रोक (चूषण, संपीड़न, शक्ति, निकास) क्रैंकशाफ्ट के 2 चक्करों (720°) में पूरे होते हैं।"
+      "a": 1,
+      "ee": "A 4-stroke engine completes its four strokes in two crankshaft revolutions (720°), whereas a 2-stroke engine fires once per revolution (360°).",
+      "eh": "4-स्ट्रोक इंजन क्रैंकशाफ्ट के दो चक्करों (720°) में एक कार्य चक्र पूरा करता है, जबकि 2-स्ट्रोक इंजन एक चक्कर (360°) में एक बार फायर करता है।"
     },
     {
       "s": "A",
@@ -115,23 +115,23 @@
     {
       "s": "A",
       "source_type": "Combined_N09_N10",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Per CO2 fixed in C3 cycle, 3 ATP and 2 NADPH are consumed; thus 6 CO2 -> 1 glucose requires 18 ATP and 12 NADPH (C4 requires 30 ATP + 12 NADPH).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"C3 चक्र में प्रति CO2 हेतु 3 ATP व 2 NADPH लगते हैं; अतः 1 ग्लूकोज (6 CO2) के लिए 18 ATP और 12 NADPH आवश्यक होते हैं (C4 में 30 ATP)।\"?",
+      "qe": "How many ATP and NADPH molecules are consumed to synthesize one molecule of glucose via the C3 (Calvin) cycle?",
+      "qh": "C3 (कैल्विन) चक्र के माध्यम से ग्लूकोज का एक अणु संश्लेषित करने में कितने ATP और NADPH अणुओं का उपयोग होता है?",
       "oe": [
-        "Chlorophyll a (P680 and P700)",
+        "12 ATP and 12 NADPH",
+        "30 ATP and 12 NADPH",
         "18 ATP and 12 NADPH",
-        "Sodium nitrate",
-        "Weather extremes and rainfall"
+        "18 ATP and 6 NADPH"
       ],
       "oh": [
-        "क्लोरोफिल a (P680 और P700)",
+        "12 ATP और 12 NADPH",
+        "30 ATP और 12 NADPH",
         "18 ATP और 12 NADPH",
-        "सोडियम नाइट्रेट",
-        "मौसम की चरम सीमाएँ व वर्षा"
+        "18 ATP और 6 NADPH"
       ],
-      "a": 1,
-      "ee": "Verified concept: 18 ATP and 12 NADPH — Per CO2 fixed in C3 cycle, 3 ATP and 2 NADPH are consumed; thus 6 CO2 -> 1 glucose requires 18 ATP and 12 NADPH (C4 requires 30 ATP + 12 NADPH).",
-      "eh": "सत्यापित तथ्य: 18 ATP और 12 NADPH — C3 चक्र में प्रति CO2 हेतु 3 ATP व 2 NADPH लगते हैं; अतः 1 ग्लूकोज (6 CO2) के लिए 18 ATP और 12 NADPH आवश्यक होते हैं (C4 में 30 ATP)।"
+      "a": 2,
+      "ee": "Each CO₂ fixed in the C3 cycle uses 3 ATP and 2 NADPH, so 6 CO₂ yielding 1 glucose require 18 ATP and 12 NADPH (C4 plants require 30 ATP and 12 NADPH).",
+      "eh": "C3 चक्र में प्रति CO₂ स्थिरीकरण पर 3 ATP व 2 NADPH लगते हैं; अतः 1 ग्लूकोज (6 CO₂) के लिए 18 ATP और 12 NADPH आवश्यक होते हैं।"
     },
     {
       "s": "A",
@@ -220,23 +220,23 @@
     {
       "s": "A",
       "source_type": "Combined_N09_N10",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"CRIDA classifies tillage depth as Shallow (5–6 cm), Medium (15–20 cm), and Deep (25–30 cm); depths beyond 35–45 cm correspond to sub-soiling.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"CRIDA वर्गीकरण: उथली (5–6 सेमी), मध्यम (15–20 सेमी) और गहरी जुताई (25–30 सेमी); 35–45 सेमी से अधिक गहराई सब-सॉइलिंग कहलाती है।\"?",
+      "qe": "According to CRIDA's classification of tillage depth, which range corresponds to 'deep tillage'?",
+      "qh": "CRIDA के जुताई गहराई वर्गीकरण के अनुसार, कौन-सी सीमा 'गहरी जुताई' (deep tillage) से संबंधित है?",
       "oe": [
-        "To prevent sun yellowing",
-        "Pyranometer",
-        "7-methylguanosine cap",
+        "5–6 cm",
+        "10–12 cm",
+        "15–20 cm",
         "25–30 cm"
       ],
       "oh": [
-        "धूप से पीलापन रोकने हेतु",
-        "पाइरैनोमीटर",
-        "7-मेथिलगुआनोसिन कैप",
+        "5–6 सेमी",
+        "10–12 सेमी",
+        "15–20 सेमी",
         "25–30 सेमी"
       ],
       "a": 3,
-      "ee": "Verified concept: 25–30 cm — CRIDA classifies tillage depth as Shallow (5–6 cm), Medium (15–20 cm), and Deep (25–30 cm); depths beyond 35–45 cm correspond to sub-soiling.",
-      "eh": "सत्यापित तथ्य: 25–30 सेमी — CRIDA वर्गीकरण: उथली (5–6 सेमी), मध्यम (15–20 सेमी) और गहरी जुताई (25–30 सेमी); 35–45 सेमी से अधिक गहराई सब-सॉइलिंग कहलाती है।"
+      "ee": "CRIDA classifies tillage depth as shallow (5–6 cm), medium (15–20 cm), and deep (25–30 cm); operations deeper than 35–45 cm represent sub-soiling.",
+      "eh": "CRIDA के अनुसार उथली जुताई 5–6 सेमी, मध्यम 15–20 सेमी और गहरी जुताई 25–30 सेमी होती है; 35–45 सेमी से अधिक गहराई सब-सॉयलिंग कहलाती है।"
     },
     {
       "s": "A",
@@ -325,23 +325,23 @@
     {
       "s": "A",
       "source_type": "Combined_N09_N10",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Antheraea assamensis produces Muga silk (endemic to Assam); A. mylitta produces tropical Tasar; Samia ricini produces Eri silk (castor); Bombyx mori produc\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एंथेरिया असामेंसिस असम की मूगा रेशम, ए. माइलिटा टसर, सामिया रिसिनी एरी और बॉम्बिक्स मोरी शहतूत रेशम उत्पन्न करती है।\"?",
+      "qe": "Which silkworm species produces the golden-yellow Muga silk endemic to Assam?",
+      "qh": "कौन-सी रेशमकीट प्रजाति असम की स्थानीय सुनहरे-पीले रंग की मूगा रेशम का उत्पादन करती है?",
       "oe": [
         "Antheraea assamensis",
-        "Vertisols",
-        "35,000–40,000 setts",
-        "Midgut and hindgut"
+        "Antheraea mylitta",
+        "Samia ricini",
+        "Bombyx mori"
       ],
       "oh": [
-        "एंथेरिया असामेंसिस",
-        "वर्टिसॉल्स (Vertisols)",
-        "35,000–40,000 टुकड़े",
-        "मध्यांत्र व पश्चांत्र"
+        "एन्थीरिया असामेंसिस",
+        "एन्थीरिया माइलिटा",
+        "सामिया रिसिनी",
+        "बॉम्बिक्स मोराई"
       ],
       "a": 0,
-      "ee": "Verified concept: Antheraea assamensis — Antheraea assamensis produces Muga silk (endemic to Assam); A. mylitta produces tropical Tasar; Samia ricini produces Eri silk (castor); Bombyx mori produces Mulberry silk.",
-      "eh": "सत्यापित तथ्य: एंथेरिया असामेंसिस — एंथेरिया असामेंसिस असम की मूगा रेशम, ए. माइलिटा टसर, सामिया रिसिनी एरी और बॉम्बिक्स मोरी शहतूत रेशम उत्पन्न करती है।"
+      "ee": "Antheraea assamensis produces Muga silk in Assam. A. mylitta yields tropical tasar, Samia ricini yields eri silk, and Bombyx mori yields mulberry silk.",
+      "eh": "एन्थीरिया असामेंसिस असम में मूगा रेशम पैदा करता है; A. mylitta से टसर, Samia ricini से एरी और Bombyx mori से शहतूती रेशम मिलता है।"
     },
     {
       "s": "A",
@@ -430,44 +430,44 @@
     {
       "s": "A",
       "source_type": "Combined_N09_N10",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Loose smut of wheat (Ustilago segetum var. tritici) infects flowers and overwinters inside the embryo; managed by carboxin/tebuconazole seed dressing or Lu\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"गेहूँ का अनावृत कंडुआ (Ustilago tritici) भ्रूण के भीतर सुप्त रहता है; इसका नियंत्रण कार्बोक्सिन या सौर ऊष्मा उपचार से किया जाता है।\"?",
+      "qe": "Which wheat disease is internally seed-borne via embryo infection and controlled by Luthra & Sattar's solar heat treatment?",
+      "qh": "गेहूँ का कौन-सा रोग भ्रूण संक्रमण द्वारा आंतरिक बीज-जनित होता है और लूथरा एवं सत्तार के सौर ताप उपचार से नियंत्रित किया जाता है?",
       "oe": [
-        "Cue-lure",
-        "7-methylguanosine cap",
-        "0.002 to 0.02 mm",
-        "Loose smut of wheat"
+        "Karnal bunt of wheat",
+        "Loose smut of wheat",
+        "Black stem rust of wheat",
+        "Powdery mildew of wheat"
       ],
       "oh": [
-        "क्यू-ल्योर",
-        "7-मेथिलगुआनोसिन कैप",
-        "0.002 से 0.02 मिमी",
-        "गेहूँ का अनावृत कंडुआ"
+        "गेहूँ का करनाल बंट",
+        "गेहूँ का अनावृत कंडवा",
+        "गेहूँ का काला तना रतुआ",
+        "गेहूँ का चूर्णिल आसिता"
       ],
-      "a": 3,
-      "ee": "Verified concept: Loose smut of wheat — Loose smut of wheat (Ustilago segetum var. tritici) infects flowers and overwinters inside the embryo; managed by carboxin/tebuconazole seed dressing or Luthra & Sattar solar heat treatment.",
-      "eh": "सत्यापित तथ्य: गेहूँ का अनावृत कंडुआ — गेहूँ का अनावृत कंडुआ (Ustilago tritici) भ्रूण के भीतर सुप्त रहता है; इसका नियंत्रण कार्बोक्सिन या सौर ऊष्मा उपचार से किया जाता है।"
+      "a": 1,
+      "ee": "Loose smut of wheat (Ustilago segetum var. tritici) overwinters as mycelium inside the embryo and is managed by solar heat treatment or carboxin seed dressing.",
+      "eh": "गेहूँ का अनावृत कंडवा (Ustilago segetum var. tritici) भ्रूण के भीतर कवकजाल के रूप में रहता है और सौर ताप उपचार या कार्बॉक्सिन बीजोपचार से नियंत्रित होता है।"
     },
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Cooperative Collective Farming: collective ownership + collective operation; Cooperative Joint Farming: individual ownership + collective operation; Cooper\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सहकारी सामूहिक खेती: सामूहिक स्वामित्व + संयुक्त संचालन; सहकारी संयुक्त खेती: व्यक्तिगत स्वामित्व + संयुक्त संचालन; सहकारी काश्तकारी: सामूहिक स्वामित्व + व\"?",
+      "qe": "What are the land-ownership and operational features of cooperative collective farming?",
+      "qh": "सहकारी सामूहिक खेती (Cooperative Collective Farming) में भूमि स्वामित्व और संचालन की क्या विशेषता होती है?",
       "oe": [
-        "Barley and sugar beet",
-        "Fulvic acid fraction",
-        "Lyases (Class 4)",
-        "Collective ownership, joint operation"
+        "Individual ownership, individual operation",
+        "Individual ownership, joint operation",
+        "Collective ownership, joint operation",
+        "Collective ownership, individual operation"
       ],
       "oh": [
-        "जौ और चुकंदर",
-        "फल्विक अम्ल अंश",
-        "लाएज़ेज़ (वर्ग 4)",
-        "सामूहिक स्वामित्व, संयुक्त संचालन"
+        "व्यक्तिगत स्वामित्व, व्यक्तिगत संचालन",
+        "व्यक्तिगत स्वामित्व, संयुक्त संचालन",
+        "सामूहिक स्वामित्व, संयुक्त संचालन",
+        "सामूहिक स्वामित्व, व्यक्तिगत संचालन"
       ],
-      "a": 3,
-      "ee": "Verified concept: Collective ownership, joint operation — Cooperative Collective Farming: collective ownership + collective operation; Cooperative Joint Farming: individual ownership + collective operation; Cooperative Tenant Farming: collective ownership + individual operation.",
-      "eh": "सत्यापित तथ्य: सामूहिक स्वामित्व, संयुक्त संचालन — सहकारी सामूहिक खेती: सामूहिक स्वामित्व + संयुक्त संचालन; सहकारी संयुक्त खेती: व्यक्तिगत स्वामित्व + संयुक्त संचालन; सहकारी काश्तकारी: सामूहिक स्वामित्व + व्यक्तिगत संचालन।"
+      "a": 2,
+      "ee": "Cooperative collective farming combines collective ownership with joint operation. Cooperative joint farming has individual ownership, while tenant farming has individual operation.",
+      "eh": "सहकारी सामूहिक खेती में स्वामित्व व संचालन दोनों सामूहिक/संयुक्त होते हैं; संयुक्त खेती में स्वामित्व व्यक्तिगत और काश्तकारी खेती में संचालन व्यक्तिगत होता है।"
     },
     {
       "s": "A",

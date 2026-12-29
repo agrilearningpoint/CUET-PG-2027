@@ -10,44 +10,44 @@
     {
       "s": "A",
       "source_type": "Combined_N39_N40",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Victorin (HV-toxin) is a classic host-specific toxin affecting only oat cultivars with the Vb/Pc-2 gene; T-toxin (Bipolaris maydis) affected T-cytoplasm ma\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"विक्टोरिन एक पोषी-विशिष्ट विष है जो केवल Vb/Pc-2 जीन वाली जई को प्रभावित करता है; टी-टॉक्सिन ने टी-साइटोप्लाज्म मक्का को प्रभावित किया था।\"?",
+      "qe": "Which classic host-specific fungal toxin specifically damages only oat cultivars carrying the Vb/Pc-2 gene?",
+      "qh": "कौन-सा विशिष्ट परपोषी-विशिष्ट कवक विष (host-specific toxin) केवल Vb/Pc-2 जीन युक्त जई की किस्मों को ही क्षति पहुँचाता है?",
       "oe": [
-        "Lab to Land Programme",
+        "T-toxin",
+        "HC-toxin",
         "Victorin",
-        "Browning disorder",
-        "Reciprocal translocation heterozygote"
+        "AAL-toxin"
       ],
       "oh": [
-        "लैब टू लैंड कार्यक्रम",
-        "विक्टोरिन",
-        "ब्राउनिंग विकार",
-        "पारस्परिक स्थानांतरण विषमयुग्मजी"
+        "टी-टॉक्सिन (T-toxin)",
+        "एचसी-टॉक्सिन (HC-toxin)",
+        "विक्टोरिन (Victorin)",
+        "एएएल-टॉक्सिन (AAL-toxin)"
       ],
-      "a": 1,
-      "ee": "Verified concept: Victorin — Victorin (HV-toxin) is a classic host-specific toxin affecting only oat cultivars with the Vb/Pc-2 gene; T-toxin (Bipolaris maydis) affected T-cytoplasm maize.",
-      "eh": "सत्यापित तथ्य: विक्टोरिन — विक्टोरिन एक पोषी-विशिष्ट विष है जो केवल Vb/Pc-2 जीन वाली जई को प्रभावित करता है; टी-टॉक्सिन ने टी-साइटोप्लाज्म मक्का को प्रभावित किया था।"
+      "a": 2,
+      "ee": "Victorin (HV-toxin) is a classic host-specific toxin affecting only oat cultivars with the Vb/Pc-2 gene, whereas T-toxin targeted T-cytoplasm maize.",
+      "eh": "विक्टोरिन (HV-टॉक्सिन) केवल Vb/Pc-2 जीन वाली जई किस्मों को प्रभावित करता है, जबकि T-टॉक्सिन टी-साइटोप्लाज्म मक्का को प्रभावित करता था।"
     },
     {
       "s": "A",
       "source_type": "Combined_N01_N02",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Conveyance efficiency Ec = (Wf / Wd) × 100 evaluates canal/channel seepage losses, whereas Application efficiency Ea = (Ws / Wf) × 100 evaluates rootzone s\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"संवहन दक्षता (Ec) नहर/नाली के रिसाव को दर्शाती है (खेत पहुँचा जल / छोड़ा जल), जबकि अनुप्रयोग दक्षता (Ea) जड़ क्षेत्र में संचित जल मापती है।\"?",
+      "qe": "In irrigation engineering, water conveyance efficiency (Ec) is defined as the ratio (expressed in %) of which two quantities?",
+      "qh": "सिंचाई अभियांत्रिकी में जल संवहन दक्षता (Ec) को किन दो राशियों के अनुपात (प्रतिशत में) के रूप में परिभाषित किया जाता है?",
       "oe": [
-        "Naiad",
-        "Tuberose (Polianthes tuberosa)",
-        "Water delivered to field / Water diverted",
-        "Seals internal grain fissures"
+        "Water stored in root zone / Water delivered to field",
+        "Water consumed by crop / Water diverted from source",
+        "Water lost by deep percolation / Water stored in root zone",
+        "Water delivered to field / Water diverted from source"
       ],
       "oh": [
-        "नैयैड",
-        "रजनीगंधा (Polianthes tuberosa)",
-        "खेत पहुँचा जल / स्रोत से छोड़ा जल",
-        "दाने की आंतरिक दरारें बंद करके"
+        "जड़ क्षेत्र में संचित जल / खेत पहुँचा जल",
+        "फसल द्वारा उपभुक्त जल / स्रोत से छोड़ा जल",
+        "गहरे रिसाव से नष्ट जल / जड़ क्षेत्र में संचित जल",
+        "खेत पहुँचा जल / स्रोत से छोड़ा जल"
       ],
-      "a": 2,
-      "ee": "Verified concept: Water delivered to field / Water diverted — Conveyance efficiency Ec = (Wf / Wd) × 100 evaluates canal/channel seepage losses, whereas Application efficiency Ea = (Ws / Wf) × 100 evaluates rootzone storage.",
-      "eh": "सत्यापित तथ्य: खेत पहुँचा जल / स्रोत से छोड़ा जल — संवहन दक्षता (Ec) नहर/नाली के रिसाव को दर्शाती है (खेत पहुँचा जल / छोड़ा जल), जबकि अनुप्रयोग दक्षता (Ea) जड़ क्षेत्र में संचित जल मापती है।"
+      "a": 3,
+      "ee": "Conveyance efficiency Ec = (Wf / Wd) × 100 measures channel seepage losses by comparing water delivered to the field (Wf) with water diverted from the source (Wd).",
+      "eh": "संवहन दक्षता Ec = (Wf / Wd) × 100 नहर/नाली के रिसाव को मापती है, जहाँ Wf खेत पहुँचा जल और Wd स्रोत से छोड़ा गया जल है।"
     },
     {
       "s": "A",
@@ -115,23 +115,23 @@
     {
       "s": "A",
       "source_type": "Combined_N39_N40",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Under optimal light and temperature, ambient CO2 (~400 ppm) is the main limiting factor for C3 crops; CO2 enrichment in greenhouses boosts yield substantia\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"आदर्श प्रकाश व तापमान में C3 फसलों के लिए वायुमंडलीय CO2 सांद्रता प्रमुख सीमाकारी कारक होती है।\"?",
+      "qe": "Under optimal light and temperature in a greenhouse, which environmental factor usually becomes the primary limiting factor for C3 crop photosynthesis?",
+      "qh": "ग्रीनहाउस में अनुकूल प्रकाश और तापमान होने पर कौन-सा पर्यावरणीय कारक प्रायः C3 फसलों के प्रकाश-संश्लेषण हेतु मुख्य सीमाकारी कारक बन जाता है?",
       "oe": [
-        "Rainfall intensity (mm/h)",
-        "Lab to Land Programme",
-        "Ambient CO2 concentration",
-        "Isomorphous substitution in lattice"
+        "Atmospheric O2 level",
+        "Relative humidity above 60%",
+        "Infrared radiation flux",
+        "Ambient CO2 concentration"
       ],
       "oh": [
-        "वर्षा तीव्रता (मिमी/घंटा)",
-        "लैब टू लैंड कार्यक्रम",
-        "वायुमंडलीय CO2 सांद्रता",
-        "जालक में समाकृतिक प्रतिस्थापन से"
+        "वायुमंडलीय O2 स्तर",
+        "60% से अधिक सापेक्ष आर्द्रता",
+        "अवरक्त विकिरण प्रवाह",
+        "वायुमंडलीय CO2 सांद्रता"
       ],
-      "a": 2,
-      "ee": "Verified concept: Ambient CO2 concentration — Under optimal light and temperature, ambient CO2 (~400 ppm) is the main limiting factor for C3 crops; CO2 enrichment in greenhouses boosts yield substantially.",
-      "eh": "सत्यापित तथ्य: वायुमंडलीय CO2 सांद्रता — आदर्श प्रकाश व तापमान में C3 फसलों के लिए वायुमंडलीय CO2 सांद्रता प्रमुख सीमाकारी कारक होती है।"
+      "a": 3,
+      "ee": "Under optimal light and temperature, ambient CO2 (~400 ppm) limits C3 photosynthesis; greenhouse CO2 enrichment therefore boosts net assimilation and yield.",
+      "eh": "अनुकूल प्रकाश व तापमान पर वायुमंडलीय CO2 (~400 ppm) C3 प्रकाश-संश्लेषण का मुख्य सीमाकारी कारक होती है, इसलिए CO2 संवर्धन से उपज बढ़ती है।"
     },
     {
       "s": "A",
@@ -220,23 +220,23 @@
     {
       "s": "A",
       "source_type": "Combined_N39_N40",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"A 4-stroke engine completes suction, compression, power, and exhaust in 4 piston strokes = 2 crankshaft revolutions (720°), whereas a 2-stroke engine deliv\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"4-स्ट्रोक इंजन में 4 पिस्टन स्ट्रोक (2 क्रैंकशाफ्ट चक्कर, 720°) में एक पावर स्ट्रोक होता है, जबकि 2-स्ट्रोक में हर चक्कर में एक।\"?",
+      "qe": "To complete one full thermodynamic cycle (suction, compression, power, exhaust), a 4-stroke internal combustion engine requires how many crankshaft revolutions and piston strokes?",
+      "qh": "एक पूर्ण चक्र (सक्शन, संपीड़न, शक्ति व निकास) पूरा करने के लिए 4-स्ट्रोक अंतःदहन इंजन में कितने क्रैंकशाफ्ट चक्कर व पिस्टन स्ट्रोक होते हैं?",
       "oe": [
         "2 revolutions and 4 strokes",
-        "Humic acid",
-        "Scirpophaga excerptalis",
-        "Rainfall intensity (mm/h)"
+        "1 revolution and 2 strokes",
+        "4 revolutions and 4 strokes",
+        "1 revolution and 4 strokes"
       ],
       "oh": [
         "2 चक्कर और 4 स्ट्रोक",
-        "ह्यूमिक अम्ल",
-        "सिर्पोफैगा एक्सर्पटैलिस",
-        "वर्षा तीव्रता (मिमी/घंटा)"
+        "1 चक्कर और 2 स्ट्रोक",
+        "4 चक्कर और 4 स्ट्रोक",
+        "1 चक्कर और 4 स्ट्रोक"
       ],
       "a": 0,
-      "ee": "Verified concept: 2 revolutions and 4 strokes — A 4-stroke engine completes suction, compression, power, and exhaust in 4 piston strokes = 2 crankshaft revolutions (720°), whereas a 2-stroke engine delivers 1 power stroke per revolution (360°).",
-      "eh": "सत्यापित तथ्य: 2 चक्कर और 4 स्ट्रोक — 4-स्ट्रोक इंजन में 4 पिस्टन स्ट्रोक (2 क्रैंकशाफ्ट चक्कर, 720°) में एक पावर स्ट्रोक होता है, जबकि 2-स्ट्रोक में हर चक्कर में एक।"
+      "ee": "A 4-stroke engine completes its four strokes in 2 crankshaft revolutions (720°), whereas a 2-stroke engine delivers one power stroke per crankshaft revolution (360°).",
+      "eh": "4-स्ट्रोक इंजन में चारों स्ट्रोक 2 क्रैंकशाफ्ट चक्करों (720°) में पूरे होते हैं, जबकि 2-स्ट्रोक इंजन प्रति 1 चक्कर (360°) में एक शक्ति स्ट्रोक देता है।"
     },
     {
       "s": "A",
@@ -304,44 +304,44 @@
     {
       "s": "A",
       "source_type": "Combined_N35_N36",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Market-period supply of perishable farm goods is fixed for the day regardless of price changes, yielding a vertical supply curve with Elasticity of Supply \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"शीघ्र नष्ट होने वाली कृषि वस्तुओं की अल्पकालिक दैनिक पूर्ति स्थिर होती है, जिससे पूर्ति वक्र ऊर्ध्वाधर (Es = 0, पूर्णतः बेलोचदार) होता है।\"?",
+      "qe": "What is the price elasticity of supply (Es) for perishable farm produce in the very short market period?",
+      "qh": "अति-अल्पकालीन बाजार अवधि (market period) में शीघ्र खराब होने वाली कृषि उपज की पूर्ति की कीमत लोच (Es) क्या होती है?",
       "oe": [
-        "Perfectly inelastic supply",
-        "Campbell–Stokes recorder",
-        "Striga asiatica",
-        "Pretilachlor"
+        "Infinite (Es = ∞)",
+        "Unitary elastic (Es = 1)",
+        "Perfectly inelastic (Es = 0)",
+        "Relatively elastic (Es > 1)"
       ],
       "oh": [
-        "पूर्णतः बेलोचदार पूर्ति",
-        "कैंपबेल–स्टोक्स रिकॉर्डर",
-        "स्ट्राइगा एशियाटिका",
-        "प्रीटिलाक्लोर"
+        "अनंत लोचदार (Es = ∞)",
+        "इकाई लोचदार (Es = 1)",
+        "पूर्णतः बेलोचदार (Es = 0)",
+        "सापेक्षतः लोचदार (Es > 1)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Perfectly inelastic supply — Market-period supply of perishable farm goods is fixed for the day regardless of price changes, yielding a vertical supply curve with Elasticity of Supply Es = 0 (perfectly inelastic).",
-      "eh": "सत्यापित तथ्य: पूर्णतः बेलोचदार पूर्ति — शीघ्र नष्ट होने वाली कृषि वस्तुओं की अल्पकालिक दैनिक पूर्ति स्थिर होती है, जिससे पूर्ति वक्र ऊर्ध्वाधर (Es = 0, पूर्णतः बेलोचदार) होता है।"
+      "a": 2,
+      "ee": "In the market period, the supply of perishable goods is fixed for the day regardless of price changes, producing a vertical supply curve with Es = 0.",
+      "eh": "बाजार अवधि में शीघ्र नष्ट होने वाले कृषि उत्पादों की आपूर्ति कीमत बदलने पर भी स्थिर रहती है, जिससे पूर्ति वक्र ऊर्ध्वाधर और लोच Es = 0 (पूर्णतः बेलोचदार) होती है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N39_N40",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"A permeable windbreak (40–50% porosity) reduces wind velocity effectively for 15H–20H downwind (maximum reduction within 4H–10H) and 2H–5H upwind.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एक प्रभावी वायुरोधी अपनी ऊँचाई (H) के 15 से 20 गुना दूरी तक हवा की गति कम कर बाग को सुरक्षा प्रदान करता है।\"?",
+      "qe": "Up to what approximate downwind distance does a permeable windbreak (40–50% porosity) effectively reduce wind velocity?",
+      "qh": "40–50% सरंध्रता वाला एक पारगम्य वायुरोधक (windbreak) पवन दिशा (downwind) में अपनी ऊँचाई (H) के लगभग कितने गुना तक हवा की गति कम करता है?",
       "oe": [
-        "15 to 20 times its height (15H–20H)",
-        "Water, stone, and evergreen plants",
-        "25 percent juice, 40 percent TSS",
-        "Repeated vegetative cutting back to vM3"
+        "2H to 5H",
+        "15H to 20H",
+        "35H to 45H",
+        "50H to 60H"
       ],
       "oh": [
-        "अपनी ऊँचाई का 15 से 20 गुना",
-        "जल, पत्थर और सदाबहार पौधे",
-        "25 प्रतिशत रस, 40 प्रतिशत TSS",
-        "vM3 तक बार-बार कायिक कटाई-प्रवर्धन द्वारा"
+        "2H से 5H तक",
+        "15H से 20H तक",
+        "35H से 45H तक",
+        "50H से 60H तक"
       ],
-      "a": 0,
-      "ee": "Verified concept: 15 to 20 times its height (15H–20H) — A permeable windbreak (40–50% porosity) reduces wind velocity effectively for 15H–20H downwind (maximum reduction within 4H–10H) and 2H–5H upwind.",
-      "eh": "सत्यापित तथ्य: अपनी ऊँचाई का 15 से 20 गुना — एक प्रभावी वायुरोधी अपनी ऊँचाई (H) के 15 से 20 गुना दूरी तक हवा की गति कम कर बाग को सुरक्षा प्रदान करता है।"
+      "a": 1,
+      "ee": "A permeable windbreak (40–50% porosity) reduces wind velocity effectively for 15H–20H downwind (maximum within 4H–10H) and 2H–5H upwind.",
+      "eh": "40–50% सरंध्रता वाला पारगम्य वायुरोधक अनुप्रवाह दिशा में 15H–20H (सर्वाधिक 4H–10H) और प्रतिप्रवाह दिशा में 2H–5H तक पवन वेग को प्रभावी रूप से घटाता है।"
     },
     {
       "s": "A",
@@ -493,44 +493,44 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Transferring 4 electrons from 2 H2O through both PS-II and PS-I requires at least 8 photons (experimentally 8–10 quanta per O2); Quantum Yield = 1/8 = 0.12\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"2 H2O से 4 इलेक्ट्रॉन को PS-II व PS-I दोनों से गुजारने में न्यूनतम 8–10 फोटॉन (क्वांटा) लगते हैं; क्वांटम लब्धि = 1/8 = 0.125 होती है।\"?",
+      "qe": "During oxygenic photosynthesis, what is the experimentally observed quantum requirement (number of photons) to evolve one molecule of O₂?",
+      "qh": "ऑक्सीजनिक प्रकाश संश्लेषण में O₂ का एक अणु उत्पन्न करने के लिए प्रयोगात्मक रूप से कितनी क्वांटा (फोटॉन) आवश्यकता होती है?",
       "oe": [
-        "Mollisols",
-        "Shellac",
-        "Germinating and killing weeds before crop sowing",
-        "8 to 10 quanta"
+        "8 to 10 quanta",
+        "2 to 4 quanta",
+        "16 to 20 quanta",
+        "24 to 28 quanta"
       ],
       "oh": [
-        "मॉलीसोल्स",
-        "शैलैक लाख",
-        "बुवाई पूर्व खरपतवार उगाकर नष्ट करने से",
-        "8 से 10 क्वांटा"
+        "8 से 10 क्वांटा",
+        "2 से 4 क्वांटा",
+        "16 से 20 क्वांटा",
+        "24 से 28 क्वांटा"
       ],
-      "a": 3,
-      "ee": "Verified concept: 8 to 10 quanta — Transferring 4 electrons from 2 H2O through both PS-II and PS-I requires at least 8 photons (experimentally 8–10 quanta per O2); Quantum Yield = 1/8 = 0.125 (12.5%).",
-      "eh": "सत्यापित तथ्य: 8 से 10 क्वांटा — 2 H2O से 4 इलेक्ट्रॉन को PS-II व PS-I दोनों से गुजारने में न्यूनतम 8–10 फोटॉन (क्वांटा) लगते हैं; क्वांटम लब्धि = 1/8 = 0.125 होती है।"
+      "a": 0,
+      "ee": "Transferring 4 electrons from 2 H₂O through both PS-II and PS-I requires at least 8 photons (experimentally 8–10 quanta per O₂), giving a quantum yield of about 0.125.",
+      "eh": "2 H₂O से 4 इलेक्ट्रॉन को PS-II व PS-I दोनों से गुजारने में न्यूनतम 8–10 क्वांटा लगते हैं, जिससे क्वांटम लब्धि लगभग 1/8 = 0.125 होती है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N39_N40",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"SAR = Na / sqrt((Ca + Mg) / 2) = 16 / sqrt((4 + 4) / 2) = 16 / sqrt(4) = 16 / 2 = 8.0 (safe/low sodium hazard < 10).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"SAR = Na / √[(Ca + Mg)/2] = 16 / √[(4+4)/2] = 16 / 2 = 8.0।\"?",
+      "qe": "If irrigation water contains Na+ = 16 meq/L, Ca2+ = 4 meq/L, and Mg2+ = 4 meq/L, what is its Sodium Adsorption Ratio (SAR)?",
+      "qh": "यदि सिंचाई जल में Na+ = 16 meq/L, Ca2+ = 4 meq/L तथा Mg2+ = 4 meq/L हो, तो इसका सोडियम अधिशोषण अनुपात (SAR) क्या होगा?",
       "oe": [
+        "4.0",
         "8.0",
-        "Beauveria bassiana",
-        "PPV&FR Act, 2001",
-        "Globodera rostochiensis"
+        "12.0",
+        "16.0"
       ],
       "oh": [
+        "4.0",
         "8.0",
-        "ब्यूवेरिया बैसियाना",
-        "PPV&FR अधिनियम, 2001",
-        "ग्लोबोडेरा रोस्टोकिएन्सिस"
+        "12.0",
+        "16.0"
       ],
-      "a": 0,
-      "ee": "Verified concept: 8.0 — SAR = Na / sqrt((Ca + Mg) / 2) = 16 / sqrt((4 + 4) / 2) = 16 / sqrt(4) = 16 / 2 = 8.0 (safe/low sodium hazard < 10).",
-      "eh": "सत्यापित तथ्य: 8.0 — SAR = Na / √[(Ca + Mg)/2] = 16 / √[(4+4)/2] = 16 / 2 = 8.0।"
+      "a": 1,
+      "ee": "SAR = Na / sqrt((Ca + Mg) / 2) = 16 / sqrt((4 + 4) / 2) = 16 / sqrt(4) = 8.0. Since SAR is below 10, this water poses a low sodium hazard (S1 class).",
+      "eh": "SAR = Na / √[(Ca + Mg)/2] = 16 / √[(4+4)/2] = 16 / 2 = 8.0। चूँकि SAR 10 से कम है, यह जल निम्न सोडियम खतरे (S1 वर्ग) में आता है।"
     }
   ]
 }

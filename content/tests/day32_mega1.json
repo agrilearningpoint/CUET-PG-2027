@@ -73,23 +73,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Strobilurins (from Strobilurus tenacellus) block mitochondrial electron transport at the Qo site of Complex III, arresting fungal ATP generation.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्ट्रोबिल्यूरिन (Strobilurus tenacellus से व्युत्पन्न) माइटोकॉन्ड्रियल कॉम्प्लेक्स-III में इलेक्ट्रॉन परिवहन रोककर ATP निर्माण बंद कर देते हैं।\"?",
+      "qe": "Strobilurin (QoI) fungicides, which inhibit mitochondrial Complex III respiration, were originally isolated from which fungus?",
+      "qh": "माइटोकॉन्ड्रियल कॉम्प्लेक्स-III श्वसन को अवरुद्ध करने वाले स्ट्रोबिल्यूरिन (QoI) कवकनाशी मूलतः किस कवक से पृथक किए गए थे?",
       "oe": [
+        "Trichoderma viride",
+        "Aspergillus niger",
         "Strobilurus tenacellus",
-        "General Equilibrium Position",
-        "Dhurrin",
-        "Phytochrome"
+        "Penicillium chrysogenum"
       ],
       "oh": [
+        "ट्राइकोडर्मा विरिडी",
+        "एस्परजिलस नाइजर",
         "स्ट्रोबिल्यूरस टेनासेलस",
-        "सामान्य संतुलन स्थिति (GEP)",
-        "धुर्रिन (Dhurrin)",
-        "फाइटोक्रोम"
+        "पेनिसिलियम क्राइसोजेनम"
       ],
-      "a": 0,
-      "ee": "Verified concept: Strobilurus tenacellus — Strobilurins (from Strobilurus tenacellus) block mitochondrial electron transport at the Qo site of Complex III, arresting fungal ATP generation.",
-      "eh": "सत्यापित तथ्य: स्ट्रोबिल्यूरस टेनासेलस — स्ट्रोबिल्यूरिन (Strobilurus tenacellus से व्युत्पन्न) माइटोकॉन्ड्रियल कॉम्प्लेक्स-III में इलेक्ट्रॉन परिवहन रोककर ATP निर्माण बंद कर देते हैं।"
+      "a": 2,
+      "ee": "Strobilurins were originally isolated from the pine-cone fungus Strobilurus tenacellus and block fungal electron transport at the Qo site of mitochondrial Complex III.",
+      "eh": "स्ट्रोबिल्यूरिन मूल रूप से स्ट्रोबिल्यूरस टेनासेलस कवक से प्राप्त किए गए थे और ये कवक में माइटोकॉन्ड्रियल कॉम्प्लेक्स-III के Qo स्थल पर श्वसन रोकते हैं।"
     },
     {
       "s": "A",
@@ -178,23 +178,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Lactic acid fermentation (at ~2–2.5% salt for sauerkraut) drops pH below 4.0, creating an acidic environment hostile to putrefactive and pathogenic bacteri\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"लैक्टिक अम्ल किण्वन से pH 4.0 से नीचे गिर जाता है, जिससे सड़न व रोग उत्पन्न करने वाले सूक्ष्मजीव पनप नहीं पाते।\"?",
+      "qe": "How does lactic acid fermentation preserve vegetables such as cabbage in sauerkraut?",
+      "qh": "सॉरक्रॉट में लैक्टिक अम्ल किण्वन पत्तागोभी जैसी सब्जियों को किस प्रकार संरक्षित करता है?",
       "oe": [
-        "Crown root initiation",
-        "Juvenile hormone",
-        "Viroid",
-        "Lowering pH below 4.0 to inhibit spoilage microbes"
+        "Raising internal moisture above 95%",
+        "Increasing pH above 8.5 to kill yeasts",
+        "Lowering pH below 4.0 to inhibit spoilage microbes",
+        "Converting sugars directly into ethanol gas"
       ],
       "oh": [
-        "शीर्ष जड़ बनना (CRI)",
-        "जुवेनाइल हार्मोन",
-        "वायरोइड (Viroid)",
-        "pH 4.0 से नीचे घटाकर खराब करने वाले रोगाणु रोकना"
+        "आंतरिक नमी को 95% से अधिक बढ़ाकर",
+        "यीस्ट को मारने हेतु pH 8.5 से ऊपर बढ़ाकर",
+        "सड़न करने वाले सूक्ष्मजीवों को रोकने हेतु pH 4.0 से नीचे लाकर",
+        "शर्करा को सीधे एथेनॉल गैस में बदलकर"
       ],
-      "a": 3,
-      "ee": "Verified concept: Lowering pH below 4.0 to inhibit spoilage microbes — Lactic acid fermentation (at ~2–2.5% salt for sauerkraut) drops pH below 4.0, creating an acidic environment hostile to putrefactive and pathogenic bacteria.",
-      "eh": "सत्यापित तथ्य: pH 4.0 से नीचे घटाकर खराब करने वाले रोगाणु रोकना — लैक्टिक अम्ल किण्वन से pH 4.0 से नीचे गिर जाता है, जिससे सड़न व रोग उत्पन्न करने वाले सूक्ष्मजीव पनप नहीं पाते।"
+      "a": 2,
+      "ee": "Lactic acid fermentation at 2–2.5% salt drops the pH below 4.0, creating an acidic environment hostile to putrefactive and pathogenic bacteria.",
+      "eh": "2–2.5% नमक पर लैक्टिक अम्ल किण्वन pH को 4.0 से नीचे ले आता है, जिससे सड़न पैदा करने वाले तथा रोगजनक जीवाणुओं की वृद्धि रुक जाती है।"
     },
     {
       "s": "A",
@@ -283,23 +283,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"The actively dividing apical meristem lacks differentiated xylem/phloem vascular conduits and divides faster than cell-to-cell viral translocation, keeping\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"शीर्ष विभज्योतक में संवहन ऊतक (ज़ाइलम/फ्लोएम) नहीं होते और तीव्र कोशिका विभाजन के कारण विषाणु वहाँ तक नहीं पहुँच पाते।\"?",
+      "qe": "Why is the shoot apical meristem widely used to raise virus-free plants in tissue culture?",
+      "qh": "ऊतक संवर्धन में विषाणु-मुक्त पौधे तैयार करने हेतु प्ररोह शीर्षस्थ विभज्योतक का उपयोग क्यों किया जाता है?",
       "oe": [
-        "Molybdenum",
-        "General Equilibrium Position",
-        "Apical dome lacks vascular bundles",
-        "Induced mutation breeding"
+        "It lacks vascular bundles and divides rapidly",
+        "It contains high concentrations of phenolic tannins",
+        "It produces natural antiviral antibiotics constantly",
+        "It maintains sub-zero osmotic pressure internally"
       ],
       "oh": [
-        "मॉलिब्डेनम",
-        "सामान्य संतुलन स्थिति (GEP)",
-        "शीर्ष विभज्योतक में संवहन ऊतक नहीं होते",
-        "प्रेरित उत्परिवर्तन प्रजनन"
+        "इसमें संवहन बंडल नहीं होते और विभाजन तीव्र होता है",
+        "इसमें फेनोलिक टैनिन की उच्च सांद्रता होती है",
+        "यह निरंतर प्राकृतिक विषाणु-रोधी प्रतिजैविक बनाता है",
+        "इसमें शून्य से नीचे परासरण दाब बना रहता है"
       ],
-      "a": 2,
-      "ee": "Verified concept: Apical dome lacks vascular bundles — The actively dividing apical meristem lacks differentiated xylem/phloem vascular conduits and divides faster than cell-to-cell viral translocation, keeping it virus-free.",
-      "eh": "सत्यापित तथ्य: शीर्ष विभज्योतक में संवहन ऊतक नहीं होते — शीर्ष विभज्योतक में संवहन ऊतक (ज़ाइलम/फ्लोएम) नहीं होते और तीव्र कोशिका विभाजन के कारण विषाणु वहाँ तक नहीं पहुँच पाते।"
+      "a": 0,
+      "ee": "The actively dividing apical meristem lacks differentiated xylem and phloem conduits and divides faster than cell-to-cell viral movement, keeping it virus-free.",
+      "eh": "सक्रिय रूप से विभाजित शीर्षस्थ विभज्योतक में विभेदित जाइलम/फ्लोएम नहीं होते और कोशिका विभाजन विषाणु संचरण से तेज होता है, जिससे यह विषाणु-मुक्त रहता है।"
     },
     {
       "s": "A",
@@ -346,23 +346,23 @@
     {
       "s": "A",
       "source_type": "Combined_N51_N52",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Maleic hydrazide (MH) is a mitotic inhibitor translocated to the bulb apex, preventing premature sprouting and extending storage shelf life of onions and p\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मैलिक हाइड्राजाइड (MH) कोशिका विभाजन रोककर भंडारण के दौरान प्याज और आलू के अंकुरण को नियंत्रित करता है।\"?",
+      "qe": "Why is maleic hydrazide (MH) applied as a pre-harvest spray on onion and potato crops?",
+      "qh": "प्याज और आलू की फसलों में कटाई-पूर्व मैलिक हाइड्राजाइड (MH) का छिड़काव किस उद्देश्य से किया जाता है?",
       "oe": [
-        "Autotriploidy",
-        "−0.8 MPa; water enters cell",
-        "Indole-3-butyric acid",
-        "Inhibit sprouting during bulb storage"
+        "Accelerate bulb maturity before harvest",
+        "Inhibit sprouting during bulb storage",
+        "Induce parthenocarpy in tubers",
+        "Promote rapid shoot elongation"
       ],
       "oh": [
-        "स्व-त्रिगुणिता",
-        "−0.8 MPa; जल कोशिका में घुसेगा",
-        "इंडोल-3-ब्यूटायरिक अम्ल",
-        "भंडारण के दौरान अंकुरण रोकने हेतु"
+        "कटाई से पूर्व कंद परिपक्वता बढ़ाना",
+        "भंडारण के दौरान अंकुरण रोकना",
+        "कंदों में अनिषेकफलन प्रेरित करना",
+        "तीव्र प्ररोह लंबाई को बढ़ावा देना"
       ],
-      "a": 3,
-      "ee": "Verified concept: Inhibit sprouting during bulb storage — Maleic hydrazide (MH) is a mitotic inhibitor translocated to the bulb apex, preventing premature sprouting and extending storage shelf life of onions and potatoes.",
-      "eh": "सत्यापित तथ्य: भंडारण के दौरान अंकुरण रोकने हेतु — मैलिक हाइड्राजाइड (MH) कोशिका विभाजन रोककर भंडारण के दौरान प्याज और आलू के अंकुरण को नियंत्रित करता है।"
+      "a": 1,
+      "ee": "Maleic hydrazide (MH) acts as a mitotic inhibitor translocated to the growing apex, preventing premature sprouting and extending the storage life of onions and potatoes.",
+      "eh": "मैलिक हाइड्राजाइड (MH) कोशिका विभाजन अवरोधक है जो भंडारण के दौरान प्याज और आलू में समय से पहले होने वाले अंकुरण को रोककर शेल्फ लाइफ बढ़ाता है।"
     },
     {
       "s": "A",
@@ -388,23 +388,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Phytochrome exists in two interconvertible forms: Pr (absorbs 660 nm red -> converts to active Pfr) and Pfr (absorbs 730 nm far-red -> reverts to Pr). Cryp\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"फाइटोक्रोम Pr (660 nm) और सक्रिय Pfr (730 nm) रूपों में परिवर्तित होकर दीप्तिकालिता व अंकुरण नियंत्रित करता है।\"?",
+      "qe": "Which plant photoreceptor exists in interconvertible Pr (660 nm) and Pfr (730 nm) forms?",
+      "qh": "कौन सा पादप प्रकाशग्राही अंतर-परिवर्तनीय Pr (660 nm) और Pfr (730 nm) रूपों में पाया जाता है?",
       "oe": [
-        "E.J. Butler",
-        "Hysteresis effect",
-        "Phytochrome",
-        "M2 generation"
+        "Cryptochrome",
+        "Phototropin",
+        "Zeaxanthin",
+        "Phytochrome"
       ],
       "oh": [
-        "ई.जे. बटलर",
-        "हिस्टैरिसीस प्रभाव",
-        "फाइटोक्रोम",
-        "M2 पीढ़ी"
+        "क्रिप्टोक्रोम",
+        "फोटोट्रॉपिन",
+        "ज़ीज़ैंथिन",
+        "फाइटोक्रोम"
       ],
-      "a": 2,
-      "ee": "Verified concept: Phytochrome — Phytochrome exists in two interconvertible forms: Pr (absorbs 660 nm red -> converts to active Pfr) and Pfr (absorbs 730 nm far-red -> reverts to Pr). Cryptochrome/Phototropin sense blue light.",
-      "eh": "सत्यापित तथ्य: फाइटोक्रोम — फाइटोक्रोम Pr (660 nm) और सक्रिय Pfr (730 nm) रूपों में परिवर्तित होकर दीप्तिकालिता व अंकुरण नियंत्रित करता है।"
+      "a": 3,
+      "ee": "Phytochrome interconverts between Pr (absorbs 660 nm red light → Pfr) and active Pfr (absorbs 730 nm far-red → Pr); cryptochrome and phototropin sense blue light.",
+      "eh": "फाइटोक्रोम Pr (660 nm लाल → Pfr) और सक्रिय Pfr (730 nm सुदूर-लाल → Pr) रूपों में बदलता है; क्रिप्टोक्रोम और फोटोट्रॉपिन नीला प्रकाश ग्रहण करते हैं।"
     },
     {
       "s": "A",
@@ -472,23 +472,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Spo11 (a topoisomerase-like endonuclease) creates programmed double-strand breaks that initiate homologous recombination in meiosis.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"Spo11 एंडोन्यूक्लिएज अर्धसूत्री विभाजन में क्रॉसिंग ओवर शुरू करने हेतु DNA में नियंत्रित द्वि-तंतु कट लगाता है।\"?",
+      "qe": "Which enzyme initiates homologous recombination in meiosis by creating double-strand breaks?",
+      "qh": "अर्धसूत्री विभाजन में द्विसूत्री भंग (DSB) बनाकर समजात पुनर्संयोजन की शुरुआत कौन सा एंजाइम करता है?",
       "oe": [
+        "DNA ligase I",
         "Spo11 endonuclease",
-        "Alfisols have >35% base saturation; Ultisols <35%",
-        "Summer Mungbean",
-        "Bypass girdled bark or damaged root systems"
+        "RNA polymerase II",
+        "Telomerase complex"
       ],
       "oh": [
+        "DNA लाइगेज I",
         "Spo11 एंडोन्यूक्लिएज",
-        "एल्फिसॉल्स में क्षार संतृप्ति >35%; अल्टिसॉल्स में <35%",
-        "ग्रीष्मकालीन मूंग",
-        "क्षतिग्रस्त छाल या जड़ तंत्र को जोड़कर बचाना"
+        "RNA पॉलीमरेज II",
+        "टेलोमेरेज कॉम्प्लेक्स"
       ],
-      "a": 0,
-      "ee": "Verified concept: Spo11 endonuclease — Spo11 (a topoisomerase-like endonuclease) creates programmed double-strand breaks that initiate homologous recombination in meiosis.",
-      "eh": "सत्यापित तथ्य: Spo11 एंडोन्यूक्लिएज — Spo11 एंडोन्यूक्लिएज अर्धसूत्री विभाजन में क्रॉसिंग ओवर शुरू करने हेतु DNA में नियंत्रित द्वि-तंतु कट लगाता है।"
+      "a": 1,
+      "ee": "Spo11 is a topoisomerase-like endonuclease that generates programmed DNA double-strand breaks to initiate homologous recombination during meiosis.",
+      "eh": "Spo11 एक टोपोआइसोमेरेज-सदृश एंडोन्यूक्लिएज है जो अर्धसूत्री विभाजन के दौरान समजात पुनर्संयोजन प्रारंभ करने हेतु प्रोग्राम्ड DNA द्विसूत्री भंग उत्पन्न करता है।"
     },
     {
       "s": "A",
@@ -598,23 +598,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Parboiling (soaking, steaming, drying) gelatinizes starch to seal chalky fissures (reducing breakage) and diffuses water-soluble thiamine (B1) from bran in\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पारबॉयलिंग से स्टार्च जिलेटिनीकृत होकर दाना मजबूत बनता है (टूटन घटती है) और विटामिन-B1 चोकर से भ्रूणपोष में समा जाता है।\"?",
+      "qe": "How does parboiling of paddy reduce milling breakage and preserve nutritional quality?",
+      "qh": "धान की पार्बॉइलिंग (उबालना) से मिलिंग टूटन कम होने और पोषक गुणवत्ता बचने का मुख्य कारण क्या है?",
       "oe": [
-        "Marble from Limestone; Quartzite from Sandstone",
-        "Maleic hydrazide",
+        "Removes outer bran completely during soaking",
+        "Bleaches starch granules to prevent chalkiness",
         "Gelatinizes starch and drives B-vitamins inward",
-        "Tasseling and silking"
+        "Breaks down amylose into soluble simple sugars"
       ],
       "oh": [
-        "चूना पत्थर से संगमरमर; बलुआ पत्थर से क्वार्ट्ज़ाइट",
-        "मैलिक हाइड्राजाइड",
-        "स्टार्च जिलेटिनीकरण व विटामिन-B भीतर भेजकर",
-        "टैसलिंग व सिल्किंग"
+        "भिगोने के दौरान बाहरी चोकर पूरी तरह हटाती है",
+        "चॉकीपन रोकने हेतु स्टार्च कणों का विरंजन करती है",
+        "स्टार्च का जिलेटिनीकरण और B-विटामिन का अंदर प्रसरण",
+        "एमाइलोज को घुलनशील सरल शर्करा में तोड़ती है"
       ],
       "a": 2,
-      "ee": "Verified concept: Gelatinizes starch and drives B-vitamins inward — Parboiling (soaking, steaming, drying) gelatinizes starch to seal chalky fissures (reducing breakage) and diffuses water-soluble thiamine (B1) from bran into the endosperm.",
-      "eh": "सत्यापित तथ्य: स्टार्च जिलेटिनीकरण व विटामिन-B भीतर भेजकर — पारबॉयलिंग से स्टार्च जिलेटिनीकृत होकर दाना मजबूत बनता है (टूटन घटती है) और विटामिन-B1 चोकर से भ्रूणपोष में समा जाता है।"
+      "ee": "Parboiling (soaking, steaming, drying) gelatinizes starch to seal kernel fissures and diffuses water-soluble thiamine (vitamin B1) from the bran into the endosperm.",
+      "eh": "पार्बॉइलिंग (भिगोना, भाप देना, सुखाना) स्टार्च का जिलेटिनीकरण कर दरारें बंद करती है और जल-घुलनशील थायमिन (विटामिन B1) को चोकर से भ्रूणपोष में भेजती है।"
     },
     {
       "s": "A",
@@ -703,23 +703,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Drip (trickle) irrigation delivers water drop-by-drop at 1–2 kg/cm² pressure directly near roots, achieving 90–95% application efficiency and 40–60% water \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"टपक (ड्रिप) सिंचाई सीधे जड़ क्षेत्र में कम दबाव पर जल देती है, जिससे 90–95% तक सिंचाई दक्षता मिलती है।\"?",
+      "qe": "Which irrigation method operates at 1–2 kg/cm² pressure with 90–95% application efficiency?",
+      "qh": "कौन सी सिंचाई विधि 1–2 किग्रा/सेमी² दाब पर चलती है और 90–95% जल उपयोग दक्षता देती है?",
       "oe": [
-        "Azolla pinnata",
-        "1000 m and 400 m",
-        "Sandy soils contain more interconnected macropores",
-        "Drip irrigation"
+        "Drip (trickle) irrigation",
+        "Check basin irrigation",
+        "Border strip irrigation",
+        "Conventional furrow irrigation"
       ],
       "oh": [
-        "एजोला पिन्नाटा",
-        "1000 मी. और 400 मी.",
-        "बलुई मृदा में बड़े वृहत्-रंध्र अधिक होते हैं",
-        "टपक सिंचाई विधि"
+        "ड्रिप (टपक) सिंचाई",
+        "चेक बेसिन सिंचाई",
+        "बॉर्डर स्ट्रिप सिंचाई",
+        "पारंपरिक कूंड सिंचाई"
       ],
-      "a": 3,
-      "ee": "Verified concept: Drip irrigation — Drip (trickle) irrigation delivers water drop-by-drop at 1–2 kg/cm² pressure directly near roots, achieving 90–95% application efficiency and 40–60% water saving.",
-      "eh": "सत्यापित तथ्य: टपक सिंचाई विधि — टपक (ड्रिप) सिंचाई सीधे जड़ क्षेत्र में कम दबाव पर जल देती है, जिससे 90–95% तक सिंचाई दक्षता मिलती है।"
+      "a": 0,
+      "ee": "Drip (trickle) irrigation delivers water slowly near the root zone at 1–2 kg/cm² pressure, achieving 90–95% application efficiency and 40–60% water saving.",
+      "eh": "ड्रिप (टपक) सिंचाई 1–2 किग्रा/सेमी² दाब पर सीधे जड़ क्षेत्र में जल पहुँचाती है, जिससे 90–95% अनुप्रयोग दक्षता और 40–60% जल बचत मिलती है।"
     },
     {
       "s": "A",
@@ -913,23 +913,23 @@
     {
       "s": "A",
       "source_type": "Combined_N47_N48",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"False smut (Lakshmi disease) is an emerging flowering-stage disease favoured by high relative humidity (>90%), rainfall at booting/heading, and excessive n\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"धान का आभासी कंडुआ बाली निकलते समय उच्च आर्द्रता, वर्षा और अत्यधिक नाइट्रोजन उर्वरक प्रयोग से तीव्रता से बढ़ता है।\"?",
+      "qe": "Which combination of weather and nutrient conditions favours severe outbreaks of false smut (Lakshmi disease) in rice?",
+      "qh": "धान में आभासी कंडुआ (लक्ष्मी रोग) के प्रकोप के लिए कौन-सी मौसम एवं पोषक दशाएँ सर्वाधिक अनुकूल हैं?",
       "oe": [
+        "Low humidity and excess potassium",
+        "High temperature and low nitrogen",
         "High humidity and excess nitrogen",
-        "Crown root initiation",
-        "75 kg·m/s (735.5 W)",
-        "Reducing environmental bias via small subplots"
+        "Prolonged drought and high phosphorus"
       ],
       "oh": [
+        "कम आर्द्रता और अधिक पोटेशियम",
+        "उच्च तापमान और कम नाइट्रोजन",
         "उच्च आर्द्रता और अधिक नाइट्रोजन",
-        "ताज जड़ बनना (CRI)",
-        "75 किग्रा·मी/से (735.5 W)",
-        "छोटे उप-भूखंडों से पर्यावरणीय प्रभाव घटाकर"
+        "लंबा सूखा और अधिक फॉस्फोरस"
       ],
-      "a": 0,
-      "ee": "Verified concept: High humidity and excess nitrogen — False smut (Lakshmi disease) is an emerging flowering-stage disease favoured by high relative humidity (>90%), rainfall at booting/heading, and excessive nitrogen fertilization.",
-      "eh": "सत्यापित तथ्य: उच्च आर्द्रता और अधिक नाइट्रोजन — धान का आभासी कंडुआ बाली निकलते समय उच्च आर्द्रता, वर्षा और अत्यधिक नाइट्रोजन उर्वरक प्रयोग से तीव्रता से बढ़ता है।"
+      "a": 2,
+      "ee": "False smut is a flowering-stage disease favoured by high relative humidity (>90%), rainfall during booting/heading, and excessive nitrogen fertilization.",
+      "eh": "धान का आभासी कंडुआ बाली निकलते समय उच्च सापेक्ष आर्द्रता (>90%), वर्षा और अत्यधिक नाइट्रोजन उर्वरक प्रयोग से तीव्रता से बढ़ता है।"
     },
     {
       "s": "A",
@@ -1018,23 +1018,23 @@
     {
       "s": "A",
       "source_type": "Combined_N07_N08",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Long, dense trichomes (hairiness) on the abaxial leaf surface physically impede jassid oviposition and feeding; however, excessive hairiness can favor whit\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पत्तियों की निचली सतह पर घने लंबे रोम (ट्राइकोम) जैसिड के अंडे देने व रस चूसने में बाधा डालकर प्रतिरोधकता प्रदान करते हैं।\"?",
+      "qe": "Which morphological leaf trait confers resistance to jassid (leafhopper) in cotton?",
+      "qh": "कपास में कौन सा बाह्य पत्ती लक्षण जैसिड (लीफहॉपर) के प्रति प्रतिरोधकता प्रदान करता है?",
       "oe": [
-        "Complete life cycle at high salinity",
-        "Dense long leaf trichomes",
-        "Colchicine",
-        "Self-pruning (sp) gene"
+        "Glabrous smooth leaf surface",
+        "Nectary glands on midribs",
+        "Red anthocyanin leaf pigment",
+        "Dense long abaxial trichomes"
       ],
       "oh": [
-        "उच्च लवणता में जीवन चक्र पूर्ण करना",
-        "घने लंबे पत्ती रोम",
-        "कोल्चिसिन",
-        "सेल्फ-प्रूनिंग (sp) जीन"
+        "चिकनी रोमरहित पत्ती सतह",
+        "मध्यशिरा पर मकरंद ग्रंथियाँ",
+        "पत्ती में लाल एंथोसायनिन वर्णक",
+        "निचली सतह पर घने लंबे रोम (ट्राइकोम)"
       ],
-      "a": 1,
-      "ee": "Verified concept: Dense long leaf trichomes — Long, dense trichomes (hairiness) on the abaxial leaf surface physically impede jassid oviposition and feeding; however, excessive hairiness can favor whitefly.",
-      "eh": "सत्यापित तथ्य: घने लंबे पत्ती रोम — पत्तियों की निचली सतह पर घने लंबे रोम (ट्राइकोम) जैसिड के अंडे देने व रस चूसने में बाधा डालकर प्रतिरोधकता प्रदान करते हैं।"
+      "a": 3,
+      "ee": "Long, dense trichomes on the abaxial leaf surface physically impede jassid feeding and oviposition, though excessive hairiness may favor whitefly buildup.",
+      "eh": "पत्ती की निचली सतह पर घने लंबे रोम (ट्राइकोम) जैसिड के भक्षण और अंडरोपण में बाधा डालते हैं, यद्यपि अत्यधिक रोमिलता सफेद मक्खी को बढ़ावा दे सकती है।"
     },
     {
       "s": "A",
@@ -1123,23 +1123,23 @@
     {
       "s": "A",
       "source_type": "Combined_N07_N08",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Standard T-value ranges from 2.5 t/ha/yr (shallow fragile soils) up to 11.2–12.5 t/ha/yr (deep alluvial soils); India's national average erosion rate is ~1\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"गहरी मृदाओं के लिए T-मान 7.5 से 12.5 टन/हे./वर्ष (मानक 11.2 टन/हे./वर्ष) है, जबकि भारत में औसत मृदा अपरदन लगभग 16.4 टन/हे./वर्ष है।\"?",
+      "qe": "What is the standard soil loss tolerance (T-value) range for deep alluvial soils?",
+      "qh": "गहरी जलोढ़ मृदाओं के लिए मानक मृदा हानि सहनशीलता (T-मान) की सीमा क्या होती है?",
       "oe": [
-        "Approximately 0.7",
+        "0.5 to 1.5 t/ha/yr",
         "7.5 to 12.5 t/ha/yr",
-        "Ergot alkaloids",
-        "Self-pruning (sp) gene"
+        "20.0 to 25.0 t/ha/yr",
+        "35.0 to 40.0 t/ha/yr"
       ],
       "oh": [
-        "लगभग 0.7",
+        "0.5 से 1.5 टन/हे./वर्ष",
         "7.5 से 12.5 टन/हे./वर्ष",
-        "अरगट एल्कलॉइड्स",
-        "सेल्फ-प्रूनिंग (sp) जीन"
+        "20.0 से 25.0 टन/हे./वर्ष",
+        "35.0 से 40.0 टन/हे./वर्ष"
       ],
       "a": 1,
-      "ee": "Verified concept: 7.5 to 12.5 t/ha/yr — Standard T-value ranges from 2.5 t/ha/yr (shallow fragile soils) up to 11.2–12.5 t/ha/yr (deep alluvial soils); India's national average erosion rate is ~16.4 t/ha/yr.",
-      "eh": "सत्यापित तथ्य: 7.5 से 12.5 टन/हे./वर्ष — गहरी मृदाओं के लिए T-मान 7.5 से 12.5 टन/हे./वर्ष (मानक 11.2 टन/हे./वर्ष) है, जबकि भारत में औसत मृदा अपरदन लगभग 16.4 टन/हे./वर्ष है।"
+      "ee": "Standard T-values range from 2.5 t/ha/yr for shallow fragile soils up to 11.2–12.5 t/ha/yr (7.5–12.5 t/ha/yr) for deep alluvial soils.",
+      "eh": "मानक T-मान उथली नाजुक मृदाओं के लिए 2.5 टन/हे./वर्ष से लेकर गहरी जलोढ़ मृदाओं के लिए 7.5–12.5 टन/हे./वर्ष तक होता है।"
     },
     {
       "s": "A",
@@ -1186,23 +1186,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Dwarf wheat has a short coleoptile (~5 cm), so sowing deeper than 5 cm causes poor emergence; optimal depth is 4–5 cm.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"बौने गेहूँ का कोलियोप्टाइल छोटा (~5 सेमी) होता है, इसलिए 4–5 सेमी से अधिक गहराई पर बुवाई से अंकुरण गिर जाता है।\"?",
+      "qe": "What is the optimal sowing depth for semi-dwarf wheat due to its short coleoptile (~5 cm)?",
+      "qh": "छोटे प्रांकुर चोल (कोलियोप्टाइल ~5 सेमी) के कारण बौने गेहूँ की बुवाई की उपयुक्त गहराई क्या है?",
       "oe": [
+        "1–2 cm",
+        "8–10 cm",
         "4–5 cm",
-        "Exopterygota",
-        "High temperature (30–40°C)",
-        "Inhibit chitin synthesis in new cuticle"
+        "12–15 cm"
       ],
       "oh": [
+        "1–2 सेमी",
+        "8–10 सेमी",
         "4–5 सेमी",
-        "एक्सोप्टेरीगोटा",
-        "उच्च तापमान (30–40°C)",
-        "नई उपत्वचा में काइटिन संश्लेषण रोककर"
+        "12–15 सेमी"
       ],
-      "a": 0,
-      "ee": "Verified concept: 4–5 cm — Dwarf wheat has a short coleoptile (~5 cm), so sowing deeper than 5 cm causes poor emergence; optimal depth is 4–5 cm.",
-      "eh": "सत्यापित तथ्य: 4–5 सेमी — बौने गेहूँ का कोलियोप्टाइल छोटा (~5 सेमी) होता है, इसलिए 4–5 सेमी से अधिक गहराई पर बुवाई से अंकुरण गिर जाता है।"
+      "a": 2,
+      "ee": "Because semi-dwarf wheat has a short coleoptile (~5 cm), sowing deeper than 5 cm causes poor emergence; the recommended depth is 4–5 cm.",
+      "eh": "अर्ध-बौने गेहूँ का कोलियोप्टाइल छोटा (~5 सेमी) होने से 5 सेमी से अधिक गहराई पर बुवाई से अंकुरण कम होता है; उपयुक्त गहराई 4–5 सेमी है।"
     },
     {
       "s": "A",
@@ -1291,23 +1291,23 @@
     {
       "s": "A",
       "source_type": "Combined_N55_N56",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Cereals are deficient in Lysine (and tryptophan in maize) while rich in methionine; conversely, legumes/pulses are rich in lysine but limiting in sulfur am\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"अनाज लाइसिन में कमी वाले (मेथियोनीन में समृद्ध) होते हैं, जबकि दलहन लाइसिन में समृद्ध और मेथियोनीन में सीमित होते हैं।\"?",
+      "qe": "Which essential amino acid is characteristically deficient in cereal grains?",
+      "qh": "अनाज के दानों में मुख्य रूप से कौन सा आवश्यक अमीनो अम्ल सीमित (कम) मात्रा में पाया जाता है?",
       "oe": [
-        "Transmits shortwave sunlight and traps longwave heat",
-        "Bhagwa",
-        "LD50 dose",
-        "Lysine"
+        "Lysine",
+        "Methionine",
+        "Cysteine",
+        "Leucine"
       ],
       "oh": [
-        "लघुतरंग धूप अंदर भेजकर दीर्घतरंग ऊष्मा रोकती है",
-        "भगवा",
-        "LD50 खुराक",
-        "लाइसिन"
+        "लाइसिन",
+        "मेथियोनिन",
+        "सिस्टीन",
+        "ल्यूसिन"
       ],
-      "a": 3,
-      "ee": "Verified concept: Lysine — Cereals are deficient in Lysine (and tryptophan in maize) while rich in methionine; conversely, legumes/pulses are rich in lysine but limiting in sulfur amino acids (methionine/cysteine).",
-      "eh": "सत्यापित तथ्य: लाइसिन — अनाज लाइसिन में कमी वाले (मेथियोनीन में समृद्ध) होते हैं, जबकि दलहन लाइसिन में समृद्ध और मेथियोनीन में सीमित होते हैं।"
+      "a": 0,
+      "ee": "Cereals are limiting in lysine (and tryptophan in maize) but rich in methionine, whereas pulses are rich in lysine and deficient in sulfur amino acids.",
+      "eh": "अनाजों में लाइसिन (तथा मक्का में ट्रिप्टोफैन) की कमी और मेथियोनिन की अधिकता होती है, जबकि दालों में लाइसिन अधिक और सल्फर अमीनो अम्ल कम होते हैं।"
     },
     {
       "s": "A",
@@ -1375,44 +1375,44 @@
     {
       "s": "A",
       "source_type": "Combined_N45_N46",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Ratna (Neelum × Alphonso), Arka Anmol (Alphonso × Janardhan Pasand), and Arka Puneet (Alphonso × Banganapalli) are free from spongy tissue.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"रत्ना (नीलम × अल्फांसो), अर्का अनमोल और अर्का पुनीत स्पंजी ऊतक विकार से मुक्त उत्कृष्ट संकर किस्में हैं।\"?",
+      "qe": "Which pair of mango hybrids is well known for being free from the spongy tissue physiological disorder?",
+      "qh": "निम्नलिखित में से आम की संकर किस्मों का कौन-सा युग्म स्पंजी ऊतक (Spongy tissue) विकार से मुक्त है?",
       "oe": [
-        "Ratna and Arka Anmol",
-        "Top one-third",
-        "Kalyan Sona and Sonalika",
-        "Degrade complementary target mRNA strands"
+        "Alphonso and Totapuri",
+        "Dasheri and Langra",
+        "Kesar and Banganapalli",
+        "Ratna and Arka Anmol"
       ],
       "oh": [
-        "रत्ना और अर्का अनमोल",
-        "ऊपरी एक-तिहाई भाग",
-        "कल्याण सोना और सोनालिका",
-        "पूरक लक्ष्य mRNA रज्जुकों का अपघटन करके"
+        "अल्फांसो और तोतापुरी",
+        "दशहरी और लंगड़ा",
+        "केसर और बंगानापल्ली",
+        "रत्ना और अर्का अनमोल"
       ],
-      "a": 0,
-      "ee": "Verified concept: Ratna and Arka Anmol — Ratna (Neelum × Alphonso), Arka Anmol (Alphonso × Janardhan Pasand), and Arka Puneet (Alphonso × Banganapalli) are free from spongy tissue.",
-      "eh": "सत्यापित तथ्य: रत्ना और अर्का अनमोल — रत्ना (नीलम × अल्फांसो), अर्का अनमोल और अर्का पुनीत स्पंजी ऊतक विकार से मुक्त उत्कृष्ट संकर किस्में हैं।"
+      "a": 3,
+      "ee": "Ratna (Neelum × Alphonso), Arka Anmol (Alphonso × Janardhan Pasand), and Arka Puneet (Alphonso × Banganapalli) are mango hybrids free from spongy tissue.",
+      "eh": "रत्ना (नीलम × अल्फांसो), अर्का अनमोल (अल्फांसो × जनार्दन पसंद) और अर्का पुनीत स्पंजी ऊतक विकार से मुक्त उत्कृष्ट संकर किस्में हैं।"
     },
     {
       "s": "A",
       "source_type": "Combined_N05_N06",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"SWI applies SRI principles to wheat: wider 20 x 20 cm geometry with cono-weeder aeration reduces plant-to-plant competition, driving stronger root systems,\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"SWI में वर्गाकार दूरी व कोनो-वीडर गुड़ाई से पौध प्रतिस्पर्धा घटती है, जिससे जड़ विकास, प्रभावी कल्लों की संख्या व दाना भार बढ़ता है।\"?",
+      "qe": "Why does System of Wheat Intensification (SWI) wider 20 × 20 cm spacing improve wheat yield?",
+      "qh": "गेहूँ सघनता प्रणाली (SWI) में 20 × 20 सेमी की चौड़ी दूरी से उपज क्यों बढ़ती है?",
       "oe": [
-        "Reduced competition and vigorous root-tiller growth",
-        "Ammonification",
-        "Strobilurus tenacellus",
-        "Less than zero"
+        "Reduced competition with stronger roots and tillers",
+        "Complete suppression of all grassy weeds",
+        "Prevention of rust pathogen spore germination",
+        "Direct fixation of atmospheric nitrogen by roots"
       ],
       "oh": [
-        "कम प्रतिस्पर्धा और प्रबल जड़-कल्ले विकास से",
-        "अमोनीकरण (Ammonification)",
-        "स्ट्रोबिल्यूरस टेनासेलस",
-        "शून्य से कम"
+        "कम प्रतिस्पर्धा से मजबूत जड़ें और अधिक कल्ले बनना",
+        "सभी घास वाले खरपतवारों का पूर्ण दमन",
+        "रतुआ रोगजनक के बीजाणु अंकुरण की रोकथाम",
+        "जड़ों द्वारा वायुमंडलीय नाइट्रोजन का सीधा स्थिरीकरण"
       ],
       "a": 0,
-      "ee": "Verified concept: Reduced competition and vigorous root-tiller growth — SWI applies SRI principles to wheat: wider 20 x 20 cm geometry with cono-weeder aeration reduces plant-to-plant competition, driving stronger root systems, productive tillers, and bolder grains.",
-      "eh": "सत्यापित तथ्य: कम प्रतिस्पर्धा और प्रबल जड़-कल्ले विकास से — SWI में वर्गाकार दूरी व कोनो-वीडर गुड़ाई से पौध प्रतिस्पर्धा घटती है, जिससे जड़ विकास, प्रभावी कल्लों की संख्या व दाना भार बढ़ता है।"
+      "ee": "Wider 20 × 20 cm geometry with cono-weeder aeration lowers plant-to-plant competition, promoting vigorous root systems, more productive tillers, and bolder grains.",
+      "eh": "कोनो-वीडर गुड़ाई के साथ 20 × 20 सेमी की दूरी पौधों की आपसी प्रतिस्पर्धा घटाती है, जिससे मजबूत जड़ें, अधिक प्रभावी कल्ले और मोटे दाने बनते हैं।"
     },
     {
       "s": "A",
@@ -1438,23 +1438,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Azadirachtin acts as a potent antifeedant, repellent, oviposition deterrent, and insect growth regulator (IGR) that disrupts ecdysone release and moulting \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एज़ाडिरेक्टिन भोजन-रोधी (एंटीफीडेंट), विकर्षक व कीट वृद्धि नियामक (एकडाइसोन अवरोधक) के रूप में कार्य करता है।\"?",
+      "qe": "What is the primary insecticidal mode of action of neem-derived azadirachtin?",
+      "qh": "नीम से प्राप्त एजाडिरेक्टिन की प्रमुख कीटनाशक क्रिया-विधि क्या है?",
       "oe": [
-        "Minus 196 degrees Celsius",
-        "Pendimethalin",
-        "Active acidity",
-        "Antifeedant and ecdysone antagonist"
+        "Acetylcholinesterase enzyme inhibition",
+        "Voltage-gated sodium channel opening",
+        "Nicotinic acetylcholine receptor binding",
+        "Antifeedant and ecdysone hormone antagonist"
       ],
       "oh": [
-        "माइनस 196 डिग्री सेल्सियस",
-        "पेंडीमेथालिन",
-        "सक्रिय अम्लता",
-        "भोजन-रोधी व एकडाइसोन विरोधी"
+        "एसिटाइलकोलिनेस्टरेज एंजाइम अवरोधन",
+        "वोल्टेज-गेटेड सोडियम चैनल खोलना",
+        "निकोटिनिक एसिटाइलकोलाइन ग्राही बंधन",
+        "अभक्षणी (एंटीफीडेंट) एवं एक्डाइसोन विरोधी"
       ],
       "a": 3,
-      "ee": "Verified concept: Antifeedant and ecdysone antagonist — Azadirachtin acts as a potent antifeedant, repellent, oviposition deterrent, and insect growth regulator (IGR) that disrupts ecdysone release and moulting without harming most predators.",
-      "eh": "सत्यापित तथ्य: भोजन-रोधी व एकडाइसोन विरोधी — एज़ाडिरेक्टिन भोजन-रोधी (एंटीफीडेंट), विकर्षक व कीट वृद्धि नियामक (एकडाइसोन अवरोधक) के रूप में कार्य करता है।"
+      "ee": "Azadirachtin acts as a potent antifeedant, repellent, oviposition deterrent, and insect growth regulator by disrupting ecdysone release and moulting.",
+      "eh": "एजाडिरेक्टिन एक प्रभावी एंटीफीडेंट, प्रतिकर्षक, अंडरोपण अवरोधक और कीट वृद्धि नियामक है जो एक्डाइसोन स्राव और निर्मोचन को बाधित करता है।"
     },
     {
       "s": "A",
@@ -1543,23 +1543,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Mungbean Yellow Mosaic India Virus (MYMIV, Begomovirus) affects soybean, mungbean, and urdbean, vectored persistently by whitefly (Bemisia tabaci).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सोयाबीन, मूंग व उड़द का पीत मोज़ेक विषाणु सफेद मक्खी (Bemisia tabaci) द्वारा स्थायी रूप से फैलता है।\"?",
+      "qe": "Which insect vector transmits Mungbean Yellow Mosaic India Virus (MYMIV) in pulses?",
+      "qh": "दलहनों में मूंग पीत मोजेक इंडिया विषाणु (MYMIV) का संचरण किस कीट वाहक द्वारा होता है?",
       "oe": [
-        "Tomato Leaf Curl Virus (ToLCV)",
+        "Aphis craccivora",
         "Bemisia tabaci",
-        "Reducing water and increasing sun",
-        "Brassica rapa × Brassica nigra"
+        "Megalurothrips distalis",
+        "Ophiomyia phaseoli"
       ],
       "oh": [
-        "टमाटर पर्ण कुंचन विषाणु (ToLCV)",
-        "बेमिसिया टैबैसी",
-        "सिंचाई घटाकर धूप बढ़ाना",
-        "ब्रैसिका रापा × ब्रैसिका नाइग्रा"
+        "एफिस क्रैसिवोरा",
+        "बेमिसिया टैबेसाई",
+        "मेगाल्यूरोथ्रिप्स डिस्टैलिस",
+        "ओफियोमाइया फेजियोलाई"
       ],
       "a": 1,
-      "ee": "Verified concept: Bemisia tabaci — Mungbean Yellow Mosaic India Virus (MYMIV, Begomovirus) affects soybean, mungbean, and urdbean, vectored persistently by whitefly (Bemisia tabaci).",
-      "eh": "सत्यापित तथ्य: बेमिसिया टैबैसी — सोयाबीन, मूंग व उड़द का पीत मोज़ेक विषाणु सफेद मक्खी (Bemisia tabaci) द्वारा स्थायी रूप से फैलता है।"
+      "ee": "MYMIV (Begomovirus) affects mungbean, urdbean, and soybean and is persistently transmitted by the whitefly Bemisia tabaci.",
+      "eh": "MYMIV (बेगोमोवायरस) मूंग, उड़द और सोयाबीन को प्रभावित करता है तथा सफेद मक्खी (बेमिसिया टैबेसाई) द्वारा स्थायी रूप से संचरित होता है।"
     },
     {
       "s": "A",
@@ -1648,23 +1648,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Carotenoids (beta-carotene, lutein, zeaxanthin via xanthophyll cycle) harvest blue light and dissipate excess excitation energy as heat, preventing singlet\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"कैरोटीनॉइड्स (कैरोटीन व ज़ैंथोफिल) नीला प्रकाश अवशोषित करते हैं और अतिरिक्त ऊर्जा को ऊष्मा में बदलकर क्लोरोफिल को प्रकाश-ऑक्सीकरण से बचाते हैं।\"?",
+      "qe": "Which accessory photosynthetic pigments harvest blue light and protect chlorophyll from photo-oxidation by dissipating excess energy as heat?",
+      "qh": "कौन-से सहायक प्रकाश-संश्लेषी वर्णक नीले प्रकाश को अवशोषित कर अतिरिक्त ऊर्जा को ऊष्मा के रूप में विसर्जित करते हैं और क्लोरोफिल को प्रकाश-ऑक्सीकरण से बचाते हैं?",
       "oe": [
-        "Dr. B.P. Pal",
-        "Carotenoids (Carotenes & Xanthophylls)",
-        "Two leaves and a terminal bud",
-        "Pentalonia nigronervosa (Banana aphid)"
+        "Anthocyanins and betalains",
+        "Phycobilins and phycoerythrin",
+        "Flavonoids and tannins",
+        "Carotenoids (Carotenes & Xanthophylls)"
       ],
       "oh": [
-        "डॉ. बी.पी. पाल",
-        "कैरोटीनॉइड्स (कैरोटीन व ज़ैंथोफिल)",
-        "दो कोमल पत्तियाँ और एक कली",
-        "पेंटालोनिया नाइग्रोनर्वोसा (केला माहूँ)"
+        "एंथोसायनिन और बीटालेन",
+        "फाइकोबिलिन और फाइकोएरिथ्रिन",
+        "फ्लेवोनॉइड और टैनिन",
+        "कैरोटीनॉइड्स (कैरोटीन व ज़ैंथोफिल)"
       ],
-      "a": 1,
-      "ee": "Verified concept: Carotenoids (Carotenes & Xanthophylls) — Carotenoids (beta-carotene, lutein, zeaxanthin via xanthophyll cycle) harvest blue light and dissipate excess excitation energy as heat, preventing singlet oxygen photo-damage.",
-      "eh": "सत्यापित तथ्य: कैरोटीनॉइड्स (कैरोटीन व ज़ैंथोफिल) — कैरोटीनॉइड्स (कैरोटीन व ज़ैंथोफिल) नीला प्रकाश अवशोषित करते हैं और अतिरिक्त ऊर्जा को ऊष्मा में बदलकर क्लोरोफिल को प्रकाश-ऑक्सीकरण से बचाते हैं।"
+      "a": 3,
+      "ee": "Carotenoids—including carotenes and xanthophylls (via the xanthophyll cycle)—harvest blue light and dissipate excess excitation energy as heat, preventing singlet-oxygen damage.",
+      "eh": "कैरोटीनॉइड्स (कैरोटीन व ज़ैंथोफिल) नीला प्रकाश अवशोषित करते हैं और अतिरिक्त ऊर्जा को ऊष्मा में बदलकर क्लोरोफिल को प्रकाश-ऑक्सीकरण से सुरक्षित रखते हैं।"
     },
     {
       "s": "A",
@@ -1753,23 +1753,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"NDVI = (NIR - Red) / (NIR + Red). Healthy chlorophyll absorbs Red light strongly while leaf mesophyll reflects Near-Infrared (NIR) strongly, giving NDVI va\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"NDVI = (NIR - Red) / (NIR + Red); स्वस्थ क्लोरोफिल लाल प्रकाश अवशोषित और निकट-अवरक्त (NIR) परावर्तित करता है।\"?",
+      "qe": "Which two spectral bands are combined to compute the Normalized Difference Vegetation Index (NDVI)?",
+      "qh": "सामान्यीकृत अंतर वनस्पति सूचकांक (NDVI) की गणना में किन दो स्पेक्ट्रल बैंड का उपयोग होता है?",
       "oe": [
-        "Shredded citrus peels remain suspended",
+        "Blue and Green bands",
+        "Green and Thermal IR bands",
         "Near-Infrared and Red bands",
-        "Fusarium, Curvularia and Phoma",
-        "Two leaves and a terminal bud"
+        "Microwave and Ultraviolet bands"
       ],
       "oh": [
-        "कटे नींबू छिलके निलंबित रहते हैं",
-        "निकट-अवरक्त और लाल बैंड",
-        "फ्यूजेरियम, कर्वेलेरिया और फोमा",
-        "दो कोमल पत्तियाँ और एक कली"
+        "नीला और हरा बैंड",
+        "हरा और थर्मल इन्फ्रारेड बैंड",
+        "निकट-अवरक्त (NIR) और लाल बैंड",
+        "माइक्रोवेव और पराबैंगनी बैंड"
       ],
-      "a": 1,
-      "ee": "Verified concept: Near-Infrared and Red bands — NDVI = (NIR - Red) / (NIR + Red). Healthy chlorophyll absorbs Red light strongly while leaf mesophyll reflects Near-Infrared (NIR) strongly, giving NDVI values from +0.6 to +0.9.",
-      "eh": "सत्यापित तथ्य: निकट-अवरक्त और लाल बैंड — NDVI = (NIR - Red) / (NIR + Red); स्वस्थ क्लोरोफिल लाल प्रकाश अवशोषित और निकट-अवरक्त (NIR) परावर्तित करता है।"
+      "a": 2,
+      "ee": "NDVI = (NIR − Red) / (NIR + Red). Healthy chlorophyll strongly absorbs Red light while leaf mesophyll strongly reflects Near-Infrared (NIR) radiation.",
+      "eh": "NDVI = (NIR − Red) / (NIR + Red) होता है। स्वस्थ पर्णहरित लाल प्रकाश अवशोषित करता है जबकि पत्ती का मेसोफिल निकट-अवरक्त (NIR) किरणों को परावर्तित करता है।"
     },
     {
       "s": "A",
@@ -1858,23 +1858,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"The recessive self-pruning (sp) gene terminates sympodial shoot growth in a flower cluster, producing compact determinate plants with synchronized ripening\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"अप्रभावी सेल्फ-प्रूनिंग (sp) जीन सीमित (Determinate) झाड़ीनुमा वृद्धि और एक साथ फल परिपक्वता प्रदान करता है।\"?",
+      "qe": "Which recessive gene produces compact, determinate growth habit with synchronized ripening in tomato?",
+      "qh": "टमाटर में कौन सा अप्रभावी जीन सघन निर्धारित वृद्धि और समकालिक पकने का गुण प्रदान करता है?",
       "oe": [
         "Self-pruning (sp) gene",
-        "Fusarium, Curvularia and Phoma",
-        "15 months to 5 years",
-        "Two leaves and a terminal bud"
+        "Dwarfing (Rht-B1) gene",
+        "Semi-dwarf (sd1) gene",
+        "Brown midrib (bmr) gene"
       ],
       "oh": [
         "सेल्फ-प्रूनिंग (sp) जीन",
-        "फ्यूजेरियम, कर्वेलेरिया और फोमा",
-        "15 माह से 5 वर्ष तक",
-        "दो कोमल पत्तियाँ और एक कली"
+        "बौनापन (Rht-B1) जीन",
+        "अर्ध-बौना (sd1) जीन",
+        "ब्राउन मिडरिब (bmr) जीन"
       ],
       "a": 0,
-      "ee": "Verified concept: Self-pruning (sp) gene — The recessive self-pruning (sp) gene terminates sympodial shoot growth in a flower cluster, producing compact determinate plants with synchronized ripening.",
-      "eh": "सत्यापित तथ्य: सेल्फ-प्रूनिंग (sp) जीन — अप्रभावी सेल्फ-प्रूनिंग (sp) जीन सीमित (Determinate) झाड़ीनुमा वृद्धि और एक साथ फल परिपक्वता प्रदान करता है।"
+      "ee": "The recessive self-pruning (sp) gene terminates sympodial shoot growth in a flower cluster, yielding compact determinate plants suitable for synchronized ripening.",
+      "eh": "अप्रभावी सेल्फ-प्रूनिंग (sp) जीन सिम्पोडियल प्ररोह वृद्धि को पुष्पगुच्छ पर समाप्त कर देता है, जिससे पौधे सघन निर्धारित और एकसाथ पकने वाले बनते हैं।"
     },
     {
       "s": "A",
@@ -2068,23 +2068,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Cotton whitefly (Bemisia tabaci, Aleyrodidae) transmits CLCuV persistently and causes sticky lint/sooty mold; Amrasca causes 'hopper burn' with downward cu\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सफेद मक्खी (Bemisia tabaci) कपास पर्ण कुंचन विषाणु (CLCuV) का एकमात्र वाहक है और मधुरस से काली फफूँद फैलाती है।\"?",
+      "qe": "Which insect vector transmits Cotton Leaf Curl Virus (CLCuV) persistently and causes sticky lint?",
+      "qh": "कौन सा कीट वाहक कपास पत्ती मरोड़ विषाणु (CLCuV) का स्थायी संचरण करता है और चिपचिपी रुई बनाता है?",
       "oe": [
-        "Bemisia tabaci (Whitefly)",
-        "Offshoots (Suckers)",
-        "0.5% N, 0.2% P2O5, 0.5% K2O",
-        "Boron deficiency"
+        "Amrasca biguttula biguttula",
+        "Bemisia tabaci",
+        "Aphis gossypii",
+        "Thrips tabaci"
       ],
       "oh": [
-        "बेमिसिया टैबेसाई (सफेद मक्खी)",
-        "ऑफशूट्स (पुत्तियाँ)",
-        "0.5% N, 0.2% P2O5, 0.5% K2O",
-        "बोरॉन की कमी"
+        "अमरास्का बिगुटुला बिगुटुला",
+        "बेमिसिया टैबेसाई",
+        "एफिस गॉसिपाई",
+        "थ्रिप्स टैबेसाई"
       ],
-      "a": 0,
-      "ee": "Verified concept: Bemisia tabaci (Whitefly) — Cotton whitefly (Bemisia tabaci, Aleyrodidae) transmits CLCuV persistently and causes sticky lint/sooty mold; Amrasca causes 'hopper burn' with downward curling.",
-      "eh": "सत्यापित तथ्य: बेमिसिया टैबेसाई (सफेद मक्खी) — सफेद मक्खी (Bemisia tabaci) कपास पर्ण कुंचन विषाणु (CLCuV) का एकमात्र वाहक है और मधुरस से काली फफूँद फैलाती है।"
+      "a": 1,
+      "ee": "Cotton whitefly (Bemisia tabaci, Aleyrodidae) persistently transmits CLCuV and excretes honeydew leading to sticky lint and sooty mold.",
+      "eh": "कपास की सफेद मक्खी (बेमिसिया टैबेसाई, एलीरोडिडी) CLCuV का स्थायी संचरण करती है और हनीड्यू स्रावित कर चिपचिपी रुई तथा सूटी मोल्ड उत्पन्न करती है।"
     },
     {
       "s": "A",

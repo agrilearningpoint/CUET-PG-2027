@@ -94,23 +94,23 @@
     {
       "s": "A",
       "source_type": "Combined_N41_N42",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Golden Rice expresses phytoene synthase (psy, from daffodil in GR1 / maize in GR2) and carotene desaturase (crtI, from Erwinia uredovora) to synthesize pro\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"गोल्डन राइस में फाइटोईन सिंथेज़ (psy) और कैरोटीन डीसैचुरेज़ (crtI) जीन डालकर चावल के भ्रूणपोष में प्रोविटामिन-A (बीटा-कैरोटीन) बनाया गया।\"?",
+      "qe": "Which pair of transgenes was introduced into Golden Rice to enable provitamin-A (beta-carotene) biosynthesis in the endosperm?",
+      "qh": "गोल्डन राइस के भ्रूणपोष में प्रोविटामिन-A (बीटा-कैरोटीन) संश्लेषण हेतु किस जीन युग्म का समावेश किया गया था?",
       "oe": [
+        "bar and pat genes",
+        "cry1Ac and cry2Ab genes",
         "psy and crtI genes",
-        "Mango, Banana, Papaya",
-        "Lower capital cost and zero power dependence",
-        "Globodera rostochiensis"
+        "nptII and gus genes"
       ],
       "oh": [
+        "bar और pat जीन",
+        "cry1Ac और cry2Ab जीन",
         "psy और crtI जीन",
-        "आम, केला, पपीता",
-        "कम पूँजी लागत और बिजली पर शून्य निर्भरता",
-        "ग्लोबोडेरा रोस्टोकिएन्सिस"
+        "nptII और gus जीन"
       ],
-      "a": 0,
-      "ee": "Verified concept: psy and crtI genes — Golden Rice expresses phytoene synthase (psy, from daffodil in GR1 / maize in GR2) and carotene desaturase (crtI, from Erwinia uredovora) to synthesize provitamin A.",
-      "eh": "सत्यापित तथ्य: psy और crtI जीन — गोल्डन राइस में फाइटोईन सिंथेज़ (psy) और कैरोटीन डीसैचुरेज़ (crtI) जीन डालकर चावल के भ्रूणपोष में प्रोविटामिन-A (बीटा-कैरोटीन) बनाया गया।"
+      "a": 2,
+      "ee": "Golden Rice expresses phytoene synthase (psy, from daffodil in GR1 or maize in GR2) and carotene desaturase (crtI, from Erwinia uredovora) to synthesize beta-carotene in rice endosperm.",
+      "eh": "गोल्डन राइस में फाइटोईन सिंथेज़ (psy) और कैरोटीन डीसैचुरेज़ (crtI, Erwinia uredovora से) जीन डालकर चावल के भ्रूणपोष में बीटा-कैरोटीन बनाया गया।"
     },
     {
       "s": "A",
@@ -199,44 +199,44 @@
     {
       "s": "A",
       "source_type": "Combined_N41_N42",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extended to animal husbandr\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"किसान क्रेडिट कार्ड (KCC, 1998) आर.वी. गुप्ता समिति की अनुशंसा पर शुरू किया गया; 2019 में इसे पशुपालन व मत्स्यपालन तक विस्तारित किया गया।\"?",
+      "qe": "The Kisan Credit Card (KCC) scheme launched in 1998 was based on the recommendations of which committee?",
+      "qh": "वर्ष 1998 में प्रारंभ की गई किसान क्रेडिट कार्ड (KCC) योजना किस समिति की अनुशंसाओं पर आधारित थी?",
       "oe": [
+        "Narasimham Committee",
         "R.V. Gupta Committee",
-        "Probabilities are measurable",
-        "Glutamate-gated chloride channels",
-        "Repeated vegetative cutting back to vM3"
+        "Gadgil Committee",
+        "Swaminathan Commission"
       ],
       "oh": [
+        "नरसिम्हम समिति",
         "आर.वी. गुप्ता समिति",
-        "संभावनाएँ मापी जा सकती हैं",
-        "ग्लूटामेट-गेटेड क्लोराइड चैनल",
-        "vM3 तक बार-बार कायिक कटाई-प्रवर्धन द्वारा"
+        "गाडगिल समिति",
+        "स्वामीनाथन आयोग"
       ],
-      "a": 0,
-      "ee": "Verified concept: R.V. Gupta Committee — KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations (model scheme drafted by NABARD). In 2019, KCC was extended to animal husbandry and fisheries farmers.",
-      "eh": "सत्यापित तथ्य: आर.वी. गुप्ता समिति — किसान क्रेडिट कार्ड (KCC, 1998) आर.वी. गुप्ता समिति की अनुशंसा पर शुरू किया गया; 2019 में इसे पशुपालन व मत्स्यपालन तक विस्तारित किया गया।"
+      "a": 1,
+      "ee": "KCC was introduced in 1998 based on the R.V. Gupta Committee recommendations, with the model scheme drafted by NABARD. In 2019, it was extended to animal husbandry and fisheries farmers.",
+      "eh": "किसान क्रेडिट कार्ड (KCC, 1998) आर.वी. गुप्ता समिति की अनुशंसा पर शुरू किया गया था और इसका मॉडल NABARD ने तैयार किया। 2019 में इसे पशुपालन व मत्स्यपालन तक विस्तारित किया गया।"
     },
     {
       "s": "A",
       "source_type": "Combined_N01_N02",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Heterozygous reciprocal translocations form a pachytene cross and Metaphase-I ring/chain of 4 chromosomes; adjacent disjunction yields ~50% inviable gamete\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"विषमयुग्मजी पारस्परिक स्थानांतरण में गैर-समजात गुणसूत्र खंड बदलते हैं, जिससे मेटाफेज़-I में वलय/शृंखला चतुःसंयोजक और ~50% बंध्यता उत्पन्न होती है।\"?",
+      "qe": "Which structural chromosomal change produces a cross-shaped figure at pachytene and a ring or chain of four chromosomes at metaphase-I?",
+      "qh": "कौन-सा गुणसूत्रीय संरचनात्मक परिवर्तन पैकीटीन में क्रॉस-आकार की संरचना तथा मेटाफेज-I में चार गुणसूत्रों का वलय या श्रृंखला बनाता है?",
       "oe": [
-        "Agriculture Insurance Company of India",
+        "Paracentric inversion",
         "Reciprocal translocation",
-        "Glyoxylate cycle",
-        "Abamectin / Emamectin"
+        "Interstitial deletion",
+        "Tandem duplication"
       ],
       "oh": [
-        "एग्रीकल्चर इंश्योरेंस कंपनी ऑफ इंडिया",
+        "पैरासेंट्रिक प्रतिलोमन",
         "पारस्परिक स्थानांतरण",
-        "ग्लाइऑक्सिलेट चक्र",
-        "एबामेक्टिन / इमामेक्टिन"
+        "अंतरालीय विलोपन",
+        "टैंडम द्विगुणन"
       ],
       "a": 1,
-      "ee": "Verified concept: Reciprocal translocation — Heterozygous reciprocal translocations form a pachytene cross and Metaphase-I ring/chain of 4 chromosomes; adjacent disjunction yields ~50% inviable gametes (semi-sterility).",
-      "eh": "सत्यापित तथ्य: पारस्परिक स्थानांतरण — विषमयुग्मजी पारस्परिक स्थानांतरण में गैर-समजात गुणसूत्र खंड बदलते हैं, जिससे मेटाफेज़-I में वलय/शृंखला चतुःसंयोजक और ~50% बंध्यता उत्पन्न होती है।"
+      "ee": "Heterozygous reciprocal translocations form a pachytene cross and a metaphase-I ring or chain of four chromosomes, with adjacent disjunction causing ~50% semi-sterility.",
+      "eh": "विषमयुग्मजी पारस्परिक स्थानांतरण पैकीटीन में क्रॉस और मेटाफेज-I में 4 गुणसूत्रों का वलय/श्रृंखला बनाता है; आसन्न वियोजन से ~50% अर्ध-बंध्यता होती है।"
     },
     {
       "s": "A",
@@ -304,23 +304,23 @@
     {
       "s": "A",
       "source_type": "Combined_N41_N42",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Dupuit originated the idea, and Alfred Marshall formally developed and popularized Consumer's Surplus (= Willingness to pay − Actual price paid) in Princip\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"उपभोक्ता की बचत (देने की तत्परता − वास्तविक भुगतान) की अवधारणा को अल्फ्रेड मार्शल ने अपनी पुस्तक 'प्रिंसिपल्स ऑफ इकोनॉमिक्स' (1890) में लोकप्रिय बनाया।\"?",
+      "qe": "Which economist formally developed and popularized the concept of 'Consumer's Surplus' in 'Principles of Economics' (1890)?",
+      "qh": "'प्रिंसिपल्स ऑफ इकोनॉमिक्स' (1890) में 'उपभोक्ता की बचत' (Consumer's Surplus) की अवधारणा को किस अर्थशास्त्री ने विकसित और लोकप्रिय बनाया?",
       "oe": [
-        "Shoemaker-McLean-Pratt method",
-        "Jethro Tull",
-        "Synthesized de novo after infection",
+        "Adam Smith",
+        "David Ricardo",
+        "John Maynard Keynes",
         "Alfred Marshall"
       ],
       "oh": [
-        "शूमेकर-मैकलीन-प्रैट विधि",
-        "जेथ्रो टुल",
-        "संक्रमण के बाद नए सिरे से संश्लेषित",
+        "एडम स्मिथ",
+        "डेविड रिकार्डो",
+        "जॉन मेनार्ड कीन्स",
         "अल्फ्रेड मार्शल"
       ],
       "a": 3,
-      "ee": "Verified concept: Alfred Marshall — Dupuit originated the idea, and Alfred Marshall formally developed and popularized Consumer's Surplus (= Willingness to pay − Actual price paid) in Principles of Economics (1890).",
-      "eh": "सत्यापित तथ्य: अल्फ्रेड मार्शल — उपभोक्ता की बचत (देने की तत्परता − वास्तविक भुगतान) की अवधारणा को अल्फ्रेड मार्शल ने अपनी पुस्तक 'प्रिंसिपल्स ऑफ इकोनॉमिक्स' (1890) में लोकप्रिय बनाया।"
+      "ee": "While Dupuit originated the idea, Alfred Marshall formally developed and popularized Consumer's Surplus (willingness to pay minus actual price paid) in Principles of Economics (1890).",
+      "eh": "हालाँकि डुप्यूइट ने इसका प्रारंभिक विचार दिया था, परंतु अल्फ्रेड मार्शल ने अपनी पुस्तक 'प्रिंसिपल्स ऑफ इकोनॉमिक्स' (1890) में उपभोक्ता की बचत की अवधारणा को औपचारिक रूप दिया।"
     },
     {
       "s": "A",
@@ -388,44 +388,44 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Lignans such as sesamol, sesamin, and sesamolin act as potent natural antioxidants in sesame oil, granting exceptional shelf stability without artificial p\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"तिल के तेल में प्राकृतिक एंटीऑक्सीडेंट सेसमोल और सेसमोलिन पाए जाते हैं जो तेल को लंबे समय तक खराब होने से बचाते हैं।\"?",
+      "qe": "Which natural lignan antioxidants are responsible for the exceptional shelf stability of sesame oil?",
+      "qh": "तिल के तेल की असाधारण भंडारण स्थिरता (शेल्फ लाइफ) के लिए कौन-से प्राकृतिक लिग्नान एंटीऑक्सीडेंट उत्तरदायी हैं?",
       "oe": [
+        "Erucic acid and glucosinolate",
+        "Gossypol and cyclopropenoid",
         "Sesamol and sesamolin",
-        "Removing off-type and diseased plants",
-        "1.00 litre",
-        "1.00 ha/h"
+        "Ricin and ricinoleic acid"
       ],
       "oh": [
+        "इरुसिक अम्ल और ग्लूकोसिनोलेट",
+        "गॉसिपोल और साइक्लोप्रोपेनॉइड",
         "सेसमोल और सेसमोलिन",
-        "विजातीय व रोगग्रस्त पौधे उखाड़ना",
-        "1.00 लीटर",
-        "1.00 हे/घंटा"
+        "रिसिन और रिसिनोलीक अम्ल"
       ],
-      "a": 0,
-      "ee": "Verified concept: Sesamol and sesamolin — Lignans such as sesamol, sesamin, and sesamolin act as potent natural antioxidants in sesame oil, granting exceptional shelf stability without artificial preservatives.",
-      "eh": "सत्यापित तथ्य: सेसमोल और सेसमोलिन — तिल के तेल में प्राकृतिक एंटीऑक्सीडेंट सेसमोल और सेसमोलिन पाए जाते हैं जो तेल को लंबे समय तक खराब होने से बचाते हैं।"
+      "a": 2,
+      "ee": "Natural lignans such as sesamol, sesamin, and sesamolin act as potent antioxidants in sesame oil, preventing rancidity without artificial preservatives.",
+      "eh": "तिल के तेल में सेसमोल, सेसमिन और सेसमोलिन जैसे प्राकृतिक लिग्नान एंटीऑक्सीडेंट पाए जाते हैं, जो तेल को लंबे समय तक खराब होने से बचाते हैं।"
     },
     {
       "s": "A",
       "source_type": "Combined_N41_N42",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Isomorphous substitution (e.g., Al3+ replacing Si4+ in tetrahedral sheets or Mg2+ replacing Al3+ in octahedral sheets) creates pH-independent permanent neg\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"चतुष्फलकीय या अष्टफलकीय परतों में उच्च संयोजकता आयन का निम्न संयोजकता आयन से समाकृतिक प्रतिस्थापन (Isomorphous substitution) स्थायी ऋण आवेश बनाता है।\"?",
+      "qe": "What is the primary origin of pH-independent permanent negative charge in silicate clay minerals?",
+      "qh": "सिलिकेट मृत्तिका (क्ले) खनिजों में pH-स्वतंत्र स्थायी ऋणात्मक आवेश का मुख्य कारण क्या है?",
       "oe": [
-        "Mango, Banana, Papaya",
-        "Breaking soil capillary continuity to surface",
-        "Azure blue tag",
-        "Isomorphous substitution in lattice"
+        "Dissociation of edge OH groups",
+        "Isomorphous substitution in lattice",
+        "Oxidation of organic humus",
+        "Precipitation of iron oxides"
       ],
       "oh": [
-        "आम, केला, पपीता",
-        "सतह तक केशिका निरंतरता तोड़कर",
-        "एज़्योर नीला टैग",
-        "जालक में समाकृतिक प्रतिस्थापन से"
+        "किनारे के OH समूहों का वियोजन",
+        "जालक में समाकृतिक प्रतिस्थापन",
+        "जैविक ह्यूमस का ऑक्सीकरण",
+        "लौह ऑक्साइड का अवक्षेपण"
       ],
-      "a": 3,
-      "ee": "Verified concept: Isomorphous substitution in lattice — Isomorphous substitution (e.g., Al3+ replacing Si4+ in tetrahedral sheets or Mg2+ replacing Al3+ in octahedral sheets) creates pH-independent permanent negative charge.",
-      "eh": "सत्यापित तथ्य: जालक में समाकृतिक प्रतिस्थापन से — चतुष्फलकीय या अष्टफलकीय परतों में उच्च संयोजकता आयन का निम्न संयोजकता आयन से समाकृतिक प्रतिस्थापन (Isomorphous substitution) स्थायी ऋण आवेश बनाता है।"
+      "a": 1,
+      "ee": "Isomorphous substitution—such as Al3+ replacing Si4+ in tetrahedral sheets or Mg2+ replacing Al3+ in octahedral sheets—generates permanent, pH-independent negative charge.",
+      "eh": "चतुष्फलकीय परतों में Si4+ के स्थान पर Al3+ या अष्टफलकीय परतों में Al3+ के स्थान पर Mg2+ के समाकृतिक प्रतिस्थापन (Isomorphous substitution) से स्थायी ऋणात्मक आवेश उत्पन्न होता है।"
     },
     {
       "s": "A",
@@ -514,23 +514,23 @@
     {
       "s": "A",
       "source_type": "Combined_N41_N42",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Thysanoptera (thrips) have fringed wings and bladder-footed tarsi (Physopoda); Thysanura are wingless silverfish; Trichoptera are hairy-winged caddisflies.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"थाइसैनोप्टेरा (थ्रिप्स) में झालरदार पंख और थैलीनुमा टार्सस होते हैं, जबकि थाइसैन्यूरा पंखहीन सिल्वरफिश का गण है।\"?",
+      "qe": "Insects with fringed wings and bladder-footed tarsi (thrips) belong to which order?",
+      "qh": "झालरदार पंखों और थैलीनुमा टार्सस वाले कीट (थ्रिप्स) किस गण (Order) से संबंधित हैं?",
       "oe": [
-        "No crop residue",
-        "Thysanoptera",
-        "Perlite",
-        "Hydrostatic turgor pressure"
+        "Thysanura",
+        "Trichoptera",
+        "Hemiptera",
+        "Thysanoptera"
       ],
       "oh": [
-        "कोई फसल अवशेष नहीं",
-        "थाइसैनोप्टेरा",
-        "पर्लाइट",
-        "द्रवस्थैतिक स्फीति दाब"
+        "थाइसैन्यूरा",
+        "ट्राइकोप्टेरा",
+        "हेमिप्टेरा",
+        "थाइसैनोप्टेरा"
       ],
-      "a": 1,
-      "ee": "Verified concept: Thysanoptera — Thysanoptera (thrips) have fringed wings and bladder-footed tarsi (Physopoda); Thysanura are wingless silverfish; Trichoptera are hairy-winged caddisflies.",
-      "eh": "सत्यापित तथ्य: थाइसैनोप्टेरा — थाइसैनोप्टेरा (थ्रिप्स) में झालरदार पंख और थैलीनुमा टार्सस होते हैं, जबकि थाइसैन्यूरा पंखहीन सिल्वरफिश का गण है।"
+      "a": 3,
+      "ee": "Thrips belong to the order Thysanoptera (Physopoda), characterized by fringed wings and eversible bladder-like tarsi; Thysanura are wingless silverfish and Trichoptera are caddisflies.",
+      "eh": "थ्रिप्स थाइसैनोप्टेरा गण से संबंधित हैं जिनमें झालरदार पंख और थैलीनुमा टार्सस होते हैं। थाइसैन्यूरा पंखहीन सिल्वरफिश और ट्राइकोप्टेरा कैडिसफ्लाई का गण है।"
     }
   ]
 }

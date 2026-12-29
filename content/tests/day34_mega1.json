@@ -73,44 +73,44 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Azadirachtin acts as a potent antifeedant, repellent, oviposition deterrent, and insect growth regulator (IGR) that disrupts ecdysone release and moulting \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एज़ाडिरेक्टिन भोजन-रोधी (एंटीफीडेंट), विकर्षक व कीट वृद्धि नियामक (एकडाइसोन अवरोधक) के रूप में कार्य करता है।\"?",
+      "qe": "What is the primary insecticidal mode of action of neem-derived azadirachtin?",
+      "qh": "नीम से प्राप्त एजाडिरेक्टिन की प्रमुख कीटनाशक क्रिया-विधि क्या है?",
       "oe": [
-        "Minus 196 degrees Celsius",
-        "Pendimethalin",
-        "Active acidity",
-        "Antifeedant and ecdysone antagonist"
+        "Acetylcholinesterase enzyme inhibition",
+        "Voltage-gated sodium channel opening",
+        "Nicotinic acetylcholine receptor binding",
+        "Antifeedant and ecdysone hormone antagonist"
       ],
       "oh": [
-        "माइनस 196 डिग्री सेल्सियस",
-        "पेंडीमेथालिन",
-        "सक्रिय अम्लता",
-        "भोजन-रोधी व एकडाइसोन विरोधी"
+        "एसिटाइलकोलिनेस्टरेज एंजाइम अवरोधन",
+        "वोल्टेज-गेटेड सोडियम चैनल खोलना",
+        "निकोटिनिक एसिटाइलकोलाइन ग्राही बंधन",
+        "अभक्षणी (एंटीफीडेंट) एवं एक्डाइसोन विरोधी"
       ],
       "a": 3,
-      "ee": "Verified concept: Antifeedant and ecdysone antagonist — Azadirachtin acts as a potent antifeedant, repellent, oviposition deterrent, and insect growth regulator (IGR) that disrupts ecdysone release and moulting without harming most predators.",
-      "eh": "सत्यापित तथ्य: भोजन-रोधी व एकडाइसोन विरोधी — एज़ाडिरेक्टिन भोजन-रोधी (एंटीफीडेंट), विकर्षक व कीट वृद्धि नियामक (एकडाइसोन अवरोधक) के रूप में कार्य करता है।"
+      "ee": "Azadirachtin acts as a potent antifeedant, repellent, oviposition deterrent, and insect growth regulator by disrupting ecdysone release and moulting.",
+      "eh": "एजाडिरेक्टिन एक प्रभावी एंटीफीडेंट, प्रतिकर्षक, अंडरोपण अवरोधक और कीट वृद्धि नियामक है जो एक्डाइसोन स्राव और निर्मोचन को बाधित करता है।"
     },
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"ICAR–DWR is located at Jabalpur (MP); CIAE is at Bhopal (MP), CRIDA at Hyderabad, and CSSRI/IIWBR at Karnal.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ICAR–DWR जबलपुर (मध्य प्रदेश) में स्थित है; CIAE भोपाल में, CRIDA हैदराबाद में और CSSRI करनाल में स्थित है।\"?",
+      "qe": "Where is the ICAR–Directorate of Weed Research (ICAR–DWR) located?",
+      "qh": "भा.कृ.अनु.प.–खरपतवार अनुसंधान निदेशालय (ICAR–DWR) कहाँ स्थित है?",
       "oe": [
-        "0.50 percent",
-        "R layer",
+        "Bhopal, Madhya Pradesh",
         "Jabalpur, Madhya Pradesh",
-        "Percent Base Saturation"
+        "Karnal, Haryana",
+        "Hyderabad, Telangana"
       ],
       "oh": [
-        "0.50 प्रतिशत",
-        "R परत",
+        "भोपाल, मध्य प्रदेश",
         "जबलपुर, मध्य प्रदेश",
-        "क्षार संतृप्ति प्रतिशत"
+        "करनाल, हरियाणा",
+        "हैदराबाद, तेलंगाना"
       ],
-      "a": 2,
-      "ee": "Verified concept: Jabalpur, Madhya Pradesh — ICAR–DWR is located at Jabalpur (MP); CIAE is at Bhopal (MP), CRIDA at Hyderabad, and CSSRI/IIWBR at Karnal.",
-      "eh": "सत्यापित तथ्य: जबलपुर, मध्य प्रदेश — ICAR–DWR जबलपुर (मध्य प्रदेश) में स्थित है; CIAE भोपाल में, CRIDA हैदराबाद में और CSSRI करनाल में स्थित है।"
+      "a": 1,
+      "ee": "ICAR–DWR is located at Jabalpur, Madhya Pradesh. In contrast, CIAE is at Bhopal, CRIDA is at Hyderabad, and CSSRI and IIWBR are located at Karnal.",
+      "eh": "ICAR–DWR जबलपुर, मध्य प्रदेश में स्थित है। इसके विपरीत CIAE भोपाल में, CRIDA हैदराबाद में तथा CSSRI और IIWBR करनाल में स्थित हैं।"
     },
     {
       "s": "A",
@@ -199,23 +199,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"h²_ns = VA / VP measures the proportion of phenotypic variance due to fixable additive gene effects that respond directly to selection; broad-sense is VG /\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"संकीर्ण-अर्थ वंशागतित्व (VA / VP) केवल योगात्मक आनुवंशिक प्रसरण का अंश मापता है, जो चयन के प्रति सीधी प्रतिक्रिया देता है।\"?",
+      "qe": "Narrow-sense heritability (h²_ns) is defined as the ratio of which two genetic variance components?",
+      "qh": "संकीर्ण-अर्थ वंशागति (Narrow-sense heritability, h²_ns) को किन दो प्रसरण घटकों के अनुपात के रूप में परिभाषित किया जाता है?",
       "oe": [
+        "Total genetic variance to phenotypic variance",
+        "Dominance variance to genetic variance",
         "Additive genetic variance to phenotypic variance",
-        "Phytophthora infestans",
-        "Cuscuta campestris (Dodder)",
-        "Central Institute for Horticulture"
+        "Epistatic variance to environmental variance"
       ],
       "oh": [
-        "योगात्मक आनुवंशिक प्रसरण व दृश्यप्ररूप प्रसरण",
-        "फाइटोफ्थोरा इन्फेस्टैंस",
-        "कस्कुटा कैम्पेस्ट्रिस (अमरबेल)",
-        "केंद्रीय बागवानी संस्थान"
+        "कुल आनुवंशिक प्रसरण / दृश्यप्रारूप प्रसरण",
+        "प्रभाविता प्रसरण / आनुवंशिक प्रसरण",
+        "योज्य आनुवंशिक प्रसरण / दृश्यप्रारूप प्रसरण",
+        "एपिस्टैटिक प्रसरण / पर्यावरणीय प्रसरण"
       ],
-      "a": 0,
-      "ee": "Verified concept: Additive genetic variance to phenotypic variance — h²_ns = VA / VP measures the proportion of phenotypic variance due to fixable additive gene effects that respond directly to selection; broad-sense is VG / VP.",
-      "eh": "सत्यापित तथ्य: योगात्मक आनुवंशिक प्रसरण व दृश्यप्ररूप प्रसरण — संकीर्ण-अर्थ वंशागतित्व (VA / VP) केवल योगात्मक आनुवंशिक प्रसरण का अंश मापता है, जो चयन के प्रति सीधी प्रतिक्रिया देता है।"
+      "a": 2,
+      "ee": "Narrow-sense heritability (h²_ns = VA / VP) measures the proportion of phenotypic variance due to fixable additive gene effects that respond directly to selection.",
+      "eh": "संकीर्ण-अर्थ वंशागति (VA / VP) दृश्यप्रारूप प्रसरण के उस भाग को मापती है जो चयन के प्रति प्रतिक्रिया करने वाले योज्य जीन प्रभावों से आता है।"
     },
     {
       "s": "A",
@@ -262,65 +262,65 @@
     {
       "s": "A",
       "source_type": "Combined_N21_N22",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Manning's equation governs uniform open-channel gravity flow (grassed waterways, lined/unlined canals) from roughness coefficient (n), hydraulic radius (R)\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मैनिंग सूत्र खुली नालियों, घासयुक्त जलमार्गों व नहरों में गुरुत्वीय जल प्रवाह वेग की गणना करता है।\"?",
+      "qe": "Manning's equation is primarily used to estimate uniform gravity flow velocity in which hydraulic system?",
+      "qh": "मैनिंग का समीकरण मुख्य रूप से किस जलीय प्रणाली में एकसमान गुरुत्वीय प्रवाह वेग ज्ञात करने के लिए प्रयुक्त होता है?",
       "oe": [
-        "Photosystem II (P680)",
-        "Open irrigation channels and waterways",
-        "Fluctuating high temperatures",
-        "Softwood grafting"
+        "Pressurized drip laterals",
+        "Open irrigation channels",
+        "Deep tube-well aquifers",
+        "Centrifugal pump impellers"
       ],
       "oh": [
-        "प्रकाश-तंत्र II (P680)",
-        "खुली सिंचाई नालियों व जलमार्गों में",
-        "उच्च व अस्थिर तापमान",
-        "सॉफ्टवुड ग्राफ्टिंग"
+        "दाबयुक्त ड्रिप लेटरल",
+        "खुली सिंचाई नहरें एवं जलमार्ग",
+        "गहरे नलकूप जलभृत",
+        "अपकेंद्रीय पंप इम्पेलर"
       ],
       "a": 1,
-      "ee": "Verified concept: Open irrigation channels and waterways — Manning's equation governs uniform open-channel gravity flow (grassed waterways, lined/unlined canals) from roughness coefficient (n), hydraulic radius (R), and bed slope (S).",
-      "eh": "सत्यापित तथ्य: खुली सिंचाई नालियों व जलमार्गों में — मैनिंग सूत्र खुली नालियों, घासयुक्त जलमार्गों व नहरों में गुरुत्वीय जल प्रवाह वेग की गणना करता है।"
+      "ee": "Manning's equation governs uniform open-channel gravity flow in grassed waterways and lined/unlined canals using roughness coefficient (n), hydraulic radius (R), and bed slope (S).",
+      "eh": "मैनिंग का समीकरण खुरदरापन गुणांक (n), हाइड्रोलिक त्रिज्या (R) और तल ढाल (S) के आधार पर खुली सिंचाई नहरों व घासयुक्त जलमार्गों में एकसमान गुरुत्वीय प्रवाह का वर्णन करता है।"
     },
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"A Giffen good is a special inferior good where the negative income effect outweighs the substitution effect, producing an upward-sloping demand curve.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"गिफेन वस्तु एक विशेष निकृष्ट वस्तु है जहाँ ऋणात्मक आय प्रभाव प्रतिस्थापन प्रभाव से प्रबल होता है, जिससे मांग वक्र ऊपर की ओर झुकता है।\"?",
+      "qe": "Which type of good exhibits an upward-sloping demand curve because the negative income effect outweighs the substitution effect?",
+      "qh": "किस प्रकार की वस्तु में ऋणात्मक आय प्रभाव प्रतिस्थापन प्रभाव से अधिक होने के कारण मांग वक्र ऊपर की ओर झुकता है?",
       "oe": [
-        "Safflower (Carthamus tinctorius)",
-        "Black tip of mango",
-        "Giffen paradox good",
-        "0.30 (Relatively inelastic)"
+        "Normal convenience good",
+        "Complementary joint good",
+        "Giffen good",
+        "Elastic luxury good"
       ],
       "oh": [
-        "कुसुम (Carthamus tinctorius)",
-        "आम का ब्लैक टिप (काला सिरा)",
-        "गिफेन विरोधाभास वस्तु",
-        "0.30 (सापेक्षतः बेलोचदार)"
+        "सामान्य सुविधाजनक वस्तु",
+        "पूरक संयुक्त वस्तु",
+        "गिफिन वस्तु",
+        "लोचदार विलासिता वस्तु"
       ],
       "a": 2,
-      "ee": "Verified concept: Giffen paradox good — A Giffen good is a special inferior good where the negative income effect outweighs the substitution effect, producing an upward-sloping demand curve.",
-      "eh": "सत्यापित तथ्य: गिफेन विरोधाभास वस्तु — गिफेन वस्तु एक विशेष निकृष्ट वस्तु है जहाँ ऋणात्मक आय प्रभाव प्रतिस्थापन प्रभाव से प्रबल होता है, जिससे मांग वक्र ऊपर की ओर झुकता है।"
+      "ee": "A Giffen good is a rare inferior good whose negative income effect exceeds the substitution effect when price changes. As a result, quantity demanded moves directly with price, creating an upward-sloping demand curve.",
+      "eh": "गिफिन वस्तु एक विशेष निकृष्ट वस्तु है जिसमें कीमत परिवर्तन पर ऋणात्मक आय प्रभाव प्रतिस्थापन प्रभाव से अधिक होता है। परिणामस्वरूप कीमत बढ़ने पर इसकी मांग भी बढ़ती है और मांग वक्र ऊपर की ओर जाता है।"
     },
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sulfosulfuron (25 g/ha), Clodinafop-propargyl (60 g/ha), or Pinoxaden control isoproturon-resistant Phalaris minor in wheat; 2,4-D controls broadleaf weeds\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सल्फोसल्फ्यूरॉन या क्लोडिनैफॉप गेहूँ में आइसोप्रोट्यूरॉन-प्रतिरोधी गेहूँसा को नियंत्रित करते हैं; 2,4-D केवल चौड़ी पत्ती खरपतवारों पर कार्य करता है।\"?",
+      "qe": "Which post-emergence herbicide is effective against isoproturon-resistant Phalaris minor in wheat?",
+      "qh": "गेहूँ में आइसोप्रोटुरॉन-प्रतिरोधी फैलेरिस माइनर (गेहूँसा) के नियंत्रण के लिए कौन-सा पश्च-उद्गम शाकनाशी प्रभावी है?",
       "oe": [
-        "Sulfosulfuron / Clodinafop",
-        "R layer",
-        "Coleoptile",
-        "Current season's newly emerged shoots"
+        "2,4-D ethyl ester",
+        "Metsulfuron-methyl",
+        "Carfentrazone-ethyl",
+        "Sulfosulfuron"
       ],
       "oh": [
-        "सल्फोसल्फ्यूरॉन / क्लोडिनैफॉप",
-        "R परत",
-        "प्रांकुरचोल (कोलियोप्टाइल)",
-        "वर्तमान मौसम की नई निकली शाखाओं पर"
+        "2,4-डी एथिल एस्टर",
+        "मेटसल्फ्यूरॉन-मिथाइल",
+        "कारफेंट्राजोन-एथिल",
+        "सल्फोसल्फ्यूरॉन"
       ],
-      "a": 0,
-      "ee": "Verified concept: Sulfosulfuron / Clodinafop — Sulfosulfuron (25 g/ha), Clodinafop-propargyl (60 g/ha), or Pinoxaden control isoproturon-resistant Phalaris minor in wheat; 2,4-D controls broadleaf weeds only.",
-      "eh": "सत्यापित तथ्य: सल्फोसल्फ्यूरॉन / क्लोडिनैफॉप — सल्फोसल्फ्यूरॉन या क्लोडिनैफॉप गेहूँ में आइसोप्रोट्यूरॉन-प्रतिरोधी गेहूँसा को नियंत्रित करते हैं; 2,4-D केवल चौड़ी पत्ती खरपतवारों पर कार्य करता है।"
+      "a": 3,
+      "ee": "Sulfosulfuron (25 g/ha), clodinafop-propargyl (60 g/ha), and pinoxaden effectively control isoproturon-resistant Phalaris minor in wheat. The other three herbicides primarily target broadleaf weeds.",
+      "eh": "सल्फोसल्फ्यूरॉन (25 ग्रा./हे.), क्लोडिनाफॉप-प्रोपार्जिल (60 ग्रा./हे.) और पिनोक्साडेन गेहूँ में प्रतिरोधी फैलेरिस माइनर को नियंत्रित करते हैं। अन्य तीनों शाकनाशी मुख्यतः चौड़ी पत्ती वाले खरपतवारों पर काम करते हैं।"
     },
     {
       "s": "A",
@@ -388,44 +388,44 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Percent Base Saturation (PBS) = [(Ca2+ + Mg2+ + K+ + Na+) / CEC] × 100. Higher PBS directly correlates with higher soil pH.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"क्षार संतृप्ति प्रतिशत (PBS) = [(Ca2+ + Mg2+ + K+ + Na+) / CEC] × 100; उच्च PBS सीधे उच्च मृदा pH से संबंधित है।\"?",
+      "qe": "Which soil parameter is calculated as [(Ca2+ + Mg2+ + K+ + Na+) / CEC] × 100 and correlates directly with soil pH?",
+      "qh": "किस मृदा पैरामीटर की गणना [(Ca2+ + Mg2+ + K+ + Na+) / CEC] × 100 से की जाती है और यह मृदा pH से सीधा संबंधित है?",
       "oe": [
-        "Trimethylamine",
-        "68% TSS and 45% fruit",
-        "Methionine",
-        "Percent Base Saturation"
+        "Percent Base Saturation (PBS)",
+        "Exchangeable Sodium Percentage (ESP)",
+        "Sodium Adsorption Ratio (SAR)",
+        "Anion Exchange Capacity (AEC)"
       ],
       "oh": [
-        "ट्राइमिथाइलएमीन",
-        "68% TSS और 45% फल",
-        "मेथियोनीन",
-        "क्षार संतृप्ति प्रतिशत"
+        "प्रतिशत क्षार संतृप्ति (PBS)",
+        "विनिमयशील सोडियम प्रतिशत (ESP)",
+        "सोडियम अधिशोषण अनुपात (SAR)",
+        "ऋणायन विनिमय क्षमता (AEC)"
       ],
-      "a": 3,
-      "ee": "Verified concept: Percent Base Saturation — Percent Base Saturation (PBS) = [(Ca2+ + Mg2+ + K+ + Na+) / CEC] × 100. Higher PBS directly correlates with higher soil pH.",
-      "eh": "सत्यापित तथ्य: क्षार संतृप्ति प्रतिशत — क्षार संतृप्ति प्रतिशत (PBS) = [(Ca2+ + Mg2+ + K+ + Na+) / CEC] × 100; उच्च PBS सीधे उच्च मृदा pH से संबंधित है।"
+      "a": 0,
+      "ee": "Percent Base Saturation (PBS) represents the proportion of a soil's cation exchange capacity occupied by basic cations (Ca2+, Mg2+, K+, Na+). Higher PBS directly corresponds to higher soil pH.",
+      "eh": "प्रतिशत क्षार संतृप्ति (PBS) मृदा की धनायन विनिमय क्षमता का वह भाग दर्शाती है जो क्षारीय धनायनों (Ca2+, Mg2+, K+, Na+) से भरा होता है। उच्च PBS सीधे उच्च मृदा pH से संबंधित है।"
     },
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Intercropping follows a definite geometric row ratio (e.g., 2:1 or 4:2), whereas mixed cropping involves broadcasting mixed seeds without any distinct row \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"अंतरफसल में निश्चित पंक्ति अनुपात होता है, जबकि मिश्रित फसल में बिना किसी पंक्ति व्यवस्था के बीज मिलाकर छिड़के जाते हैं।\"?",
+      "qe": "What is the key distinguishing feature of intercropping compared with mixed cropping?",
+      "qh": "मिश्रित फसल (मिक्स्ड क्रॉपिंग) की तुलना में अंतरफसल (इंटरक्रॉपिंग) की मुख्य विशिष्ट विशेषता क्या है?",
       "oe": [
-        "Synthetic cytokinin",
-        "Row spacing exceeds plant spacing",
-        "Presence of a definite row geometry",
-        "Hydrolysis"
+        "Random broadcasting of mixed seeds",
+        "Definite geometric row arrangement",
+        "Cultivation of a single pure crop",
+        "Sequential sowing after harvest only"
       ],
       "oh": [
-        "कृत्रिम साइटोकाइनिन",
-        "पंक्ति दूरी पौधे की दूरी से अधिक",
-        "निश्चित पंक्ति व्यवस्था की उपस्थिति",
-        "जल-अपघटन (हाइड्रोलिसिस)"
+        "मिश्रित बीजों की यादृच्छिक छिटकवां बुवाई",
+        "निश्चित ज्यामितीय पंक्ति व्यवस्था",
+        "केवल एक शुद्ध फसल की खेती",
+        "कटाई के बाद ही क्रमिक बुवाई"
       ],
-      "a": 2,
-      "ee": "Verified concept: Presence of a definite row geometry — Intercropping follows a definite geometric row ratio (e.g., 2:1 or 4:2), whereas mixed cropping involves broadcasting mixed seeds without any distinct row arrangement.",
-      "eh": "सत्यापित तथ्य: निश्चित पंक्ति व्यवस्था की उपस्थिति — अंतरफसल में निश्चित पंक्ति अनुपात होता है, जबकि मिश्रित फसल में बिना किसी पंक्ति व्यवस्था के बीज मिलाकर छिड़के जाते हैं।"
+      "a": 1,
+      "ee": "Intercropping grows two or more crops simultaneously in a definite geometric row ratio (such as 2:1 or 4:2). Mixed cropping broadcasts mixed seeds without any distinct row geometry.",
+      "eh": "इंटरक्रॉपिंग में दो या अधिक फसलें एक निश्चित ज्यामितीय पंक्ति अनुपात (जैसे 2:1 या 4:2) में उगाई जाती हैं। इसके विपरीत मिश्रित फसल में बीजों को बिना किसी पंक्ति व्यवस्था के छिटककर बोया जाता है।"
     },
     {
       "s": "A",
@@ -493,44 +493,44 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Cuscuta (dodder/amarbel) is a total stem parasite on lucerne/niger/pulses; Loranthus is a partial stem parasite on fruit trees; Striga/Orobanche are root p\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"कस्कुटा (अमरबेल) पूर्ण तना परजीवी है जो रिजका व रामतिल पर लगता है; लोरैंथस आंशिक तना परजीवी तथा स्ट्राइगा व ओरोबैंकी जड़ परजीवी हैं।\"?",
+      "qe": "Which parasitic weed is classified as a total stem parasite on crops such as lucerne, niger, and pulses?",
+      "qh": "कौन-सा परजीवी खरपतवार रिजका, रामतिल और दलहनों जैसी फसलों पर पूर्ण तना परजीवी के रूप में वर्गीकृत है?",
       "oe": [
-        "Cuscuta campestris (Dodder)",
-        "Tilletia indica",
-        "ICAR-IISS",
-        "0.50 percent"
+        "Striga asiatica",
+        "Orobanche aegyptiaca",
+        "Cuscuta campestris",
+        "Loranthus longiflorus"
       ],
       "oh": [
-        "कस्कुटा कैम्पेस्ट्रिस (अमरबेल)",
-        "टिलेशिया इंडिका",
-        "ICAR-IISS",
-        "0.50 प्रतिशत"
+        "स्ट्राइगा एशियाटिका",
+        "ओरोबैंकी इजिप्टियाका",
+        "कस्कुटा कैम्पेस्ट्रिस",
+        "लोरैंथस लॉन्गीफ्लोरस"
       ],
-      "a": 0,
-      "ee": "Verified concept: Cuscuta campestris (Dodder) — Cuscuta (dodder/amarbel) is a total stem parasite on lucerne/niger/pulses; Loranthus is a partial stem parasite on fruit trees; Striga/Orobanche are root parasites.",
-      "eh": "सत्यापित तथ्य: कस्कुटा कैम्पेस्ट्रिस (अमरबेल) — कस्कुटा (अमरबेल) पूर्ण तना परजीवी है जो रिजका व रामतिल पर लगता है; लोरैंथस आंशिक तना परजीवी तथा स्ट्राइगा व ओरोबैंकी जड़ परजीवी हैं।"
+      "a": 2,
+      "ee": "Cuscuta (dodder/amarbel) is a total stem parasite that attaches to lucerne, niger, and pulses. Loranthus is a partial stem parasite, while Striga and Orobanche are root parasites.",
+      "eh": "कस्कुटा (अमरबेल/डॉडर) एक पूर्ण तना परजीवी है जो रिजका, रामतिल और दलहनों पर पाया जाता है। लोरैंथस आंशिक तना परजीवी है, जबकि स्ट्राइगा और ओरोबैंकी जड़ परजीवी हैं।"
     },
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Phytochrome exists in two interconvertible forms: Pr (absorbs 660 nm red -> converts to active Pfr) and Pfr (absorbs 730 nm far-red -> reverts to Pr). Cryp\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"फाइटोक्रोम Pr (660 nm) और सक्रिय Pfr (730 nm) रूपों में परिवर्तित होकर दीप्तिकालिता व अंकुरण नियंत्रित करता है।\"?",
+      "qe": "Which plant photoreceptor exists in interconvertible Pr (660 nm) and Pfr (730 nm) forms?",
+      "qh": "कौन सा पादप प्रकाशग्राही अंतर-परिवर्तनीय Pr (660 nm) और Pfr (730 nm) रूपों में पाया जाता है?",
       "oe": [
-        "E.J. Butler",
-        "Hysteresis effect",
-        "Phytochrome",
-        "M2 generation"
+        "Cryptochrome",
+        "Phototropin",
+        "Zeaxanthin",
+        "Phytochrome"
       ],
       "oh": [
-        "ई.जे. बटलर",
-        "हिस्टैरिसीस प्रभाव",
-        "फाइटोक्रोम",
-        "M2 पीढ़ी"
+        "क्रिप्टोक्रोम",
+        "फोटोट्रॉपिन",
+        "ज़ीज़ैंथिन",
+        "फाइटोक्रोम"
       ],
-      "a": 2,
-      "ee": "Verified concept: Phytochrome — Phytochrome exists in two interconvertible forms: Pr (absorbs 660 nm red -> converts to active Pfr) and Pfr (absorbs 730 nm far-red -> reverts to Pr). Cryptochrome/Phototropin sense blue light.",
-      "eh": "सत्यापित तथ्य: फाइटोक्रोम — फाइटोक्रोम Pr (660 nm) और सक्रिय Pfr (730 nm) रूपों में परिवर्तित होकर दीप्तिकालिता व अंकुरण नियंत्रित करता है।"
+      "a": 3,
+      "ee": "Phytochrome interconverts between Pr (absorbs 660 nm red light → Pfr) and active Pfr (absorbs 730 nm far-red → Pr); cryptochrome and phototropin sense blue light.",
+      "eh": "फाइटोक्रोम Pr (660 nm लाल → Pfr) और सक्रिय Pfr (730 nm सुदूर-लाल → Pr) रूपों में बदलता है; क्रिप्टोक्रोम और फोटोट्रॉपिन नीला प्रकाश ग्रहण करते हैं।"
     },
     {
       "s": "A",
@@ -703,23 +703,23 @@
     {
       "s": "A",
       "source_type": "Combined_N19_N20",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Karnal bunt is an air- and soil-borne floral-infecting partial bunt whose teliospores produce trimethylamine, giving infected grain lots a pungent fishy sm\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"करनाल बंट के टीलियोबीजाणु ट्राइमिथाइलएमीन बनाते हैं जिससे संक्रमित गेहूँ में सड़ी मछली जैसी तीव्र दुर्गंध आती है।\"?",
+      "qe": "Which volatile compound produced by Karnal bunt teliospores imparts a pungent fishy odour to infected wheat grains?",
+      "qh": "करनाल बंट के टिलियोस्पोर द्वारा उत्पादित कौन-सा वाष्पशील यौगिक संक्रमित गेहूँ के दानों को तीखी मछली जैसी गंध देता है?",
       "oe": [
-        "Trimethylamine",
-        "ICAR-IISS",
-        "Diploid genotype of pollen-producing plant",
-        "Phytophthora infestans"
+        "Dimethyl sulfide",
+        "Hydrogen cyanide",
+        "Ammonium acetate",
+        "Trimethylamine"
       ],
       "oh": [
-        "ट्राइमिथाइलएमीन",
-        "ICAR-IISS",
-        "पराग उत्पादक पौधे के द्विगुणित जीनोटाइप से",
-        "फाइटोफ्थोरा इन्फेस्टैंस"
+        "डाइमिथाइल सल्फाइड",
+        "हाइड्रोजन साइनाइड",
+        "अमोनियम एसीटेट",
+        "ट्राइमेथिलअमीन"
       ],
-      "a": 0,
-      "ee": "Verified concept: Trimethylamine — Karnal bunt is an air- and soil-borne floral-infecting partial bunt whose teliospores produce trimethylamine, giving infected grain lots a pungent fishy smell.",
-      "eh": "सत्यापित तथ्य: ट्राइमिथाइलएमीन — करनाल बंट के टीलियोबीजाणु ट्राइमिथाइलएमीन बनाते हैं जिससे संक्रमित गेहूँ में सड़ी मछली जैसी तीव्र दुर्गंध आती है।"
+      "a": 3,
+      "ee": "Teliospores of Karnal bunt (Tilletia indica) release trimethylamine, giving heavily infected wheat grain lots a characteristic fishy smell. This volatile reduces grain quality and export acceptability.",
+      "eh": "करनाल बंट (टिलिटिया इंडिका) के टिलियोस्पोर ट्राइमेथिलअमीन उत्पन्न करते हैं, जिससे संक्रमित गेहूँ के दानों में मछली जैसी तीखी गंध आती है। इससे दाने की गुणवत्ता और निर्यात मूल्य घटता है।"
     },
     {
       "s": "A",
@@ -808,23 +808,23 @@
     {
       "s": "A",
       "source_type": "Combined_N19_N20",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Acharya's MME = FP / (MC + MM); Shepherd's formula = (Value of goods sold / Total marketing cost) − 1 = (V / I) − 1.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"आचार्य का संशोधित सूत्र: MME = FP / (MC + MM); शेफर्ड सूत्र: ME = (बेचे गए माल का मूल्य / कुल विपणन लागत) − 1।\"?",
+      "qe": "Which formula represents Acharya's Modified Marketing Efficiency (MME) index?",
+      "qh": "निम्नलिखित में से कौन-सा सूत्र आचार्य के संशोधित विपणन दक्षता (MME) सूचकांक को दर्शाता है?",
       "oe": [
-        "Share",
-        "Mollic is epipedon; Argillic is endopedon",
         "MME = FP / (MC + MM)",
-        "Olivine -> Feldspar -> Muscovite -> Quartz"
+        "MME = (V / I) − 1",
+        "MME = (FP + MC) / MM",
+        "MME = (MC + MM) / FP"
       ],
       "oh": [
-        "फार",
-        "मॉलिक एपिपेडॉन है; आर्जिलिक एंडोपेडॉन है",
         "MME = FP / (MC + MM)",
-        "ओलिवाइन -> फेल्डस्पार -> मस्कोवाइट -> क्वार्ट्ज़"
+        "MME = (V / I) − 1",
+        "MME = (FP + MC) / MM",
+        "MME = (MC + MM) / FP"
       ],
-      "a": 2,
-      "ee": "Verified concept: MME = FP / (MC + MM) — Acharya's MME = FP / (MC + MM); Shepherd's formula = (Value of goods sold / Total marketing cost) − 1 = (V / I) − 1.",
-      "eh": "सत्यापित तथ्य: MME = FP / (MC + MM) — आचार्य का संशोधित सूत्र: MME = FP / (MC + MM); शेफर्ड सूत्र: ME = (बेचे गए माल का मूल्य / कुल विपणन लागत) − 1।"
+      "a": 0,
+      "ee": "Acharya's Modified Marketing Efficiency is given by MME = FP / (MC + MM), where FP is the price received by farmers, MC is marketing cost, and MM is net marketing margin. Shepherd's formula is (V / I) − 1.",
+      "eh": "आचार्य का संशोधित विपणन दक्षता सूत्र MME = FP / (MC + MM) है, जहाँ FP किसान को मिला मूल्य, MC विपणन लागत और MM शुद्ध विपणन मार्जिन है। शेपर्ड का सूत्र (V / I) − 1 होता है।"
     },
     {
       "s": "A",
@@ -913,44 +913,44 @@
     {
       "s": "A",
       "source_type": "Combined_N19_N20",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Cotton is extremely sensitive to auxin-type 2,4-D drift, developing severe epinasty, cupping, and finger-like (shoe-string/strapping) leaf malformation.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"कपास 2,4-D के प्रति अत्यंत संवेदनशील है; इसके संपर्क से नई पत्तियाँ सिकुड़कर उँगली-नुमा (Strapping) हो जाती हैं।\"?",
+      "qe": "What characteristic leaf symptom develops in cotton following drift exposure to the auxin herbicide 2,4-D?",
+      "qh": "ऑक्सिन शाकनाशी 2,4-डी के बहाव (ड्रिफ्ट) के संपर्क में आने पर कपास की पत्तियों में कौन-सा विशिष्ट लक्षण दिखाई देता है?",
       "oe": [
-        "Maize and sorghum",
-        "Finger-like strapping",
-        "93.75 percent",
-        "Agromyzidae"
+        "Silvery bronzing on lower leaf lamina",
+        "Finger-like strapping and epinasty",
+        "Water-soaked angular brown lesions",
+        "Powdery white coating on upper surface"
       ],
       "oh": [
-        "मक्का और ज्वार",
-        "उँगली-नुमा पर्ण संकुचन",
-        "93.75 प्रतिशत",
-        "एग्रोमाइज़िडी"
+        "निचली पत्ती पटल पर चांदी जैसा कांस्य रंग",
+        "उंगली जैसी पट्टी (स्ट्रैपिंग) और एपिनास्टी",
+        "जल-संतृप्त कोणीय भूरे धब्बे",
+        "ऊपरी सतह पर सफेद चूर्णी परत"
       ],
       "a": 1,
-      "ee": "Verified concept: Finger-like strapping — Cotton is extremely sensitive to auxin-type 2,4-D drift, developing severe epinasty, cupping, and finger-like (shoe-string/strapping) leaf malformation.",
-      "eh": "सत्यापित तथ्य: उँगली-नुमा पर्ण संकुचन — कपास 2,4-D के प्रति अत्यंत संवेदनशील है; इसके संपर्क से नई पत्तियाँ सिकुड़कर उँगली-नुमा (Strapping) हो जाती हैं।"
+      "ee": "Cotton is highly sensitive to auxin-type 2,4-D drift. Exposed plants show severe epinasty, leaf cupping, and narrow finger-like (shoe-string or strapping) leaf malformations.",
+      "eh": "कपास ऑक्सिन प्रकार के 2,4-डी शाकनाशी के बहाव के प्रति अत्यधिक संवेदनशील होती है। इससे पत्तियों में गंभीर एपिनास्टी, कपिंग और उंगली जैसी संकीर्ण विकृति (स्ट्रैपिंग) विकसित हो जाती है।"
     },
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Joint products (grain & straw, milk & manure, lint & cottonseed) arise together from the same production process and are treated as a single enterprise in \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"संयुक्त उत्पाद (दाना व भूसा, रेशा व बिनौला) एक ही प्रक्रिया से एक साथ उत्पन्न होते हैं और खेत नियोजन में एक ही उद्यम माने जाते हैं।\"?",
+      "qe": "How are farm outputs such as grain and straw, or milk and manure, classified when they arise together from one production process?",
+      "qh": "एक ही उत्पादन प्रक्रिया से एक साथ प्राप्त होने वाले उत्पादों, जैसे दाना व भूसा या दूध व खाद, को किस रूप में वर्गीकृत किया जाता है?",
       "oe": [
+        "Supplementary products",
+        "Competitive products",
         "Joint products",
-        "Happy Seeder technology",
-        "Thinning plant population and mulching",
-        "Rotylenchulus reniformis"
+        "Antagonistic products"
       ],
       "oh": [
+        "अनुपूरक उत्पाद",
+        "प्रतिस्पर्धी उत्पाद",
         "संयुक्त उत्पाद",
-        "हैप्पी सीडर तकनीक",
-        "पौध संख्या विरलन व पलवार बिछाना",
-        "रोटिलेंकुलस रेनीफॉर्मिस"
+        "विरोधी उत्पाद"
       ],
-      "a": 0,
-      "ee": "Verified concept: Joint products — Joint products (grain & straw, milk & manure, lint & cottonseed) arise together from the same production process and are treated as a single enterprise in farm planning.",
-      "eh": "सत्यापित तथ्य: संयुक्त उत्पाद — संयुक्त उत्पाद (दाना व भूसा, रेशा व बिनौला) एक ही प्रक्रिया से एक साथ उत्पन्न होते हैं और खेत नियोजन में एक ही उद्यम माने जाते हैं।"
+      "a": 2,
+      "ee": "Joint products—such as grain and straw, milk and manure, or lint and cottonseed—are produced simultaneously from the same process. In farm planning, they are treated as a single enterprise.",
+      "eh": "संयुक्त उत्पाद—जैसे दाना और भूसा, दूध और गोबर खाद, या रेशा और बिनौला—एक ही उत्पादन प्रक्रिया से एक साथ बनते हैं। फार्म नियोजन में इन्हें एक ही उद्यम माना जाता है।"
     },
     {
       "s": "A",
@@ -1018,23 +1018,23 @@
     {
       "s": "A",
       "source_type": "Combined_N19_N20",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Karnal bunt (partial bunt, Neovossia indica / Tilletia indica) is a soil-, seed-, and air-borne quarantine pest affecting wheat exports; fishy odour is due\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"करनाल बंट (टिलेशिया/नियोवोसिया इंडिका) आंशिक बंट है जो ट्राइमेथिलएमीन के कारण सड़ी मछली जैसी गंध देता है।\"?",
+      "qe": "Which fungal pathogen causes Karnal bunt (partial bunt) of wheat, a major quarantine pest affecting grain exports?",
+      "qh": "गेहूँ का करनाल बंट (आंशिक बंट), जो निर्यात को प्रभावित करने वाला एक प्रमुख संगरोध रोग है, किस कवक के कारण होता है?",
       "oe": [
-        "Share",
-        "Unsaturated fatty acids",
-        "95.44%",
+        "Ustilago tritici",
+        "Puccinia striiformis",
+        "Tilletia caries",
         "Tilletia indica"
       ],
       "oh": [
-        "फार",
-        "असंतृप्त वसीय अम्ल",
-        "95.44%",
-        "टिलेशिया इंडिका"
+        "अस्टिलैगो ट्रिटिसाई",
+        "पक्सिनिया स्ट्राइफॉर्मिस",
+        "टिलिटिया कैरीज़",
+        "टिलिटिया इंडिका"
       ],
       "a": 3,
-      "ee": "Verified concept: Tilletia indica — Karnal bunt (partial bunt, Neovossia indica / Tilletia indica) is a soil-, seed-, and air-borne quarantine pest affecting wheat exports; fishy odour is due to trimethylamine.",
-      "eh": "सत्यापित तथ्य: टिलेशिया इंडिका — करनाल बंट (टिलेशिया/नियोवोसिया इंडिका) आंशिक बंट है जो ट्राइमेथिलएमीन के कारण सड़ी मछली जैसी गंध देता है।"
+      "ee": "Karnal bunt is caused by Tilletia indica (syn. Neovossia indica), a soil-, seed-, and air-borne pathogen. It is a major quarantine concern because infected grain develops a fishy odour from trimethylamine.",
+      "eh": "करनाल बंट टिलिटिया इंडिका (समानार्थी: नियोवोसिया इंडिका) नामक मृदा-, बीज- और वायु-जनित कवक से होता है। यह एक प्रमुख संगरोध रोग है क्योंकि संक्रमित दाने से ट्राइमेथिलअमीन की मछली जैसी गंध आती है।"
     },
     {
       "s": "A",
@@ -1123,23 +1123,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Dwarf wheat varieties have a short coleoptile (4–5 cm); deeper sowing prevents the coleoptile from emerging above the soil crust, causing poor stand.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"बौने गेहूँ का प्रांकुरचोल (Coleoptile) छोटा होता है; 5 सेमी से गहरी बुवाई पर अंकुर मृदा सतह के बाहर नहीं निकल पाता।\"?",
+      "qe": "Which seedling structure is short (4–5 cm) in dwarf wheat varieties, limiting their safe sowing depth?",
+      "qh": "बौनी गेहूँ किस्मों में कौन-सी अंकुर संरचना छोटी (4–5 सेमी) होती है, जो उनकी सुरक्षित बुवाई गहराई को सीमित करती है?",
       "oe": [
-        "Isoquant curve",
         "Coleoptile",
-        "Unsaturated fatty acids",
-        "1979 (ICAR Golden Jubilee)"
+        "Hypocotyl",
+        "Epicotyl",
+        "Radicle"
       ],
       "oh": [
-        "सम-उत्पाद वक्र",
-        "प्रांकुरचोल (कोलियोप्टाइल)",
-        "असंतृप्त वसीय अम्ल",
-        "1979 (ICAR स्वर्ण जयंती)"
+        "कोलियोप्टाइल (प्राँकुरचोल)",
+        "हाइपोकोटाइल (बीजपत्राधार)",
+        "एपिकोटाइल (बीजपत्रोपरिक)",
+        "मूलांकुर (रैडिकल)"
       ],
-      "a": 1,
-      "ee": "Verified concept: Coleoptile — Dwarf wheat varieties have a short coleoptile (4–5 cm); deeper sowing prevents the coleoptile from emerging above the soil crust, causing poor stand.",
-      "eh": "सत्यापित तथ्य: प्रांकुरचोल (कोलियोप्टाइल) — बौने गेहूँ का प्रांकुरचोल (Coleoptile) छोटा होता है; 5 सेमी से गहरी बुवाई पर अंकुर मृदा सतह के बाहर नहीं निकल पाता।"
+      "a": 0,
+      "ee": "Dwarf wheat varieties possess a short coleoptile measuring only 4–5 cm. Sowing deeper than this prevents the coleoptile from emerging through the soil surface, resulting in poor plant stand.",
+      "eh": "बौनी गेहूँ किस्मों का कोलियोप्टाइल केवल 4–5 सेमी लंबा होता है। इससे अधिक गहराई पर बुवाई करने से कोलियोप्टाइल मिट्टी की सतह के बाहर नहीं निकल पाता, जिससे अंकुरण और फसल जमाव खराब होता है।"
     },
     {
       "s": "A",
@@ -1291,23 +1291,23 @@
     {
       "s": "A",
       "source_type": "Combined_N01_N02",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Pericentric inversion includes the centromere (can change chromosome arm ratio/shape); Paracentric inversion lies entirely within one arm without the centr\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पेरिसेंट्रिक प्रतिलोमन में सेंट्रोमियर शामिल होता है, जबकि पैरासेंट्रिक प्रतिलोमन एक ही भुजा के भीतर (बिना सेंट्रोमियर) होता है।\"?",
+      "qe": "Which chromosomal aberration includes the centromere within the inverted segment and can alter the chromosome arm ratio?",
+      "qh": "किस गुणसूत्रीय विपथन के उलटे खंड में सेंट्रोमियर शामिल होता है और यह गुणसूत्र भुजा अनुपात को बदल सकता है?",
       "oe": [
         "Pericentric inversion",
-        "30 cm alleyways every 2 m",
-        "Mixture of several pure lines",
-        "Balance fibre yield and fineness"
+        "Paracentric inversion",
+        "Reciprocal translocation",
+        "Interstitial deletion"
       ],
       "oh": [
         "पेरिसेंट्रिक प्रतिलोमन",
-        "प्रत्येक 2 मी पर 30 सेमी गलियारा",
-        "अनेक शुद्ध वंशक्रमों का मिश्रण",
-        "रेशा उपज व बारीकी में संतुलन"
+        "पैरासेंट्रिक प्रतिलोमन",
+        "पारस्परिक स्थानांतरण",
+        "अंतरालीय विलोपन"
       ],
       "a": 0,
-      "ee": "Verified concept: Pericentric inversion — Pericentric inversion includes the centromere (can change chromosome arm ratio/shape); Paracentric inversion lies entirely within one arm without the centromere.",
-      "eh": "सत्यापित तथ्य: पेरिसेंट्रिक प्रतिलोमन — पेरिसेंट्रिक प्रतिलोमन में सेंट्रोमियर शामिल होता है, जबकि पैरासेंट्रिक प्रतिलोमन एक ही भुजा के भीतर (बिना सेंट्रोमियर) होता है।"
+      "ee": "A pericentric inversion includes the centromere within the inverted segment and can change chromosome arm ratio or shape. A paracentric inversion lies entirely within one arm without the centromere.",
+      "eh": "पेरिसेंट्रिक प्रतिलोमन में सेंट्रोमियर शामिल होता है, जिससे गुणसूत्र का भुजा अनुपात बदल सकता है। पैरासेंट्रिक प्रतिलोमन एक ही भुजा के भीतर (बिना सेंट्रोमियर) होता है।"
     },
     {
       "s": "A",
@@ -1333,23 +1333,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Joffe grouped Climate (cl) and Organisms/Biosphere (o) as Active factors providing energy/mass, while Parent material (p), Relief (r), and Time (t) are Pas\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"जोफ़े के अनुसार जलवायु व जीव सक्रिय (Active) कारक हैं, जबकि पैतृक पदार्थ, उच्चावच व समय निष्क्रिय (Passive) कारक हैं।\"?",
+      "qe": "In Joffe's classification of soil-forming factors, which two are categorized as active factors?",
+      "qh": "जॉफे (Joffe) के मृदा-निर्माण कारकों के वर्गीकरण में किन दो कारकों को सक्रिय कारक माना जाता है?",
       "oe": [
-        "Sword suckers",
-        "Orthoptera",
-        "Climate and Organisms",
-        "Isoquant curve"
+        "Parent material and relief",
+        "Climate and organisms",
+        "Time and parent material",
+        "Relief and time"
       ],
       "oh": [
-        "स्वॉर्ड सकर्स",
-        "ऑर्थोप्टेरा",
-        "जलवायु एवं जीव",
-        "सम-उत्पाद वक्र"
+        "मूल पदार्थ और उच्चावच (रिलीफ)",
+        "जलवायु और जीव (ऑर्गेनिज्म)",
+        "समय और मूल पदार्थ",
+        "उच्चावच और समय"
       ],
-      "a": 2,
-      "ee": "Verified concept: Climate and Organisms — Joffe grouped Climate (cl) and Organisms/Biosphere (o) as Active factors providing energy/mass, while Parent material (p), Relief (r), and Time (t) are Passive factors.",
-      "eh": "सत्यापित तथ्य: जलवायु एवं जीव — जोफ़े के अनुसार जलवायु व जीव सक्रिय (Active) कारक हैं, जबकि पैतृक पदार्थ, उच्चावच व समय निष्क्रिय (Passive) कारक हैं।"
+      "a": 1,
+      "ee": "Joffe grouped climate (cl) and organisms/biosphere (o) as active soil-forming factors because they supply energy and mass. Parent material (p), relief (r), and time (t) are classified as passive factors.",
+      "eh": "जॉफे ने जलवायु (cl) और जीव/जैवमंडल (o) को सक्रिय मृदा-निर्माण कारक माना क्योंकि वे ऊर्जा और द्रव्य प्रदान करते हैं। मूल पदार्थ (p), उच्चावच (r) और समय (t) निष्क्रिय कारक हैं।"
     },
     {
       "s": "A",
@@ -1438,23 +1438,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Chisel ploughing (subsoiling to 45–50 cm at 50 cm intervals every 2–3 years) shatters subsoil hardpans; a 400 kg stone roller is used specifically for fluf\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"45–50 सेमी गहराई तक चिज़ल हल (सबसॉइलर) चलाकर कठोर परत तोड़ी जाती है; 400 किग्रा पत्थर रोलर फूली हुई धान मृदा (Fluffy paddy soil) हेतु प्रयुक्त होता है।\"?",
+      "qe": "Which tillage operation is specifically recommended to shatter compacted subsoil hardpans?",
+      "qh": "कठोर अवमृदा परत (हार्डपैन) को तोड़ने के लिए विशेष रूप से किस जुताई क्रिया की सिफारिश की जाती है?",
       "oe": [
+        "Rolling with a 400 kg stone roller",
+        "Light harrowing with a spike-tooth harrow",
         "Chisel ploughing to 45–50 cm depth",
-        "Gibberellic acid",
-        "9 : 7",
-        "Oriental fruit fly"
+        "Wet puddling with a cage wheel"
       ],
       "oh": [
-        "45–50 सेमी गहराई तक चिज़ल हल से जुताई",
-        "जिबरेलिक अम्ल",
-        "9 : 7",
-        "ओरिएंटल फल मक्खी"
+        "400 किग्रा पत्थर रोलर से रोलिंग करना",
+        "स्पाइक-टूथ हैरो से हल्की हैरोइंग",
+        "45–50 सेमी गहराई तक चिज़ल हल चलाना",
+        "केज व्हील से गीली पडलिंग करना"
       ],
-      "a": 0,
-      "ee": "Verified concept: Chisel ploughing to 45–50 cm depth — Chisel ploughing (subsoiling to 45–50 cm at 50 cm intervals every 2–3 years) shatters subsoil hardpans; a 400 kg stone roller is used specifically for fluffy paddy soils.",
-      "eh": "सत्यापित तथ्य: 45–50 सेमी गहराई तक चिज़ल हल से जुताई — 45–50 सेमी गहराई तक चिज़ल हल (सबसॉइलर) चलाकर कठोर परत तोड़ी जाती है; 400 किग्रा पत्थर रोलर फूली हुई धान मृदा (Fluffy paddy soil) हेतु प्रयुक्त होता है।"
+      "a": 2,
+      "ee": "Chisel ploughing (subsoiling) to 45–50 cm depth at 50 cm intervals every 2–3 years shatters subsoil hardpans and improves drainage. A 400 kg stone roller is used for fluffy paddy soils, not hardpans.",
+      "eh": "हर 2–3 वर्ष में 50 सेमी के अंतराल पर 45–50 सेमी गहराई तक चिज़ल हल चलाकर अवमृदा के हार्डपैन को तोड़ा जाता है। 400 किग्रा पत्थर रोलर का उपयोग भुरभुरी (फ्लफी) धान मृदा को दबाने के लिए किया जाता है।"
     },
     {
       "s": "A",
@@ -1543,23 +1543,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Spinosad (spinosyns A & D) is derived from Saccharopolyspora spinosa (allosteric nAChR activator), whereas abamectin/emamectin come from Streptomyces averm\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्पाइनोसैड सैकरोपॉलीस्पोरा स्पाइनोसा से और एबामेक्टिन/इमामेक्टिन बेंजोएट स्ट्रेप्टोमाइसीज एवरमिटिलिस से प्राप्त होता है।\"?",
+      "qe": "The bio-insecticide spinosad (spinosyns A and D) is obtained through fermentation of which soil actinomycete?",
+      "qh": "जैव-कीटनाशक स्पिनोसैड (स्पिनोसिन A और D) किस मृदा एक्टिनोमाइसीट के किण्वन से प्राप्त किया जाता है?",
       "oe": [
-        "Paira or Utera relay cropping",
-        "Aphelenchoides besseyi",
         "Saccharopolyspora spinosa",
-        "Unsuitable for irrigation"
+        "Streptomyces avermitilis",
+        "Bacillus thuringiensis",
+        "Beauveria bassiana"
       ],
       "oh": [
-        "पैरा या उतेरा रिले फसल प्रणाली",
-        "एफेलेंकोइड्स बेसेई",
-        "सैकरोपॉलीस्पोरा स्पाइनोसा",
-        "सिंचाई हेतु अनुपयुक्त"
+        "सैकरोपोलीस्पोरा स्पिनोसा",
+        "स्ट्रेप्टोमाइसीज एवरमिटिलिस",
+        "बैसिलस थुरिंजिएंसिस",
+        "ब्यूवेरिया बेसियाना"
       ],
-      "a": 2,
-      "ee": "Verified concept: Saccharopolyspora spinosa — Spinosad (spinosyns A & D) is derived from Saccharopolyspora spinosa (allosteric nAChR activator), whereas abamectin/emamectin come from Streptomyces avermitilis.",
-      "eh": "सत्यापित तथ्य: सैकरोपॉलीस्पोरा स्पाइनोसा — स्पाइनोसैड सैकरोपॉलीस्पोरा स्पाइनोसा से और एबामेक्टिन/इमामेक्टिन बेंजोएट स्ट्रेप्टोमाइसीज एवरमिटिलिस से प्राप्त होता है।"
+      "a": 0,
+      "ee": "Spinosad is derived from Saccharopolyspora spinosa (acting as an allosteric nAChR activator), whereas abamectin and emamectin come from Streptomyces avermitilis.",
+      "eh": "स्पिनोसैड सैकरोपोलीस्पोरा स्पिनोसा से प्राप्त होता है, जबकि एबामेक्टिन और इमामेक्टिन स्ट्रेप्टोमाइसीज एवरमिटिलिस से बनाए जाते हैं।"
     },
     {
       "s": "A",
@@ -1648,23 +1648,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Daily GDD = [(Tmax + Tmin) / 2] − Tbase (base temperature is typically 4–5°C for wheat/barley and 10°C for rice/maize/sorghum).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"दैनिक GDD = [(Tmax + Tmin) / 2] − Tbase (आधार तापमान गेहूँ हेतु ~5°C और धान/मक्का हेतु ~10°C होता है)।\"?",
+      "qe": "Which formula correctly calculates daily Growing Degree Days (GDD) for crop phenology?",
+      "qh": "फसल विकास (फिनोलॉजी) में दैनिक ग्रोइंग डिग्री डेज़ (GDD) की गणना के लिए सही सूत्र कौन-सा है?",
       "oe": [
-        "Allelopathy",
-        "[(Tmax + Tmin)/2] − Tbase",
-        "ACC synthase",
-        "100 kg/ha"
+        "(Tmax − Tmin) × Tbase",
+        "(Tmax + Tmin) − Tbase",
+        "[(Tmax − Tmin) / 2] + Tbase",
+        "[(Tmax + Tmin) / 2] − Tbase"
       ],
       "oh": [
-        "एलेलोपैथी",
-        "[(Tmax + Tmin)/2] − Tbase",
-        "ACC सिंथेज",
-        "100 किग्रा/हे"
+        "(Tmax − Tmin) × Tbase",
+        "(Tmax + Tmin) − Tbase",
+        "[(Tmax − Tmin) / 2] + Tbase",
+        "[(Tmax + Tmin) / 2] − Tbase"
       ],
-      "a": 1,
-      "ee": "Verified concept: [(Tmax + Tmin)/2] − Tbase — Daily GDD = [(Tmax + Tmin) / 2] − Tbase (base temperature is typically 4–5°C for wheat/barley and 10°C for rice/maize/sorghum).",
-      "eh": "सत्यापित तथ्य: [(Tmax + Tmin)/2] − Tbase — दैनिक GDD = [(Tmax + Tmin) / 2] − Tbase (आधार तापमान गेहूँ हेतु ~5°C और धान/मक्का हेतु ~10°C होता है)।"
+      "a": 3,
+      "ee": "Daily GDD is calculated as [(Tmax + Tmin) / 2] − Tbase. Typical base temperatures are 4–5°C for cool-season cereals like wheat and barley, and 10°C for warm-season crops like rice, maize, and sorghum.",
+      "eh": "दैनिक GDD का सूत्र [(Tmax + Tmin) / 2] − Tbase है। सामान्यतः आधार तापमान गेहूँ/जौ के लिए 4–5°C और धान/मक्का/ज्वार के लिए 10°C होता है।"
     },
     {
       "s": "A",
@@ -1837,44 +1837,44 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Lead Bank Scheme (1969) adopted the 'Area Approach' recommended by the Gadgil Study Group (1969) and refined by the Nariman Committee.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"लीड बैंक योजना (1969) गाडगिल अध्ययन समूह की 'क्षेत्र दृष्टिकोण' सिफारिश पर आधारित थी।\"?",
+      "qe": "Which group originally recommended the 'Area Approach' that led to the Lead Bank Scheme in 1969?",
+      "qh": "1969 में लीड बैंक योजना को जन्म देने वाले 'एरिया एप्रोच' (क्षेत्रीय दृष्टिकोण) की मूल सिफारिश किस समूह ने की थी?",
       "oe": [
         "Gadgil Study Group",
-        "Happy Seeder zero tillage",
-        "Sweet potato weevil",
-        "Permanent crown roots and tillers originate"
+        "Dantwala Committee",
+        "Shivaraman Committee",
+        "Hazari Committee"
       ],
       "oh": [
         "गाडगिल अध्ययन समूह",
-        "हैप्पी सीडर शून्य जुताई",
-        "शकरकंद घुन",
-        "स्थायी ताज जड़ें और कल्ले यहीं से निकलते हैं"
+        "दांतवाला समिति",
+        "शिवरामन समिति",
+        "हजारी समिति"
       ],
       "a": 0,
-      "ee": "Verified concept: Gadgil Study Group — Lead Bank Scheme (1969) adopted the 'Area Approach' recommended by the Gadgil Study Group (1969) and refined by the Nariman Committee.",
-      "eh": "सत्यापित तथ्य: गाडगिल अध्ययन समूह — लीड बैंक योजना (1969) गाडगिल अध्ययन समूह की 'क्षेत्र दृष्टिकोण' सिफारिश पर आधारित थी।"
+      "ee": "The Lead Bank Scheme (1969) adopted the Area Approach recommended by the Gadgil Study Group in 1969. It was subsequently refined and operationalized by the Nariman Committee.",
+      "eh": "लीड बैंक योजना (1969) ने गाडगिल अध्ययन समूह (1969) द्वारा अनुशंसित क्षेत्रीय दृष्टिकोण (एरिया एप्रोच) को अपनाया। बाद में नरीमन समिति ने इसे परिष्कृत किया।"
     },
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Paira (Bihar/WB) or Utera (MP/Chhattisgarh) is a relay cropping practice utilizing residual paddy soil moisture without tillage for Rabi pulses/oilseeds.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पैरा (बिहार/बंगाल) या उतेरा (म.प्र./छत्तीसगढ़) रिले फसल प्रणाली है जिसमें धान की अवशिष्ट नमी में बिना जुताई रबी फसल बोई जाती है।\"?",
+      "qe": "What is the relay cropping practice called in Bihar/West Bengal and MP/Chhattisgarh that sows Rabi pulses in standing paddy using residual moisture?",
+      "qh": "खड़े धान की फसल में अवशिष्ट नमी पर बिना जुताई रबी दलहन बोने की रिले क्रॉपिंग को बिहार/प.बंगाल और म.प्र./छत्तीसगढ़ में क्या कहते हैं?",
       "oe": [
-        "Rice Tungro Disease (RTSV + RTBV)",
-        "Paira or Utera relay cropping",
-        "Thermus aquaticus",
-        "Maleic hydrazide"
+        "Taungya and Jhum cropping",
+        "Paira and Utera cropping",
+        "Ley and Strip cropping",
+        "Alley and Ratoon cropping"
       ],
       "oh": [
-        "धान का टुंग्रो रोग (RTSV + RTBV)",
-        "पैरा या उतेरा रिले फसल प्रणाली",
-        "थर्मस एक्वेटिकस",
-        "मैलिक हाइड्राजाइड"
+        "टोंग्या और झूम खेती",
+        "पैरा और उटेरा खेती",
+        "ले और स्ट्रिप क्रॉपिंग",
+        "एली और रैटून क्रॉपिंग"
       ],
       "a": 1,
-      "ee": "Verified concept: Paira or Utera relay cropping — Paira (Bihar/WB) or Utera (MP/Chhattisgarh) is a relay cropping practice utilizing residual paddy soil moisture without tillage for Rabi pulses/oilseeds.",
-      "eh": "सत्यापित तथ्य: पैरा या उतेरा रिले फसल प्रणाली — पैरा (बिहार/बंगाल) या उतेरा (म.प्र./छत्तीसगढ़) रिले फसल प्रणाली है जिसमें धान की अवशिष्ट नमी में बिना जुताई रबी फसल बोई जाती है।"
+      "ee": "Sowing Rabi pulses or oilseeds into standing paddy without tillage to use residual soil moisture is known as Paira in Bihar and West Bengal, and as Utera in Madhya Pradesh and Chhattisgarh.",
+      "eh": "अवशिष्ट मृदा नमी का उपयोग करते हुए बिना जुताई खड़े धान में रबी दलहन या तिलहन बोने को बिहार व पश्चिम बंगाल में पैरा तथा मध्य प्रदेश व छत्तीसगढ़ में उटेरा कहते हैं।"
     },
     {
       "s": "A",
@@ -1963,23 +1963,23 @@
     {
       "s": "A",
       "source_type": "Combined_N21_N22",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Cellulase + Pectinase (macerozyme) digest cell walls in osmoticum (mannitol/sorbitol); Polyethylene Glycol (PEG) + Ca2+ or electrofusion then fuses the nak\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सेल्यूलेज़ और पेक्टिनेज़ कोशिका भित्ति घोलकर प्रोटोप्लास्ट अलग करते हैं, जिन्हें बाद में PEG या विद्युत संलयन से जोड़ा जाता है।\"?",
+      "qe": "Which enzyme combination is used to digest plant cell walls in an osmoticum during protoplast isolation?",
+      "qh": "प्रोटोप्लास्ट पृथक्करण के दौरान परासरणी माध्यम में पादप कोशिका भित्ति को पचाने के लिए किस एंजाइम संयोजन का उपयोग होता है?",
       "oe": [
-        "Field heat",
-        "4.0 HP",
-        "Cellulase and Pectinase (Macerozyme)",
-        "Coenzyme"
+        "Amylase and lipase",
+        "Protease and nuclease",
+        "Cellulase and pectinase",
+        "Ligase and polymerase"
       ],
       "oh": [
-        "खेत की ऊष्मा",
-        "4.0 एचपी",
-        "सेल्यूलेज़ और पेक्टिनेज़ (मैसिरोज़ाइम)",
-        "सह-एंजाइम (Coenzyme)"
+        "एमाइलेज और लाइपेज",
+        "प्रोटिएज और न्यूक्लिएज",
+        "सेल्यूलेज और पेक्टिनेज",
+        "लाइगेज और पॉलीमरेज"
       ],
       "a": 2,
-      "ee": "Verified concept: Cellulase and Pectinase (Macerozyme) — Cellulase + Pectinase (macerozyme) digest cell walls in osmoticum (mannitol/sorbitol); Polyethylene Glycol (PEG) + Ca2+ or electrofusion then fuses the naked protoplasts.",
-      "eh": "सत्यापित तथ्य: सेल्यूलेज़ और पेक्टिनेज़ (मैसिरोज़ाइम) — सेल्यूलेज़ और पेक्टिनेज़ कोशिका भित्ति घोलकर प्रोटोप्लास्ट अलग करते हैं, जिन्हें बाद में PEG या विद्युत संलयन से जोड़ा जाता है।"
+      "ee": "Cellulase and pectinase (macerozyme) break down cellulose and pectin in plant cell walls within an osmoticum such as mannitol or sorbitol. The resulting naked protoplasts can then be fused using PEG + Ca2+ or electrofusion.",
+      "eh": "सेल्यूलेज और पेक्टिनेज (मैसेरोजाइम) मैनिटोल या सॉर्बिटोल जैसे परासरणी माध्यम में पादप कोशिका भित्ति को घोलकर प्रोटोप्लास्ट मुक्त करते हैं। इसके बाद PEG + Ca2+ या इलेक्ट्रोफ्यूजन से उनका संलयन किया जाता है।"
     },
     {
       "s": "A",
@@ -2068,23 +2068,23 @@
     {
       "s": "A",
       "source_type": "Combined_N21_N22",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Retting is mediated by anaerobic bacteria (Clostridium spp.) at optimal 34°C water temperature over 12–15 days, loosening pectin around phloem bast fibres.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"रेटिंग प्रक्रिया में क्लोस्ट्रीडियम जीवाणु लगभग 34°C तापमान पर पेक्टिन गलाकर जूट के रेशे ढीले करते हैं।\"?",
+      "qe": "Which microbial process loosens pectin around phloem bast fibres of jute using anaerobic Clostridium bacteria at about 34°C?",
+      "qh": "लगभग 34°C तापमान पर अवायवीय क्लोस्ट्रीडियम जीवाणु द्वारा जूट के फ्लोएम रेशों के चारों ओर पेक्टिन ढीला करने की प्रक्रिया क्या कहलाती है?",
       "oe": [
-        "Mean 50, Median 46",
-        "Strongly acidic soils (pH < 5.5)",
-        "4.0 HP",
+        "Curing",
+        "Scutching",
+        "Degumming",
         "Retting"
       ],
       "oh": [
-        "माध्य 50, माध्यिका 46",
-        "अत्यधिक अम्लीय मृदाओं (pH < 5.5) में",
-        "4.0 एचपी",
-        "रेटिंग (सड़ाना)"
+        "क्योरिंग",
+        "स्कचिंग",
+        "डीगमिंग",
+        "रेटिंग"
       ],
       "a": 3,
-      "ee": "Verified concept: Retting — Retting is mediated by anaerobic bacteria (Clostridium spp.) at optimal 34°C water temperature over 12–15 days, loosening pectin around phloem bast fibres.",
-      "eh": "सत्यापित तथ्य: रेटिंग (सड़ाना) — रेटिंग प्रक्रिया में क्लोस्ट्रीडियम जीवाणु लगभग 34°C तापमान पर पेक्टिन गलाकर जूट के रेशे ढीले करते हैं।"
+      "ee": "Retting is the biological process mediated by anaerobic Clostridium spp. over 12–15 days at an optimal water temperature of 34°C. It dissolves the pectin binding phloem bast fibres to the woody stem.",
+      "eh": "रेटिंग वह जैविक क्रिया है जिसमें अवायवीय क्लोस्ट्रीडियम जीवाणु लगभग 34°C पानी के तापमान पर 12–15 दिनों में पेक्टिन को गलाकर फ्लोएम बास्ट रेशों को तने से अलग करते हैं।"
     },
     {
       "s": "A",

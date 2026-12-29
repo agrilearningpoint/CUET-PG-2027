@@ -94,23 +94,23 @@
     {
       "s": "A",
       "source_type": "Combined_N47_N48",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"False smut (Lakshmi disease) is an emerging flowering-stage disease favoured by high relative humidity (>90%), rainfall at booting/heading, and excessive n\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"धान का आभासी कंडुआ बाली निकलते समय उच्च आर्द्रता, वर्षा और अत्यधिक नाइट्रोजन उर्वरक प्रयोग से तीव्रता से बढ़ता है।\"?",
+      "qe": "Which combination of weather and nutrient conditions favours severe outbreaks of false smut (Lakshmi disease) in rice?",
+      "qh": "धान में आभासी कंडुआ (लक्ष्मी रोग) के प्रकोप के लिए कौन-सी मौसम एवं पोषक दशाएँ सर्वाधिक अनुकूल हैं?",
       "oe": [
+        "Low humidity and excess potassium",
+        "High temperature and low nitrogen",
         "High humidity and excess nitrogen",
-        "Crown root initiation",
-        "75 kg·m/s (735.5 W)",
-        "Reducing environmental bias via small subplots"
+        "Prolonged drought and high phosphorus"
       ],
       "oh": [
+        "कम आर्द्रता और अधिक पोटेशियम",
+        "उच्च तापमान और कम नाइट्रोजन",
         "उच्च आर्द्रता और अधिक नाइट्रोजन",
-        "ताज जड़ बनना (CRI)",
-        "75 किग्रा·मी/से (735.5 W)",
-        "छोटे उप-भूखंडों से पर्यावरणीय प्रभाव घटाकर"
+        "लंबा सूखा और अधिक फॉस्फोरस"
       ],
-      "a": 0,
-      "ee": "Verified concept: High humidity and excess nitrogen — False smut (Lakshmi disease) is an emerging flowering-stage disease favoured by high relative humidity (>90%), rainfall at booting/heading, and excessive nitrogen fertilization.",
-      "eh": "सत्यापित तथ्य: उच्च आर्द्रता और अधिक नाइट्रोजन — धान का आभासी कंडुआ बाली निकलते समय उच्च आर्द्रता, वर्षा और अत्यधिक नाइट्रोजन उर्वरक प्रयोग से तीव्रता से बढ़ता है।"
+      "a": 2,
+      "ee": "False smut is a flowering-stage disease favoured by high relative humidity (>90%), rainfall during booting/heading, and excessive nitrogen fertilization.",
+      "eh": "धान का आभासी कंडुआ बाली निकलते समय उच्च सापेक्ष आर्द्रता (>90%), वर्षा और अत्यधिक नाइट्रोजन उर्वरक प्रयोग से तीव्रता से बढ़ता है।"
     },
     {
       "s": "A",
@@ -304,23 +304,23 @@
     {
       "s": "A",
       "source_type": "Combined_N47_N48",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Stubble shaving forces sprouting from deep subterranean buds rather than weak aerial buds, yielding uniform, deep-rooted, lodging-resistant ratoon canes.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्टबल शेविंग से ऊपरी कमजोर आँखों के बजाय भूमिगत गहरी कलियों से मजबूत व एकसमान पेड़ी कल्ले निकलते हैं।\"?",
+      "qe": "What is the main agronomic objective of stubble shaving in sugarcane ratoon crop management?",
+      "qh": "गन्ने की पेड़ी फसल प्रबंधन में 'स्टबल शेविंग' (Stubble shaving) का मुख्य सस्य उद्देश्य क्या है?",
       "oe": [
-        "75 kg·m/s (735.5 W)",
-        "Siphoning proboscis",
         "Encourage deep vigorous basal shoots",
-        "Azadirachtin"
+        "Suppress deep subterranean bud sprouting",
+        "Promote early arrowing in stalks",
+        "Reduce soil organic matter buildup"
       ],
       "oh": [
-        "75 किग्रा·मी/से (735.5 W)",
-        "साइफनिंग मुखांग",
-        "गहरे व सशक्त आधारी कल्लों हेतु",
-        "एज़ाडिरेक्टिन"
+        "गहरे व सशक्त आधारी कल्लों को प्रोत्साहन",
+        "भूमिगत गहरी कलियों का अंकुरण रोकना",
+        "गन्नों में शीघ्र फूल (एरोइंग) लाना",
+        "मृदा कार्बनिक पदार्थ संचय कम करना"
       ],
-      "a": 2,
-      "ee": "Verified concept: Encourage deep vigorous basal shoots — Stubble shaving forces sprouting from deep subterranean buds rather than weak aerial buds, yielding uniform, deep-rooted, lodging-resistant ratoon canes.",
-      "eh": "सत्यापित तथ्य: गहरे व सशक्त आधारी कल्लों हेतु — स्टबल शेविंग से ऊपरी कमजोर आँखों के बजाय भूमिगत गहरी कलियों से मजबूत व एकसमान पेड़ी कल्ले निकलते हैं।"
+      "a": 0,
+      "ee": "Stubble shaving forces sprouting from deep subterranean buds rather than weak aerial buds, resulting in uniform, deep-rooted, lodging-resistant ratoon canes.",
+      "eh": "स्टबल शेविंग से ऊपरी कमजोर आँखों के बजाय भूमिगत गहरी कलियों से मजबूत, गहरी जड़ों वाले और एकसमान पेड़ी कल्ले निकलते हैं।"
     },
     {
       "s": "A",
@@ -409,23 +409,23 @@
     {
       "s": "A",
       "source_type": "Combined_N47_N48",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Tirak (bad boll opening) results from physiological drought and N deficiency during boll development on saline/light soils; mitigated by timely irrigation,\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"तिराक विकार टिंडे बनते समय नमी व नाइट्रोजन की कमी (विशेषकर क्षारीय/हल्की मृदा में) से होता है।\"?",
+      "qe": "The 'Tirak' (bad boll opening) physiological disorder in cotton is primarily induced by which stress combination?",
+      "qh": "कपास में 'तिराक' (टिंडों का ठीक से न खुलना) दैहिक विकार मुख्य रूप से किस तनाव के कारण होता है?",
       "oe": [
-        "Backcross breeding method",
-        "Moisture and nitrogen stress",
-        "Neem cake",
-        "Inbreeding"
+        "Boron and zinc toxicity",
+        "Excess rainfall and humidity",
+        "Low temperature and frost",
+        "Moisture and nitrogen stress"
       ],
       "oh": [
-        "प्रतीप संकरण (बैक्रॉस) विधि",
-        "नमी एवं नाइट्रोजन तनाव",
-        "नीम की खली",
-        "अंतःप्रजनन (Inbreeding)"
+        "बोरॉन और ज़िंक की विषाक्तता",
+        "अत्यधिक वर्षा और उच्च आर्द्रता",
+        "निम्न तापमान और पाला पड़ना",
+        "नमी एवं नाइट्रोजन का तनाव"
       ],
-      "a": 1,
-      "ee": "Verified concept: Moisture and nitrogen stress — Tirak (bad boll opening) results from physiological drought and N deficiency during boll development on saline/light soils; mitigated by timely irrigation, closer spacing, and foliar urea.",
-      "eh": "सत्यापित तथ्य: नमी एवं नाइट्रोजन तनाव — तिराक विकार टिंडे बनते समय नमी व नाइट्रोजन की कमी (विशेषकर क्षारीय/हल्की मृदा में) से होता है।"
+      "a": 3,
+      "ee": "Tirak results from physiological drought and nitrogen deficiency during boll development on saline or light soils; it is mitigated by timely irrigation and foliar urea.",
+      "eh": "तिराक विकार लवणीय या हल्की मृदा में टिंडे बनते समय नमी और नाइट्रोजन की कमी से होता है; इसे समय पर सिंचाई व यूरिया छिड़काव से कम किया जाता है।"
     },
     {
       "s": "A",
@@ -514,23 +514,23 @@
     {
       "s": "A",
       "source_type": "Combined_N47_N48",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"For n heterozygous pairs: Gametes = 2^n = 2^3 = 8; F2 genotypes = 3^n = 3^3 = 27; Total F2 combinations = 4^n = 64.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"n विषमयुग्मजी जोड़ों हेतु: युग्मक = 2^n = 8, जीनप्ररूप = 3^n = 27 और कुल संयोजन = 4^n = 64 होते हैं।\"?",
+      "qe": "For a trihybrid cross involving 3 independently assorting heterozygous gene pairs (n = 3), how many distinct gametes and F2 genotypes are formed?",
+      "qh": "तीन स्वतंत्र रूप से अपव्यूहित विषमयुग्मजी जीन जोड़ों (n = 3) वाले त्रिसंकर क्रॉस में कितने भिन्न युग्मक और F2 जीनप्ररूप बनेंगे?",
       "oe": [
-        "Shoot differentiation",
-        "4 to 5 kg/ha",
+        "4 gametes; 9 genotypes",
+        "6 gametes; 18 genotypes",
         "8 gametes; 27 genotypes",
-        "Inbreeding"
+        "16 gametes; 64 genotypes"
       ],
       "oh": [
-        "प्ररोह (शूट) विभेदन",
-        "4 से 5 किग्रा/हे.",
+        "4 युग्मक; 9 जीनप्ररूप",
+        "6 युग्मक; 18 जीनप्ररूप",
         "8 युग्मक; 27 जीनप्ररूप",
-        "अंतःप्रजनन (Inbreeding)"
+        "16 युग्मक; 64 जीनप्ररूप"
       ],
       "a": 2,
-      "ee": "Verified concept: 8 gametes; 27 genotypes — For n heterozygous pairs: Gametes = 2^n = 2^3 = 8; F2 genotypes = 3^n = 3^3 = 27; Total F2 combinations = 4^n = 64.",
-      "eh": "सत्यापित तथ्य: 8 युग्मक; 27 जीनप्ररूप — n विषमयुग्मजी जोड़ों हेतु: युग्मक = 2^n = 8, जीनप्ररूप = 3^n = 27 और कुल संयोजन = 4^n = 64 होते हैं।"
+      "ee": "For n heterozygous pairs, gametes = 2^n (2^3 = 8), distinct F2 genotypes = 3^n (3^3 = 27), and total F2 combinations = 4^n (4^3 = 64).",
+      "eh": "n विषमयुग्मजी जोड़ों हेतु युग्मक = 2^n (8), भिन्न F2 जीनप्ररूप = 3^n (27) और कुल संयोजन = 4^n (64) होते हैं।"
     }
   ]
 }

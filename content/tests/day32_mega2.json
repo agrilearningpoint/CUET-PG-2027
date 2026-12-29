@@ -73,23 +73,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Quizalofop-ethyl and Fenoxaprop-p-ethyl inhibit ACCase, selectively killing grassy weeds in broadleaf crops; 2,4-D and Metsulfuron target broadleaves.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"क्विज़ालोफॉप-एथिल एक ACCase अवरोधक है जो चौड़ी पत्ती वाली फसलों में घासीय खरपतवारों को चयनात्मक रूप से नष्ट करता है।\"?",
+      "qe": "Which herbicide inhibits ACCase to selectively control grassy weeds in broadleaf crops?",
+      "qh": "चौड़ी पत्ती वाली फसलों में घास वाले खरपतवारों को नियंत्रित करने वाला ACCase-अवरोधक शाकनाशी कौन है?",
       "oe": [
-        "Quizalofop-ethyl",
-        "12.0 cm",
-        "Higher compression ratio",
-        "Rodolia cardinalis (Vedalia beetle)"
+        "2,4-D ethyl ester",
+        "Metsulfuron-methyl",
+        "Carfentrazone-ethyl",
+        "Quizalofop-ethyl"
       ],
       "oh": [
-        "क्विज़ालोफॉप-एथिल",
-        "12.0 सेमी",
-        "उच्च संपीड़न अनुपात",
-        "रोडोलिया कार्डिनैलिस (वेडालिया भृंग)"
+        "2,4-D एथिल एस्टर",
+        "मेटसल्फ्यूरोन-मेथिल",
+        "कार्फेंट्राजोन-एथिल",
+        "क्विजालोफॉप-एथिल"
       ],
-      "a": 0,
-      "ee": "Verified concept: Quizalofop-ethyl — Quizalofop-ethyl and Fenoxaprop-p-ethyl inhibit ACCase, selectively killing grassy weeds in broadleaf crops; 2,4-D and Metsulfuron target broadleaves.",
-      "eh": "सत्यापित तथ्य: क्विज़ालोफॉप-एथिल — क्विज़ालोफॉप-एथिल एक ACCase अवरोधक है जो चौड़ी पत्ती वाली फसलों में घासीय खरपतवारों को चयनात्मक रूप से नष्ट करता है।"
+      "a": 3,
+      "ee": "Quizalofop-ethyl and fenoxaprop-p-ethyl inhibit ACCase to selectively kill grassy weeds in broadleaf crops, whereas 2,4-D and metsulfuron target broadleaves.",
+      "eh": "क्विजालोफॉप-एथिल व फेनोक्साप्रॉप-पी-एथिल ACCase को अवरुद्ध कर चौड़ी पत्ती फसलों में घास मारते हैं, जबकि 2,4-D व मेटसल्फ्यूरोन चौड़ी पत्ती खरपतवार मारते हैं।"
     },
     {
       "s": "A",
@@ -136,23 +136,23 @@
     {
       "s": "A",
       "source_type": "Combined_N59_N60",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Young Aproaerema modicella larvae mine into leaflets forming brown blotches, while older larvae web adjacent leaflets together, turning the whole canopy br\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मूंगफली लीफ माइनर के छोटे लार्वा पत्तियों में सुरंग बनाते हैं और बड़े लार्वा पत्तियों को जाले में लपेटकर पूरी फसल को झुलसा देते हैं।\"?",
+      "qe": "How do Aproaerema modicella (groundnut leaf miner) larvae damage groundnut leaflets?",
+      "qh": "मूंगफली पत्ती सुरंगक (एप्रोएरीमा मोडिसैला) के लार्वा पर्णकों को किस प्रकार क्षति पहुँचाते हैं?",
       "oe": [
-        "Mine leaflets and web dried folds",
-        "Spiracles (Stigmata)",
-        "BCR > 1 and NPW > 0",
-        "Complete monosomic series"
+        "Cut tender seedlings at ground level at night",
+        "Mine leaflets and web dried folds together",
+        "Bore into underground pods and eat kernels",
+        "Girdle main stems causing sudden wilting"
       ],
       "oh": [
-        "पर्णकों में सुरंग व सूखे जाले बनाते हैं",
-        "श्वासरंध्र (Spiracles)",
-        "BCR > 1 और NPW > 0",
-        "पूर्ण मोनोसोमिक श्रृंखला"
+        "रात में जमीन की सतह पर कोमल पौधों को काटते हैं",
+        "पर्णकों में सुरंग बनाकर सूखे मोड़ों को जाले से जोड़ते हैं",
+        "भूमिगत फलियों में छेद कर दाने खाते हैं",
+        "मुख्य तने को घेरकर अचानक म्लानि पैदा करते हैं"
       ],
-      "a": 0,
-      "ee": "Verified concept: Mine leaflets and web dried folds — Young Aproaerema modicella larvae mine into leaflets forming brown blotches, while older larvae web adjacent leaflets together, turning the whole canopy brown and scorched.",
-      "eh": "सत्यापित तथ्य: पर्णकों में सुरंग व सूखे जाले बनाते हैं — मूंगफली लीफ माइनर के छोटे लार्वा पत्तियों में सुरंग बनाते हैं और बड़े लार्वा पत्तियों को जाले में लपेटकर पूरी फसल को झुलसा देते हैं।"
+      "a": 1,
+      "ee": "Young Aproaerema modicella larvae mine into leaflets creating brown blotches; older larvae web adjacent leaflets together, making the canopy appear scorched.",
+      "eh": "छोटे एप्रोएरीमा मोडिसैला लार्वा पर्णकों में सुरंग बनाकर भूरे धब्बे बनाते हैं; बड़े लार्वा पत्तियों को जाले से जोड़ देते हैं जिससे फसल झुलसी दिखती है।"
     },
     {
       "s": "A",
@@ -178,44 +178,44 @@
     {
       "s": "A",
       "source_type": "Combined_N09_N10",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Tomato Leaf Curl Virus (ToLCV, Begomovirus) is vectored by Bemisia tabaci (resistant varieties: Arka Rakshak, Arka Samrat); Tomato Spotted Wilt (TSWV) is v\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"टमाटर पर्ण कुंचन विषाणु (ToLCV) सफेद मक्खी द्वारा फैलता है (प्रतिरोधी किस्में: अर्का रक्षक, अर्का सम्राट); स्पॉटेड विल्ट थ्रिप्स द्वारा फैलता है।\"?",
+      "qe": "Which viral disease of tomato is vectored by Bemisia tabaci, with Arka Rakshak as resistant variety?",
+      "qh": "टमाटर का कौन सा विषाणु रोग बेमिसिया टैबेसाई से फैलता है, जिसकी प्रतिरोधी किस्म अर्का रक्षक है?",
       "oe": [
-        "CIBRC",
-        "Tomato Leaf Curl Virus (ToLCV)",
-        "Chip budding",
-        "Microbial nitrogen immobilization"
+        "Tomato spotted wilt (TSWV)",
+        "Tobacco mosaic (TMV)",
+        "Tomato leaf curl (ToLCV)",
+        "Cucumber mosaic (CMV)"
       ],
       "oh": [
-        "सीआईबीआरसी (CIBRC)",
-        "टमाटर पर्ण कुंचन विषाणु (ToLCV)",
-        "चिप बडिंग",
-        "सूक्ष्मजीवी नाइट्रोजन स्थिरीकरण"
+        "टमाटर स्पॉटेड विल्ट (TSWV)",
+        "तम्बाकू मोजेक (TMV)",
+        "टमाटर पत्ती मरोड़ (ToLCV)",
+        "खीरा मोजेक (CMV)"
       ],
-      "a": 1,
-      "ee": "Verified concept: Tomato Leaf Curl Virus (ToLCV) — Tomato Leaf Curl Virus (ToLCV, Begomovirus) is vectored by Bemisia tabaci (resistant varieties: Arka Rakshak, Arka Samrat); Tomato Spotted Wilt (TSWV) is vectored by thrips.",
-      "eh": "सत्यापित तथ्य: टमाटर पर्ण कुंचन विषाणु (ToLCV) — टमाटर पर्ण कुंचन विषाणु (ToLCV) सफेद मक्खी द्वारा फैलता है (प्रतिरोधी किस्में: अर्का रक्षक, अर्का सम्राट); स्पॉटेड विल्ट थ्रिप्स द्वारा फैलता है।"
+      "a": 2,
+      "ee": "Tomato Leaf Curl Virus (ToLCV, Begomovirus) is vectored by whitefly (Bemisia tabaci); Arka Rakshak and Arka Samrat are resistant hybrids. TSWV is vectored by thrips.",
+      "eh": "टमाटर पत्ती मरोड़ विषाणु (ToLCV, बेगोमोवायरस) सफेद मक्खी से फैलता है; अर्का रक्षक व अर्का सम्राट प्रतिरोधी संकर हैं। TSWV थ्रिप्स द्वारा फैलता है।"
     },
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"1 N KCl displaces adsorbed H+ and Al3+ ions from the clay-humus exchange complex into solution, measuring active plus exchangeable (reserve) acidity.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"1 N KCl मृदा कोलाइड पर अधिशोषित H+ और Al3+ आयनों को विलयन में विस्थापित करता है, जिससे विनिमयशील आरक्षित अम्लता मापी जाती है।\"?",
+      "qe": "Extracting an acidic soil with neutral 1 N KCl primarily measures which form of soil acidity?",
+      "qh": "उदासीन 1 N KCl विलयन से अम्लीय मृदा के निष्कर्षण द्वारा मुख्यतः किस अम्लता को मापा जाता है?",
       "oe": [
-        "Upstream water head",
-        "10 years (renewable)",
-        "Hydrolysis",
-        "Exchangeable reserve acidity"
+        "Exchangeable (reserve) acidity",
+        "Active solution acidity only",
+        "Carbonate buffer alkalinity",
+        "Residual organic-bound acidity"
       ],
       "oh": [
-        "ऊपरी जल शीर्ष",
-        "10 वर्ष (नवीकरणीय)",
-        "जल-अपघटन (Hydrolysis)",
-        "विनिमयशील आरक्षित अम्लता"
+        "विनिमयशील (आरक्षित) अम्लता",
+        "केवल सक्रिय विलयन अम्लता",
+        "कार्बोनेट बफर क्षारीयता",
+        "अवशिष्ट कार्बनिक-बद्ध अम्लता"
       ],
-      "a": 3,
-      "ee": "Verified concept: Exchangeable reserve acidity — 1 N KCl displaces adsorbed H+ and Al3+ ions from the clay-humus exchange complex into solution, measuring active plus exchangeable (reserve) acidity.",
-      "eh": "सत्यापित तथ्य: विनिमयशील आरक्षित अम्लता — 1 N KCl मृदा कोलाइड पर अधिशोषित H+ और Al3+ आयनों को विलयन में विस्थापित करता है, जिससे विनिमयशील आरक्षित अम्लता मापी जाती है।"
+      "a": 0,
+      "ee": "1 N KCl displaces adsorbed H⁺ and Al³⁺ ions from the clay-humus exchange complex into solution, measuring active plus exchangeable (reserve) acidity.",
+      "eh": "1 N KCl मृत्तिका-ह्यूमस विनिमय संकुल से अधिशोषित H⁺ व Al³⁺ आयनों को विस्थापित कर सक्रिय तथा विनिमयशील (आरक्षित) अम्लता मापता है।"
     },
     {
       "s": "A",
@@ -283,23 +283,23 @@
     {
       "s": "A",
       "source_type": "Combined_N09_N10",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Pyrite/sulfur oxidize to H2SO4, which dissolves native insoluble CaCO3 in calcareous sodic soils to release soluble Ca²⁺ (as CaSO4) that then displaces Na⁺\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पाइराइट/गंधक ऑक्सीकृत होकर H2SO4 बनाते हैं जो मृदा के स्थानीय CaCO3 को घोलकर Ca²⁺ मुक्त करता है; CaCO3 न होने पर Ca²⁺ नहीं मिलता।\"?",
+      "qe": "Why are pyrite and elemental sulphur effective for reclaiming calcareous sodic soils?",
+      "qh": "चूनायुक्त क्षारीय (सोडिक) मृदा के सुधार में पाइराइट और तत्व गंधक क्यों प्रभावी होते हैं?",
       "oe": [
-        "Oxygen-evolving complex of PS-II",
-        "Chytridiomycota",
-        "Acid formed must react with native CaCO₃",
-        "Ashwagandha"
+        "They oxidize to H2SO4, dissolving native CaCO3 to release Ca²⁺",
+        "They directly precipitate sodium ions as insoluble pyrite salts",
+        "They increase soil pH to immobilize exchangeable bicarbonate",
+        "They chelate excess magnesium without affecting calcium levels"
       ],
       "oh": [
-        "PS-II का ऑक्सीजन-उत्सर्जक कॉम्प्लेक्स",
-        "काइट्रिडियोमाइकोटा",
-        "बने अम्ल को स्थानीय CaCO₃ से क्रिया करनी होती है",
-        "अश्वगंधा"
+        "वे H2SO4 में ऑक्सीकृत होकर देशी CaCO3 को घोलते हैं और Ca²⁺ छोड़ते हैं",
+        "वे सोडियम आयनों को सीधे अघुलनशील पाइराइट लवणों के रूप में अवक्षेपित करते हैं",
+        "वे विनिमयशील बाइकार्बोनेट को स्थिर करने के लिए मृदा pH बढ़ाते हैं",
+        "वे कैल्शियम स्तर को प्रभावित किए बिना अतिरिक्त मैग्नीशियम को कीलेट करते हैं"
       ],
-      "a": 2,
-      "ee": "Verified concept: Acid formed must react with native CaCO₃ — Pyrite/sulfur oxidize to H2SO4, which dissolves native insoluble CaCO3 in calcareous sodic soils to release soluble Ca²⁺ (as CaSO4) that then displaces Na⁺.",
-      "eh": "सत्यापित तथ्य: बने अम्ल को स्थानीय CaCO₃ से क्रिया करनी होती है — पाइराइट/गंधक ऑक्सीकृत होकर H2SO4 बनाते हैं जो मृदा के स्थानीय CaCO3 को घोलकर Ca²⁺ मुक्त करता है; CaCO3 न होने पर Ca²⁺ नहीं मिलता।"
+      "a": 0,
+      "ee": "Pyrite and elemental sulphur oxidize to sulphuric acid (H2SO4), which reacts with native insoluble CaCO3 in calcareous sodic soils to form soluble CaSO4, releasing Ca²⁺ to displace Na⁺.",
+      "eh": "पाइराइट और गंधक ऑक्सीकृत होकर सल्फ्यूरिक अम्ल (H2SO4) बनाते हैं, जो मृदा में मौजूद अघुलनशील CaCO3 से क्रिया कर घुलनशील CaSO4 बनाता है और Na⁺ को विस्थापित करने हेतु Ca²⁺ मुक्त करता है।"
     },
     {
       "s": "A",
@@ -388,23 +388,23 @@
     {
       "s": "A",
       "source_type": "Combined_N09_N10",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Insect-proof polyhouses exclude honeybees; gynoecious parthenocarpic cucumbers (e.g., Kian, Hilton, Pant Parthenocarpic Cucumber-2) bear 100% female flower\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"कीट-रोधी पॉलीहाउस में मधुमक्खियां नहीं होतीं; पार्थेनोकार्पिक खीरे बिना परागण के ही प्रत्येक गांठ पर एकसमान बीज-रहित फल देते हैं।\"?",
+      "qe": "Why are gynoecious parthenocarpic cucumber hybrids preferred in insect-proof polyhouses?",
+      "qh": "कीट-रोधी पॉलीहाउस में गाइनोसियस पार्थेनोकार्पिक खीरे के संकर क्यों पसंद किए जाते हैं?",
       "oe": [
-        "Potato and sugar beet",
-        "Aphelenchoides besseyi",
-        "Breeder seed",
-        "Set fruits without insect pollination inside nets"
+        "They require high honeybee populations for fruit development",
+        "They set seedless fruits without insect pollination inside nets",
+        "They produce exclusively male flowers for continuous pollen supply",
+        "They grow only under open-field high-temperature summer conditions"
       ],
       "oh": [
-        "आलू और चुकंदर",
-        "एफेलेंकोइड्स बेसेयी",
-        "प्रजनक बीज",
-        "जाली के भीतर बिना कीट परागण के फल देते हैं"
+        "फल विकास के लिए उन्हें अधिक मधुमक्खी संख्या की आवश्यकता होती है",
+        "वे जाल के भीतर कीट परागण के बिना बीजरहित फल धारण करते हैं",
+        "वे निरंतर पराग आपूर्ति के लिए केवल नर फूल उत्पन्न करते हैं",
+        "वे केवल खुले खेत की उच्च तापमान वाली ग्रीष्म स्थितियों में उगते हैं"
       ],
-      "a": 3,
-      "ee": "Verified concept: Set fruits without insect pollination inside nets — Insect-proof polyhouses exclude honeybees; gynoecious parthenocarpic cucumbers (e.g., Kian, Hilton, Pant Parthenocarpic Cucumber-2) bear 100% female flowers and develop uniform crisp seedless fruits without pollination.",
-      "eh": "सत्यापित तथ्य: जाली के भीतर बिना कीट परागण के फल देते हैं — कीट-रोधी पॉलीहाउस में मधुमक्खियां नहीं होतीं; पार्थेनोकार्पिक खीरे बिना परागण के ही प्रत्येक गांठ पर एकसमान बीज-रहित फल देते हैं।"
+      "a": 1,
+      "ee": "Insect-proof polyhouses exclude pollinators like honeybees. Gynoecious parthenocarpic hybrids (e.g., Kian, Hilton, Pant Parthenocarpic Cucumber-2) bear 100% female flowers and set uniform seedless fruits without pollination.",
+      "eh": "कीट-रोधी पॉलीहाउस में मधुमक्खियों जैसे परागणकर्ता बाहर रहते हैं। गाइनोसियस पार्थेनोकार्पिक संकर (जैसे कियान, हिल्टन) 100% मादा फूल धारण करते हैं और बिना परागण के एकसमान बीजरहित फल देते हैं।"
     },
     {
       "s": "A",
@@ -493,23 +493,23 @@
     {
       "s": "A",
       "source_type": "Combined_N09_N10",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Date palm is dioecious and heterozygous; seeds yield ~50% males, so commercial propagation relies on rooted basal offshoots (12–15 kg) or micropropagation.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"खजूर एकलिंगाश्रयी है, अतः मादा किस्म के समान पौधे पाने के लिए आधार से निकले जड़युक्त ऑफशूट्स (12–15 किग्रा) या ऊतक संवर्धन प्रयुक्त होता है।\"?",
+      "qe": "Which planting material is commercially used to propagate true-to-type date palm?",
+      "qh": "खजूर के शुद्ध नस्लीय (ट्रू-टू-टाइप) व्यावसायिक प्रवर्धन के लिए कौन सी रोपण सामग्री उपयोग की जाती है?",
       "oe": [
-        "Ashwagandha",
-        "Delay pest resistance",
-        "Propping (Wrapping)",
-        "Offshoots (Suckers)"
+        "True botanical seeds",
+        "Hardwood stem cuttings",
+        "Rooted basal offshoots",
+        "Modified underground bulbs"
       ],
       "oh": [
-        "अश्वगंधा",
-        "कीट प्रतिरोधकता रोकना",
-        "बंधाई (Propping)",
-        "ऑफशूट्स (पुत्तियाँ)"
+        "सत्य वानस्पतिक बीज",
+        "कठोर काष्ठ तना कलम",
+        "जड़युक्त आधारीय ऑफशूट (सकर्स)",
+        "रूपांतरित भूमिगत शल्ककंद"
       ],
-      "a": 3,
-      "ee": "Verified concept: Offshoots (Suckers) — Date palm is dioecious and heterozygous; seeds yield ~50% males, so commercial propagation relies on rooted basal offshoots (12–15 kg) or micropropagation.",
-      "eh": "सत्यापित तथ्य: ऑफशूट्स (पुत्तियाँ) — खजूर एकलिंगाश्रयी है, अतः मादा किस्म के समान पौधे पाने के लिए आधार से निकले जड़युक्त ऑफशूट्स (12–15 किग्रा) या ऊतक संवर्धन प्रयुक्त होता है।"
+      "a": 2,
+      "ee": "Because date palm is dioecious and highly heterozygous, seeds produce about 50% male plants. Commercial propagation therefore relies on rooted basal offshoots (12–15 kg) or micropropagation.",
+      "eh": "खजूर एकलिंगाश्रयी और अत्यधिक विषमयुग्मजी होने के कारण बीजों से लगभग 50% नर पौधे बनते हैं। इसलिए व्यावसायिक प्रवर्धन जड़युक्त आधारीय ऑफशूट (12–15 किग्रा) या सूक्ष्म-प्रवर्धन से किया जाता है।"
     },
     {
       "s": "A",
@@ -598,23 +598,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Mango malformation (vegetative & floral) is severe in North India; managed by spraying 200 ppm NAA in October + deblossoming at bud-burst stage.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"आम का गुच्छा (Malformation) उत्तर भारत की गंभीर समस्या है; अक्टूबर में 200 ppm NAA छिड़काव से इसकी रोकथाम की जाती है।\"?",
+      "qe": "Which mango disorder is managed by spraying 200 ppm NAA in October and deblossoming?",
+      "qh": "अक्टूबर में 200 ppm NAA के छिड़काव और डीब्लॉसमिंग द्वारा आम के किस विकार का प्रबंधन किया जाता है?",
       "oe": [
-        "Sulfosulfuron",
-        "Mango malformation",
-        "Daniel Benor",
-        "Poisson distribution"
+        "Spongy tissue",
+        "Black tip",
+        "Internal fruit necrosis",
+        "Mango malformation"
       ],
       "oh": [
-        "सल्फोसल्फ्यूरॉन",
-        "आम का गुच्छा विकार",
-        "डेनियल बेनोर",
-        "प्वासों (Poisson) बंटन"
+        "स्पंजी ऊतक (Spongy tissue)",
+        "ब्लैक टिप (Black tip)",
+        "आंतरिक फल परिगलन",
+        "आम का गुच्छा रोग (Malformation)"
       ],
-      "a": 1,
-      "ee": "Verified concept: Mango malformation — Mango malformation (vegetative & floral) is severe in North India; managed by spraying 200 ppm NAA in October + deblossoming at bud-burst stage.",
-      "eh": "सत्यापित तथ्य: आम का गुच्छा विकार — आम का गुच्छा (Malformation) उत्तर भारत की गंभीर समस्या है; अक्टूबर में 200 ppm NAA छिड़काव से इसकी रोकथाम की जाती है।"
+      "a": 3,
+      "ee": "Vegetative and floral mango malformation is severe in North India. It is effectively reduced by spraying 200 ppm NAA in October combined with deblossoming at the bud-burst stage.",
+      "eh": "आम का वानस्पतिक और पुष्पीय गुच्छा रोग (मालफॉर्मेशन) उत्तर भारत में गंभीर समस्या है। अक्टूबर में 200 ppm NAA के छिड़काव और कली फूटने पर डीब्लॉसमिंग से इसका प्रभावी प्रबंधन होता है।"
     },
     {
       "s": "A",
@@ -703,23 +703,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Lignans such as sesamol, sesamin, and sesamolin act as potent natural antioxidants in sesame oil, granting exceptional shelf stability without artificial p\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"तिल के तेल में प्राकृतिक एंटीऑक्सीडेंट सेसमोल और सेसमोलिन पाए जाते हैं जो तेल को लंबे समय तक खराब होने से बचाते हैं।\"?",
+      "qe": "Which natural lignan antioxidants are responsible for the exceptional shelf stability of sesame oil?",
+      "qh": "तिल के तेल की असाधारण भंडारण स्थिरता (शेल्फ लाइफ) के लिए कौन-से प्राकृतिक लिग्नान एंटीऑक्सीडेंट उत्तरदायी हैं?",
       "oe": [
+        "Erucic acid and glucosinolate",
+        "Gossypol and cyclopropenoid",
         "Sesamol and sesamolin",
-        "Removing off-type and diseased plants",
-        "1.00 litre",
-        "1.00 ha/h"
+        "Ricin and ricinoleic acid"
       ],
       "oh": [
+        "इरुसिक अम्ल और ग्लूकोसिनोलेट",
+        "गॉसिपोल और साइक्लोप्रोपेनॉइड",
         "सेसमोल और सेसमोलिन",
-        "विजातीय व रोगग्रस्त पौधे उखाड़ना",
-        "1.00 लीटर",
-        "1.00 हे/घंटा"
+        "रिसिन और रिसिनोलीक अम्ल"
       ],
-      "a": 0,
-      "ee": "Verified concept: Sesamol and sesamolin — Lignans such as sesamol, sesamin, and sesamolin act as potent natural antioxidants in sesame oil, granting exceptional shelf stability without artificial preservatives.",
-      "eh": "सत्यापित तथ्य: सेसमोल और सेसमोलिन — तिल के तेल में प्राकृतिक एंटीऑक्सीडेंट सेसमोल और सेसमोलिन पाए जाते हैं जो तेल को लंबे समय तक खराब होने से बचाते हैं।"
+      "a": 2,
+      "ee": "Natural lignans such as sesamol, sesamin, and sesamolin act as potent antioxidants in sesame oil, preventing rancidity without artificial preservatives.",
+      "eh": "तिल के तेल में सेसमोल, सेसमिन और सेसमोलिन जैसे प्राकृतिक लिग्नान एंटीऑक्सीडेंट पाए जाते हैं, जो तेल को लंबे समय तक खराब होने से बचाते हैं।"
     },
     {
       "s": "A",
@@ -808,23 +808,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Boron deficiency causes browning of curds and hollow stem in cauliflower (excess N worsens hollow stem); soil application of 10–15 kg/ha borax prevents it.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"बोरॉन की कमी से फूलगोभी में ब्राउनिंग व खोखला तना होता है; 10–15 किग्रा/हेक्टेयर बोरेक्स मृदा प्रयोग से यह रुकता है।\"?",
+      "qe": "Browning of curds and hollow stem in cauliflower are primarily caused by the deficiency of:",
+      "qh": "फूलगोभी में कर्ड का भूरा पड़ना और खोखला तना मुख्य रूप से किस पोषक तत्व की कमी से होता है?",
       "oe": [
-        "1.00 litre",
-        "Daniel Benor",
-        "HaNPV (Nuclear Polyhedrosis Virus)",
-        "Boron deficiency"
+        "Boron",
+        "Molybdenum",
+        "Zinc",
+        "Manganese"
       ],
       "oh": [
-        "1.00 लीटर",
-        "डेनियल बेनोर",
-        "HaNPV (न्यूक्लियर पॉलीहेड्रोसिस वायरस)",
-        "बोरॉन की कमी"
+        "बोरॉन",
+        "मोलिब्डेनम",
+        "जस्ता (जिंक)",
+        "मैंगनीज"
       ],
-      "a": 3,
-      "ee": "Verified concept: Boron deficiency — Boron deficiency causes browning of curds and hollow stem in cauliflower (excess N worsens hollow stem); soil application of 10–15 kg/ha borax prevents it.",
-      "eh": "सत्यापित तथ्य: बोरॉन की कमी — बोरॉन की कमी से फूलगोभी में ब्राउनिंग व खोखला तना होता है; 10–15 किग्रा/हेक्टेयर बोरेक्स मृदा प्रयोग से यह रुकता है।"
+      "a": 0,
+      "ee": "Boron deficiency causes browning of curds and hollow stem in cauliflower (excess nitrogen aggravates hollow stem). Soil application of 10–15 kg/ha borax prevents this disorder.",
+      "eh": "बोरॉन की कमी से फूलगोभी में कर्ड का भूरा पड़ना और खोखला तना विकार होता है (अधिक नाइट्रोजन इसे बढ़ाती है)। मृदा में 10–15 किग्रा/हेक्टेयर बोरेक्स डालने से इसकी रोकथाम होती है।"
     },
     {
       "s": "A",
@@ -913,23 +913,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Only the adult Oryctes rhinoceros beetle damages the coconut crown (grubs breed harmlessly in FYM/manure pits); Oryctes nudivirus (OrNV) and Metarhizium an\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"नारियल के गैंडा भृंग का केवल वयस्क ही शीर्ष को क्षति पहुँचाता है (जिससे पत्तियों में V-आकार का कटाव दिखता है); लार्वा गोबर के गड्ढों में पलता है।\"?",
+      "qe": "Which life stage of Oryctes rhinoceros directly damages the crown of coconut palms?",
+      "qh": "राइनोसेरोस बीटल (Oryctes rhinoceros) की कौन सी अवस्था नारियल के क्राउन को सीधा नुकसान पहुँचाती है?",
       "oe": [
-        "Three-way cross hybrid",
-        "Micronaire value",
-        "Adult horned scarabaeid beetle",
-        "Geniculate antenna"
+        "Egg stage",
+        "Adult beetle",
+        "Grub (larva)",
+        "Pupal stage"
       ],
       "oh": [
-        "त्रि-मार्गी संकर",
-        "माइक्रोनेयर मान",
-        "सींगयुक्त वयस्क स्केरैबिड भृंग",
-        "जेनिकुलेट (कोहनीनुमा) श्रृंगिका"
+        "अंडा अवस्था",
+        "वयस्क बीटल",
+        "ग्रब (इल्ली/लार्वा)",
+        "प्यूपा अवस्था"
       ],
-      "a": 2,
-      "ee": "Verified concept: Adult horned scarabaeid beetle — Only the adult Oryctes rhinoceros beetle damages the coconut crown (grubs breed harmlessly in FYM/manure pits); Oryctes nudivirus (OrNV) and Metarhizium anisopliae control grubs in manure pits.",
-      "eh": "सत्यापित तथ्य: सींगयुक्त वयस्क स्केरैबिड भृंग — नारियल के गैंडा भृंग का केवल वयस्क ही शीर्ष को क्षति पहुँचाता है (जिससे पत्तियों में V-आकार का कटाव दिखता है); लार्वा गोबर के गड्ढों में पलता है।"
+      "a": 1,
+      "ee": "Only the adult horned scarabaeid beetle of Oryctes rhinoceros damages the coconut crown, while grubs breed harmlessly in FYM and manure pits. OrNV and Metarhizium anisopliae target the grubs.",
+      "eh": "ओराइक्टेस राइनोसेरोस का केवल वयस्क सींगदार बीटल ही नारियल के क्राउन को नुकसान पहुँचाता है, जबकि ग्रब गोबर के गड्ढों में पलते हैं। OrNV और मेटाराइजियम एनिसोप्ली से ग्रब नियंत्रित होते हैं।"
     },
     {
       "s": "A",
@@ -1018,23 +1018,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Chip budding cuts a small wood chip with the bud and matches cambial layers without requiring bark slippage; T-budding and ring budding require active camb\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"चिप बडिंग में छाल उतरना आवश्यक नहीं होता क्योंकि कली के साथ काष्ठ का छोटा टुकड़ा लेकर कैम्बियम मिलाया जाता है।\"?",
+      "qe": "Which budding method can be performed even when the bark does not slip easily?",
+      "qh": "कौन सी कलिकायन (बडिंग) विधि तब भी की जा सकती है जब छाल आसानी से न उतरती हो?",
       "oe": [
-        "1.00 litre",
+        "T-budding (Shield budding)",
+        "Ring budding",
         "Chip budding",
-        "Geniculate",
-        "Aonla and bael"
+        "Patch budding"
       ],
       "oh": [
-        "1.00 लीटर",
+        "टी-बडिंग (शील्ड बडिंग)",
+        "रिंग बडिंग",
         "चिप बडिंग",
-        "जेनीकुलेट",
-        "आँवला एवं बेल"
+        "पैच बडिंग"
       ],
-      "a": 1,
-      "ee": "Verified concept: Chip budding — Chip budding cuts a small wood chip with the bud and matches cambial layers without requiring bark slippage; T-budding and ring budding require active cambial bark slipping.",
-      "eh": "सत्यापित तथ्य: चिप बडिंग — चिप बडिंग में छाल उतरना आवश्यक नहीं होता क्योंकि कली के साथ काष्ठ का छोटा टुकड़ा लेकर कैम्बियम मिलाया जाता है।"
+      "a": 2,
+      "ee": "Chip budding removes a small wedge of wood with the bud and matches the cambial layers directly without needing bark slippage, unlike T-budding and ring budding.",
+      "eh": "चिप बडिंग में कली के साथ लकड़ी का एक छोटा टुकड़ा काटकर कैंबियम परतों को सीधे मिलाया जाता है। इसमें टी-बडिंग या रिंग बडिंग की तरह छाल आसानी से उतरने की आवश्यकता नहीं होती।"
     },
     {
       "s": "A",
@@ -1123,23 +1123,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Downy mildew caused by Sclerospora graminicola produces the characteristic 'Green Ear' symptom in pearl millet.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्क्लेरोस्पोरा ग्रैमिनिकोला द्वारा होने वाला मृदुरोमिल आसिता रोग बाजरे में 'हरित बाली' (Green Ear) लक्षण उत्पन्न करता है।\"?",
+      "qe": "The characteristic 'Green Ear' symptom in pearl millet is caused by which disease?",
+      "qh": "बाजरे में विशिष्ट 'ग्रीन ईयर' (हरित बाली) लक्षण किस रोग के कारण उत्पन्न होता है?",
       "oe": [
-        "Downy mildew (Sclerospora)",
-        "Aonla and bael",
-        "Ti (Tumor-inducing) plasmid",
-        "Mancozeb (Dithane M-45)"
+        "Ergot (Claviceps fusiformis)",
+        "Smut (Moesziomyces penicillariae)",
+        "Rust (Puccinia substriata)",
+        "Downy mildew (Sclerospora graminicola)"
       ],
       "oh": [
-        "मृदुरोमिल आसिता (Sclerospora)",
-        "आँवला एवं बेल",
-        "Ti (ट्यूमर-प्रेरक) प्लाज्मिड",
-        "मैंकोज़ेब (डाइथेन M-45)"
+        "अरगट (Claviceps fusiformis)",
+        "कंडुआ (Moesziomyces penicillariae)",
+        "रतुआ (Puccinia substriata)",
+        "मृदुरोमिल आसिता (Sclerospora graminicola)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Downy mildew (Sclerospora) — Downy mildew caused by Sclerospora graminicola produces the characteristic 'Green Ear' symptom in pearl millet.",
-      "eh": "सत्यापित तथ्य: मृदुरोमिल आसिता (Sclerospora) — स्क्लेरोस्पोरा ग्रैमिनिकोला द्वारा होने वाला मृदुरोमिल आसिता रोग बाजरे में 'हरित बाली' (Green Ear) लक्षण उत्पन्न करता है।"
+      "a": 3,
+      "ee": "Downy mildew of pearl millet, caused by Sclerospora graminicola, transforms floral parts into leafy structures, producing the characteristic 'Green Ear' symptom.",
+      "eh": "बाजरे का मृदुरोमिल आसिता (डाउनी मिल्ड्यू) रोग स्क्लेरोस्पोरा ग्रेमिनिकोला द्वारा होता है, जो पुष्प भागों को पत्तियों जैसी संरचना में बदलकर विशिष्ट 'ग्रीन ईयर' लक्षण उत्पन्न करता है।"
     },
     {
       "s": "A",
@@ -1228,23 +1228,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Geniculate (elbowed) antennae occur in ants, bees, and Curculionidae weevils; moniliform (beaded) in termites; lamellate in scarab/white grub beetles; serr\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"जेनिकुलेट (कोहनीनुमा) श्रृंगिका मधुमक्खी, चींटी व घुन में; मोनिलीफॉर्म दीमक में और लैमेलेट सफेद लट भृंग में पाई जाती है।\"?",
+      "qe": "Which type of antenna is characteristically found in ants, honeybees, and weevils?",
+      "qh": "चींटियों, मधुमक्खियों और घुन (वुइविल्स) में मुख्यतः किस प्रकार का एंटीना पाया जाता है?",
       "oe": [
-        "Fluted roller mechanism",
-        "81.6 percent",
-        "Geniculate antenna",
-        "Insect Growth Regulators"
+        "Geniculate (elbowed)",
+        "Moniliform (beaded)",
+        "Lamellate (plate-like)",
+        "Serrate (saw-like)"
       ],
       "oh": [
-        "फ्लूटेड रोलर तंत्र",
-        "81.6 प्रतिशत",
-        "जेनिकुलेट (कोहनीनुमा) श्रृंगिका",
-        "कीट वृद्धि नियामक"
+        "जेनीकुलेट (कोहनीनुमा)",
+        "मोनिलिफॉर्म (मोतीनुमा)",
+        "लैमिलेट (पट्टिकानुमा)",
+        "सेरेट (आरीनुमा)"
       ],
-      "a": 2,
-      "ee": "Verified concept: Geniculate antenna — Geniculate (elbowed) antennae occur in ants, bees, and Curculionidae weevils; moniliform (beaded) in termites; lamellate in scarab/white grub beetles; serrate in pulse/click beetles.",
-      "eh": "सत्यापित तथ्य: जेनिकुलेट (कोहनीनुमा) श्रृंगिका — जेनिकुलेट (कोहनीनुमा) श्रृंगिका मधुमक्खी, चींटी व घुन में; मोनिलीफॉर्म दीमक में और लैमेलेट सफेद लट भृंग में पाई जाती है।"
+      "a": 0,
+      "ee": "Geniculate (elbowed) antennae occur in ants, honeybees, and Curculionidae weevils. By contrast, termites have moniliform, scarab beetles have lamellate, and pulse beetles have serrate antennae.",
+      "eh": "जेनीकुलेट (कोहनीनुमा) एंटीना चींटियों, मधुमक्खियों और करकुलिओनिडी घुन में पाए जाते हैं। दीमकों में मोनिलिफॉर्म, स्कारब भृंगों में लैमिलेट और दाल के भृंगों में सेरेट एंटीना होते हैं।"
     },
     {
       "s": "A",
@@ -1333,23 +1333,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"प्वासों बंटन में माध्य = प्रसरण = λ होता है, जबकि द्विपद (Binomial) बंटन में माध्य हमेशा प्रसरण से बड़ा (np > npq) होता है।\"?",
+      "qe": "In which discrete probability distribution is the mean always equal to the variance?",
+      "qh": "किस असतत प्रायिकता बंटन में माध्य (Mean) सदैव प्रसरण (Variance) के बराबर होता है?",
       "oe": [
+        "Binomial distribution",
         "Poisson distribution",
-        "Perishable horticultural crops",
-        "Excessive nitrogen and shaded fields",
-        "Black heart of potato"
+        "Negative binomial distribution",
+        "Geometric distribution"
       ],
       "oh": [
-        "प्वासों (Poisson) बंटन",
-        "शीघ्र नष्ट होने वाली बागवानी फसलें",
-        "अत्यधिक नाइट्रोजन व छायादार खेत",
-        "आलू का ब्लैक हार्ट"
+        "द्विपद बंटन (Binomial)",
+        "पॉयसन बंटन (Poisson)",
+        "ऋणात्मक द्विपद बंटन",
+        "ज्यामितीय बंटन (Geometric)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Poisson distribution — Poisson distribution has Mean = Variance = λ (for rare events, n large, p small); Binomial has Mean > Variance (np > npq).",
-      "eh": "सत्यापित तथ्य: प्वासों (Poisson) बंटन — प्वासों बंटन में माध्य = प्रसरण = λ होता है, जबकि द्विपद (Binomial) बंटन में माध्य हमेशा प्रसरण से बड़ा (np > npq) होता है।"
+      "a": 1,
+      "ee": "The Poisson distribution models rare events (large n, small p) and has Mean = Variance = λ. In the Binomial distribution, Mean is always greater than Variance (np > npq).",
+      "eh": "पॉयसन बंटन दुर्लभ घटनाओं (बड़ा n, छोटा p) को दर्शाता है और इसमें माध्य = प्रसरण = λ होता है। जबकि द्विपद बंटन में माध्य हमेशा प्रसरण से अधिक (np > npq) होता है।"
     },
     {
       "s": "A",
@@ -1438,23 +1438,23 @@
     {
       "s": "A",
       "source_type": "Combined_N11_N12",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Bray proposed that immobile nutrients (P, K) follow Mitscherlich's Percentage Sufficiency Law (yield depends on soil test level regardless of yield target)\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ब्रे के अनुसार अचल पोषक तत्व (P, K) मित्शरलिक के प्रतिशत पर्याप्तता नियम और गतिशील तत्व (NO3-) लीबिग के नियम का पालन करते हैं।\"?",
+      "qe": "According to Bray's mobility concept, which law do immobile nutrients like P and K follow?",
+      "qh": "ब्रे की गतिशीलता अवधारणा के अनुसार, P और K जैसे अगतिशील पोषक तत्व किस नियम का पालन करते हैं?",
       "oe": [
-        "Mitscherlich percentage sufficiency",
-        "Fluted roller mechanism",
-        "Papaya Ringspot Virus (PRSV)",
-        "Peg (Gynophore)"
+        "Liebig's Law of the Minimum",
+        "Baule's Linear Sufficiency Rule",
+        "Mitscherlich's Percentage Sufficiency Law",
+        "Blackman's Law of Limiting Factors"
       ],
       "oh": [
-        "मित्शरलिक प्रतिशत पर्याप्तता नियम",
-        "फ्लूटेड रोलर तंत्र",
-        "पपीता रिंगस्पॉट वायरस (PRSV)",
-        "पेग (गाइनोफोर)"
+        "लीबिग का न्यूनतम का नियम",
+        "बाउले का रैखिक पर्याप्तता नियम",
+        "मिटशर्लिक का प्रतिशत पर्याप्तता नियम",
+        "ब्लैकमैन का सीमाकारी कारकों का नियम"
       ],
-      "a": 0,
-      "ee": "Verified concept: Mitscherlich percentage sufficiency — Bray proposed that immobile nutrients (P, K) follow Mitscherlich's Percentage Sufficiency Law (yield depends on soil test level regardless of yield target), while mobile nutrients (N) follow Liebig's Law.",
-      "eh": "सत्यापित तथ्य: मित्शरलिक प्रतिशत पर्याप्तता नियम — ब्रे के अनुसार अचल पोषक तत्व (P, K) मित्शरलिक के प्रतिशत पर्याप्तता नियम और गतिशील तत्व (NO3-) लीबिग के नियम का पालन करते हैं।"
+      "a": 2,
+      "ee": "Bray proposed that immobile nutrients (P, K) follow Mitscherlich's Percentage Sufficiency Law, where yield depends on soil test levels, whereas mobile nutrients (N) follow Liebig's Law.",
+      "eh": "ब्रे के अनुसार अगतिशील पोषक तत्व (P, K) मिटशर्लिक के प्रतिशत पर्याप्तता नियम का पालन करते हैं, जबकि गतिशील पोषक तत्व (जैसे N) लीबिग के न्यूनतम नियम का पालन करते हैं।"
     },
     {
       "s": "A",
@@ -1543,23 +1543,23 @@
     {
       "s": "A",
       "source_type": "Combined_N11_N12",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Radopholus similis causes blackhead/toppling disease of banana (and slow wilt of black pepper & spreading decline of citrus); managed by paring and hot-wat\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"रैडोफोलस सिमिलिस केले का ब्लैकहेड/टॉपलिंग रोग करता है; प्रकंद छीलने व 55°C गर्म जल उपचार से इसका प्रबंधन होता है।\"?",
+      "qe": "The burrowing nematode Radopholus similis causes which important disease in banana?",
+      "qh": "बिलकारी सूत्रकृमि (Radopholus similis) केले में कौन सा प्रमुख रोग उत्पन्न करता है?",
       "oe": [
-        "Cohesion-tension theory",
-        "Papaya Ringspot Virus (PRSV)",
-        "Phosphogypsum (CaSO4·2H2O)",
+        "Panama wilt",
+        "Bunchy top",
+        "Sigatoka leaf spot",
         "Blackhead / Toppling disease"
       ],
       "oh": [
-        "ससंजन-तनाव सिद्धांत",
-        "पपीता रिंगस्पॉट वायरस (PRSV)",
-        "फॉस्फोजिप्सम (CaSO4·2H2O)",
+        "पनामा उकठा रोग",
+        "बंची टॉप रोग",
+        "सिगाटोका पत्ती धब्बा रोग",
         "ब्लैकहेड / टॉपलिंग रोग"
       ],
       "a": 3,
-      "ee": "Verified concept: Blackhead / Toppling disease — Radopholus similis causes blackhead/toppling disease of banana (and slow wilt of black pepper & spreading decline of citrus); managed by paring and hot-water dipping (55°C, 20 min) of suckers.",
-      "eh": "सत्यापित तथ्य: ब्लैकहेड / टॉपलिंग रोग — रैडोफोलस सिमिलिस केले का ब्लैकहेड/टॉपलिंग रोग करता है; प्रकंद छीलने व 55°C गर्म जल उपचार से इसका प्रबंधन होता है।"
+      "ee": "Radopholus similis causes blackhead or toppling disease of banana (also slow wilt of black pepper and spreading decline of citrus). Paring and hot-water dipping suckers at 55°C for 20 min control it.",
+      "eh": "रैडोफोलस सिमिलिस केले में ब्लैकहेड/टॉपलिंग रोग (और काली मिर्च में स्लो विल्ट) पैदा करता है। सकर्स की छिलाई और 55°C पर 20 मिनट तक गर्म जल उपचार से इसका नियंत्रण होता है।"
     },
     {
       "s": "A",
@@ -1753,23 +1753,23 @@
     {
       "s": "A",
       "source_type": "Combined_N11_N12",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Micronaire value (measured by air-flow Micronaire instrument) expresses cotton fibre fineness and maturity (ideal range 3.5–4.9 µg/inch).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"माइक्रोनेयर मान (माइक्रोग्राम/इंच) कपास के रेशे की बारीकी व परिपक्वता को दर्शाता है (आदर्श मान 3.5–4.9)।\"?",
+      "qe": "Which parameter expresses cotton fibre fineness and maturity using an air-flow instrument?",
+      "qh": "वायु-प्रवाह यंत्र की सहायता से कपास के रेशे की बारीकी और परिपक्वता को किस मान द्वारा व्यक्त किया जाता है?",
       "oe": [
-        "SSR marker",
-        "Higher compression ratio",
         "Micronaire value",
-        "Phosphogypsum (CaSO4·2H2O)"
+        "Ginning out-turn",
+        "Staple length",
+        "Seed index"
       ],
       "oh": [
-        "SSR मार्कर",
-        "उच्च संपीड़न अनुपात",
-        "माइक्रोनेयर मान",
-        "फॉस्फोजिप्सम (CaSO4·2H2O)"
+        "माइक्रोनेयर मान (Micronaire value)",
+        "ओटाई प्रतिशत (Ginning out-turn)",
+        "स्टेपल लंबाई",
+        "बीज सूचकांक (Seed index)"
       ],
-      "a": 2,
-      "ee": "Verified concept: Micronaire value — Micronaire value (measured by air-flow Micronaire instrument) expresses cotton fibre fineness and maturity (ideal range 3.5–4.9 µg/inch).",
-      "eh": "सत्यापित तथ्य: माइक्रोनेयर मान — माइक्रोनेयर मान (माइक्रोग्राम/इंच) कपास के रेशे की बारीकी व परिपक्वता को दर्शाता है (आदर्श मान 3.5–4.9)।"
+      "a": 0,
+      "ee": "Micronaire value measures cotton fibre fineness and maturity through air-flow resistance, with an ideal commercial range of 3.5–4.9 µg/inch.",
+      "eh": "माइक्रोनेयर मान वायु-प्रवाह प्रतिरोध के माध्यम से कपास के रेशे की बारीकी और परिपक्वता मापता है। इसकी आदर्श व्यावसायिक सीमा 3.5–4.9 µg/inch होती है।"
     },
     {
       "s": "A",
@@ -1858,23 +1858,23 @@
     {
       "s": "A",
       "source_type": "Combined_N11_N12",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Mitochondria and plastids (chloroplasts) contain circular prokaryotic-like DNA and 70S ribosomes (Endosymbiotic theory).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"माइटोकॉन्ड्रिया और क्लोरोप्लास्ट (लवक) में अपना वृत्ताकार DNA और 70S राइबोसोम होने से वे अर्ध-स्वायत्त कहलाते हैं।\"?",
+      "qe": "Which eukaryotic organelles possess circular prokaryotic-like DNA and 70S ribosomes?",
+      "qh": "किन यूकेरियोटिक कोशिकांगों में वृत्ताकार प्रोकैरियोटिक जैसा DNA और 70S राइबोसोम पाए जाते हैं?",
       "oe": [
-        "Background selection for recurrent parent",
-        "Mitochondria and Plastids",
-        "Boron",
-        "Peg (Gynophore)"
+        "Nucleus and Golgi apparatus",
+        "Mitochondria and plastids",
+        "Lysosomes and peroxisomes",
+        "Vacuole and endoplasmic reticulum"
       ],
       "oh": [
-        "आवर्ती जनक हेतु पृष्ठभूमि चयन (Background)",
-        "माइटोकॉन्ड्रिया व लवक",
-        "बोरॉन",
-        "पेग (गाइनोफोर)"
+        "केंद्रक और गॉल्जी काय",
+        "माइटोकॉन्ड्रिया और लवक (प्लास्टिड)",
+        "लाइसोसोम और परऑक्सीसोम",
+        "रिक्तिका और अंतर्द्रव्यी जालिका"
       ],
       "a": 1,
-      "ee": "Verified concept: Mitochondria and Plastids — Mitochondria and plastids (chloroplasts) contain circular prokaryotic-like DNA and 70S ribosomes (Endosymbiotic theory).",
-      "eh": "सत्यापित तथ्य: माइटोकॉन्ड्रिया व लवक — माइटोकॉन्ड्रिया और क्लोरोप्लास्ट (लवक) में अपना वृत्ताकार DNA और 70S राइबोसोम होने से वे अर्ध-स्वायत्त कहलाते हैं।"
+      "ee": "Supporting the endosymbiotic theory, both mitochondria and plastids (chloroplasts) are semi-autonomous organelles containing circular DNA and 70S ribosomes.",
+      "eh": "एंडोसिम्बायोटिक सिद्धांत के अनुसार, माइटोकॉन्ड्रिया और लवक (क्लोरोप्लास्ट) दोनों अर्ध-स्वायत्त कोशिकांग हैं जिनमें वृत्ताकार DNA और 70S राइबोसोम होते हैं।"
     },
     {
       "s": "A",
@@ -1963,23 +1963,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Synergistic cropping occurs when both component crops yield higher together than in sole stands (e.g., Sugarcane + Potato); in companion cropping, yields e\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सहक्रियात्मक फसल (गन्ना + आलू) में दोनों फसलों की उपज शुद्ध फसल से अधिक होती है, जबकि सहचर फसल में बराबर रहती है।\"?",
+      "qe": "When both component crops yield higher together than in sole stands, it is called:",
+      "qh": "जब दोनों घटक फसलें एकल खेती की तुलना में साथ उगाने पर अधिक उपज देती हैं, तो उसे क्या कहते हैं?",
       "oe": [
-        "CO-2",
-        "Epiricania melanoleuca",
+        "Companion cropping",
+        "Parallel cropping",
         "Synergistic cropping",
-        "Pusa Purple Long"
+        "Alley cropping"
       ],
       "oh": [
-        "CO-2",
-        "एपिरिकैनिया मेलैनोल्यूका",
-        "सहक्रियात्मक फसल (Synergistic)",
-        "पूसा पर्पल लॉन्ग"
+        "संगी (कंपैनियन) सस्यन",
+        "समानांतर (पैरेलल) सस्यन",
+        "सिनर्जिस्टिक (सहयोगी) सस्यन",
+        "एली (वीथिका) सस्यन"
       ],
       "a": 2,
-      "ee": "Verified concept: Synergistic cropping — Synergistic cropping occurs when both component crops yield higher together than in sole stands (e.g., Sugarcane + Potato); in companion cropping, yields equal sole stands.",
-      "eh": "सत्यापित तथ्य: सहक्रियात्मक फसल (Synergistic) — सहक्रियात्मक फसल (गन्ना + आलू) में दोनों फसलों की उपज शुद्ध फसल से अधिक होती है, जबकि सहचर फसल में बराबर रहती है।"
+      "ee": "In synergistic cropping (e.g., Sugarcane + Potato), both crops yield higher together than in pure stands. In companion cropping, combined yields equal their respective sole stands.",
+      "eh": "सिनर्जिस्टिक सस्यन (जैसे गन्ना + आलू) में दोनों फसलें अपनी एकल खेती की तुलना में अधिक उपज देती हैं। संगी सस्यन में उनकी उपज एकल खेती के बराबर रहती है।"
     },
     {
       "s": "A",
@@ -2068,23 +2068,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Smut fungi (Ustilaginomycetes, Basidiomycota) form dark thick-walled Teliospores (also called brand spores/chlamydospores) which undergo karyogamy and meio\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्मट (कंडुआ) कवक काले मोटी भित्ति वाले टीलियोस्पोर बनाते हैं जो अंकुरित होकर प्रोमाइसीलियम (बेसिडियम) और बेसिडियोस्पोर बनाते हैं।\"?",
+      "qe": "Which dark, thick-walled spores formed by smut fungi undergo karyogamy and meiosis?",
+      "qh": "कंडुआ (स्मट) कवक द्वारा निर्मित कौन से गहरे, मोटी भित्ति वाले बीजाणु केंद्रक संलयन और अर्धसूत्रीविभाजन करते हैं?",
       "oe": [
-        "Two revolutions",
-        "Square of particle radius",
-        "45 double crosses",
+        "Oospores",
+        "Ascospores",
+        "Conidiospores",
         "Teliospores"
       ],
       "oh": [
-        "दो चक्कर",
-        "कण की त्रिज्या के वर्ग के",
-        "45 द्विसंकर",
-        "टीलियोस्पोर"
+        "ऊस्पोर (Oospores)",
+        "एस्कोस्पोर (Ascospores)",
+        "कोनिडियोस्पोर (Conidiospores)",
+        "टेलियोस्पोर (Teliospores)"
       ],
       "a": 3,
-      "ee": "Verified concept: Teliospores — Smut fungi (Ustilaginomycetes, Basidiomycota) form dark thick-walled Teliospores (also called brand spores/chlamydospores) which undergo karyogamy and meiosis to yield a basidium with basidiospores.",
-      "eh": "सत्यापित तथ्य: टीलियोस्पोर — स्मट (कंडुआ) कवक काले मोटी भित्ति वाले टीलियोस्पोर बनाते हैं जो अंकुरित होकर प्रोमाइसीलियम (बेसिडियम) और बेसिडियोस्पोर बनाते हैं।"
+      "ee": "Smut fungi (Ustilaginomycetes, Basidiomycota) produce dark, thick-walled teliospores (brand spores/chlamydospores) that undergo karyogamy and meiosis to form a basidium with basidiospores.",
+      "eh": "कंडुआ कवक (बेसिडियोमाइकोटा) गहरे मोटी भित्ति वाले टेलियोस्पोर (ब्रांड स्पोर) बनाते हैं, जो केंद्रक संलयन व अर्धसूत्रीविभाजन के बाद बेसिडियम और बेसिडियोस्पोर उत्पन्न करते हैं।"
     },
     {
       "s": "A",

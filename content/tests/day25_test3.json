@@ -199,23 +199,23 @@
     {
       "s": "A",
       "source_type": "Combined_N49_N50",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Clamp connections maintain the dikaryotic (n + n) phase in Basidiomycetes; Crozier (hook) formation serves an analogous role during ascus development in As\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"बेसिडियोमाइसीट्स में क्लैम्प कनेक्शन द्विकेंद्रकी अवस्था बनाए रखता है, जबकि एस्कोमाइसीट्स में एस्कस निर्माण के दौरान क्रोज़ियर हुक बनता है।\"?",
+      "qe": "Which specialized hyphal structure maintains the dikaryotic (n + n) phase in fungi belonging to Basidiomycetes?",
+      "qh": "बेसिडियोमाइसीट्स वर्ग के कवकों में द्विकेंद्रकी (n + n) अवस्था को बनाए रखने वाली विशिष्ट कवक तंतु संरचना कौन-सी है?",
       "oe": [
+        "Crozier hook",
         "Clamp connection",
-        "Breaking soil capillary continuity to surface",
-        "28 percent yield advantage",
-        "Delaying chlorophyll breakdown and senescence"
+        "Appressorium",
+        "Haustorium"
       ],
       "oh": [
+        "क्रोज़ियर हुक",
         "क्लैम्प कनेक्शन",
-        "सतह तक जाने वाली मृदा केशिका निरंतरता तोड़कर",
-        "28 प्रतिशत उपज लाभ",
-        "क्लोरोफिल क्षय व पर्ण जीर्णता को टालकर"
+        "एप्रेसोरियम",
+        "हॉस्टोरियम"
       ],
-      "a": 0,
-      "ee": "Verified concept: Clamp connection — Clamp connections maintain the dikaryotic (n + n) phase in Basidiomycetes; Crozier (hook) formation serves an analogous role during ascus development in Ascomycetes.",
-      "eh": "सत्यापित तथ्य: क्लैम्प कनेक्शन — बेसिडियोमाइसीट्स में क्लैम्प कनेक्शन द्विकेंद्रकी अवस्था बनाए रखता है, जबकि एस्कोमाइसीट्स में एस्कस निर्माण के दौरान क्रोज़ियर हुक बनता है।"
+      "a": 1,
+      "ee": "Clamp connections maintain the dikaryotic (n + n) state in Basidiomycetes; crozier (hook) formation serves an analogous role during ascus development in Ascomycetes.",
+      "eh": "बेसिडियोमाइसीट्स में क्लैम्प कनेक्शन द्विकेंद्रकी (n + n) अवस्था बनाए रखता है, जबकि एस्कोमाइसीट्स में यही कार्य क्रोज़ियर हुक करता है।"
     },
     {
       "s": "A",
@@ -304,23 +304,23 @@
     {
       "s": "A",
       "source_type": "Combined_N49_N50",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Crown Root Initiation (CRI, 21 DAS) is the most critical moisture-sensitive stage of wheat; drought at CRI prevents crown root establishment and drasticall\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ताज जड़ अवस्था (CRI, बुवाई के 21 दिन बाद) गेहूँ की सर्वाधिक जल-संवेदनशील क्रांतिक अवस्था है।\"?",
+      "qe": "Which growth stage of wheat (around 21 days after sowing) is the most critical for irrigation?",
+      "qh": "गेहूँ में बुवाई के लगभग 21 दिन बाद आने वाली कौन-सी अवस्था सिंचाई के लिए सर्वाधिक क्रांतिक है?",
       "oe": [
         "Crown root initiation",
-        "Cyclic AMP (cAMP) bound to CAP",
-        "Azadirachtin",
-        "First 1 to 4 weeks after sowing"
+        "Late tillering stage",
+        "Milk stage of grain",
+        "Physiological maturity"
       ],
       "oh": [
         "ताज जड़ बनना (CRI)",
-        "CAP से जुड़ा चक्रीय AMP (cAMP)",
-        "एज़ाडिरेक्टिन",
-        "बुवाई के प्रथम 1 से 4 सप्ताह में"
+        "पछेती कल्ले फूटने की अवस्था",
+        "दाने की दुग्धावस्था",
+        "दैहिक परिपक्वता अवस्था"
       ],
       "a": 0,
-      "ee": "Verified concept: Crown root initiation — Crown Root Initiation (CRI, 21 DAS) is the most critical moisture-sensitive stage of wheat; drought at CRI prevents crown root establishment and drastically cuts tillers.",
-      "eh": "सत्यापित तथ्य: ताज जड़ बनना (CRI) — ताज जड़ अवस्था (CRI, बुवाई के 21 दिन बाद) गेहूँ की सर्वाधिक जल-संवेदनशील क्रांतिक अवस्था है।"
+      "ee": "Crown Root Initiation (CRI, ~21 DAS) is the most moisture-sensitive stage in wheat; water stress at this stage impairs root establishment and sharply lowers tillering and yield.",
+      "eh": "ताज जड़ बनना (CRI, बुवाई के 21 दिन बाद) गेहूँ की सर्वाधिक जल-संवेदनशील क्रांतिक अवस्था है; इस समय नमी की कमी से कल्लों व उपज में भारी गिरावट आती है।"
     },
     {
       "s": "A",
@@ -409,23 +409,23 @@
     {
       "s": "A",
       "source_type": "Combined_N49_N50",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"CACP (established 1965 as Agricultural Prices Commission, renamed 1985) recommends MSPs, while the Cabinet Committee on Economic Affairs (CCEA) takes the f\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"CACP (कृषि लागत एवं मूल्य आयोग) MSP की सिफारिश करता है और आर्थिक मामलों की मंत्रिमंडलीय समिति (CCEA) अंतिम अनुमोदन करती है।\"?",
+      "qe": "Which organization recommends Minimum Support Prices (MSPs) for agricultural crops in India?",
+      "qh": "भारत में कृषि फसलों के न्यूनतम समर्थन मूल्य (MSP) की सिफारिश कौन-सी संस्था करती है?",
       "oe": [
-        "Polyphenol oxidase",
-        "S phase",
+        "Food Corporation of India",
+        "National Bank for Agriculture & Rural Development",
         "Commission for Agricultural Costs & Prices",
-        "Kaolinite"
+        "Directorate of Marketing and Inspection"
       ],
       "oh": [
-        "पॉलीफिनॉल ऑक्सीडेज़",
-        "S अवस्था",
+        "भारतीय खाद्य निगम (FCI)",
+        "राष्ट्रीय कृषि एवं ग्रामीण विकास बैंक (NABARD)",
         "कृषि लागत एवं मूल्य आयोग (CACP)",
-        "काओलिनाइट"
+        "विपणन एवं निरीक्षण निदेशालय (DMI)"
       ],
       "a": 2,
-      "ee": "Verified concept: Commission for Agricultural Costs & Prices — CACP (established 1965 as Agricultural Prices Commission, renamed 1985) recommends MSPs, while the Cabinet Committee on Economic Affairs (CCEA) takes the final decision.",
-      "eh": "सत्यापित तथ्य: कृषि लागत एवं मूल्य आयोग (CACP) — CACP (कृषि लागत एवं मूल्य आयोग) MSP की सिफारिश करता है और आर्थिक मामलों की मंत्रिमंडलीय समिति (CCEA) अंतिम अनुमोदन करती है।"
+      "ee": "The Commission for Agricultural Costs & Prices (CACP, founded in 1965 as APC and renamed in 1985) recommends MSPs, while the CCEA grants final approval.",
+      "eh": "कृषि लागत एवं मूल्य आयोग (CACP) MSP की सिफारिश करता है, जबकि आर्थिक मामलों की मंत्रिमंडलीय समिति (CCEA) इसे अंतिम मंजूरी देती है।"
     },
     {
       "s": "A",
@@ -514,23 +514,23 @@
     {
       "s": "A",
       "source_type": "Combined_N49_N50",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Emerson's red drop (>680 nm) and enhancement effect proved that two distinct pigment systems (PS-I absorbing up to 700 nm and PS-II up to 680 nm) operate i\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"इमर्सन के रेड ड्रॉप और संवर्धन प्रभाव ने सिद्ध किया कि प्रकाश-संश्लेषण में दो भिन्न प्रकाश-तंत्र (PS-I व PS-II) श्रेणीक्रम में कार्य करते हैं।\"?",
+      "qe": "What key finding did Emerson's red drop (>680 nm) and enhancement effect prove about photosynthesis?",
+      "qh": "इमर्सन के रेड ड्रॉप (>680 nm) और संवर्धन प्रभाव (Enhancement effect) ने प्रकाश-संश्लेषण के बारे में क्या सिद्ध किया?",
       "oe": [
-        "Two cooperating photosystems",
-        "Desiccation and freezing",
-        "Shoot differentiation",
-        "Apple, peach, and cherry"
+        "Cyclic photophosphorylation alone",
+        "Photorespiration in C3 leaves",
+        "Chemiosmotic ATP synthesis only",
+        "Two cooperating photosystems"
       ],
       "oh": [
-        "दो सहयोगी प्रकाश-तंत्रों का",
-        "शुष्कता एवं हिमीकरण",
-        "प्ररोह (शूट) विभेदन",
-        "सेब, आड़ू और चेरी"
+        "केवल चक्रीय प्रकाश-फॉस्फोरिलीकरण",
+        "C3 पत्तियों में प्रकाश-श्वसन",
+        "केवल रसोपरासरणी ATP संश्लेषण",
+        "दो सहयोगी प्रकाश-तंत्रों का कार्य"
       ],
-      "a": 0,
-      "ee": "Verified concept: Two cooperating photosystems — Emerson's red drop (>680 nm) and enhancement effect proved that two distinct pigment systems (PS-I absorbing up to 700 nm and PS-II up to 680 nm) operate in series.",
-      "eh": "सत्यापित तथ्य: दो सहयोगी प्रकाश-तंत्रों का — इमर्सन के रेड ड्रॉप और संवर्धन प्रभाव ने सिद्ध किया कि प्रकाश-संश्लेषण में दो भिन्न प्रकाश-तंत्र (PS-I व PS-II) श्रेणीक्रम में कार्य करते हैं।"
+      "a": 3,
+      "ee": "Emerson's red drop and enhancement effect demonstrated that two distinct pigment systems—PS-I (absorbing up to 700 nm) and PS-II (up to 680 nm)—cooperate in series.",
+      "eh": "इमर्सन के रेड ड्रॉप व संवर्धन प्रभाव ने सिद्ध किया कि प्रकाश-संश्लेषण में दो भिन्न प्रकाश-तंत्र (PS-I व PS-II) श्रेणीक्रम में सहयोगपूर्वक कार्य करते हैं।"
     }
   ]
 }

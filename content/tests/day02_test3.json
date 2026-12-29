@@ -7,23 +7,23 @@
     {
       "s": "A",
       "source_type": "Combined_N03_N04",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Km equals the substrate concentration at Vmax/2; a lower Km indicates higher affinity of the enzyme for its substrate.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"Km वह क्रियाधार सांद्रता है जिस पर अभिक्रिया वेग Vmax/2 होता है; कम Km एंजाइम की क्रियाधार के प्रति अधिक बंधुता दर्शाता है।\"?",
+      "qe": "In Michaelis-Menten enzyme kinetics, the constant Km represents the substrate concentration at which reaction velocity reaches what level?",
+      "qh": "माइकेलिस-मेंटेन एंजाइम गतिकी में, स्थिरांक Km उस क्रियाधार सांद्रता को दर्शाता है जिस पर अभिक्रिया वेग किस स्तर तक पहुँचता है?",
       "oe": [
+        "One-fourth of maximum velocity (Vmax/4)",
+        "Maximum velocity (Vmax)",
         "Half of maximum velocity (Vmax/2)",
-        "0.48",
-        "Chickpea (Cicer arietinum)",
-        "Soil fungi (Basidiomycetes)"
+        "Twice the maximum velocity (2Vmax)"
       ],
       "oh": [
+        "अधिकतम वेग का एक-चौथाई (Vmax/4)",
+        "अधिकतम वेग (Vmax)",
         "अधिकतम वेग का आधा (Vmax/2)",
-        "0.48",
-        "चना (Cicer arietinum)",
-        "मृदा कवक (बेसीडियोमाइसीट्स)"
+        "अधिकतम वेग का दोगुना (2Vmax)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Half of maximum velocity (Vmax/2) — Km equals the substrate concentration at Vmax/2; a lower Km indicates higher affinity of the enzyme for its substrate.",
-      "eh": "सत्यापित तथ्य: अधिकतम वेग का आधा (Vmax/2) — Km वह क्रियाधार सांद्रता है जिस पर अभिक्रिया वेग Vmax/2 होता है; कम Km एंजाइम की क्रियाधार के प्रति अधिक बंधुता दर्शाता है।"
+      "a": 2,
+      "ee": "Km equals the substrate concentration at Vmax/2; a lower Km value reflects a higher binding affinity of the enzyme for its substrate.",
+      "eh": "Km वह क्रियाधार सांद्रता है जहाँ अभिक्रिया वेग Vmax/2 होता है; कम Km मान एंजाइम की क्रियाधार के प्रति अधिक बंधन आकर्षण को दर्शाता है।"
     },
     {
       "s": "A",
@@ -112,23 +112,23 @@
     {
       "s": "A",
       "source_type": "Combined_N03_N04",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Engel's Law (Ernst Engel, 1857): absolute food spending may rise, but the proportion (%) of income spent on food decreases as income rises because food has\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एंजेल के नियम के अनुसार आय बढ़ने पर भोजन पर कुल खर्च बढ़ सकता है, किंतु कुल आय का प्रतिशत हिस्सा घटता जाता है क्योंकि भोजन की आय लोच < 1 होती है।\"?",
+      "qe": "According to Engel's Law, as a household's income rises, how does the proportion (percentage) of income spent on food behave?",
+      "qh": "एंजेल के नियम के अनुसार, परिवार की आय बढ़ने पर भोजन पर खर्च होने वाली आय के प्रतिशत (अनुपात) में क्या परिवर्तन होता है?",
       "oe": [
-        "Decreases progressively",
-        "Glyoxylate cycle",
-        "Exude hydrocyanic acid suppressing Fusarium",
-        "18 to 20% Brix"
+        "Increases sharply",
+        "Remains strictly constant",
+        "Fluctuates cyclically",
+        "Decreases progressively"
       ],
       "oh": [
-        "क्रमशः घटता जाता है",
-        "ग्लाइऑक्सिलेट चक्र",
-        "फ्यूजेरियम दबाने वाला HCN स्रावित करती हैं",
-        "18 से 20% ब्रिक्स"
+        "तेजी से बढ़ता है",
+        "बिल्कुल स्थिर रहता है",
+        "चक्रीय रूप से घटता-बढ़ता है",
+        "क्रमशः घटता है"
       ],
-      "a": 0,
-      "ee": "Verified concept: Decreases progressively — Engel's Law (Ernst Engel, 1857): absolute food spending may rise, but the proportion (%) of income spent on food decreases as income rises because food has income elasticity < 1.",
-      "eh": "सत्यापित तथ्य: क्रमशः घटता जाता है — एंजेल के नियम के अनुसार आय बढ़ने पर भोजन पर कुल खर्च बढ़ सकता है, किंतु कुल आय का प्रतिशत हिस्सा घटता जाता है क्योंकि भोजन की आय लोच < 1 होती है।"
+      "a": 3,
+      "ee": "Under Engel's Law (1857), absolute food expenditure may rise with income, but its percentage share decreases progressively because food has income elasticity less than 1.",
+      "eh": "एंजेल के नियम (1857) के अनुसार आय बढ़ने पर भोजन पर कुल खर्च बढ़ सकता है, पर उसका प्रतिशत हिस्सा क्रमशः घटता है क्योंकि आय लोच 1 से कम होती है।"
     },
     {
       "s": "A",
@@ -217,23 +217,23 @@
     {
       "s": "A",
       "source_type": "Combined_N03_N04",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Theoretical Field Capacity = (W x S) / 10 = (2.0 x 5.0) / 10 = 1.0 ha/h. Effective Field Capacity = 1.0 x 0.80 = 0.80 ha/h.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सैद्धांतिक क्षमता = (2.0 × 5.0)/10 = 1.0 हे./घंटा; प्रभावी क्षमता = 1.0 × 0.80 = 0.80 हेक्टेयर/घंटा।\"?",
+      "qe": "A tractor-drawn implement of 2.0 m width operates at 5.0 km/h with 80% field efficiency. What is its effective field capacity?",
+      "qh": "2.0 मी चौड़ाई वाला ट्रैक्टर-चालित यंत्र 5.0 किमी/घंटा की गति और 80% क्षेत्र दक्षता पर कार्य करता है। इसकी प्रभावी क्षेत्र क्षमता कितनी होगी?",
       "oe": [
-        "Damaged cell membranes and low vigor",
         "0.80 ha/h",
-        "Streptocycline",
-        "Storage hoppers and conveyors"
+        "1.00 ha/h",
+        "0.64 ha/h",
+        "1.25 ha/h"
       ],
       "oh": [
-        "क्षतिग्रस्त कोशिका झिल्ली व निम्न ओज",
         "0.80 हेक्टेयर/घंटा",
-        "स्ट्रेप्टोसाइक्लिन",
-        "भंडारण हॉपर और कन्वेयर"
+        "1.00 हेक्टेयर/घंटा",
+        "0.64 हेक्टेयर/घंटा",
+        "1.25 हेक्टेयर/घंटा"
       ],
-      "a": 1,
-      "ee": "Verified concept: 0.80 ha/h — Theoretical Field Capacity = (W x S) / 10 = (2.0 x 5.0) / 10 = 1.0 ha/h. Effective Field Capacity = 1.0 x 0.80 = 0.80 ha/h.",
-      "eh": "सत्यापित तथ्य: 0.80 हेक्टेयर/घंटा — सैद्धांतिक क्षमता = (2.0 × 5.0)/10 = 1.0 हे./घंटा; प्रभावी क्षमता = 1.0 × 0.80 = 0.80 हेक्टेयर/घंटा।"
+      "a": 0,
+      "ee": "Theoretical field capacity = (W × S) / 10 = (2.0 × 5.0) / 10 = 1.0 ha/h. Effective field capacity = 1.0 × 0.80 = 0.80 ha/h.",
+      "eh": "सैद्धांतिक क्षेत्र क्षमता = (W × S) / 10 = (2.0 × 5.0) / 10 = 1.0 हे./घं. और प्रभावी क्षेत्र क्षमता = 1.0 × 0.80 = 0.80 हेक्टेयर/घंटा होती है।"
     },
     {
       "s": "A",
@@ -322,23 +322,23 @@
     {
       "s": "A",
       "source_type": "Combined_N03_N04",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Fungi (especially white-rot Basidiomycetes) tolerate acidic pH and produce ligninolytic enzymes (peroxidases, laccases) capable of degrading lignin.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मृदा कवक (विशेषकर बेसीडियोमाइसीट्स) अम्लीय pH सहन करते हैं और लिग्निन-अपघटक एंजाइम स्रावित कर काष्ठीय पदार्थ को विघटित करते हैं।\"?",
+      "qe": "Which group of soil microorganisms is primarily responsible for decomposing lignin under acidic soil conditions?",
+      "qh": "अम्लीय मृदा परिस्थितियों में लिग्निन के अपघटन के लिए मुख्य रूप से कौन-सा मृदा सूक्ष्मजीव समूह उत्तरदायी होता है?",
       "oe": [
-        "Mrig bahar (winter-maturing crop)",
-        "280 kg/ha",
+        "Nitrogen-fixing bacteria (Rhizobium)",
         "Soil fungi (Basidiomycetes)",
-        "Deep fibrous roots and rapid osmotic recovery"
+        "Blue-green algae (Cyanobacteria)",
+        "Sulfur-oxidizing bacteria (Thiobacillus)"
       ],
       "oh": [
-        "मृग बहार (शीतकालीन फसल)",
-        "280 किग्रा/हेक्टेयर",
+        "नाइट्रोजन स्थिरीकरण जीवाणु (राइजोबियम)",
         "मृदा कवक (बेसीडियोमाइसीट्स)",
-        "गहरी रेशेदार जड़ें व तीव्र परासरणी पुनर्प्राप्ति"
+        "नील-हरित शैवाल (सायनोबैक्टीरिया)",
+        "गंधक ऑक्सीकारक जीवाणु (थायोबैसिलस)"
       ],
-      "a": 2,
-      "ee": "Verified concept: Soil fungi (Basidiomycetes) — Fungi (especially white-rot Basidiomycetes) tolerate acidic pH and produce ligninolytic enzymes (peroxidases, laccases) capable of degrading lignin.",
-      "eh": "सत्यापित तथ्य: मृदा कवक (बेसीडियोमाइसीट्स) — मृदा कवक (विशेषकर बेसीडियोमाइसीट्स) अम्लीय pH सहन करते हैं और लिग्निन-अपघटक एंजाइम स्रावित कर काष्ठीय पदार्थ को विघटित करते हैं।"
+      "a": 1,
+      "ee": "Soil fungi, especially white-rot Basidiomycetes, tolerate acidic pH and secrete ligninolytic enzymes (laccases and peroxidases) that degrade lignin.",
+      "eh": "मृदा कवक (विशेषकर व्हाइट-रॉट बेसीडियोमाइसीट्स) अम्लीय pH सहन करते हैं और लिग्निन-अपघटक एंजाइम (लैकेज, पेरोक्सीडेज) स्रावित करते हैं।"
     },
     {
       "s": "A",
@@ -427,23 +427,23 @@
     {
       "s": "A",
       "source_type": "Combined_N03_N04",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Cane ripens from bottom upward; when upper-node Brix equals lower-node Brix (ratio 0.95–1.0) at 18–20° Brix (Fehling test <0.5% glucose), sucrose accumulat\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"गन्ना नीचे से ऊपर पकता है; 18–20° ब्रिक्स पर ऊपरी व निचले भाग का अनुपात ~1.0 होना पूर्ण परिपक्वता दर्शाता है।\"?",
+      "qe": "Which hand-refractometer Brix criterion indicates that sugarcane has attained peak harvest maturity?",
+      "qh": "हैंड-रिफ्रैक्टोमीटर ब्रिक्स का कौन-सा मानदंड दर्शाता है कि गन्ने की फसल कटाई के लिए पूर्ण परिपक्व हो चुकी है?",
       "oe": [
+        "10–12° Brix with top/bottom ratio ~0.5",
+        "14–16° Brix with top/bottom ratio ~0.7",
         "18–20° Brix with top/bottom ratio ~1.0",
-        "Symbiotic protozoa and bacteria",
-        "SO2 bleaches anthocyanin pigments",
-        "Sindhu"
+        "26–28° Brix with top/bottom ratio ~1.6"
       ],
       "oh": [
-        "18–20° ब्रिक्स व शीर्ष/आधार अनुपात ~1.0",
-        "सहजीवी प्रोटोजोआ और जीवाणु",
-        "SO2 एंथोसायनिन वर्णकों का रंग उड़ा देता है",
-        "सिंधु"
+        "10–12° ब्रिक्स व ऊपर/नीचे अनुपात ~0.5",
+        "14–16° ब्रिक्स व ऊपर/नीचे अनुपात ~0.7",
+        "18–20° ब्रिक्स व ऊपर/नीचे अनुपात ~1.0",
+        "26–28° ब्रिक्स व ऊपर/नीचे अनुपात ~1.6"
       ],
-      "a": 0,
-      "ee": "Verified concept: 18–20° Brix with top/bottom ratio ~1.0 — Cane ripens from bottom upward; when upper-node Brix equals lower-node Brix (ratio 0.95–1.0) at 18–20° Brix (Fehling test <0.5% glucose), sucrose accumulation is at peak.",
-      "eh": "सत्यापित तथ्य: 18–20° ब्रिक्स व शीर्ष/आधार अनुपात ~1.0 — गन्ना नीचे से ऊपर पकता है; 18–20° ब्रिक्स पर ऊपरी व निचले भाग का अनुपात ~1.0 होना पूर्ण परिपक्वता दर्शाता है।"
+      "a": 2,
+      "ee": "Sugarcane ripens from bottom to top; peak maturity is indicated at 18–20° Brix when the top-to-bottom Brix ratio approaches 1.0 (0.95–1.0).",
+      "eh": "गन्ना नीचे से ऊपर पकता है; जब 18–20° ब्रिक्स पर ऊपरी व निचली गाँठ का ब्रिक्स अनुपात ~1.0 (0.95–1.0) हो जाए, तो फसल कटाई योग्य मानी जाती है।"
     },
     {
       "s": "A",

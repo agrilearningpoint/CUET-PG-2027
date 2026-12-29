@@ -73,23 +73,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Panel discussion is an informal conversational exchange among 3–5 experts guided by a moderator; Symposium consists of formal sequential speeches by expert\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पैनल चर्चा में 3–5 विशेषज्ञ संचालक के साथ अनौपचारिक संवाद करते हैं, जबकि सिम्पोज़ियम में क्रमिक औपचारिक भाषण होते हैं।\"?",
+      "qe": "Which extension teaching method features an informal conversational exchange among 3–5 experts guided by a moderator?",
+      "qh": "कौन सी प्रसार शिक्षण विधि में एक मॉडरेटर के मार्गदर्शन में 3–5 विशेषज्ञों के बीच अनौपचारिक संवादात्मक चर्चा होती है?",
       "oe": [
-        "Panel discussion",
-        "50% depletion of available water",
-        "Phenylalanine, Tyrosine, Tryptophan",
-        "Xanthomonas campestris"
+        "Symposium",
+        "Colloquium",
+        "Method demonstration",
+        "Panel discussion"
       ],
       "oh": [
-        "पैनल चर्चा",
-        "उपलब्ध जल का 50% ह्रास",
-        "फेनिलएलनिन, टायरोसिन, ट्रिप्टोफैन",
-        "ज़ैंथोमोनास कैम्पेस्ट्रिस"
+        "सिम्पोजियम (संगोष्ठी)",
+        "कोलोकियम",
+        "विधि प्रदर्शन",
+        "पैनल चर्चा"
       ],
-      "a": 0,
-      "ee": "Verified concept: Panel discussion — Panel discussion is an informal conversational exchange among 3–5 experts guided by a moderator; Symposium consists of formal sequential speeches by experts on different facets of one theme.",
-      "eh": "सत्यापित तथ्य: पैनल चर्चा — पैनल चर्चा में 3–5 विशेषज्ञ संचालक के साथ अनौपचारिक संवाद करते हैं, जबकि सिम्पोज़ियम में क्रमिक औपचारिक भाषण होते हैं।"
+      "a": 3,
+      "ee": "A panel discussion involves an informal, conversational exchange among 3–5 experts led by a moderator before an audience. A symposium, by contrast, consists of formal sequential speeches on facets of one theme.",
+      "eh": "पैनल चर्चा में एक मॉडरेटर के नेतृत्व में 3–5 विशेषज्ञ श्रोताओं के सामने अनौपचारिक संवाद करते हैं। इसके विपरीत, सिम्पोजियम में एक ही विषय के विभिन्न पहलुओं पर क्रमबद्ध औपचारिक भाषण होते हैं।"
     },
     {
       "s": "A",
@@ -178,23 +178,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Multiline varieties blend Near-Isogenic Lines (NILs) identical in agronomic traits (height, maturity, grain quality) but carrying different vertical resist\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मल्टीलाइन किस्म में सस्य गुणों में समान लेकिन भिन्न प्रतिरोध जीन (R-genes) वाली आइसोजेनिक लाइनों के बीज मिलाए जाते हैं।\"?",
+      "qe": "A multiline variety in self-pollinated crops such as wheat is formed by blending which type of genetic lines?",
+      "qh": "गेहूं जैसी स्व-परागित फसलों में मल्टीलाइन किस्म किन आनुवंशिक लाइनों के मिश्रण से तैयार की जाती है?",
       "oe": [
-        "Purplish-red anthocyanin discolouration on older leaves",
-        "Flywheel",
-        "Facilitates gynophore peg penetration into loose soil",
-        "Isogenic lines differing in R-genes"
+        "Unrelated open-pollinated landraces",
+        "Isogenic lines differing in R-genes",
+        "Reciprocal F1 hybrid combinations",
+        "Colchicine-induced autopolyploid clones"
       ],
       "oh": [
-        "पुरानी पत्तियों पर बैंगनी-लाल एंथोसायनिन रंग",
-        "फ्लाईव्हील (गतिपालक चक्र)",
-        "भुरभुरी मिट्टी में पेग (गाइनोफोर) प्रवेश सुगम बनाता है",
-        "विभिन्न R-जीन वाली आइसोजेनिक लाइनें"
+        "असंबंधित मुक्त-परागित देशी किस्में",
+        "R-जीन में भिन्न समजीनी (आइसोजेनिक) लाइनें",
+        "व्युत्क्रम F1 संकर संयोजन",
+        "कोल्चिसिन प्रेरित ऑटोपॉलीप्लॉइड क्लोन"
       ],
-      "a": 3,
-      "ee": "Verified concept: Isogenic lines differing in R-genes — Multiline varieties blend Near-Isogenic Lines (NILs) identical in agronomic traits (height, maturity, grain quality) but carrying different vertical resistance genes to buffer rust races.",
-      "eh": "सत्यापित तथ्य: विभिन्न R-जीन वाली आइसोजेनिक लाइनें — मल्टीलाइन किस्म में सस्य गुणों में समान लेकिन भिन्न प्रतिरोध जीन (R-genes) वाली आइसोजेनिक लाइनों के बीज मिलाए जाते हैं।"
+      "a": 1,
+      "ee": "Multiline varieties blend near-isogenic lines (NILs) that are uniform in agronomic traits (height, maturity, quality) but carry different vertical resistance (R) genes to buffer against evolving rust races.",
+      "eh": "मल्टीलाइन किस्में निकट-समजीनी लाइनों (NILs) का मिश्रण होती हैं, जो कृषि लक्षणों में समान होती हैं। लेकिन रतुआ के विभिन्न प्रभेदों से बचाव के लिए उनमें अलग-अलग प्रतिरोधक (R) जीन होते हैं।"
     },
     {
       "s": "A",
@@ -283,23 +283,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Dixon and Joly (1894) proposed the Cohesion-Tension theory based on H-bonding cohesion of water, adhesion to xylem walls, and negative transpirational pull\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"डिक्सन और जोली (1894) ने ससंजन-तनाव सिद्धांत दिया, जबकि मुंच (1930) ने फ्लोएम स्थानांतरण का दाब प्रवाह सिद्धांत दिया।\"?",
+      "qe": "Who proposed the Cohesion-Tension theory explaining the ascent of sap through xylem vessels?",
+      "qh": "जाइलम वाहिकाओं में रस के आरोहण की व्याख्या करने वाला संसंजन-तनाव (कोहेशन-टेंशन) सिद्धांत किसने प्रतिपादित किया था?",
       "oe": [
+        "Ernst Munch (1930)",
+        "J.C. Bose (1923)",
         "Dixon and Joly (1894)",
-        "Rathayibacter tritici",
-        "Flywheel",
-        "Rural Infrastructure Development Fund"
+        "Godlewski (1884)"
       ],
       "oh": [
+        "अर्न्स्ट मुंच (1930)",
+        "जे.सी. बोस (1923)",
         "डिक्सन और जोली (1894)",
-        "रथायीबैक्टर ट्रिटिसाई",
-        "फ्लाईव्हील (गतिपालक चक्र)",
-        "ग्रामीण बुनियादी ढांचा विकास कोष"
+        "गोडलेव्स्की (1884)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Dixon and Joly (1894) — Dixon and Joly (1894) proposed the Cohesion-Tension theory based on H-bonding cohesion of water, adhesion to xylem walls, and negative transpirational pull; Munch gave Pressure Flow (phloem).",
-      "eh": "सत्यापित तथ्य: डिक्सन और जोली (1894) — डिक्सन और जोली (1894) ने ससंजन-तनाव सिद्धांत दिया, जबकि मुंच (1930) ने फ्लोएम स्थानांतरण का दाब प्रवाह सिद्धांत दिया।"
+      "a": 2,
+      "ee": "Dixon and Joly (1894) proposed the Cohesion-Tension theory based on hydrogen-bond cohesion of water, adhesion to xylem walls, and transpirational pull. Ernst Munch proposed the Pressure Flow hypothesis for phloem.",
+      "eh": "डिक्सन और जोली (1894) ने जल अणुओं के संसंजन, जाइलम भित्ति से आसंजन और वाष्पोत्सर्जन खिंचाव पर आधारित संसंजन-तनाव सिद्धांत दिया था। फ्लोएम परिवहन के लिए मुंच ने दाब-प्रवाह सिद्धांत दिया।"
     },
     {
       "s": "A",
@@ -388,23 +388,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Commission for Agricultural Costs and Prices (CACP, originally Agricultural Prices Commission 1965, renamed 1985) recommends MSPs; CCEA takes the final dec\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"कृषि लागत और मूल्य आयोग (CACP, पूर्व नाम APC 1965) MSP की सिफारिश करता है और आर्थिक मामलों की मंत्रिमंडलीय समिति अंतिम मंजूरी देती है।\"?",
+      "qe": "Which institution recommends Minimum Support Prices (MSPs) for notified agricultural commodities in India?",
+      "qh": "भारत में अधिसूचित कृषि जिंसों के लिए न्यूनतम समर्थन मूल्य (MSP) की सिफारिश कौन सी संस्था करती है?",
       "oe": [
-        "Flywheel",
-        "Guha and Maheshwari",
-        "Dehiscent capsules shatter causing seed loss",
-        "CACP"
+        "CACP",
+        "FCI",
+        "NABARD",
+        "NAFED"
       ],
       "oh": [
-        "फ्लाईव्हील (गतिपालक चक्र)",
-        "गुहा और माहेश्वरी",
-        "स्फुटनशील फलियां चटककर बीज गिरा देती हैं",
-        "कृषि लागत और मूल्य आयोग (CACP)"
+        "CACP (कृषि लागत एवं मूल्य आयोग)",
+        "FCI (भारतीय खाद्य निगम)",
+        "NABARD",
+        "NAFED"
       ],
-      "a": 3,
-      "ee": "Verified concept: CACP — Commission for Agricultural Costs and Prices (CACP, originally Agricultural Prices Commission 1965, renamed 1985) recommends MSPs; CCEA takes the final decision.",
-      "eh": "सत्यापित तथ्य: कृषि लागत और मूल्य आयोग (CACP) — कृषि लागत और मूल्य आयोग (CACP, पूर्व नाम APC 1965) MSP की सिफारिश करता है और आर्थिक मामलों की मंत्रिमंडलीय समिति अंतिम मंजूरी देती है।"
+      "a": 0,
+      "ee": "The Commission for Agricultural Costs and Prices (CACP, founded as APC in 1965 and renamed in 1985) recommends MSPs. The Cabinet Committee on Economic Affairs (CCEA) takes the final decision.",
+      "eh": "कृषि लागत और मूल्य आयोग (CACP, स्थापना 1965 में APC के रूप में, नाम परिवर्तन 1985) MSP की सिफारिश करता है। अंतिम निर्णय आर्थिक मामलों की मंत्रिमंडलीय समिति (CCEA) लेती है।"
     },
     {
       "s": "A",
@@ -493,23 +493,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"ICAR-NBPGR (est. 1976) is located at Pusa Campus, New Delhi; NBAGR (Animal) is at Karnal; NBFGR (Fish) is at Lucknow; NBAIR (Insects) is at Bengaluru; NBAI\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ICAR-NBPGR (1976) पूसा परिसर, नई दिल्ली में स्थित है (NBAGR करनाल, NBFGR लखनऊ, NBAIR बेंगलुरु, NBAIM मऊ)।\"?",
+      "qe": "Where is the headquarters of ICAR–National Bureau of Plant Genetic Resources (NBPGR), established in 1976, located?",
+      "qh": "1976 में स्थापित ICAR–राष्ट्रीय पादप आनुवंशिक संसाधन ब्यूरो (NBPGR) का मुख्यालय कहाँ स्थित है?",
       "oe": [
-        "Denitrification",
-        "Maternal-type F1 progenies",
-        "Dissolve calcium carbonate clogging",
+        "Karnal",
+        "Lucknow",
+        "Bengaluru",
         "New Delhi"
       ],
       "oh": [
-        "विनाइट्रीकरण",
-        "मातृ-समान F1 संतति",
-        "कैल्शियम कार्बोनेट अवरोध घोलने हेतु",
+        "करनाल",
+        "लखनऊ",
+        "बेंगलुरु",
         "नई दिल्ली"
       ],
       "a": 3,
-      "ee": "Verified concept: New Delhi — ICAR-NBPGR (est. 1976) is located at Pusa Campus, New Delhi; NBAGR (Animal) is at Karnal; NBFGR (Fish) is at Lucknow; NBAIR (Insects) is at Bengaluru; NBAIM (Microbes) is at Mau.",
-      "eh": "सत्यापित तथ्य: नई दिल्ली — ICAR-NBPGR (1976) पूसा परिसर, नई दिल्ली में स्थित है (NBAGR करनाल, NBFGR लखनऊ, NBAIR बेंगलुरु, NBAIM मऊ)।"
+      "ee": "ICAR-NBPGR is located at Pusa Campus, New Delhi. Among sister bureaus, NBAGR is at Karnal, NBFGR at Lucknow, NBAIR at Bengaluru, and NBAIM at Mau.",
+      "eh": "ICAR-NBPGR पूसा परिसर, नई दिल्ली में स्थित है। अन्य ब्यूरो में NBAGR करनाल, NBFGR लखनऊ, NBAIR बेंगलुरु और NBAIM मऊ में स्थित हैं।"
     },
     {
       "s": "A",
@@ -598,23 +598,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"E horizon = zone of Eluviation (Exit/washing out); B horizon = zone of Illuviation (In/washing in and accumulation); A + B = Solum; A + B + C = Regolith.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"E संस्तर निक्षालन (Eluviation) और B संस्तर संचयन (Illuviation) का क्षेत्र है; A + B मिलकर सोलम (Solum) बनाते हैं।\"?",
+      "qe": "In a standard soil profile, which master horizon is designated as the zone of illuviation (accumulation)?",
+      "qh": "मानक मृदा परिच्छेदिका (सॉयल प्रोफाइल) में किस मुख्य संस्तर को निक्षेपण/संचयन (इलुविएशन) क्षेत्र कहा जाता है?",
       "oe": [
+        "O horizon",
         "B horizon",
-        "Zinc",
-        "Replication",
-        "Direct farmers' markets"
+        "E horizon",
+        "R horizon"
       ],
       "oh": [
+        "O संस्तर",
         "B संस्तर",
-        "जस्ता (Zn)",
-        "पुनरावृत्ति (रेप्लिकेशन)",
-        "प्रत्यक्ष किसान बाजार"
+        "E संस्तर",
+        "R संस्तर"
       ],
-      "a": 0,
-      "ee": "Verified concept: B horizon — E horizon = zone of Eluviation (Exit/washing out); B horizon = zone of Illuviation (In/washing in and accumulation); A + B = Solum; A + B + C = Regolith.",
-      "eh": "सत्यापित तथ्य: B संस्तर — E संस्तर निक्षालन (Eluviation) और B संस्तर संचयन (Illuviation) का क्षेत्र है; A + B मिलकर सोलम (Solum) बनाते हैं।"
+      "a": 1,
+      "ee": "The E horizon is the zone of eluviation (washing out), whereas the B horizon is the zone of illuviation (washing in and accumulation). Together, A and B form the solum, and A + B + C form the regolith.",
+      "eh": "E संस्तर अवक्षालन (बाहर धुलने) का क्षेत्र है, जबकि B संस्तर निक्षेपण (अंदर आकर जमा होने) का क्षेत्र है। A और B मिलकर सोलम तथा A+B+C मिलकर रेगोलिथ कहलाते हैं।"
     },
     {
       "s": "A",
@@ -703,23 +703,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Earthing-up loosens soil around the crown so positively geotropic pegs penetrate easily to form pods; interculture after pegging breaks pegs and slashes yi\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मिट्टी चढ़ाने से मिट्टी भुरभुरी होती है जिससे पेग आसानी से अंदर जाकर फली बनाते हैं; इसके बाद गुड़ाई करने से पेग टूट जाते हैं।\"?",
+      "qe": "Why is earthing-up performed around the crown of groundnut plants before the pegging stage?",
+      "qh": "मूंगफली में पेगिंग अवस्था से पहले पौधों के तने के चारों ओर मिट्टी चढ़ाना (अर्थिंग-अप) क्यों किया जाता है?",
       "oe": [
-        "Zinc",
-        "Echinochloa crus-galli",
-        "Rejects a true null hypothesis",
-        "Facilitates gynophore peg penetration into loose soil"
+        "Suppress terminal flowering and branching",
+        "Stimulate epigeal germination of pods",
+        "Facilitate peg penetration into loose soil",
+        "Prevent rhizobium nodule formation"
       ],
       "oh": [
-        "जस्ता (Zn)",
-        "इकाइनोक्लोआ क्रस-गैली",
-        "सत्य शून्य परिकल्पना को अस्वीकार करने पर",
-        "भुरभुरी मिट्टी में पेग (गाइनोफोर) प्रवेश सुगम बनाता है"
+        "शीर्ष पुष्पन और शाखाओं को रोकना",
+        "फलियों में उपरिभूमिक अंकुरण बढ़ाना",
+        "भुरभुरी मिट्टी में पेग प्रवेश सुगम बनाना",
+        "राइजोबियम ग्रंथि निर्माण रोकना"
       ],
-      "a": 3,
-      "ee": "Verified concept: Facilitates gynophore peg penetration into loose soil — Earthing-up loosens soil around the crown so positively geotropic pegs penetrate easily to form pods; interculture after pegging breaks pegs and slashes yield.",
-      "eh": "सत्यापित तथ्य: भुरभुरी मिट्टी में पेग (गाइनोफोर) प्रवेश सुगम बनाता है — मिट्टी चढ़ाने से मिट्टी भुरभुरी होती है जिससे पेग आसानी से अंदर जाकर फली बनाते हैं; इसके बाद गुड़ाई करने से पेग टूट जाते हैं।"
+      "a": 2,
+      "ee": "Earthing-up loosens soil around the crown so positively geotropic gynophores (pegs) can penetrate easily to develop pods. Interculture after pegging damages pegs and reduces yield.",
+      "eh": "मिट्टी चढ़ाने से तने के आसपास की मिट्टी भुरभुरी हो जाती है, जिससे धनात्मक गुरुत्वानुवर्ती पेग आसानी से मिट्टी में प्रवेश कर फलियाँ बना पाते हैं। पेगिंग के बाद निराई-गुड़ाई से उपज घटती है।"
     },
     {
       "s": "A",
@@ -808,23 +808,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Insects respire via an open network of spiracles, tracheae, and fluid-tipped tracheoles that deliver gaseous O2 directly to metabolizing cells.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"कीटों में श्वासरंध्र, ट्रैकिया और ट्रैकियोल्स का जाल सीधे कोशिकाओं तक गैसीय ऑक्सीजन पहुँचाता है।\"?",
+      "qe": "Which respiratory system delivers gaseous oxygen directly to metabolizing insect tissues via spiracles and tracheoles?",
+      "qh": "कौन सा श्वसन तंत्र श्वासरंध्रों (स्पाइरेकल) और ट्रेकिओल्स के माध्यम से कीट ऊतकों तक सीधे गैसीय ऑक्सीजन पहुँचाता है?",
       "oe": [
-        "Manganese",
-        "Rejects a true null hypothesis",
-        "Magnesium (Mg)",
-        "Tracheal system"
+        "Tracheal system",
+        "Branchial system",
+        "Pulmonary system",
+        "Cutaneous book-lung system"
       ],
       "oh": [
-        "मैंगनीज",
-        "सत्य शून्य परिकल्पना को अस्वीकार करने पर",
-        "मैग्नीशियम (Mg)",
-        "श्वासप्रणाली (ट्रैकियल तंत्र)"
+        "ट्रेकियल (श्वसन नली) तंत्र",
+        "क्लोम (ब्रैंकियल) तंत्र",
+        "फुफ्फुसीय (पल्मोनरी) तंत्र",
+        "त्वचीय बुक-लंग तंत्र"
       ],
-      "a": 3,
-      "ee": "Verified concept: Tracheal system — Insects respire via an open network of spiracles, tracheae, and fluid-tipped tracheoles that deliver gaseous O2 directly to metabolizing cells.",
-      "eh": "सत्यापित तथ्य: श्वासप्रणाली (ट्रैकियल तंत्र) — कीटों में श्वासरंध्र, ट्रैकिया और ट्रैकियोल्स का जाल सीधे कोशिकाओं तक गैसीय ऑक्सीजन पहुँचाता है।"
+      "a": 0,
+      "ee": "Insects respire through an open tracheal system consisting of spiracles, branching tracheae, and fluid-tipped tracheoles that supply gaseous O₂ directly to individual cells.",
+      "eh": "कीट खुले ट्रेकियल तंत्र द्वारा श्वसन करते हैं, जिसमें स्पाइरेकल, ट्रेकिया और ट्रेकिओल्स सीधे कोशिकाओं तक गैसीय ऑक्सीजन पहुँचाते हैं।"
     },
     {
       "s": "A",
@@ -913,23 +913,23 @@
     {
       "s": "A",
       "source_type": "Combined_N41_N42",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"DNA polymerase I possesses 5'->3' exonuclease activity to excise RNA primers and 5'->3' polymerase activity to synthesize replacement DNA.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"DNA पॉलीमरेज़ I अपनी 5'→3' एक्सोन्यूक्लिएज़ क्रिया से RNA प्राइमर हटाता है और रिक्त स्थान में DNA जोड़ता है।\"?",
+      "qe": "In prokaryotes, which enzyme uses 5'→3' exonuclease activity to remove RNA primers and replaces them with DNA?",
+      "qh": "प्रोकैरियोट्स में कौन सा एंजाइम 5'→3' एक्सोन्यूक्लिएज गतिविधि द्वारा RNA प्राइमर हटाकर उनकी जगह DNA संश्लेषित करता है?",
       "oe": [
-        "Magnesium (Mg)",
-        "Porometer",
-        "DNA polymerase I",
-        "Dehiscent capsules shatter causing seed loss"
+        "DNA helicase",
+        "DNA ligase",
+        "RNA primase",
+        "DNA polymerase I"
       ],
       "oh": [
-        "मैग्नीशियम (Mg)",
-        "पोरोमीटर",
-        "DNA पॉलीमरेज़ I",
-        "स्फुटनशील फलियां चटककर बीज गिरा देती हैं"
+        "DNA हेलिकेज",
+        "DNA लाइगेज",
+        "RNA प्राइमेज",
+        "DNA पॉलीमरेज I"
       ],
-      "a": 2,
-      "ee": "Verified concept: DNA polymerase I — DNA polymerase I possesses 5'->3' exonuclease activity to excise RNA primers and 5'->3' polymerase activity to synthesize replacement DNA.",
-      "eh": "सत्यापित तथ्य: DNA पॉलीमरेज़ I — DNA पॉलीमरेज़ I अपनी 5'→3' एक्सोन्यूक्लिएज़ क्रिया से RNA प्राइमर हटाता है और रिक्त स्थान में DNA जोड़ता है।"
+      "a": 3,
+      "ee": "DNA polymerase I uniquely possesses 5'→3' exonuclease activity to excise RNA primers from Okazaki fragments alongside 5'→3' polymerase activity to synthesize replacement DNA.",
+      "eh": "DNA पॉलीमरेज I में 5'→3' एक्सोन्यूक्लिएज और 5'→3' पॉलीमरेज दोनों गतिविधियाँ होती हैं। यह RNA प्राइमर को हटाकर खाली स्थान पर नया DNA भरता है।"
     },
     {
       "s": "A",
@@ -976,23 +976,23 @@
     {
       "s": "A",
       "source_type": "Combined_N21_N22",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Agrobacterium radiobacter strain K84 (first commercial bacterial bio-control agent, Kerr 1972) produces bacteriocin agrocin-84 inhibiting virulent A. tumef\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एग्रोबैक्टीरियम रेडियोबैक्टर प्रभेद K84 एग्रोसिन-84 बैक्टीरियोसिन बनाकर रोगजनक क्राउन गॉल जीवाणु को रोकता है।\"?",
+      "qe": "Which bacterial strain was commercialized as the first biocontrol agent against crown gall by producing agrocin-84?",
+      "qh": "एग्रोसिन-84 उत्पन्न करके क्राउन गॉल रोग के विरुद्ध पहले व्यावसायिक जैव-नियंत्रण कारक के रूप में किस जीवाणु स्ट्रेन का उपयोग हुआ?",
       "oe": [
+        "Pseudomonas fluorescens Pf1",
         "Agrobacterium radiobacter K84",
-        "Phenyl mercuric acetate",
-        "Hemiptera",
-        "11 to 14 days"
+        "Bacillus thuringiensis kurstaki",
+        "Azospirillum brasilense Sp7"
       ],
       "oh": [
+        "स्यूडोमोनास फ्लोरेसेंस Pf1",
         "एग्रोबैक्टीरियम रेडियोबैक्टर K84",
-        "फेनिल मर्क्यूरिक एसीटेट",
-        "हेमिप्टेरा",
-        "11 से 14 दिन"
+        "बैसिलस थुरिंजिएंसिस कुर्स्टाकी",
+        "एज़ोस्पिरिलम ब्रैसिलेंस Sp7"
       ],
-      "a": 0,
-      "ee": "Verified concept: Agrobacterium radiobacter K84 — Agrobacterium radiobacter strain K84 (first commercial bacterial bio-control agent, Kerr 1972) produces bacteriocin agrocin-84 inhibiting virulent A. tumefaciens.",
-      "eh": "सत्यापित तथ्य: एग्रोबैक्टीरियम रेडियोबैक्टर K84 — एग्रोबैक्टीरियम रेडियोबैक्टर प्रभेद K84 एग्रोसिन-84 बैक्टीरियोसिन बनाकर रोगजनक क्राउन गॉल जीवाणु को रोकता है।"
+      "a": 1,
+      "ee": "Agrobacterium radiobacter strain K84 (developed by Kerr in 1972) was the first commercial bacterial biocontrol agent. It secretes the bacteriocin agrocin-84, which inhibits virulent Agrobacterium tumefaciens.",
+      "eh": "एग्रोबैक्टीरियम रेडियोबैक्टर स्ट्रेन K84 (केर, 1972) पहला व्यावसायिक जीवाणु जैव-नियंत्रण कारक था। यह एग्रोसिन-84 बैक्टीरियोसिन बनाता है जो रोगजनक एग्रोबैक्टीरियम ट्यूमेफेशियंस को रोकता है।"
     },
     {
       "s": "A",
@@ -1018,44 +1018,44 @@
     {
       "s": "A",
       "source_type": "Combined_N41_N42",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Pythium aphanidermatum (water-logging favoured Oomycete) causes rhizome soft rot of ginger/turmeric; Taphrina maculans causes turmeric leaf blotch.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पाइथियम अफैनीडर्मेटम (जलभराव से बढ़ने वाला ओमाइसिटी) अदरक व हल्दी का प्रकंद सड़न रोग करता है; टैफ्रिना हल्दी का पर्ण धब्बा करता है।\"?",
+      "qe": "Which water-logging-favoured oomycete pathogen causes rhizome soft rot in ginger and turmeric?",
+      "qh": "जलभराव की स्थिति में सक्रिय होने वाला कौन सा ऊमाइसीट रोगजनक अदरक और हल्दी में प्रकंद सड़न (राइजोम सॉफ्ट रॉट) उत्पन्न करता है?",
       "oe": [
-        "16:1 to 22:1",
-        "Removing block variation from error variance",
+        "Taphrina maculans",
         "Pythium aphanidermatum",
-        "July and August"
+        "Puccinia graminis",
+        "Ustilago tritici"
       ],
       "oh": [
-        "16:1 से 22:1",
-        "त्रुटि प्रसरण से ब्लॉक विविधता को अलग करके",
-        "पाइथियम अफैनीडर्मेटम",
-        "जुलाई और अगस्त में"
+        "टैफ्राइना मैकुलांस",
+        "पिथियम एफेनिडर्मेटम",
+        "पक्सिनिया ग्रैमिनिस",
+        "अस्टिलागो ट्रिटिसी"
       ],
-      "a": 2,
-      "ee": "Verified concept: Pythium aphanidermatum — Pythium aphanidermatum (water-logging favoured Oomycete) causes rhizome soft rot of ginger/turmeric; Taphrina maculans causes turmeric leaf blotch.",
-      "eh": "सत्यापित तथ्य: पाइथियम अफैनीडर्मेटम — पाइथियम अफैनीडर्मेटम (जलभराव से बढ़ने वाला ओमाइसिटी) अदरक व हल्दी का प्रकंद सड़न रोग करता है; टैफ्रिना हल्दी का पर्ण धब्बा करता है।"
+      "a": 1,
+      "ee": "Pythium aphanidermatum is the primary oomycete causing rhizome soft rot of ginger and turmeric under poorly drained conditions. By contrast, Taphrina maculans causes turmeric leaf blotch.",
+      "eh": "पिथियम एफेनिडर्मेटम खराब जल निकास में अदरक और हल्दी में प्रकंद सड़न रोग फैलाता है। इसके विपरीत, टैफ्राइना मैकुलांस हल्दी में लीफ ब्लॉच रोग का कारण है।"
     },
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Downy mildew / Green ear of bajra is caused by Sclerospora graminicola; Claviceps fusiformis causes ergot; Tolyposporium causes smut.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"बाजरे का हरित बाली (मृदुरोमिल आसिता) रोग स्क्लेरोस्पोरा ग्रैमिनिकोला कवक से होता है।\"?",
+      "qe": "Downy mildew or green ear disease of pearl millet (bajra) is caused by which pathogen?",
+      "qh": "बाजरा का मृदुरोमिल आसिता या हरित बाली (ग्रीन ईयर) रोग किस रोगजनक द्वारा होता है?",
       "oe": [
-        "15 to 45 days after sowing",
-        "Mycoparasitism and antibiosis",
-        "Soil available nutrient via isotopic dilution",
-        "Sclerospora graminicola"
+        "Sclerospora graminicola",
+        "Claviceps fusiformis",
+        "Tolyposporium penicillariae",
+        "Puccinia penniseti"
       ],
       "oh": [
-        "बुवाई के 15 से 45 दिन तक",
-        "कवक-परजीविता और प्रतिजैविकता",
-        "समस्थानिक तनुकरण से मृदा उपलब्ध पोषक",
-        "स्क्लेरोस्पोरा ग्रैमिनिकोला"
+        "स्क्लेरोस्पोरा ग्रेमिनीकोला",
+        "क्लैविसेप्स फ्यूजीफॉर्मिस",
+        "टोलीपोस्पोरियम पेनिसिलेरी",
+        "पक्सिनिया पेनिसिटी"
       ],
-      "a": 3,
-      "ee": "Verified concept: Sclerospora graminicola — Downy mildew / Green ear of bajra is caused by Sclerospora graminicola; Claviceps fusiformis causes ergot; Tolyposporium causes smut.",
-      "eh": "सत्यापित तथ्य: स्क्लेरोस्पोरा ग्रैमिनिकोला — बाजरे का हरित बाली (मृदुरोमिल आसिता) रोग स्क्लेरोस्पोरा ग्रैमिनिकोला कवक से होता है।"
+      "a": 0,
+      "ee": "Downy mildew (green ear) of bajra is caused by Sclerospora graminicola, whereas Claviceps fusiformis causes ergot and Tolyposporium causes smut.",
+      "eh": "बाजरे का मृदुरोमिल आसिता (हरित बाली) रोग स्क्लेरोस्पोरा ग्रेमिनीकोला से होता है, जबकि क्लैविसेप्स फ्यूजीफॉर्मिस से अर्गट और टोलीपोस्पोरियम से स्मट रोग होता है।"
     },
     {
       "s": "A",
@@ -1123,23 +1123,23 @@
     {
       "s": "A",
       "source_type": "Combined_N41_N42",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"High winds (>15 km/h) distort sprinkler spray distribution, and saline water sprayed on foliage causes severe leaf scorching.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"तेज़ हवा (>15 किमी/घं.) से छिड़काव असमान हो जाता है और लवणीय पानी पत्तियों पर पड़ने से गंभीर झुलसाव (Leaf Scorch) करता है।\"?",
+      "qe": "Sprinkler irrigation is generally discouraged under which field condition?",
+      "qh": "खेत की किस परिस्थिति में फव्वारा (स्प्रिंकलर) सिंचाई प्रणाली का उपयोग सामान्यतः अनुपयुक्त माना जाता है?",
       "oe": [
-        "Echinochloa crus-galli",
-        "18 cM",
-        "Acetosyringone",
-        "Wind speed exceeds 15 km/h or water is saline"
+        "Shallow sandy soils with low water holding",
+        "Undulating topography with steep slopes",
+        "Wind speed over 15 km/h or saline water",
+        "Closely spaced field crops on light loam"
       ],
       "oh": [
-        "इकाइनोक्लोआ क्रस-गैली",
-        "18 cM",
-        "एसिटोसिरिंजोन",
-        "हवा >15 किमी/घं. या पानी लवणीय हो"
+        "कम जल धारण क्षमता वाली उथली बलुई मिट्टी",
+        "ऊबड़-खाबड़ एवं ढालू भूमि",
+        "15 किमी/घंटा से तेज हवा या खारा पानी",
+        "हल्की दोमट मिट्टी में सघन बोई गई फसलें"
       ],
-      "a": 3,
-      "ee": "Verified concept: Wind speed exceeds 15 km/h or water is saline — High winds (>15 km/h) distort sprinkler spray distribution, and saline water sprayed on foliage causes severe leaf scorching.",
-      "eh": "सत्यापित तथ्य: हवा >15 किमी/घं. या पानी लवणीय हो — तेज़ हवा (>15 किमी/घं.) से छिड़काव असमान हो जाता है और लवणीय पानी पत्तियों पर पड़ने से गंभीर झुलसाव (Leaf Scorch) करता है।"
+      "a": 2,
+      "ee": "High winds (>15 km/h) distort sprinkler spray patterns and cause uneven distribution with high evaporation losses. Applying saline water through overhead sprinklers also causes severe foliar scorching.",
+      "eh": "15 किमी/घंटा से अधिक तेज हवा पानी के वितरण को बिगाड़ती है और वाष्पीकरण हानि बढ़ाती है। साथ ही खारे पानी के फव्वारे से पत्तियों पर झुलसन (स्कॉर्चिंग) हो जाती है।"
     },
     {
       "s": "A",
@@ -1228,23 +1228,23 @@
     {
       "s": "A",
       "source_type": "Combined_N41_N42",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Acidification (acid treatment) dissolves chemical precipitates (CaCO3, Fe/Mn oxides) clogging drip emitters, while chlorination (bleaching powder) removes \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"अम्ल उपचार (Acid treatment) ड्रिपर्स में जमे कैल्शियम कार्बोनेट लवण घोलता है, जबकि क्लोरीनीकरण शैवाल व जीवाणु परत हटाता है।\"?",
+      "qe": "What is the primary purpose of acidification (acid treatment) in drip irrigation maintenance?",
+      "qh": "ड्रिप सिंचाई प्रणाली के रखरखाव में अम्लीकरण (एसिड ट्रीटमेंट) का मुख्य उद्देश्य क्या है?",
       "oe": [
         "Dissolve calcium carbonate clogging",
-        "Allyl isothiocyanate",
-        "O₂ → NO₃⁻ → Mn⁴⁺ → Fe³⁺ → SO₄²⁻",
-        "250 LE per hectare"
+        "Raise irrigation water pH above 8.5",
+        "Increase biological algae formation",
+        "Sterilize iron-based metal pipelines"
       ],
       "oh": [
-        "कैल्शियम कार्बोनेट अवरोध घोलने हेतु",
-        "एलिल आइसोथायोसाइनेट",
-        "O₂ → NO₃⁻ → Mn⁴⁺ → Fe³⁺ → SO₄²⁻",
-        "250 LE प्रति हेक्टेयर"
+        "कैल्शियम कार्बोनेट के जमाव को घोलना",
+        "सिंचाई जल का pH 8.5 से ऊपर बढ़ाना",
+        "जैविक शैवाल की वृद्धि को बढ़ाना",
+        "लोहे की धातु पाइपलाइनों को विसंक्रमित करना"
       ],
       "a": 0,
-      "ee": "Verified concept: Dissolve calcium carbonate clogging — Acidification (acid treatment) dissolves chemical precipitates (CaCO3, Fe/Mn oxides) clogging drip emitters, while chlorination (bleaching powder) removes biological slime/algae.",
-      "eh": "सत्यापित तथ्य: कैल्शियम कार्बोनेट अवरोध घोलने हेतु — अम्ल उपचार (Acid treatment) ड्रिपर्स में जमे कैल्शियम कार्बोनेट लवण घोलता है, जबकि क्लोरीनीकरण शैवाल व जीवाणु परत हटाता है।"
+      "ee": "Acidification dissolves chemical precipitates such as CaCO₃ and Fe/Mn oxides that clog drip emitters. For biological slime and algae clogging, chlorination (e.g., bleaching powder) is used instead.",
+      "eh": "अम्लीकरण से ड्रिप एमिटर में जमे कैल्शियम कार्बोनेट और Fe/Mn ऑक्साइड घुल जाते हैं। शैवाल और जैविक स्लाइम को साफ करने के लिए क्लोरीनीकरण का प्रयोग किया जाता है।"
     },
     {
       "s": "A",
@@ -1312,44 +1312,44 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Gynoecious lines in cucumber (maintained by spraying silver nitrate or GA3 to induce staminate flowers) enable open-pollinated hybrid seed production.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"खीरे में गायनोसियस लाइनों (जिन्हें AgNO3 या GA3 से नर फूल बनाकर अनुरक्षित किया जाता है) से सस्ता F1 संकर बीज तैयार होता है।\"?",
+      "qe": "In which cucurbit crop are gynoecious lines commonly maintained with silver nitrate or GA3 sprays for hybrid seed production?",
+      "qh": "संकर बीज उत्पादन हेतु किस कद्दूवर्गीय फसल में गाइनोशियस लाइनों को सिल्वर नाइट्रेट या GA3 के छिड़काव से बनाए रखा जाता है?",
       "oe": [
-        "Spotted pod borer",
-        "Cucumber (Cucumis sativus)",
-        "Black tip of mango",
-        "Downward leaf curling"
+        "Bottle gourd",
+        "Cucumber",
+        "Watermelon",
+        "Pumpkin"
       ],
       "oh": [
-        "चित्तीदार फली छेदक",
-        "खीरा (Cucumis sativus)",
-        "आम का ब्लैक टिप",
-        "नीचे की ओर पत्ती मुड़ना"
+        "लौकी",
+        "खीरा",
+        "तरबूज",
+        "कद्दू"
       ],
       "a": 1,
-      "ee": "Verified concept: Cucumber (Cucumis sativus) — Gynoecious lines in cucumber (maintained by spraying silver nitrate or GA3 to induce staminate flowers) enable open-pollinated hybrid seed production.",
-      "eh": "सत्यापित तथ्य: खीरा (Cucumis sativus) — खीरे में गायनोसियस लाइनों (जिन्हें AgNO3 या GA3 से नर फूल बनाकर अनुरक्षित किया जाता है) से सस्ता F1 संकर बीज तैयार होता है।"
+      "ee": "Gynoecious lines in cucumber (Cucumis sativus) produce predominantly female flowers for hybrid seed production. Spraying silver nitrate or GA3 induces staminate flowers to maintain these lines.",
+      "eh": "खीरा (कुकुमिस सैटाइवस) की गाइनोशियस लाइनों में संकर बीज उत्पादन के लिए मुख्यतः मादा फूल आते हैं। इन लाइनों को बनाए रखने हेतु सिल्वर नाइट्रेट या GA3 का छिड़काव कर नर फूल प्रेरित किए जाते हैं।"
     },
     {
       "s": "A",
       "source_type": "Combined_N41_N42",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"IMD defines Meteorological drought when seasonal rainfall is <75% of normal (deficit >25%); severe drought is deficit >50%.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"IMD के अनुसार सामान्य वर्षा से 25% से अधिक की कमी 'मौसम संबंधी सूखा' (Meteorological drought) तथा >50% कमी गंभीर सूखा कहलाती है।\"?",
+      "qe": "When the India Meteorological Department (IMD) records seasonal rainfall below 75% of normal (deficit >25%), it is classified as:",
+      "qh": "जब भारतीय मौसम विज्ञान विभाग (IMD) मौसमी वर्षा को सामान्य के 75% से कम (कमी >25%) दर्ज करता है, तो उसे क्या कहा जाता है?",
       "oe": [
-        "98.44 percent",
-        "Meteorological drought",
-        "Muscovite and biotite mica",
-        "Chi-square goodness test"
+        "Physiological drought",
+        "Hydrological drought",
+        "Socio-economic drought",
+        "Meteorological drought"
       ],
       "oh": [
-        "98.44 प्रतिशत",
-        "मौसम संबंधी सूखा",
-        "मस्कोवाइट और बायोटाइट अभ्रक",
-        "काई-स्क्वायर गुडनेस ऑफ फिट टेस्ट"
+        "शारीरिक (फिजियोलॉजिकल) सूखा",
+        "जलवैज्ञानिक (हाइड्रोलॉजिकल) सूखा",
+        "सामाजिक-आर्थिक सूखा",
+        "मौसम संबंधी (मीटियोरोलॉजिकल) सूखा"
       ],
-      "a": 1,
-      "ee": "Verified concept: Meteorological drought — IMD defines Meteorological drought when seasonal rainfall is <75% of normal (deficit >25%); severe drought is deficit >50%.",
-      "eh": "सत्यापित तथ्य: मौसम संबंधी सूखा — IMD के अनुसार सामान्य वर्षा से 25% से अधिक की कमी 'मौसम संबंधी सूखा' (Meteorological drought) तथा >50% कमी गंभीर सूखा कहलाती है।"
+      "a": 3,
+      "ee": "IMD defines meteorological drought when seasonal rainfall is less than 75% of normal (deficit >25%). A rainfall deficit exceeding 50% is categorized as severe drought.",
+      "eh": "IMD के अनुसार मौसमी वर्षा सामान्य के 75% से कम (25% से अधिक कमी) होने पर उसे मौसम संबंधी सूखा कहा जाता है। 50% से अधिक कमी होने पर गंभीर सूखा माना जाता है।"
     },
     {
       "s": "A",
@@ -1438,23 +1438,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Under NPOP, annual crops require a 24-month (2-year) conversion period prior to sowing, while perennial crops require 36 months (3 years).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"NPOP के अनुसार वार्षिक फसलों हेतु 2 वर्ष (24 माह) और बहुवर्षीय फसलों हेतु 3 वर्ष (36 माह) की रूपांतरण अवधि आवश्यक है।\"?",
+      "qe": "Under India's National Programme for Organic Production (NPOP), what is the mandatory conversion period before sowing annual organic crops?",
+      "qh": "भारत के राष्ट्रीय जैविक उत्पादन कार्यक्रम (NPOP) के तहत वार्षिक जैविक फसलों की बुवाई से पहले अनिवार्य रूपांतरण अवधि कितनी है?",
       "oe": [
+        "12 months",
         "24 months",
-        "July and August",
-        "Broad Bed and Furrow (BBF)",
-        "C. arachidicola and C. personata"
+        "36 months",
+        "48 months"
       ],
       "oh": [
+        "12 माह",
         "24 माह",
-        "जुलाई और अगस्त में",
-        "चौड़ी क्यारी एवं कूंड (BBF)",
-        "C. arachidicola एवं C. personata"
+        "36 माह",
+        "48 माह"
       ],
-      "a": 0,
-      "ee": "Verified concept: 24 months — Under NPOP, annual crops require a 24-month (2-year) conversion period prior to sowing, while perennial crops require 36 months (3 years).",
-      "eh": "सत्यापित तथ्य: 24 माह — NPOP के अनुसार वार्षिक फसलों हेतु 2 वर्ष (24 माह) और बहुवर्षीय फसलों हेतु 3 वर्ष (36 माह) की रूपांतरण अवधि आवश्यक है।"
+      "a": 1,
+      "ee": "Under NPOP certification norms, annual crops require a 24-month (2-year) conversion period prior to sowing. Perennial crops require a 36-month (3-year) conversion period.",
+      "eh": "NPOP मानकों के अनुसार वार्षिक फसलों के लिए बुवाई से पहले 24 माह (2 वर्ष) की रूपांतरण अवधि आवश्यक है, जबकि बहुवर्षीय फसलों के लिए यह 36 माह (3 वर्ष) है।"
     },
     {
       "s": "A",
@@ -1543,23 +1543,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Molybdenum becomes unavailable below pH 5.5, causing nitrate accumulation and whiptail in cauliflower; liming or 1–1.5 kg/ha sodium molybdate cures it.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"pH 5.5 से कम होने पर मॉलिब्डेनम अनुपलब्ध हो जाता है जिससे व्हिपटेल होता है; चूना या सोडियम मॉलिब्डेट इसका उपचार है।\"?",
+      "qe": "Whiptail disorder in cauliflower, associated with soil pH below 5.5 and nitrate accumulation, is caused by which micronutrient deficiency?",
+      "qh": "फूलगोभी में व्हिपटेल विकार, जो pH 5.5 से कम होने और नाइट्रेट संचय से जुड़ा है, किस सूक्ष्म पोषक तत्व की कमी से होता है?",
       "oe": [
+        "Zinc deficiency",
+        "Boron deficiency",
         "Molybdenum deficiency",
-        "Metalaxyl",
-        "Rodolia cardinalis",
-        "July and August"
+        "Copper deficiency"
       ],
       "oh": [
-        "मॉलिब्डेनम की कमी",
-        "मेटालैक्सिल",
-        "रोडोलिया कार्डिनैलिस",
-        "जुलाई और अगस्त में"
+        "जिंक की कमी",
+        "बोरॉन की कमी",
+        "मोलिब्डेनम की कमी",
+        "कॉपर की कमी"
       ],
-      "a": 0,
-      "ee": "Verified concept: Molybdenum deficiency — Molybdenum becomes unavailable below pH 5.5, causing nitrate accumulation and whiptail in cauliflower; liming or 1–1.5 kg/ha sodium molybdate cures it.",
-      "eh": "सत्यापित तथ्य: मॉलिब्डेनम की कमी — pH 5.5 से कम होने पर मॉलिब्डेनम अनुपलब्ध हो जाता है जिससे व्हिपटेल होता है; चूना या सोडियम मॉलिब्डेट इसका उपचार है।"
+      "a": 2,
+      "ee": "Molybdenum becomes unavailable in strongly acidic soils (pH < 5.5), disrupting nitrate reductase activity and causing whiptail in cauliflower. Liming or applying 1–1.5 kg/ha sodium molybdate corrects it.",
+      "eh": "अम्लीय मृदा (pH < 5.5) में मोलिब्डेनम अनुपलब्ध हो जाता है, जिससे फूलगोभी में व्हिपटेल रोग होता है। चूना प्रयोग या 1–1.5 किग्रा/हेक्टेयर सोडियम मोलिब्डेट से इसका उपचार होता है।"
     },
     {
       "s": "A",
@@ -1627,44 +1627,44 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Silk consists of ~75–80% insoluble Fibroin (inner twin brins) cemented together by ~20–25% water-soluble Sericin (outer gum removed during degumming).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"रेशम में ~75–80% अघुलनशील फाइब्रोइन (भीतरी तंतु) तथा ~20–25% घुलनशील सेरिसिन (बाहरी गोंद) होता है।\"?",
+      "qe": "Natural silk fibre is composed primarily of which two proteins, representing the inner twin brins and the outer soluble gum?",
+      "qh": "प्राकृतिक रेशम का रेशा मुख्यतः किन दो प्रोटीनों से बना होता है, जो क्रमशः आंतरिक तंतु (ब्रिन्स) और बाहरी घुलनशील गोंद बनाते हैं?",
       "oe": [
-        "Fibroin and Sericin",
-        "Right mandible",
-        "56.25 percent",
-        "Remove field heat and slow respiration"
+        "Keratin and elastin",
+        "Collagen and gelatin",
+        "Fibroin and sericin",
+        "Casein and lactalbumin"
       ],
       "oh": [
+        "केराटिन और इलास्टिन",
+        "कोलेजन और जिलेटिन",
         "फाइब्रोइन और सेरिसिन",
-        "दायाँ मैंडिबल",
-        "56.25 प्रतिशत",
-        "खेत की ऊष्मा हटाकर श्वसन धीमा करना"
+        "केसीन और लैक्टलब्यूमिन"
       ],
-      "a": 0,
-      "ee": "Verified concept: Fibroin and Sericin — Silk consists of ~75–80% insoluble Fibroin (inner twin brins) cemented together by ~20–25% water-soluble Sericin (outer gum removed during degumming).",
-      "eh": "सत्यापित तथ्य: फाइब्रोइन और सेरिसिन — रेशम में ~75–80% अघुलनशील फाइब्रोइन (भीतरी तंतु) तथा ~20–25% घुलनशील सेरिसिन (बाहरी गोंद) होता है।"
+      "a": 2,
+      "ee": "Silk consists of ~75–80% insoluble fibroin (forming the inner twin brins) cemented together by ~20–25% water-soluble sericin (outer gum removed during degumming).",
+      "eh": "रेशम में लगभग 75–80% अघुलनशील फाइब्रोइन (आंतरिक जुड़वाँ ब्रिन्स) होता है, जो लगभग 20–25% जल-घुलनशील सेरिसिन (बाहरी गोंद) द्वारा जुड़ा रहता है।"
     },
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Magnesium (Mg2+) sits at the center of the chlorophyll porphyrin ring; Fe is required for chlorophyll synthesis (not part of its structure); Mg deficiency \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मैग्नीशियम (Mg) क्लोरोफिल के पोरफाइरिन वलय का केंद्रीय परमाणु है; इसकी कमी से पुरानी पत्तियों में अंतःशिरीय क्लोरोसिस होता है।\"?",
+      "qe": "Which essential plant nutrient occupies the central atom of the chlorophyll porphyrin ring?",
+      "qh": "कौन सा आवश्यक पादप पोषक तत्व क्लोरोफिल के पोरफाइरिन वलय के केंद्र में स्थित होता है?",
       "oe": [
-        "Sudden moisture shift with B deficit",
-        "Citrus canker (Xanthomonas citri)",
-        "Eichhornia crassipes",
-        "Magnesium (Mg)"
+        "Magnesium (Mg)",
+        "Iron (Fe)",
+        "Manganese (Mn)",
+        "Calcium (Ca)"
       ],
       "oh": [
-        "बोरॉन कमी व अचानक नमी बदलाव",
-        "नींबू कैंकर (Xanthomonas citri)",
-        "आइकोर्निया क्रैसिपस",
-        "मैग्नीशियम (Mg)"
+        "मैग्नीशियम (Mg)",
+        "आयरन (Fe)",
+        "मैंगनीज (Mn)",
+        "कैल्शियम (Ca)"
       ],
-      "a": 3,
-      "ee": "Verified concept: Magnesium (Mg) — Magnesium (Mg2+) sits at the center of the chlorophyll porphyrin ring; Fe is required for chlorophyll synthesis (not part of its structure); Mg deficiency causes interveinal chlorosis on older leaves.",
-      "eh": "सत्यापित तथ्य: मैग्नीशियम (Mg) — मैग्नीशियम (Mg) क्लोरोफिल के पोरफाइरिन वलय का केंद्रीय परमाणु है; इसकी कमी से पुरानी पत्तियों में अंतःशिरीय क्लोरोसिस होता है।"
+      "a": 0,
+      "ee": "Magnesium (Mg²⁺) sits at the center of the chlorophyll porphyrin ring; its deficiency causes interveinal chlorosis on older leaves. Iron is needed for chlorophyll synthesis but is not part of its structure.",
+      "eh": "मैग्नीशियम (Mg²⁺) क्लोरोफिल के पोरफाइरिन वलय के केंद्र में होता है और इसकी कमी से पुरानी पत्तियों में अंतःशिरा क्लोरोसिस होता है। आयरन इसके संश्लेषण के लिए आवश्यक है, पर संरचना का भाग नहीं है।"
     },
     {
       "s": "A",
@@ -1753,23 +1753,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Mexican beetle (Zygogramma bicolorata) defoliates Parthenium; Cyrtobagous controls Salvinia fern, Neochetina controls water hyacinth, and Dactylopius contr\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मेक्सिकन भृंग ज़ाइगोग्रामा बाइकोलोरेटा गाजर घास (पार्थेनियम) की पत्तियाँ खाकर उसका जैविक नियंत्रण करता है।\"?",
+      "qe": "Which introduced bioagent (Mexican beetle) is widely used for classical biological control of Parthenium hysterophorus?",
+      "qh": "पार्थेनियम (गाजर घास) के शास्त्रीय जैविक नियंत्रण के लिए किस मैक्सिकन बीटल का व्यापक उपयोग किया जाता है?",
       "oe": [
-        "Falling significantly",
-        "Six stylets",
-        "Zygogramma bicolorata",
-        "Oryctes Nudivirus (OrNV)"
+        "Neochetina eichhorniae",
+        "Cyrtobagous salviniae",
+        "Dactylopius ceylonicus",
+        "Zygogramma bicolorata"
       ],
       "oh": [
-        "काफी घट जाती है",
-        "छह स्टाइलट",
-        "ज़ाइगोग्रामा बाइकोलोरेटा",
-        "ओराइक्टिस न्यूडीवायरस (OrNV)"
+        "नियोचेटिना आइकोर्नियाई",
+        "सिरटोबैगस साल्विनियाई",
+        "डैक्टाइलोपियस सीलोनिकस",
+        "जाइगोग्राम्मा बाइकोलोराटा"
       ],
-      "a": 2,
-      "ee": "Verified concept: Zygogramma bicolorata — Mexican beetle (Zygogramma bicolorata) defoliates Parthenium; Cyrtobagous controls Salvinia fern, Neochetina controls water hyacinth, and Dactylopius controls Opuntia prickly pear.",
-      "eh": "सत्यापित तथ्य: ज़ाइगोग्रामा बाइकोलोरेटा — मेक्सिकन भृंग ज़ाइगोग्रामा बाइकोलोरेटा गाजर घास (पार्थेनियम) की पत्तियाँ खाकर उसका जैविक नियंत्रण करता है।"
+      "a": 3,
+      "ee": "Zygogramma bicolorata defoliates Parthenium hysterophorus. Other classic weed bioagents include Cyrtobagous for Salvinia, Neochetina for water hyacinth, and Dactylopius for Opuntia.",
+      "eh": "जाइगोग्राम्मा बाइकोलोराटा गाजर घास (पार्थेनियम) को खाकर नियंत्रित करता है। अन्य प्रमुख जैव-नियंत्रक सिरटोबैगस (साल्विनिया), नियोचेटिना (जलकुंभी) और डैक्टाइलोपियस (नागफनी) हैं।"
     },
     {
       "s": "A",
@@ -1858,23 +1858,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Karl Pearson's Chi-square (χ²) test evaluates goodness of fit between observed (O) and expected (E) frequencies: χ² = Σ(O − E)² / E.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"कार्ल पियर्सन का काई-स्क्वायर (χ²) परीक्षण प्रेक्षित और अपेक्षित आवृत्तियों के बीच अनुरूपता (Goodness of Fit) की जाँच करता है।\"?",
+      "qe": "Which statistical test proposed by Karl Pearson evaluates goodness of fit between observed (O) and expected (E) frequencies?",
+      "qh": "कार्ल पियर्सन द्वारा प्रतिपादित कौन सा सांख्यिकीय परीक्षण प्रेक्षित (O) और प्रत्याशित (E) आवृत्तियों के बीच समंजन की उपयुक्तता (गुडनेस ऑफ फिट) जांचता है?",
       "oe": [
-        "Direct cross between two species fails",
-        "Additive variance (VA)",
-        "Chi-square goodness test",
-        "Jasmonic acid (JA)"
+        "Student's t-test",
+        "Chi-square test",
+        "Fisher's F-test",
+        "Mann-Whitney U test"
       ],
       "oh": [
-        "दोनों प्रजातियों का सीधा संकरण असफल होता है",
-        "योगात्मक प्रसरण (VA)",
-        "काई-स्क्वायर गुडनेस ऑफ फिट टेस्ट",
-        "जैस्मोनिक अम्ल"
+        "स्टूडेंट का t-परीक्षण",
+        "काई-स्क्वायर (χ²) परीक्षण",
+        "फिशर का F-परीक्षण",
+        "मान-व्हिटनी U परीक्षण"
       ],
-      "a": 2,
-      "ee": "Verified concept: Chi-square goodness test — Karl Pearson's Chi-square (χ²) test evaluates goodness of fit between observed (O) and expected (E) frequencies: χ² = Σ(O − E)² / E.",
-      "eh": "सत्यापित तथ्य: काई-स्क्वायर गुडनेस ऑफ फिट टेस्ट — कार्ल पियर्सन का काई-स्क्वायर (χ²) परीक्षण प्रेक्षित और अपेक्षित आवृत्तियों के बीच अनुरूपता (Goodness of Fit) की जाँच करता है।"
+      "a": 1,
+      "ee": "Karl Pearson's Chi-square (χ²) test measures goodness of fit using the formula χ² = Σ(O − E)² / E. It is widely used in genetics to test whether observed phenotypic ratios match Mendelian expectations.",
+      "eh": "कार्ल पियर्सन का काई-स्क्वायर (χ²) परीक्षण सूत्र χ² = Σ(O − E)² / E द्वारा प्रेक्षित व प्रत्याशित आवृत्तियों की तुलना करता है। इसका उपयोग आनुवंशिकी में मेंडेलियन अनुपातों की जांच हेतु होता है।"
     },
     {
       "s": "A",
@@ -1963,23 +1963,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Vertical resistance lowers effective initial inoculum (x0) delaying epidemic start, whereas horizontal resistance lowers the apparent infection rate (r) sl\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ऊर्ध्वाधर प्रतिरोध प्रारंभिक संरोप (x0) घटाता है, जबकि क्षैतिज प्रतिरोध आभासी संक्रमण दर (r) घटाकर महामारी को धीमा करता है।\"?",
+      "qe": "Unlike vertical resistance, which epidemic parameter does horizontal resistance primarily reduce to slow disease progress?",
+      "qh": "ऊर्ध्वाधर प्रतिरोध के विपरीत, क्षैतिज प्रतिरोध (Horizontal resistance) महामारी को धीमा करने हेतु मुख्यतः किस पैरामीटर को घटाता है?",
       "oe": [
-        "Six stylets",
-        "Apparent infection rate (r)",
-        "Dhaincha (Sesbania aculeata)",
-        "Leaf Colour Chart"
+        "Initial inoculum level (x0)",
+        "Latent period duration",
+        "Sporulation index only",
+        "Apparent infection rate (r)"
       ],
       "oh": [
-        "छह स्टाइलट",
-        "आभासी संक्रमण दर (r) को",
-        "ढैंचा (सेस्बेनिया एक्यूलियाटा)",
-        "लीफ कलर चार्ट"
+        "प्रारंभिक संरोप स्तर (x0)",
+        "प्रसुप्ति अवधि की लंबाई",
+        "केवल बीजाणुजनन सूचकांक",
+        "आभासी संक्रमण दर (r)"
       ],
-      "a": 1,
-      "ee": "Verified concept: Apparent infection rate (r) — Vertical resistance lowers effective initial inoculum (x0) delaying epidemic start, whereas horizontal resistance lowers the apparent infection rate (r) slowing disease progress.",
-      "eh": "सत्यापित तथ्य: आभासी संक्रमण दर (r) को — ऊर्ध्वाधर प्रतिरोध प्रारंभिक संरोप (x0) घटाता है, जबकि क्षैतिज प्रतिरोध आभासी संक्रमण दर (r) घटाकर महामारी को धीमा करता है।"
+      "a": 3,
+      "ee": "Vertical resistance lowers effective initial inoculum (x0) to delay epidemic onset, whereas horizontal resistance lowers the apparent infection rate (r) to slow epidemic progress.",
+      "eh": "ऊर्ध्वाधर प्रतिरोध प्रारंभिक संरोप (x0) घटाकर महामारी में देरी करता है, जबकि क्षैतिज प्रतिरोध आभासी संक्रमण दर (r) घटाकर रोग की प्रगति धीमी करता है।"
     },
     {
       "s": "A",
@@ -2068,44 +2068,44 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"The Australian Vedalia ladybird beetle (Rodolia cardinalis) imported by Albert Koebele completely suppressed Icerya purchasi within 18 months—the gold stan\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ऑस्ट्रेलिया से आयातित वेडालिया भृंग (Rodolia cardinalis) ने कॉटनी कुशन स्केल को पूर्णतः नियंत्रित कर शास्त्रीय जैविक नियंत्रण का इतिहास रचा।\"?",
+      "qe": "Which Australian ladybird beetle, imported by Albert Koebele, achieved landmark classical biocontrol of cottony cushion scale?",
+      "qh": "अल्बर्ट कोएबेल द्वारा आयातित किस ऑस्ट्रेलियाई लेडीबर्ड बीटल ने कॉटनी कुशन स्केल का ऐतिहासिक शास्त्रीय जैविक नियंत्रण किया था?",
       "oe": [
-        "Mineral lattice structural K",
-        "AUDPC",
-        "Depreciation and insurance",
-        "Rodolia cardinalis"
+        "Cryptolaemus montrouzieri",
+        "Chilocorus nigritus",
+        "Rodolia cardinalis",
+        "Coccinella septempunctata"
       ],
       "oh": [
-        "खनिज जालक संरचनात्मक K",
-        "AUDPC",
-        "मूल्यह्रास और बीमा",
-        "रोडोलिया कार्डिनैलिस"
+        "क्रिप्टोलेमस मोंट्रौजिएरी",
+        "चाइलोकोरस नाइग्रिटस",
+        "रोडोलिया कार्डिनैलिस",
+        "कॉक्सिनेला सेप्टेम्पंक्टाटा"
       ],
-      "a": 3,
-      "ee": "Verified concept: Rodolia cardinalis — The Australian Vedalia ladybird beetle (Rodolia cardinalis) imported by Albert Koebele completely suppressed Icerya purchasi within 18 months—the gold standard of classical biocontrol.",
-      "eh": "सत्यापित तथ्य: रोडोलिया कार्डिनैलिस — ऑस्ट्रेलिया से आयातित वेडालिया भृंग (Rodolia cardinalis) ने कॉटनी कुशन स्केल को पूर्णतः नियंत्रित कर शास्त्रीय जैविक नियंत्रण का इतिहास रचा।"
+      "a": 2,
+      "ee": "The Vedalia beetle (Rodolia cardinalis) suppressed cottony cushion scale (Icerya purchasi) in California citrus within 18 months. It remains the gold standard of classical biological control.",
+      "eh": "वेडालिया बीटल (रोडोलिया कार्डिनैलिस) ने 18 महीनों में कॉटनी कुशन स्केल को नियंत्रित कर दिया था। इसे शास्त्रीय जैविक नियंत्रण का सर्वश्रेष्ठ उदाहरण माना जाता है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N09_N10",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"A 4-stroke engine completes Suction, Compression, Power, and Exhaust in 2 crankshaft revolutions (720°), whereas a 2-stroke engine fires once per revolutio\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"चार-स्ट्रोक इंजन में चार स्ट्रोक (चूषण, संपीड़न, शक्ति, निकास) क्रैंकशाफ्ट के 2 चक्करों (720°) में पूरे होते हैं।\"?",
+      "qe": "How many crankshaft revolutions are required to complete one full working cycle (suction, compression, power, and exhaust) in a 4-stroke engine?",
+      "qh": "4-स्ट्रोक इंजन में एक पूर्ण कार्य चक्र (सक्शन, कम्प्रेशन, पावर और एग्जॉस्ट) पूरा करने के लिए क्रैंकशाफ्ट को कितने चक्कर लगाने पड़ते हैं?",
       "oe": [
-        "To prevent sun yellowing",
-        "Leaf greenness and chlorophyll density",
-        "Two revolutions",
-        "NPW > 0, BCR > 1, IRR > r"
+        "One revolution (360°)",
+        "Two revolutions (720°)",
+        "Three revolutions (1080°)",
+        "Four revolutions (1440°)"
       ],
       "oh": [
-        "धूप से पीलापन रोकने हेतु",
-        "पत्ती की हरियाली और क्लोरोफिल घनत्व",
-        "दो चक्कर",
-        "NPW > 0, BCR > 1, IRR > r"
+        "एक चक्कर (360°)",
+        "दो चक्कर (720°)",
+        "तीन चक्कर (1080°)",
+        "चार चक्कर (1440°)"
       ],
-      "a": 2,
-      "ee": "Verified concept: Two revolutions — A 4-stroke engine completes Suction, Compression, Power, and Exhaust in 2 crankshaft revolutions (720°), whereas a 2-stroke engine fires once per revolution (360°).",
-      "eh": "सत्यापित तथ्य: दो चक्कर — चार-स्ट्रोक इंजन में चार स्ट्रोक (चूषण, संपीड़न, शक्ति, निकास) क्रैंकशाफ्ट के 2 चक्करों (720°) में पूरे होते हैं।"
+      "a": 1,
+      "ee": "A 4-stroke engine completes its four strokes in two crankshaft revolutions (720°), whereas a 2-stroke engine fires once per revolution (360°).",
+      "eh": "4-स्ट्रोक इंजन क्रैंकशाफ्ट के दो चक्करों (720°) में एक कार्य चक्र पूरा करता है, जबकि 2-स्ट्रोक इंजन एक चक्कर (360°) में एक बार फायर करता है।"
     }
   ]
 }

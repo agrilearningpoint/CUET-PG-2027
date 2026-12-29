@@ -10,23 +10,23 @@
     {
       "s": "A",
       "source_type": "Combined_N25_N26",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Glycine betaine (synthesized from choline in chloroplasts) protects Photosystem II oxygen-evolving complex and enzymes against salt and osmotic dehydration\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ग्लाइसीन बीटेन क्लोरोप्लास्ट में कोलीन से बनता है और लवण व सूखा तनाव में PSII व एंजाइमों की रक्षा करता है।\"?",
+      "qe": "Which compatible osmolyte synthesized from choline in chloroplasts protects Photosystem II against salt and osmotic dehydration?",
+      "qh": "क्लोरोप्लास्ट में कोलीन से संश्लेषित कौन-सा संगत ऑस्मोलाइट लवण व परासरणी निर्जलीकरण से फोटोसिस्टम-II की रक्षा करता है?",
       "oe": [
-        "Fosetyl-Al",
-        "Cue-lure",
+        "Proline",
         "Glycine betaine",
-        "32% yield advantage over sole cropping"
+        "Mannitol",
+        "Trehalose"
       ],
       "oh": [
-        "फॉसेटिल-Al",
-        "क्यू-ल्यूर (Cue-lure)",
-        "ग्लाइसीन बीटेन",
-        "एकल फसल की तुलना में 32% उपज लाभ"
+        "प्रोलीन",
+        "ग्लाइसिन बीटेन",
+        "मैनिटोल",
+        "ट्रेहालोस"
       ],
-      "a": 2,
-      "ee": "Verified concept: Glycine betaine — Glycine betaine (synthesized from choline in chloroplasts) protects Photosystem II oxygen-evolving complex and enzymes against salt and osmotic dehydration.",
-      "eh": "सत्यापित तथ्य: ग्लाइसीन बीटेन — ग्लाइसीन बीटेन क्लोरोप्लास्ट में कोलीन से बनता है और लवण व सूखा तनाव में PSII व एंजाइमों की रक्षा करता है।"
+      "a": 1,
+      "ee": "Glycine betaine, synthesized from choline in chloroplasts, stabilizes the PS-II oxygen-evolving complex and enzymes under salt and osmotic stress.",
+      "eh": "क्लोरोप्लास्ट में कोलीन से निर्मित ग्लाइसिन बीटेन लवण एवं परासरणी तनाव में PS-II के ऑक्सीजन-निष्कासन संकुल और एंजाइमों की रक्षा करता है।"
     },
     {
       "s": "A",
@@ -94,44 +94,44 @@
     {
       "s": "A",
       "source_type": "Combined_N55_N56",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"परंपरागत कृषि विकास योजना (PKVY) क्लस्टर आधारित जैविक खेती और PGS-India प्रमाणीकरण को बढ़ावा देती है।\"?",
+      "qe": "Which Government of India scheme specifically promotes cluster-based organic farming supported by PGS-India certification?",
+      "qh": "भारत सरकार की कौन-सी योजना विशेष रूप से PGS-इंडिया प्रमाणीकरण के साथ क्लस्टर-आधारित जैविक खेती को बढ़ावा देती है?",
       "oe": [
+        "PM-KISAN",
+        "PMFBY",
         "PKVY",
-        "Fleshy aril",
-        "Second-stage juvenile (J2)",
-        "e-NAM (Electronic National Agriculture Market)"
+        "RKVY"
       ],
       "oh": [
+        "पीएम-किसान (PM-KISAN)",
+        "पीएमएफबीवाई (PMFBY)",
         "पीकेवीवाई (PKVY)",
-        "मांसल एरिल (Aril)",
-        "द्वितीय-अवस्था किशोर (J2)",
-        "ई-नाम (e-NAM राष्ट्रीय कृषि बाजार)"
+        "आरकेवीवाई (RKVY)"
       ],
-      "a": 0,
-      "ee": "Verified concept: PKVY — Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming with PGS-India certification.",
-      "eh": "सत्यापित तथ्य: पीकेवीवाई (PKVY) — परंपरागत कृषि विकास योजना (PKVY) क्लस्टर आधारित जैविक खेती और PGS-India प्रमाणीकरण को बढ़ावा देती है।"
+      "a": 2,
+      "ee": "Paramparagat Krishi Vikas Yojana (PKVY) promotes cluster-based organic farming across India using Participatory Guarantee System (PGS-India) certification.",
+      "eh": "परंपरागत कृषि विकास योजना (PKVY) PGS-इंडिया प्रमाणीकरण के माध्यम से क्लस्टर-आधारित जैविक खेती को प्रोत्साहित करती है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N25_N26",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sporophytic Self-Incompatibility (SSI, Hughes & Babcock 1950) occurs in Brassicaceae/Asteraceae with stigma-surface rejection; Gametophytic (GSI) occurs in\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"बीजाणुद्भिद स्व-अनिषेच्यता (SSI) सरसों/पत्तागोभी (ब्रैसीकेसी) में और युग्मकोद्भिद (GSI) सोलानेसी/पोएसी में पाई जाती है।\"?",
+      "qe": "What type of self-incompatibility, characterized by stigma-surface pollen rejection, occurs predominantly in Brassicaceae and Asteraceae?",
+      "qh": "ब्रेसीकेसी और एस्टेरेसी कुल में वर्तिकाग्र सतह पर पराग अस्वीकृति द्वारा नियंत्रित किस प्रकार की स्व-असंगतता पाई जाती है?",
       "oe": [
-        "Rachna / HFP-4 (Aparna)",
-        "Citrus, grape, pineapple, and pomegranate",
-        "Sporophytic self-incompatibility",
-        "Matric potential (Ψm)"
+        "Gametophytic self-incompatibility",
+        "Heteromorphic distyly",
+        "Late-acting ovarian incompatibility",
+        "Sporophytic self-incompatibility"
       ],
       "oh": [
-        "रचना / HFP-4 (अपर्णा)",
-        "नींबू, अंगूर, अनानास एवं अनार",
-        "बीजाणुद्भिद स्व-अनिषेच्यता",
-        "मैट्रिक विभव (Ψm)"
+        "युग्मकोद्भिदी स्व-असंगतता (GSI)",
+        "विषमरूपी द्विवर्तिकात्व",
+        "विलंबित अंडाशयी असंगतता",
+        "बीजाणुद्भिदी स्व-असंगतता (SSI)"
       ],
-      "a": 2,
-      "ee": "Verified concept: Sporophytic self-incompatibility — Sporophytic Self-Incompatibility (SSI, Hughes & Babcock 1950) occurs in Brassicaceae/Asteraceae with stigma-surface rejection; Gametophytic (GSI) occurs in Solanaceae/Poaceae with stylar rejection.",
-      "eh": "सत्यापित तथ्य: बीजाणुद्भिद स्व-अनिषेच्यता — बीजाणुद्भिद स्व-अनिषेच्यता (SSI) सरसों/पत्तागोभी (ब्रैसीकेसी) में और युग्मकोद्भिद (GSI) सोलानेसी/पोएसी में पाई जाती है।"
+      "a": 3,
+      "ee": "Sporophytic self-incompatibility (SSI, Hughes & Babcock 1950) causes stigma-surface rejection in Brassicaceae/Asteraceae, while GSI causes stylar rejection in Solanaceae/Poaceae.",
+      "eh": "बीजाणुद्भिदी स्व-असंगतता (SSI) ब्रेसीकेसी/एस्टेरेसी में वर्तिकाग्र सतह पर अस्वीकृति उत्पन्न करती है, जबकि GSI सोलेनेसी/पोएसी में वर्तिका के भीतर होती है।"
     },
     {
       "s": "A",
@@ -220,23 +220,23 @@
     {
       "s": "A",
       "source_type": "Combined_N25_N26",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activity, pumping high CO2 into bundle sheath cells around RuBisCO and suppressi\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"PEP कार्बोक्सिलेस की CO2 के प्रति उच्च बंधुता होती है और इसमें ऑक्सीजिनेस क्रिया नहीं होती, जिससे बंडल शीथ में उच्च CO2 सांद्रता बनी रहती है।\"?",
+      "qe": "Why do C4 plants exhibit negligible photorespiration compared to C3 plants under warm, bright conditions?",
+      "qh": "गर्म और तेज प्रकाश की स्थिति में C3 पौधों की तुलना में C4 पौधों में प्रकाश-श्वसन नगण्य क्यों होता है?",
       "oe": [
-        "Thiobacillus thiooxidans",
-        "Calcium",
         "PEP carboxylase lacks oxygenase activity",
-        "Matric potential (Ψm)"
+        "RuBisCO is completely absent in C4 leaves",
+        "Stomata remain closed throughout daylight",
+        "O2 cannot diffuse into mesophyll cells"
       ],
       "oh": [
-        "थायोबैसिलस थायोऑक्सीडैन्स",
-        "कैल्शियम",
-        "PEP कार्बोक्सिलेस में ऑक्सीजिनेस क्रिया नहीं होती",
-        "मैट्रिक विभव (Ψm)"
+        "PEP कार्बोक्सिलेज में ऑक्सीजिनेज क्रिया नहीं होती",
+        "C4 पत्तियों में RuBisCO अनुपस्थित होता है",
+        "दिन में रंध्र पूर्णतः बंद रहते हैं",
+        "O2 मेसोफिल कोशिकाओं में प्रवेश नहीं कर सकती"
       ],
-      "a": 2,
-      "ee": "Verified concept: PEP carboxylase lacks oxygenase activity — PEP carboxylase has ultra-high affinity for HCO3− (CO2) and zero oxygenase activity, pumping high CO2 into bundle sheath cells around RuBisCO and suppressing its oxygenase (photorespiratory) reaction.",
-      "eh": "सत्यापित तथ्य: PEP कार्बोक्सिलेस में ऑक्सीजिनेस क्रिया नहीं होती — PEP कार्बोक्सिलेस की CO2 के प्रति उच्च बंधुता होती है और इसमें ऑक्सीजिनेस क्रिया नहीं होती, जिससे बंडल शीथ में उच्च CO2 सांद्रता बनी रहती है।"
+      "a": 0,
+      "ee": "PEP carboxylase has high affinity for HCO3− and zero oxygenase activity, concentrating CO2 in bundle sheath cells around RuBisCO and suppressing photorespiration.",
+      "eh": "PEP कार्बोक्सिलेज में HCO3− के प्रति उच्च बंधुता और शून्य ऑक्सीजिनेज गतिविधि होती है, जिससे बंडल शीथ कोशिकाओं में CO2 सांद्रित होकर प्रकाश-श्वसन को दबाती है।"
     },
     {
       "s": "A",
@@ -409,44 +409,44 @@
     {
       "s": "A",
       "source_type": "Combined_N39_N40",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"A permeable windbreak (40–50% porosity) reduces wind velocity effectively for 15H–20H downwind (maximum reduction within 4H–10H) and 2H–5H upwind.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एक प्रभावी वायुरोधी अपनी ऊँचाई (H) के 15 से 20 गुना दूरी तक हवा की गति कम कर बाग को सुरक्षा प्रदान करता है।\"?",
+      "qe": "Up to what approximate downwind distance does a permeable windbreak (40–50% porosity) effectively reduce wind velocity?",
+      "qh": "40–50% सरंध्रता वाला एक पारगम्य वायुरोधक (windbreak) पवन दिशा (downwind) में अपनी ऊँचाई (H) के लगभग कितने गुना तक हवा की गति कम करता है?",
       "oe": [
-        "15 to 20 times its height (15H–20H)",
-        "Water, stone, and evergreen plants",
-        "25 percent juice, 40 percent TSS",
-        "Repeated vegetative cutting back to vM3"
+        "2H to 5H",
+        "15H to 20H",
+        "35H to 45H",
+        "50H to 60H"
       ],
       "oh": [
-        "अपनी ऊँचाई का 15 से 20 गुना",
-        "जल, पत्थर और सदाबहार पौधे",
-        "25 प्रतिशत रस, 40 प्रतिशत TSS",
-        "vM3 तक बार-बार कायिक कटाई-प्रवर्धन द्वारा"
+        "2H से 5H तक",
+        "15H से 20H तक",
+        "35H से 45H तक",
+        "50H से 60H तक"
       ],
-      "a": 0,
-      "ee": "Verified concept: 15 to 20 times its height (15H–20H) — A permeable windbreak (40–50% porosity) reduces wind velocity effectively for 15H–20H downwind (maximum reduction within 4H–10H) and 2H–5H upwind.",
-      "eh": "सत्यापित तथ्य: अपनी ऊँचाई का 15 से 20 गुना — एक प्रभावी वायुरोधी अपनी ऊँचाई (H) के 15 से 20 गुना दूरी तक हवा की गति कम कर बाग को सुरक्षा प्रदान करता है।"
+      "a": 1,
+      "ee": "A permeable windbreak (40–50% porosity) reduces wind velocity effectively for 15H–20H downwind (maximum within 4H–10H) and 2H–5H upwind.",
+      "eh": "40–50% सरंध्रता वाला पारगम्य वायुरोधक अनुप्रवाह दिशा में 15H–20H (सर्वाधिक 4H–10H) और प्रतिप्रवाह दिशा में 2H–5H तक पवन वेग को प्रभावी रूप से घटाता है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N25_N26",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sorghum (Jowar) is universally called the 'Camel Crop' of dryland agriculture because of its motor cells (bulliform cells) that roll leaves during drought.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ज्वार (Sorghum) को सूखा सहने की अद्भुत क्षमता के कारण शुष्क कृषि की 'ऊँट फसल' (Camel Crop) कहा जाता है।\"?",
+      "qe": "Which cereal crop is popularly known as the 'Camel Crop' of dryland agriculture due to its drought tolerance and leaf-rolling bulliform cells?",
+      "qh": "सूखा सहने की क्षमता तथा पत्तियों को मोड़ने वाली बुलीफॉर्म कोशिकाओं के कारण किस अनाज फसल को शुष्क कृषि की 'ऊँट फसल' कहा जाता है?",
       "oe": [
-        "Nonsense mutation",
-        "Timely deep earthing up of ridges",
+        "Pearl millet",
+        "Finger millet",
         "Sorghum",
-        "Malic acid"
+        "Maize"
       ],
       "oh": [
-        "नॉनसेंस उत्परिवर्तन",
-        "मेड़ों पर समय पर गहरी मिट्टी चढ़ाना",
+        "बाजरा",
+        "रागी",
         "ज्वार",
-        "मैलिक अम्ल"
+        "मक्का"
       ],
       "a": 2,
-      "ee": "Verified concept: Sorghum — Sorghum (Jowar) is universally called the 'Camel Crop' of dryland agriculture because of its motor cells (bulliform cells) that roll leaves during drought.",
-      "eh": "सत्यापित तथ्य: ज्वार — ज्वार (Sorghum) को सूखा सहने की अद्भुत क्षमता के कारण शुष्क कृषि की 'ऊँट फसल' (Camel Crop) कहा जाता है।"
+      "ee": "Sorghum (jowar) is called the 'Camel Crop' of dryland agriculture because its bulliform (motor) cells roll the leaves under water stress to cut transpiration.",
+      "eh": "ज्वार (सोरघम) को शुष्क कृषि की 'ऊँट फसल' कहा जाता है क्योंकि इसकी बुलीफॉर्म कोशिकाएँ सूखे में पत्तियों को मोड़कर वाष्पोत्सर्जन घटाती हैं।"
     },
     {
       "s": "A",

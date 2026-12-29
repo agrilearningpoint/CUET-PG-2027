@@ -94,23 +94,23 @@
     {
       "s": "A",
       "source_type": "Combined_N57_N58",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Campoletis chlorideae parasitizes 2nd–3rd instar Helicoverpa larvae in chickpea and cotton; conserving it via bird perches and avoiding early broad-spectru\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"कैम्पोलेटिस क्लोरिडी चने में हेलिकोवर्पा के छोटे लार्वा पर परजीविता करता है; इसका संरक्षण चना IPM का महत्वपूर्ण अंग है।\"?",
+      "qe": "Which ichneumonid parasitoid is a key natural enemy of 2nd–3rd instar Helicoverpa armigera larvae in chickpea IPM?",
+      "qh": "चना IPM में हेलिकोवर्पा आर्मिगेरा के द्वितीय-तृतीय इनस्टार लार्वा का मुख्य प्राकृतिक परजीवी (Parasitoid) कौन-सा है?",
       "oe": [
-        "Hypersensitive response",
         "Campoletis chlorideae",
-        "Matching dose to real-time canopy vigor",
-        "Seasonal calendar"
+        "Trichogramma chilonis",
+        "Chrysoperla zastrowi",
+        "Cotesia flavipes"
       ],
       "oh": [
-        "अतिसंवेदनशील प्रतिक्रिया",
         "कैम्पोलेटिस क्लोरिडी",
-        "वास्तविक फसल हरियाली अनुसार खुराक देकर",
-        "मौसमी कैलेंडर चार्ट"
+        "ट्राइकोग्रामा काइलोनिस",
+        "क्राइसोपरला ज़ास्ट्रोवी",
+        "कोटेशिया फ्लेविप्स"
       ],
-      "a": 1,
-      "ee": "Verified concept: Campoletis chlorideae — Campoletis chlorideae parasitizes 2nd–3rd instar Helicoverpa larvae in chickpea and cotton; conserving it via bird perches and avoiding early broad-spectrum sprays is key to chickpea IPM.",
-      "eh": "सत्यापित तथ्य: कैम्पोलेटिस क्लोरिडी — कैम्पोलेटिस क्लोरिडी चने में हेलिकोवर्पा के छोटे लार्वा पर परजीविता करता है; इसका संरक्षण चना IPM का महत्वपूर्ण अंग है।"
+      "a": 0,
+      "ee": "Campoletis chlorideae parasitizes early-instar (2nd–3rd) Helicoverpa larvae in chickpea and cotton; conserving it by avoiding early broad-spectrum sprays is central to chickpea IPM.",
+      "eh": "कैम्पोलेटिस क्लोरिडी चने में हेलिकोवर्पा के छोटे लार्वा पर परजीविता करता है; इसका संरक्षण चना एकीकृत कीट प्रबंधन (IPM) का महत्वपूर्ण अंग है।"
     },
     {
       "s": "A",
@@ -157,23 +157,23 @@
     {
       "s": "A",
       "source_type": "Combined_N41_N42",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Thysanoptera (thrips) have fringed wings and bladder-footed tarsi (Physopoda); Thysanura are wingless silverfish; Trichoptera are hairy-winged caddisflies.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"थाइसैनोप्टेरा (थ्रिप्स) में झालरदार पंख और थैलीनुमा टार्सस होते हैं, जबकि थाइसैन्यूरा पंखहीन सिल्वरफिश का गण है।\"?",
+      "qe": "Insects with fringed wings and bladder-footed tarsi (thrips) belong to which order?",
+      "qh": "झालरदार पंखों और थैलीनुमा टार्सस वाले कीट (थ्रिप्स) किस गण (Order) से संबंधित हैं?",
       "oe": [
-        "No crop residue",
-        "Thysanoptera",
-        "Perlite",
-        "Hydrostatic turgor pressure"
+        "Thysanura",
+        "Trichoptera",
+        "Hemiptera",
+        "Thysanoptera"
       ],
       "oh": [
-        "कोई फसल अवशेष नहीं",
-        "थाइसैनोप्टेरा",
-        "पर्लाइट",
-        "द्रवस्थैतिक स्फीति दाब"
+        "थाइसैन्यूरा",
+        "ट्राइकोप्टेरा",
+        "हेमिप्टेरा",
+        "थाइसैनोप्टेरा"
       ],
-      "a": 1,
-      "ee": "Verified concept: Thysanoptera — Thysanoptera (thrips) have fringed wings and bladder-footed tarsi (Physopoda); Thysanura are wingless silverfish; Trichoptera are hairy-winged caddisflies.",
-      "eh": "सत्यापित तथ्य: थाइसैनोप्टेरा — थाइसैनोप्टेरा (थ्रिप्स) में झालरदार पंख और थैलीनुमा टार्सस होते हैं, जबकि थाइसैन्यूरा पंखहीन सिल्वरफिश का गण है।"
+      "a": 3,
+      "ee": "Thrips belong to the order Thysanoptera (Physopoda), characterized by fringed wings and eversible bladder-like tarsi; Thysanura are wingless silverfish and Trichoptera are caddisflies.",
+      "eh": "थ्रिप्स थाइसैनोप्टेरा गण से संबंधित हैं जिनमें झालरदार पंख और थैलीनुमा टार्सस होते हैं। थाइसैन्यूरा पंखहीन सिल्वरफिश और ट्राइकोप्टेरा कैडिसफ्लाई का गण है।"
     },
     {
       "s": "A",
@@ -199,23 +199,23 @@
     {
       "s": "A",
       "source_type": "Combined_N57_N58",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Launched in April 2016 and implemented by SFAC, e-NAM networks APMC mandis across India for transparent online bidding and price discovery.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"अप्रैल 2016 में प्रारंभ और SFAC द्वारा संचालित ई-नाम (e-NAM) देश की APMC मंडियों को ऑनलाइन जोड़कर पारदर्शी मूल्य निर्धारण करता है।\"?",
+      "qe": "Which pan-India electronic trading portal, launched in April 2016 and implemented by SFAC, networks APMC mandis online?",
+      "qh": "अप्रैल 2016 में प्रारंभ और SFAC द्वारा संचालित कौन-सा अखिल भारतीय इलेक्ट्रॉनिक पोर्टल APMC मंडियों को ऑनलाइन जोड़ता है?",
       "oe": [
-        "Male hemizygosity",
-        "Vertical suction",
-        "40% protein and 20% oil",
-        "e-NAM (Electronic National Agriculture Market)"
+        "PMFBY (Pradhan Mantri Fasal Bima Yojana)",
+        "PKVY (Paramparagat Krishi Vikas Yojana)",
+        "e-NAM (Electronic National Agriculture Market)",
+        "MIDH (Mission for Integrated Development of Horticulture)"
       ],
       "oh": [
-        "नर अर्धयुग्मजता",
-        "ऊर्ध्वाधर चूषण (Vertical suction)",
-        "40% प्रोटीन और 20% तेल",
-        "ई-नाम (e-NAM राष्ट्रीय कृषि बाजार)"
+        "PMFBY (प्रधानमंत्री फसल बीमा योजना)",
+        "PKVY (परम्परागत कृषि विकास योजना)",
+        "ई-नाम (e-NAM राष्ट्रीय कृषि बाजार)",
+        "MIDH (एकीकृत बागवानी विकास मिशन)"
       ],
-      "a": 3,
-      "ee": "Verified concept: e-NAM (Electronic National Agriculture Market) — Launched in April 2016 and implemented by SFAC, e-NAM networks APMC mandis across India for transparent online bidding and price discovery.",
-      "eh": "सत्यापित तथ्य: ई-नाम (e-NAM राष्ट्रीय कृषि बाजार) — अप्रैल 2016 में प्रारंभ और SFAC द्वारा संचालित ई-नाम (e-NAM) देश की APMC मंडियों को ऑनलाइन जोड़कर पारदर्शी मूल्य निर्धारण करता है।"
+      "a": 2,
+      "ee": "Launched in April 2016 and implemented by SFAC, e-NAM networks APMC mandis across India for transparent online bidding and better price discovery.",
+      "eh": "अप्रैल 2016 में प्रारंभ और SFAC द्वारा कार्यान्वित ई-नाम (e-NAM) देश की APMC मंडियों को ऑनलाइन जोड़कर पारदर्शी मूल्य निर्धारण सुनिश्चित करता है।"
     },
     {
       "s": "A",
@@ -304,23 +304,23 @@
     {
       "s": "A",
       "source_type": "Combined_N57_N58",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"SSRs (microsatellites) are PCR-based, co-dominant, highly polymorphic, and reproducible, unlike dominant markers such as RAPD, AFLP, and ISSR.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"SSR (माइक्रोसैटेलाइट) सह-प्रभावी, PCR-आधारित और उच्च बहुरूपी मार्कर हैं, जबकि RAPD, AFLP व ISSR प्रभावी मार्कर हैं।\"?",
+      "qe": "Which PCR-based molecular marker (microsatellite) is co-dominant, highly polymorphic, and reproducible?",
+      "qh": "कौन-सा PCR-आधारित आणविक मार्कर (माइक्रोसैटेलाइट) सह-प्रभावी (Co-dominant), अत्यधिक बहुरूपी और पुनरुत्पादनीय है?",
       "oe": [
-        "Second-stage juvenile (J2)",
-        "Genetic advance (% mean)",
-        "Sharp surge in respiration and ethylene at ripening",
-        "Simple Sequence Repeats"
+        "Random Amplified Polymorphic DNA",
+        "Simple Sequence Repeats",
+        "Inter-Simple Sequence Repeats",
+        "Amplified Fragment Length Polymorphism"
       ],
       "oh": [
-        "द्वितीय-अवस्था किशोर (J2)",
-        "आनुवंशिक उन्नति (% माध्य)",
-        "पकते समय श्वसन और एथिलीन में तीव्र उछाल",
-        "सरल अनुक्रम पुनरावृत्ति (SSR)"
+        "रैंडम एम्प्लीफाइड पॉलीमॉर्फिक DNA (RAPD)",
+        "सरल अनुक्रम पुनरावृत्ति (SSR)",
+        "इंटर-सिंपल सीक्वेंस रिपीट्स (ISSR)",
+        "एम्प्लीफाइड फ्रैगमेंट लेंथ पॉलीमॉर्फिज़्म (AFLP)"
       ],
-      "a": 3,
-      "ee": "Verified concept: Simple Sequence Repeats — SSRs (microsatellites) are PCR-based, co-dominant, highly polymorphic, and reproducible, unlike dominant markers such as RAPD, AFLP, and ISSR.",
-      "eh": "सत्यापित तथ्य: सरल अनुक्रम पुनरावृत्ति (SSR) — SSR (माइक्रोसैटेलाइट) सह-प्रभावी, PCR-आधारित और उच्च बहुरूपी मार्कर हैं, जबकि RAPD, AFLP व ISSR प्रभावी मार्कर हैं।"
+      "a": 1,
+      "ee": "Simple Sequence Repeats (SSRs/microsatellites) are PCR-based, co-dominant, highly polymorphic, and reproducible, unlike dominant markers such as RAPD, AFLP, and ISSR.",
+      "eh": "सरल अनुक्रम पुनरावृत्ति (SSR/माइक्रोसैटेलाइट) सह-प्रभावी, PCR-आधारित और उच्च बहुरूपी मार्कर हैं, जबकि RAPD, AFLP व ISSR प्रभावी मार्कर हैं।"
     },
     {
       "s": "A",
@@ -409,23 +409,23 @@
     {
       "s": "A",
       "source_type": "Combined_N57_N58",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"The edible part of litchi (and rambutan/pomegranate seed coat) is a fleshy aril; mango/papaya is mesocarp, apple/pear is thalamus, and citrus is juicy plac\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"लीची का खाद्य भाग मांसल एरिल होता है; आम व पपीते का मध्यफलभित्ति, सेब का पुष्पासन तथा नींबू का रसीले रोम होते हैं।\"?",
+      "qe": "What is the botanically edible part of litchi (Litchi chinensis)?",
+      "qh": "लीची (Litchi chinensis) का वानस्पतिक रूप से खाने योग्य भाग कौन-सा है?",
       "oe": [
-        "Hindwings modified into clubbed halteres",
-        "Plasmodesmata",
-        "Inactivate oxidative enzymes like peroxidase",
+        "Fleshy thalamus",
+        "Juicy placental hairs",
+        "Fleshy mesocarp",
         "Fleshy aril"
       ],
       "oh": [
-        "पश्चपंख गदानुमा हॉल्टियर्स में रूपांतरित",
-        "प्लाज्मोडेस्मेटा",
-        "परॉक्सीडेज़ जैसे ऑक्सीकारी एंजाइम निष्क्रिय करना",
+        "मांसल पुष्पासन",
+        "रसीले अपरा रोम",
+        "मांसल मध्यफलभित्ति",
         "मांसल एरिल (Aril)"
       ],
       "a": 3,
-      "ee": "Verified concept: Fleshy aril — The edible part of litchi (and rambutan/pomegranate seed coat) is a fleshy aril; mango/papaya is mesocarp, apple/pear is thalamus, and citrus is juicy placental hairs.",
-      "eh": "सत्यापित तथ्य: मांसल एरिल (Aril) — लीची का खाद्य भाग मांसल एरिल होता है; आम व पपीते का मध्यफलभित्ति, सेब का पुष्पासन तथा नींबू का रसीले रोम होते हैं।"
+      "ee": "The edible part of litchi is the fleshy aril. Mango and papaya have an edible mesocarp, apple and pear have a fleshy thalamus, and citrus has juicy placental hairs.",
+      "eh": "लीची का खाने योग्य भाग मांसल एरिल होता है। आम व पपीते में मध्यफलभित्ति, सेब में पुष्पासन और नींबू में रसीले रोम खाए जाते हैं।"
     },
     {
       "s": "A",
@@ -514,23 +514,23 @@
     {
       "s": "A",
       "source_type": "Combined_N57_N58",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"In Ascomycetes, karyogamy -> meiosis (4 haploid nuclei) -> 1 mitosis -> 8 endogenous ascospores per ascus. In Basidiomycetes, meiosis yields 4 exogenous ba\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एस्कोमाइसीट्स में एक एस्कस के भीतर सामान्यतः 8 अंतर्जात एस्कोस्पोर बनते हैं, जबकि बेसिडियोमाइसीट्स में बेसिडियम के बाहर 4 बहिर्जात बेसिडियोस्पोर बनते हैं।\"?",
+      "qe": "How many endogenous ascospores are typically formed inside a single ascus in fungi of the class Ascomycetes?",
+      "qh": "एस्कोमाइसीट्स वर्ग के कवकों में एक एस्कस के भीतर सामान्यतः कितने अंतर्जात एस्कोस्पोर बनते हैं?",
       "oe": [
+        "2 ascospores",
+        "4 ascospores",
         "8 ascospores",
-        "Over 96 percent of loci reach homozygosity",
-        "Vertical suction",
-        "LEA proteins (Dehydrins)"
+        "16 ascospores"
       ],
       "oh": [
+        "2 एस्कोस्पोर",
+        "4 एस्कोस्पोर",
         "8 एस्कोस्पोर",
-        "96 प्रतिशत से अधिक जीन समयुग्मजी हो जाते हैं",
-        "ऊर्ध्वाधर चूषण (Vertical suction)",
-        "LEA प्रोटीन (डिहाइड्रिन्स)"
+        "16 एस्कोस्पोर"
       ],
-      "a": 0,
-      "ee": "Verified concept: 8 ascospores — In Ascomycetes, karyogamy -> meiosis (4 haploid nuclei) -> 1 mitosis -> 8 endogenous ascospores per ascus. In Basidiomycetes, meiosis yields 4 exogenous basidiospores on sterigmata.",
-      "eh": "सत्यापित तथ्य: 8 एस्कोस्पोर — एस्कोमाइसीट्स में एक एस्कस के भीतर सामान्यतः 8 अंतर्जात एस्कोस्पोर बनते हैं, जबकि बेसिडियोमाइसीट्स में बेसिडियम के बाहर 4 बहिर्जात बेसिडियोस्पोर बनते हैं।"
+      "a": 2,
+      "ee": "In Ascomycetes, karyogamy followed by meiosis (4 haploid nuclei) and one mitosis yields 8 endogenous ascospores per ascus, whereas Basidiomycetes form 4 exogenous basidiospores.",
+      "eh": "एस्कोमाइसीट्स में अर्धसूत्री विभाजन (4 केंद्रक) और एक समसूत्री विभाजन के बाद एक एस्कस में 8 अंतर्जात एस्कोस्पोर बनते हैं।"
     }
   ]
 }

@@ -94,23 +94,23 @@
     {
       "s": "A",
       "source_type": "Combined_N43_N44",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Jethro Tull authored 'Horse Hoeing Husbandry' and is the Father of Tillage; Pietro de' Crescenzi is the Father of Agronomy; Liebig is the Father of Agricul\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"जेथ्रो टुल ने 'हॉर्स होइंग हसबैंड्री' लिखी और उन्हें जुताई का जनक कहा जाता है; पिएत्रो डी' क्रेसेंज़ी को सस्य विज्ञान का जनक माना जाता है।\"?",
+      "qe": "Who authored the classic book 'Horse Hoeing Husbandry' and is regarded as the Father of Tillage?",
+      "qh": "प्रसिद्ध पुस्तक 'हॉर्स होइंग हसबैंड्री' के लेखक कौन हैं जिन्हें 'जुताई का जनक' (Father of Tillage) कहा जाता है?",
       "oe": [
-        "Heterozygote Rr plants cannot be identified",
-        "GS-GOGAT enzymatic cycle",
-        "Podzolization",
-        "Jethro Tull"
+        "Jethro Tull",
+        "Pietro de' Crescenzi",
+        "Justus von Liebig",
+        "Arthur Young"
       ],
       "oh": [
-        "विषमयुग्मजी Rr पौधों की दृश्य पहचान नहीं होती",
-        "GS-GOGAT एंजाइम चक्र",
-        "पॉडजोलीकरण",
-        "जेथ्रो टुल"
+        "जेथ्रो टुल",
+        "पिएत्रो डी' क्रेसेंज़ी",
+        "जस्टस वॉन लिबिग",
+        "आर्थर यंग"
       ],
-      "a": 3,
-      "ee": "Verified concept: Jethro Tull — Jethro Tull authored 'Horse Hoeing Husbandry' and is the Father of Tillage; Pietro de' Crescenzi is the Father of Agronomy; Liebig is the Father of Agricultural Chemistry.",
-      "eh": "सत्यापित तथ्य: जेथ्रो टुल — जेथ्रो टुल ने 'हॉर्स होइंग हसबैंड्री' लिखी और उन्हें जुताई का जनक कहा जाता है; पिएत्रो डी' क्रेसेंज़ी को सस्य विज्ञान का जनक माना जाता है।"
+      "a": 0,
+      "ee": "Jethro Tull authored 'Horse Hoeing Husbandry' and is known as the Father of Tillage; Pietro de' Crescenzi is the Father of Agronomy and Liebig is the Father of Agricultural Chemistry.",
+      "eh": "जेथ्रो टुल ने 'हॉर्स होइंग हसबैंड्री' लिखी थी और उन्हें जुताई का जनक कहा जाता है। पिएत्रो डी' क्रेसेंज़ी सस्य विज्ञान के और लिबिग कृषि रसायन के जनक हैं।"
     },
     {
       "s": "A",
@@ -199,23 +199,23 @@
     {
       "s": "A",
       "source_type": "Combined_N43_N44",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Aerobic rice uses specially bred varieties in non-puddled, non-saturated soils, saving 40–50% water compared to conventional flooded transplanted paddy.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एरोबिक धान बिना पड्लिंग और खड़े पानी के उगाया जाता है, जिससे पारंपरिक धान की तुलना में 40–50% जल बचता है।\"?",
+      "qe": "Approximately how much irrigation water does aerobic rice save compared to conventional flooded transplanted paddy?",
+      "qh": "पारंपरिक जलभराव वाले रोपित धान की तुलना में एरोबिक धान की खेती से लगभग कितने प्रतिशत जल की बचत होती है?",
       "oe": [
-        "Heterozygote Rr plants cannot be identified",
-        "Podzolization",
-        "Degrade complementary target mRNA strands",
-        "40 to 50 percent"
+        "10 to 15 percent",
+        "20 to 25 percent",
+        "40 to 50 percent",
+        "75 to 85 percent"
       ],
       "oh": [
-        "विषमयुग्मजी Rr पौधों की दृश्य पहचान नहीं होती",
-        "पॉडजोलीकरण",
-        "पूरक लक्ष्य mRNA रज्जुकों का अपघटन करके",
-        "40 से 50 प्रतिशत"
+        "10 से 15 प्रतिशत",
+        "20 से 25 प्रतिशत",
+        "40 से 50 प्रतिशत",
+        "75 से 85 प्रतिशत"
       ],
-      "a": 3,
-      "ee": "Verified concept: 40 to 50 percent — Aerobic rice uses specially bred varieties in non-puddled, non-saturated soils, saving 40–50% water compared to conventional flooded transplanted paddy.",
-      "eh": "सत्यापित तथ्य: 40 से 50 प्रतिशत — एरोबिक धान बिना पड्लिंग और खड़े पानी के उगाया जाता है, जिससे पारंपरिक धान की तुलना में 40–50% जल बचता है।"
+      "a": 2,
+      "ee": "Aerobic rice is grown with specially bred varieties in non-puddled, non-saturated soils, saving 40–50% water compared to conventional flooded transplanted paddy.",
+      "eh": "एरोबिक धान विशेष किस्मों के साथ बिना पड्लिंग और बिना खड़े पानी के उगाया जाता है, जिससे पारंपरिक धान की तुलना में 40–50% जल की बचत होती है।"
     },
     {
       "s": "A",
@@ -304,23 +304,23 @@
     {
       "s": "A",
       "source_type": "Combined_N43_N44",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"The SMP (Shoemaker-McLean-Pratt) single-buffer method measures both active and reserve acidity to determine exact Lime Requirement of acid soils.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"शूमेकर-मैकलीन-प्रैट (SMP) बफर विधि अम्लीय मृदा की सक्रिय व संचित अम्लता मापकर सटीक चूना आवश्यकता बताती है।\"?",
+      "qe": "Which single-buffer laboratory method is widely used to estimate the lime requirement of acid soils?",
+      "qh": "अम्लीय मृदाओं की चूना आवश्यकता (Lime Requirement) के निर्धारण हेतु किस एकल-बफर प्रयोगशाला विधि का उपयोग किया जाता है?",
       "oe": [
+        "Walkley-Black method",
+        "Olsen's extraction method",
         "Shoemaker-McLean-Pratt method",
-        "SCB – DCCB – PACS",
-        "Breaking soil capillary continuity to surface",
-        "Triphenyl formazan"
+        "Kjeldahl digestion method"
       ],
       "oh": [
+        "वॉक्ली-ब्लैक विधि",
+        "ओल्सन निष्कर्षण विधि",
         "शूमेकर-मैकलीन-प्रैट विधि",
-        "SCB – DCCB – PACS",
-        "सतह तक केशिका निरंतरता तोड़कर",
-        "ट्राइफेनिल फॉर्मेज़ैन"
+        "जेल्डाल पाचन विधि"
       ],
-      "a": 0,
-      "ee": "Verified concept: Shoemaker-McLean-Pratt method — The SMP (Shoemaker-McLean-Pratt) single-buffer method measures both active and reserve acidity to determine exact Lime Requirement of acid soils.",
-      "eh": "सत्यापित तथ्य: शूमेकर-मैकलीन-प्रैट विधि — शूमेकर-मैकलीन-प्रैट (SMP) बफर विधि अम्लीय मृदा की सक्रिय व संचित अम्लता मापकर सटीक चूना आवश्यकता बताती है।"
+      "a": 2,
+      "ee": "The Shoemaker-McLean-Pratt (SMP) single-buffer method measures both active and reserve acidity to determine the accurate lime requirement of acid soils.",
+      "eh": "शूमेकर-मैकलीन-प्रैट (SMP) एकल-बफर विधि अम्लीय मृदा की सक्रिय और संचित दोनों अम्लताओं को मापकर सटीक चूना आवश्यकता बताती है।"
     },
     {
       "s": "A",
@@ -388,44 +388,44 @@
     {
       "s": "A",
       "source_type": "Combined_N27_N28",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"An LER of 1.32 means sole crops would require 32% more land area to produce the same combined yield achieved on 1 hectare of intercropping.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"LER 1.32 का अर्थ है कि अंतराफसल से प्राप्त समान कुल उपज हेतु एकल फसलों को 32% अधिक भूमि क्षेत्र की आवश्यकता होगी।\"?",
+      "qe": "What does a Land Equivalent Ratio (LER) of 1.32 indicate for an intercropping system?",
+      "qh": "किसी अंतराफसल (intercropping) प्रणाली में 1.32 का भूमि समतुल्य अनुपात (LER) क्या दर्शाता है?",
       "oe": [
-        "FIRB bed planting",
-        "Calcium",
-        "17 essential elements",
-        "32% yield advantage over sole cropping"
+        "32% yield advantage over sole crops",
+        "32% yield reduction vs sole crops",
+        "132% extra fertilizer requirement",
+        "68% land area saving efficiency"
       ],
       "oh": [
-        "FIRB मेड़ बुवाई",
-        "कैल्शियम",
-        "17 अनिवार्य तत्व",
-        "एकल फसल की तुलना में 32% उपज लाभ"
+        "एकल फसल से 32% अधिक उपज लाभ",
+        "एकल फसल से 32% उपज हानि",
+        "132% अतिरिक्त उर्वरक आवश्यकता",
+        "68% भूमि क्षेत्र की बचत"
       ],
-      "a": 3,
-      "ee": "Verified concept: 32% yield advantage over sole cropping — An LER of 1.32 means sole crops would require 32% more land area to produce the same combined yield achieved on 1 hectare of intercropping.",
-      "eh": "सत्यापित तथ्य: एकल फसल की तुलना में 32% उपज लाभ — LER 1.32 का अर्थ है कि अंतराफसल से प्राप्त समान कुल उपज हेतु एकल फसलों को 32% अधिक भूमि क्षेत्र की आवश्यकता होगी।"
+      "a": 0,
+      "ee": "An LER of 1.32 means sole crops would need 32% more land area to produce the same combined yield achieved on 1 hectare of intercropping.",
+      "eh": "LER = 1.32 का अर्थ है कि 1 हेक्टेयर अंतराफसल के बराबर कुल उपज प्राप्त करने के लिए एकल फसलों को 32% अधिक भूमि क्षेत्र की आवश्यकता होगी।"
     },
     {
       "s": "A",
       "source_type": "Combined_N43_N44",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Avermectins (IRAC Group 6: abamectin, emamectin benzoate) activate glutamate-gated chloride (GluCl) channels, causing hyperpolarization, irreversible paral\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एवरमेक्टिन (इमामेक्टिन बेंजोएट) ग्लूटामेट-गेटेड क्लोराइड चैनल को खोलकर लार्वा में तत्काल भोजन बंद होना व पक्षाघात पैदा करते हैं।\"?",
+      "qe": "Avermectin insecticides such as abamectin and emamectin benzoate primarily act on which neural target site?",
+      "qh": "एबामेक्टिन और इमामेक्टिन बेंजोएट जैसे एवरमेक्टिन कीटनाशक मुख्यतः किस तंत्रिका लक्ष्य स्थल पर कार्य करते हैं?",
       "oe": [
-        "Community Development Programme",
+        "Voltage-gated sodium channels",
         "Glutamate-gated chloride channels",
-        "Ratna and Arka Anmol",
-        "Evaporative adiabatic cooling"
+        "Nicotinic acetylcholine receptors",
+        "Juvenile hormone receptor sites"
       ],
       "oh": [
-        "सामुदायिक विकास कार्यक्रम (CDP)",
+        "वोल्टेज-गेटेड सोडियम चैनल",
         "ग्लूटामेट-गेटेड क्लोराइड चैनल",
-        "रत्ना और अर्का अनमोल",
-        "वाष्पीकरण रुद्धोष्म शीतलन द्वारा"
+        "निकोटिनिक एसिटाइलकोलीन रिसेप्टर्स",
+        "जुवेनाइल हार्मोन रिसेप्टर स्थल"
       ],
       "a": 1,
-      "ee": "Verified concept: Glutamate-gated chloride channels — Avermectins (IRAC Group 6: abamectin, emamectin benzoate) activate glutamate-gated chloride (GluCl) channels, causing hyperpolarization, irreversible paralysis, and rapid feeding cessation.",
-      "eh": "सत्यापित तथ्य: ग्लूटामेट-गेटेड क्लोराइड चैनल — एवरमेक्टिन (इमामेक्टिन बेंजोएट) ग्लूटामेट-गेटेड क्लोराइड चैनल को खोलकर लार्वा में तत्काल भोजन बंद होना व पक्षाघात पैदा करते हैं।"
+      "ee": "Avermectins (IRAC Group 6) activate glutamate-gated chloride (GluCl) channels, leading to hyperpolarization, irreversible paralysis, and rapid cessation of feeding in larvae.",
+      "eh": "एवरमेक्टिन (IRAC समूह 6) ग्लूटामेट-गेटेड क्लोराइड (GluCl) चैनल को सक्रिय कर देते हैं, जिससे लार्वा में तत्काल भोजन बंद होना और स्थायी पक्षाघात होता है।"
     },
     {
       "s": "A",
@@ -514,23 +514,23 @@
     {
       "s": "A",
       "source_type": "Combined_N43_N44",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"High-dose + Refuge strategy preserves abundant homozygous susceptible (SS) moths from non-Bt plants so rare resistant (RR) survivors mate with SS, yielding\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"रेफ्यूज गैर-बीटी पौधों पर संवेदनशील (SS) पतंगों की आबादी बनाए रखता है ताकि दुर्लभ प्रतिरोधी (RR) कीट उनसे संगम कर संवेदनशील (RS) संतति दें।\"?",
+      "qe": "What is the primary purpose of planting a non-Bt refuge crop alongside Bt cotton in the high-dose/refuge strategy?",
+      "qh": "बीटी कपास के साथ गैर-बीटी रिफ्यूज फसल उगाने का मुख्य उद्देश्य क्या है?",
       "oe": [
-        "Superoxide dismutase (SOD)",
-        "GS-GOGAT enzymatic cycle",
-        "Chrysanthemum (Dendranthema)",
-        "Maintain susceptible moths to dilute resistance"
+        "Increase honeybee pollination of Bt plants",
+        "Trap sap-sucking whiteflies and jassids",
+        "Maintain susceptible moths to dilute resistance",
+        "Reduce soil nitrogen depletion after harvest"
       ],
       "oh": [
-        "सुपरऑक्साइड डिसम्यूटेज़ (SOD)",
-        "GS-GOGAT एंजाइम चक्र",
-        "गुलदाउदी (क्राइसैंथिमम)",
-        "प्रतिरोध घटाने हेतु संवेदनशील पतंगे बनाए रखने हेतु"
+        "बीटी पौधों में मधुमक्खी परागण बढ़ाना",
+        "रस चूसक सफेद मक्खी और जैसिड फँसाना",
+        "प्रतिरोध घटाने हेतु संवेदनशील पतंगे बनाए रखना",
+        "कटाई के बाद मृदा नाइट्रोजन क्षरण कम करना"
       ],
-      "a": 3,
-      "ee": "Verified concept: Maintain susceptible moths to dilute resistance — High-dose + Refuge strategy preserves abundant homozygous susceptible (SS) moths from non-Bt plants so rare resistant (RR) survivors mate with SS, yielding susceptible (RS) progeny killed by Bt.",
-      "eh": "सत्यापित तथ्य: प्रतिरोध घटाने हेतु संवेदनशील पतंगे बनाए रखने हेतु — रेफ्यूज गैर-बीटी पौधों पर संवेदनशील (SS) पतंगों की आबादी बनाए रखता है ताकि दुर्लभ प्रतिरोधी (RR) कीट उनसे संगम कर संवेदनशील (RS) संतति दें।"
+      "a": 2,
+      "ee": "A non-Bt refuge preserves abundant susceptible (SS) moths so that rare resistant (RR) survivors mate with them, producing susceptible (RS) progeny controlled by Bt toxin.",
+      "eh": "गैर-बीटी रिफ्यूज संवेदनशील (SS) पतंगों की आबादी बनाए रखता है ताकि दुर्लभ प्रतिरोधी (RR) कीट उनसे संगम कर संवेदनशील (RS) संतति उत्पन्न करें जो बीटी विष से मर जाती है।"
     }
   ]
 }

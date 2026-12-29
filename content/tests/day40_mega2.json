@@ -52,23 +52,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Darcy's law (q = -Ks * dH/dL) defines saturated hydraulic conductivity (Ks) as the proportionality constant governing water flux through saturated porous m\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"डार्सी के नियम (q = -Ks × dH/dL) में संतृप्त द्रवचालित चालकता (Ks) संतृप्त मृदा से जल संचरण की सुगमता को व्यक्त करती है।\"?",
+      "qe": "In Darcy's law (q = −Ks · dH/dL), what physical parameter does the proportionality constant Ks represent?",
+      "qh": "डार्सी के नियम (q = −Ks · dH/dL) में समानुपातिक स्थिरांक Ks किस भौतिक पैरामीटर को दर्शाता है?",
       "oe": [
-        "Saturated hydraulic conductivity (Ks)",
-        "Translocation",
-        "Sheath blight (Rhizoctonia solani)",
-        "Mandarin orange"
+        "Saturated hydraulic conductivity",
+        "Capillary rise coefficient",
+        "Soil water retention capacity",
+        "Specific heat of pore water"
       ],
       "oh": [
-        "संतृप्त द्रवचालित चालकता (Ks)",
-        "स्थानांतरण",
-        "शीथ ब्लाइट (Rhizoctonia solani)",
-        "संतरा"
+        "संतृप्त जल चालकता (Ks)",
+        "केशिका उत्थान गुणांक",
+        "मृदा जल धारण क्षमता",
+        "रंध्र जल की विशिष्ट ऊष्मा"
       ],
       "a": 0,
-      "ee": "Verified concept: Saturated hydraulic conductivity (Ks) — Darcy's law (q = -Ks * dH/dL) defines saturated hydraulic conductivity (Ks) as the proportionality constant governing water flux through saturated porous media.",
-      "eh": "सत्यापित तथ्य: संतृप्त द्रवचालित चालकता (Ks) — डार्सी के नियम (q = -Ks × dH/dL) में संतृप्त द्रवचालित चालकता (Ks) संतृप्त मृदा से जल संचरण की सुगमता को व्यक्त करती है।"
+      "ee": "Darcy's law defines saturated hydraulic conductivity (Ks) as the proportionality constant governing water flux per unit hydraulic gradient through saturated porous media.",
+      "eh": "डार्सी के नियम में संतृप्त जल चालकता (Ks) वह समानुपातिक स्थिरांक है जो संतृप्त सरंध्र माध्यम में प्रति इकाई जल-दाब प्रवणता पर जल प्रवाह को नियंत्रित करता है।"
     },
     {
       "s": "A",
@@ -136,23 +136,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Intercropping follows a definite geometric row ratio (e.g., 2:1 or 4:2), whereas mixed cropping involves broadcasting mixed seeds without any distinct row \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"अंतरफसल में निश्चित पंक्ति अनुपात होता है, जबकि मिश्रित फसल में बिना किसी पंक्ति व्यवस्था के बीज मिलाकर छिड़के जाते हैं।\"?",
+      "qe": "What is the key distinguishing feature of intercropping compared with mixed cropping?",
+      "qh": "मिश्रित फसल (मिक्स्ड क्रॉपिंग) की तुलना में अंतरफसल (इंटरक्रॉपिंग) की मुख्य विशिष्ट विशेषता क्या है?",
       "oe": [
-        "Synthetic cytokinin",
-        "Row spacing exceeds plant spacing",
-        "Presence of a definite row geometry",
-        "Hydrolysis"
+        "Random broadcasting of mixed seeds",
+        "Definite geometric row arrangement",
+        "Cultivation of a single pure crop",
+        "Sequential sowing after harvest only"
       ],
       "oh": [
-        "कृत्रिम साइटोकाइनिन",
-        "पंक्ति दूरी पौधे की दूरी से अधिक",
-        "निश्चित पंक्ति व्यवस्था की उपस्थिति",
-        "जल-अपघटन (हाइड्रोलिसिस)"
+        "मिश्रित बीजों की यादृच्छिक छिटकवां बुवाई",
+        "निश्चित ज्यामितीय पंक्ति व्यवस्था",
+        "केवल एक शुद्ध फसल की खेती",
+        "कटाई के बाद ही क्रमिक बुवाई"
       ],
-      "a": 2,
-      "ee": "Verified concept: Presence of a definite row geometry — Intercropping follows a definite geometric row ratio (e.g., 2:1 or 4:2), whereas mixed cropping involves broadcasting mixed seeds without any distinct row arrangement.",
-      "eh": "सत्यापित तथ्य: निश्चित पंक्ति व्यवस्था की उपस्थिति — अंतरफसल में निश्चित पंक्ति अनुपात होता है, जबकि मिश्रित फसल में बिना किसी पंक्ति व्यवस्था के बीज मिलाकर छिड़के जाते हैं।"
+      "a": 1,
+      "ee": "Intercropping grows two or more crops simultaneously in a definite geometric row ratio (such as 2:1 or 4:2). Mixed cropping broadcasts mixed seeds without any distinct row geometry.",
+      "eh": "इंटरक्रॉपिंग में दो या अधिक फसलें एक निश्चित ज्यामितीय पंक्ति अनुपात (जैसे 2:1 या 4:2) में उगाई जाती हैं। इसके विपरीत मिश्रित फसल में बीजों को बिना किसी पंक्ति व्यवस्था के छिटककर बोया जाता है।"
     },
     {
       "s": "A",
@@ -241,23 +241,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Adventive embryony (nucellar polyembryony) produces genetically uniform maternal seedlings directly from nucellus/integument cells in Citrus and Mango.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"अपस्थानिक भ्रूणता (न्यूसेलर पॉलीएम्ब्रियोनी) में बीजांडकाय कोशिकाओं से सीधे मातृ-समान भ्रूण बनते हैं (नींबू, आम)।\"?",
+      "qe": "Which form of apomixis produces genetically uniform maternal seedlings directly from nucellar or integument cells in Citrus and mango?",
+      "qh": "सिट्रस और आम में न्यूसेलस या अध्यावरण कोशिकाओं से सीधे आनुवंशिक रूप से समान मातृ पौध उत्पन्न करने वाला असंगजनन कौन-सा है?",
       "oe": [
-        "Endocuticle",
-        "Progressively decreases",
-        "Ganga-1, Ganga-101, Ranjit, Deccan",
-        "Adventive embryony"
+        "Diplospory",
+        "Adventive embryony",
+        "Apospory",
+        "Parthenogenesis"
       ],
       "oh": [
-        "एंडोक्यूटिकल",
-        "क्रमशः घटता जाता है",
-        "गंगा-1, गंगा-101, रंजीत, डेक्कन",
-        "अपस्थानिक भ्रूणता"
+        "डिप्लोस्पोरी",
+        "अपस्थानिक भ्रूणता",
+        "एपोस्पोरी",
+        "अनिषेकजनन"
       ],
-      "a": 3,
-      "ee": "Verified concept: Adventive embryony — Adventive embryony (nucellar polyembryony) produces genetically uniform maternal seedlings directly from nucellus/integument cells in Citrus and Mango.",
-      "eh": "सत्यापित तथ्य: अपस्थानिक भ्रूणता — अपस्थानिक भ्रूणता (न्यूसेलर पॉलीएम्ब्रियोनी) में बीजांडकाय कोशिकाओं से सीधे मातृ-समान भ्रूण बनते हैं (नींबू, आम)।"
+      "a": 1,
+      "ee": "Adventive embryony (nucellar polyembryony) develops embryos directly from somatic nucellus or integument cells, yielding true-to-type maternal seedlings in Citrus and mango.",
+      "eh": "अपस्थानिक भ्रूणता (न्यूसेलर पॉलीएम्ब्रायोनी) में भ्रूण सीधे कायिक न्यूसेलस या अध्यावरण कोशिकाओं से बनते हैं, जिससे मातृ वृक्ष के समान पौधे प्राप्त होते हैं।"
     },
     {
       "s": "A",
@@ -346,44 +346,44 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Rensis Likert (1932) developed the Method of Summated Ratings (5-point Likert scale); Thurstone developed Equal-Appearing Intervals; Guttman developed Scal\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"रेन्सिस लिकर्ट (1932) ने 5-बिंदु योगात्मक निर्धारण पैमाना (लिकर्ट स्केल) विकसित किया, जबकि थर्स्टन ने समान-अंतराल विधि दी।\"?",
+      "qe": "Who developed the Method of Summated Ratings (5-point attitude scale) widely used in agricultural extension surveys?",
+      "qh": "कृषि प्रसार सर्वेक्षणों में व्यापक रूप से प्रयुक्त 'मेथड ऑफ समेटेड रेटिंग्स' (5-बिंदु अभिवृत्ति पैमाना) किसने विकसित किया था?",
       "oe": [
-        "Ensure neutral to slightly alkaline pH",
-        "Liquid Limit minus Plastic Limit",
-        "Ganga-1, Ganga-101, Ranjit, Deccan",
-        "Rensis Likert"
+        "Rensis Likert",
+        "Louis Thurstone",
+        "Louis Guttman",
+        "Emory Bogardus"
       ],
       "oh": [
-        "घोल का pH उदासीन से हल्का क्षारीय रखना",
-        "द्रव सीमा घटा प्लास्टिक सीमा",
-        "गंगा-1, गंगा-101, रंजीत, डेक्कन",
-        "रेन्सिस लिकर्ट"
+        "रेंसिस लिकर्ट",
+        "लुई थर्स्टन",
+        "लुई गुटमैन",
+        "एमोरी बोगार्डस"
       ],
-      "a": 3,
-      "ee": "Verified concept: Rensis Likert — Rensis Likert (1932) developed the Method of Summated Ratings (5-point Likert scale); Thurstone developed Equal-Appearing Intervals; Guttman developed Scalogram analysis.",
-      "eh": "सत्यापित तथ्य: रेन्सिस लिकर्ट — रेन्सिस लिकर्ट (1932) ने 5-बिंदु योगात्मक निर्धारण पैमाना (लिकर्ट स्केल) विकसित किया, जबकि थर्स्टन ने समान-अंतराल विधि दी।"
+      "a": 0,
+      "ee": "Rensis Likert (1932) developed the Method of Summated Ratings (5-point Likert scale). By comparison, Thurstone developed Equal-Appearing Intervals and Guttman developed Scalogram analysis.",
+      "eh": "रेंसिस लिकर्ट (1932) ने 5-बिंदु लिकर्ट पैमाना (समेटेड रेटिंग्स विधि) विकसित किया। थर्स्टन ने समान-अंतराल विधि और गुटमैन ने स्केलोग्राम विश्लेषण विकसित किया था।"
     },
     {
       "s": "A",
       "source_type": "Combined_N11_N12",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Chi-square (χ² with k df) = Σ Z_i² has Mean = k, Variance = 2k, ranges from 0 to ∞, and is positively skewed (approaching normality as df increases).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"काई-वर्ग (χ²) वितरण k स्वतंत्र मानक प्रसामान्य चरों के वर्गों का योग है (माध्य = k, प्रसरण = 2k) और धनात्मक विषम होता है।\"?",
+      "qe": "Which continuous probability distribution equals the sum of squared independent standard normal variables and has mean k and variance 2k?",
+      "qh": "कौन-सा सतत प्रायिकता बंटन स्वतंत्र मानक प्रसामान्य चरों के वर्गों के योग के बराबर होता है तथा जिसका माध्य k और प्रसरण 2k होता है?",
       "oe": [
-        "TGMS / PGMS (Thermo/Photo-sensitive)",
-        "30°C (optimal 21-24°C)",
         "Chi-square (χ²) distribution",
-        "15 Agro-Climatic Regions"
+        "Student's t-distribution",
+        "Snedecor's F-distribution",
+        "Normal (Z) distribution"
       ],
       "oh": [
-        "TGMS / PGMS (ताप/प्रकाश संवेदनशील)",
-        "30°C (अनुकूलतम 21-24°C)",
-        "काई-वर्ग (χ²) वितरण",
-        "15 कृषि-जलवायु क्षेत्र"
+        "काई-स्क्वायर (χ²) बंटन",
+        "स्टूडेंट का t-बंटन",
+        "स्नेडेकर का F-बंटन",
+        "प्रसामान्य (Z) बंटन"
       ],
-      "a": 2,
-      "ee": "Verified concept: Chi-square (χ²) distribution — Chi-square (χ² with k df) = Σ Z_i² has Mean = k, Variance = 2k, ranges from 0 to ∞, and is positively skewed (approaching normality as df increases).",
-      "eh": "सत्यापित तथ्य: काई-वर्ग (χ²) वितरण — काई-वर्ग (χ²) वितरण k स्वतंत्र मानक प्रसामान्य चरों के वर्गों का योग है (माध्य = k, प्रसरण = 2k) और धनात्मक विषम होता है।"
+      "a": 0,
+      "ee": "A chi-square distribution with k degrees of freedom (ΣZᵢ²) has mean = k, variance = 2k, ranges from 0 to ∞, and is positively skewed.",
+      "eh": "k स्वातंत्र्य कोटि वाले काई-स्क्वायर बंटन (ΣZᵢ²) का माध्य = k और प्रसरण = 2k होता है; यह 0 से ∞ तक धनात्मक विषम होता है।"
     },
     {
       "s": "A",
@@ -451,23 +451,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Transferring 4 electrons from 2 H2O through both PS-II and PS-I requires at least 8 photons (experimentally 8–10 quanta per O2); Quantum Yield = 1/8 = 0.12\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"2 H2O से 4 इलेक्ट्रॉन को PS-II व PS-I दोनों से गुजारने में न्यूनतम 8–10 फोटॉन (क्वांटा) लगते हैं; क्वांटम लब्धि = 1/8 = 0.125 होती है।\"?",
+      "qe": "During oxygenic photosynthesis, what is the experimentally observed quantum requirement (number of photons) to evolve one molecule of O₂?",
+      "qh": "ऑक्सीजनिक प्रकाश संश्लेषण में O₂ का एक अणु उत्पन्न करने के लिए प्रयोगात्मक रूप से कितनी क्वांटा (फोटॉन) आवश्यकता होती है?",
       "oe": [
-        "Mollisols",
-        "Shellac",
-        "Germinating and killing weeds before crop sowing",
-        "8 to 10 quanta"
+        "8 to 10 quanta",
+        "2 to 4 quanta",
+        "16 to 20 quanta",
+        "24 to 28 quanta"
       ],
       "oh": [
-        "मॉलीसोल्स",
-        "शैलैक लाख",
-        "बुवाई पूर्व खरपतवार उगाकर नष्ट करने से",
-        "8 से 10 क्वांटा"
+        "8 से 10 क्वांटा",
+        "2 से 4 क्वांटा",
+        "16 से 20 क्वांटा",
+        "24 से 28 क्वांटा"
       ],
-      "a": 3,
-      "ee": "Verified concept: 8 to 10 quanta — Transferring 4 electrons from 2 H2O through both PS-II and PS-I requires at least 8 photons (experimentally 8–10 quanta per O2); Quantum Yield = 1/8 = 0.125 (12.5%).",
-      "eh": "सत्यापित तथ्य: 8 से 10 क्वांटा — 2 H2O से 4 इलेक्ट्रॉन को PS-II व PS-I दोनों से गुजारने में न्यूनतम 8–10 फोटॉन (क्वांटा) लगते हैं; क्वांटम लब्धि = 1/8 = 0.125 होती है।"
+      "a": 0,
+      "ee": "Transferring 4 electrons from 2 H₂O through both PS-II and PS-I requires at least 8 photons (experimentally 8–10 quanta per O₂), giving a quantum yield of about 0.125.",
+      "eh": "2 H₂O से 4 इलेक्ट्रॉन को PS-II व PS-I दोनों से गुजारने में न्यूनतम 8–10 क्वांटा लगते हैं, जिससे क्वांटम लब्धि लगभग 1/8 = 0.125 होती है।"
     },
     {
       "s": "A",
@@ -556,23 +556,23 @@
     {
       "s": "A",
       "source_type": "Combined_N59_N60",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Stifling kills pupae inside cocoons to preserve continuous filament; Reeling unwinds silk from boiled cocoons; Mounting transfers mature 5th-instar larvae \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्टाइफलिंग में कोकून के भीतर प्यूपा को मारा जाता है; रीलिंग धागा निकालने और माउंटिंग परिपक्व लार्वा को चंद्रिका पर चढ़ाने की क्रिया है।\"?",
+      "qe": "In sericulture, which post-harvest operation kills the pupa inside the cocoon to preserve a continuous silk filament before reeling?",
+      "qh": "रेशम उत्पादन में रीलिंग से पहले निरंतर रेशम तंतु सुरक्षित रखने हेतु कोकून के भीतर प्यूपा को मारने की क्रिया क्या कहलाती है?",
       "oe": [
-        "They moult as adults",
-        "Pseudothecium",
-        "BCR > 1 and NPW > 0",
-        "Stifling"
+        "Mounting",
+        "Reeling",
+        "Stifling",
+        "Brushing"
       ],
       "oh": [
-        "वे वयस्क में भी निर्मोचन करते हैं",
-        "स्यूडोथीसियम",
-        "BCR > 1 और NPW > 0",
-        "स्टाइफलिंग (दमन)"
+        "माउंटिंग",
+        "रीलिंग",
+        "स्टिफ्लिंग",
+        "ब्रशिंग"
       ],
-      "a": 3,
-      "ee": "Verified concept: Stifling — Stifling kills pupae inside cocoons to preserve continuous filament; Reeling unwinds silk from boiled cocoons; Mounting transfers mature 5th-instar larvae onto mountages (Chandrika) for spinning.",
-      "eh": "सत्यापित तथ्य: स्टाइफलिंग (दमन) — स्टाइफलिंग में कोकून के भीतर प्यूपा को मारा जाता है; रीलिंग धागा निकालने और माउंटिंग परिपक्व लार्वा को चंद्रिका पर चढ़ाने की क्रिया है।"
+      "a": 2,
+      "ee": "Stifling kills pupae inside cocoons so the emerging moth does not pierce and break the continuous filament; reeling unwinds silk from boiled cocoons.",
+      "eh": "स्टिफ्लिंग कोकून के भीतर प्यूपा को मार देती है ताकि वयस्क कीट कोकून काटकर निरंतर तंतु को न तोड़े; रीलिंग द्वारा उबले कोकून से रेशम काता जाता है।"
     },
     {
       "s": "A",
@@ -640,23 +640,23 @@
     {
       "s": "A",
       "source_type": "Combined_N59_N60",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Free Cu2+ ions in acidic Bordeaux mixture burn foliage; a clean iron knife dipped in the mixture must show no reddish copper deposit before spraying.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"अम्लीय बोर्डो मिश्रण में मुक्त कॉपर आयन पत्तियों को जला देते हैं; छिड़काव से पहले चाकू परीक्षण द्वारा उदासीन/क्षारीय pH सुनिश्चित किया जाता है।\"?",
+      "qe": "During preparation of Bordeaux mixture, dipping a clean iron knife to check for a reddish copper deposit ensures what?",
+      "qh": "बोर्डो मिश्रण बनाते समय साफ लोहे के चाकू को डुबोकर लाल तांबे की परत की जांच क्यों की जाती है?",
       "oe": [
-        "Azotobacter chroococcum",
-        "18-46-0",
-        "Alley cropping",
-        "Ensure neutral to slightly alkaline pH"
+        "Confirm proper lime particle size",
+        "Verify complete fungal spore inhibition",
+        "Ensure neutral to slightly alkaline pH",
+        "Measure dissolved oxygen saturation"
       ],
       "oh": [
-        "एज़ोटोबैक्टर क्रूकोकम",
-        "18-46-0",
-        "एले क्रॉपिंग",
-        "घोल का pH उदासीन से हल्का क्षारीय रखना"
+        "चूने के कणों का सही आकार जांचना",
+        "फफूंद बीजाणु अवरोधन की पुष्टि करना",
+        "उदासीन से हल्का क्षारीय pH सुनिश्चित करना",
+        "घुलित ऑक्सीजन की संतृप्ति मापना"
       ],
-      "a": 3,
-      "ee": "Verified concept: Ensure neutral to slightly alkaline pH — Free Cu2+ ions in acidic Bordeaux mixture burn foliage; a clean iron knife dipped in the mixture must show no reddish copper deposit before spraying.",
-      "eh": "सत्यापित तथ्य: घोल का pH उदासीन से हल्का क्षारीय रखना — अम्लीय बोर्डो मिश्रण में मुक्त कॉपर आयन पत्तियों को जला देते हैं; छिड़काव से पहले चाकू परीक्षण द्वारा उदासीन/क्षारीय pH सुनिश्चित किया जाता है।"
+      "a": 2,
+      "ee": "Free Cu²⁺ ions in acidic Bordeaux mixture cause phytotoxic foliage burn. A clean iron knife must show no reddish copper deposit, confirming that the mixture is neutral to slightly alkaline and safe to spray.",
+      "eh": "अम्लीय बोर्डो मिश्रण में मुक्त Cu²⁺ आयन पत्तियों को जला देते हैं। लोहे के चाकू पर लाल तांबे की परत न जमना यह पुष्टि करता है कि मिश्रण उदासीन या हल्का क्षारीय तथा छिड़काव के लिए सुरक्षित है।"
     },
     {
       "s": "A",
@@ -724,23 +724,23 @@
     {
       "s": "A",
       "source_type": "Combined_N59_N60",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Citrus taxonomy: Mandarin = C. reticulata (Nagpur, Coorg, Khasi); Sweet orange = C. sinensis (Mosambi, Sathgudi, Malta); Acid lime = C. aurantifolia; Lemon\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"संतरा (मैंडरिन) = C. reticulata, मौसंबी (स्वीट ऑरेंज) = C. sinensis, कागजी नींबू = C. aurantifolia तथा लेमन = C. limon है।\"?",
+      "qe": "Which Citrus group corresponds botanically to Citrus reticulata (including Nagpur, Coorg, and Khasi cultivars)?",
+      "qh": "वानस्पतिक नाम Citrus reticulata (जिसमें नागपुर, कूर्ग और खासी किस्में शामिल हैं) किस नींबूवर्गीय फल समूह से संबंधित है?",
       "oe": [
-        "Metacentric",
-        "BCR > 1 and NPW > 0",
-        "Mandarin orange",
-        "Tasseling and silking stage"
+        "Sweet orange",
+        "Rough lemon",
+        "Acid lime",
+        "Mandarin"
       ],
       "oh": [
-        "मेटासेंट्रिक",
-        "BCR > 1 और NPW > 0",
-        "संतरा",
-        "नर मंजरी व सिल्किंग अवस्था"
+        "मीठा संतरा (मौसंबी)",
+        "लेमन",
+        "खट्टा नींबू (लाइम)",
+        "मैंडरिन संतरा"
       ],
-      "a": 2,
-      "ee": "Verified concept: Mandarin orange — Citrus taxonomy: Mandarin = C. reticulata (Nagpur, Coorg, Khasi); Sweet orange = C. sinensis (Mosambi, Sathgudi, Malta); Acid lime = C. aurantifolia; Lemon = C. limon.",
-      "eh": "सत्यापित तथ्य: संतरा — संतरा (मैंडरिन) = C. reticulata, मौसंबी (स्वीट ऑरेंज) = C. sinensis, कागजी नींबू = C. aurantifolia तथा लेमन = C. limon है।"
+      "a": 3,
+      "ee": "Citrus reticulata is Mandarin orange (Nagpur, Coorg, Khasi), whereas sweet orange is C. sinensis, acid lime is C. aurantifolia, and lemon is C. limon.",
+      "eh": "Citrus reticulata मैंडरिन संतरा (नागपुर, कूर्ग, खासी) है, जबकि मीठा संतरा C. sinensis, खट्टा नींबू C. aurantifolia और लेमन C. limon है।"
     },
     {
       "s": "A",
@@ -829,23 +829,23 @@
     {
       "s": "A",
       "source_type": "Combined_N59_N60",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Young Aproaerema modicella larvae mine into leaflets forming brown blotches, while older larvae web adjacent leaflets together, turning the whole canopy br\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मूंगफली लीफ माइनर के छोटे लार्वा पत्तियों में सुरंग बनाते हैं और बड़े लार्वा पत्तियों को जाले में लपेटकर पूरी फसल को झुलसा देते हैं।\"?",
+      "qe": "How do Aproaerema modicella (groundnut leaf miner) larvae damage groundnut leaflets?",
+      "qh": "मूंगफली पत्ती सुरंगक (एप्रोएरीमा मोडिसैला) के लार्वा पर्णकों को किस प्रकार क्षति पहुँचाते हैं?",
       "oe": [
-        "Mine leaflets and web dried folds",
-        "Spiracles (Stigmata)",
-        "BCR > 1 and NPW > 0",
-        "Complete monosomic series"
+        "Cut tender seedlings at ground level at night",
+        "Mine leaflets and web dried folds together",
+        "Bore into underground pods and eat kernels",
+        "Girdle main stems causing sudden wilting"
       ],
       "oh": [
-        "पर्णकों में सुरंग व सूखे जाले बनाते हैं",
-        "श्वासरंध्र (Spiracles)",
-        "BCR > 1 और NPW > 0",
-        "पूर्ण मोनोसोमिक श्रृंखला"
+        "रात में जमीन की सतह पर कोमल पौधों को काटते हैं",
+        "पर्णकों में सुरंग बनाकर सूखे मोड़ों को जाले से जोड़ते हैं",
+        "भूमिगत फलियों में छेद कर दाने खाते हैं",
+        "मुख्य तने को घेरकर अचानक म्लानि पैदा करते हैं"
       ],
-      "a": 0,
-      "ee": "Verified concept: Mine leaflets and web dried folds — Young Aproaerema modicella larvae mine into leaflets forming brown blotches, while older larvae web adjacent leaflets together, turning the whole canopy brown and scorched.",
-      "eh": "सत्यापित तथ्य: पर्णकों में सुरंग व सूखे जाले बनाते हैं — मूंगफली लीफ माइनर के छोटे लार्वा पत्तियों में सुरंग बनाते हैं और बड़े लार्वा पत्तियों को जाले में लपेटकर पूरी फसल को झुलसा देते हैं।"
+      "a": 1,
+      "ee": "Young Aproaerema modicella larvae mine into leaflets creating brown blotches; older larvae web adjacent leaflets together, making the canopy appear scorched.",
+      "eh": "छोटे एप्रोएरीमा मोडिसैला लार्वा पर्णकों में सुरंग बनाकर भूरे धब्बे बनाते हैं; बड़े लार्वा पत्तियों को जाले से जोड़ देते हैं जिससे फसल झुलसी दिखती है।"
     },
     {
       "s": "A",
@@ -934,23 +934,23 @@
     {
       "s": "A",
       "source_type": "Combined_N59_N60",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Rectangular layout keeps wider row-to-row distance than plant-to-plant distance (e.g., 6 m × 4 m), facilitating tractor movement and intercropping in one d\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"आयताकार प्रणाली में पंक्ति-से-पंक्ति की दूरी पौधे-से-पौधे से अधिक रखी जाती है, जिससे एक दिशा में ट्रैक्टर व अंतःफसल सुगम होती है।\"?",
+      "qe": "What is the defining spacing feature of the rectangular orchard layout system (e.g., 6 m × 4 m)?",
+      "qh": "आयताकार उद्यान विन्यास प्रणाली (जैसे 6 m × 4 m) की प्रमुख दूरी विशेषता क्या होती है?",
       "oe": [
-        "Unsaturated fatty acids",
-        "t-test",
-        "Surrounding soil solution",
-        "Row spacing exceeds plant spacing"
+        "Row spacing exceeds plant spacing",
+        "Plant spacing exceeds row spacing",
+        "Equal spacing along all four sides",
+        "Diagonal filler tree in every plot"
       ],
       "oh": [
-        "असंतृप्त वसीय अम्ल",
-        "t-परीक्षण",
-        "आसपास के मृदा घोल से",
-        "पंक्ति दूरी पौधे की दूरी से अधिक"
+        "पंक्ति दूरी पौध दूरी से अधिक होती है",
+        "पौध दूरी पंक्ति दूरी से अधिक होती है",
+        "चारों भुजाओं की दूरी समान होती है",
+        "प्रत्येक खंड के केंद्र में पूरक वृक्ष होता है"
       ],
-      "a": 3,
-      "ee": "Verified concept: Row spacing exceeds plant spacing — Rectangular layout keeps wider row-to-row distance than plant-to-plant distance (e.g., 6 m × 4 m), facilitating tractor movement and intercropping in one direction.",
-      "eh": "सत्यापित तथ्य: पंक्ति दूरी पौधे की दूरी से अधिक — आयताकार प्रणाली में पंक्ति-से-पंक्ति की दूरी पौधे-से-पौधे से अधिक रखी जाती है, जिससे एक दिशा में ट्रैक्टर व अंतःफसल सुगम होती है।"
+      "a": 0,
+      "ee": "In the rectangular system, row-to-row distance is greater than plant-to-plant distance, making one-way tractor movement and intercropping easier.",
+      "eh": "आयताकार प्रणाली में पंक्ति से पंक्ति की दूरी पौधे से पौधे की दूरी से अधिक होती है, जिससे एक दिशा में ट्रैक्टर संचालन और अंतरफसल आसान होती है।"
     },
     {
       "s": "A",
@@ -1039,23 +1039,23 @@
     {
       "s": "A",
       "source_type": "Combined_N59_N60",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Ganga-1, Ganga-101, Ranjit, and Deccan (1961) were India's first four maize hybrids; Amber, Jawahar, Kisan, Vikram, Sona, Vijay (1967) were composites.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"गंगा-1, गंगा-101, रंजीत और डेक्कन (1961) भारत के प्रथम 4 मक्का संकर थे; अंबर, जवाहर, किसान, विक्रम (1967) संकुल किस्में थीं।\"?",
+      "qe": "Which set of maize varieties released in 1961 constituted India's first four double-cross maize hybrids?",
+      "qh": "1961 में जारी मक्का किस्मों का कौन-सा समूह भारत के प्रथम चार डबल-क्रॉस मक्का संकरों का था?",
       "oe": [
-        "Growth",
-        "Metacentric",
-        "Kruskal–Wallis H-test",
-        "Ganga-1, Ganga-101, Ranjit, Deccan"
+        "Amber, Jawahar, Kisan, Vikram",
+        "Ganga-1, Ganga-101, Ranjit, Deccan",
+        "Sona, Vijay, Jawahar, Kisan",
+        "Pusa Vivek, Shakti, Protina, Rattan"
       ],
       "oh": [
-        "वृद्धि (Growth)",
-        "मेटासेंट्रिक",
-        "क्रुस्कल–वैलिस H-परीक्षण",
-        "गंगा-1, गंगा-101, रंजीत, डेक्कन"
+        "अंबर, जवाहर, किसान, विक्रम",
+        "गंगा-1, गंगा-101, रंजीत, डेक्कन",
+        "सोना, विजय, जवाहर, किसान",
+        "पूसा विवेक, शक्ति, प्रोटिना, रतन"
       ],
-      "a": 3,
-      "ee": "Verified concept: Ganga-1, Ganga-101, Ranjit, Deccan — Ganga-1, Ganga-101, Ranjit, and Deccan (1961) were India's first four maize hybrids; Amber, Jawahar, Kisan, Vikram, Sona, Vijay (1967) were composites.",
-      "eh": "सत्यापित तथ्य: गंगा-1, गंगा-101, रंजीत, डेक्कन — गंगा-1, गंगा-101, रंजीत और डेक्कन (1961) भारत के प्रथम 4 मक्का संकर थे; अंबर, जवाहर, किसान, विक्रम (1967) संकुल किस्में थीं।"
+      "a": 1,
+      "ee": "Ganga-1, Ganga-101, Ranjit, and Deccan (1961) were India's first four maize hybrids; Amber, Jawahar, Kisan, Vikram, Sona, and Vijay (1967) were composites.",
+      "eh": "गंगा-1, गंगा-101, रंजीत और डेक्कन (1961) भारत के प्रथम चार मक्का संकर थे; अंबर, जवाहर, किसान, विक्रम, सोना और विजय (1967) संकुल (कंपोजिट) किस्में थीं।"
     }
   ]
 }

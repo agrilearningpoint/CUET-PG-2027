@@ -94,23 +94,23 @@
     {
       "s": "A",
       "source_type": "Combined_N49_N50",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"OPs (irreversible phosphorylation) and Carbamates (reversible carbamylation) inhibit AChE at nerve synapses, causing acetylcholine accumulation, hyperexcit\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ऑर्गेनोफॉस्फेट (अपरिवर्तनीय) व कार्बामेट (परिवर्तनीय) तंत्रिका संधि पर AChE एंजाइम को रोककर एसिटाइलकोलीन का संचय करते हैं।\"?",
+      "qe": "What is the primary biochemical mode of action of organophosphate and carbamate insecticides at insect nerve synapses?",
+      "qh": "कीट तंत्रिका सिनेप्स पर ऑर्गनोफॉस्फेट और कार्बामेट कीटनाशकों की प्राथमिक जैव-रासायनिक क्रिया विधि क्या है?",
       "oe": [
-        "Dryland farming",
-        "Sub-plot and interaction",
-        "Inhibiting acetylcholinesterase",
-        "It combined radish tops with cabbage roots"
+        "Inhibiting acetylcholinesterase enzyme",
+        "Inhibiting mitochondrial electron transport",
+        "Disrupting chitin synthesis in cuticle",
+        "Blocking voltage-gated sodium channels"
       ],
       "oh": [
-        "शुष्कभूमि खेती",
-        "उप-भूखंड और अन्योन्यक्रिया",
-        "एसिटाइलकोलीनएस्टरेज़ अवरोधन",
-        "इसमें मूली की पत्तियाँ और पत्तागोभी की जड़ थी"
+        "एसिटाइलकोलिनएस्टरेज एंजाइम का संदमन",
+        "माइटोकॉन्ड्रियल इलेक्ट्रॉन परिवहन रोकना",
+        "क्यूटिकल में काइटिन संश्लेषण बाधित करना",
+        "वोल्टेज-गेटेड सोडियम चैनल अवरुद्ध करना"
       ],
-      "a": 2,
-      "ee": "Verified concept: Inhibiting acetylcholinesterase — OPs (irreversible phosphorylation) and Carbamates (reversible carbamylation) inhibit AChE at nerve synapses, causing acetylcholine accumulation, hyperexcitation, and paralysis.",
-      "eh": "सत्यापित तथ्य: एसिटाइलकोलीनएस्टरेज़ अवरोधन — ऑर्गेनोफॉस्फेट (अपरिवर्तनीय) व कार्बामेट (परिवर्तनीय) तंत्रिका संधि पर AChE एंजाइम को रोककर एसिटाइलकोलीन का संचय करते हैं।"
+      "a": 0,
+      "ee": "Organophosphates (irreversible phosphorylation) and carbamates (reversible carbamylation) inhibit acetylcholinesterase, causing acetylcholine buildup and paralysis.",
+      "eh": "ऑर्गनोफॉस्फेट (अपरिवर्तनीय फॉस्फोराइलेशन) और कार्बामेट (परिवर्तनीय कार्बामिलेशन) एसिटाइलकोलिनएस्टरेज को रोकते हैं, जिससे एसिटाइलकोलिन संचय और पक्षाघात होता है।"
     },
     {
       "s": "A",
@@ -199,23 +199,23 @@
     {
       "s": "A",
       "source_type": "Combined_N49_N50",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Pycnometer measures Particle Density (true density of soil solids, averaging 2.65 g/cm³ for quartz-dominated mineral soils); Core sampler measures Bulk Den\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पिक्नोमीटर से कण घनत्व (~2.65 ग्रा/सेमी³) मापा जाता है, जबकि कोर सैम्पलर द्वारा स्थूल घनत्व (Bulk density) मापा जाता है।\"?",
+      "qe": "Which soil physical property is determined using a pycnometer?",
+      "qh": "पिकनोमीटर (Pycnometer) का उपयोग किस मृदा भौतिक गुण के निर्धारण के लिए किया जाता है?",
       "oe": [
-        "Early bearing and high copra yield",
-        "Particle density (~2.65 g/cm³)",
-        "Sudden heavy irrigation after dry spell",
-        "Fat body tissue"
+        "Bulk density",
+        "Particle density",
+        "Field capacity",
+        "Hydraulic conductivity"
       ],
       "oh": [
-        "अगेती फलन एवं उच्च कोपरा उपज",
-        "कण घनत्व (~2.65 ग्राम/सेमी³)",
-        "सूखे के बाद अचानक भारी सिंचाई से",
-        "वसा-पिंड (फैट बॉडी) ऊतक"
+        "स्थूल घनत्व",
+        "कण घनत्व",
+        "क्षेत्र क्षमता",
+        "जल चालकता"
       ],
       "a": 1,
-      "ee": "Verified concept: Particle density (~2.65 g/cm³) — Pycnometer measures Particle Density (true density of soil solids, averaging 2.65 g/cm³ for quartz-dominated mineral soils); Core sampler measures Bulk Density.",
-      "eh": "सत्यापित तथ्य: कण घनत्व (~2.65 ग्राम/सेमी³) — पिक्नोमीटर से कण घनत्व (~2.65 ग्रा/सेमी³) मापा जाता है, जबकि कोर सैम्पलर द्वारा स्थूल घनत्व (Bulk density) मापा जाता है।"
+      "ee": "A pycnometer measures true particle density of soil solids (averaging about 2.65 g/cm³ in quartz-rich mineral soils), whereas a core sampler measures bulk density.",
+      "eh": "पिकनोमीटर मृदा ठोसों के वास्तविक कण घनत्व (क्वार्ट्ज-प्रमुख खनिज मृदा में लगभग 2.65 g/cm³) को मापता है, जबकि कोर सैम्पलर स्थूल घनत्व मापता है।"
     },
     {
       "s": "A",
@@ -409,23 +409,23 @@
     {
       "s": "A",
       "source_type": "Combined_N49_N50",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sesame (Sesamum indicum) contains sesamol and sesamolin lignans that confer exceptional shelf stability, earning it the title 'Queen of Oilseeds'.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"तिल (Sesamum indicum) में सेसामोल व सेसामोलिन एंटीऑक्सीडेंट होते हैं, इसलिए इसे तिलहनों की रानी कहा जाता है।\"?",
+      "qe": "Which oilseed crop contains sesamol and sesamolin lignans and is widely known as the 'Queen of Oilseeds'?",
+      "qh": "किस तिलहनी फसल में सेसमोल और सेसमोलिन लिग्नान पाए जाते हैं तथा इसे 'तिलहनों की रानी' कहा जाता है?",
       "oe": [
-        "Alluvial soils",
-        "Abundant pH-dependent carboxyl and phenolic groups",
-        "Phalaris minor (Little seed canary grass)",
-        "Sesame"
+        "Groundnut",
+        "Mustard",
+        "Sesame",
+        "Sunflower"
       ],
       "oh": [
-        "जलोढ़ मृदाएँ",
-        "प्रचुर pH-निर्भर कार्बोक्सिल व फिनोलिक समूह",
-        "फैलेरिस माइनर (मंडूसी / गेहूँसा)",
-        "तिल"
+        "मूँगफली",
+        "सरसों",
+        "तिल",
+        "सूरजमुखी"
       ],
-      "a": 3,
-      "ee": "Verified concept: Sesame — Sesame (Sesamum indicum) contains sesamol and sesamolin lignans that confer exceptional shelf stability, earning it the title 'Queen of Oilseeds'.",
-      "eh": "सत्यापित तथ्य: तिल — तिल (Sesamum indicum) में सेसामोल व सेसामोलिन एंटीऑक्सीडेंट होते हैं, इसलिए इसे तिलहनों की रानी कहा जाता है।"
+      "a": 2,
+      "ee": "Sesame (Sesamum indicum) contains the antioxidant lignans sesamol and sesamolin that provide high oil shelf stability, earning it the title 'Queen of Oilseeds'.",
+      "eh": "तिल (Sesamum indicum) में सेसमोल और सेसमोलिन नामक एंटीऑक्सीडेंट लिग्नान होते हैं जो तेल को उत्कृष्ट भंडारण स्थिरता देते हैं, इसलिए इसे 'तिलहनों की रानी' कहते हैं।"
     },
     {
       "s": "A",
@@ -514,23 +514,23 @@
     {
       "s": "A",
       "source_type": "Combined_N49_N50",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"INM synergistically integrates organic manures, inorganic fertilizers, and biofertilizers to sustain soil organic carbon, physical structure, microbial div\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"INM जैविक खादों, रासायनिक उर्वरकों व जैव-उर्वरकों का संतुलित समन्वय कर मृदा स्वास्थ्य, जैविक कार्बन और दीर्घकालिक उत्पादकता बनाए रखता है।\"?",
+      "qe": "Which nutrient-management practice integrates organic manures, chemical fertilizers, and biofertilizers to sustain soil health?",
+      "qh": "मृदा स्वास्थ्य बनाए रखने हेतु जैविक खाद, रासायनिक उर्वरक और जैव-उर्वरकों का समन्वित उपयोग कौन-सी प्रणाली है?",
       "oe": [
-        "Kusum; Aghani & Jethwi",
-        "Al3+ > Ca2+ > Mg2+ > K+ > Na+",
-        "Combines organics, chemicals & biofertilizers",
-        "Royal jelly"
+        "Integrated Pest Management",
+        "Conventional Monoculture Cropping",
+        "Precision Irrigation Scheduling",
+        "Integrated Nutrient Management"
       ],
       "oh": [
-        "कुसुम; अगहनी व जेठवी",
-        "Al3+ > Ca2+ > Mg2+ > K+ > Na+",
-        "जैविक, रासायनिक व जैव-उर्वरक का समन्वय करता है",
-        "रॉयल जेली"
+        "समेकित नाशकजीव प्रबंधन",
+        "पारंपरिक एकल फसल प्रणाली",
+        "सटीक सिंचाई निर्धारण",
+        "समेकित पोषक तत्व प्रबंधन"
       ],
-      "a": 2,
-      "ee": "Verified concept: Combines organics, chemicals & biofertilizers — INM synergistically integrates organic manures, inorganic fertilizers, and biofertilizers to sustain soil organic carbon, physical structure, microbial diversity, and multi-nutrient balance.",
-      "eh": "सत्यापित तथ्य: जैविक, रासायनिक व जैव-उर्वरक का समन्वय करता है — INM जैविक खादों, रासायनिक उर्वरकों व जैव-उर्वरकों का संतुलित समन्वय कर मृदा स्वास्थ्य, जैविक कार्बन और दीर्घकालिक उत्पादकता बनाए रखता है।"
+      "a": 3,
+      "ee": "Integrated Nutrient Management (INM) combines organic manures, inorganic fertilizers, and biofertilizers to maintain soil organic carbon, structure, and balanced nutrition.",
+      "eh": "समेकित पोषक तत्व प्रबंधन (INM) मृदा कार्बनिक कार्बन, भौतिक संरचना, सूक्ष्मजीव विविधता और संतुलित पोषण के लिए जैविक खाद, रासायनिक उर्वरक और जैव-उर्वरकों को जोड़ता है।"
     },
     {
       "s": "A",
@@ -619,23 +619,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"SAR depends on Salicylic Acid (SA) accumulation and Pathogenesis-Related (PR) proteins; Induced Systemic Resistance (ISR) triggered by PGPR relies on Jasmo\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"SAR सैलिसिलिक अम्ल (SA) व PR प्रोटीन पर निर्भर है, जबकि PGPR द्वारा प्रेरित ISR जैस्मोनिक अम्ल व एथिलीन पथ से चलता है।\"?",
+      "qe": "Systemic Acquired Resistance (SAR) in plants primarily depends on the accumulation of which signaling hormone?",
+      "qh": "पौधों में सिस्टेमिक एक्वायर्ड रेजिस्टेंस (SAR) मुख्य रूप से किस संकेतन हार्मोन के संचय पर निर्भर करता है?",
       "oe": [
-        "Moderates soil temperature and cuts evaporation",
-        "Alluvial soils",
-        "Indian mustard (2:25 rows)",
-        "Salicylic acid pathway"
+        "Salicylic acid",
+        "Gibberellic acid",
+        "Abscisic acid",
+        "Cytokinin"
       ],
       "oh": [
-        "मृदा तापमान संतुलित व वाष्पीकरण कम करती है",
-        "जलोढ़ मृदाएँ",
-        "भारतीय सरसों (2:25 कतारें)",
-        "सैलिसिलिक अम्ल पथ"
+        "सैलिसिलिक अम्ल",
+        "जिबरेलिक अम्ल",
+        "एब्सिसिक अम्ल",
+        "साइटोकाइनिन"
       ],
-      "a": 3,
-      "ee": "Verified concept: Salicylic acid pathway — SAR depends on Salicylic Acid (SA) accumulation and Pathogenesis-Related (PR) proteins; Induced Systemic Resistance (ISR) triggered by PGPR relies on Jasmonic Acid / Ethylene.",
-      "eh": "सत्यापित तथ्य: सैलिसिलिक अम्ल पथ — SAR सैलिसिलिक अम्ल (SA) व PR प्रोटीन पर निर्भर है, जबकि PGPR द्वारा प्रेरित ISR जैस्मोनिक अम्ल व एथिलीन पथ से चलता है।"
+      "a": 0,
+      "ee": "SAR relies on salicylic acid (SA) accumulation and induction of pathogenesis-related (PR) proteins, whereas ISR triggered by PGPR involves jasmonic acid and ethylene.",
+      "eh": "SAR सैलिसिलिक अम्ल (SA) संचय और रोगजनकता-संबंधित (PR) प्रोटीनों पर निर्भर करता है, जबकि PGPR प्रेरित ISR जैस्मोनिक अम्ल और एथिलीन पर निर्भर करता है।"
     },
     {
       "s": "A",
@@ -724,23 +724,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"T × D and D × T hybrids combine precocity (bearing in 3.5–4 years vs 7–8 years for talls) with high nut count and superior copra/oil content.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"नारियल के टॉल × ड्वार्फ संकरों में अगेती फलन (3.5–4 वर्ष) और उच्च कोपरा व तेल उपज दोनों गुण एक साथ मिलते हैं।\"?",
+      "qe": "What is the principal agronomic advantage of T × D and D × T coconut hybrids over traditional tall varieties?",
+      "qh": "पारंपरिक लंबी किस्मों की तुलना में T × D और D × T नारियल संकरों का मुख्य शस्य-वैज्ञानिक लाभ क्या है?",
       "oe": [
-        "To destroy heat-resistant Clostridium botulinum spores",
-        "Stylet (spear)",
-        "Early bearing and high copra yield",
-        "Leaf Area Duration (LAD)"
+        "Complete immunity to root wilt disease",
+        "Early bearing with higher copra yield",
+        "Ability to grow without annual rainfall",
+        "Production of seedless tender coconuts"
       ],
       "oh": [
-        "ऊष्मा-रोधी क्लॉस्ट्रीडियम बोटुलिनम बीजाणु नष्ट करने",
-        "स्टाइलेट (भाला)",
-        "अगेती फलन एवं उच्च कोपरा उपज",
-        "पत्ती क्षेत्र अवधि (LAD)"
+        "जड़ उकठा रोग के प्रति पूर्ण प्रतिरोधकता",
+        "शीघ्र फलन एवं अधिक खोपरा उपज",
+        "वार्षिक वर्षा के बिना उगने की क्षमता",
+        "बीजरहित कच्चे नारियल का उत्पादन"
       ],
-      "a": 2,
-      "ee": "Verified concept: Early bearing and high copra yield — T × D and D × T hybrids combine precocity (bearing in 3.5–4 years vs 7–8 years for talls) with high nut count and superior copra/oil content.",
-      "eh": "सत्यापित तथ्य: अगेती फलन एवं उच्च कोपरा उपज — नारियल के टॉल × ड्वार्फ संकरों में अगेती फलन (3.5–4 वर्ष) और उच्च कोपरा व तेल उपज दोनों गुण एक साथ मिलते हैं।"
+      "a": 1,
+      "ee": "T × D and D × T coconut hybrids combine precocity (bearing in 3.5–4 years vs 7–8 years for talls) with high nut count and superior copra and oil yield.",
+      "eh": "T × D और D × T नारियल संकर शीघ्र फलन (लंबी किस्मों के 7–8 वर्ष की तुलना में 3.5–4 वर्ष) को अधिक फल संख्या और उच्च खोपरा एवं तेल उपज के साथ जोड़ते हैं।"
     },
     {
       "s": "A",
@@ -934,23 +934,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Paddy residue mulch lowers peak afternoon soil temperature by 2–4°C during terminal heat, suppresses Phalaris minor emergence, and conserves soil moisture.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"पराली पलवार दोपहर के उच्च मृदा तापमान को 2–4°C कम करती है, वाष्पीकरण घटाती है और गेहूँसा खरपतवार का अंकुरण दबाती है।\"?",
+      "qe": "How does retaining paddy residue mulch on the soil surface directly benefit succeeding wheat during terminal heat?",
+      "qh": "मृदा सतह पर धान के अवशेषों की मल्चिंग रखने से अंतिम ऊष्मा तनाव के दौरान अगली गेहूँ फसल को क्या सीधा लाभ होता है?",
       "oe": [
-        "Pointed gourd (Parwal)",
-        "Moderates soil temperature and cuts evaporation",
-        "Tensiometer (Irrometer)",
-        "Definite latent period in vector"
+        "Increases soil bulk density rapidly",
+        "Stimulates Phalaris minor emergence",
+        "Lowers soil temperature and cuts evaporation",
+        "Accelerates nitrate leaching losses"
       ],
       "oh": [
-        "परवल (Pointed gourd)",
-        "मृदा तापमान संतुलित व वाष्पीकरण कम करती है",
-        "टेन्सियोमीटर (इरोमीटर)",
-        "वाहक में निश्चित सुप्तावस्था काल"
+        "मृदा स्थूल घनत्व को तीव्रता से बढ़ाता है",
+        "Phalaris minor के अंकुरण को बढ़ाता है",
+        "मृदा ताप घटाता है और वाष्पीकरण रोकता है",
+        "नाइट्रेट निक्षालन हानि को तेज करता है"
       ],
-      "a": 1,
-      "ee": "Verified concept: Moderates soil temperature and cuts evaporation — Paddy residue mulch lowers peak afternoon soil temperature by 2–4°C during terminal heat, suppresses Phalaris minor emergence, and conserves soil moisture.",
-      "eh": "सत्यापित तथ्य: मृदा तापमान संतुलित व वाष्पीकरण कम करती है — पराली पलवार दोपहर के उच्च मृदा तापमान को 2–4°C कम करती है, वाष्पीकरण घटाती है और गेहूँसा खरपतवार का अंकुरण दबाती है।"
+      "a": 2,
+      "ee": "Paddy residue mulch lowers peak afternoon soil temperature by 2–4°C during terminal heat, suppresses Phalaris minor emergence, and conserves soil moisture.",
+      "eh": "धान के अवशेषों की मल्चिंग अंतिम ऊष्मा के दौरान दोपहर के अधिकतम मृदा तापमान को 2–4°C घटाती है, Phalaris minor का अंकुरण दबाती है और मृदा नमी संरक्षित करती है।"
     },
     {
       "s": "A",
@@ -1039,23 +1039,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Subbiah & Asija (1956) oxidizes easily mineralizable soil organic N using 0.32% KMnO4 + 2.5% NaOH, distilling NH3 into boric acid to estimate available N.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सुब्बैया व असीजा की क्षारीय KMnO4 विधि से उपलब्ध नाइट्रोजन, ओल्सन/ब्रे से P, अमोनियम एसीटेट से K तथा CaCl2 टर्बिडिमेट्री से सल्फर मापते हैं।\"?",
+      "qe": "The alkaline permanganate method of Subbiah and Asija (1956) is used to estimate which soil nutrient fraction?",
+      "qh": "सुब्बैया और असिजा (1956) की क्षारीय परमैंगनेट विधि का उपयोग मृदा के किस पोषक अंश के आकलन में किया जाता है?",
       "oe": [
-        "Heterobeltiosis",
-        "Khirni or Rayan (Manilkara hexandra)",
-        "Cuts irrigation water and methane emissions",
+        "Available phosphorus",
+        "Available potassium",
+        "Exchangeable calcium",
         "Available nitrogen"
       ],
       "oh": [
-        "हेटेरोबेल्टियोसिस",
-        "खिरनी या रायन (Manilkara hexandra)",
-        "सिंचाई जल व मीथेन उत्सर्जन दोनों घटाती है",
+        "उपलब्ध फॉस्फोरस",
+        "उपलब्ध पोटैशियम",
+        "विनिमयशील कैल्शियम",
         "उपलब्ध नाइट्रोजन"
       ],
       "a": 3,
-      "ee": "Verified concept: Available nitrogen — Subbiah & Asija (1956) oxidizes easily mineralizable soil organic N using 0.32% KMnO4 + 2.5% NaOH, distilling NH3 into boric acid to estimate available N.",
-      "eh": "सत्यापित तथ्य: उपलब्ध नाइट्रोजन — सुब्बैया व असीजा की क्षारीय KMnO4 विधि से उपलब्ध नाइट्रोजन, ओल्सन/ब्रे से P, अमोनियम एसीटेट से K तथा CaCl2 टर्बिडिमेट्री से सल्फर मापते हैं।"
+      "ee": "Subbiah & Asija (1956) oxidizes easily mineralizable organic nitrogen with 0.32% KMnO4 and 2.5% NaOH, distilling NH3 into boric acid to measure available nitrogen.",
+      "eh": "सुब्बैया एवं असिजा (1956) विधि 0.32% KMnO4 और 2.5% NaOH द्वारा खनिजकरण योग्य कार्बनिक नाइट्रोजन को ऑक्सीकृत कर NH3 आसुत करती है और उपलब्ध नाइट्रोजन मापती है।"
     },
     {
       "s": "A",
@@ -1144,23 +1144,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Myrosinase hydrolyzes sinigrin (a glucosinolate) into allyl isothiocyanate giving pungency; erucic acid is a long-chain fatty acid affecting oil quality.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"माइरोसिनेज़ एंजाइम सिनिग्रिन को एलाइल आइसोथियोसाइनेट में बदलता है जिससे सरसों तेल में तीखापन आता है; इरूसिक अम्ल एक वसा अम्ल है।\"?",
+      "qe": "Which pungent compound is formed in Brassica seeds when the enzyme myrosinase hydrolyzes the glucosinolate sinigrin?",
+      "qh": "ब्रासिका (सरसों) के बीजों में मायरोसिनेज एंजाइम द्वारा ग्लूकोसिनोलेट सिनिग्रिन के जल-अपघटन से कौन-सा तीखा यौगिक बनता है?",
       "oe": [
+        "Erucic acid",
         "Allyl isothiocyanate",
-        "To destroy heat-resistant Clostridium botulinum spores",
-        "No downward translocation to underground tubers",
-        "Transfer RNA (tRNA)"
+        "Gossypol",
+        "Ricin"
       ],
       "oh": [
-        "एलाइल आइसोथियोसाइनेट",
-        "ऊष्मा-रोधी क्लॉस्ट्रीडियम बोटुलिनम बीजाणु नष्ट करने",
-        "भूमिगत कंदों तक नीचे संचरण नहीं होता",
-        "ट्रांसफर RNA (tRNA)"
+        "इरुसिक अम्ल",
+        "एलाइल आइसोथायोसाइनेट",
+        "गॉसिपॉल",
+        "राइसिन"
       ],
-      "a": 0,
-      "ee": "Verified concept: Allyl isothiocyanate — Myrosinase hydrolyzes sinigrin (a glucosinolate) into allyl isothiocyanate giving pungency; erucic acid is a long-chain fatty acid affecting oil quality.",
-      "eh": "सत्यापित तथ्य: एलाइल आइसोथियोसाइनेट — माइरोसिनेज़ एंजाइम सिनिग्रिन को एलाइल आइसोथियोसाइनेट में बदलता है जिससे सरसों तेल में तीखापन आता है; इरूसिक अम्ल एक वसा अम्ल है।"
+      "a": 1,
+      "ee": "Myrosinase hydrolyzes sinigrin into allyl isothiocyanate, imparting characteristic pungency to mustard; erucic acid is a long-chain fatty acid affecting oil quality.",
+      "eh": "मायरोसिनेज सिनिग्रिन को एलाइल आइसोथायोसाइनेट में तोड़ता है, जो सरसों को तीखापन देता है; इरुसिक अम्ल एक लंबी-श्रृंखला वसा अम्ल है।"
     },
     {
       "s": "A",
@@ -1249,44 +1249,44 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Tensiometers work best in sandy/loamy irrigated soils from 0 to −0.85 bar (air entry breaks water column beyond 0.85 bar); Gypsum blocks work in drier rang\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"टेन्सियोमीटर 0 से −0.85 बार (सिंचित बलुई/दोमट मृदा) में सटीक कार्य करता है, जबकि जिप्सम ब्लॉक शुष्क परास (−1 से −15 बार) में।\"?",
+      "qe": "Which instrument reliably measures soil moisture tension in irrigated sandy soils between 0 and −0.85 bar?",
+      "qh": "सिंचित बलुई मृदा में 0 से −0.85 बार के बीच मृदा नमी तनाव मापने के लिए कौन-सा यंत्र सबसे उपयुक्त है?",
       "oe": [
-        "Transfer RNA (tRNA)",
-        "Tensiometer (Irrometer)",
-        "B. rapa × B. nigra",
-        "Rhizobium trifolii"
+        "Tensiometer",
+        "Gypsum block",
+        "Pressure plate",
+        "Neutron probe"
       ],
       "oh": [
-        "ट्रांसफर RNA (tRNA)",
-        "टेन्सियोमीटर (इरोमीटर)",
-        "B. रापा × B. नाइग्रा",
-        "राइजोबियम ट्राइफोली"
+        "टेन्शियोमीटर",
+        "जिप्सम ब्लॉक",
+        "प्रेशर प्लेट",
+        "न्यूट्रॉन प्रोब"
       ],
-      "a": 1,
-      "ee": "Verified concept: Tensiometer (Irrometer) — Tensiometers work best in sandy/loamy irrigated soils from 0 to −0.85 bar (air entry breaks water column beyond 0.85 bar); Gypsum blocks work in drier ranges (−1 to −15 bar); Pressure plate works in lab.",
-      "eh": "सत्यापित तथ्य: टेन्सियोमीटर (इरोमीटर) — टेन्सियोमीटर 0 से −0.85 बार (सिंचित बलुई/दोमट मृदा) में सटीक कार्य करता है, जबकि जिप्सम ब्लॉक शुष्क परास (−1 से −15 बार) में।"
+      "a": 0,
+      "ee": "Tensiometers (irrometers) work best in moist sandy or loamy soils from 0 to −0.85 bar; beyond −0.85 bar air enters the porous cup and breaks the water column.",
+      "eh": "टेन्शियोमीटर नम बलुई या दोमट मृदा में 0 से −0.85 बार तक सर्वोत्तम कार्य करते हैं; −0.85 बार से अधिक तनाव पर हवा प्रवेश कर जल स्तंभ तोड़ देती है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N39_N40",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Victorin (HV-toxin) is a classic host-specific toxin affecting only oat cultivars with the Vb/Pc-2 gene; T-toxin (Bipolaris maydis) affected T-cytoplasm ma\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"विक्टोरिन एक पोषी-विशिष्ट विष है जो केवल Vb/Pc-2 जीन वाली जई को प्रभावित करता है; टी-टॉक्सिन ने टी-साइटोप्लाज्म मक्का को प्रभावित किया था।\"?",
+      "qe": "Which classic host-specific fungal toxin specifically damages only oat cultivars carrying the Vb/Pc-2 gene?",
+      "qh": "कौन-सा विशिष्ट परपोषी-विशिष्ट कवक विष (host-specific toxin) केवल Vb/Pc-2 जीन युक्त जई की किस्मों को ही क्षति पहुँचाता है?",
       "oe": [
-        "Lab to Land Programme",
+        "T-toxin",
+        "HC-toxin",
         "Victorin",
-        "Browning disorder",
-        "Reciprocal translocation heterozygote"
+        "AAL-toxin"
       ],
       "oh": [
-        "लैब टू लैंड कार्यक्रम",
-        "विक्टोरिन",
-        "ब्राउनिंग विकार",
-        "पारस्परिक स्थानांतरण विषमयुग्मजी"
+        "टी-टॉक्सिन (T-toxin)",
+        "एचसी-टॉक्सिन (HC-toxin)",
+        "विक्टोरिन (Victorin)",
+        "एएएल-टॉक्सिन (AAL-toxin)"
       ],
-      "a": 1,
-      "ee": "Verified concept: Victorin — Victorin (HV-toxin) is a classic host-specific toxin affecting only oat cultivars with the Vb/Pc-2 gene; T-toxin (Bipolaris maydis) affected T-cytoplasm maize.",
-      "eh": "सत्यापित तथ्य: विक्टोरिन — विक्टोरिन एक पोषी-विशिष्ट विष है जो केवल Vb/Pc-2 जीन वाली जई को प्रभावित करता है; टी-टॉक्सिन ने टी-साइटोप्लाज्म मक्का को प्रभावित किया था।"
+      "a": 2,
+      "ee": "Victorin (HV-toxin) is a classic host-specific toxin affecting only oat cultivars with the Vb/Pc-2 gene, whereas T-toxin targeted T-cytoplasm maize.",
+      "eh": "विक्टोरिन (HV-टॉक्सिन) केवल Vb/Pc-2 जीन वाली जई किस्मों को प्रभावित करता है, जबकि T-टॉक्सिन टी-साइटोप्लाज्म मक्का को प्रभावित करता था।"
     },
     {
       "s": "A",
@@ -1354,23 +1354,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Exhaust fans pull hot dry outside air through wet cellulose cooling pads; evaporating water absorbs sensible heat as latent heat of vaporization, dropping \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"एग्जॉस्ट पंखे गर्म शुष्क हवा को गीले सेल्युलोज पैड से खींचते हैं, जहाँ जल वाष्पीकरण की गुप्त ऊष्मा सोखने से भीतर की हवा ठंडी हो जाती है।\"?",
+      "qe": "What thermodynamic principle lowers air temperature inside a fan-and-pad cooled greenhouse?",
+      "qh": "फैन-एंड-पैड ग्रीनहाउस में हवा का तापमान कम करने के लिए कौन सा ऊष्मागतिक सिद्धांत कार्य करता है?",
       "oe": [
-        "NAA 200 ppm in October",
-        "Evaporative cooling (latent heat absorption)",
-        "Chloroplast, Peroxisome, Mitochondrion",
-        "Antheraea assamensis"
+        "Radiative heat loss to the night sky",
+        "Convective mixing with upper cool air",
+        "Evaporative cooling via latent heat absorption",
+        "Conductive heat transfer to wet flooring"
       ],
       "oh": [
-        "अक्टूबर में NAA 200 ppm",
-        "वाष्पीकरण शीतलन (गुप्त ऊष्मा अवशोषण)",
-        "हरितलवक, परॉक्सीसोम, माइटोकॉन्ड्रिया",
-        "एन्थेरिया असामेंसिस"
+        "रात्रि आकाश में विकिरण द्वारा ऊष्मा हानि",
+        "ऊपरी ठंडी हवा के साथ संवहन मिश्रण",
+        "गुप्त ऊष्मा अवशोषण द्वारा वाष्पीकरणीय शीतलन",
+        "गीले फर्श में चालन द्वारा ऊष्मा स्थानांतरण"
       ],
-      "a": 1,
-      "ee": "Verified concept: Evaporative cooling (latent heat absorption) — Exhaust fans pull hot dry outside air through wet cellulose cooling pads; evaporating water absorbs sensible heat as latent heat of vaporization, dropping air temperature sharply.",
-      "eh": "सत्यापित तथ्य: वाष्पीकरण शीतलन (गुप्त ऊष्मा अवशोषण) — एग्जॉस्ट पंखे गर्म शुष्क हवा को गीले सेल्युलोज पैड से खींचते हैं, जहाँ जल वाष्पीकरण की गुप्त ऊष्मा सोखने से भीतर की हवा ठंडी हो जाती है।"
+      "a": 2,
+      "ee": "Exhaust fans draw hot dry air through wet cellulose pads; evaporating water absorbs sensible heat as latent heat of vaporization, sharply lowering air temperature.",
+      "eh": "एग्जॉस्ट पंखे गर्म शुष्क हवा को गीले सेलुलोज पैड से खींचते हैं; वाष्पीकरण में जल संवेदनशील ऊष्मा को गुप्त ऊष्मा के रूप में अवशोषित कर तापमान तेजी से घटाता है।"
     },
     {
       "s": "A",
@@ -1459,23 +1459,23 @@
     {
       "s": "A",
       "source_type": "Combined_N51_N52",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Endopterygote orders (Coleoptera, Lepidoptera, Diptera, Hymenoptera) undergo complete (holometabolous) metamorphosis with a quiescent pupal stage.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"कोलियोप्टेरा, लेपिडोप्टेरा, डिप्टेरा और हाइमेनोप्टेरा में प्यूपा अवस्था सहित पूर्ण (होलोमेटाबोलस) कायांतरण पाया जाता है।\"?",
+      "qe": "What type of metamorphosis, characterized by a quiescent pupal stage, occurs in Coleoptera, Lepidoptera, and Diptera?",
+      "qh": "कोलियोप्टेरा, लेपिडोप्टेरा और डिप्टेरा गणों में निष्क्रिय प्यूपा अवस्था वाला किस प्रकार का कायांतरण पाया जाता है?",
       "oe": [
-        "Half of Vmax",
-        "High CO2 in bundle sheath",
-        "Arc-sine angular transformation",
-        "Holometabolous (Complete metamorphosis)"
+        "Ametabolous",
+        "Holometabolous",
+        "Paurometabolous",
+        "Hemimetabolous"
       ],
       "oh": [
-        "Vmax का आधा",
-        "बंडल शीथ में उच्च CO2 सांद्रता",
-        "आर्क-साइन कोणीय रूपांतरण",
-        "होलोमेटाबोलस (पूर्ण कायांतरण)"
+        "एमीटैबोलस",
+        "होलोमीटैबोलस",
+        "पॉरोमीटैबोलस",
+        "हेमीमीटैबोलस"
       ],
-      "a": 3,
-      "ee": "Verified concept: Holometabolous (Complete metamorphosis) — Endopterygote orders (Coleoptera, Lepidoptera, Diptera, Hymenoptera) undergo complete (holometabolous) metamorphosis with a quiescent pupal stage.",
-      "eh": "सत्यापित तथ्य: होलोमेटाबोलस (पूर्ण कायांतरण) — कोलियोप्टेरा, लेपिडोप्टेरा, डिप्टेरा और हाइमेनोप्टेरा में प्यूपा अवस्था सहित पूर्ण (होलोमेटाबोलस) कायांतरण पाया जाता है।"
+      "a": 1,
+      "ee": "Endopterygote orders such as Coleoptera, Lepidoptera, Diptera, and Hymenoptera undergo complete (holometabolous) metamorphosis with egg, larva, pupa, and adult stages.",
+      "eh": "एंडोप्टेरिगोट गण (कोलियोप्टेरा, लेपिडोप्टेरा, डिप्टेरा, हाइमेनोप्टेरा) अंडा, लार्वा, प्यूपा और वयस्क अवस्थाओं के साथ पूर्ण (होलोमीटैबोलस) कायांतरण दर्शाते हैं।"
     },
     {
       "s": "A",
@@ -1564,23 +1564,23 @@
     {
       "s": "A",
       "source_type": "Combined_N51_N52",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"AWD (using a perforated pani-pipe to re-irrigate when water drops 15 cm below surface) saves 20–30% water and slashes anaerobic CH4 emissions by 30–50% wit\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"AWD (पानी-पाइप विधि) से 20–30% सिंचाई जल की बचत होती है और अवायवीय मीथेन (CH4) उत्सर्जन 30–50% तक घटता है।\"?",
+      "qe": "What are the two major environmental and resource benefits of Alternate Wetting and Drying (AWD) in lowland rice?",
+      "qh": "निचले धान में अल्टरनेट वेटिंग एंड ड्राइंग (AWD) प्रणाली के दो प्रमुख पर्यावरणीय एवं संसाधन लाभ क्या हैं?",
       "oe": [
-        "Chloroplast, Peroxisome, Mitochondrion",
-        "Cuts irrigation water and methane emissions",
-        "Type I error (Alpha)",
-        "NAA 200 ppm in October"
+        "Doubles seepage loss and cuts tillering",
+        "Raises water table and boosts nitrous oxide",
+        "Saves irrigation water and cuts methane",
+        "Eliminates weeds and stops nitrification"
       ],
       "oh": [
-        "हरितलवक, परॉक्सीसोम, माइटोकॉन्ड्रिया",
-        "सिंचाई जल व मीथेन उत्सर्जन दोनों घटाती है",
-        "प्रकार I त्रुटि (अल्फा)",
-        "अक्टूबर में NAA 200 ppm"
+        "रिसन हानि दोगुनी और कल्ले कम होना",
+        "जल स्तर में वृद्धि और नाइट्रस ऑक्साइड वृद्धि",
+        "सिंचाई जल की बचत और मीथेन में कमी",
+        "खरपतवार उन्मूलन और नाइट्रीकरण रुकना"
       ],
-      "a": 1,
-      "ee": "Verified concept: Cuts irrigation water and methane emissions — AWD (using a perforated pani-pipe to re-irrigate when water drops 15 cm below surface) saves 20–30% water and slashes anaerobic CH4 emissions by 30–50% without yield loss.",
-      "eh": "सत्यापित तथ्य: सिंचाई जल व मीथेन उत्सर्जन दोनों घटाती है — AWD (पानी-पाइप विधि) से 20–30% सिंचाई जल की बचत होती है और अवायवीय मीथेन (CH4) उत्सर्जन 30–50% तक घटता है।"
+      "a": 2,
+      "ee": "AWD uses a perforated field water tube to re-irrigate when water falls 15 cm below the soil surface, saving 20–30% water and reducing CH4 emissions by 30–50%.",
+      "eh": "AWD में छिद्रित पानी-पाइप द्वारा जल स्तर सतह से 15 cm नीचे जाने पर सिंचाई की जाती है, जिससे 20–30% जल बचता है और CH4 उत्सर्जन 30–50% घटता है।"
     },
     {
       "s": "A",
@@ -1627,44 +1627,44 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Synergistic cropping occurs when both component crops yield higher together than in sole stands (e.g., Sugarcane + Potato); in companion cropping, yields e\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सहक्रियात्मक फसल (गन्ना + आलू) में दोनों फसलों की उपज शुद्ध फसल से अधिक होती है, जबकि सहचर फसल में बराबर रहती है।\"?",
+      "qe": "When both component crops yield higher together than in sole stands, it is called:",
+      "qh": "जब दोनों घटक फसलें एकल खेती की तुलना में साथ उगाने पर अधिक उपज देती हैं, तो उसे क्या कहते हैं?",
       "oe": [
-        "CO-2",
-        "Epiricania melanoleuca",
+        "Companion cropping",
+        "Parallel cropping",
         "Synergistic cropping",
-        "Pusa Purple Long"
+        "Alley cropping"
       ],
       "oh": [
-        "CO-2",
-        "एपिरिकैनिया मेलैनोल्यूका",
-        "सहक्रियात्मक फसल (Synergistic)",
-        "पूसा पर्पल लॉन्ग"
+        "संगी (कंपैनियन) सस्यन",
+        "समानांतर (पैरेलल) सस्यन",
+        "सिनर्जिस्टिक (सहयोगी) सस्यन",
+        "एली (वीथिका) सस्यन"
       ],
       "a": 2,
-      "ee": "Verified concept: Synergistic cropping — Synergistic cropping occurs when both component crops yield higher together than in sole stands (e.g., Sugarcane + Potato); in companion cropping, yields equal sole stands.",
-      "eh": "सत्यापित तथ्य: सहक्रियात्मक फसल (Synergistic) — सहक्रियात्मक फसल (गन्ना + आलू) में दोनों फसलों की उपज शुद्ध फसल से अधिक होती है, जबकि सहचर फसल में बराबर रहती है।"
+      "ee": "In synergistic cropping (e.g., Sugarcane + Potato), both crops yield higher together than in pure stands. In companion cropping, combined yields equal their respective sole stands.",
+      "eh": "सिनर्जिस्टिक सस्यन (जैसे गन्ना + आलू) में दोनों फसलें अपनी एकल खेती की तुलना में अधिक उपज देती हैं। संगी सस्यन में उनकी उपज एकल खेती के बराबर रहती है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N51_N52",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Muga silkworm (Antheraea assamensis, GI-tagged to Assam) feeds on Som and Soalu and yields golden silk; A. mylitta is Tropical Tasar, Samia ricini is Eri, \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मूगा रेशमकीट (एन्थेरिया असामेंसिस, असम का GI उत्पाद) सोम व सोआलू पर पलकर सुनहरा रेशम देता है; ए. माइलिटा टसर और सैमिया रिसिनी एरी रेशमकीट है।\"?",
+      "qe": "Which silkworm species, GI-tagged to Assam, feeds on Som and Soalu leaves to produce golden silk?",
+      "qh": "असम को GI टैग प्राप्त कौन-सी रेशमकीट प्रजाति सोम और सोआलू की पत्तियों पर पलकर सुनहरा रेशम उत्पन्न करती है?",
       "oe": [
-        "Antheraea assamensis",
-        "Specialized farming",
-        "Potassium metabisulphite",
-        "Black-cloth shading for 14-hour nights"
+        "Bombyx mori",
+        "Antheraea mylitta",
+        "Samia ricini",
+        "Antheraea assamensis"
       ],
       "oh": [
-        "एन्थेरिया असामेंसिस",
-        "विशिष्ट खेती",
-        "पोटैशियम मेटाबाइसल्फाइट",
-        "14 घंटे की रात हेतु काला कपड़ा ढककर"
+        "बॉम्बिक्स मोरी",
+        "एंथेरिया माइलिट्टा",
+        "सामिया रिसिनी",
+        "एंथेरिया असामेंसिस"
       ],
-      "a": 0,
-      "ee": "Verified concept: Antheraea assamensis — Muga silkworm (Antheraea assamensis, GI-tagged to Assam) feeds on Som and Soalu and yields golden silk; A. mylitta is Tropical Tasar, Samia ricini is Eri, and Bombyx mori is Mulberry silkworm.",
-      "eh": "सत्यापित तथ्य: एन्थेरिया असामेंसिस — मूगा रेशमकीट (एन्थेरिया असामेंसिस, असम का GI उत्पाद) सोम व सोआलू पर पलकर सुनहरा रेशम देता है; ए. माइलिटा टसर और सैमिया रिसिनी एरी रेशमकीट है।"
+      "a": 3,
+      "ee": "The Muga silkworm (Antheraea assamensis) is endemic to Assam, feeds on Som and Soalu, and produces prized golden silk; A. mylitta is Tasar and Samia ricini is Eri.",
+      "eh": "मूगा रेशमकीट (Antheraea assamensis) असम की स्थानिक प्रजाति है, जो सोम और सोआलू पर पलकर सुनहरा रेशम बनाती है; A. mylitta तसर और Samia ricini एरी है।"
     },
     {
       "s": "A",
@@ -1732,23 +1732,23 @@
     {
       "s": "A",
       "source_type": "Combined_N51_N52",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Pointed gourd (Trichosanthes dioica / Parwal) and Ivy gourd (Coccinia grandis / Kundru) are perennial dioecious cucurbits propagated via vine cuttings/root\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"परवल (Trichosanthes dioica) व कुंदरू एकलिंगाश्रयी (Dioecious) बहुवर्षीय फसलें हैं जिनमें 10% नर बेलें लगाई जाती हैं।\"?",
+      "qe": "Which perennial dioecious cucurbit is commercially propagated through vine cuttings or root suckers at a 1 male : 9–10 female ratio?",
+      "qh": "कौन-सी बहुवर्षीय एकलिंगाश्रयी कुकरबिट फसल 1 नर : 9–10 मादा अनुपात में बेल कटिंग या जड़ सकर द्वारा व्यावसायिक रूप से उगाई जाती है?",
       "oe": [
-        "2.24 × 10^6 kg",
-        "Pointed gourd (Parwal)",
-        "Midgut (Mesenteron)",
-        "Type I error (Alpha)"
+        "Pointed gourd",
+        "Bitter gourd",
+        "Bottle gourd",
+        "Ridge gourd"
       ],
       "oh": [
-        "2.24 × 10^6 किग्रा",
-        "परवल (Pointed gourd)",
-        "मध्यआंत्र (मेसेंटेरॉन)",
-        "प्रकार I त्रुटि (अल्फा)"
+        "परवल",
+        "करेला",
+        "लौकी",
+        "तोरई"
       ],
-      "a": 1,
-      "ee": "Verified concept: Pointed gourd (Parwal) — Pointed gourd (Trichosanthes dioica / Parwal) and Ivy gourd (Coccinia grandis / Kundru) are perennial dioecious cucurbits propagated via vine cuttings/root suckers (1 male : 9–10 females).",
-      "eh": "सत्यापित तथ्य: परवल (Pointed gourd) — परवल (Trichosanthes dioica) व कुंदरू एकलिंगाश्रयी (Dioecious) बहुवर्षीय फसलें हैं जिनमें 10% नर बेलें लगाई जाती हैं।"
+      "a": 0,
+      "ee": "Pointed gourd (Trichosanthes dioica / Parwal) is a perennial dioecious cucurbit vegetatively propagated via vine cuttings or root suckers with 1 male per 9–10 females.",
+      "eh": "परवल (Trichosanthes dioica) एक बहुवर्षीय एकलिंगाश्रयी कुकरबिट है जिसका प्रवर्धन 1 नर : 9–10 मादा के अनुपात में बेल की कलमों या जड़ सकर से किया जाता है।"
     },
     {
       "s": "A",
@@ -1837,23 +1837,23 @@
     {
       "s": "A",
       "source_type": "Combined_N51_N52",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces malformation.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"अक्टूबर में पुष्प कलिका विभेदन पर 200 ppm NAA छिड़काव और कलिका फूटते समय एक बार पुष्प हटाना (डिब्लॉसमिंग) प्रभावी है।\"?",
+      "qe": "Which chemical schedule during flower bud differentiation best reduces mango malformation?",
+      "qh": "पुष्प कलिका विभेदन के दौरान कौन सा रसायन उपचार आम के मालफॉर्मेशन को सर्वाधिक कम करता है?",
       "oe": [
-        "Ethylene",
         "NAA 200 ppm in October",
-        "25–30:1 and pH 6.8–7.2",
-        "2.24 × 10^6 kg"
+        "GA3 50 ppm in February",
+        "Ethephon 100 ppm in June",
+        "KNO3 2% in April"
       ],
       "oh": [
-        "एथिलीन",
-        "अक्टूबर में NAA 200 ppm",
-        "25–30:1 और pH 6.8–7.2",
-        "2.24 × 10^6 किग्रा"
+        "अक्टूबर में 200 ppm NAA",
+        "फरवरी में 50 ppm GA3",
+        "जून में 100 ppm एथेफोन",
+        "अप्रैल में 2% KNO3"
       ],
-      "a": 1,
-      "ee": "Verified concept: NAA 200 ppm in October — Spraying NAA @ 200 ppm during October (flower bud differentiation) followed by single deblossoming at bud burst significantly reduces malformation.",
-      "eh": "सत्यापित तथ्य: अक्टूबर में NAA 200 ppm — अक्टूबर में पुष्प कलिका विभेदन पर 200 ppm NAA छिड़काव और कलिका फूटते समय एक बार पुष्प हटाना (डिब्लॉसमिंग) प्रभावी है।"
+      "a": 0,
+      "ee": "Spraying NAA at 200 ppm during October (flower bud differentiation stage) followed by single deblossoming at bud burst significantly suppresses mango malformation.",
+      "eh": "अक्टूबर (पुष्प कलिका विभेदन अवस्था) में 200 ppm NAA का छिड़काव और कली फूटने पर एकल डीब्लॉसमिंग करने से आम के मालफॉर्मेशन में उल्लेखनीय कमी आती है।"
     },
     {
       "s": "A",
@@ -1879,44 +1879,44 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"SRI uses young single seedlings (8–12 days old, 2-leaf stage) planted widely at 25×25 cm in moist (non-flooded) aerobic soil.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"SRI में 8–12 दिन की एकल पौध को 25×25 सेमी की दूरी पर नम (बिना जलभराव) मिट्टी में रोपा जाता है।\"?",
+      "qe": "What seedling age and spacing are recommended under the System of Rice Intensification (SRI)?",
+      "qh": "धान सघनता प्रणाली (SRI) के अंतर्गत रोपाई के लिए पौध की आयु और दूरी क्या अनुशंसित है?",
       "oe": [
-        "Haematite (Fe2O3)",
-        "Inhibited due to Pr to Pfr conversion",
-        "Bemisia tabaci",
-        "8–12 days; 25×25 cm"
+        "8–12 days old at 25 × 25 cm",
+        "25–30 days old at 20 × 10 cm",
+        "35–40 days old at 15 × 15 cm",
+        "18–21 days old at 30 × 10 cm"
       ],
       "oh": [
-        "हेमेटाइट (Fe2O3)",
-        "Pr के Pfr में बदलने से अवरुद्ध होता है",
-        "बेमिसिया टैबैसी",
-        "8–12 दिन; 25×25 सेमी"
+        "8–12 दिन पुरानी पौध, 25 × 25 सेमी दूरी",
+        "25–30 दिन पुरानी पौध, 20 × 10 सेमी दूरी",
+        "35–40 दिन पुरानी पौध, 15 × 15 सेमी दूरी",
+        "18–21 दिन पुरानी पौध, 30 × 10 सेमी दूरी"
       ],
-      "a": 3,
-      "ee": "Verified concept: 8–12 days; 25×25 cm — SRI uses young single seedlings (8–12 days old, 2-leaf stage) planted widely at 25×25 cm in moist (non-flooded) aerobic soil.",
-      "eh": "सत्यापित तथ्य: 8–12 दिन; 25×25 सेमी — SRI में 8–12 दिन की एकल पौध को 25×25 सेमी की दूरी पर नम (बिना जलभराव) मिट्टी में रोपा जाता है।"
+      "a": 0,
+      "ee": "SRI recommends transplanting single young seedlings aged 8–12 days (2-leaf stage) at a wide spacing of 25 × 25 cm in moist, non-flooded aerobic soil.",
+      "eh": "SRI में नम व अजलमग्न वायवीय मृदा में 8–12 दिन पुरानी (2-पत्ती अवस्था) एकल पौध को 25 × 25 सेमी की चौड़ी दूरी पर रोपने की संस्तुति की जाती है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N23_N24",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Snowball-group late cauliflowers have upright incurved inner leaves (self-blanching), snow-white compact curds, and require cool temperate hills for seed p\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्नोबॉल वर्ग की पछेती फूलगोभी में स्व-ब्लांचिंग पत्तियां और सघन बर्फ-सफेद कर्ड होते हैं तथा बीज उत्पादन पहाड़ों में होता है।\"?",
+      "qe": "Which curd and leaf characteristic is typical of late-season Snowball-group cauliflower cultivars?",
+      "qh": "फूलगोभी के पछेती स्नोबॉल (Snowball) समूह की किस्मों की विशिष्ट पत्ती एवं कर्ड विशेषता क्या है?",
       "oe": [
-        "Self-blanching compact snow-white curds",
-        "Gibberellins",
-        "Small-grain cereals",
-        "Cue-lure"
+        "Loose yellowish open curds",
+        "Self-blanching compact white curds",
+        "Purple anthocyanin-rich curds",
+        "Heat-tolerant tropical curds"
       ],
       "oh": [
-        "स्व-ब्लांचिंग सघन बर्फ-सफेद कर्ड",
-        "जिबरेलिन",
-        "लघु-दाना अनाज फसलें",
-        "क्यू-ल्यूर (Cue-lure)"
+        "ढीले पीले खुले कर्ड",
+        "स्व-ब्लांचिंग सघन सफ़ेद कर्ड",
+        "बैंगनी एंथोसायनिन युक्त कर्ड",
+        "ऊष्मा-सहिष्णु उष्णकटिबंधीय कर्ड"
       ],
-      "a": 0,
-      "ee": "Verified concept: Self-blanching compact snow-white curds — Snowball-group late cauliflowers have upright incurved inner leaves (self-blanching), snow-white compact curds, and require cool temperate hills for seed production (black rot tolerant).",
-      "eh": "सत्यापित तथ्य: स्व-ब्लांचिंग सघन बर्फ-सफेद कर्ड — स्नोबॉल वर्ग की पछेती फूलगोभी में स्व-ब्लांचिंग पत्तियां और सघन बर्फ-सफेद कर्ड होते हैं तथा बीज उत्पादन पहाड़ों में होता है।"
+      "a": 1,
+      "ee": "Snowball-group late cauliflowers possess upright incurved inner leaves (self-blanching), snow-white compact curds, and require cool temperate hills for seed production.",
+      "eh": "स्नोबॉल समूह की पछेती फूलगोभी में अंदर की ओर मुड़ी पत्तियाँ (स्व-ब्लांचिंग) और बर्फ जैसे सफ़ेद सघन कर्ड होते हैं, जिनका बीज उत्पादन ठंडी पहाड़ियों में होता है।"
     },
     {
       "s": "A",
@@ -1942,44 +1942,44 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"tRNA (cloverleaf secondary structure, L-shaped tertiary structure) is charged by aminoacyl-tRNA synthetase at its 3'-CCA tail and pairs with mRNA codons in\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"tRNA (क्लोवरलीफ संरचना) 3'-CCA सिरे पर अमीनो अम्ल लाकर एंटीकोडॉन लूप द्वारा mRNA कोडॉन से युग्मन करता है।\"?",
+      "qe": "Which RNA molecule adopts a cloverleaf secondary structure and carries amino acids attached to its 3′-CCA tail during translation?",
+      "qh": "कौन-सा RNA अणु क्लोवरलीफ द्वितीयक संरचना बनाता है और अनुवाद के समय अपनी 3′-CCA पूँछ पर अमीनो अम्ल लाता है?",
       "oe": [
-        "Iron",
-        "Transfer RNA (tRNA)",
-        "Cotton leaf curl virus",
-        "800 to 1,000 ppm"
+        "Messenger RNA",
+        "Transfer RNA",
+        "Ribosomal RNA",
+        "Small nuclear RNA"
       ],
       "oh": [
-        "लोहा (आयरन)",
-        "ट्रांसफर RNA (tRNA)",
-        "कपास पर्ण कुंचन विषाणु",
-        "800 से 1,000 ppm"
+        "संदेशवाहक RNA (mRNA)",
+        "स्थानांतरण RNA (tRNA)",
+        "राइबोसोमल RNA (rRNA)",
+        "लघु नाभिकीय RNA (snRNA)"
       ],
       "a": 1,
-      "ee": "Verified concept: Transfer RNA (tRNA) — tRNA (cloverleaf secondary structure, L-shaped tertiary structure) is charged by aminoacyl-tRNA synthetase at its 3'-CCA tail and pairs with mRNA codons inside the ribosome.",
-      "eh": "सत्यापित तथ्य: ट्रांसफर RNA (tRNA) — tRNA (क्लोवरलीफ संरचना) 3'-CCA सिरे पर अमीनो अम्ल लाकर एंटीकोडॉन लूप द्वारा mRNA कोडॉन से युग्मन करता है।"
+      "ee": "Transfer RNA (tRNA) has a cloverleaf secondary and L-shaped tertiary structure; aminoacyl-tRNA synthetase charges it at the 3′-CCA end for codon-anticodon pairing.",
+      "eh": "tRNA की द्वितीयक संरचना क्लोवरलीफ और तृतीयक संरचना L-आकार की होती है; अमीनोएसिल-tRNA सिंथेटेज इसे 3′-CCA सिरे पर अमीनो अम्ल से जोड़ता है।"
     },
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Under NPOP, annual crops require a 24-month (2-year) conversion period prior to sowing, while perennial crops require 36 months (3 years).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"NPOP के अनुसार वार्षिक फसलों हेतु 2 वर्ष (24 माह) और बहुवर्षीय फसलों हेतु 3 वर्ष (36 माह) की रूपांतरण अवधि आवश्यक है।\"?",
+      "qe": "Under India's National Programme for Organic Production (NPOP), what is the mandatory conversion period before sowing annual organic crops?",
+      "qh": "भारत के राष्ट्रीय जैविक उत्पादन कार्यक्रम (NPOP) के तहत वार्षिक जैविक फसलों की बुवाई से पहले अनिवार्य रूपांतरण अवधि कितनी है?",
       "oe": [
+        "12 months",
         "24 months",
-        "July and August",
-        "Broad Bed and Furrow (BBF)",
-        "C. arachidicola and C. personata"
+        "36 months",
+        "48 months"
       ],
       "oh": [
+        "12 माह",
         "24 माह",
-        "जुलाई और अगस्त में",
-        "चौड़ी क्यारी एवं कूंड (BBF)",
-        "C. arachidicola एवं C. personata"
+        "36 माह",
+        "48 माह"
       ],
-      "a": 0,
-      "ee": "Verified concept: 24 months — Under NPOP, annual crops require a 24-month (2-year) conversion period prior to sowing, while perennial crops require 36 months (3 years).",
-      "eh": "सत्यापित तथ्य: 24 माह — NPOP के अनुसार वार्षिक फसलों हेतु 2 वर्ष (24 माह) और बहुवर्षीय फसलों हेतु 3 वर्ष (36 माह) की रूपांतरण अवधि आवश्यक है।"
+      "a": 1,
+      "ee": "Under NPOP certification norms, annual crops require a 24-month (2-year) conversion period prior to sowing. Perennial crops require a 36-month (3-year) conversion period.",
+      "eh": "NPOP मानकों के अनुसार वार्षिक फसलों के लिए बुवाई से पहले 24 माह (2 वर्ष) की रूपांतरण अवधि आवश्यक है, जबकि बहुवर्षीय फसलों के लिए यह 36 माह (3 वर्ष) है।"
     },
     {
       "s": "A",
@@ -2047,44 +2047,44 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Photorespiration (C2 cycle) spans Chloroplast (RuBP + O2 -> phosphoglycolate -> glycolate) -> Peroxisome (glycolate -> glyoxylate -> glycine) -> Mitochondr\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"प्रकाश-श्वसन (C2 चक्र) क्रमिक रूप से हरितलवक -> परॉक्सीसोम -> माइटोकॉन्ड्रिया में संपन्न होता है, जहाँ माइटोकॉन्ड्रिया में CO2 मुक्त होती है।\"?",
+      "qe": "Which three cell organelles participate sequentially in the photorespiratory (C2) pathway in plants?",
+      "qh": "पौधों में प्रकाश-श्वसन (C2 चक्र) में कौन-से तीन कोशिकांग क्रमशः भाग लेते हैं?",
       "oe": [
+        "Chloroplast, Golgi body, Vacuole",
+        "Mitochondrion, Ribosome, Nucleus",
         "Chloroplast, Peroxisome, Mitochondrion",
-        "-66.7 to -100",
-        "25–30:1 and pH 6.8–7.2",
-        "Malic acid"
+        "Peroxisome, Lysosome, Endoplasmic reticulum"
       ],
       "oh": [
-        "हरितलवक, परॉक्सीसोम, माइटोकॉन्ड्रिया",
-        "-66.7 से -100",
-        "25–30:1 और pH 6.8–7.2",
-        "मैलिक अम्ल"
+        "हरितलवक, गॉल्जीकाय, रसधानी",
+        "माइटोकॉन्ड्रिया, राइबोसोम, नाभिक",
+        "हरितलवक, पेरॉक्सिसोम, माइटोकॉन्ड्रिया",
+        "पेरॉक्सिसोम, लाइसोसोम, अंतर्द्रव्यी जालिका"
       ],
-      "a": 0,
-      "ee": "Verified concept: Chloroplast, Peroxisome, Mitochondrion — Photorespiration (C2 cycle) spans Chloroplast (RuBP + O2 -> phosphoglycolate -> glycolate) -> Peroxisome (glycolate -> glyoxylate -> glycine) -> Mitochondrion (2 glycine -> serine + CO2 + NH3).",
-      "eh": "सत्यापित तथ्य: हरितलवक, परॉक्सीसोम, माइटोकॉन्ड्रिया — प्रकाश-श्वसन (C2 चक्र) क्रमिक रूप से हरितलवक -> परॉक्सीसोम -> माइटोकॉन्ड्रिया में संपन्न होता है, जहाँ माइटोकॉन्ड्रिया में CO2 मुक्त होती है।"
+      "a": 2,
+      "ee": "The C2 photorespiratory cycle spans the chloroplast (RuBP + O2 to glycolate), peroxisome (glycolate to glycine), and mitochondrion (2 glycine to serine + CO2 + NH3).",
+      "eh": "C2 प्रकाश-श्वसन चक्र हरितलवक (RuBP + O2 से ग्लाइकोलेट), पेरॉक्सिसोम (ग्लाइकोलेट से ग्लाइसिन) और माइटोकॉन्ड्रिया (ग्लाइसिन से सेरीन + CO2 + NH3) में पूर्ण होता है।"
     },
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Choke throat in banana occurs when chilling (<10°C) slows leaf emergence, constricting the pseudostem throat and trapping the emerging bunch.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"कम तापमान (<10°C) से केले का पुष्पगुच्छ आभासी तने के कंठ में फँस जाता है, जिसे चोक थ्रोट विकार कहते हैं।\"?",
+      "qe": "Which physiological disorder in banana occurs when chilling below 10°C constricts the pseudostem throat and traps the emerging bunch?",
+      "qh": "केले में 10°C से कम ठंड के कारण आभासी तने का कंठ सिकुड़ने और घौद फँसने से कौन-सा दैहिक विकार होता है?",
       "oe": [
-        "Choke throat",
-        "SPS Agreement",
-        "Sub-plot and interaction",
-        "Sudden heavy irrigation after dry spell"
+        "Neer vazhai",
+        "Finger tip rot",
+        "Kotta vazhai",
+        "Choke throat"
       ],
       "oh": [
-        "चोक थ्रोट",
-        "SPS समझौता",
-        "उप-भूखंड और अन्योन्यक्रिया",
-        "सूखे के बाद अचानक भारी सिंचाई से"
+        "नीर वाज़ाई",
+        "फिंगर टिप रॉट",
+        "कोट्टा वाज़ाई",
+        "चोक थ्रोट"
       ],
-      "a": 0,
-      "ee": "Verified concept: Choke throat — Choke throat in banana occurs when chilling (<10°C) slows leaf emergence, constricting the pseudostem throat and trapping the emerging bunch.",
-      "eh": "सत्यापित तथ्य: चोक थ्रोट — कम तापमान (<10°C) से केले का पुष्पगुच्छ आभासी तने के कंठ में फँस जाता है, जिसे चोक थ्रोट विकार कहते हैं।"
+      "a": 3,
+      "ee": "Choke throat in banana is caused by chilling temperatures (<10°C) that slow leaf emergence, constricting the pseudostem throat and trapping the bunch.",
+      "eh": "केले में चोक थ्रोट 10°C से कम तापमान के कारण होता है, जिससे पत्तियों का निकलना धीमा हो जाता है और आभासी तने के कंठ में घौद फँस जाता है।"
     },
     {
       "s": "A",

@@ -31,23 +31,23 @@
     {
       "s": "A",
       "source_type": "Combined_N27_N28",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"NAARM (est. 1976 under ICAR) and MANAGE (est. 1987 under Ministry of Agriculture) are both located at Rajendranagar, Hyderabad.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"NAARM (1976) और MANAGE (1987) दोनों राजेंद्रनगर, हैदराबाद में स्थित हैं।\"?",
+      "qe": "Both NAARM (est. 1976 under ICAR) and MANAGE (est. 1987 under MoA&FW) are located at Rajendranagar in which city?",
+      "qh": "NAARM (स्थापना 1976, ICAR के अंतर्गत) और MANAGE (स्थापना 1987, कृषि मंत्रालय के अंतर्गत) दोनों किस शहर के राजेंद्रनगर में स्थित हैं?",
       "oe": [
-        "Hyderabad",
-        "Mitochondrial matrix",
-        "White earhead",
-        "Sodium hexametaphosphate"
+        "Bengaluru",
+        "Pune",
+        "New Delhi",
+        "Hyderabad"
       ],
       "oh": [
-        "हैदराबाद",
-        "माइटोकॉन्ड्रियल मैट्रिक्स",
-        "सफेद बाली",
-        "सोडियम हेक्सामेटाफॉस्फेट"
+        "बेंगलुरु",
+        "पुणे",
+        "नई दिल्ली",
+        "हैदराबाद"
       ],
-      "a": 0,
-      "ee": "Verified concept: Hyderabad — NAARM (est. 1976 under ICAR) and MANAGE (est. 1987 under Ministry of Agriculture) are both located at Rajendranagar, Hyderabad.",
-      "eh": "सत्यापित तथ्य: हैदराबाद — NAARM (1976) और MANAGE (1987) दोनों राजेंद्रनगर, हैदराबाद में स्थित हैं।"
+      "a": 3,
+      "ee": "The National Academy of Agricultural Research Management (NAARM) and the National Institute of Agricultural Extension Management (MANAGE) are both located at Rajendranagar, Hyderabad.",
+      "eh": "राष्ट्रीय कृषि अनुसंधान प्रबंधन अकादमी (NAARM) और राष्ट्रीय कृषि विस्तार प्रबंधन संस्थान (MANAGE) दोनों हैदराबाद के राजेंद्रनगर में स्थित हैं।"
     },
     {
       "s": "A",
@@ -94,23 +94,23 @@
     {
       "s": "A",
       "source_type": "Combined_N13_N14",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"3 turns fix 3 CO2 into 6 G3P molecules: 1 G3P (3C) is exported as net gain, while 5 G3P (15C) regenerate 3 RuBP (15C). Exporting 1 hexose (6C) takes 6 turn\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"3 चक्करों में 3 CO2 से 6 G3P बनते हैं, जिनमें से 1 G3P शुद्ध उत्पाद के रूप में बाहर जाता है और 5 G3P पुनः 3 RuBP बनाते हैं।\"?",
+      "qe": "How many turns of the Calvin cycle are required to produce one net molecule of glyceraldehyde-3-phosphate (G3P, 3C) for export?",
+      "qh": "निर्यात के लिए ग्लिसराल्डिहाइड-3-फॉस्फेट (G3P, 3C) का एक शुद्ध अणु प्राप्त करने हेतु कैल्विन चक्र के कितने चक्कर आवश्यक होते हैं?",
       "oe": [
-        "Sulphate of Potash (K2SO4, 50% K2O)",
-        "Large population, random mating, no evolutionary forces",
-        "Tympanal organ",
-        "3 turns (3 CO2)"
+        "1 turn (1 CO₂)",
+        "2 turns (2 CO₂)",
+        "6 turns (6 CO₂)",
+        "3 turns (3 CO₂)"
       ],
       "oh": [
-        "सल्फेट ऑफ पोटाश (K2SO4, 50% K2O)",
-        "विशाल समष्टि, यादृच्छिक संगम, शून्य विकास बल",
-        "टिम्पैनल अंग",
-        "3 चक्कर (3 CO2)"
+        "1 चक्कर (1 CO₂)",
+        "2 चक्कर (2 CO₂)",
+        "6 चक्कर (6 CO₂)",
+        "3 चक्कर (3 CO₂)"
       ],
       "a": 3,
-      "ee": "Verified concept: 3 turns (3 CO2) — 3 turns fix 3 CO2 into 6 G3P molecules: 1 G3P (3C) is exported as net gain, while 5 G3P (15C) regenerate 3 RuBP (15C). Exporting 1 hexose (6C) takes 6 turns.",
-      "eh": "सत्यापित तथ्य: 3 चक्कर (3 CO2) — 3 चक्करों में 3 CO2 से 6 G3P बनते हैं, जिनमें से 1 G3P शुद्ध उत्पाद के रूप में बाहर जाता है और 5 G3P पुनः 3 RuBP बनाते हैं।"
+      "ee": "Three turns fix 3 CO₂ into 6 G3P: 1 G3P (3C) is exported as net gain and 5 G3P (15C) regenerate 3 RuBP. Producing one hexose (6C) requires 6 turns.",
+      "eh": "3 चक्कर 3 CO₂ से 6 G3P बनाते हैं: 1 G3P शुद्ध लाभ के रूप में बाहर जाता है और 5 G3P से 3 RuBP पुनः बनते हैं। 1 हेक्सोज के लिए 6 चक्कर लगते हैं।"
     },
     {
       "s": "A",
@@ -136,23 +136,23 @@
     {
       "s": "A",
       "source_type": "Combined_N27_N28",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Sipra Guha and Satish Chandra Maheshwari (1964, University of Delhi) first produced haploid embryos from anther culture of Datura innoxia.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"शिप्रा गुहा और सतीश चंद्र माहेश्वरी (1964, दिल्ली विश्वविद्यालय) ने धतूरा में परागकोष संवर्धन से प्रथम अगुणित पौधे विकसित किए थे।\"?",
+      "qe": "Who first produced haploid embryos via anther culture in Datura innoxia in 1964?",
+      "qh": "1964 में धतूरा इनॉक्सिया (Datura innoxia) के परागकोश संवर्धन से सर्वप्रथम अगुणित भ्रूण किसने बनाए थे?",
       "oe": [
-        "Ergot (Claviceps fusiformis)",
-        "Thysanoptera",
         "Guha and Maheshwari",
-        "WDG is dust-free and easier to measure"
+        "Murashige and Skoog",
+        "White and Gautheret",
+        "Steward and Haberlandt"
       ],
       "oh": [
-        "अर्गट (क्लैविसेप्स फ्यूसीफॉर्मिस)",
-        "थाइसैनोप्टेरा",
-        "गुहा एवं माहेश्वरी",
-        "WDG धूल-रहित व मापने में सुरक्षित है"
+        "गुहा और माहेश्वरी",
+        "मुराशिगे और स्कूग",
+        "व्हाइट और गौथेरेट",
+        "स्टीवर्ट और हैबरलैंड्ट"
       ],
-      "a": 2,
-      "ee": "Verified concept: Guha and Maheshwari — Sipra Guha and Satish Chandra Maheshwari (1964, University of Delhi) first produced haploid embryos from anther culture of Datura innoxia.",
-      "eh": "सत्यापित तथ्य: गुहा एवं माहेश्वरी — शिप्रा गुहा और सतीश चंद्र माहेश्वरी (1964, दिल्ली विश्वविद्यालय) ने धतूरा में परागकोष संवर्धन से प्रथम अगुणित पौधे विकसित किए थे।"
+      "a": 0,
+      "ee": "Sipra Guha and Satish Chandra Maheshwari (1964, University of Delhi) first reported the production of haploid embryos from anther culture of Datura innoxia.",
+      "eh": "शिप्रा गुहा और सतीश चंद्र माहेश्वरी (1964, दिल्ली विश्वविद्यालय) ने सर्वप्रथम धतूरा इनॉक्सिया के परागकोश संवर्धन द्वारा अगुणित भ्रूण उत्पन्न करने की खोज की थी।"
     },
     {
       "s": "A",
@@ -325,23 +325,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"National Horticulture Board (NHB, established 1984) is headquartered in Gurugram, Haryana under the Ministry of Agriculture & Farmers Welfare.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"राष्ट्रीय बागवानी बोर्ड (NHB, स्थापना 1984) का मुख्यालय गुरुग्राम (हरियाणा) में स्थित है।\"?",
+      "qe": "Where is the headquarters of the National Horticulture Board (NHB), established in 1984 under MoA&FW?",
+      "qh": "कृषि एवं किसान कल्याण मंत्रालय के अंतर्गत 1984 में स्थापित राष्ट्रीय बागवानी बोर्ड (NHB) का मुख्यालय कहाँ स्थित है?",
       "oe": [
-        "Girdling",
-        "Alpha-terthienyl",
-        "Nitrosomonas",
-        "Gurugram, Haryana"
+        "Lucknow, Uttar Pradesh",
+        "Gurugram, Haryana",
+        "Jaipur, Rajasthan",
+        "Bhopal, Madhya Pradesh"
       ],
       "oh": [
-        "गर्डलिंग",
-        "अल्फा-टर्थिएनिल",
-        "नाइट्रोसोमोनास",
-        "गुरुग्राम, हरियाणा"
+        "लखनऊ, उत्तर प्रदेश",
+        "गुरुग्राम, हरियाणा",
+        "जयपुर, राजस्थान",
+        "भोपाल, मध्य प्रदेश"
       ],
-      "a": 3,
-      "ee": "Verified concept: Gurugram, Haryana — National Horticulture Board (NHB, established 1984) is headquartered in Gurugram, Haryana under the Ministry of Agriculture & Farmers Welfare.",
-      "eh": "सत्यापित तथ्य: गुरुग्राम, हरियाणा — राष्ट्रीय बागवानी बोर्ड (NHB, स्थापना 1984) का मुख्यालय गुरुग्राम (हरियाणा) में स्थित है।"
+      "a": 1,
+      "ee": "The National Horticulture Board (NHB), set up in 1984 under the Ministry of Agriculture and Farmers Welfare, is headquartered at Gurugram, Haryana.",
+      "eh": "राष्ट्रीय बागवानी बोर्ड (NHB), जिसकी स्थापना 1984 में कृषि एवं किसान कल्याण मंत्रालय के अधीन हुई, का मुख्यालय गुरुग्राम, हरियाणा में है।"
     },
     {
       "s": "A",
@@ -430,23 +430,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Red light (660 nm) converts inactive Pr to active Pfr, stimulating GA synthesis and germination; far-red light (730 nm) converts Pfr back to Pr.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"लाल प्रकाश (660 nm) निष्क्रिय Pr को सक्रिय Pfr में बदलकर अंकुरण प्रेरित करता है, जबकि दूर-लाल प्रकाश (730 nm) इसे पुनः Pr में बदल देता है।\"?",
+      "qe": "Red light (660 nm) converting inactive Pr to active Pfr and far-red light (730 nm) reversing it illustrates which physiological process?",
+      "qh": "लाल प्रकाश (660 nm) द्वारा निष्क्रिय Pr का सक्रिय Pfr में तथा सुदूर-लाल प्रकाश (730 nm) द्वारा विपरीत रूपांतरण किस प्रक्रिया को दर्शाता है?",
       "oe": [
+        "Vernalization chilling induction",
+        "Phototropic auxin redistribution",
         "Phytochrome pigment conversion",
-        "Average Variable Cost",
-        "Single Super Phosphate (SSP)",
-        "Sclerospora graminicola"
+        "Cryptochrome blue-light quenching"
       ],
       "oh": [
+        "वसंतीकरण शीत प्रेरण",
+        "प्रकाशानुवर्तन ऑक्सिन पुनर्वितरण",
         "फाइटोक्रोम वर्णक रूपांतरण",
-        "औसत परिवर्ती लागत",
-        "सिंगल सुपर फॉस्फेट (SSP)",
-        "स्क्लेरोस्पोरा ग्रैमिनिकोला"
+        "क्रिप्टोक्रोम नीला-प्रकाश शमन"
       ],
-      "a": 0,
-      "ee": "Verified concept: Phytochrome pigment conversion — Red light (660 nm) converts inactive Pr to active Pfr, stimulating GA synthesis and germination; far-red light (730 nm) converts Pfr back to Pr.",
-      "eh": "सत्यापित तथ्य: फाइटोक्रोम वर्णक रूपांतरण — लाल प्रकाश (660 nm) निष्क्रिय Pr को सक्रिय Pfr में बदलकर अंकुरण प्रेरित करता है, जबकि दूर-लाल प्रकाश (730 nm) इसे पुनः Pr में बदल देता है।"
+      "a": 2,
+      "ee": "Phytochrome photoreversibility involves conversion of inactive Pr to active Pfr by red light (660 nm), promoting GA synthesis and seed germination, while far-red light (730 nm) converts Pfr back to Pr.",
+      "eh": "फाइटोक्रोम प्रकाश-उत्क्रमणीयता में लाल प्रकाश (660 nm) निष्क्रिय Pr को सक्रिय Pfr में बदलकर GA संश्लेषण व अंकुरण बढ़ाता है, जबकि सुदूर-लाल प्रकाश (730 nm) Pfr को पुनः Pr में बदल देता है।"
     },
     {
       "s": "A",
@@ -535,23 +535,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Greenish-brown spiny larvae of Exelastis atomosa scrape pod surfaces and bore small circular holes to devour developing seeds from outside, pupating on the\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"तूर प्लूम मॉथ के हरे-भूरे काँटेदार लार्वा फली की सतह खुरचकर छोटा छेद करते हैं और बाहर से ही बीज खा जाते हैं।\"?",
+      "qe": "What is the characteristic feeding habit of the redgram plume moth larva (Exelastis atomosa)?",
+      "qh": "अरहर के प्लूम मॉथ (एक्सिलास्टिस एटोमोसा) के लार्वा की विशिष्ट भोजन आदत क्या है?",
       "oe": [
-        "Thysanoptera",
-        "Promote lateral branching",
-        "15 to 45 days after sowing",
-        "Scraping pod wall and eating seeds"
+        "Scrapes pod surface and bores small holes to eat seeds",
+        "Girdles the main stem causing sudden plant wilting",
+        "Rolls apical leaves together with silken webbing threads",
+        "Sucks phloem sap from tender shoots causing honeydew"
       ],
       "oh": [
-        "थाइसैनोप्टेरा",
-        "पार्श्व शाखाएँ बढ़ाना",
-        "बुवाई के 15 से 45 दिन तक",
-        "फली भित्ति खुरचकर व बीज खाकर"
+        "फली की सतह खुरचकर छोटे छेद कर बीज खाता है",
+        "मुख्य तने को घेरकर काटता है जिससे पौधा मुरझा जाता है",
+        "शीर्ष पत्तियों को रेशमी जाल से लपेटकर जोड़ देता है",
+        "कोमल टहनियों से रस चूसकर मधुस्राव उत्पन्न करता है"
       ],
-      "a": 3,
-      "ee": "Verified concept: Scraping pod wall and eating seeds — Greenish-brown spiny larvae of Exelastis atomosa scrape pod surfaces and bore small circular holes to devour developing seeds from outside, pupating on the pod surface.",
-      "eh": "सत्यापित तथ्य: फली भित्ति खुरचकर व बीज खाकर — तूर प्लूम मॉथ के हरे-भूरे काँटेदार लार्वा फली की सतह खुरचकर छोटा छेद करते हैं और बाहर से ही बीज खा जाते हैं।"
+      "a": 0,
+      "ee": "Greenish-brown spiny larvae of Exelastis atomosa scrape pod surfaces and bore small circular holes to devour developing seeds from outside, pupating on the pod surface.",
+      "eh": "एक्सिलास्टिस एटोमोसा के हरे-भूरे काँटेदार लार्वा फली की सतह खुरचते हैं और छोटे गोल छेद बनाकर बाहर से ही विकासशील बीजों को खाते हैं तथा फली की सतह पर प्यूपा बनाते हैं।"
     },
     {
       "s": "A",
@@ -640,44 +640,44 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Tagetes (marigold) roots release alpha-terthienyl, a potent nematicidal thiophene compound that kills invading Meloidogyne and Pratylenchus juveniles.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"गेंदे की जड़ें अल्फा-टर्थिएनिल नामक सूत्रकृमिनाशी यौगिक स्रावित करती हैं जो मेलॉइडोगाइन किशोरों को नष्ट कर देता है।\"?",
+      "qe": "Which nematicidal thiophene compound released by marigold (Tagetes) roots suppresses Meloidogyne and Pratylenchus?",
+      "qh": "गेंदा (टैगेटिस) की जड़ों द्वारा स्रावित कौन-सा सूत्रकृमिनाशक थायोफीन यौगिक मेलोडोगाइनी और प्रैटिलेंकस को नियंत्रित करता है?",
       "oe": [
-        "Guava and apple clonal stocks",
-        "Average Variable Cost",
-        "Alpha-terthienyl",
-        "Cellulose and glucans"
+        "Azadirachtin",
+        "Juglone",
+        "Sorgoleone",
+        "Alpha-terthienyl"
       ],
       "oh": [
-        "अमरूद एवं सेब क्लोनल मूलवृंत",
-        "औसत परिवर्ती लागत",
-        "अल्फा-टर्थिएनिल",
-        "सेल्युलोज़ और ग्लूकैन"
+        "एज़ाडिरेक्टिन",
+        "जगलोन",
+        "सोर्गोलियोन",
+        "अल्फा-टर्थिएनिल"
       ],
-      "a": 2,
-      "ee": "Verified concept: Alpha-terthienyl — Tagetes (marigold) roots release alpha-terthienyl, a potent nematicidal thiophene compound that kills invading Meloidogyne and Pratylenchus juveniles.",
-      "eh": "सत्यापित तथ्य: अल्फा-टर्थिएनिल — गेंदे की जड़ें अल्फा-टर्थिएनिल नामक सूत्रकृमिनाशी यौगिक स्रावित करती हैं जो मेलॉइडोगाइन किशोरों को नष्ट कर देता है।"
+      "a": 3,
+      "ee": "Tagetes (marigold) roots exude alpha-terthienyl, a potent nematicidal thiophene compound. It kills invading juveniles of root-knot (Meloidogyne) and lesion (Pratylenchus) nematodes.",
+      "eh": "गेंदा (टैगेटिस) की जड़ें अल्फा-टर्थिएनिल नामक शक्तिशाली सूत्रकृमिनाशक थायोफीन यौगिक छोड़ती हैं। यह जड़-गांठ (मेलोडोगाइनी) और लीजन (प्रैटिलेंकस) सूत्रकृमियों के लार्वा को नष्ट करता है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N31_N32",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Genotype frequencies: AA = p² = (0.6)² = 0.36 -> 360; Aa = 2pq = 0.48 -> 480; aa = q² = 0.16 -> 160.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"AA = p² = (0.6)² = 0.36 अर्थात 1000 × 0.36 = 360 जीव; Aa = 480 तथा aa = 160 जीव।\"?",
+      "qe": "In a Hardy-Weinberg population of 1,000 individuals with allele frequency p = 0.6 for A, how many individuals are expected to be AA?",
+      "qh": "हार्डी-वाइनबर्ग संतुलन वाली 1,000 जीवों की आबादी में यदि एलील A की आवृत्ति p = 0.6 है, तो AA जीनोटाइप वाले कितने जीव अपेक्षित हैं?",
       "oe": [
-        "Sharbati Sonora",
-        "Rice–Wheat",
-        "360 individuals",
-        "Right mandible"
+        "160 individuals",
+        "240 individuals",
+        "480 individuals",
+        "360 individuals"
       ],
       "oh": [
-        "शरबती सोनोरा",
-        "धान–गेहूँ",
-        "360 जीव",
-        "दायाँ मैंडिबल"
+        "160 जीव",
+        "240 जीव",
+        "480 जीव",
+        "360 जीव"
       ],
-      "a": 2,
-      "ee": "Verified concept: 360 individuals — Genotype frequencies: AA = p² = (0.6)² = 0.36 -> 360; Aa = 2pq = 0.48 -> 480; aa = q² = 0.16 -> 160.",
-      "eh": "सत्यापित तथ्य: 360 जीव — AA = p² = (0.6)² = 0.36 अर्थात 1000 × 0.36 = 360 जीव; Aa = 480 तथा aa = 160 जीव।"
+      "a": 3,
+      "ee": "Under Hardy-Weinberg equilibrium, frequency of AA is p^2 = (0.6)^2 = 0.36, so 0.36 x 1,000 = 360 individuals (with Aa = 480 and aa = 160).",
+      "eh": "हार्डी-वाइनबर्ग संतुलन के अनुसार AA की आवृत्ति p^2 = (0.6)^2 = 0.36 होती है, अतः 0.36 x 1,000 = 360 जीव अपेक्षित हैं (Aa = 480 और aa = 160)।"
     },
     {
       "s": "A",
@@ -745,23 +745,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Meloidogyne induces 5–7 multinucleate Giant Cells via repeated nuclear division without cytokinesis (and hyperplasia causing root galls), whereas cyst nema\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"मेलोइडोगाइन बिना कोशिका विभाजन के केंद्रक विभाजन से 'विशाल कोशिकाएँ' बनाता है, जबकि सिस्ट सूत्रकृमि सिंसिटिया बनाते हैं।\"?",
+      "qe": "Root-knot nematode (Meloidogyne spp.) induces which specialized feeding structure inside host roots?",
+      "qh": "जड़-गाँठ सूत्रकृमि (मेलोइडोगाइन जाति) परपोषी की जड़ों के भीतर कौन सी विशिष्ट पोषण संरचना बनाता है?",
       "oe": [
-        "6 ATP",
-        "Ear-to-row method",
-        "Leucaena leucocephala (Subabul)",
-        "Giant cells"
+        "Multinucleate syncytia",
+        "Multinucleate giant cells",
+        "Uninucleate nurse cells",
+        "Necrotic tyloses"
       ],
       "oh": [
-        "6 ATP",
-        "ईयर-टू-रो विधि",
-        "ल्यूसीना ल्यूकोसेफाला (सुबबूल)",
-        "विशाल कोशिकाएँ (Giant cells)"
+        "बहुकेंद्रकीय सिंसिटिया",
+        "बहुकेंद्रकीय विशाल कोशिकाएँ (जायंट सेल्स)",
+        "एककेंद्रकीय नर्स कोशिकाएँ",
+        "मृतकूटकीय टाइलोसिस"
       ],
-      "a": 3,
-      "ee": "Verified concept: Giant cells — Meloidogyne induces 5–7 multinucleate Giant Cells via repeated nuclear division without cytokinesis (and hyperplasia causing root galls), whereas cyst nematodes form syncytia.",
-      "eh": "सत्यापित तथ्य: विशाल कोशिकाएँ (Giant cells) — मेलोइडोगाइन बिना कोशिका विभाजन के केंद्रक विभाजन से 'विशाल कोशिकाएँ' बनाता है, जबकि सिस्ट सूत्रकृमि सिंसिटिया बनाते हैं।"
+      "a": 1,
+      "ee": "Meloidogyne induces 5–7 multinucleate giant cells via repeated nuclear division without cytokinesis (causing root galls), whereas cyst nematodes form syncytia.",
+      "eh": "मेलोइडोगाइन बिना कोशिका विभाजन के बार-बार केंद्रक विभाजन द्वारा 5–7 बहुकेंद्रकीय विशाल कोशिकाएँ (जायंट सेल्स) बनाता है, जबकि सिस्ट सूत्रकृमि सिंसिटिया बनाते हैं।"
     },
     {
       "s": "A",
@@ -850,23 +850,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Rice blast (Magnaporthe oryzae / Pyricularia oryzae) produces characteristic spindle/eye-shaped leaf spots and destructive neck blast that causes chaffy pa\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"धान का झोंका (ब्लास्ट) पत्ती पर आँख/नाव जैसे धब्बे और बाली के आधार पर गर्दन सड़न पैदा करता है जिससे दाने खोखले रह जाते हैं।\"?",
+      "qe": "Spindle/eye-shaped leaf lesions and destructive neck rot leading to chaffy panicles in rice are diagnostic of which disease?",
+      "qh": "धान की पत्तियों पर धुरी/आँख के आकार के धब्बे और विनाशकारी ग्रीवा सड़न जिससे बालियाँ खाली रह जाती हैं, किस रोग के प्रमुख लक्षण हैं?",
       "oe": [
+        "Sheath blight (Rhizoctonia solani)",
+        "Bacterial leaf blight (Xanthomonas oryzae)",
         "Rice blast (Magnaporthe oryzae)",
-        "10 cM",
-        "Average Variable Cost",
-        "Soil available nutrient via isotopic dilution"
+        "Brown spot (Bipolaris oryzae)"
       ],
       "oh": [
-        "धान का झोंका (Magnaporthe oryzae)",
-        "10 cM",
-        "औसत परिवर्ती लागत",
-        "समस्थानिक तनुकरण से मृदा उपलब्ध पोषक"
+        "शीथ ब्लाइट (राइज़ोक्टोनिया सोलेनाई)",
+        "जीवाणु पत्ती झुलसा (ज़ैंथोमोनास ओराइज़ी)",
+        "धान का ब्लास्ट (मैग्नापोर्थे ओराइज़ी)",
+        "भूरा धब्बा रोग (बाइपोलारिस ओराइज़ी)"
       ],
-      "a": 0,
-      "ee": "Verified concept: Rice blast (Magnaporthe oryzae) — Rice blast (Magnaporthe oryzae / Pyricularia oryzae) produces characteristic spindle/eye-shaped leaf spots and destructive neck blast that causes chaffy panicles.",
-      "eh": "सत्यापित तथ्य: धान का झोंका (Magnaporthe oryzae) — धान का झोंका (ब्लास्ट) पत्ती पर आँख/नाव जैसे धब्बे और बाली के आधार पर गर्दन सड़न पैदा करता है जिससे दाने खोखले रह जाते हैं।"
+      "a": 2,
+      "ee": "Rice blast caused by Magnaporthe oryzae (Pyricularia oryzae) produces characteristic spindle- or eye-shaped leaf spots and neck blast that causes chaffy panicles.",
+      "eh": "धान का ब्लास्ट रोग, जो मैग्नापोर्थे ओराइज़ी (पाइरिकुलेरिया ओराइज़ी) से होता है, पत्तियों पर विशिष्ट धुरी/आँख के आकार के धब्बे तथा नेक ब्लास्ट बनाता है जिससे बालियाँ खोखली रह जाती हैं।"
     },
     {
       "s": "A",
@@ -955,23 +955,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Downy mildew / Green ear of bajra is caused by Sclerospora graminicola; Claviceps fusiformis causes ergot; Tolyposporium causes smut.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"बाजरे का हरित बाली (मृदुरोमिल आसिता) रोग स्क्लेरोस्पोरा ग्रैमिनिकोला कवक से होता है।\"?",
+      "qe": "Downy mildew or green ear disease of pearl millet (bajra) is caused by which pathogen?",
+      "qh": "बाजरा का मृदुरोमिल आसिता या हरित बाली (ग्रीन ईयर) रोग किस रोगजनक द्वारा होता है?",
       "oe": [
-        "15 to 45 days after sowing",
-        "Mycoparasitism and antibiosis",
-        "Soil available nutrient via isotopic dilution",
-        "Sclerospora graminicola"
+        "Sclerospora graminicola",
+        "Claviceps fusiformis",
+        "Tolyposporium penicillariae",
+        "Puccinia penniseti"
       ],
       "oh": [
-        "बुवाई के 15 से 45 दिन तक",
-        "कवक-परजीविता और प्रतिजैविकता",
-        "समस्थानिक तनुकरण से मृदा उपलब्ध पोषक",
-        "स्क्लेरोस्पोरा ग्रैमिनिकोला"
+        "स्क्लेरोस्पोरा ग्रेमिनीकोला",
+        "क्लैविसेप्स फ्यूजीफॉर्मिस",
+        "टोलीपोस्पोरियम पेनिसिलेरी",
+        "पक्सिनिया पेनिसिटी"
       ],
-      "a": 3,
-      "ee": "Verified concept: Sclerospora graminicola — Downy mildew / Green ear of bajra is caused by Sclerospora graminicola; Claviceps fusiformis causes ergot; Tolyposporium causes smut.",
-      "eh": "सत्यापित तथ्य: स्क्लेरोस्पोरा ग्रैमिनिकोला — बाजरे का हरित बाली (मृदुरोमिल आसिता) रोग स्क्लेरोस्पोरा ग्रैमिनिकोला कवक से होता है।"
+      "a": 0,
+      "ee": "Downy mildew (green ear) of bajra is caused by Sclerospora graminicola, whereas Claviceps fusiformis causes ergot and Tolyposporium causes smut.",
+      "eh": "बाजरे का मृदुरोमिल आसिता (हरित बाली) रोग स्क्लेरोस्पोरा ग्रेमिनीकोला से होता है, जबकि क्लैविसेप्स फ्यूजीफॉर्मिस से अर्गट और टोलीपोस्पोरियम से स्मट रोग होता है।"
     },
     {
       "s": "A",
@@ -1081,23 +1081,23 @@
     {
       "s": "A",
       "source_type": "Combined_N07_N08",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Vitamin coenzymes: B1 (Thiamine) -> TPP; B2 (Riboflavin) -> FAD/FMN; B3 (Niacin) -> NAD+/NADP+; B5 (Pantothenic acid) -> Coenzyme A.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"नियासिन (B3) से NAD+/NADP+, राइबोफ्लेविन (B2) से FAD/FMN, थायमीन (B1) से TPP और B5 से कोएंजाइम-A बनता है।\"?",
+      "qe": "Which B-complex vitamin acts as the biochemical precursor for the coenzymes NAD⁺ and NADP⁺?",
+      "qh": "कौन-सा बी-कॉम्प्लेक्स विटामिन कोएंजाइम NAD⁺ और NADP⁺ के जैव-रासायनिक पूर्वगामी के रूप में कार्य करता है?",
       "oe": [
-        "Leaf greenness and chlorophyll density",
-        "Completely Randomized Design",
-        "Beyond 100 meters with sun direction",
+        "Thiamine (Vitamin B1)",
+        "Riboflavin (Vitamin B2)",
+        "Pantothenic acid (Vitamin B5)",
         "Niacin (Vitamin B3)"
       ],
       "oh": [
-        "पत्ती की हरियाली और क्लोरोफिल घनत्व",
-        "पूर्णतः यादृच्छिक अभिकल्प (CRD)",
-        "100 मीटर से दूर सूर्य की दिशा सहित",
+        "थायमिन (विटामिन B1)",
+        "राइबोफ्लेविन (विटामिन B2)",
+        "पैंटोथेनिक अम्ल (विटामिन B5)",
         "नियासिन (विटामिन B3)"
       ],
       "a": 3,
-      "ee": "Verified concept: Niacin (Vitamin B3) — Vitamin coenzymes: B1 (Thiamine) -> TPP; B2 (Riboflavin) -> FAD/FMN; B3 (Niacin) -> NAD+/NADP+; B5 (Pantothenic acid) -> Coenzyme A.",
-      "eh": "सत्यापित तथ्य: नियासिन (विटामिन B3) — नियासिन (B3) से NAD+/NADP+, राइबोफ्लेविन (B2) से FAD/FMN, थायमीन (B1) से TPP और B5 से कोएंजाइम-A बनता है।"
+      "ee": "Niacin (Vitamin B3) forms the nicotinamide coenzymes NAD⁺ and NADP⁺. Thiamine gives TPP, riboflavin gives FAD/FMN, and pantothenic acid gives Coenzyme A.",
+      "eh": "नियासिन (विटामिन B3) NAD⁺ और NADP⁺ बनाता है, जबकि B1 से TPP, B2 से FAD/FMN तथा B5 से कोएंजाइम A बनता है।"
     },
     {
       "s": "A",
@@ -1144,23 +1144,23 @@
     {
       "s": "A",
       "source_type": "Combined_N29_N30",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Theoretical Field Capacity (TFC) = (Width in m × Speed in km/hr) / 10 = (2.0 × 5.0) / 10 = 1.00 ha/hr.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सैद्धांतिक क्षेत्र क्षमता = (चौड़ाई मी × गति किमी/घंटा) / 10 = (2.0 × 5.0) / 10 = 1.00 हेक्टेयर/घंटा।\"?",
+      "qe": "What is the theoretical field capacity (TFC) of a 2.0 m wide implement operated at a forward speed of 5.0 km/hr?",
+      "qh": "5.0 किमी/घंटा की गति से चलने वाले 2.0 मीटर चौड़े कृषि यंत्र की सैद्धांतिक क्षेत्र क्षमता (TFC) क्या होगी?",
       "oe": [
-        "To allow lead time for control",
-        "Early blight (Alternaria solani)",
-        "1.00 ha/hr",
-        "Phosphorus"
+        "0.50 ha/hr",
+        "0.75 ha/hr",
+        "1.25 ha/hr",
+        "1.00 ha/hr"
       ],
       "oh": [
-        "नियंत्रण क्रिया हेतु समय मिलने के लिए",
-        "अगेती झुलसा (Alternaria solani)",
-        "1.00 हे./घंटा",
-        "फॉस्फोरस"
+        "0.50 हेक्टेयर/घंटा",
+        "0.75 हेक्टेयर/घंटा",
+        "1.25 हेक्टेयर/घंटा",
+        "1.00 हेक्टेयर/घंटा"
       ],
-      "a": 2,
-      "ee": "Verified concept: 1.00 ha/hr — Theoretical Field Capacity (TFC) = (Width in m × Speed in km/hr) / 10 = (2.0 × 5.0) / 10 = 1.00 ha/hr.",
-      "eh": "सत्यापित तथ्य: 1.00 हे./घंटा — सैद्धांतिक क्षेत्र क्षमता = (चौड़ाई मी × गति किमी/घंटा) / 10 = (2.0 × 5.0) / 10 = 1.00 हेक्टेयर/घंटा।"
+      "a": 3,
+      "ee": "Theoretical Field Capacity (TFC) = (Width in m × Speed in km/hr) / 10 = (2.0 × 5.0) / 10 = 1.00 ha/hr.",
+      "eh": "सैद्धांतिक क्षेत्र क्षमता (TFC) = (चौड़ाई मीटर में × गति किमी/घंटा में) / 10 = (2.0 × 5.0) / 10 = 1.00 हेक्टेयर/घंटा होती है।"
     },
     {
       "s": "A",
@@ -1354,44 +1354,44 @@
     {
       "s": "A",
       "source_type": "Combined_N29_N30",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Gene-to-centromere distance = (% SDS asci) / 2 = 20 / 2 = 10 cM (because only half the chromatids in an SDS ascus are recombinant).\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सेंट्रोमियर से दूरी = (% SDS एस्काई) / 2 = 20 / 2 = 10 cM होती है।\"?",
+      "qe": "In Neurospora tetrad analysis, if 20% of asci show second-division segregation (SDS), what is the gene-to-centromere distance?",
+      "qh": "न्यूरोस्पोरा टेट्राड विश्लेषण में यदि 20% एस्कस द्वितीय-विभाजन पृथक्करण (SDS) दर्शाते हैं, तो जीन से सेंट्रोमियर की दूरी कितनी होगी?",
       "oe": [
-        "Alfalfa and carrot",
-        "Early blight (Alternaria solani)",
-        "Root nodules start fixing N only after 15-20 days",
-        "10 cM"
+        "5 cM",
+        "10 cM",
+        "20 cM",
+        "40 cM"
       ],
       "oh": [
-        "रिजका और गाजर",
-        "अगेती झुलसा (Alternaria solani)",
-        "जड़ गाँठें 15-20 दिन बाद ही N स्थिरीकरण करती हैं",
-        "10 cM"
+        "5 cM",
+        "10 cM",
+        "20 cM",
+        "40 cM"
       ],
-      "a": 3,
-      "ee": "Verified concept: 10 cM — Gene-to-centromere distance = (% SDS asci) / 2 = 20 / 2 = 10 cM (because only half the chromatids in an SDS ascus are recombinant).",
-      "eh": "सत्यापित तथ्य: 10 cM — सेंट्रोमियर से दूरी = (% SDS एस्काई) / 2 = 20 / 2 = 10 cM होती है।"
+      "a": 1,
+      "ee": "Gene-to-centromere distance = (% SDS asci) / 2 = 20 / 2 = 10 cM, because only half of the chromatids in an SDS ascus are recombinant.",
+      "eh": "जीन से सेंट्रोमियर की दूरी = (% SDS एस्कस) / 2 = 20 / 2 = 10 cM होती है, क्योंकि SDS एस्कस में केवल आधे क्रोमैटिड पुनर्योजित होते हैं।"
     },
     {
       "s": "A",
       "source_type": "Combined_N07_N08",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Trap crops attract insect pests away from the main cash crop; guard crops (e.g., safflower around chickpea) protect mechanically against stray cattle/wind.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"जाल फसलें (Trap Crops) कीटों को मुख्य फसल से दूर आकर्षित करती हैं, जबकि रक्षक फसलें पशुओं या हवा से सुरक्षा देती हैं।\"?",
+      "qe": "Which cropping strategy involves growing a preferred host crop around the main crop to lure insect pests away from it?",
+      "qh": "मुख्य फसल से कीटों को दूर आकर्षित करने के लिए उसके चारों ओर पसंदीदा परपोषी फसल उगाने की विधि को क्या कहते हैं?",
       "oe": [
-        "Lower (abaxial) leaf surface",
         "Trap cropping",
-        "Completely Randomized Design",
-        "Loose smut of wheat"
+        "Guard cropping",
+        "Relay cropping",
+        "Ratoon cropping"
       ],
       "oh": [
-        "पत्ती की निचली सतह पर",
-        "जाल फसल (Trap)",
-        "पूर्णतः यादृच्छिक अभिकल्प (CRD)",
-        "गेहूँ का अनावृत कंडुआ"
+        "ट्रैप क्रॉपिंग (फंदा फसल)",
+        "गार्ड क्रॉपिंग (रक्षक फसल)",
+        "रिले क्रॉपिंग",
+        "रैटून क्रॉपिंग (पेड़ी फसल)"
       ],
-      "a": 1,
-      "ee": "Verified concept: Trap cropping — Trap crops attract insect pests away from the main cash crop; guard crops (e.g., safflower around chickpea) protect mechanically against stray cattle/wind.",
-      "eh": "सत्यापित तथ्य: जाल फसल (Trap) — जाल फसलें (Trap Crops) कीटों को मुख्य फसल से दूर आकर्षित करती हैं, जबकि रक्षक फसलें पशुओं या हवा से सुरक्षा देती हैं।"
+      "a": 0,
+      "ee": "Trap crops lure insect pests away from the main cash crop for targeted control. Guard crops (e.g., safflower around chickpea) provide mechanical protection against stray cattle or wind.",
+      "eh": "ट्रैप फसलें कीटों को मुख्य नकदी फसल से दूर आकर्षित करती हैं, जबकि गार्ड फसलें (जैसे चने के चारों ओर कुसुम) आवारा पशुओं या हवा से यांत्रिक सुरक्षा देती हैं।"
     },
     {
       "s": "A",
@@ -1438,23 +1438,23 @@
     {
       "s": "A",
       "source_type": "Combined_N37_N38",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Stokes' Law: v = [2 g (ρp − ρw) r²] / (9 η). Settling velocity (v) is proportional to r² (square of particle radius) and inversely proportional to viscosit\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"स्टोक्स नियम के अनुसार कण का अवसादन वेग उसकी त्रिज्या के वर्ग (r²) के सीधे समानुपाती होता है।\"?",
+      "qe": "According to Stokes' Law, the settling velocity (v) of a soil particle in water is directly proportional to which factor?",
+      "qh": "स्टोक्स के नियम के अनुसार जल में मृदा कण का अवसादन वेग (v) किस कारक के सीधे समानुपाती होता है?",
       "oe": [
-        "2 revolutions and 4 strokes",
-        "Daniel Benor",
-        "Stage II (EP between 0 and 1)",
-        "Square of particle radius"
+        "Inverse of particle radius",
+        "Square of particle radius",
+        "Square of fluid viscosity",
+        "Cube of water temperature"
       ],
       "oh": [
-        "2 चक्कर और 4 स्ट्रोक",
-        "डेनियल बेनोर",
-        "चरण II (EP मान 0 से 1 के बीच)",
-        "कण त्रिज्या के वर्ग"
+        "कण त्रिज्या का व्युत्क्रम",
+        "कण त्रिज्या का वर्ग (r²)",
+        "द्रव श्यानता का वर्ग (η²)",
+        "जल तापमान का घन"
       ],
-      "a": 3,
-      "ee": "Verified concept: Square of particle radius — Stokes' Law: v = [2 g (ρp − ρw) r²] / (9 η). Settling velocity (v) is proportional to r² (square of particle radius) and inversely proportional to viscosity (η).",
-      "eh": "सत्यापित तथ्य: कण त्रिज्या के वर्ग — स्टोक्स नियम के अनुसार कण का अवसादन वेग उसकी त्रिज्या के वर्ग (r²) के सीधे समानुपाती होता है।"
+      "a": 1,
+      "ee": "Stokes' Law states v = [2g(ρp − ρw)r²] / (9η), so settling velocity is directly proportional to the square of particle radius (r²) and inversely proportional to viscosity (η).",
+      "eh": "स्टोक्स के नियम v = [2g(ρp − ρw)r²] / (9η) के अनुसार अवसादन वेग कण की त्रिज्या के वर्ग (r²) के समानुपाती और श्यानता (η) के व्युत्क्रमानुपाती होता है।"
     },
     {
       "s": "A",
@@ -1543,23 +1543,23 @@
     {
       "s": "A",
       "source_type": "Combined_N29_N30",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Cropping Intensity = (Gross Cropped Area / Net Cultivated Area) x 100 = [(2 + 2 + 1) / 2] x 100 = 250%.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"फसल सघनता = (सकल बोया क्षेत्र / शुद्ध बोया क्षेत्र) × 100 = (5 / 2) × 100 = 250%।\"?",
+      "qe": "A farm with 2 ha net cultivated area grows 2 ha in Kharif, 2 ha in Rabi, and 1 ha in Zaid. What is its cropping intensity?",
+      "qh": "2 हेक्टेयर शुद्ध कृषि क्षेत्र वाले खेत में खरीफ में 2 हे., रबी में 2 हे. तथा ज़ायद में 1 हे. खेती होती है। इसकी फसल सघनता क्या होगी?",
       "oe": [
-        "Ascochyta rabiei",
-        "Coefficient of variation",
+        "150%",
+        "200%",
         "250%",
-        "13.95 kg P"
+        "300%"
       ],
       "oh": [
-        "एस्कोकाइटा रैबियाई",
-        "विचरण गुणांक (CV)",
+        "150%",
+        "200%",
         "250%",
-        "13.95 किग्रा P"
+        "300%"
       ],
       "a": 2,
-      "ee": "Verified concept: 250% — Cropping Intensity = (Gross Cropped Area / Net Cultivated Area) x 100 = [(2 + 2 + 1) / 2] x 100 = 250%.",
-      "eh": "सत्यापित तथ्य: 250% — फसल सघनता = (सकल बोया क्षेत्र / शुद्ध बोया क्षेत्र) × 100 = (5 / 2) × 100 = 250%।"
+      "ee": "Cropping Intensity = (Gross Cropped Area / Net Cultivated Area) × 100 = [(2 + 2 + 1) / 2] × 100 = 250%.",
+      "eh": "फसल सघनता = (सकल बोया गया क्षेत्र / शुद्ध कृषि क्षेत्र) × 100 = [(2 + 2 + 1) / 2] × 100 = 250% होती है।"
     },
     {
       "s": "A",
@@ -1648,23 +1648,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Before effective Rhizobium nodules develop and begin active N2 fixation (~15-21 DAS), a starter dose of 15-20 kg N/ha supports initial seedling establishme\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"बुवाई के 15-20 दिन बाद ही राइजोबियम गाँठें सक्रिय होती हैं; तब तक पौध के प्रारंभिक विकास हेतु 15-20 किग्रा N/हे. स्टार्टर खुराक दी जाती है।\"?",
+      "qe": "Why is a starter dose of 15–20 kg N/ha recommended for pulse crops at sowing?",
+      "qh": "दलहनी फसलों में बुवाई के समय 15–20 किग्रा N/हेक्टेयर की स्टार्टर खुराक क्यों अनुशंसित की जाती है?",
       "oe": [
-        "Early blight (Alternaria solani)",
-        "Cost-push inflation",
-        "360 individuals",
-        "Root nodules start fixing N only after 15-20 days"
+        "Pulses completely lack symbiotic nitrogen fixation",
+        "It suppresses all native soil Rhizobium populations",
+        "It substitutes fully for phosphorus and sulphur nutrition",
+        "Root nodules start fixing N only after 15–20 days"
       ],
       "oh": [
-        "अगेती झुलसा (Alternaria solani)",
-        "लागत-जनित मुद्रास्फीति",
-        "360 जीव",
-        "जड़ गाँठें 15-20 दिन बाद ही N स्थिरीकरण करती हैं"
+        "दलहनी फसलों में सहजीवी नाइट्रोजन स्थिरीकरण बिल्कुल नहीं होता",
+        "यह सभी देशी मृदा राइजोबियम जीवाणुओं को नष्ट कर देती है",
+        "यह फॉस्फोरस और गंधक पोषण का पूर्ण विकल्प है",
+        "जड़ ग्रंथियां 15–20 दिन बाद ही N स्थिरीकरण शुरू करती हैं"
       ],
       "a": 3,
-      "ee": "Verified concept: Root nodules start fixing N only after 15-20 days — Before effective Rhizobium nodules develop and begin active N2 fixation (~15-21 DAS), a starter dose of 15-20 kg N/ha supports initial seedling establishment without inhibiting nodulation.",
-      "eh": "सत्यापित तथ्य: जड़ गाँठें 15-20 दिन बाद ही N स्थिरीकरण करती हैं — बुवाई के 15-20 दिन बाद ही राइजोबियम गाँठें सक्रिय होती हैं; तब तक पौध के प्रारंभिक विकास हेतु 15-20 किग्रा N/हे. स्टार्टर खुराक दी जाती है।"
+      "ee": "Effective Rhizobium root nodules develop and start fixing atmospheric N2 around 15–21 days after sowing. A small starter dose (15–20 kg N/ha) supports early seedling growth without inhibiting nodulation.",
+      "eh": "प्रभावी राइजोबियम जड़ ग्रंथियां बुवाई के लगभग 15–21 दिन बाद ही वायुमंडलीय N2 स्थिरीकरण शुरू करती हैं। इसलिए 15–20 किग्रा N/हेक्टेयर की स्टार्टर खुराक प्रारंभिक विकास में सहायता करती है।"
     },
     {
       "s": "A",
@@ -1711,23 +1711,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Trichogramma spp. (Hymenoptera: Trichogrammatidae) are tiny wasp egg parasitoids mass-reared on Corcyra cephalonica eggs and distributed as Tricho-cards.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ट्राइकोग्रामा सूक्ष्म अंड परजीवी ततैया हैं जिन्हें कॉर्सायरा अंडों पर पालकर ट्राइको-कार्ड के रूप में खेत में छोड़ा जाता है।\"?",
+      "qe": "Trichogramma spp., mass-reared on Corcyra cephalonica and released as cards, are:",
+      "qh": "कोरसाइरा सेफालोनिका पर बहुगुणित कर ट्राइको-कार्ड के रूप में छोड़े जाने वाले Trichogramma spp. हैं:",
       "oe": [
-        "Hydrothermal heating to 45-55°C in topsoil",
+        "Larval ectoparasitoids",
+        "Pupal predators",
         "Egg endoparasitoids",
-        "Karnal and Nagpur",
-        "Law of Diminishing Returns"
+        "Adult hyperparasitoids"
       ],
       "oh": [
-        "ऊपरी मृदा का 45-55°C तक जलतापीय तापन",
+        "लार्वा बाह्य-परजीवी",
+        "प्यूपा परभक्षी",
         "अंड अंतः-परजीवी",
-        "करनाल और नागपुर",
-        "ह्रासमान प्रतिफल का नियम"
+        "वयस्क अति-परजीवी"
       ],
-      "a": 1,
-      "ee": "Verified concept: Egg endoparasitoids — Trichogramma spp. (Hymenoptera: Trichogrammatidae) are tiny wasp egg parasitoids mass-reared on Corcyra cephalonica eggs and distributed as Tricho-cards.",
-      "eh": "सत्यापित तथ्य: अंड अंतः-परजीवी — ट्राइकोग्रामा सूक्ष्म अंड परजीवी ततैया हैं जिन्हें कॉर्सायरा अंडों पर पालकर ट्राइको-कार्ड के रूप में खेत में छोड़ा जाता है।"
+      "a": 2,
+      "ee": "Trichogramma spp. (Hymenoptera: Trichogrammatidae) are tiny wasp egg endoparasitoids mass-reared on Corcyra cephalonica eggs and distributed in fields as Tricho-cards.",
+      "eh": "ट्राइकोग्रामा प्रजाति (हाइमेनोप्टेरा) सूक्ष्म अंड अंतः-परजीवी हैं जिन्हें कोरसाइरा सेफालोनिका के अंडों पर बहुगुणित कर ट्राइको-कार्ड के रूप में खेतों में उपयोग किया जाता है।"
     },
     {
       "s": "A",
@@ -1753,23 +1753,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"USLE factors: R = Rainfall erosivity, K = Soil erodibility, L = Slope length, S = Slope steepness, C = Crop/cover management, P = Support conservation prac\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"USLE में R = वर्षा अपरदन क्षमता, K = मृदा अपरदनीयता, L = ढाल लंबाई, S = ढाल तीव्रता, C = फसल प्रबंधन और P = संरक्षण उपाय है।\"?",
+      "qe": "In the Universal Soil Loss Equation (A = R·K·L·S·C·P), what does the factor 'K' represent?",
+      "qh": "सार्वभौमिक मृदा हानि समीकरण (A = R·K·L·S·C·P) में कारक 'K' किसे दर्शाता है?",
       "oe": [
         "Soil erodibility factor",
-        "Top shoot borer",
-        "Glossa",
-        "Net reproductive rate"
+        "Rainfall erosivity factor",
+        "Crop management factor",
+        "Conservation practice factor"
       ],
       "oh": [
         "मृदा अपरदनीयता कारक",
-        "शीर्ष तना छेदक (Top borer)",
-        "ग्लॉसा",
-        "शुद्ध प्रजनन दर"
+        "वर्षा अपरदन क्षमता कारक",
+        "फसल प्रबंधन कारक",
+        "संरक्षण अभ्यास कारक"
       ],
       "a": 0,
-      "ee": "Verified concept: Soil erodibility factor — USLE factors: R = Rainfall erosivity, K = Soil erodibility, L = Slope length, S = Slope steepness, C = Crop/cover management, P = Support conservation practice.",
-      "eh": "सत्यापित तथ्य: मृदा अपरदनीयता कारक — USLE में R = वर्षा अपरदन क्षमता, K = मृदा अपरदनीयता, L = ढाल लंबाई, S = ढाल तीव्रता, C = फसल प्रबंधन और P = संरक्षण उपाय है।"
+      "ee": "In USLE, K is the soil erodibility factor, while R is rainfall erosivity, L is slope length, S is slope steepness, C is cover management, and P is support practice.",
+      "eh": "USLE में K मृदा अपरदनीयता कारक को दर्शाता है, जबकि R वर्षा अपरदन क्षमता, L ढाल की लंबाई, S ढाल की तीव्रता, C फसल आवरण और P संरक्षण अभ्यास कारक है।"
     },
     {
       "s": "A",
@@ -1858,23 +1858,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Optimum enterprise combination occurs where the Production Possibility Curve (PPC) is tangent to the Iso-revenue line: ΔY2 / ΔY1 (MRPS of Y1 for Y2) = PY1 \"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"सर्वोत्तम उद्यम संयोग वहाँ होता है जहाँ उत्पादन संभावना वक्र सम-आय रेखा को स्पर्श करे: MRPS(Y1,Y2) = ΔY2/ΔY1 = PY1 / PY2।\"?",
+      "qe": "What is the profit-maximizing condition for optimum enterprise combination between two products Y1 and Y2?",
+      "qh": "दो उत्पादों Y1 और Y2 के इष्टतम उद्यम संयोजन के लिए लाभ-अधिकतमीकरण की शर्त क्या है?",
       "oe": [
-        "MRPS(Y1,Y2) = PY1 / PY2",
-        "12 parameters",
-        "Saponins",
-        "Cost-push inflation"
+        "MRPS(Y1,Y2) = PY2 / PY1",
+        "MRS(X1,X2) = PX1 / PX2",
+        "MVP(X1) = MC(X1) × PY1",
+        "MRPS(Y1,Y2) = PY1 / PY2"
       ],
       "oh": [
-        "MRPS(Y1,Y2) = PY1 / PY2",
-        "12 मानक",
-        "सैपोनिन",
-        "लागत-जनित मुद्रास्फीति"
+        "MRPS(Y1,Y2) = PY2 / PY1",
+        "MRS(X1,X2) = PX1 / PX2",
+        "MVP(X1) = MC(X1) × PY1",
+        "MRPS(Y1,Y2) = PY1 / PY2"
       ],
-      "a": 0,
-      "ee": "Verified concept: MRPS(Y1,Y2) = PY1 / PY2 — Optimum enterprise combination occurs where the Production Possibility Curve (PPC) is tangent to the Iso-revenue line: ΔY2 / ΔY1 (MRPS of Y1 for Y2) = PY1 / PY2.",
-      "eh": "सत्यापित तथ्य: MRPS(Y1,Y2) = PY1 / PY2 — सर्वोत्तम उद्यम संयोग वहाँ होता है जहाँ उत्पादन संभावना वक्र सम-आय रेखा को स्पर्श करे: MRPS(Y1,Y2) = ΔY2/ΔY1 = PY1 / PY2।"
+      "a": 3,
+      "ee": "Optimum enterprise combination occurs where the Production Possibility Curve (PPC) is tangent to the iso-revenue line: ΔY2/ΔY1 = MRPS(Y1,Y2) = PY1/PY2.",
+      "eh": "इष्टतम उद्यम संयोजन उस बिंदु पर होता है जहाँ उत्पादन संभावना वक्र (PPC) सम-आय रेखा को स्पर्श करता है: ΔY2/ΔY1 = MRPS(Y1,Y2) = PY1/PY2।"
     },
     {
       "s": "A",
@@ -1963,23 +1963,23 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"SOS3 (Ca²⁺ sensor) activates SOS2 (kinase), which phosphorylates SOS1 (plasma membrane Na⁺/H⁺ antiporter) to efflux Na⁺; NHX1 sequesters Na⁺ into vacuoles.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"SOS1 प्लाज़्मा झिल्ली पर Na⁺/H⁺ एंटीपोर्टर है जो Na⁺ को बाहर निकालता है, जबकि NHX1, Na⁺ को रसधानी (Vacuole) में बंद करता है।\"?",
+      "qe": "In the plant SOS salt-tolerance pathway, which plasma membrane transporter is phosphorylated by SOS2 to efflux Na+ out of the cell?",
+      "qh": "पौधों के SOS लवण-सहिष्णुता पथ में कोशिका से Na+ बाहर निकालने हेतु SOS2 द्वारा किस प्लाज़्मा झिल्ली ट्रांसपोर्टर का फॉस्फोरिलीकरण होता है?",
       "oe": [
-        "Net reproductive rate",
-        "Z = (X − μ) / σ",
-        "Top shoot borer",
-        "SOS1 Na⁺/H⁺ antiporter"
+        "NHX1 vacuolar antiporter",
+        "SOS1 Na+/H+ antiporter",
+        "HKT1 potassium channel",
+        "H+-ATPase proton pump"
       ],
       "oh": [
-        "शुद्ध प्रजनन दर",
-        "Z = (X − μ) / σ",
-        "शीर्ष तना छेदक (Top borer)",
-        "SOS1 Na⁺/H⁺ एंटीपोर्टर"
+        "NHX1 रसधानी एंटीपोर्टर",
+        "SOS1 Na+/H+ एंटीपोर्टर",
+        "HKT1 पोटेशियम चैनल",
+        "H+-ATPase प्रोटॉन पंप"
       ],
-      "a": 3,
-      "ee": "Verified concept: SOS1 Na⁺/H⁺ antiporter — SOS3 (Ca²⁺ sensor) activates SOS2 (kinase), which phosphorylates SOS1 (plasma membrane Na⁺/H⁺ antiporter) to efflux Na⁺; NHX1 sequesters Na⁺ into vacuoles.",
-      "eh": "सत्यापित तथ्य: SOS1 Na⁺/H⁺ एंटीपोर्टर — SOS1 प्लाज़्मा झिल्ली पर Na⁺/H⁺ एंटीपोर्टर है जो Na⁺ को बाहर निकालता है, जबकि NHX1, Na⁺ को रसधानी (Vacuole) में बंद करता है।"
+      "a": 1,
+      "ee": "SOS3 (Ca2+ sensor) activates the SOS2 kinase, which phosphorylates the plasma membrane Na+/H+ antiporter SOS1 to efflux Na+; NHX1 sequesters Na+ into vacuoles.",
+      "eh": "SOS3 (Ca2+ संवेदक) SOS2 काइनेज़ को सक्रिय करता है, जो प्लाज़्मा झिल्ली के SOS1 Na+/H+ एंटीपोर्टर को फॉस्फोरिलीकृत कर Na+ को बाहर निकालता है; NHX1 इसे रसधानी में संचित करता है।"
     },
     {
       "s": "A",
@@ -2068,23 +2068,23 @@
     {
       "s": "A",
       "source_type": "PDF",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer, keeping free O2 ultra-low wh\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"नाइट्रोजिनेस (Mo–Fe एंजाइम) मुक्त ऑक्सीजन से निष्क्रिय हो जाता है; लेगहीमोग्लोबिन ऑक्सीजन स्कैवेंजर बनकर इसकी रक्षा करता है।\"?",
+      "qe": "What is the primary physiological role of leghaemoglobin in legume root nodules?",
+      "qh": "दलहनी फसलों की जड़ ग्रंथियों में लेगहीमोग्लोबिन का मुख्य कार्यिकीय कार्य क्या है?",
       "oe": [
-        "Low-aphid period (Oct–Dec)",
-        "Building soil organic carbon",
-        "Linoleic acid",
-        "Protects nitrogenase from free O2"
+        "It scavenges free O2 to protect nitrogenase",
+        "It hydrolyzes cellulose during bacterial entry",
+        "It converts atmospheric N2 directly into nitrate",
+        "It synthesizes IAA to stimulate root branching"
       ],
       "oh": [
-        "कम-माहू अवधि (अक्टू–दिसं)",
-        "मृदा जैविक कार्बन बढ़ाकर",
-        "लिनोलिक अम्ल",
-        "नाइट्रोजिनेस को मुक्त O2 से बचाता है"
+        "यह नाइट्रोजिनेज की सुरक्षा हेतु मुक्त O2 को बांधता है",
+        "यह जीवाणु प्रवेश के समय सेल्युलोज का जल-अपघटन करता है",
+        "यह वायुमंडलीय N2 को सीधे नाइट्रेट में बदलता है",
+        "यह जड़ शाखन हेतु IAA का संश्लेषण करता है"
       ],
-      "a": 3,
-      "ee": "Verified concept: Protects nitrogenase from free O2 — Nitrogenase (Mo–Fe protein complex) is irreversibly inactivated by free O2; leghaemoglobin acts as an oxygen scavenger/buffer, keeping free O2 ultra-low while delivering O2 for respiration.",
-      "eh": "सत्यापित तथ्य: नाइट्रोजिनेस को मुक्त O2 से बचाता है — नाइट्रोजिनेस (Mo–Fe एंजाइम) मुक्त ऑक्सीजन से निष्क्रिय हो जाता है; लेगहीमोग्लोबिन ऑक्सीजन स्कैवेंजर बनकर इसकी रक्षा करता है।"
+      "a": 0,
+      "ee": "Nitrogenase (Mo–Fe complex) is irreversibly inactivated by free oxygen. Leghaemoglobin buffers free O2 at ultra-low levels to protect nitrogenase while supplying O2 for bacteroid respiration.",
+      "eh": "नाइट्रोजिनेज (Mo–Fe संकुल) मुक्त ऑक्सीजन से अपरिवर्तनीय रूप से निष्क्रिय हो जाता है। लेगहीमोग्लोबिन मुक्त O2 को अत्यंत कम रखकर एंजाइम की रक्षा करता है और श्वसन हेतु O2 देता है।"
     },
     {
       "s": "A",

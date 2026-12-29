@@ -94,44 +94,44 @@
     {
       "s": "A",
       "source_type": "New",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Combining short-wavelength red light (~650 nm, exciting PS-II) with far-red light (>680 nm, exciting PS-I) dramatically reversed the 'red drop' effect.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"लाल प्रकाश (~650 nm) और सुदूर-लाल प्रकाश (>680 nm) एक साथ देने पर प्रकाश संश्लेषण में अचानक वृद्धि ने PS-I व PS-II की पुष्टि की।\"?",
+      "qe": "In the Emerson enhancement effect, combining which two light wavelengths synergistically overcomes the 'red drop' in photosynthesis?",
+      "qh": "इमर्सन संवर्धन प्रभाव (Emerson enhancement effect) में किन दो तरंगदैर्ध्य के प्रकाश को मिलाने से प्रकाश-संश्लेषण में 'रेड ड्रॉप' समाप्त हो जाता है?",
       "oe": [
-        "2.5 m × 2.5 m (1,600 trees/ha)",
-        "Red and Far-red light",
-        "Conservation tillage",
-        "Penalizes irrelevant extra predictors"
+        "Blue (~450 nm) and Green (~540 nm)",
+        "Red (~650 nm) and Far-red (>680 nm)",
+        "UV-B (~300 nm) and Blue (~450 nm)",
+        "Green (~550 nm) and Red (~650 nm)"
       ],
       "oh": [
-        "2.5 मी × 2.5 मी (1,600 वृक्ष/हे.)",
-        "लाल एवं सुदूर-लाल प्रकाश",
-        "संरक्षण भूपरिष्करण",
-        "अप्रासंगिक अतिरिक्त चरों पर दंड लगाता है"
+        "नीला (~450 nm) व हरा (~540 nm)",
+        "लाल (~650 nm) व सुदूर-लाल (>680 nm)",
+        "UV-B (~300 nm) व नीला (~450 nm)",
+        "हरा (~550 nm) व लाल (~650 nm)"
       ],
       "a": 1,
-      "ee": "Verified concept: Red and Far-red light — Combining short-wavelength red light (~650 nm, exciting PS-II) with far-red light (>680 nm, exciting PS-I) dramatically reversed the 'red drop' effect.",
-      "eh": "सत्यापित तथ्य: लाल एवं सुदूर-लाल प्रकाश — लाल प्रकाश (~650 nm) और सुदूर-लाल प्रकाश (>680 nm) एक साथ देने पर प्रकाश संश्लेषण में अचानक वृद्धि ने PS-I व PS-II की पुष्टि की।"
+      "ee": "Combining short-wavelength red light (~650 nm, exciting PS-II) with far-red light (>680 nm, exciting PS-I) dramatically enhances photosynthetic rate and reverses the red drop.",
+      "eh": "लघु-तरंग लाल प्रकाश (~650 nm, PS-II उत्तेजक) और सुदूर-लाल प्रकाश (>680 nm, PS-I उत्तेजक) के संयोजन से रेड ड्रॉप दूर होकर प्रकाश-संश्लेषण बढ़ता है।"
     },
     {
       "s": "A",
       "source_type": "Combined_N33_N34",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Vertisols (self-mulching black soils) exhibit deep wide cracks on drying and slickensides due to smectite clay; Inceptisols are the most extensive order in\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"वर्टिसोल गहरी काली दरारयुक्त मृदाएँ हैं जिनमें स्लिकेंसाइड्स बनते हैं; भारत में सर्वाधिक क्षेत्रफल इनसेप्टिसोल का है।\"?",
+      "qe": "Which USDA soil order comprises self-mulching black soils with smectite clay, deep drying cracks, and diagnostic slickensides?",
+      "qh": "कौन-सा USDA मृदा क्रम स्मेक्टाइट मृत्तिका युक्त स्व-मल्चिंग काली मृदाओं, गहरी दरारों और स्लिकेनसाइड्स से पहचाना जाता है?",
       "oe": [
-        "Minimal head loss and self-cleaning",
-        "Potassium (K+) ions raising turgor",
+        "Inceptisols",
+        "Alfisols",
         "Vertisols",
-        "Guttation"
+        "Aridisols"
       ],
       "oh": [
-        "न्यूनतम शीर्ष हानि और स्वतः सफाई",
-        "पोटैशियम (K+) आयन जो स्फीति बढ़ाते हैं",
-        "वर्टिसोल",
-        "बिंदुस्राव"
+        "इनसेप्टीसोल (Inceptisols)",
+        "अल्फीसोल (Alfisols)",
+        "वर्टीसोल (Vertisols)",
+        "एरिडीसोल (Aridisols)"
       ],
       "a": 2,
-      "ee": "Verified concept: Vertisols — Vertisols (self-mulching black soils) exhibit deep wide cracks on drying and slickensides due to smectite clay; Inceptisols are the most extensive order in India (~39.7%).",
-      "eh": "सत्यापित तथ्य: वर्टिसोल — वर्टिसोल गहरी काली दरारयुक्त मृदाएँ हैं जिनमें स्लिकेंसाइड्स बनते हैं; भारत में सर्वाधिक क्षेत्रफल इनसेप्टिसोल का है।"
+      "ee": "Vertisols are shrinking-swelling black soils dominated by smectite clay exhibiting deep wide cracks and slickensides, whereas Inceptisols are the most extensive order in India.",
+      "eh": "वर्टीसोल स्मेक्टाइट प्रधान काली मृदाएँ हैं जो सूखने पर गहरी दरारें और स्लिकेनसाइड्स बनाती हैं, जबकि भारत में सर्वाधिक क्षेत्रफल इनसेप्टीसोल का है।"
     },
     {
       "s": "A",
@@ -220,23 +220,23 @@
     {
       "s": "A",
       "source_type": "Combined_N33_N34",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Transition = Purine <-> Purine or Pyrimidine <-> Pyrimidine; Transversion = Purine <-> Pyrimidine.\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"ट्रांज़िशन में प्यूरीन से प्यूरीन (या पाइरीमिडीन से पाइरीमिडीन) और ट्रांसवर्ज़न में प्यूरीन से पाइरीमिडीन बदलता है।\"?",
+      "qe": "Which type of point mutation replaces a purine with another purine (or a pyrimidine with another pyrimidine) in DNA?",
+      "qh": "DNA में एक प्यूरीन का दूसरे प्यूरीन से (या एक पिरिमिडीन का दूसरे पिरिमिडीन से) प्रतिस्थापन किस प्रकार का बिंदु उत्परिवर्तन कहलाता है?",
       "oe": [
-        "Thinning excess plants and suppressing weeds",
-        "Cross-pollination (allogamy)",
-        "Transition",
-        "D.S. Athwal"
+        "Transversion",
+        "Frameshift insertion",
+        "Frameshift deletion",
+        "Transition"
       ],
       "oh": [
-        "अतिरिक्त पौधे विरल करना व खरपतवार दबाना",
-        "पर-परागण (Allogamy)",
-        "ट्रांज़िशन",
-        "डी.एस. अटवाल"
+        "ट्रांसवर्सन (Transversion)",
+        "फ्रेमशिफ्ट निवेशन",
+        "फ्रेमशिफ्ट विलोपन",
+        "ट्रांजिशन (Transition)"
       ],
-      "a": 2,
-      "ee": "Verified concept: Transition — Transition = Purine <-> Purine or Pyrimidine <-> Pyrimidine; Transversion = Purine <-> Pyrimidine.",
-      "eh": "सत्यापित तथ्य: ट्रांज़िशन — ट्रांज़िशन में प्यूरीन से प्यूरीन (या पाइरीमिडीन से पाइरीमिडीन) और ट्रांसवर्ज़न में प्यूरीन से पाइरीमिडीन बदलता है।"
+      "a": 3,
+      "ee": "A transition substitutes a purine for a purine (A↔G) or a pyrimidine for a pyrimidine (C↔T), whereas a transversion exchanges a purine with a pyrimidine.",
+      "eh": "ट्रांजिशन में प्यूरीन का प्यूरीन (A↔G) या पिरिमिडीन का पिरिमिडीन (C↔T) से प्रतिस्थापन होता है, जबकि ट्रांसवर्सन में प्यूरीन व पिरिमिडीन आपस में बदलते हैं।"
     },
     {
       "s": "A",
@@ -325,23 +325,23 @@
     {
       "s": "A",
       "source_type": "Combined_N33_N34",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Weekly mechanical clipping and destruction of drooping shoots/bored fruits combined with sex pheromone traps (leucilure @ 100/ha for mass trapping) sharply\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"साप्ताहिक रूप से मुरझाए तने व छेद वाले फल नष्ट करना तथा ल्यूसील्योर फेरोमोन ट्रैप लगाना बैंगन छेदक प्रबंधन की नींव है।\"?",
+      "qe": "Which IPM combination is most effective for managing brinjal shoot and fruit borer (Leucinodes orbonalis)?",
+      "qh": "बैंगन के प्ररोह एवं फल छेदक (Leucinodes orbonalis) के प्रबंधन हेतु कौन-सा एकीकृत नाशीजीव प्रबंधन (IPM) संयोजन सर्वाधिक प्रभावी है?",
       "oe": [
-        "Present in the relatively lowest supply",
-        "Adoption of high-yielding seed technology",
-        "Clipped withered shoots plus leucilure",
-        "90% Streptomycin + 10% Tetracycline"
+        "Clipping withered shoots + leucilure",
+        "Flood irrigation + yellow sticky traps",
+        "Deep ploughing + zinc sulphate spray",
+        "Seed soaking + trichoderma soil drench"
       ],
       "oh": [
-        "सापेक्ष रूप से न्यूनतम मात्रा में उपलब्ध हो",
-        "उच्च उपज वाली नई बीज तकनीक का अंगीकरण",
-        "प्ररोह कटाई व ल्यूसील्योर ट्रैप",
-        "90% स्ट्रेप्टोमाइसिन + 10% टेट्रासाइक्लिन"
+        "मुरझाए प्ररोह काटना व ल्यूसील्योर ट्रैप",
+        "बाढ़ सिंचाई व पीले चिपचिपे ट्रैप",
+        "गहरी जुताई व जिंक सल्फेट छिड़काव",
+        "बीज उपचार व ट्राइकोडर्मा मृदा प्रयोग"
       ],
-      "a": 2,
-      "ee": "Verified concept: Clipped withered shoots plus leucilure — Weekly mechanical clipping and destruction of drooping shoots/bored fruits combined with sex pheromone traps (leucilure @ 100/ha for mass trapping) sharply curbs L. orbonalis.",
-      "eh": "सत्यापित तथ्य: प्ररोह कटाई व ल्यूसील्योर ट्रैप — साप्ताहिक रूप से मुरझाए तने व छेद वाले फल नष्ट करना तथा ल्यूसील्योर फेरोमोन ट्रैप लगाना बैंगन छेदक प्रबंधन की नींव है।"
+      "a": 0,
+      "ee": "Weekly mechanical clipping and destruction of drooping shoots/bored fruits combined with leucilure sex pheromone traps (@100/ha) effectively suppresses L. orbonalis.",
+      "eh": "प्रभावित मुरझाए प्ररोहों और छिद्रित फलों की साप्ताहिक कटाई-विनाश के साथ ल्यूसील्योर फेरोमोन ट्रैप (@100/हेक्टेयर) का प्रयोग इस कीट को प्रभावी ढंग से नियंत्रित करता है।"
     },
     {
       "s": "A",
@@ -430,23 +430,23 @@
     {
       "s": "A",
       "source_type": "Combined_N33_N34",
-      "qe": "In agricultural sciences, which specific entity, concept, or value corresponds to: \"Since CPE = IW / ratio, lowering the IW/CPE ratio from 0.9 to 0.6 increases the required CPE before each irrigation, lengthening intervals and reducing tot\"?",
-      "qh": "कृषि विज्ञान में, निम्नलिखित में से कौन-सा सही विकल्प इस विवरण से मेल खाता है: \"चूँकि CPE = IW / अनुपात, अतः अनुपात 0.9 से 0.6 करने पर प्रत्येक सिंचाई हेतु आवश्यक CPE बढ़ जाता है और सिंचाइयों की संख्या घटती है।\"?",
+      "qe": "For a fixed irrigation depth (IW), what happens when the IW/CPE scheduling ratio is lowered from 0.9 to 0.6?",
+      "qh": "निश्चित सिंचाई गहराई (IW) के लिए जब IW/CPE अनुपात को 0.9 से घटाकर 0.6 किया जाता है, तो क्या परिणाम होता है?",
       "oe": [
-        "D.S. Athwal",
-        "Pretilachlor",
-        "Wider irrigation intervals and fewer irrigations",
-        "Thermal buoyancy stack effect"
+        "Shorter intervals and more irrigations",
+        "Wider intervals and fewer irrigations",
+        "Identical irrigation interval and count",
+        "Higher water depth per irrigation"
       ],
       "oh": [
-        "डी.एस. अटवाल",
-        "प्रीटिलाक्लोर",
-        "सिंचाई अंतराल बढ़ना और कम सिंचाइयाँ",
-        "ऊष्मीय उत्प्लावन स्टैक प्रभाव"
+        "कम अंतराल व अधिक सिंचाइयाँ",
+        "अधिक अंतराल व कम सिंचाइयाँ",
+        "समान अंतराल व समान सिंचाइयाँ",
+        "प्रति सिंचाई अधिक जल गहराई"
       ],
-      "a": 2,
-      "ee": "Verified concept: Wider irrigation intervals and fewer irrigations — Since CPE = IW / ratio, lowering the IW/CPE ratio from 0.9 to 0.6 increases the required CPE before each irrigation, lengthening intervals and reducing total irrigations.",
-      "eh": "सत्यापित तथ्य: सिंचाई अंतराल बढ़ना और कम सिंचाइयाँ — चूँकि CPE = IW / अनुपात, अतः अनुपात 0.9 से 0.6 करने पर प्रत्येक सिंचाई हेतु आवश्यक CPE बढ़ जाता है और सिंचाइयों की संख्या घटती है।"
+      "a": 1,
+      "ee": "Because CPE = IW / ratio, lowering the IW/CPE ratio from 0.9 to 0.6 raises the cumulative pan evaporation threshold required before irrigating, resulting in wider intervals and fewer irrigations.",
+      "eh": "क्योंकि CPE = IW / अनुपात है, अतः अनुपात 0.9 से 0.6 करने पर आवश्यक CPE बढ़ जाता है जिससे सिंचाई अंतराल लंबा और कुल सिंचाइयों की संख्या कम हो जाती है।"
     },
     {
       "s": "A",
